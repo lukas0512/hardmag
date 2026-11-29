@@ -1,6 +1,6 @@
 # HARDMAG: fila de posts
 
-Atualizado domingo, 29/11, 19:14 (hora de Lisboa). Cada post é escrito, revisado pelo editor-chefe, renderizado e testado na API do Instagram até 2 dias antes do horário. No horário, só é publicado.
+Atualizado domingo, 29/11, 20:09 (hora de Lisboa). Cada post é escrito, revisado pelo editor-chefe, renderizado e testado na API do Instagram até 2 dias antes do horário. No horário, só é publicado.
 
 **Prontos:** 2 · **Horários ainda sem post (próximas 24 h):** segunda, 30/11, 08:56 Notícias PT, segunda, 30/11, 12:11 Almoço, segunda, 30/11, 14:53 Artistas, segunda, 30/11, 19:26 Cena, segunda, 30/11, 22:27 Noite
 
@@ -67,6 +67,67 @@ Verificado: caption ok (899 chars, 6 hashtags, 0 mentions) · 1 slide(s) online 
 
 
 ## Recentes
+### segunda, 30/11, 12:11 · Almoço · ❌ falhou
+**This week in Lisbon & Porto, 30 Nov – 6 Dec** (agenda)
+
+> Erro: caption too long (2490/2200)
+
+<img src="https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-11-29/2026-11-30-this-week-lisbon-porto-1.jpg" width="260"> <img src="https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-11-29/2026-11-30-this-week-lisbon-porto-2.jpg" width="130"> <img src="https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-11-29/2026-11-30-this-week-lisbon-porto-3.jpg" width="130"> <img src="https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-11-29/2026-11-30-this-week-lisbon-porto-4.jpg" width="130"> <img src="https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-11-29/2026-11-30-this-week-lisbon-porto-5.jpg" width="130"> <img src="https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-11-29/2026-11-30-this-week-lisbon-porto-6.jpg" width="130"> <img src="https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-11-29/2026-11-30-this-week-lisbon-porto-7.jpg" width="130"> <img src="https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-11-29/2026-11-30-this-week-lisbon-porto-8.jpg" width="130">
+
+<details><summary>Legenda</summary>
+
+```
+€8 gets you Yasmin Regisford at KØMPLEX on Saturday, which is about the best deal on the pista all week. Our picks: Søliid Community bringing her hard groove with Ophell and Miyari, Balagan turning three at Moon Club with a techno-and-bounce night, and Teletech taking over Hard Club in Porto on Friday. Monday is a holiday eve, Ministerium turns 14 on Saturday and Setaoc Mass plays both cities. Translation: pace yourself, the week is longer than you think.
+
+MON 30
+LISBON
+16:00 · Certain People w/ Kee_ko, Kaesar @ Carmo Rooftop · house (Free) @carmo_rooftop @kaesar___
+23:59 · JÖAH (PT) w/ SAVO, Mirah (PT) (Kult At Secret Location - Chapter VI) @ Rive Rouge · house (€8) @soulset.pt @joah.ofcl
+05:00 · Billi w/ YokoO (Harbour) @ Harbour Music Shelter · house (€10)
+PORTO
+23:00 · Yanamaste w/ Sepypes @ Gare Porto · techno (Sold out) @gareporto @yanamaste
+23:59 · Jesus Del Campo w/ Luis XL Garcia, Nuno Clam, Dj Paul King’s @ Era Uma Vez no Porto · techno (€15)
+
+WED 2
+PORTO
+23:59 · Pedro Tabuada w/ Zeroth Aka DJ SMILE Aka Mark Schubert (Remember Maré Alta "Oporto Oficial After Hours") @ Era Uma Vez no Porto · house (€5)
+
+FRI 4
+LISBON
+23:45 · Artlab XIII @ KØMPLEX · hard techno (€5)
+23:59 · Setaoc Mass w/ more TBA @ Ministerium Club · techno (€15)
+23:59 · SAMIA GRIBL (BR) w/ B3LL (Below Zero | +351 Baddies Club) @ 1AM Nightclub · fast groove (€5)
+PORTO
+23:00 · Biia w/ VIL, CANCORD, LAVANE (Dystonia) @ Switch · hard techno (€15)
+★ 23:59 · Teletech w/ Deep Motion Music, Mr. Polska, Kander @ Hard Club · hard techno (€32) @deepmotionmusic @teletechuk
+
+SAT 5
+LISBON
+22:00 · Funkerwell w/ REVRAFFA, Zøe (Underground Signal) @ BD2J - Banda Democrática 2 de Janeiro · fast groove (€5)
+23:00 · Binh w/ Alexia Glensy, Residents (14 Years Of Ministerium) @ Ministerium Club · house (€15)
+★ 23:45 · Yasmin Regisford w/ Ophell, Sinnatro, Miyari (Søliid Community) @ KØMPLEX · fast groove (€8) @komplexlisbon @yasmin_regisford
+★ 23:59 · Hugo Prime w/ MIYARI, ANÍBAL, DJOOKE (Balagan 3rd Anniversary) @ Moon Club · bouncy (€18) @balagan_pt @Hugo_prime_music
+PORTO
+23:00 · Setaoc Mass w/ PBL, André Cascais @ Gare Porto · techno (€15)
+23:59 · Kntrlvrlst @ GATE 13 · hard techno (€10)
+
+SUN 6
+LISBON
+16:00 · 𝗥𝗨𝗜 𝗔𝗟𝗩𝗘𝗦 w/ Slim J, VULTURE, NeApo (Bungee Showcase) @ Carmo Rooftop · house (€2.50)
+18:00 · Hyenah w/ D-COMPOST, Khalil Suleman, Radin (Tuli) @ Rive Rouge · house (€10)
+
+★ = our picks.
+
+Tickets on Shotgun.
+
+@komplexlisbon
+
+#hardmag #lisbon #porto #techno #hardgroove #bouncy
+```
+</details>
+
+Verificado: –
+
 ### domingo, 29/11, 17:00 · Hoje (stories) · 📤 publicado
 **Today in Lisbon & Porto, SUN 29** (today)
 
@@ -239,30 +300,4 @@ Vote with the letter in the comments 👇
 </details>
 
 Verificado: caption ok (863 chars, 6 hashtags, 0 mentions) · 1 slide(s) online · story online · website article ok · Instagram accepted the post · Instagram accepted the story · [ver no Instagram](https://www.instagram.com/hardmag.news/)
-
-### sábado, 28/11, 14:53 · Artistas · 📤 publicado
-**Diego Miranda: from Ericeira to the Ushuaia booth** (spotlight)
-
-<img src="https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-11-28/2026-11-28-diego-miranda-from-ericeira-to-the-ushuaia-booth-1.jpg" width="260"> <img src="https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-11-28/2026-11-28-diego-miranda-from-ericeira-to-the-ushuaia-booth-2.jpg" width="130"> <img src="https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-11-28/2026-11-28-diego-miranda-from-ericeira-to-the-ushuaia-booth-3.jpg" width="130"> <img src="https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-11-28/2026-11-28-diego-miranda-from-ericeira-to-the-ushuaia-booth-4.jpg" width="130"> <img src="https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-11-28/2026-11-28-diego-miranda-from-ericeira-to-the-ushuaia-booth-5.jpg" width="130">
-
-<details><summary>Legenda</summary>
-
-```
-Summer 2011, Ushuaia Beach Hotel, Ibiza: one of the regulars in the booth was born in Ericeira.
-
-@djdiegomiranda broke through internationally in 2009 with "Ibiza for Dreams", and in 2011 MTV nominated him for Best Portuguese Act. He has played MTV Shakedown, Creamfields, Rock in Rio and Sensation White, and he put out new titles every year from 2012 to 2018.
-
-HARDMAG's take: a producer from Ericeira named a track after the island, then got a regular slot in one of its booths. That's how you manifest a booking.
-
-Which Portuguese DJ do you think made the biggest mark abroad? 👇
-
-Full story → hardmag.pt/news/2026-11-28-diego-miranda-from-ericeira-to-the-ushuaia-booth/ (link in bio)
-
-📸 DjDiegoMiranda, CC BY-SA 3.0, via Wikimedia Commons
-
-#diegomiranda #portuguesedj #ericeira #ibiza #ushuaiaibiza
-```
-</details>
-
-Verificado: caption ok (804 chars, 5 hashtags, 1 mentions) · 5 slide(s) online · video online · story online · website article ok · Instagram accepted the post (with motion cover) · Instagram accepted the story · [ver no Instagram](https://www.instagram.com/hardmag.news/)
 
