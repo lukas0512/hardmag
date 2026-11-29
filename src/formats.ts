@@ -66,7 +66,7 @@ const AgendaSchema = z.object({
   lisbon: z.array(Ev).max(8),
   porto: z.array(Ev).max(5),
   caption: z.string().describe("Instagram caption: a hook line, then 1-2 sentences on the weekend's highlights. No hashtags."),
-  question: z.string().describe("an open question for the comments, e.g. 'Where are you ending up on Saturday?'"),
+  question: z.string().describe("the one thing worth knowing tonight, a fact not a question (unused in the caption)"),
   people: z.array(z.object({ name: z.string() })).describe("every venue in the picks (e.g. Lux Frágil, KØMPLEX, Ministerium, Gare Porto) plus artists and promoters named, so we can tag them"),
   hashtags: z.array(z.string()),
 });
@@ -147,7 +147,7 @@ const WeekEv = z.object({
 const WeekSchema = z.object({
   events: z.array(WeekEv).max(28),
   caption: z.string().describe("hook line, then 1-2 sentences on the picks of the week and why, with personality. No list (we add it), no hashtags, no question."),
-  question: z.string().describe("open question for the comments, e.g. 'Which night are you going out?'"),
+  question: z.string().describe("the one thing worth knowing about this week, a fact not a question, max ~16 words, e.g. 'Fenrick's only Lisbon date this winter is Saturday at KØMPLEX.' Never ask the reader anything."),
   people: z.array(z.object({ name: z.string() })).describe("venues of the picks plus artists and promoters named, so we can tag them"),
   hashtags: z.array(z.string()),
 });
@@ -199,8 +199,8 @@ const PollSchema = z.object({
   topic: z.string().describe("short id of the angle, e.g. 'pt-reference-dj'"),
   question: z.string().describe("max ~8 words, punchy, e.g. 'Phones on the dancefloor: yes or no?'"),
   highlight: z.array(z.string()).describe("1-2 words of the question to set in thin italic"),
-  options: z.array(z.string()).max(4).describe("short options (names or positions), without letters or numbers in front; EMPTY for a nomination poll"),
-  caption: z.string().describe("caption: why we're asking and a line of context, inviting people to say why in the comments. Do not list the options (we add them). No hashtags."),
+  options: z.array(z.string()).min(2).max(4).describe("2-4 short options (names or positions), without letters or numbers in front"),
+  caption: z.string().describe("caption: the context that makes the question worth arguing about (a fact, a number, what changed recently), and the strongest case for each side in a line each. Informative, not a request: never ask people to comment, vote, tag or share. Do not list the options (we add them). No hashtags."),
   people: z.array(z.object({ name: z.string() })).describe("artists/clubs among the options, so we can tag them"),
   hashtags: z.array(z.string()),
 });
@@ -215,10 +215,9 @@ export async function writePoll(verifiedNames: string[], angle = ""): Promise<Po
   if (fromIdeas) angle = ideas[0];
   const poll = await askClaudeJson(
     PollSchema,
-    `Create a HARDMAG community poll for our audience in Portugal (fast groove, bouncy, hard techno, techno, house, club culture). It must spark comments and friendly debate, and make Portuguese ravers feel represented.
+    `Create a HARDMAG community poll for our audience in Portugal (fast groove, bouncy, hard techno, techno, house, club culture). It must be a question the scene is genuinely split on, backed by context, so people want to weigh in without being asked.
 Our account is still small, so polls should be things everyone can answer. Angles to rotate (pick one we haven't used recently):
-- Nominations, about 1 in 3 polls (these get shared most): "Who's the best hard techno DJ in Portugal right now?", best fast groove DJ in Portugal, best bouncy DJ in Portugal, most underrated Portuguese DJ, best resident in Lisbon, best resident in Porto, best Portuguese producer this year, best closing set you saw in Portugal this year. A nomination has NO options (empty list) and NO people: the audience tags the DJ in the comments, each tag notifies that DJ, and DJs reshare to get their fans voting. The caption asks them to tag their pick and say why, and to tag friends who'd disagree.
-- Name-free debates (about half the polls): fast groove or bouncy; bouncy: guilty pleasure or the future; fast groove vs hard techno; hard techno vs groovy techno; vinyl vs USB; phones on the dancefloor; ideal closing time; day party or all-nighter; front row or back of the room; alone or with your crew; the BPM that feels right; earplugs or not; best time to arrive; festival or club; dark room or big lights; Lisbon or Porto for a night out; what makes a perfect closing track; what ruins a night.
+- Name-free debates (most polls): fast groove or bouncy; bouncy: guilty pleasure or the future; fast groove vs hard techno; hard techno vs groovy techno; vinyl vs USB; phones on the dancefloor; ideal closing time; day party or all-nighter; front row or back of the room; alone or with your crew; the BPM that feels right; earplugs or not; best time to arrive; festival or club; dark room or big lights; Lisbon or Porto for a night out; what makes a perfect closing track; what ruins a night.
 - With names (rarely, 3 options only): best club in Lisbon; best club in Porto; best Portuguese festival for electronic music.
 ${angle ? `Use exactly this angle: ${angle}\n` : ""}Recently used topics (avoid): ${used.slice(-12).join(", ") || "none"}.
 Be neutral: options must be a fair, representative set (the names people would actually argue about), never stacked to favour one club, artist or sound. Club polls in Lisbon should cover the main rooms across sounds (e.g. KØMPLEX, Lux Frágil, Ministerium, Planeta Manas). Mix angles: most about fast groove, bouncy and hard techno, others about techno, house and club culture in general. Never hint at a preferred answer.

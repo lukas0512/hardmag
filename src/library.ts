@@ -1,6 +1,7 @@
 // Real photos for covers that have no press photo, so we don't fall back to type-only covers:
 // - an artist's photo from their own Wikipedia article (only freely licensed files on Commons),
-// - otherwise a scene photo from our library (state/photos.json), least recently used first.
+// - otherwise a scene photo from our library (state/photos.json) that a club or photographer gave us
+//   with permission, least recently used first.
 // Every photo comes with a credit line for the caption.
 import fs from "node:fs";
 import path from "node:path";
@@ -51,7 +52,9 @@ export async function libraryPhoto(slug: string, prefer: string[] = []): Promise
   const score = (p: any) => Math.min(...prefer.map((t, i) => (p.tags?.includes(t) ? i : prefer.length)), prefer.length);
   // A photo used in the last 3 days goes to the back, so the feed doesn't repeat itself.
   const recent = (p: any) => (Date.now() - Date.parse(used[p.file ?? p.url] ?? "1970") < 3 * 864e5 ? 1 : 0);
-  const order = [...lib.photos].sort((a, b) => recent(a) - recent(b) || score(a) - score(b) || (used[a.file ?? a.url] ?? "").localeCompare(used[b.file ?? b.url] ?? ""));
+  // Only photos we were given with permission (field "permission": who said yes, where, when).
+  // Generic Commons crowd shots made every post look the same, so they are no longer used.
+  const order = [...lib.photos].filter((p: any) => p.permission?.trim()).sort((a, b) => recent(a) - recent(b) || score(a) - score(b) || (used[a.file ?? a.url] ?? "").localeCompare(used[b.file ?? b.url] ?? ""));
   for (const p of order) {
     try {
       let file: string | undefined;

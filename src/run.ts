@@ -121,7 +121,7 @@ async function enqueue(p: { kind: QueueItem["kind"]; files: string[]; video?: st
   }
   const at = slotTime(prepareDay, slot);
   // Story version: the cover in a 9:16 frame with a call to action fitting the format.
-  const cta = { poll: p.article.body.length > 1 ? ["Vote now", "Comment A, B, C… on our latest post"] : ["Tag your pick", "In the comments of our latest post"], agenda: p.article.slot === "week" ? ["Your week", "Day by day, by sound · latest post"] : p.article.slot === "tonight" ? ["Tonight", "Where to go · latest post"] : ["Your weekend", "Full guide on our latest post"] }[p.kind as "poll" | "agenda"] ?? ["New on HARDMAG", "Swipe the post · full story on hardmag.pt"];
+  const cta = { poll: ["The debate", "Both sides in our latest post"], agenda: p.article.slot === "week" ? ["Your week", "Day by day, by sound · latest post"] : p.article.slot === "tonight" ? ["Tonight", "Where to go · latest post"] : ["Your weekend", "Full guide on our latest post"] }[p.kind as "poll" | "agenda"] ?? ["New on HARDMAG", "Swipe the post · full story on hardmag.pt"];
   let storyUrl: string | undefined;
   try {
     const [storyFile] = await renderSlides([storyFrame(path.resolve(p.files[0]), p.article.slug, p.article.issue, p.kind === "spotlight" ? "Spotlight" : p.kind === "poll" ? "Poll" : p.kind === "agenda" ? (p.article.slot === "week" ? "This week" : p.article.slot === "tonight" ? "Tonight" : "Weekend guide") : "News", cta[0], cta[1])], path.dirname(p.files[0]));
@@ -222,7 +222,7 @@ const fmtArg = args.indexOf("--format");
 const weekday = (prepareDay ? new Date(`${prepareDay}T12:00:00Z`) : new Date()).getUTCDay();
 // Thursday night: the weekend guide. Friday and Saturday evening: what's on tonight. Sun-Thu evening: a poll.
 // Monday midday: the week's parties (Mon-Thu).
-const format0 = refresh ? "" : fmtArg >= 0 ? args[fmtArg + 1] : slot === "pt-midday" && weekday === 1 ? "week" : slot === "pt-night" && weekday === 4 ? "agenda" : slot === "pt-scene" && [5, 6].includes(weekday) ? "tonight" : slot === "pt-scene" ? "poll" : "";
+const format0 = refresh ? "" : fmtArg >= 0 ? args[fmtArg + 1] : slot === "pt-midday" && weekday === 1 ? "week" : slot === "pt-night" && weekday === 4 ? "agenda" : slot === "pt-scene" && [5, 6].includes(weekday) ? "tonight" : slot === "pt-scene" && [0, 2].includes(weekday) ? "poll" : "";
 // A guide that already went out today (posted by hand earlier) isn't made twice: the slot takes news instead.
 const guideDone = ["week", "agenda"].includes(format0) && state.posted.some((p) => p.id === `${format0}-${prepareDay || new Date().toISOString().slice(0, 10)}`);
 if (guideDone) console.log(`${format0}: already posted today, this slot takes news`);
@@ -301,7 +301,7 @@ if (format && !tip) {
       nights.forEach(([d, xs]) => slides.push(weekDay(slug, d, xs.slice(0, 7), issue, new Date(), slides.length + 1, total, T)));
       slides.push(weekSave(slug, w.question.trim(), issue, new Date(), total, total, T, weekend ? "Next guide on Monday" : "Weekend guide on Thursday"));
       // Stories: every night, per city, as dense lists (5 parties a page).
-      for (const st of nightStories(slug, T, nights, issue, { line: "Full guide on our latest post", sub: "Save it · send it to your crew" })) {
+      for (const st of nightStories(slug, T, nights, issue, { line: "Full guide on our latest post", sub: "Lineups, times and prices · tickets on Shotgun" })) {
         storySlides.push(st.slide);
         storyTracks.push(st.track);
       }
@@ -323,7 +323,7 @@ if (format && !tip) {
       const onCover = coverPhoto ? `\n\nOn the cover: ${coverNight.headliner}, ${coverNight.day} at ${coverNight.venue} (${coverNight.name}).` : "";
       coverTrack = pickTrack([coverNight.headliner ?? "", ...items.filter((e) => e.pick).map((e) => e.headliner ?? "")], [coverNight.genre, ...items.filter((e) => e.pick).map((e) => e.genre)], slug);
       if (coverTrack) console.log(`  music: ${trackCredit(coverTrack)}`);
-      caption = `${w.caption.trim()}${onCover}${lines}\n\n★ = our picks. Save this and send it to whoever you're going with 📌\n\n${w.question.trim()} 👇\n\nTickets on Shotgun.${agendaCredit ? `\n📸 ${agendaCredit}` : ""}${coverTrack ? `\n${trackCredit(coverTrack)}` : ""}`;
+      caption = `${w.caption.trim()}${onCover}${lines}\n\n★ = our picks.\n\nTickets on Shotgun.${agendaCredit ? `\n📸 ${agendaCredit}` : ""}${coverTrack ? `\n${trackCredit(coverTrack)}` : ""}`;
       body = [w.caption, ...items.map((e) => `${e.day} ${e.time} · ${e.city}: ${e.name} at ${e.venue} (${e.genre.toLowerCase()})${e.price ? `, ${e.price}` : ""}.`)];
       people = w.people;
       hashtags = w.hashtags;
@@ -343,7 +343,7 @@ if (format && !tip) {
       parts.lisbon.forEach((items, i) => slides.push(agendaList(slug, parts.lisbon.length > 1 ? `Lisbon <span class="hl">${i + 1}/${parts.lisbon.length}</span>` : "Lisbon", items, issue, new Date(), slides.length + 1, total, tonight ? "Tonight" : "Weekend")));
       if (parts.porto.length) slides.push(agendaList(slug, "Porto", parts.porto, issue, new Date(), slides.length + 1, total, tonight ? "Tonight" : "Weekend"));
       const list = (city: string, xs: typeof a.lisbon) => xs.length ? `\n\n${city.toUpperCase()}\n${xs.map((e) => `${e.day} ${e.time} · ${e.name} @ ${e.venue}${e.price ? ` (${e.price})` : ""}`).join("\n")}` : "";
-      caption = `${a.caption.trim()}${list("Lisbon", a.lisbon)}${list("Porto", a.porto)}\n\n${a.question.trim()} 👇\n\nTickets on Shotgun.${agendaCredit ? `\n📸 ${agendaCredit}` : ""}`;
+      caption = `${a.caption.trim()}${list("Lisbon", a.lisbon)}${list("Porto", a.porto)}\n\nTickets on Shotgun.${agendaCredit ? `\n📸 ${agendaCredit}` : ""}`;
       body = [a.caption, ...a.lisbon.map((e) => `Lisbon · ${e.day} ${e.time}: ${e.name} at ${e.venue}${e.price ? `, ${e.price}` : ""}.`), ...a.porto.map((e) => `Porto · ${e.day} ${e.time}: ${e.name} at ${e.venue}${e.price ? `, ${e.price}` : ""}.`)];
       people = a.people;
       hashtags = a.hashtags;
@@ -362,8 +362,8 @@ if (format && !tip) {
       if (real) console.log(`  poll photo: ${real.credit}`);
       slides = [pollCover(slug, pl.question, pl.highlight, pl.options, issue, new Date(), prepared?.mode === "bleed" ? prepared.file : real?.file)];
       caption = pl.options.length
-        ? `${pl.caption.trim()}\n\n${pl.options.map((o, i) => `${String.fromCharCode(65 + i)}: ${o}`).join("\n")}\n\nVote with the letter in the comments 👇`
-        : `${pl.caption.trim()}\n\nTag your pick in the comments and tell us why 👇`;
+        ? `${pl.caption.trim()}\n\n${pl.options.map((o, i) => `${String.fromCharCode(65 + i)}: ${o}`).join("\n")}`
+        : pl.caption.trim();
       if (real) caption += `\n\n📸 ${real.credit}`;
       body = [pl.caption, ...pl.options.map((o, i) => `${String.fromCharCode(65 + i)}: ${o}`)];
       people = pl.people;
@@ -635,6 +635,17 @@ for (const s of queue) {
     photoCredit = real.credit;
     console.log(`  artist photo: ${real.credit}`);
   }
+  // No press photo: the Wikipedia photo of who the story is about (free licence only).
+  for (const who of imagePath ? [] : written.people.slice(0, 3)) {
+    const wp = await wikiPhoto(who.name, "en", slug).catch(() => undefined);
+    if (wp) {
+      imagePath = wp.file;
+      photoCredit = wp.credit;
+      console.log(`  photo of ${who.name}: ${wp.credit}`);
+      break;
+    }
+  }
+  // Then a real photo clubs and photographers gave us (never generic stock), else a type-only cover.
   if (!imagePath) {
     const real = await libraryPhoto(slug, ["crowd", "club"]);
     if (real) {
@@ -791,7 +802,7 @@ if (refresh && done === 0) {
 }
 if (done === 0 && slot.startsWith("pt-") && !tip && fmtArg < 0 && !anyStory && !refresh) {
   const ref = prepare ? slotTime(prepareDay, slot).getTime() : Date.now();
-  const pollNear = loadQueue().some((i) => i.kind === "poll" && i.status !== "failed" && Math.abs(Date.parse(i.at) - ref) < 20 * 36e5);
+  const pollNear = loadQueue().some((i) => i.kind === "poll" && i.status !== "failed" && Math.abs(Date.parse(i.at) - ref) < 48 * 36e5); // at most one poll every two days
   const next = pollNear ? ["--any"] : ["--format", "poll"];
   console.log(`\nnothing Portuguese cleared the bar: trying ${pollNear ? "a huge story from abroad" : "a community poll"}`);
   const r = spawnSync(process.execPath, [process.argv[1], ...args, ...next], { stdio: "inherit" });

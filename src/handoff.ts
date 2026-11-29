@@ -32,7 +32,7 @@ export async function suggestMusic(i: QueueItem): Promise<Suggestion[]> {
   const out = await askClaudeJson(
     MusicSchema,
     `Pick the music for this HARDMAG Instagram post. The person posting will search Instagram's music library in the app and pick one of your 3 tracks, so they must be real, released tracks that are on Instagram/Spotify, and that are being used or played a lot right now (late ${new Date().getUTCFullYear()}).
-The track must fit THIS post: first choice a track by the artist the post is about (a guide: the headliner on the cover / of the first pick), then a current techno, hard groove, bouncy or house track of the post's sound. Never pop, never generic stock music. Look up what's current if you can.
+The track must fit THIS post: first choice a recent track by the artist the post is about (a guide: the headliner on the cover / of the first pick), then a track that is big right now in our scene: fast groove, hard groove, bouncy / hard house, hard techno (or house for a house post). Search the web before answering: Beatport top 100 in those genres, tracks in recent Boiler Room / HÖR sets, what the artists in the post are playing and releasing in the last 2-3 months. Only tracks released in the last 12 months unless the post is about an older record. Match the mood: a sad or serious story gets something darker and slower, a party guide gets a peak-time track. Never pop, never EDM, never old classics everyone has heard, never generic stock music. Every track must exist exactly as written (artist and title as on Spotify).
 
 Post: ${i.headline}
 Kind: ${i.kind}

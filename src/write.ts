@@ -85,8 +85,8 @@ Personality: HARDMAG is a raver from Lisbon who has been on the dancefloor at 6a
 - Have a take. After the facts, say what it means for the dancefloor in Portugal in one honest line (e.g. "Translation: expect this sound at every warehouse party by spring."). The take is clearly opinion and never adds facts.
 - Talk to the reader like a friend at the bar: "you", short sentences, dry humour, a wink at scene in-jokes (the 6am closing track, the queue at Lux, the BPM arms race, phones on the floor).
 - Local colour: drop a Portuguese word now and then where it fits naturally (malta, pista, bora, noite, fixe), never more than one or two per caption, always clear from context.
-- Open the caption with a hook (a surprising fact, a number, a question, a strong claim backed by the material), never with "X has announced...".
-- End with a question people in Portugal actually want to answer (their pick, their story, their city), not a generic "thoughts?".
+- Open the caption with a hook (a surprising fact, a number, a strong claim backed by the material), never with "X has announced...".
+- Never ask for engagement: no "comment", "tag a friend", "save this", "share", "let us know", "what do you think", no closing question, no 👇. People engage when the post gives them something: a fact they didn't know, a number that surprises, a clear take they agree or disagree with, what it changes for them (a date, a price, a place, a rule). End on the strongest fact or on the take, then stop.
 Depth (the reader should finish every post knowing more than before):
 - Answer who, what, when, where and why it matters, with the concrete specifics in the material: dates, venues, cities, numbers, labels, track and record titles, prices, lineups, attributed quotes. Specific beats vague every time ("82 hours on three floors at RSO", not "a long party").
 - Give the context a newcomer needs, from the material: who the artist is in one line, what the label or club is known for, what happened before and what comes next.
@@ -130,8 +130,8 @@ const PostSchema = z.object({
   points: z.array(z.object({ title: z.string().describe("2-5 words"), text: z.string().describe("1-2 sentences, max 40 words") })).max(3).optional().describe("0-3 extra carousel slides for stories with real depth (AI, Lisbon scene, policy, explainers): why it matters, what changes for DJs/producers/clubs, what happens next. Only facts from the material; empty for simple news."),
   article: z.array(z.string()).optional().describe("the website version: 4-6 paragraphs, 180-320 words, inverted pyramid, same facts only, with context a reader of a club-culture magazine would want. No headline, no source line."),
   people: z.array(z.object({ name: z.string(), instagram: z.string().optional().describe("their Instagram handle only if you are sure") })).max(6).describe("every artist, DJ, label, club or festival in this story whose attention we want (as written in the story), most central first, so we can tag them"),
-  question: z.string().describe("one short, open question for the comments that invites opinions or experiences about this story (no yes/no bait, no emojis), e.g. 'Would you give up your phone for a better dancefloor?'"),
-  caption: z.string().describe("Instagram caption: a hook line (max 110 chars), blank line, 2-3 sentences of context, then one line with HARDMAG's take (clearly opinion, no new facts). Do NOT end with a question: the closing question goes in the question field and we add it. No hashtags, no source line. Name every artist, label, club and festival from people in it, spelled exactly as in people (we turn those names into @tags)."),
+  question: z.string().describe("always an empty string (we don't ask the audience for comments)"),
+  caption: z.string().describe("Instagram caption: a hook line (max 110 chars), blank line, 2-3 sentences of context, then one line with HARDMAG's take (clearly opinion, no new facts). No question and no call to action anywhere (no comment, tag, save or share asks). No hashtags, no source line. Name every artist, label, club and festival from people in it, spelled exactly as in people (we turn those names into @tags)."),
   hashtags: z.array(z.string()).describe("4-6 specific lowercase hashtags without #, e.g. techno, berghain, housemusic"),
 });
 export type WrittenPost = z.infer<typeof PostSchema>;
@@ -176,7 +176,7 @@ export function buildCaption(p: WrittenPost, s: Story, articleUrl?: string, tags
   const hashtags = [...new Set(p.hashtags.map((h) => h.replace(/^#/, "").toLowerCase()))].slice(0, 6);
   const read = articleUrl ? `\n\nFull story → ${articleUrl.replace(/^https?:\/\//, "")} (link in bio)` : "";
   const credit = s.ig ? `@${s.ig}` : s.source;
-  const ask = p.question?.trim() ? `\n\n${p.question.trim()} 👇` : "";
+  const ask = ""; // no engagement asks: the post has to earn it
   const { text, rest } = inlineMentions(p.caption.trim(), tags);
   const feat = rest.length ? `\n\n${rest.map((t) => `@${t}`).join(" ")}` : "";
   const photo = photoCredit ? `📸 ${photoCredit}` : s.source === BRAND.name ? "" : `📸 via ${credit}`;
@@ -196,7 +196,7 @@ ${material || "(none in our feeds right now)"}
 
 Rules for facts: use concrete facts (releases, labels, events, dates, numbers) only if they appear in the coverage above. Beyond that, you may describe only well-established, widely known things about the artist's sound, style and role in the scene that you are certain of. Never invent releases, gigs, collaborations, dates or quotes. If you do not know enough about this artist to write accurately, set skip=true.
 
-Format: kicker ARTIST SPOTLIGHT. Headline: the artist's name plus a short angle (put the artist's name in highlight). Body (slide 2): who they are and what their sound is. Points (2-3 slides): e.g. "The sound", "Why now", "Start here" (only titles you can back up). "article" is the website version. "people" must include ${artist.name}. The caption must speak to the community and end before the question; the question should invite people to share their favourite track or set of the artist.`, "medium");
+Format: kicker ARTIST SPOTLIGHT. Headline: the artist's name plus a short angle (put the artist's name in highlight). Body (slide 2): who they are and what their sound is. Points (2-3 slides): e.g. "The sound", "Why now", "Start here" (only titles you can back up). "article" is the website version. "people" must include ${artist.name}. The caption ends on the most telling fact or on our take: no question, no call to action.`, "medium");
 }
 
 /* ---------- Quality gate: a second editor reviews every post before it goes out ---------- */
@@ -211,7 +211,7 @@ const ReviewSchema = z.object({
 });
 export type Review = z.infer<typeof ReviewSchema>;
 
-const CRITIC = `You are the strict chief editor of ${BRAND.name}, an Instagram magazine for techno, house and club culture, focused on Portugal. You review drafts before they are published. You care about two things: it must be genuinely interesting to people in the scene, and every fact must be true to the source. Be demanding: most drafts should need at least one improvement, and boring stories should be rejected. Penalise thin, vague or generic writing: a draft must use the concrete specifics available in the source (names, dates, places, numbers, titles) and explain why it matters; ask for the missing specifics in your fixes. Judge interest by the story, not by length: when the source is only a headline and summary, a short brief is right, as long as every claim is in the source (penalise invented context, not brevity). An Artist Spotlight is evergreen by design: it needs specifics from the material (releases, labels, clubs, moments), not a news peg.`;
+const CRITIC = `You are the strict chief editor of ${BRAND.name}, an Instagram magazine for techno, house and club culture, focused on Portugal. You review drafts before they are published. You care about two things: it must be genuinely interesting to people in the scene, and every fact must be true to the source. Be demanding: most drafts should need at least one improvement, and boring stories should be rejected. Penalise thin, vague or generic writing: a draft must use the concrete specifics available in the source (names, dates, places, numbers, titles) and explain why it matters; ask for the missing specifics in your fixes. Penalise engagement bait (asking people to comment, tag, save, share or vote, closing questions, 👇): remove it in your fixes. Judge interest by the story, not by length: when the source is only a headline and summary, a short brief is right, as long as every claim is in the source (penalise invented context, not brevity). An Artist Spotlight is evergreen by design: it needs specifics from the material (releases, labels, clubs, moments), not a news peg.`;
 
 export async function reviewPost(p: WrittenPost, material: string, origin: string): Promise<Review | null> {
   if (!hasClaude) return null;
@@ -241,5 +241,5 @@ Material (Wikipedia and recent coverage; the ONLY facts you may use):
 ${material || "(none)"}
 
 Rules: every fact must be stated in the material above: names, years, places, numbers exactly as written. No guesses, no well-known clichés ("they're a famous DJ"), no invented quotes. If the material doesn't have 3 surprising facts, set skip=true.
-Format: kicker DID YOU KNOW. Headline: the most surprising fact as a hook, or "3 things you didn't know about ${artist.name}" (put the artist's name in highlight). Body (slide 2): one line of who they are, then the setup. Points: exactly 3, one fact each, the title is the fact in a few words, the text tells it in 1-2 sentences. "people" must include ${artist.name}. The question asks which fact surprised people most, or their favourite memory of the artist${/portugal|lisbon|porto/i.test(artist.lane) ? "" : " in Portugal (a set they saw here)"}.`, "medium");
+Format: kicker DID YOU KNOW. Headline: the most surprising fact as a hook, or "3 things you didn't know about ${artist.name}" (put the artist's name in highlight). Body (slide 2): one line of who they are, then the setup. Points: exactly 3, one fact each, the title is the fact in a few words, the text tells it in 1-2 sentences. "people" must include ${artist.name}. No question, no call to action: the facts do the work.`, "medium");
 }

@@ -258,19 +258,19 @@ export function pollCover(slug: string, question: string, highlight: string[], o
     : options.map((o, i) => `<div class="opt"><span class="n mono">${String.fromCharCode(65 + i)}</span><span class="head">${esc(o)}</span></div>`).join("");
   const img = imagePath ? `<img class="ph" src="${pathToFileURL(imagePath).href}"><div class="shade"></div>` : "";
   const body = `${img}${crop}
-  <div class="top-left">${stamp(issue, nominate ? "Nominate" : "Vote")}</div>
-  <div class="top-right mono">${dotDate(date)}<br>${nominate ? "Tag them in the comments" : "Comment A, B, C…"}</div>
-  <main><div class="mono kick">Your call</div>
+  <div class="top-left">${stamp(issue, "Debate")}</div>
+  <div class="top-right mono">${dotDate(date)}<br>Both sides in the caption</div>
+  <main><div class="mono kick">The debate</div>
   <h1 class="head q" data-fit data-max="${imagePath ? 260 : 420}" data-min="44">${paintHeadline(question, highlight)}</h1>
   <div class="opts" data-fit data-max="${imagePath ? 300 : 520}" data-min="22">${opts}</div></main>
-  <footer class="mono row"><span>${esc(BRAND.handle)}</span>${meter(issue)}<span>${nominate ? "Tag them in the comments 👇" : "Vote in the comments 👇"}</span></footer>`;
+  <footer class="mono row"><span>${esc(BRAND.handle)}</span>${meter(issue)}<span>${dotDate(date)}</span></footer>`;
   // With a photo: the photo carries the top two thirds, question and options sit low and smaller.
   const extra = `${frameCss}${imagePath ? "" : gridBg}
   .ph{position:absolute;inset:0;width:1080px;height:1350px;object-fit:cover;filter:var(--grade)}
   .shade{position:absolute;inset:0;background:linear-gradient(180deg,rgba(11,11,12,.3) 0%,rgba(11,11,12,0) 16%,rgba(11,11,12,0) 40%,rgba(11,11,12,.82) 62%,rgba(11,11,12,.96) 100%)}
-  main{position:absolute;${imagePath ? "bottom:170px" : "top:260px"};left:var(--frame);right:var(--frame)}
-  .q{font-size:${imagePath ? 70 : 96}px;max-height:${imagePath ? 260 : 420}px;margin-bottom:${imagePath ? 26 : 40}px}
-  .opts{font-size:${imagePath ? 32 : 44}px;max-height:${imagePath ? 300 : 520}px}
+  main{position:absolute;bottom:${imagePath ? 170 : 200}px;left:var(--frame);right:var(--frame)}
+  .q{font-size:${imagePath ? 70 : 118}px;max-height:${imagePath ? 260 : 420}px;margin-bottom:${imagePath ? 26 : 40}px}
+  .opts{font-size:${imagePath ? 32 : 52}px;max-height:${imagePath ? 300 : 520}px}
   .opt{display:flex;align-items:center;gap:24px;padding:.42em 0;border-top:2px solid rgba(244,244,242,.25)}
   .opt .n{display:inline-flex;align-items:center;justify-content:center;width:1.4em;height:1.4em;background:var(--white);color:var(--black);font-size:.62em;font-weight:600;flex:none}
   .opt .head{letter-spacing:-.035em}
@@ -465,8 +465,8 @@ export function weekSave(slug: string, question: string, issue: number | undefin
   <div class="top-left">${stamp(issue, label)}</div>
   <div class="top-right mono">${dotDate(date)}<br>${index} / ${total}</div>
   <main><div class="mono kick">Before you go</div>
-  <h2 class="head h2">Save it.<br><span class="hl">Send it</span><br>to your crew.</h2>
-  <p class="q">${esc(question)}</p><p class="mono s">Tell us in the comments 👇 · Tickets on Shotgun</p></main>
+  <h2 class="head h2">Doors,<br><span class="hl">lineups</span><br>&amp; tickets.</h2>
+  <p class="q">${esc(question)}</p><p class="mono s">Every night in this guide is on Shotgun · ★ our picks</p></main>
   <footer class="mono row"><span>${esc(BRAND.handle)}</span>${meter(issue)}<span>${esc(next)}</span></footer>`;
   const extra = `${frameCss}${gridBg}
   main{position:absolute;left:var(--frame);right:var(--frame);top:360px}
