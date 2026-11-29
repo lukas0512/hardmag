@@ -1,8 +1,8 @@
 # HARDMAG: fila de posts
 
-Atualizado domingo, 29/11, 14:34 (hora de Lisboa). Cada post é escrito, revisado pelo editor-chefe, renderizado e testado na API do Instagram até 2 dias antes do horário. No horário, só é publicado.
+Atualizado domingo, 29/11, 14:39 (hora de Lisboa). Cada post é escrito, revisado pelo editor-chefe, renderizado e testado na API do Instagram até 2 dias antes do horário. No horário, só é publicado.
 
-**Prontos:** 3 · **Horários ainda sem post (próximas 24 h):** domingo, 29/11, 22:27 Noite, segunda, 30/11, 08:56 Notícias PT, segunda, 30/11, 12:11 Almoço, segunda, 30/11, 14:53 Artistas, segunda, 30/11, 19:26 Cena, segunda, 30/11, 22:27 Noite
+**Prontos:** 4 · **Horários ainda sem post (próximas 24 h):** segunda, 30/11, 08:56 Notícias PT, segunda, 30/11, 12:11 Almoço, segunda, 30/11, 14:53 Artistas, segunda, 30/11, 19:26 Cena, segunda, 30/11, 22:27 Noite
 
 ## Próximos
 ### domingo, 29/11, 15:13 · Artistas · ✅ pronto
@@ -81,6 +81,35 @@ D: Just for the closing
 </details>
 
 Verificado: caption ok (965 chars, 6 hashtags, 0 mentions) · 1 slide(s) online · story online · website article ok · Instagram accepted the post · Instagram accepted the story
+
+### domingo, 29/11, 22:27 · Noite · ✅ pronto
+**Raving solo or with your crew?** (poll)
+
+<img src="https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-11-29/2026-11-29-poll-alone-or-with-your-crew-1.jpg" width="260">
+
+<details><summary>Legenda</summary>
+
+```
+Ask anyone who has been at the front at 6am and half of them showed up alone.
+
+The case for solo: nobody wants to leave at 3am, nobody's stuck in the cloakroom queue, and you follow the set instead of the group chat. You dance however you want and nobody sees you.
+
+The case for the crew: the noite starts at the pre-drinks and ends at the bakery. Someone watches your drink, someone gets you home, and the drop where everyone loses it at once only feels that good because they're next to you.
+
+Then there's the middle option: you all walk in together, the crew splits up by the second hour, and you find each other again at the closing track.
+
+Our take: the best pistas run on both. The solo regulars keep the energy steady, the crews make the noise.
+
+A: Solo, always
+B: Crew or nothing
+C: Arrive together, end solo
+D: Depends on the lineup
+
+#hardmag #clubculture #lisboa #porto #techno #hardtechno
+```
+</details>
+
+Verificado: caption ok (899 chars, 6 hashtags, 0 mentions) · 1 slide(s) online · story online · website article ok · Instagram accepted the post · Instagram accepted the story
 
 
 ## Recentes
