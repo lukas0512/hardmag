@@ -1,8 +1,8 @@
 # HARDMAG: fila de posts
 
-Atualizado domingo, 29/11, 04:18 (hora de Lisboa). Cada post é escrito, revisado pelo editor-chefe, renderizado e testado na API do Instagram até 2 dias antes do horário. No horário, só é publicado.
+Atualizado domingo, 29/11, 07:40 (hora de Lisboa). Cada post é escrito, revisado pelo editor-chefe, renderizado e testado na API do Instagram até 2 dias antes do horário. No horário, só é publicado.
 
-**Prontos:** 2 · **Horários ainda sem post (próximas 24 h):** domingo, 29/11, 15:13 Artistas, domingo, 29/11, 19:26 Cena, domingo, 29/11, 22:27 Noite, segunda, 30/11, 08:56 Notícias PT, segunda, 30/11, 12:11 Almoço, segunda, 30/11, 14:53 Artistas, segunda, 30/11, 19:26 Cena, segunda, 30/11, 22:27 Noite
+**Prontos:** 3 · **Horários ainda sem post (próximas 24 h):** domingo, 29/11, 19:26 Cena, domingo, 29/11, 22:27 Noite, segunda, 30/11, 08:56 Notícias PT, segunda, 30/11, 12:11 Almoço, segunda, 30/11, 14:53 Artistas, segunda, 30/11, 19:26 Cena, segunda, 30/11, 22:27 Noite
 
 ## Próximos
 ### domingo, 29/11, 08:38 · Notícias PT · ✅ pronto
@@ -58,6 +58,31 @@ Source: Dioguinho
 </details>
 
 Verificado: caption ok (924 chars, 5 hashtags, 1 mentions) · 5 slide(s) online · video online · story online · website article ok · Instagram accepted the post (with motion cover) · Instagram accepted the story
+
+### domingo, 29/11, 15:13 · Artistas · ✅ pronto
+**Lisbon or Porto for a night out?** (poll)
+
+<img src="https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-11-29/2026-11-29-poll-lisbon-or-porto-night-out-1.jpg" width="260">
+
+<details><summary>Legenda</summary>
+
+```
+It's about 300 km of motorway, and it's the oldest argument in Portuguese nightlife. Two cities, two crowds, two ideas of what a good noite looks like, and everyone who's taken the train up or down for a party has an opinion. We want yours. Vote, then tell us in the comments what makes your city's pista hit different: the crowd, the rooms, the sound, the queue, the walk home at sunrise. Living in one and travelling for the other? Tell us why that trip is worth it. And tag the friend from the other city who's going to disagree with you.
+
+A: Lisbon
+B: Porto
+C: Both, same weekend
+D: Wherever the lineup is
+
+Vote with the letter in the comments 👇
+
+📸 WILL POWER, CC BY 2.0, via Wikimedia Commons
+
+#hardmag #lisboa #porto #lisbonnightlife #portonightlife #clubculture
+```
+</details>
+
+Verificado: caption ok (770 chars, 6 hashtags, 0 mentions) · 1 slide(s) online · story online · website article ok · Instagram accepted the post · Instagram accepted the story
 
 
 ## Recentes

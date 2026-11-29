@@ -2907,5 +2907,69 @@
     "previewMsgId": 72,
     "previewFor": "2026-11-29T04:17:51.862Z",
     "refreshTried": "2026-11-29T07:12:35.481Z"
+  },
+  {
+    "key": "2026-11-29-pt-artists",
+    "day": "2026-11-29",
+    "slot": "pt-artists",
+    "at": "2026-11-29T15:13:00.000Z",
+    "status": "ready",
+    "preparedAt": "2026-11-29T07:40:18.387Z",
+    "headline": "Lisbon or Porto for a night out?",
+    "kind": "poll",
+    "urls": [
+      "https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-11-29/2026-11-29-poll-lisbon-or-porto-night-out-1.jpg"
+    ],
+    "storyUrl": "https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-11-29/2026-11-29-poll-lisbon-or-porto-night-out-story.jpg",
+    "caption": "It's about 300 km of motorway, and it's the oldest argument in Portuguese nightlife. Two cities, two crowds, two ideas of what a good noite looks like, and everyone who's taken the train up or down for a party has an opinion. We want yours. Vote, then tell us in the comments what makes your city's pista hit different: the crowd, the rooms, the sound, the queue, the walk home at sunrise. Living in one and travelling for the other? Tell us why that trip is worth it. And tag the friend from the other city who's going to disagree with you.\n\nA: Lisbon\nB: Porto\nC: Both, same weekend\nD: Wherever the lineup is\n\nVote with the letter in the comments 👇\n\n📸 WILL POWER, CC BY 2.0, via Wikimedia Commons\n\n#hardmag #lisboa #porto #lisbonnightlife #portonightlife #clubculture",
+    "handles": [],
+    "article": {
+      "slug": "2026-11-29-poll-lisbon-or-porto-night-out",
+      "kicker": "COMMUNITY POLL",
+      "headline": "Lisbon or Porto for a night out?",
+      "highlight": [],
+      "standfirst": "It's about 300 km of motorway, and it's the oldest argument in Portuguese nightlife. Two cities, two crowds, two ideas of what a good noite looks like, and everyone who's taken the train up or down for a party has an opinion. We want yours. Vote, then tell us in the comments what makes your city's pista hit different: the crowd, the rooms, the sound, the queue, the walk home at sunrise. Living in one and travelling for the other? Tell us why that trip is worth it. And tag the friend from the other city who's going to disagree with you.",
+      "body": [
+        "It's about 300 km of motorway, and it's the oldest argument in Portuguese nightlife. Two cities, two crowds, two ideas of what a good noite looks like, and everyone who's taken the train up or down for a party has an opinion. We want yours. Vote, then tell us in the comments what makes your city's pista hit different: the crowd, the rooms, the sound, the queue, the walk home at sunrise. Living in one and travelling for the other? Tell us why that trip is worth it. And tag the friend from the other city who's going to disagree with you.",
+        "A: Lisbon",
+        "B: Porto",
+        "C: Both, same weekend",
+        "D: Wherever the lineup is"
+      ],
+      "source": "HARDMAG",
+      "sourceUrl": "https://www.instagram.com/hardmag.news/",
+      "hashtags": [
+        "HARDMAG",
+        "Lisboa",
+        "Porto",
+        "LisbonNightlife",
+        "PortoNightlife",
+        "ClubCulture",
+        "Techno",
+        "HardTechno",
+        "FastGroove",
+        "Bouncy",
+        "RavePortugal"
+      ],
+      "issue": 51,
+      "beat": "pt",
+      "slot": "poll"
+    },
+    "posted": {
+      "id": "poll-2026-11-29",
+      "url": "https://hardmag.pt/news/2026-11-29-poll-lisbon-or-porto-night-out/",
+      "title": "Lisbon or Porto for a night out?",
+      "headline": "Lisbon or Porto for a night out?",
+      "source": "HARDMAG",
+      "slug": "2026-11-29-poll-lisbon-or-porto-night-out"
+    },
+    "checks": [
+      "caption ok (770 chars, 6 hashtags, 0 mentions)",
+      "1 slide(s) online",
+      "story online",
+      "website article ok",
+      "Instagram accepted the post",
+      "Instagram accepted the story"
+    ]
   }
 ]
