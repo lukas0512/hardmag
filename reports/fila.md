@@ -1,8 +1,8 @@
 # HARDMAG: fila de posts
 
-Atualizado domingo, 29/11, 10:53 (hora de Lisboa). Cada post é escrito, revisado pelo editor-chefe, renderizado e testado na API do Instagram até 2 dias antes do horário. No horário, só é publicado.
+Atualizado domingo, 29/11, 11:33 (hora de Lisboa). Cada post é escrito, revisado pelo editor-chefe, renderizado e testado na API do Instagram até 2 dias antes do horário. No horário, só é publicado.
 
-**Prontos:** 2 · **Horários ainda sem post (próximas 24 h):** domingo, 29/11, 19:26 Cena, domingo, 29/11, 22:27 Noite, segunda, 30/11, 08:56 Notícias PT, segunda, 30/11, 12:11 Almoço, segunda, 30/11, 14:53 Artistas, segunda, 30/11, 19:26 Cena, segunda, 30/11, 22:27 Noite
+**Prontos:** 3 · **Horários ainda sem post (próximas 24 h):** domingo, 29/11, 22:27 Noite, segunda, 30/11, 08:56 Notícias PT, segunda, 30/11, 12:11 Almoço, segunda, 30/11, 14:53 Artistas, segunda, 30/11, 19:26 Cena, segunda, 30/11, 22:27 Noite
 
 ## Próximos
 ### domingo, 29/11, 12:02 · Almoço · ✅ pronto
@@ -54,6 +54,37 @@ C: No filming, texting fine
 D: My phone, my business
 
 #hardmag #clubculture #lisbon #porto #techno #hardtechno
+```
+</details>
+
+Verificado: caption ok (965 chars, 6 hashtags, 0 mentions) · 1 slide(s) online · story online · website article ok · Instagram accepted the post · Instagram accepted the story
+
+### domingo, 29/11, 19:26 · Cena · ✅ pronto
+**When do you actually walk into the club?** (poll)
+
+<img src="https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-11-29/2026-11-29-poll-best-time-to-arrive-1.jpg" width="260">
+
+<details><summary>Legenda</summary>
+
+```
+There are two kinds of raver: the one who hears the warm-up, and the one who hears about it the next day.
+
+Early crowd: the warm-up DJ builds the whole night, the queue is short, the sound is clean and there's room to dance before the floor fills up. Arrive early and you get the full story of the night.
+
+The 2am crowd: that's when the room starts to feel like a party. The malta is in, the energy is up and you haven't spent three hours pacing yourself at the bar.
+
+Peak-time loyalists: you came for the headliner and the hardest hour, so why burn out before it starts.
+
+Closing-only crew: the sun is coming up, the people left on the pista are the ones who really mean it, and the last track hits differently at 6am.
+
+Every option has its fans, and each one gets you a different night in the same room.
+
+A: Right at doors
+B: Around 2am
+C: Straight into peak time
+D: Just for the closing
+
+#hardmag #clubculture #lisbonnightlife #portonightlife #techno #hardtechno
 ```
 </details>
 
