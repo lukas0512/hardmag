@@ -1,41 +1,10 @@
 # HARDMAG: fila de posts
 
-Atualizado domingo, 29/11, 20:09 (hora de Lisboa). Cada post é escrito, revisado pelo editor-chefe, renderizado e testado na API do Instagram até 2 dias antes do horário. No horário, só é publicado.
+Atualizado domingo, 29/11, 21:34 (hora de Lisboa). Cada post é escrito, revisado pelo editor-chefe, renderizado e testado na API do Instagram até 2 dias antes do horário. No horário, só é publicado.
 
-**Prontos:** 2 · **Horários ainda sem post (próximas 24 h):** segunda, 30/11, 08:56 Notícias PT, segunda, 30/11, 12:11 Almoço, segunda, 30/11, 14:53 Artistas, segunda, 30/11, 19:26 Cena, segunda, 30/11, 22:27 Noite
+**Prontos:** 1 · **Horários ainda sem post (próximas 24 h):** segunda, 30/11, 08:56 Notícias PT, segunda, 30/11, 12:11 Almoço, segunda, 30/11, 14:53 Artistas, segunda, 30/11, 19:26 Cena, segunda, 30/11, 22:27 Noite
 
 ## Próximos
-### domingo, 29/11, 19:26 · Cena · ✅ pronto
-**When do you actually walk into the club?** (poll)
-
-<img src="https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-11-29/2026-11-29-poll-best-time-to-arrive-1.jpg" width="260">
-
-<details><summary>Legenda</summary>
-
-```
-There are two kinds of raver: the one who hears the warm-up, and the one who hears about it the next day.
-
-Early crowd: the warm-up DJ builds the whole night, the queue is short, the sound is clean and there's room to dance before the floor fills up. Arrive early and you get the full story of the night.
-
-The 2am crowd: that's when the room starts to feel like a party. The malta is in, the energy is up and you haven't spent three hours pacing yourself at the bar.
-
-Peak-time loyalists: you came for the headliner and the hardest hour, so why burn out before it starts.
-
-Closing-only crew: the sun is coming up, the people left on the pista are the ones who really mean it, and the last track hits differently at 6am.
-
-Every option has its fans, and each one gets you a different night in the same room.
-
-A: Right at doors
-B: Around 2am
-C: Straight into peak time
-D: Just for the closing
-
-#hardmag #clubculture #lisbonnightlife #portonightlife #techno #hardtechno
-```
-</details>
-
-Verificado: caption ok (965 chars, 6 hashtags, 0 mentions) · 1 slide(s) online · story online · website article ok · Instagram accepted the post · Instagram accepted the story
-
 ### domingo, 29/11, 22:27 · Noite · ✅ pronto
 **Raving solo or with your crew?** (poll)
 
@@ -127,6 +96,37 @@ Tickets on Shotgun.
 </details>
 
 Verificado: –
+
+### domingo, 29/11, 19:26 · Cena · 📤 publicado
+**When do you actually walk into the club?** (poll)
+
+<img src="https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-11-29/2026-11-29-poll-best-time-to-arrive-1.jpg" width="260">
+
+<details><summary>Legenda</summary>
+
+```
+There are two kinds of raver: the one who hears the warm-up, and the one who hears about it the next day.
+
+Early crowd: the warm-up DJ builds the whole night, the queue is short, the sound is clean and there's room to dance before the floor fills up. Arrive early and you get the full story of the night.
+
+The 2am crowd: that's when the room starts to feel like a party. The malta is in, the energy is up and you haven't spent three hours pacing yourself at the bar.
+
+Peak-time loyalists: you came for the headliner and the hardest hour, so why burn out before it starts.
+
+Closing-only crew: the sun is coming up, the people left on the pista are the ones who really mean it, and the last track hits differently at 6am.
+
+Every option has its fans, and each one gets you a different night in the same room.
+
+A: Right at doors
+B: Around 2am
+C: Straight into peak time
+D: Just for the closing
+
+#hardmag #clubculture #lisbonnightlife #portonightlife #techno #hardtechno
+```
+</details>
+
+Verificado: caption ok (965 chars, 6 hashtags, 0 mentions) · 1 slide(s) online · story online · website article ok · Instagram accepted the post · Instagram accepted the story · [ver no Instagram](https://www.instagram.com/hardmag.news/)
 
 ### domingo, 29/11, 17:00 · Hoje (stories) · 📤 publicado
 **Today in Lisbon & Porto, SUN 29** (today)
@@ -275,29 +275,4 @@ Vote with the letter in the comments 👇
 </details>
 
 Verificado: caption ok (862 chars, 6 hashtags, 0 mentions) · 1 slide(s) online · story online · website article ok · Instagram accepted the post · Instagram accepted the story · [ver no Instagram](https://www.instagram.com/hardmag.news/)
-
-### sábado, 28/11, 19:32 · Cena · 📤 publicado
-**Bouncy: guilty pleasure or the future?** (poll)
-
-<img src="https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-11-28/2026-11-28-poll-bouncy-guilty-pleasure-or-future-1.jpg" width="260">
-
-<details><summary>Legenda</summary>
-
-```
-Some people put on the bouncy track and look round to check nobody saw. Others queue at 2am just to hear it. Hard house kicks, those big hoovers, a groove that makes the whole pista jump at once. The sound is turning up in more and more sets, and the malta can't agree on what it is. Is it the cheeky detour you'd never admit to in the smoking area? The sound every warehouse party plays next year? Or something we'll laugh about in two summers? Vote, then tell us in the comments: which bouncy track turned you, or which one made you head for the bar? And in your city, Lisbon, Porto or wherever you dance, do the crowds go for it?
-
-A: Guilty pleasure
-B: The future
-C: A passing phase
-D: Both, honestly
-
-Vote with the letter in the comments 👇
-
-📸 Ricardo Liberato, CC BY-SA 2.0, via Wikimedia Commons
-
-#hardmag #bouncy #hardhouse #hardgroove #fastgroove #lisboa
-```
-</details>
-
-Verificado: caption ok (863 chars, 6 hashtags, 0 mentions) · 1 slide(s) online · story online · website article ok · Instagram accepted the post · Instagram accepted the story · [ver no Instagram](https://www.instagram.com/hardmag.news/)
 

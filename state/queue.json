@@ -3061,7 +3061,7 @@
     "day": "2026-11-29",
     "slot": "pt-scene",
     "at": "2026-11-29T19:26:00.000Z",
-    "status": "ready",
+    "status": "posted",
     "preparedAt": "2026-11-29T11:33:22.338Z",
     "headline": "When do you actually walk into the club?",
     "kind": "poll",
@@ -3120,7 +3120,9 @@
     ],
     "previewMsgId": 88,
     "previewFor": "2026-11-29T11:33:22.338Z",
-    "reminded": true
+    "reminded": true,
+    "igMediaId": "17946614988384801",
+    "publishedAt": "2026-11-29T21:34:15.015Z"
   },
   {
     "key": "2026-11-29-pt-today",
