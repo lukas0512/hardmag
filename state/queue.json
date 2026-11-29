@@ -3169,7 +3169,9 @@
       "headline": "Today in Lisbon & Porto, SUN 29",
       "source": "HARDMAG",
       "slug": "2026-11-29-today-lisbon-porto"
-    }
+    },
+    "previewMsgId": 97,
+    "previewFor": "2026-11-29T14:16:46.346Z"
   },
   {
     "key": "2026-11-29-pt-night",
@@ -3232,6 +3234,8 @@
       "website article ok",
       "Instagram accepted the post",
       "Instagram accepted the story"
-    ]
+    ],
+    "previewMsgId": 100,
+    "previewFor": "2026-11-29T14:39:00.738Z"
   }
 ]
