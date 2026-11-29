@@ -2822,7 +2822,7 @@
     "day": "2026-11-29",
     "slot": "pt-midday",
     "at": "2026-11-29T12:02:00.000Z",
-    "status": "ready",
+    "status": "manual",
     "preparedAt": "2026-11-29T04:17:51.862Z",
     "headline": "Joana Vasconcelos used to work the door at Lux",
     "kind": "news",
@@ -2910,7 +2910,9 @@
     "previewMsgId": 72,
     "previewFor": "2026-11-29T04:17:51.862Z",
     "refreshTried": "2026-11-29T07:12:35.481Z",
-    "approval": "approved"
+    "approval": "approved",
+    "manualSentAt": "2026-11-29T12:13:52.183Z",
+    "issue": 5
   },
   {
     "key": "2026-11-29-pt-artists",

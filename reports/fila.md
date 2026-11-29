@@ -1,35 +1,10 @@
 # HARDMAG: fila de posts
 
-Atualizado domingo, 29/11, 11:33 (hora de Lisboa). Cada post é escrito, revisado pelo editor-chefe, renderizado e testado na API do Instagram até 2 dias antes do horário. No horário, só é publicado.
+Atualizado domingo, 29/11, 12:13 (hora de Lisboa). Cada post é escrito, revisado pelo editor-chefe, renderizado e testado na API do Instagram até 2 dias antes do horário. No horário, só é publicado.
 
-**Prontos:** 3 · **Horários ainda sem post (próximas 24 h):** domingo, 29/11, 22:27 Noite, segunda, 30/11, 08:56 Notícias PT, segunda, 30/11, 12:11 Almoço, segunda, 30/11, 14:53 Artistas, segunda, 30/11, 19:26 Cena, segunda, 30/11, 22:27 Noite
+**Prontos:** 2 · **Horários ainda sem post (próximas 24 h):** domingo, 29/11, 22:27 Noite, segunda, 30/11, 08:56 Notícias PT, segunda, 30/11, 12:11 Almoço, segunda, 30/11, 14:53 Artistas, segunda, 30/11, 19:26 Cena, segunda, 30/11, 22:27 Noite
 
 ## Próximos
-### domingo, 29/11, 12:02 · Almoço · ✅ pronto
-**Joana Vasconcelos used to work the door at Lux** (news)
-
-<img src="https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-11-29/2026-11-29-joana-vasconcelos-used-to-work-the-door-at-lux-1.jpg" width="260"> <img src="https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-11-29/2026-11-29-joana-vasconcelos-used-to-work-the-door-at-lux-2.jpg" width="130"> <img src="https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-11-29/2026-11-29-joana-vasconcelos-used-to-work-the-door-at-lux-3.jpg" width="130"> <img src="https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-11-29/2026-11-29-joana-vasconcelos-used-to-work-the-door-at-lux-4.jpg" width="130"> <img src="https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-11-29/2026-11-29-joana-vasconcelos-used-to-work-the-door-at-lux-5.jpg" width="130">
-
-<details><summary>Legenda</summary>
-
-```
-Before the 45 to 48 exhibitions a year, Joana Vasconcelos worked the door at @luxfragil.
-
-She took the job to pay the bills and fund her first pieces, and Manuel Reis picked her for her karate. On Alta Definição she recalled one particularly dangerous night around 6am: a very drunk woman, a smashed bottle, and everyone else had already tried to get her out. Vasconcelos talked her down ("the sun is outside, we all need to go home"), took her free hand and walked her out.
-
-HARDMAG's take: Reis put a future major artist on his door team, and later brought her back to show her work. At Lux the art and the noite were never far apart.
-
-Full story → hardmag.pt/news/2026-11-29-joana-vasconcelos-used-to-work-the-door-at-lux/ (link in bio)
-
-Source: Dioguinho
-📸 via Dioguinho
-
-#luxfragil #lisboa #clubculture #nightlife #joanavasconcelos
-```
-</details>
-
-Verificado: caption ok (924 chars, 5 hashtags, 1 mentions) · 5 slide(s) online · video online · story online · website article ok · Instagram accepted the post (with motion cover) · Instagram accepted the story
-
 ### domingo, 29/11, 15:13 · Artistas · ✅ pronto
 **Phones on the dancefloor: yes or no?** (poll)
 
@@ -118,6 +93,31 @@ Vote with the letter in the comments 👇
 </details>
 
 Verificado: caption ok (770 chars, 6 hashtags, 0 mentions) · 1 slide(s) online · story online · website article ok · Instagram accepted the post · Instagram accepted the story
+
+### domingo, 29/11, 12:02 · Almoço · 📲 no telemóvel
+**Joana Vasconcelos used to work the door at Lux** (news)
+
+<img src="https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-11-29/2026-11-29-joana-vasconcelos-used-to-work-the-door-at-lux-1.jpg" width="260"> <img src="https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-11-29/2026-11-29-joana-vasconcelos-used-to-work-the-door-at-lux-2.jpg" width="130"> <img src="https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-11-29/2026-11-29-joana-vasconcelos-used-to-work-the-door-at-lux-3.jpg" width="130"> <img src="https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-11-29/2026-11-29-joana-vasconcelos-used-to-work-the-door-at-lux-4.jpg" width="130"> <img src="https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-11-29/2026-11-29-joana-vasconcelos-used-to-work-the-door-at-lux-5.jpg" width="130">
+
+<details><summary>Legenda</summary>
+
+```
+Before the 45 to 48 exhibitions a year, Joana Vasconcelos worked the door at @luxfragil.
+
+She took the job to pay the bills and fund her first pieces, and Manuel Reis picked her for her karate. On Alta Definição she recalled one particularly dangerous night around 6am: a very drunk woman, a smashed bottle, and everyone else had already tried to get her out. Vasconcelos talked her down ("the sun is outside, we all need to go home"), took her free hand and walked her out.
+
+HARDMAG's take: Reis put a future major artist on his door team, and later brought her back to show her work. At Lux the art and the noite were never far apart.
+
+Full story → hardmag.pt/news/2026-11-29-joana-vasconcelos-used-to-work-the-door-at-lux/ (link in bio)
+
+Source: Dioguinho
+📸 via Dioguinho
+
+#luxfragil #lisboa #clubculture #nightlife #joanavasconcelos
+```
+</details>
+
+Verificado: caption ok (924 chars, 5 hashtags, 1 mentions) · 5 slide(s) online · video online · story online · website article ok · Instagram accepted the post (with motion cover) · Instagram accepted the story
 
 ### domingo, 29/11, 08:38 · Notícias PT · 📲 no telemóvel
 **Ex-marine's sentence for Mome killing raised to 23 years** (news)
@@ -273,31 +273,4 @@ Source: Resident Advisor
 </details>
 
 Verificado: caption ok (614 chars, 5 hashtags, 0 mentions) · 2 slide(s) online · video online · story online · website article ok · Instagram accepted the post (with motion cover) · Instagram accepted the story · [ver no Instagram](https://www.instagram.com/hardmag.news/)
-
-### sexta, 27/11, 22:29 · Noite · 📤 publicado
-**Kavinsky's family breaks silence: "keep his music alive"** (news)
-
-<img src="https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-11-27/2026-11-27-kavinskys-family-breaks-silence-keep-his-music-ali-1.jpg" width="260"> <img src="https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-11-27/2026-11-27-kavinskys-family-breaks-silence-keep-his-music-ali-2.jpg" width="130">
-
-<details><summary>Legenda</summary>
-
-```
-Four months of silence, then one promise: "keep his music alive".
-
-Kavinsky's family has broken its silence, DJ Mag reports. The French producer died in July aged 50. For most people his name means one track: 'Nightcall', the hit that soundtracked Drive and made him known well beyond the clubs.
-
-HARDMAG's take (opinion): 'Nightcall' was never a peak-time record. It's the slow drive home with the windows down, that late-night synth sound that crossed over from the cinema to the pista, and it doesn't need anyone's help to stay alive.
-
-Where were you the first time 'Nightcall' stopped you in your tracks? 👇
-
-Full story → hardmag.pt/news/2026-11-27-kavinskys-family-breaks-silence-keep-his-music-ali/ (link in bio)
-
-Source: @djmagofficial
-📸 photochino, CC BY 2.0, via Wikimedia Commons
-
-#kavinsky #nightcall #drive #electronicmusic #inmemoriam
-```
-</details>
-
-Verificado: caption ok (848 chars, 5 hashtags, 1 mentions) · 2 slide(s) online · video online · story online · website article ok · Instagram accepted the post (with motion cover) · Instagram accepted the story · [ver no Instagram](https://www.instagram.com/hardmag.news/)
 
