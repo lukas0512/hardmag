@@ -1,8 +1,8 @@
 # HARDMAG: fila de posts
 
-Atualizado domingo, 29/11, 13:33 (hora de Lisboa). Cada post é escrito, revisado pelo editor-chefe, renderizado e testado na API do Instagram até 2 dias antes do horário. No horário, só é publicado.
+Atualizado domingo, 29/11, 14:16 (hora de Lisboa). Cada post é escrito, revisado pelo editor-chefe, renderizado e testado na API do Instagram até 2 dias antes do horário. No horário, só é publicado.
 
-**Prontos:** 2 · **Horários ainda sem post (próximas 24 h):** domingo, 29/11, 22:27 Noite, segunda, 30/11, 08:56 Notícias PT, segunda, 30/11, 12:11 Almoço, segunda, 30/11, 14:53 Artistas, segunda, 30/11, 19:26 Cena, segunda, 30/11, 22:27 Noite
+**Prontos:** 3 · **Horários ainda sem post (próximas 24 h):** domingo, 29/11, 22:27 Noite, segunda, 30/11, 08:56 Notícias PT, segunda, 30/11, 12:11 Almoço, segunda, 30/11, 14:53 Artistas, segunda, 30/11, 19:26 Cena, segunda, 30/11, 22:27 Noite
 
 ## Próximos
 ### domingo, 29/11, 15:13 · Artistas · ✅ pronto
@@ -33,6 +33,23 @@ D: My phone, my business
 </details>
 
 Verificado: caption ok (965 chars, 6 hashtags, 0 mentions) · 1 slide(s) online · story online · website article ok · Instagram accepted the post · Instagram accepted the story
+
+### domingo, 29/11, 17:00 · Hoje (stories) · ✅ pronto
+**Today in Lisbon & Porto, SUN 29** (today)
+
+
+
+<details><summary>Legenda</summary>
+
+```
+LISBON
+★ 16:00–23:00 · Simonee / 𝗥𝗨𝗜 𝗔𝗟𝗩𝗘𝗦 / Slim J @ Carmo rooftop (by Bungee) · techno, acid house, tech house · rooftop · €2.50
+18:00–01:00 · Dave Oak / Dj Karulliny / Moozy Music @ MöTAO Lisboa (by PUSH) · tech house, deep house, progressive house · club · Free
+★ 23:59–06:00 · Larannec / JOHN-E-DJ / Jonh-E @ Harbour Music Shelter · house, acid techno, deep techno · club · €10
+```
+</details>
+
+Verificado: 1 stories online
 
 ### domingo, 29/11, 19:26 · Cena · ✅ pronto
 **When do you actually walk into the club?** (poll)

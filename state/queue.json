@@ -3114,5 +3114,58 @@
     ],
     "previewMsgId": 88,
     "previewFor": "2026-11-29T11:33:22.338Z"
+  },
+  {
+    "key": "2026-11-29-pt-today",
+    "day": "2026-11-29",
+    "slot": "pt-today",
+    "at": "2026-11-29T17:00:00.000Z",
+    "status": "ready",
+    "preparedAt": "2026-11-29T14:16:46.346Z",
+    "headline": "Today in Lisbon & Porto, SUN 29",
+    "kind": "today",
+    "urls": [],
+    "storyVideos": [
+      "https://cdn.jsdelivr.net/gh/lukas0512/hardmag@media/media/2026-11-29/2026-11-29-today-lisbon-porto-story-sun29-lisbon-1.mp4"
+    ],
+    "caption": "LISBON\n★ 16:00–23:00 · Simonee / 𝗥𝗨𝗜 𝗔𝗟𝗩𝗘𝗦 / Slim J @ Carmo rooftop (by Bungee) · techno, acid house, tech house · rooftop · €2.50\n18:00–01:00 · Dave Oak / Dj Karulliny / Moozy Music @ MöTAO Lisboa (by PUSH) · tech house, deep house, progressive house · club · Free\n★ 23:59–06:00 · Larannec / JOHN-E-DJ / Jonh-E @ Harbour Music Shelter · house, acid techno, deep techno · club · €10",
+    "handles": [
+      "bungee.fm",
+      "carmo_rooftop",
+      "push.lisbon",
+      "djdaveoak",
+      "djkarulliny",
+      "harbourlisboa"
+    ],
+    "checks": [
+      "1 stories online"
+    ],
+    "article": {
+      "slug": "2026-11-29-today-lisbon-porto",
+      "kicker": "TODAY",
+      "headline": "Today in Lisbon & Porto, SUN 29",
+      "highlight": [],
+      "standfirst": "Today in Lisbon & Porto, SUN 29",
+      "body": [
+        "LISBON",
+        "★ 16:00–23:00 · Simonee / 𝗥𝗨𝗜 𝗔𝗟𝗩𝗘𝗦 / Slim J @ Carmo rooftop (by Bungee) · techno, acid house, tech house · rooftop · €2.50",
+        "18:00–01:00 · Dave Oak / Dj Karulliny / Moozy Music @ MöTAO Lisboa (by PUSH) · tech house, deep house, progressive house · club · Free",
+        "★ 23:59–06:00 · Larannec / JOHN-E-DJ / Jonh-E @ Harbour Music Shelter · house, acid techno, deep techno · club · €10"
+      ],
+      "source": "HARDMAG",
+      "sourceUrl": "https://hardmag.pt",
+      "hashtags": [],
+      "issue": 49,
+      "beat": "pt",
+      "slot": "today"
+    },
+    "posted": {
+      "id": "today-2026-11-29",
+      "url": "https://hardmag.pt",
+      "title": "Today in Lisbon & Porto, SUN 29",
+      "headline": "Today in Lisbon & Porto, SUN 29",
+      "source": "HARDMAG",
+      "slug": "2026-11-29-today-lisbon-porto"
+    }
   }
 ]
