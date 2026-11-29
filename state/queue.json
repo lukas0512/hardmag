@@ -2975,5 +2975,68 @@
     "previewMsgId": 75,
     "previewFor": "2026-11-29T07:40:18.387Z",
     "error": "redone: stock photo and engagement ask (new rules)"
+  },
+  {
+    "key": "2026-11-29-pt-artists",
+    "day": "2026-11-29",
+    "slot": "pt-artists",
+    "at": "2026-11-29T15:13:00.000Z",
+    "status": "ready",
+    "preparedAt": "2026-11-29T10:42:45.356Z",
+    "headline": "Phones on the dancefloor: yes or no?",
+    "kind": "poll",
+    "urls": [
+      "https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-11-29/2026-11-29-poll-phones-on-the-dancefloor-1.jpg"
+    ],
+    "storyUrl": "https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-11-29/2026-11-29-poll-phones-on-the-dancefloor-story.jpg",
+    "caption": "In Berlin a sticker over your camera at the door is just part of getting in, and more clubs elsewhere now ask for the same. In Lisbon and Porto it's still mostly up to you, so the pista depends on whoever's standing next to you.\n\nCase for the ban: no screens in your face at the drop, nobody filming you at 5am, and a crowd that actually dances instead of watching the booth.\n\nCase against: those clips are how half of us found our favourite fast groove DJ, how small parties fill up, and how you find your crew at 4am. Plenty of malta just want to choose for themselves.\n\nThere's a middle ground too: one clip and then the phone goes away. Or no filming at all, but messages are fine.\n\nOur take: the sound is getting harder and faster, and there are more phones up in the air. Something has to give.\n\nA: Ban them, sticker lenses\nB: One clip, then pocket\nC: No filming, texting fine\nD: My phone, my business\n\n#hardmag #clubculture #lisbon #porto #techno #hardtechno",
+    "handles": [],
+    "article": {
+      "slug": "2026-11-29-poll-phones-on-the-dancefloor",
+      "kicker": "COMMUNITY POLL",
+      "headline": "Phones on the dancefloor: yes or no?",
+      "highlight": [],
+      "standfirst": "In Berlin a sticker over your camera at the door is just part of getting in, and more clubs elsewhere now ask for the same. In Lisbon and Porto it's still mostly up to you, so the pista depends on whoever's standing next to you.\n\nCase for the ban: no screens in your face at the drop, nobody filming you at 5am, and a crowd that actually dances instead of watching the booth.\n\nCase against: those clips are how half of us found our favourite fast groove DJ, how small parties fill up, and how you find your crew at 4am. Plenty of malta just want to choose for themselves.\n\nThere's a middle ground too: one clip and then the phone goes away. Or no filming at all, but messages are fine.\n\nOur take: the sound is getting harder and faster, and there are more phones up in the air. Something has to give.",
+      "body": [
+        "In Berlin a sticker over your camera at the door is just part of getting in, and more clubs elsewhere now ask for the same. In Lisbon and Porto it's still mostly up to you, so the pista depends on whoever's standing next to you.\n\nCase for the ban: no screens in your face at the drop, nobody filming you at 5am, and a crowd that actually dances instead of watching the booth.\n\nCase against: those clips are how half of us found our favourite fast groove DJ, how small parties fill up, and how you find your crew at 4am. Plenty of malta just want to choose for themselves.\n\nThere's a middle ground too: one clip and then the phone goes away. Or no filming at all, but messages are fine.\n\nOur take: the sound is getting harder and faster, and there are more phones up in the air. Something has to give.",
+        "A: Ban them, sticker lenses",
+        "B: One clip, then pocket",
+        "C: No filming, texting fine",
+        "D: My phone, my business"
+      ],
+      "source": "HARDMAG",
+      "sourceUrl": "https://www.instagram.com/hardmag.news/",
+      "hashtags": [
+        "#hardmag",
+        "#clubculture",
+        "#lisbon",
+        "#porto",
+        "#techno",
+        "#hardtechno",
+        "#fastgroove",
+        "#bouncy",
+        "#phonefree",
+        "#ravept"
+      ],
+      "issue": 51,
+      "beat": "pt",
+      "slot": "poll"
+    },
+    "posted": {
+      "id": "poll-2026-11-29",
+      "url": "https://hardmag.pt/news/2026-11-29-poll-phones-on-the-dancefloor/",
+      "title": "Phones on the dancefloor: yes or no?",
+      "headline": "Phones on the dancefloor: yes or no?",
+      "source": "HARDMAG",
+      "slug": "2026-11-29-poll-phones-on-the-dancefloor"
+    },
+    "checks": [
+      "caption ok (965 chars, 6 hashtags, 0 mentions)",
+      "1 slide(s) online",
+      "story online",
+      "website article ok",
+      "Instagram accepted the post",
+      "Instagram accepted the story"
+    ]
   }
 ]

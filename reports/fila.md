@@ -1,6 +1,6 @@
 # HARDMAG: fila de posts
 
-Atualizado domingo, 29/11, 07:40 (hora de Lisboa). Cada post é escrito, revisado pelo editor-chefe, renderizado e testado na API do Instagram até 2 dias antes do horário. No horário, só é publicado.
+Atualizado domingo, 29/11, 10:43 (hora de Lisboa). Cada post é escrito, revisado pelo editor-chefe, renderizado e testado na API do Instagram até 2 dias antes do horário. No horário, só é publicado.
 
 **Prontos:** 3 · **Horários ainda sem post (próximas 24 h):** domingo, 29/11, 19:26 Cena, domingo, 29/11, 22:27 Noite, segunda, 30/11, 08:56 Notícias PT, segunda, 30/11, 12:11 Almoço, segunda, 30/11, 14:53 Artistas, segunda, 30/11, 19:26 Cena, segunda, 30/11, 22:27 Noite
 
@@ -18,8 +18,6 @@ Atualizado domingo, 29/11, 07:40 (hora de Lisboa). Cada post é escrito, revisad
 A court in Setúbal merged two convictions against Cláudio Coimbra. One is 20 years for killing off-duty officer Fábio Guerra, 26, after an assault outside Mome in Alcântara in March 2022. The other is six and a half years for assaulting three young people in Sesimbra. The court went close to the 25-year legal maximum because he showed no remorse.
 
 Our take: a night out should end with a walk home. Nobody should die at a club door.
-
-What would make you feel safer at club doors in Lisbon at the end of the night? 👇
 
 Full story → hardmag.pt/news/2026-11-29-ex-marines-sentence-for-mome-killing-raised-to-23/ (link in bio)
 
@@ -46,8 +44,6 @@ She took the job to pay the bills and fund her first pieces, and Manuel Reis pic
 
 HARDMAG's take: Reis put a future major artist on his door team, and later brought her back to show her work. At Lux the art and the noite were never far apart.
 
-Who's the most legendary door person you've ever met at a club in Lisbon or Porto? 👇
-
 Full story → hardmag.pt/news/2026-11-29-joana-vasconcelos-used-to-work-the-door-at-lux/ (link in bio)
 
 Source: Dioguinho
@@ -60,7 +56,40 @@ Source: Dioguinho
 Verificado: caption ok (924 chars, 5 hashtags, 1 mentions) · 5 slide(s) online · video online · story online · website article ok · Instagram accepted the post (with motion cover) · Instagram accepted the story
 
 ### domingo, 29/11, 15:13 · Artistas · ✅ pronto
+**Phones on the dancefloor: yes or no?** (poll)
+
+<img src="https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-11-29/2026-11-29-poll-phones-on-the-dancefloor-1.jpg" width="260">
+
+<details><summary>Legenda</summary>
+
+```
+In Berlin a sticker over your camera at the door is just part of getting in, and more clubs elsewhere now ask for the same. In Lisbon and Porto it's still mostly up to you, so the pista depends on whoever's standing next to you.
+
+Case for the ban: no screens in your face at the drop, nobody filming you at 5am, and a crowd that actually dances instead of watching the booth.
+
+Case against: those clips are how half of us found our favourite fast groove DJ, how small parties fill up, and how you find your crew at 4am. Plenty of malta just want to choose for themselves.
+
+There's a middle ground too: one clip and then the phone goes away. Or no filming at all, but messages are fine.
+
+Our take: the sound is getting harder and faster, and there are more phones up in the air. Something has to give.
+
+A: Ban them, sticker lenses
+B: One clip, then pocket
+C: No filming, texting fine
+D: My phone, my business
+
+#hardmag #clubculture #lisbon #porto #techno #hardtechno
+```
+</details>
+
+Verificado: caption ok (965 chars, 6 hashtags, 0 mentions) · 1 slide(s) online · story online · website article ok · Instagram accepted the post · Instagram accepted the story
+
+
+## Recentes
+### domingo, 29/11, 15:13 · Artistas · ❌ falhou
 **Lisbon or Porto for a night out?** (poll)
+
+> Erro: redone: stock photo and engagement ask (new rules)
 
 <img src="https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-11-29/2026-11-29-poll-lisbon-or-porto-night-out-1.jpg" width="260">
 
@@ -84,8 +113,6 @@ Vote with the letter in the comments 👇
 
 Verificado: caption ok (770 chars, 6 hashtags, 0 mentions) · 1 slide(s) online · story online · website article ok · Instagram accepted the post · Instagram accepted the story
 
-
-## Recentes
 ### sábado, 28/11, 22:33 · Noite · 📤 publicado
 **What ruins a night out fastest?** (poll)
 
@@ -271,33 +298,4 @@ Source: @djmagofficial
 </details>
 
 Verificado: caption ok (677 chars, 5 hashtags, 1 mentions) · 2 slide(s) online · video online · story online · website article ok · Instagram accepted the post (with motion cover) · Instagram accepted the story
-
-### sexta, 27/11, 19:38 · Cena · 📤 publicado
-**Fast groove or hard techno: what wins your night?** (poll)
-
-<img src="https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-11-27/2026-11-27-poll-fast-groove-vs-hard-techno-1.jpg" width="260">
-
-<details><summary>Legenda</summary>
-
-```
-It's 4am and the DJ has two ways to go. One keeps the percussion rolling, swinging and groovy so your hips do the work. The other goes heavy, all kicks, and your whole body does the work. Same BPM territory, two very different nights.
-
-We're asking because the malta in Portugal splits on this all the time, at the bar, in the smoking area and in the group chat the day after. We want to know where the pista really stands.
-
-Vote, then tell us in the comments: which set made you pick a side? Bonus points if you name the city and the club where it happened.
-
-A: Fast groove
-B: Hard techno
-C: Both, one night
-D: Depends on the room
-
-Vote with the letter in the comments 👇
-
-📸 photochino, CC BY 2.0, via Wikimedia Commons
-
-#fastgroove #hardtechno #techno #lisbon #porto #portugal
-```
-</details>
-
-Verificado: caption ok (779 chars, 6 hashtags, 0 mentions) · 1 slide(s) online · story online · website article ok · Instagram accepted the post · Instagram accepted the story · [ver no Instagram](https://www.instagram.com/hardmag.news/)
 
