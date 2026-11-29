@@ -2992,7 +2992,7 @@
     "day": "2026-11-29",
     "slot": "pt-artists",
     "at": "2026-11-29T15:13:00.000Z",
-    "status": "ready",
+    "status": "posted",
     "preparedAt": "2026-11-29T10:42:45.356Z",
     "headline": "Phones on the dancefloor: yes or no?",
     "kind": "poll",
@@ -3051,7 +3051,9 @@
     ],
     "previewMsgId": 79,
     "previewFor": "2026-11-29T10:42:45.356Z",
-    "approval": "approved"
+    "approval": "approved",
+    "igMediaId": "18236929720323995",
+    "publishedAt": "2026-11-29T15:13:15.582Z"
   },
   {
     "key": "2026-11-29-pt-scene",

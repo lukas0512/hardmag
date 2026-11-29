@@ -1,39 +1,10 @@
 # HARDMAG: fila de posts
 
-Atualizado domingo, 29/11, 14:39 (hora de Lisboa). Cada post é escrito, revisado pelo editor-chefe, renderizado e testado na API do Instagram até 2 dias antes do horário. No horário, só é publicado.
+Atualizado domingo, 29/11, 15:13 (hora de Lisboa). Cada post é escrito, revisado pelo editor-chefe, renderizado e testado na API do Instagram até 2 dias antes do horário. No horário, só é publicado.
 
-**Prontos:** 4 · **Horários ainda sem post (próximas 24 h):** segunda, 30/11, 08:56 Notícias PT, segunda, 30/11, 12:11 Almoço, segunda, 30/11, 14:53 Artistas, segunda, 30/11, 19:26 Cena, segunda, 30/11, 22:27 Noite
+**Prontos:** 3 · **Horários ainda sem post (próximas 24 h):** segunda, 30/11, 08:56 Notícias PT, segunda, 30/11, 12:11 Almoço, segunda, 30/11, 14:53 Artistas, segunda, 30/11, 19:26 Cena, segunda, 30/11, 22:27 Noite
 
 ## Próximos
-### domingo, 29/11, 15:13 · Artistas · ✅ pronto
-**Phones on the dancefloor: yes or no?** (poll)
-
-<img src="https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-11-29/2026-11-29-poll-phones-on-the-dancefloor-1.jpg" width="260">
-
-<details><summary>Legenda</summary>
-
-```
-In Berlin a sticker over your camera at the door is just part of getting in, and more clubs elsewhere now ask for the same. In Lisbon and Porto it's still mostly up to you, so the pista depends on whoever's standing next to you.
-
-Case for the ban: no screens in your face at the drop, nobody filming you at 5am, and a crowd that actually dances instead of watching the booth.
-
-Case against: those clips are how half of us found our favourite fast groove DJ, how small parties fill up, and how you find your crew at 4am. Plenty of malta just want to choose for themselves.
-
-There's a middle ground too: one clip and then the phone goes away. Or no filming at all, but messages are fine.
-
-Our take: the sound is getting harder and faster, and there are more phones up in the air. Something has to give.
-
-A: Ban them, sticker lenses
-B: One clip, then pocket
-C: No filming, texting fine
-D: My phone, my business
-
-#hardmag #clubculture #lisbon #porto #techno #hardtechno
-```
-</details>
-
-Verificado: caption ok (965 chars, 6 hashtags, 0 mentions) · 1 slide(s) online · story online · website article ok · Instagram accepted the post · Instagram accepted the story
-
 ### domingo, 29/11, 17:00 · Hoje (stories) · ✅ pronto
 **Today in Lisbon & Porto, SUN 29** (today)
 
@@ -113,6 +84,35 @@ Verificado: caption ok (899 chars, 6 hashtags, 0 mentions) · 1 slide(s) online 
 
 
 ## Recentes
+### domingo, 29/11, 15:13 · Artistas · 📤 publicado
+**Phones on the dancefloor: yes or no?** (poll)
+
+<img src="https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-11-29/2026-11-29-poll-phones-on-the-dancefloor-1.jpg" width="260">
+
+<details><summary>Legenda</summary>
+
+```
+In Berlin a sticker over your camera at the door is just part of getting in, and more clubs elsewhere now ask for the same. In Lisbon and Porto it's still mostly up to you, so the pista depends on whoever's standing next to you.
+
+Case for the ban: no screens in your face at the drop, nobody filming you at 5am, and a crowd that actually dances instead of watching the booth.
+
+Case against: those clips are how half of us found our favourite fast groove DJ, how small parties fill up, and how you find your crew at 4am. Plenty of malta just want to choose for themselves.
+
+There's a middle ground too: one clip and then the phone goes away. Or no filming at all, but messages are fine.
+
+Our take: the sound is getting harder and faster, and there are more phones up in the air. Something has to give.
+
+A: Ban them, sticker lenses
+B: One clip, then pocket
+C: No filming, texting fine
+D: My phone, my business
+
+#hardmag #clubculture #lisbon #porto #techno #hardtechno
+```
+</details>
+
+Verificado: caption ok (965 chars, 6 hashtags, 0 mentions) · 1 slide(s) online · story online · website article ok · Instagram accepted the post · Instagram accepted the story · [ver no Instagram](https://www.instagram.com/hardmag.news/)
+
 ### domingo, 29/11, 15:13 · Artistas · ❌ falhou
 **Lisbon or Porto for a night out?** (poll)
 
@@ -292,31 +292,4 @@ Source: @mixmag
 </details>
 
 Verificado: caption ok (709 chars, 5 hashtags, 2 mentions) · 2 slide(s) online · video online · story online · website article ok · Instagram accepted the post (with motion cover) · Instagram accepted the story · [ver no Instagram](https://www.instagram.com/hardmag.news/)
-
-### sábado, 28/11, 09:00 · Notícias PT · 📤 publicado
-**RIP Kenny 'Jammin' Jason, Delano Smith, Jamaica Suk** (news)
-
-<img src="https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-11-28/2026-11-28-rip-kenny-jammin-jason-delano-smith-jamaica-suk-1.jpg" width="260"> <img src="https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-11-28/2026-11-28-rip-kenny-jammin-jason-delano-smith-jamaica-suk-2.jpg" width="130">
-
-<details><summary>Legenda</summary>
-
-```
-One week, three names: Kenny 'Jammin' Jason, Delano Smith, Jamaica Suk.
-
-Chicago house lost one of its pioneers, a member of the Hot Mix 5. Detroit house lost Delano Smith. Berlin techno lost Jamaica Suk, the DJ who founded Gradient.
-
-Our take: there's no clever line for a week like this. The records say it better than we can.
-
-Which record or set from any of these three stayed with you? 👇
-
-Full story → hardmag.pt/news/2026-11-28-rip-kenny-jammin-jason-delano-smith-jamaica-suk/ (link in bio)
-
-Source: Resident Advisor
-📸 via Resident Advisor
-
-#inmemoriam #chicagohouse #detroithouse #berlintechno #housemusic
-```
-</details>
-
-Verificado: caption ok (614 chars, 5 hashtags, 0 mentions) · 2 slide(s) online · video online · story online · website article ok · Instagram accepted the post (with motion cover) · Instagram accepted the story · [ver no Instagram](https://www.instagram.com/hardmag.news/)
 
