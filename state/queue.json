@@ -3126,7 +3126,7 @@
     "day": "2026-11-29",
     "slot": "pt-today",
     "at": "2026-11-29T17:00:00.000Z",
-    "status": "ready",
+    "status": "posted",
     "preparedAt": "2026-11-29T14:16:46.346Z",
     "headline": "Today in Lisbon & Porto, SUN 29",
     "kind": "today",
@@ -3175,7 +3175,9 @@
     },
     "previewMsgId": 97,
     "previewFor": "2026-11-29T14:16:46.346Z",
-    "reminded": true
+    "reminded": true,
+    "igMediaId": "17970793911195686",
+    "publishedAt": "2026-11-29T19:14:12.356Z"
   },
   {
     "key": "2026-11-29-pt-night",

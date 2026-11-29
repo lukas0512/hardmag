@@ -1,27 +1,10 @@
 # HARDMAG: fila de posts
 
-Atualizado domingo, 29/11, 15:13 (hora de Lisboa). Cada post é escrito, revisado pelo editor-chefe, renderizado e testado na API do Instagram até 2 dias antes do horário. No horário, só é publicado.
+Atualizado domingo, 29/11, 19:14 (hora de Lisboa). Cada post é escrito, revisado pelo editor-chefe, renderizado e testado na API do Instagram até 2 dias antes do horário. No horário, só é publicado.
 
-**Prontos:** 3 · **Horários ainda sem post (próximas 24 h):** segunda, 30/11, 08:56 Notícias PT, segunda, 30/11, 12:11 Almoço, segunda, 30/11, 14:53 Artistas, segunda, 30/11, 19:26 Cena, segunda, 30/11, 22:27 Noite
+**Prontos:** 2 · **Horários ainda sem post (próximas 24 h):** segunda, 30/11, 08:56 Notícias PT, segunda, 30/11, 12:11 Almoço, segunda, 30/11, 14:53 Artistas, segunda, 30/11, 19:26 Cena, segunda, 30/11, 22:27 Noite
 
 ## Próximos
-### domingo, 29/11, 17:00 · Hoje (stories) · ✅ pronto
-**Today in Lisbon & Porto, SUN 29** (today)
-
-
-
-<details><summary>Legenda</summary>
-
-```
-LISBON
-★ 16:00–23:00 · Simonee / 𝗥𝗨𝗜 𝗔𝗟𝗩𝗘𝗦 / Slim J @ Carmo rooftop (by Bungee) · techno, acid house, tech house · rooftop · €2.50
-18:00–01:00 · Dave Oak / Dj Karulliny / Moozy Music @ MöTAO Lisboa (by PUSH) · tech house, deep house, progressive house · club · Free
-★ 23:59–06:00 · Larannec / JOHN-E-DJ / Jonh-E @ Harbour Music Shelter · house, acid techno, deep techno · club · €10
-```
-</details>
-
-Verificado: 1 stories online
-
 ### domingo, 29/11, 19:26 · Cena · ✅ pronto
 **When do you actually walk into the club?** (poll)
 
@@ -84,6 +67,23 @@ Verificado: caption ok (899 chars, 6 hashtags, 0 mentions) · 1 slide(s) online 
 
 
 ## Recentes
+### domingo, 29/11, 17:00 · Hoje (stories) · 📤 publicado
+**Today in Lisbon & Porto, SUN 29** (today)
+
+
+
+<details><summary>Legenda</summary>
+
+```
+LISBON
+★ 16:00–23:00 · Simonee / 𝗥𝗨𝗜 𝗔𝗟𝗩𝗘𝗦 / Slim J @ Carmo rooftop (by Bungee) · techno, acid house, tech house · rooftop · €2.50
+18:00–01:00 · Dave Oak / Dj Karulliny / Moozy Music @ MöTAO Lisboa (by PUSH) · tech house, deep house, progressive house · club · Free
+★ 23:59–06:00 · Larannec / JOHN-E-DJ / Jonh-E @ Harbour Music Shelter · house, acid techno, deep techno · club · €10
+```
+</details>
+
+Verificado: 1 stories online · [ver no Instagram](https://www.instagram.com/hardmag.news/)
+
 ### domingo, 29/11, 15:13 · Artistas · 📤 publicado
 **Phones on the dancefloor: yes or no?** (poll)
 
@@ -265,31 +265,4 @@ Full story → hardmag.pt/news/2026-11-28-diego-miranda-from-ericeira-to-the-ush
 </details>
 
 Verificado: caption ok (804 chars, 5 hashtags, 1 mentions) · 5 slide(s) online · video online · story online · website article ok · Instagram accepted the post (with motion cover) · Instagram accepted the story · [ver no Instagram](https://www.instagram.com/hardmag.news/)
-
-### sábado, 28/11, 11:55 · Almoço · 📤 publicado
-**Mamdani names Rachael Pazdan NYC's first Director of Music** (news)
-
-<img src="https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-11-28/2026-11-28-mamdani-names-rachael-pazdan-nycs-first-director-o-1.jpg" width="260"> <img src="https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-11-28/2026-11-28-mamdani-names-rachael-pazdan-nycs-first-director-o-2.jpg" width="130">
-
-<details><summary>Legenda</summary>
-
-```
-Here's a job title Lisbon and Porto could borrow: Director of Music.
-
-Zohran Mamdani has appointed Rachael Pazdan as New York City's first-ever Director of Music. Her brief, per Mixmag, is to work with venues and musicians to "strengthen New York's music ecosystem".
-
-HARDMAG's take: it's a general music job, not a club job. But venues are in her brief, which means the clubs are too, and we'd happily see someone do that job here.
-
-If Lisbon or Porto had a Director of Music, what would you want fixed first? 👇
-
-Full story → hardmag.pt/news/2026-11-28-mamdani-names-rachael-pazdan-nycs-first-director-o/ (link in bio)
-
-Source: @mixmag
-📸 via @mixmag
-
-#newyork #musicpolicy #musicvenues #clubculture #lisboa
-```
-</details>
-
-Verificado: caption ok (709 chars, 5 hashtags, 2 mentions) · 2 slide(s) online · video online · story online · website article ok · Instagram accepted the post (with motion cover) · Instagram accepted the story · [ver no Instagram](https://www.instagram.com/hardmag.news/)
 
