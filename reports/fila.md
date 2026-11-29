@@ -1,35 +1,10 @@
 # HARDMAG: fila de posts
 
-Atualizado domingo, 29/11, 10:43 (hora de Lisboa). Cada post é escrito, revisado pelo editor-chefe, renderizado e testado na API do Instagram até 2 dias antes do horário. No horário, só é publicado.
+Atualizado domingo, 29/11, 10:53 (hora de Lisboa). Cada post é escrito, revisado pelo editor-chefe, renderizado e testado na API do Instagram até 2 dias antes do horário. No horário, só é publicado.
 
-**Prontos:** 3 · **Horários ainda sem post (próximas 24 h):** domingo, 29/11, 19:26 Cena, domingo, 29/11, 22:27 Noite, segunda, 30/11, 08:56 Notícias PT, segunda, 30/11, 12:11 Almoço, segunda, 30/11, 14:53 Artistas, segunda, 30/11, 19:26 Cena, segunda, 30/11, 22:27 Noite
+**Prontos:** 2 · **Horários ainda sem post (próximas 24 h):** domingo, 29/11, 19:26 Cena, domingo, 29/11, 22:27 Noite, segunda, 30/11, 08:56 Notícias PT, segunda, 30/11, 12:11 Almoço, segunda, 30/11, 14:53 Artistas, segunda, 30/11, 19:26 Cena, segunda, 30/11, 22:27 Noite
 
 ## Próximos
-### domingo, 29/11, 08:38 · Notícias PT · ✅ pronto
-**Ex-marine's sentence for Mome killing raised to 23 years** (news)
-
-<img src="https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-11-29/2026-11-29-ex-marines-sentence-for-mome-killing-raised-to-23-1.jpg" width="260"> <img src="https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-11-29/2026-11-29-ex-marines-sentence-for-mome-killing-raised-to-23-2.jpg" width="130">
-
-<details><summary>Legenda</summary>
-
-```
-23 years and 9 months: that's the new combined sentence for the ex-marine convicted of killing a PSP officer outside a Lisbon club.
-
-A court in Setúbal merged two convictions against Cláudio Coimbra. One is 20 years for killing off-duty officer Fábio Guerra, 26, after an assault outside Mome in Alcântara in March 2022. The other is six and a half years for assaulting three young people in Sesimbra. The court went close to the 25-year legal maximum because he showed no remorse.
-
-Our take: a night out should end with a walk home. Nobody should die at a club door.
-
-Full story → hardmag.pt/news/2026-11-29-ex-marines-sentence-for-mome-killing-raised-to-23/ (link in bio)
-
-Source: Correio da Manhã
-📸 via Correio da Manhã
-
-#lisbon #lisboa #nightlife #clubsafety #alcantara
-```
-</details>
-
-Verificado: caption ok (858 chars, 5 hashtags, 0 mentions) · 2 slide(s) online · video online · story online · website article ok · Instagram accepted the post (with motion cover) · Instagram accepted the story
-
 ### domingo, 29/11, 12:02 · Almoço · ✅ pronto
 **Joana Vasconcelos used to work the door at Lux** (news)
 
@@ -112,6 +87,31 @@ Vote with the letter in the comments 👇
 </details>
 
 Verificado: caption ok (770 chars, 6 hashtags, 0 mentions) · 1 slide(s) online · story online · website article ok · Instagram accepted the post · Instagram accepted the story
+
+### domingo, 29/11, 08:38 · Notícias PT · 📲 no telemóvel
+**Ex-marine's sentence for Mome killing raised to 23 years** (news)
+
+<img src="https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-11-29/2026-11-29-ex-marines-sentence-for-mome-killing-raised-to-23-1.jpg" width="260"> <img src="https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-11-29/2026-11-29-ex-marines-sentence-for-mome-killing-raised-to-23-2.jpg" width="130">
+
+<details><summary>Legenda</summary>
+
+```
+23 years and 9 months: that's the new combined sentence for the ex-marine convicted of killing a PSP officer outside a Lisbon club.
+
+A court in Setúbal merged two convictions against Cláudio Coimbra. One is 20 years for killing off-duty officer Fábio Guerra, 26, after an assault outside Mome in Alcântara in March 2022. The other is six and a half years for assaulting three young people in Sesimbra. The court went close to the 25-year legal maximum because he showed no remorse.
+
+Our take: a night out should end with a walk home. Nobody should die at a club door.
+
+Full story → hardmag.pt/news/2026-11-29-ex-marines-sentence-for-mome-killing-raised-to-23/ (link in bio)
+
+Source: Correio da Manhã
+📸 via Correio da Manhã
+
+#lisbon #lisboa #nightlife #clubsafety #alcantara
+```
+</details>
+
+Verificado: caption ok (858 chars, 5 hashtags, 0 mentions) · 2 slide(s) online · video online · story online · website article ok · Instagram accepted the post (with motion cover) · Instagram accepted the story
 
 ### sábado, 28/11, 22:33 · Noite · 📤 publicado
 **What ruins a night out fastest?** (poll)
@@ -269,33 +269,4 @@ Source: @djmagofficial
 </details>
 
 Verificado: caption ok (848 chars, 5 hashtags, 1 mentions) · 2 slide(s) online · video online · story online · website article ok · Instagram accepted the post (with motion cover) · Instagram accepted the story · [ver no Instagram](https://www.instagram.com/hardmag.news/)
-
-### sexta, 27/11, 22:29 · Noite · ❌ falhou
-**Four months on, Kavinsky's family breaks its silence** (news)
-
-> Erro: rejected on Telegram
-
-<img src="https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-11-27/2026-11-27-four-months-on-kavinskys-family-breaks-its-silence-1.jpg" width="260"> <img src="https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-11-27/2026-11-27-four-months-on-kavinskys-family-breaks-its-silence-2.jpg" width="130">
-
-<details><summary>Legenda</summary>
-
-```
-Four months after Kavinsky's death, his family has finally spoken.
-
-The French producer died in July at 50, and his family's first public words are a promise to "keep his music alive".
-
-Our take: a slow, brooding synth record that reached far beyond the pista, carried by a film, into the lives of people who never set foot in a club. Music like that has a way of staying alive on its own.
-
-Where were you the first time you heard 'Nightcall'? 👇
-
-Full story → hardmag.pt/news/2026-11-27-four-months-on-kavinskys-family-breaks-its-silence/ (link in bio)
-
-Source: @djmagofficial
-📸 photochino, CC BY 2.0, via Wikimedia Commons
-
-#kavinsky #nightcall #drive #synthwave #inmemoriam
-```
-</details>
-
-Verificado: caption ok (677 chars, 5 hashtags, 1 mentions) · 2 slide(s) online · video online · story online · website article ok · Instagram accepted the post (with motion cover) · Instagram accepted the story
 
