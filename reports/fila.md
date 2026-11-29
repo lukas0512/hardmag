@@ -1,6 +1,6 @@
 # HARDMAG: fila de posts
 
-Atualizado domingo, 29/11, 12:13 (hora de Lisboa). Cada post é escrito, revisado pelo editor-chefe, renderizado e testado na API do Instagram até 2 dias antes do horário. No horário, só é publicado.
+Atualizado domingo, 29/11, 13:33 (hora de Lisboa). Cada post é escrito, revisado pelo editor-chefe, renderizado e testado na API do Instagram até 2 dias antes do horário. No horário, só é publicado.
 
 **Prontos:** 2 · **Horários ainda sem post (próximas 24 h):** domingo, 29/11, 22:27 Noite, segunda, 30/11, 08:56 Notícias PT, segunda, 30/11, 12:11 Almoço, segunda, 30/11, 14:53 Artistas, segunda, 30/11, 19:26 Cena, segunda, 30/11, 22:27 Noite
 
@@ -119,7 +119,7 @@ Source: Dioguinho
 
 Verificado: caption ok (924 chars, 5 hashtags, 1 mentions) · 5 slide(s) online · video online · story online · website article ok · Instagram accepted the post (with motion cover) · Instagram accepted the story
 
-### domingo, 29/11, 08:38 · Notícias PT · 📲 no telemóvel
+### domingo, 29/11, 08:38 · Notícias PT · 📤 publicado
 **Ex-marine's sentence for Mome killing raised to 23 years** (news)
 
 <img src="https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-11-29/2026-11-29-ex-marines-sentence-for-mome-killing-raised-to-23-1.jpg" width="260"> <img src="https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-11-29/2026-11-29-ex-marines-sentence-for-mome-killing-raised-to-23-2.jpg" width="130">
@@ -142,7 +142,7 @@ Source: Correio da Manhã
 ```
 </details>
 
-Verificado: caption ok (858 chars, 5 hashtags, 0 mentions) · 2 slide(s) online · video online · story online · website article ok · Instagram accepted the post (with motion cover) · Instagram accepted the story
+Verificado: caption ok (858 chars, 5 hashtags, 0 mentions) · 2 slide(s) online · video online · story online · website article ok · Instagram accepted the post (with motion cover) · Instagram accepted the story · [ver no Instagram](https://www.instagram.com/hardmag.news/)
 
 ### sábado, 28/11, 22:33 · Noite · 📤 publicado
 **What ruins a night out fastest?** (poll)

@@ -2743,7 +2743,7 @@
     "day": "2026-11-29",
     "slot": "pt-news",
     "at": "2026-11-29T08:38:00.000Z",
-    "status": "manual",
+    "status": "posted",
     "preparedAt": "2026-11-29T00:56:44.000Z",
     "headline": "Ex-marine's sentence for Mome killing raised to 23 years",
     "kind": "news",
@@ -2815,7 +2815,10 @@
     "refreshTried": "2026-11-29T03:51:58.167Z",
     "reminded": true,
     "manualSentAt": "2026-11-29T10:53:24.054Z",
-    "issue": 4
+    "issue": 4,
+    "igMediaId": "18176400676460924",
+    "publishedAt": "2026-11-29T13:33:38.760Z",
+    "manualBy": "auto"
   },
   {
     "key": "2026-11-29-pt-midday",

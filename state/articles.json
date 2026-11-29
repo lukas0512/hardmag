@@ -1,5 +1,44 @@
 [
   {
+    "slug": "2026-11-29-ex-marines-sentence-for-mome-killing-raised-to-23",
+    "kicker": "NEWS",
+    "headline": "Ex-marine's sentence for Mome killing raised to 23 years",
+    "highlight": [
+      "23 years"
+    ],
+    "standfirst": "A court in Setúbal has raised former marine Cláudio Coimbra's prison sentence to 23 years and 9 months by combining two convictions into a single sentence, known in Portugal as cúmulo jurídico.",
+    "body": [
+      "The Tribunal de Setúbal has raised the prison sentence of former marine Cláudio Coimbra to 23 years and 9 months. That puts it close to the 25-year maximum allowed under Portuguese law.",
+      "The new total comes from a cúmulo jurídico, the legal mechanism Portuguese courts use to merge separate convictions into one combined sentence. In this case two convictions were merged.",
+      "The first is the 20-year sentence for killing Fábio Guerra, a 26-year-old PSP officer who was off duty at the time. He died after an assault outside the Mome nightclub in Alcântara, Lisbon, in March 2022.",
+      "The second is a sentence of six and a half years for assaulting three young people in Sesimbra.",
+      "When setting the combined sentence, the court went close to the legal ceiling because Coimbra showed no remorse.",
+      "The case started at a club door in one of Lisbon's nightlife areas, which is why it has stayed with anyone who goes out in the city. Correio da Manhã reported the ruling, citing Jornal de Notícias as its source."
+    ],
+    "source": "Correio da Manhã",
+    "sourceUrl": "https://www.cmjornal.pt/portugal/detalhe/fuzileiro-que-matou-agente-da-psp-a-porta-de-discoteca-de-lisboa-com-pena-aumentada-para-mais-de-23-anos",
+    "image": "https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-11-29/2026-11-29-ex-marines-sentence-for-mome-killing-raised-to-23.jpg",
+    "hashtags": [
+      "lisbon",
+      "lisboa",
+      "nightlife",
+      "clubsafety",
+      "alcantara"
+    ],
+    "issue": 49,
+    "points": [],
+    "beat": "pt",
+    "heat": 6,
+    "quality": {
+      "interest": 6,
+      "accuracy": 8,
+      "hook": 6
+    },
+    "slot": "pt-news",
+    "date": "2026-11-29T13:33:38.760Z",
+    "igMediaId": "18176400676460924"
+  },
+  {
     "slug": "2026-11-28-poll-what-ruins-a-night",
     "kicker": "COMMUNITY POLL",
     "headline": "What ruins a night out fastest?",
