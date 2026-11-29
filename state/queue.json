@@ -2672,7 +2672,7 @@
     "day": "2026-11-28",
     "slot": "pt-night",
     "at": "2026-11-28T22:33:00.000Z",
-    "status": "ready",
+    "status": "posted",
     "preparedAt": "2026-11-28T14:52:53.156Z",
     "headline": "What ruins a night out fastest?",
     "kind": "poll",
@@ -2734,6 +2734,8 @@
     "previewMsgId": 58,
     "previewFor": "2026-11-28T14:52:53.156Z",
     "refreshTried": "2026-11-28T17:51:04.104Z",
-    "reminded": true
+    "reminded": true,
+    "igMediaId": "18010393104007296",
+    "publishedAt": "2026-11-29T00:51:22.505Z"
   }
 ]

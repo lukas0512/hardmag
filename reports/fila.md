@@ -1,11 +1,14 @@
 # HARDMAG: fila de posts
 
-Atualizado sábado, 28/11, 21:51 (hora de Lisboa). Cada post é escrito, revisado pelo editor-chefe, renderizado e testado na API do Instagram até 2 dias antes do horário. No horário, só é publicado.
+Atualizado domingo, 29/11, 00:51 (hora de Lisboa). Cada post é escrito, revisado pelo editor-chefe, renderizado e testado na API do Instagram até 2 dias antes do horário. No horário, só é publicado.
 
-**Prontos:** 1 · **Horários ainda sem post (próximas 24 h):** domingo, 29/11, 08:38 Notícias PT, domingo, 29/11, 12:02 Almoço, domingo, 29/11, 15:13 Artistas, domingo, 29/11, 19:26 Cena, domingo, 29/11, 22:27 Noite
+**Prontos:** 0 · **Horários ainda sem post (próximas 24 h):** domingo, 29/11, 08:38 Notícias PT, domingo, 29/11, 12:02 Almoço, domingo, 29/11, 15:13 Artistas, domingo, 29/11, 19:26 Cena, domingo, 29/11, 22:27 Noite, segunda, 30/11, 08:56 Notícias PT, segunda, 30/11, 12:11 Almoço, segunda, 30/11, 14:53 Artistas, segunda, 30/11, 19:26 Cena, segunda, 30/11, 22:27 Noite
 
 ## Próximos
-### sábado, 28/11, 22:33 · Noite · ✅ pronto
+_Nada na fila agora._
+
+## Recentes
+### sábado, 28/11, 22:33 · Noite · 📤 publicado
 **What ruins a night out fastest?** (poll)
 
 <img src="https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-11-28/2026-11-28-poll-what-ruins-a-night-1.jpg" width="260">
@@ -28,10 +31,8 @@ Vote with the letter in the comments 👇
 ```
 </details>
 
-Verificado: caption ok (862 chars, 6 hashtags, 0 mentions) · 1 slide(s) online · story online · website article ok · Instagram accepted the post · Instagram accepted the story
+Verificado: caption ok (862 chars, 6 hashtags, 0 mentions) · 1 slide(s) online · story online · website article ok · Instagram accepted the post · Instagram accepted the story · [ver no Instagram](https://www.instagram.com/hardmag.news/)
 
-
-## Recentes
 ### sábado, 28/11, 19:32 · Cena · 📤 publicado
 **Bouncy: guilty pleasure or the future?** (poll)
 
@@ -221,31 +222,4 @@ Vote with the letter in the comments 👇
 </details>
 
 Verificado: caption ok (779 chars, 6 hashtags, 0 mentions) · 1 slide(s) online · story online · website article ok · Instagram accepted the post · Instagram accepted the story · [ver no Instagram](https://www.instagram.com/hardmag.news/)
-
-### sexta, 27/11, 19:38 · Cena · ❌ falhou
-**Fast groove or bouncy: which owns your pista?** (poll)
-
-> Erro: rejected on Telegram
-
-<img src="https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-11-27/2026-11-27-poll-fast-groove-or-bouncy-1.jpg" width="260">
-
-<details><summary>Legenda</summary>
-
-```
-Two sounds, one dancefloor, and a lot of opinions in the smoking area. On one side you've got the rolling, percussive fast groove that keeps you locked in for hours. On the other, the bouncy hard house and hard groove wave that turns the whole room into one big jump. We cover both every day, so we want to know where the malta in Portugal actually stands. Vote, then tell us in the comments: which track or set sold you on your side, and where in Lisbon, Porto or beyond did you hear it? Tag the friend who always argues for the other one.
-
-A: Fast groove
-B: Bouncy
-C: Both, same night
-D: Depends on the hour
-
-Vote with the letter in the comments 👇
-
-📸 photochino, CC BY 2.0, via Wikimedia Commons
-
-#fastgroove #bouncy #hardgroove #hardhouse #techno #lisboa
-```
-</details>
-
-Verificado: caption ok (759 chars, 6 hashtags, 0 mentions) · 1 slide(s) online · story online · website article ok · Instagram accepted the post · Instagram accepted the story
 
