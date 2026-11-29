@@ -1,6 +1,6 @@
 # HARDMAG: fila de posts
 
-Atualizado domingo, 29/11, 14:16 (hora de Lisboa). Cada post é escrito, revisado pelo editor-chefe, renderizado e testado na API do Instagram até 2 dias antes do horário. No horário, só é publicado.
+Atualizado domingo, 29/11, 14:34 (hora de Lisboa). Cada post é escrito, revisado pelo editor-chefe, renderizado e testado na API do Instagram até 2 dias antes do horário. No horário, só é publicado.
 
 **Prontos:** 3 · **Horários ainda sem post (próximas 24 h):** domingo, 29/11, 22:27 Noite, segunda, 30/11, 08:56 Notícias PT, segunda, 30/11, 12:11 Almoço, segunda, 30/11, 14:53 Artistas, segunda, 30/11, 19:26 Cena, segunda, 30/11, 22:27 Noite
 
@@ -111,7 +111,7 @@ Vote with the letter in the comments 👇
 
 Verificado: caption ok (770 chars, 6 hashtags, 0 mentions) · 1 slide(s) online · story online · website article ok · Instagram accepted the post · Instagram accepted the story
 
-### domingo, 29/11, 12:02 · Almoço · 📲 no telemóvel
+### domingo, 29/11, 12:02 · Almoço · 📤 publicado
 **Joana Vasconcelos used to work the door at Lux** (news)
 
 <img src="https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-11-29/2026-11-29-joana-vasconcelos-used-to-work-the-door-at-lux-1.jpg" width="260"> <img src="https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-11-29/2026-11-29-joana-vasconcelos-used-to-work-the-door-at-lux-2.jpg" width="130"> <img src="https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-11-29/2026-11-29-joana-vasconcelos-used-to-work-the-door-at-lux-3.jpg" width="130"> <img src="https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-11-29/2026-11-29-joana-vasconcelos-used-to-work-the-door-at-lux-4.jpg" width="130"> <img src="https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-11-29/2026-11-29-joana-vasconcelos-used-to-work-the-door-at-lux-5.jpg" width="130">
@@ -134,7 +134,7 @@ Source: Dioguinho
 ```
 </details>
 
-Verificado: caption ok (924 chars, 5 hashtags, 1 mentions) · 5 slide(s) online · video online · story online · website article ok · Instagram accepted the post (with motion cover) · Instagram accepted the story
+Verificado: caption ok (924 chars, 5 hashtags, 1 mentions) · 5 slide(s) online · video online · story online · website article ok · Instagram accepted the post (with motion cover) · Instagram accepted the story · [ver no Instagram](https://www.instagram.com/hardmag.news/)
 
 ### domingo, 29/11, 08:38 · Notícias PT · 📤 publicado
 **Ex-marine's sentence for Mome killing raised to 23 years** (news)
