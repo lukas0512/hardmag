@@ -1,8 +1,8 @@
 # HARDMAG: fila de posts
 
-Atualizado segunda, 30/11, 14:17 (hora de Lisboa). Cada post é escrito, revisado pelo editor-chefe, renderizado e testado na API do Instagram até 2 dias antes do horário. No horário, só é publicado.
+Atualizado segunda, 30/11, 14:42 (hora de Lisboa). Cada post é escrito, revisado pelo editor-chefe, renderizado e testado na API do Instagram até 2 dias antes do horário. No horário, só é publicado.
 
-**Prontos:** 3 · **Horários ainda sem post (próximas 24 h):** segunda, 30/11, 22:27 Noite, terça, 01/12, 08:31 Notícias PT, terça, 01/12, 12:24 Almoço, terça, 01/12, 14:48 Artistas, terça, 01/12, 19:57 Cena, terça, 01/12, 22:48 Noite
+**Prontos:** 4 · **Horários ainda sem post (próximas 24 h):** terça, 01/12, 08:31 Notícias PT, terça, 01/12, 12:24 Almoço, terça, 01/12, 14:48 Artistas, terça, 01/12, 19:57 Cena, terça, 01/12, 22:48 Noite
 
 ## Próximos
 ### segunda, 30/11, 14:53 · Artistas · ✅ pronto
@@ -81,6 +81,31 @@ D: Forgot them again
 </details>
 
 Verificado: caption ok (1055 chars, 6 hashtags, 0 mentions) · 1 slide(s) online · story online · website article ok · Instagram accepted the post · Instagram accepted the story
+
+### segunda, 30/11, 22:27 · Noite · ✅ pronto
+**Doctors' orders: The Prodigy scrap four European shows** (news)
+
+<img src="https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-11-30/2026-11-30-doctors-orders-the-prodigy-scrap-four-european-sho-1.jpg" width="260"> <img src="https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-11-30/2026-11-30-doctors-orders-the-prodigy-scrap-four-european-sho-2.jpg" width="130"> <img src="https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-11-30/2026-11-30-doctors-orders-the-prodigy-scrap-four-european-sho-3.jpg" width="130"> <img src="https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-11-30/2026-11-30-doctors-orders-the-prodigy-scrap-four-european-sho-4.jpg" width="130"> <img src="https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-11-30/2026-11-30-doctors-orders-the-prodigy-scrap-four-european-sho-5.jpg" width="130">
+
+<details><summary>Legenda</summary>
+
+```
+Four shows cancelled, Brussels was meant to close the tour, and the band hasn't said which member is ill.
+
+The Prodigy have called off Prague, Vienna, Amsterdam and Brussels on medical advice, with Liam Howlett and Maxim saying: "This decision is out of our control, we are totally disappointed." Their promise to fans: "We will be back at full strength soon." Their 2027 dates, including Rock am Ring and Rock im Park, are unaffected for now.
+
+Our take: no Portuguese date was on the line, but this is the band that took rave out from behind the decks and put it on a stage. Every snarling 6am pista in Lisbon still owes them something.
+
+Full story → hardmag.pt/news/2026-11-30-doctors-orders-the-prodigy-scrap-four-european-sho/ (link in bio)
+
+Source: Groove
+📸 via Groove
+
+#theprodigy #rave #raveculture #breakbeat #firestarter
+```
+</details>
+
+Verificado: caption ok (830 chars, 5 hashtags, 0 mentions) · 5 slide(s) online · video online · story online · website article ok · Instagram accepted the post (with motion cover) · Instagram accepted the story
 
 
 ## Recentes

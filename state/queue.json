@@ -3742,5 +3742,93 @@
       "source": "HARDMAG",
       "slug": "2026-11-30-today-lisbon-porto"
     }
+  },
+  {
+    "key": "2026-11-30-pt-night",
+    "day": "2026-11-30",
+    "slot": "pt-night",
+    "at": "2026-11-30T22:27:00.000Z",
+    "status": "ready",
+    "preparedAt": "2026-11-30T14:41:32.004Z",
+    "headline": "Doctors' orders: The Prodigy scrap four European shows",
+    "kind": "news",
+    "urls": [
+      "https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-11-30/2026-11-30-doctors-orders-the-prodigy-scrap-four-european-sho-1.jpg",
+      "https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-11-30/2026-11-30-doctors-orders-the-prodigy-scrap-four-european-sho-2.jpg",
+      "https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-11-30/2026-11-30-doctors-orders-the-prodigy-scrap-four-european-sho-3.jpg",
+      "https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-11-30/2026-11-30-doctors-orders-the-prodigy-scrap-four-european-sho-4.jpg",
+      "https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-11-30/2026-11-30-doctors-orders-the-prodigy-scrap-four-european-sho-5.jpg"
+    ],
+    "videoUrl": "https://cdn.jsdelivr.net/gh/lukas0512/hardmag@media/media/2026-11-30/2026-11-30-doctors-orders-the-prodigy-scrap-four-european-sho-1.mp4",
+    "storyUrl": "https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-11-30/2026-11-30-doctors-orders-the-prodigy-scrap-four-european-sho-story.jpg",
+    "caption": "Four shows cancelled, Brussels was meant to close the tour, and the band hasn't said which member is ill.\n\nThe Prodigy have called off Prague, Vienna, Amsterdam and Brussels on medical advice, with Liam Howlett and Maxim saying: \"This decision is out of our control, we are totally disappointed.\" Their promise to fans: \"We will be back at full strength soon.\" Their 2027 dates, including Rock am Ring and Rock im Park, are unaffected for now.\n\nOur take: no Portuguese date was on the line, but this is the band that took rave out from behind the decks and put it on a stage. Every snarling 6am pista in Lisbon still owes them something.\n\nFull story → hardmag.pt/news/2026-11-30-doctors-orders-the-prodigy-scrap-four-european-sho/ (link in bio)\n\nSource: Groove\n📸 via Groove\n\n#theprodigy #rave #raveculture #breakbeat #firestarter",
+    "handles": [],
+    "article": {
+      "slug": "2026-11-30-doctors-orders-the-prodigy-scrap-four-european-sho",
+      "kicker": "NEWS",
+      "headline": "Doctors' orders: The Prodigy scrap four European shows",
+      "highlight": [
+        "The Prodigy"
+      ],
+      "standfirst": "The Prodigy have cancelled the rest of their European tour for health reasons. Prague, Vienna, Amsterdam and Brussels are off, and Brussels was meant to be the finale. The band hasn't said which member is ill or how serious it is.",
+      "body": [
+        "The Prodigy have cancelled the remaining dates of their European tour on health grounds. Shows in Prague, Vienna, Amsterdam and Brussels are off. Brussels was supposed to close the tour. The band hasn't said which member is unwell or what the illness is.",
+        "In a personal statement, Liam Howlett and Maxim wrote: \"This decision is out of our control, we are totally disappointed and understand every fan's disappointment.\" They also sounded confident: \"We will be back at full strength soon.\"",
+        "The tour got through Düsseldorf, Stuttgart and Berlin as planned. Early last week, Prague and Vienna were called off, and Amsterdam and Brussels followed shortly after. For Vienna, refunds go through the outlet where you bought your ticket. Amsterdam and Brussels ticket holders will get the details by email, and Prague's O2 Arena has said it will publish its own refund information. As things stand, the band's 2027 dates are unaffected, including Rock am Ring and Rock im Park.",
+        "None of the cancelled shows were in Portugal. Still, this is news about one of the acts that shaped rave culture. In the 1990s The Prodigy did something almost nobody else did. They fused electronic club music with hard guitar rock, two worlds that had been kept strictly apart. Most techno and rave acts of that era stayed anonymous behind their equipment, but The Prodigy performed like an uncompromising punk band.",
+        "Liam Howlett founded the group with vocalist Maxim and Keith Flint, who died in 2019. 'Breathe', 'No Good (Start the Dance)' and 'Firestarter' are still loved by several generations of ravers. 'Firestarter' turned 30 this March and got a vinyl reissue for the anniversary."
+      ],
+      "source": "Groove",
+      "sourceUrl": "https://groove.de/2026/11/30/the-prodigy-sagt-europa-konzerte-ab-aerztlicher-rat-fuehrt-zum-tour-abbruch/",
+      "image": "https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-11-30/2026-11-30-doctors-orders-the-prodigy-scrap-four-european-sho.jpg",
+      "hashtags": [
+        "theprodigy",
+        "rave",
+        "raveculture",
+        "breakbeat",
+        "firestarter"
+      ],
+      "issue": 60,
+      "points": [
+        {
+          "title": "Who they are",
+          "text": "Liam Howlett, Maxim and Keith Flint, who died in 2019, founded the band. In the 90s they fused club music with hard guitar rock and played like a punk band while most rave acts stayed anonymous behind the decks."
+        },
+        {
+          "title": "The records",
+          "text": "'Breathe', 'No Good (Start the Dance)' and 'Firestarter' are still loved by several generations of ravers. 'Firestarter' turned 30 in March and was reissued on vinyl."
+        },
+        {
+          "title": "Refunds and 2027",
+          "text": "For Vienna, refunds go through the outlet where you bought your ticket. Amsterdam and Brussels buyers will get details by email, and Prague's O2 Arena will publish its own. The 2027 dates are unaffected for now."
+        }
+      ],
+      "beat": "club",
+      "heat": 7,
+      "quality": {
+        "interest": 6,
+        "accuracy": 8,
+        "hook": 7
+      },
+      "slot": "pt-night"
+    },
+    "posted": {
+      "id": "4c22707e3c04",
+      "url": "https://groove.de/2026/11/30/the-prodigy-sagt-europa-konzerte-ab-aerztlicher-rat-fuehrt-zum-tour-abbruch/",
+      "title": "The Prodigy sagen Europa-Konzerte ab: Ärztlicher Rat führt zum Tour-Abbruch",
+      "headline": "Doctors' orders: The Prodigy scrap four European shows",
+      "source": "Groove",
+      "slug": "2026-11-30-doctors-orders-the-prodigy-scrap-four-european-sho"
+    },
+    "storyAt": "2026-11-30T12:54:01.000Z",
+    "checks": [
+      "caption ok (830 chars, 5 hashtags, 0 mentions)",
+      "5 slide(s) online",
+      "video online",
+      "story online",
+      "website article ok",
+      "Instagram accepted the post (with motion cover)",
+      "Instagram accepted the story"
+    ]
   }
 ]
