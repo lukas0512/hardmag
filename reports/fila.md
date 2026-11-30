@@ -1,37 +1,10 @@
 # HARDMAG: fila de posts
 
-Atualizado segunda, 30/11, 10:01 (hora de Lisboa). Cada post é escrito, revisado pelo editor-chefe, renderizado e testado na API do Instagram até 2 dias antes do horário. No horário, só é publicado.
+Atualizado segunda, 30/11, 11:14 (hora de Lisboa). Cada post é escrito, revisado pelo editor-chefe, renderizado e testado na API do Instagram até 2 dias antes do horário. No horário, só é publicado.
 
-**Prontos:** 3 · **Horários ainda sem post (próximas 24 h):** segunda, 30/11, 19:26 Cena, segunda, 30/11, 22:27 Noite, terça, 01/12, 08:31 Notícias PT, terça, 01/12, 12:24 Almoço, terça, 01/12, 14:48 Artistas, terça, 01/12, 19:57 Cena, terça, 01/12, 22:48 Noite
+**Prontos:** 2 · **Horários ainda sem post (próximas 24 h):** segunda, 30/11, 19:26 Cena, segunda, 30/11, 22:27 Noite, terça, 01/12, 08:31 Notícias PT, terça, 01/12, 12:24 Almoço, terça, 01/12, 14:48 Artistas, terça, 01/12, 19:57 Cena, terça, 01/12, 22:48 Noite
 
 ## Próximos
-### segunda, 30/11, 08:56 · Notícias PT · ✅ pronto
-**What time should the club close?** (poll)
-
-<img src="https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-11-30/2026-11-30-poll-ideal-closing-time-1.jpg" width="260">
-
-<details><summary>Legenda</summary>
-
-```
-Every noite ends with the same fight: one half of your crew is ready for a bifana and bed, the other half is still waiting for the closing track.
-
-The case for an earlier close: the peak-time hours are the hours that count. Short nights keep the energy dense, the crowd sharp and the Monday survivable. Nobody's best memory happens at 9am in a half-empty room.
-
-The case for a late close: the best sets often start once the tourists leave. Long nights give a DJ room to build, and the people still on the floor after sunrise are the ones who really came to dance.
-
-Our take: you only find out which side you're on once the lights come up and you either feel relief or betrayal.
-
-A: 4am, then bed
-B: 6am, lights on
-C: 8am, sunglasses out
-D: Whenever the pista empties
-
-#hardmag #lisbonnightlife #clubculture #techno #hardtechno #fastgroove
-```
-</details>
-
-Verificado: caption ok (838 chars, 6 hashtags, 0 mentions) · 1 slide(s) online · story online · website article ok · Instagram accepted the post · Instagram accepted the story
-
 ### segunda, 30/11, 12:11 · Almoço · ✅ pronto
 **What makes the perfect closing track?** (poll)
 
@@ -150,6 +123,33 @@ Tickets on Shotgun.
 </details>
 
 Verificado: –
+
+### segunda, 30/11, 08:56 · Notícias PT · 📤 publicado
+**What time should the club close?** (poll)
+
+<img src="https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-11-30/2026-11-30-poll-ideal-closing-time-1.jpg" width="260">
+
+<details><summary>Legenda</summary>
+
+```
+Every noite ends with the same fight: one half of your crew is ready for a bifana and bed, the other half is still waiting for the closing track.
+
+The case for an earlier close: the peak-time hours are the hours that count. Short nights keep the energy dense, the crowd sharp and the Monday survivable. Nobody's best memory happens at 9am in a half-empty room.
+
+The case for a late close: the best sets often start once the tourists leave. Long nights give a DJ room to build, and the people still on the floor after sunrise are the ones who really came to dance.
+
+Our take: you only find out which side you're on once the lights come up and you either feel relief or betrayal.
+
+A: 4am, then bed
+B: 6am, lights on
+C: 8am, sunglasses out
+D: Whenever the pista empties
+
+#hardmag #lisbonnightlife #clubculture #techno #hardtechno #fastgroove
+```
+</details>
+
+Verificado: caption ok (838 chars, 6 hashtags, 0 mentions) · 1 slide(s) online · story online · website article ok · Instagram accepted the post · Instagram accepted the story · [ver no Instagram](https://www.instagram.com/hardmag.news/)
 
 ### domingo, 29/11, 22:27 · Noite · 📤 publicado
 **Raving solo or with your crew?** (poll)
@@ -308,29 +308,4 @@ Source: Dioguinho
 </details>
 
 Verificado: caption ok (924 chars, 5 hashtags, 1 mentions) · 5 slide(s) online · video online · story online · website article ok · Instagram accepted the post (with motion cover) · Instagram accepted the story · [ver no Instagram](https://www.instagram.com/hardmag.news/)
-
-### domingo, 29/11, 08:38 · Notícias PT · 📤 publicado
-**Ex-marine's sentence for Mome killing raised to 23 years** (news)
-
-<img src="https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-11-29/2026-11-29-ex-marines-sentence-for-mome-killing-raised-to-23-1.jpg" width="260"> <img src="https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-11-29/2026-11-29-ex-marines-sentence-for-mome-killing-raised-to-23-2.jpg" width="130">
-
-<details><summary>Legenda</summary>
-
-```
-23 years and 9 months: that's the new combined sentence for the ex-marine convicted of killing a PSP officer outside a Lisbon club.
-
-A court in Setúbal merged two convictions against Cláudio Coimbra. One is 20 years for killing off-duty officer Fábio Guerra, 26, after an assault outside Mome in Alcântara in March 2022. The other is six and a half years for assaulting three young people in Sesimbra. The court went close to the 25-year legal maximum because he showed no remorse.
-
-Our take: a night out should end with a walk home. Nobody should die at a club door.
-
-Full story → hardmag.pt/news/2026-11-29-ex-marines-sentence-for-mome-killing-raised-to-23/ (link in bio)
-
-Source: Correio da Manhã
-📸 via Correio da Manhã
-
-#lisbon #lisboa #nightlife #clubsafety #alcantara
-```
-</details>
-
-Verificado: caption ok (858 chars, 5 hashtags, 0 mentions) · 2 slide(s) online · video online · story online · website article ok · Instagram accepted the post (with motion cover) · Instagram accepted the story · [ver no Instagram](https://www.instagram.com/hardmag.news/)
 
