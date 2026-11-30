@@ -1,8 +1,8 @@
 # HARDMAG: fila de posts
 
-Atualizado segunda, 30/11, 01:40 (hora de Lisboa). Cada post é escrito, revisado pelo editor-chefe, renderizado e testado na API do Instagram até 2 dias antes do horário. No horário, só é publicado.
+Atualizado segunda, 30/11, 09:41 (hora de Lisboa). Cada post é escrito, revisado pelo editor-chefe, renderizado e testado na API do Instagram até 2 dias antes do horário. No horário, só é publicado.
 
-**Prontos:** 1 · **Horários ainda sem post (próximas 24 h):** segunda, 30/11, 12:11 Almoço, segunda, 30/11, 14:53 Artistas, segunda, 30/11, 19:26 Cena, segunda, 30/11, 22:27 Noite, terça, 01/12, 08:31 Notícias PT, terça, 01/12, 12:24 Almoço, terça, 01/12, 14:48 Artistas, terça, 01/12, 19:57 Cena, terça, 01/12, 22:48 Noite
+**Prontos:** 2 · **Horários ainda sem post (próximas 24 h):** segunda, 30/11, 14:53 Artistas, segunda, 30/11, 19:26 Cena, segunda, 30/11, 22:27 Noite, terça, 01/12, 08:31 Notícias PT, terça, 01/12, 12:24 Almoço, terça, 01/12, 14:48 Artistas, terça, 01/12, 19:57 Cena, terça, 01/12, 22:48 Noite
 
 ## Próximos
 ### segunda, 30/11, 08:56 · Notícias PT · ✅ pronto
@@ -31,6 +31,37 @@ D: Whenever the pista empties
 </details>
 
 Verificado: caption ok (838 chars, 6 hashtags, 0 mentions) · 1 slide(s) online · story online · website article ok · Instagram accepted the post · Instagram accepted the story
+
+### segunda, 30/11, 12:11 · Almoço · ✅ pronto
+**What makes the perfect closing track?** (poll)
+
+<img src="https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-11-30/2026-11-30-poll-perfect-closing-track-1.jpg" width="260">
+
+<details><summary>Legenda</summary>
+
+```
+The lights come up and one record decides how the whole night gets remembered. Every DJ handles that last slot differently, and the pista is split too.
+
+The classic: a whole room singing a riff it already knows. That's the moment you talk about on the walk home. The critics say it's the safe choice.
+
+Slowing it down: the BPM drops, the groove loosens and you get time to breathe after hours at full speed. The critics say it lets the energy drain away before the end.
+
+Peak time, one last time: no comedown, keep it fast and hard right to the end. Fast groove and hard techno crowds swear by it. The critics say it's a cliff edge, not an ending.
+
+The unreleased ID: something nobody in the room has heard, and the last thing you Shazam before your phone dies. The critics say an ending should feel familiar, not leave you guessing.
+
+Our take: every one of these works at 6am. What doesn't is a closer that feels like it came from a different night.
+
+A: A classic everyone knows
+B: Slow it right down
+C: Peak time, one last time
+D: An unreleased ID
+
+#hardmag #closingtrack #fastgroove #bouncy #hardtechno #techno
+```
+</details>
+
+Verificado: caption ok (1113 chars, 6 hashtags, 0 mentions) · 1 slide(s) online · story online · website article ok · Instagram accepted the post · Instagram accepted the story
 
 
 ## Recentes

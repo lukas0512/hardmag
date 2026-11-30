@@ -3472,5 +3472,70 @@
     ],
     "previewMsgId": 107,
     "previewFor": "2026-11-30T01:40:16.265Z"
+  },
+  {
+    "key": "2026-11-30-pt-midday",
+    "day": "2026-11-30",
+    "slot": "pt-midday",
+    "at": "2026-11-30T12:11:00.000Z",
+    "status": "ready",
+    "preparedAt": "2026-11-30T09:41:34.667Z",
+    "headline": "What makes the perfect closing track?",
+    "kind": "poll",
+    "urls": [
+      "https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-11-30/2026-11-30-poll-perfect-closing-track-1.jpg"
+    ],
+    "storyUrl": "https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-11-30/2026-11-30-poll-perfect-closing-track-story.jpg",
+    "caption": "The lights come up and one record decides how the whole night gets remembered. Every DJ handles that last slot differently, and the pista is split too.\n\nThe classic: a whole room singing a riff it already knows. That's the moment you talk about on the walk home. The critics say it's the safe choice.\n\nSlowing it down: the BPM drops, the groove loosens and you get time to breathe after hours at full speed. The critics say it lets the energy drain away before the end.\n\nPeak time, one last time: no comedown, keep it fast and hard right to the end. Fast groove and hard techno crowds swear by it. The critics say it's a cliff edge, not an ending.\n\nThe unreleased ID: something nobody in the room has heard, and the last thing you Shazam before your phone dies. The critics say an ending should feel familiar, not leave you guessing.\n\nOur take: every one of these works at 6am. What doesn't is a closer that feels like it came from a different night.\n\nA: A classic everyone knows\nB: Slow it right down\nC: Peak time, one last time\nD: An unreleased ID\n\n#hardmag #closingtrack #fastgroove #bouncy #hardtechno #techno",
+    "handles": [],
+    "article": {
+      "slug": "2026-11-30-poll-perfect-closing-track",
+      "kicker": "COMMUNITY POLL",
+      "headline": "What makes the perfect closing track?",
+      "highlight": [],
+      "standfirst": "The lights come up and one record decides how the whole night gets remembered. Every DJ handles that last slot differently, and the pista is split too.\n\nThe classic: a whole room singing a riff it already knows. That's the moment you talk about on the walk home. The critics say it's the safe choice.\n\nSlowing it down: the BPM drops, the groove loosens and you get time to breathe after hours at full speed. The critics say it lets the energy drain away before the end.\n\nPeak time, one last time: no comedown, keep it fast and hard right to the end. Fast groove and hard techno crowds swear by it. The critics say it's a cliff edge, not an ending.\n\nThe unreleased ID: something nobody in the room has heard, and the last thing you Shazam before your phone dies. The critics say an ending should feel familiar, not leave you guessing.\n\nOur take: every one of these works at 6am. What doesn't is a closer that feels like it came from a different night.",
+      "body": [
+        "The lights come up and one record decides how the whole night gets remembered. Every DJ handles that last slot differently, and the pista is split too.\n\nThe classic: a whole room singing a riff it already knows. That's the moment you talk about on the walk home. The critics say it's the safe choice.\n\nSlowing it down: the BPM drops, the groove loosens and you get time to breathe after hours at full speed. The critics say it lets the energy drain away before the end.\n\nPeak time, one last time: no comedown, keep it fast and hard right to the end. Fast groove and hard techno crowds swear by it. The critics say it's a cliff edge, not an ending.\n\nThe unreleased ID: something nobody in the room has heard, and the last thing you Shazam before your phone dies. The critics say an ending should feel familiar, not leave you guessing.\n\nOur take: every one of these works at 6am. What doesn't is a closer that feels like it came from a different night.",
+        "A: A classic everyone knows",
+        "B: Slow it right down",
+        "C: Peak time, one last time",
+        "D: An unreleased ID"
+      ],
+      "source": "HARDMAG",
+      "sourceUrl": "https://www.instagram.com/hardmag.news/",
+      "hashtags": [
+        "hardmag",
+        "closingtrack",
+        "fastgroove",
+        "bouncy",
+        "hardtechno",
+        "techno",
+        "house",
+        "clubculture",
+        "lisbon",
+        "porto",
+        "portugal",
+        "ravers"
+      ],
+      "issue": 56,
+      "beat": "pt",
+      "slot": "poll"
+    },
+    "posted": {
+      "id": "poll-2026-11-30",
+      "url": "https://hardmag.pt/news/2026-11-30-poll-perfect-closing-track/",
+      "title": "What makes the perfect closing track?",
+      "headline": "What makes the perfect closing track?",
+      "source": "HARDMAG",
+      "slug": "2026-11-30-poll-perfect-closing-track"
+    },
+    "checks": [
+      "caption ok (1113 chars, 6 hashtags, 0 mentions)",
+      "1 slide(s) online",
+      "story online",
+      "website article ok",
+      "Instagram accepted the post",
+      "Instagram accepted the story"
+    ]
   }
 ]
