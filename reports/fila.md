@@ -1,39 +1,10 @@
 # HARDMAG: fila de posts
 
-Atualizado segunda, 30/11, 19:17 (hora de Lisboa). Cada post é escrito, revisado pelo editor-chefe, renderizado e testado na API do Instagram até 2 dias antes do horário. No horário, só é publicado.
+Atualizado segunda, 30/11, 21:35 (hora de Lisboa). Cada post é escrito, revisado pelo editor-chefe, renderizado e testado na API do Instagram até 2 dias antes do horário. No horário, só é publicado.
 
-**Prontos:** 2 · **Horários ainda sem post (próximas 24 h):** terça, 01/12, 08:31 Notícias PT, terça, 01/12, 12:24 Almoço, terça, 01/12, 14:48 Artistas, terça, 01/12, 19:57 Cena, terça, 01/12, 22:48 Noite
+**Prontos:** 1 · **Horários ainda sem post (próximas 24 h):** terça, 01/12, 08:31 Notícias PT, terça, 01/12, 12:24 Almoço, terça, 01/12, 14:48 Artistas, terça, 01/12, 19:57 Cena, terça, 01/12, 22:48 Noite
 
 ## Próximos
-### segunda, 30/11, 19:26 · Cena · ✅ pronto
-**Earplugs on the dancefloor: always or never?** (poll)
-
-<img src="https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-11-30/2026-11-30-poll-earplugs-or-not-1.jpg" width="260">
-
-<details><summary>Legenda</summary>
-
-```
-The WHO's safe-listening standard for venues and events (2022) sets a limit of 100 dB averaged over 15 minutes. A loud room at peak time can go past that, and you're on the pista for hours, not 15 minutes.
-
-The case for plugs: filtered earplugs turn the volume down without wrecking the mix. You still hear the hi-hats and still feel the kick in your chest, and Monday doesn't come with a ringing in your ears. Tinnitus doesn't go away, and DJs and producers need their ears for work.
-
-The case against: a lot of malta say plugs dull the experience. They feel the system is part of the night, the sound designer tuned it for a reason, and the rush when the bass comes back in after a breakdown isn't the same at a lower level.
-
-Somewhere in between are the people who own three pairs and leave every one of them at home.
-
-Our take: the 6am closing track sounds better when you can still hear it at 40.
-
-A: Always, every night
-B: Only in loud rooms
-C: Never, I want it all
-D: Forgot them again
-
-#hardmag #clubculture #techno #hardtechno #fastgroove #bouncy
-```
-</details>
-
-Verificado: caption ok (1055 chars, 6 hashtags, 0 mentions) · 1 slide(s) online · story online · website article ok · Instagram accepted the post · Instagram accepted the story
-
 ### segunda, 30/11, 22:27 · Noite · ✅ pronto
 **Doctors' orders: The Prodigy scrap four European shows** (news)
 
@@ -61,6 +32,35 @@ Verificado: caption ok (830 chars, 5 hashtags, 0 mentions) · 5 slide(s) online 
 
 
 ## Recentes
+### segunda, 30/11, 19:26 · Cena · 📤 publicado
+**Earplugs on the dancefloor: always or never?** (poll)
+
+<img src="https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-11-30/2026-11-30-poll-earplugs-or-not-1.jpg" width="260">
+
+<details><summary>Legenda</summary>
+
+```
+The WHO's safe-listening standard for venues and events (2022) sets a limit of 100 dB averaged over 15 minutes. A loud room at peak time can go past that, and you're on the pista for hours, not 15 minutes.
+
+The case for plugs: filtered earplugs turn the volume down without wrecking the mix. You still hear the hi-hats and still feel the kick in your chest, and Monday doesn't come with a ringing in your ears. Tinnitus doesn't go away, and DJs and producers need their ears for work.
+
+The case against: a lot of malta say plugs dull the experience. They feel the system is part of the night, the sound designer tuned it for a reason, and the rush when the bass comes back in after a breakdown isn't the same at a lower level.
+
+Somewhere in between are the people who own three pairs and leave every one of them at home.
+
+Our take: the 6am closing track sounds better when you can still hear it at 40.
+
+A: Always, every night
+B: Only in loud rooms
+C: Never, I want it all
+D: Forgot them again
+
+#hardmag #clubculture #techno #hardtechno #fastgroove #bouncy
+```
+</details>
+
+Verificado: caption ok (1055 chars, 6 hashtags, 0 mentions) · 1 slide(s) online · story online · website article ok · Instagram accepted the post · Instagram accepted the story · [ver no Instagram](https://www.instagram.com/hardmag.news/)
+
 ### segunda, 30/11, 17:00 · Hoje (stories) · 📤 publicado
 **Today in Lisbon & Porto, MON 30** (today)
 
@@ -287,21 +287,4 @@ D: Just for the closing
 </details>
 
 Verificado: caption ok (965 chars, 6 hashtags, 0 mentions) · 1 slide(s) online · story online · website article ok · Instagram accepted the post · Instagram accepted the story · [ver no Instagram](https://www.instagram.com/hardmag.news/)
-
-### domingo, 29/11, 17:00 · Hoje (stories) · 📤 publicado
-**Today in Lisbon & Porto, SUN 29** (today)
-
-
-
-<details><summary>Legenda</summary>
-
-```
-LISBON
-★ 16:00–23:00 · Simonee / 𝗥𝗨𝗜 𝗔𝗟𝗩𝗘𝗦 / Slim J @ Carmo rooftop (by Bungee) · techno, acid house, tech house · rooftop · €2.50
-18:00–01:00 · Dave Oak / Dj Karulliny / Moozy Music @ MöTAO Lisboa (by PUSH) · tech house, deep house, progressive house · club · Free
-★ 23:59–06:00 · Larannec / JOHN-E-DJ / Jonh-E @ Harbour Music Shelter · house, acid techno, deep techno · club · €10
-```
-</details>
-
-Verificado: 1 stories online · [ver no Instagram](https://www.instagram.com/hardmag.news/)
 
