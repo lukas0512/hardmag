@@ -1,35 +1,10 @@
 # HARDMAG: fila de posts
 
-Atualizado segunda, 30/11, 14:42 (hora de Lisboa). Cada post é escrito, revisado pelo editor-chefe, renderizado e testado na API do Instagram até 2 dias antes do horário. No horário, só é publicado.
+Atualizado segunda, 30/11, 16:55 (hora de Lisboa). Cada post é escrito, revisado pelo editor-chefe, renderizado e testado na API do Instagram até 2 dias antes do horário. No horário, só é publicado.
 
-**Prontos:** 4 · **Horários ainda sem post (próximas 24 h):** terça, 01/12, 08:31 Notícias PT, terça, 01/12, 12:24 Almoço, terça, 01/12, 14:48 Artistas, terça, 01/12, 19:57 Cena, terça, 01/12, 22:48 Noite
+**Prontos:** 3 · **Horários ainda sem post (próximas 24 h):** terça, 01/12, 08:31 Notícias PT, terça, 01/12, 12:24 Almoço, terça, 01/12, 14:48 Artistas, terça, 01/12, 19:57 Cena, terça, 01/12, 22:48 Noite
 
 ## Próximos
-### segunda, 30/11, 14:53 · Artistas · ✅ pronto
-**Day party or all-nighter: which wins?** (poll)
-
-<img src="https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-11-30/2026-11-30-poll-day-party-or-all-nighter-1.jpg" width="260">
-
-<details><summary>Legenda</summary>
-
-```
-Some ravers swear the best music only arrives after 4am. Others haven't seen a sunrise from a club since they discovered terraces, daylight and getting home before the metro stops.
-
-Day party: you dance in the sun, see your friends' faces, eat a real dinner after and still make it to work on Monday. A groovy set at 6pm has an energy of its own.
-
-All-nighter: the long build, the dark room and the 6am closing track. Fast groove and hard techno were made for the hours when the pista belongs only to the people who stayed.
-
-Lisbon does both, which is exactly why the malta can't agree. Ask your crew and you'll get a split.
-
-A: Day party
-B: All-nighter
-
-#hardmag #lisbonnightlife #clubculture #techno #hardtechno #fastgroove
-```
-</details>
-
-Verificado: caption ok (725 chars, 6 hashtags, 0 mentions) · 1 slide(s) online · story online · website article ok · Instagram accepted the post · Instagram accepted the story
-
 ### segunda, 30/11, 17:00 · Hoje (stories) · ✅ pronto
 **Today in Lisbon & Porto, MON 30** (today)
 
@@ -109,6 +84,31 @@ Verificado: caption ok (830 chars, 5 hashtags, 0 mentions) · 5 slide(s) online 
 
 
 ## Recentes
+### segunda, 30/11, 14:53 · Artistas · 📤 publicado
+**Day party or all-nighter: which wins?** (poll)
+
+<img src="https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-11-30/2026-11-30-poll-day-party-or-all-nighter-1.jpg" width="260">
+
+<details><summary>Legenda</summary>
+
+```
+Some ravers swear the best music only arrives after 4am. Others haven't seen a sunrise from a club since they discovered terraces, daylight and getting home before the metro stops.
+
+Day party: you dance in the sun, see your friends' faces, eat a real dinner after and still make it to work on Monday. A groovy set at 6pm has an energy of its own.
+
+All-nighter: the long build, the dark room and the 6am closing track. Fast groove and hard techno were made for the hours when the pista belongs only to the people who stayed.
+
+Lisbon does both, which is exactly why the malta can't agree. Ask your crew and you'll get a split.
+
+A: Day party
+B: All-nighter
+
+#hardmag #lisbonnightlife #clubculture #techno #hardtechno #fastgroove
+```
+</details>
+
+Verificado: caption ok (725 chars, 6 hashtags, 0 mentions) · 1 slide(s) online · story online · website article ok · Instagram accepted the post · Instagram accepted the story · [ver no Instagram](https://www.instagram.com/hardmag.news/)
+
 ### segunda, 30/11, 12:11 · Almoço · 📤 publicado
 **What makes the perfect closing track?** (poll)
 
@@ -333,31 +333,4 @@ D: My phone, my business
 </details>
 
 Verificado: caption ok (965 chars, 6 hashtags, 0 mentions) · 1 slide(s) online · story online · website article ok · Instagram accepted the post · Instagram accepted the story · [ver no Instagram](https://www.instagram.com/hardmag.news/)
-
-### domingo, 29/11, 15:13 · Artistas · ❌ falhou
-**Lisbon or Porto for a night out?** (poll)
-
-> Erro: redone: stock photo and engagement ask (new rules)
-
-<img src="https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-11-29/2026-11-29-poll-lisbon-or-porto-night-out-1.jpg" width="260">
-
-<details><summary>Legenda</summary>
-
-```
-It's about 300 km of motorway, and it's the oldest argument in Portuguese nightlife. Two cities, two crowds, two ideas of what a good noite looks like, and everyone who's taken the train up or down for a party has an opinion. We want yours. Vote, then tell us in the comments what makes your city's pista hit different: the crowd, the rooms, the sound, the queue, the walk home at sunrise. Living in one and travelling for the other? Tell us why that trip is worth it. And tag the friend from the other city who's going to disagree with you.
-
-A: Lisbon
-B: Porto
-C: Both, same weekend
-D: Wherever the lineup is
-
-Vote with the letter in the comments 👇
-
-📸 WILL POWER, CC BY 2.0, via Wikimedia Commons
-
-#hardmag #lisboa #porto #lisbonnightlife #portonightlife #clubculture
-```
-</details>
-
-Verificado: caption ok (770 chars, 6 hashtags, 0 mentions) · 1 slide(s) online · story online · website article ok · Instagram accepted the post · Instagram accepted the story
 
