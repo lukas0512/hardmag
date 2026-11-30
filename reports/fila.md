@@ -1,33 +1,10 @@
 # HARDMAG: fila de posts
 
-Atualizado segunda, 30/11, 16:55 (hora de Lisboa). Cada post é escrito, revisado pelo editor-chefe, renderizado e testado na API do Instagram até 2 dias antes do horário. No horário, só é publicado.
+Atualizado segunda, 30/11, 19:17 (hora de Lisboa). Cada post é escrito, revisado pelo editor-chefe, renderizado e testado na API do Instagram até 2 dias antes do horário. No horário, só é publicado.
 
-**Prontos:** 3 · **Horários ainda sem post (próximas 24 h):** terça, 01/12, 08:31 Notícias PT, terça, 01/12, 12:24 Almoço, terça, 01/12, 14:48 Artistas, terça, 01/12, 19:57 Cena, terça, 01/12, 22:48 Noite
+**Prontos:** 2 · **Horários ainda sem post (próximas 24 h):** terça, 01/12, 08:31 Notícias PT, terça, 01/12, 12:24 Almoço, terça, 01/12, 14:48 Artistas, terça, 01/12, 19:57 Cena, terça, 01/12, 22:48 Noite
 
 ## Próximos
-### segunda, 30/11, 17:00 · Hoje (stories) · ✅ pronto
-**Today in Lisbon & Porto, MON 30** (today)
-
-
-
-<details><summary>Legenda</summary>
-
-```
-LISBON
-06:00–12:00 · Sandro Martins ®️ / LEEANDRO @ Titanic Sur Mer (by SLAY.LX) · tech house, techno, house · club · €10
-★ 16:00–23:59 · Certain People / Kee_ko / Kaesar @ Carmo Rooftop · house, acid house, dub techno · rooftop · Free
-23:30–06:00 · Heaven @ Zero Lisbon (by Heaven lisboa) · tech house, techno, minimal techno · club · €15
-23:59–06:00 · JÖAH (PT) / SAVO / Mirah (PT) @ Rive Rouge (by Soulset) · tech house, melodic house & techno, house · club · €8
-05:00–11:00 · Billi / YokoO @ Harbour Music Shelter · progressive house, acid house, melodic house & techno · club · €10
-
-PORTO
-23:00–06:00 · Yanamaste / Sepypes @ Gare Porto · deep techno, techno, dub techno · club · Sold out
-★ 23:59–06:06 · Jesus Del Campo / Luis XL Garcia / Nuno Clam / Dj Paul King’s @ Era Uma Vez no Porto... (by Prestige Invictus Music) · techno · club · €30
-```
-</details>
-
-Verificado: 3 stories online
-
 ### segunda, 30/11, 19:26 · Cena · ✅ pronto
 **Earplugs on the dancefloor: always or never?** (poll)
 
@@ -84,6 +61,29 @@ Verificado: caption ok (830 chars, 5 hashtags, 0 mentions) · 5 slide(s) online 
 
 
 ## Recentes
+### segunda, 30/11, 17:00 · Hoje (stories) · 📤 publicado
+**Today in Lisbon & Porto, MON 30** (today)
+
+
+
+<details><summary>Legenda</summary>
+
+```
+LISBON
+06:00–12:00 · Sandro Martins ®️ / LEEANDRO @ Titanic Sur Mer (by SLAY.LX) · tech house, techno, house · club · €10
+★ 16:00–23:59 · Certain People / Kee_ko / Kaesar @ Carmo Rooftop · house, acid house, dub techno · rooftop · Free
+23:30–06:00 · Heaven @ Zero Lisbon (by Heaven lisboa) · tech house, techno, minimal techno · club · €15
+23:59–06:00 · JÖAH (PT) / SAVO / Mirah (PT) @ Rive Rouge (by Soulset) · tech house, melodic house & techno, house · club · €8
+05:00–11:00 · Billi / YokoO @ Harbour Music Shelter · progressive house, acid house, melodic house & techno · club · €10
+
+PORTO
+23:00–06:00 · Yanamaste / Sepypes @ Gare Porto · deep techno, techno, dub techno · club · Sold out
+★ 23:59–06:06 · Jesus Del Campo / Luis XL Garcia / Nuno Clam / Dj Paul King’s @ Era Uma Vez no Porto... (by Prestige Invictus Music) · techno · club · €30
+```
+</details>
+
+Verificado: 3 stories online · [ver no Instagram](https://www.instagram.com/hardmag.news/)
+
 ### segunda, 30/11, 14:53 · Artistas · 📤 publicado
 **Day party or all-nighter: which wins?** (poll)
 
@@ -304,33 +304,4 @@ LISBON
 </details>
 
 Verificado: 1 stories online · [ver no Instagram](https://www.instagram.com/hardmag.news/)
-
-### domingo, 29/11, 15:13 · Artistas · 📤 publicado
-**Phones on the dancefloor: yes or no?** (poll)
-
-<img src="https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-11-29/2026-11-29-poll-phones-on-the-dancefloor-1.jpg" width="260">
-
-<details><summary>Legenda</summary>
-
-```
-In Berlin a sticker over your camera at the door is just part of getting in, and more clubs elsewhere now ask for the same. In Lisbon and Porto it's still mostly up to you, so the pista depends on whoever's standing next to you.
-
-Case for the ban: no screens in your face at the drop, nobody filming you at 5am, and a crowd that actually dances instead of watching the booth.
-
-Case against: those clips are how half of us found our favourite fast groove DJ, how small parties fill up, and how you find your crew at 4am. Plenty of malta just want to choose for themselves.
-
-There's a middle ground too: one clip and then the phone goes away. Or no filming at all, but messages are fine.
-
-Our take: the sound is getting harder and faster, and there are more phones up in the air. Something has to give.
-
-A: Ban them, sticker lenses
-B: One clip, then pocket
-C: No filming, texting fine
-D: My phone, my business
-
-#hardmag #clubculture #lisbon #porto #techno #hardtechno
-```
-</details>
-
-Verificado: caption ok (965 chars, 6 hashtags, 0 mentions) · 1 slide(s) online · story online · website article ok · Instagram accepted the post · Instagram accepted the story · [ver no Instagram](https://www.instagram.com/hardmag.news/)
 
