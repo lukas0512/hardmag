@@ -1,5 +1,24 @@
 {
-  "lastRun": "2026-11-30T09:37:20.993Z",
-  "trends": "euribor (200+), moto2 (200+), ministério (100+), revisão constitucional (100+), alasca (500+), dinheiro (500+), santarém (200+), charles leclerc (100+), warriors - clippers (100+), mãe (1000+)",
-  "stories": []
+  "lastRun": "2026-11-30T13:37:45.005Z",
+  "trends": "ruben amorim (500+), rob lowe (100+), eco - economia online (500+), prestação (1000+), medicamento (500+), azeite (200+), idealista (2000+), casal (500+), aposentadoria (2000+), juan amador (5000+)",
+  "stories": [
+    {
+      "title": "The Prodigy sagen Europa-Konzerte ab: Ärztlicher Rat führt zum Tour-Abbruch",
+      "url": "https://groove.de/2026/11/30/the-prodigy-sagt-europa-konzerte-ab-aerztlicher-rat-fuehrt-zum-tour-abbruch/",
+      "source": "Groove",
+      "published": "2026-11-30T12:54:01.000Z",
+      "summary": "The Prodigy have cancelled the remaining dates of their European tour for health reasons on medical advice: Prague and Vienna (announced the week before), then Amsterdam and Brussels, which was meant to be the tour finale. Düsseldorf, Stuttgart and Berlin went ahead; Liam Howlett and Maxim said the decision was beyond their control. Refunds are handled via points of sale or email, and 2027 dates including Rock am Ring and Rock im Park are unaffected.",
+      "portugal": false,
+      "image": "https://groove.de/wp-content/uploads/2026/11/SaveInta.com_626787506_18383662624156447_1496374906479202873_n.jpg"
+    },
+    {
+      "title": "Superbloom findet nicht statt: München verliert Festival für rund 60.000 Besuchende",
+      "url": "https://groove.de/2026/11/30/superbloom-findet-nicht-statt-muenchen-verliert-festival",
+      "source": "Groove",
+      "published": "2026-11-30T13:15:20.000Z",
+      "summary": "Berlin agency Goodlive says Munich's Superbloom festival, a pop/EDM event running since 2022 that drew around 60,000 visitors in 2025, will not take place from 2027 because of extensive renovation work at the Olympiapark, expected to last until about 2030. Festival director Fruzsina Szép told the Süddeutsche Zeitung that relocating is not an option for now; a return after the renovations is not ruled out, but there are no concrete plans.",
+      "portugal": false,
+      "image": "https://groove.de/wp-content/uploads/2026/11/SaveInta.com_785677976_18132085753726450_7230886866082822782_n.jpg"
+    }
+  ]
 }
