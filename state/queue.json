@@ -3605,5 +3605,68 @@
     ],
     "previewMsgId": 114,
     "previewFor": "2026-11-30T10:01:41.285Z"
+  },
+  {
+    "key": "2026-11-30-pt-scene",
+    "day": "2026-11-30",
+    "slot": "pt-scene",
+    "at": "2026-11-30T19:26:00.000Z",
+    "status": "ready",
+    "preparedAt": "2026-11-30T11:43:05.495Z",
+    "headline": "Earplugs on the dancefloor: always or never?",
+    "kind": "poll",
+    "urls": [
+      "https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-11-30/2026-11-30-poll-earplugs-or-not-1.jpg"
+    ],
+    "storyUrl": "https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-11-30/2026-11-30-poll-earplugs-or-not-story.jpg",
+    "caption": "The WHO's safe-listening standard for venues and events (2022) sets a limit of 100 dB averaged over 15 minutes. A loud room at peak time can go past that, and you're on the pista for hours, not 15 minutes.\n\nThe case for plugs: filtered earplugs turn the volume down without wrecking the mix. You still hear the hi-hats and still feel the kick in your chest, and Monday doesn't come with a ringing in your ears. Tinnitus doesn't go away, and DJs and producers need their ears for work.\n\nThe case against: a lot of malta say plugs dull the experience. They feel the system is part of the night, the sound designer tuned it for a reason, and the rush when the bass comes back in after a breakdown isn't the same at a lower level.\n\nSomewhere in between are the people who own three pairs and leave every one of them at home.\n\nOur take: the 6am closing track sounds better when you can still hear it at 40.\n\nA: Always, every night\nB: Only in loud rooms\nC: Never, I want it all\nD: Forgot them again\n\n#hardmag #clubculture #techno #hardtechno #fastgroove #bouncy",
+    "handles": [],
+    "article": {
+      "slug": "2026-11-30-poll-earplugs-or-not",
+      "kicker": "COMMUNITY POLL",
+      "headline": "Earplugs on the dancefloor: always or never?",
+      "highlight": [],
+      "standfirst": "The WHO's safe-listening standard for venues and events (2022) sets a limit of 100 dB averaged over 15 minutes. A loud room at peak time can go past that, and you're on the pista for hours, not 15 minutes.\n\nThe case for plugs: filtered earplugs turn the volume down without wrecking the mix. You still hear the hi-hats and still feel the kick in your chest, and Monday doesn't come with a ringing in your ears. Tinnitus doesn't go away, and DJs and producers need their ears for work.\n\nThe case against: a lot of malta say plugs dull the experience. They feel the system is part of the night, the sound designer tuned it for a reason, and the rush when the bass comes back in after a breakdown isn't the same at a lower level.\n\nSomewhere in between are the people who own three pairs and leave every one of them at home.\n\nOur take: the 6am closing track sounds better when you can still hear it at 40.",
+      "body": [
+        "The WHO's safe-listening standard for venues and events (2022) sets a limit of 100 dB averaged over 15 minutes. A loud room at peak time can go past that, and you're on the pista for hours, not 15 minutes.\n\nThe case for plugs: filtered earplugs turn the volume down without wrecking the mix. You still hear the hi-hats and still feel the kick in your chest, and Monday doesn't come with a ringing in your ears. Tinnitus doesn't go away, and DJs and producers need their ears for work.\n\nThe case against: a lot of malta say plugs dull the experience. They feel the system is part of the night, the sound designer tuned it for a reason, and the rush when the bass comes back in after a breakdown isn't the same at a lower level.\n\nSomewhere in between are the people who own three pairs and leave every one of them at home.\n\nOur take: the 6am closing track sounds better when you can still hear it at 40.",
+        "A: Always, every night",
+        "B: Only in loud rooms",
+        "C: Never, I want it all",
+        "D: Forgot them again"
+      ],
+      "source": "HARDMAG",
+      "sourceUrl": "https://www.instagram.com/hardmag.news/",
+      "hashtags": [
+        "hardmag",
+        "clubculture",
+        "techno",
+        "hardtechno",
+        "fastgroove",
+        "bouncy",
+        "lisboa",
+        "porto",
+        "ravers",
+        "hearingprotection"
+      ],
+      "issue": 58,
+      "beat": "pt",
+      "slot": "poll"
+    },
+    "posted": {
+      "id": "poll-2026-11-30",
+      "url": "https://hardmag.pt/news/2026-11-30-poll-earplugs-or-not/",
+      "title": "Earplugs on the dancefloor: always or never?",
+      "headline": "Earplugs on the dancefloor: always or never?",
+      "source": "HARDMAG",
+      "slug": "2026-11-30-poll-earplugs-or-not"
+    },
+    "checks": [
+      "caption ok (1055 chars, 6 hashtags, 0 mentions)",
+      "1 slide(s) online",
+      "story online",
+      "website article ok",
+      "Instagram accepted the post",
+      "Instagram accepted the story"
+    ]
   }
 ]

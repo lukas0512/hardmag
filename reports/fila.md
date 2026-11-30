@@ -1,8 +1,8 @@
 # HARDMAG: fila de posts
 
-Atualizado segunda, 30/11, 11:14 (hora de Lisboa). Cada post é escrito, revisado pelo editor-chefe, renderizado e testado na API do Instagram até 2 dias antes do horário. No horário, só é publicado.
+Atualizado segunda, 30/11, 11:43 (hora de Lisboa). Cada post é escrito, revisado pelo editor-chefe, renderizado e testado na API do Instagram até 2 dias antes do horário. No horário, só é publicado.
 
-**Prontos:** 2 · **Horários ainda sem post (próximas 24 h):** segunda, 30/11, 19:26 Cena, segunda, 30/11, 22:27 Noite, terça, 01/12, 08:31 Notícias PT, terça, 01/12, 12:24 Almoço, terça, 01/12, 14:48 Artistas, terça, 01/12, 19:57 Cena, terça, 01/12, 22:48 Noite
+**Prontos:** 3 · **Horários ainda sem post (próximas 24 h):** segunda, 30/11, 22:27 Noite, terça, 01/12, 08:31 Notícias PT, terça, 01/12, 12:24 Almoço, terça, 01/12, 14:48 Artistas, terça, 01/12, 19:57 Cena, terça, 01/12, 22:48 Noite
 
 ## Próximos
 ### segunda, 30/11, 12:11 · Almoço · ✅ pronto
@@ -60,6 +60,35 @@ B: All-nighter
 </details>
 
 Verificado: caption ok (725 chars, 6 hashtags, 0 mentions) · 1 slide(s) online · story online · website article ok · Instagram accepted the post · Instagram accepted the story
+
+### segunda, 30/11, 19:26 · Cena · ✅ pronto
+**Earplugs on the dancefloor: always or never?** (poll)
+
+<img src="https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-11-30/2026-11-30-poll-earplugs-or-not-1.jpg" width="260">
+
+<details><summary>Legenda</summary>
+
+```
+The WHO's safe-listening standard for venues and events (2022) sets a limit of 100 dB averaged over 15 minutes. A loud room at peak time can go past that, and you're on the pista for hours, not 15 minutes.
+
+The case for plugs: filtered earplugs turn the volume down without wrecking the mix. You still hear the hi-hats and still feel the kick in your chest, and Monday doesn't come with a ringing in your ears. Tinnitus doesn't go away, and DJs and producers need their ears for work.
+
+The case against: a lot of malta say plugs dull the experience. They feel the system is part of the night, the sound designer tuned it for a reason, and the rush when the bass comes back in after a breakdown isn't the same at a lower level.
+
+Somewhere in between are the people who own three pairs and leave every one of them at home.
+
+Our take: the 6am closing track sounds better when you can still hear it at 40.
+
+A: Always, every night
+B: Only in loud rooms
+C: Never, I want it all
+D: Forgot them again
+
+#hardmag #clubculture #techno #hardtechno #fastgroove #bouncy
+```
+</details>
+
+Verificado: caption ok (1055 chars, 6 hashtags, 0 mentions) · 1 slide(s) online · story online · website article ok · Instagram accepted the post · Instagram accepted the story
 
 
 ## Recentes
