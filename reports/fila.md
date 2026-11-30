@@ -1,8 +1,8 @@
 # HARDMAG: fila de posts
 
-Atualizado segunda, 30/11, 14:14 (hora de Lisboa). Cada post é escrito, revisado pelo editor-chefe, renderizado e testado na API do Instagram até 2 dias antes do horário. No horário, só é publicado.
+Atualizado segunda, 30/11, 14:17 (hora de Lisboa). Cada post é escrito, revisado pelo editor-chefe, renderizado e testado na API do Instagram até 2 dias antes do horário. No horário, só é publicado.
 
-**Prontos:** 2 · **Horários ainda sem post (próximas 24 h):** segunda, 30/11, 22:27 Noite, terça, 01/12, 08:31 Notícias PT, terça, 01/12, 12:24 Almoço, terça, 01/12, 14:48 Artistas, terça, 01/12, 19:57 Cena, terça, 01/12, 22:48 Noite
+**Prontos:** 3 · **Horários ainda sem post (próximas 24 h):** segunda, 30/11, 22:27 Noite, terça, 01/12, 08:31 Notícias PT, terça, 01/12, 12:24 Almoço, terça, 01/12, 14:48 Artistas, terça, 01/12, 19:57 Cena, terça, 01/12, 22:48 Noite
 
 ## Próximos
 ### segunda, 30/11, 14:53 · Artistas · ✅ pronto
@@ -29,6 +29,29 @@ B: All-nighter
 </details>
 
 Verificado: caption ok (725 chars, 6 hashtags, 0 mentions) · 1 slide(s) online · story online · website article ok · Instagram accepted the post · Instagram accepted the story
+
+### segunda, 30/11, 17:00 · Hoje (stories) · ✅ pronto
+**Today in Lisbon & Porto, MON 30** (today)
+
+
+
+<details><summary>Legenda</summary>
+
+```
+LISBON
+06:00–12:00 · Sandro Martins ®️ / LEEANDRO @ Titanic Sur Mer (by SLAY.LX) · tech house, techno, house · club · €10
+★ 16:00–23:59 · Certain People / Kee_ko / Kaesar @ Carmo Rooftop · house, acid house, dub techno · rooftop · Free
+23:30–06:00 · Heaven @ Zero Lisbon (by Heaven lisboa) · tech house, techno, minimal techno · club · €15
+23:59–06:00 · JÖAH (PT) / SAVO / Mirah (PT) @ Rive Rouge (by Soulset) · tech house, melodic house & techno, house · club · €8
+05:00–11:00 · Billi / YokoO @ Harbour Music Shelter · progressive house, acid house, melodic house & techno · club · €10
+
+PORTO
+23:00–06:00 · Yanamaste / Sepypes @ Gare Porto · deep techno, techno, dub techno · club · Sold out
+★ 23:59–06:06 · Jesus Del Campo / Luis XL Garcia / Nuno Clam / Dj Paul King’s @ Era Uma Vez no Porto... (by Prestige Invictus Music) · techno · club · €30
+```
+</details>
+
+Verificado: 3 stories online
 
 ### segunda, 30/11, 19:26 · Cena · ✅ pronto
 **Earplugs on the dancefloor: always or never?** (poll)
