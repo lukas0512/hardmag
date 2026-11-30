@@ -3408,5 +3408,67 @@
     },
     "checks": [],
     "error": "caption too long (2490/2200)"
+  },
+  {
+    "key": "2026-11-30-pt-news",
+    "day": "2026-11-30",
+    "slot": "pt-news",
+    "at": "2026-11-30T08:56:00.000Z",
+    "status": "ready",
+    "preparedAt": "2026-11-30T01:40:16.265Z",
+    "headline": "What time should the club close?",
+    "kind": "poll",
+    "urls": [
+      "https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-11-30/2026-11-30-poll-ideal-closing-time-1.jpg"
+    ],
+    "storyUrl": "https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-11-30/2026-11-30-poll-ideal-closing-time-story.jpg",
+    "caption": "Every noite ends with the same fight: one half of your crew is ready for a bifana and bed, the other half is still waiting for the closing track.\n\nThe case for an earlier close: the peak-time hours are the hours that count. Short nights keep the energy dense, the crowd sharp and the Monday survivable. Nobody's best memory happens at 9am in a half-empty room.\n\nThe case for a late close: the best sets often start once the tourists leave. Long nights give a DJ room to build, and the people still on the floor after sunrise are the ones who really came to dance.\n\nOur take: you only find out which side you're on once the lights come up and you either feel relief or betrayal.\n\nA: 4am, then bed\nB: 6am, lights on\nC: 8am, sunglasses out\nD: Whenever the pista empties\n\n#hardmag #lisbonnightlife #clubculture #techno #hardtechno #fastgroove",
+    "handles": [],
+    "article": {
+      "slug": "2026-11-30-poll-ideal-closing-time",
+      "kicker": "COMMUNITY POLL",
+      "headline": "What time should the club close?",
+      "highlight": [],
+      "standfirst": "Every noite ends with the same fight: one half of your crew is ready for a bifana and bed, the other half is still waiting for the closing track.\n\nThe case for an earlier close: the peak-time hours are the hours that count. Short nights keep the energy dense, the crowd sharp and the Monday survivable. Nobody's best memory happens at 9am in a half-empty room.\n\nThe case for a late close: the best sets often start once the tourists leave. Long nights give a DJ room to build, and the people still on the floor after sunrise are the ones who really came to dance.\n\nOur take: you only find out which side you're on once the lights come up and you either feel relief or betrayal.",
+      "body": [
+        "Every noite ends with the same fight: one half of your crew is ready for a bifana and bed, the other half is still waiting for the closing track.\n\nThe case for an earlier close: the peak-time hours are the hours that count. Short nights keep the energy dense, the crowd sharp and the Monday survivable. Nobody's best memory happens at 9am in a half-empty room.\n\nThe case for a late close: the best sets often start once the tourists leave. Long nights give a DJ room to build, and the people still on the floor after sunrise are the ones who really came to dance.\n\nOur take: you only find out which side you're on once the lights come up and you either feel relief or betrayal.",
+        "A: 4am, then bed",
+        "B: 6am, lights on",
+        "C: 8am, sunglasses out",
+        "D: Whenever the pista empties"
+      ],
+      "source": "HARDMAG",
+      "sourceUrl": "https://www.instagram.com/hardmag.news/",
+      "hashtags": [
+        "hardmag",
+        "lisbonnightlife",
+        "clubculture",
+        "techno",
+        "hardtechno",
+        "fastgroove",
+        "bouncy",
+        "portugal",
+        "rave"
+      ],
+      "issue": 55,
+      "beat": "pt",
+      "slot": "poll"
+    },
+    "posted": {
+      "id": "poll-2026-11-30",
+      "url": "https://hardmag.pt/news/2026-11-30-poll-ideal-closing-time/",
+      "title": "What time should the club close?",
+      "headline": "What time should the club close?",
+      "source": "HARDMAG",
+      "slug": "2026-11-30-poll-ideal-closing-time"
+    },
+    "checks": [
+      "caption ok (838 chars, 6 hashtags, 0 mentions)",
+      "1 slide(s) online",
+      "story online",
+      "website article ok",
+      "Instagram accepted the post",
+      "Instagram accepted the story"
+    ]
   }
 ]
