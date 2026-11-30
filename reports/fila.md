@@ -1,39 +1,11 @@
 # HARDMAG: fila de posts
 
-Atualizado domingo, 29/11, 21:34 (hora de Lisboa). Cada post é escrito, revisado pelo editor-chefe, renderizado e testado na API do Instagram até 2 dias antes do horário. No horário, só é publicado.
+Atualizado segunda, 30/11, 00:34 (hora de Lisboa). Cada post é escrito, revisado pelo editor-chefe, renderizado e testado na API do Instagram até 2 dias antes do horário. No horário, só é publicado.
 
-**Prontos:** 1 · **Horários ainda sem post (próximas 24 h):** segunda, 30/11, 08:56 Notícias PT, segunda, 30/11, 12:11 Almoço, segunda, 30/11, 14:53 Artistas, segunda, 30/11, 19:26 Cena, segunda, 30/11, 22:27 Noite
+**Prontos:** 0 · **Horários ainda sem post (próximas 24 h):** segunda, 30/11, 08:56 Notícias PT, segunda, 30/11, 12:11 Almoço, segunda, 30/11, 14:53 Artistas, segunda, 30/11, 19:26 Cena, segunda, 30/11, 22:27 Noite, terça, 01/12, 08:31 Notícias PT, terça, 01/12, 12:24 Almoço, terça, 01/12, 14:48 Artistas, terça, 01/12, 19:57 Cena, terça, 01/12, 22:48 Noite
 
 ## Próximos
-### domingo, 29/11, 22:27 · Noite · ✅ pronto
-**Raving solo or with your crew?** (poll)
-
-<img src="https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-11-29/2026-11-29-poll-alone-or-with-your-crew-1.jpg" width="260">
-
-<details><summary>Legenda</summary>
-
-```
-Ask anyone who has been at the front at 6am and half of them showed up alone.
-
-The case for solo: nobody wants to leave at 3am, nobody's stuck in the cloakroom queue, and you follow the set instead of the group chat. You dance however you want and nobody sees you.
-
-The case for the crew: the noite starts at the pre-drinks and ends at the bakery. Someone watches your drink, someone gets you home, and the drop where everyone loses it at once only feels that good because they're next to you.
-
-Then there's the middle option: you all walk in together, the crew splits up by the second hour, and you find each other again at the closing track.
-
-Our take: the best pistas run on both. The solo regulars keep the energy steady, the crews make the noise.
-
-A: Solo, always
-B: Crew or nothing
-C: Arrive together, end solo
-D: Depends on the lineup
-
-#hardmag #clubculture #lisboa #porto #techno #hardtechno
-```
-</details>
-
-Verificado: caption ok (899 chars, 6 hashtags, 0 mentions) · 1 slide(s) online · story online · website article ok · Instagram accepted the post · Instagram accepted the story
-
+_Nada na fila agora._
 
 ## Recentes
 ### segunda, 30/11, 12:11 · Almoço · ❌ falhou
@@ -96,6 +68,35 @@ Tickets on Shotgun.
 </details>
 
 Verificado: –
+
+### domingo, 29/11, 22:27 · Noite · 📤 publicado
+**Raving solo or with your crew?** (poll)
+
+<img src="https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-11-29/2026-11-29-poll-alone-or-with-your-crew-1.jpg" width="260">
+
+<details><summary>Legenda</summary>
+
+```
+Ask anyone who has been at the front at 6am and half of them showed up alone.
+
+The case for solo: nobody wants to leave at 3am, nobody's stuck in the cloakroom queue, and you follow the set instead of the group chat. You dance however you want and nobody sees you.
+
+The case for the crew: the noite starts at the pre-drinks and ends at the bakery. Someone watches your drink, someone gets you home, and the drop where everyone loses it at once only feels that good because they're next to you.
+
+Then there's the middle option: you all walk in together, the crew splits up by the second hour, and you find each other again at the closing track.
+
+Our take: the best pistas run on both. The solo regulars keep the energy steady, the crews make the noise.
+
+A: Solo, always
+B: Crew or nothing
+C: Arrive together, end solo
+D: Depends on the lineup
+
+#hardmag #clubculture #lisboa #porto #techno #hardtechno
+```
+</details>
+
+Verificado: caption ok (899 chars, 6 hashtags, 0 mentions) · 1 slide(s) online · story online · website article ok · Instagram accepted the post · Instagram accepted the story · [ver no Instagram](https://www.instagram.com/hardmag.news/)
 
 ### domingo, 29/11, 19:26 · Cena · 📤 publicado
 **When do you actually walk into the club?** (poll)
@@ -250,29 +251,4 @@ Source: Correio da Manhã
 </details>
 
 Verificado: caption ok (858 chars, 5 hashtags, 0 mentions) · 2 slide(s) online · video online · story online · website article ok · Instagram accepted the post (with motion cover) · Instagram accepted the story · [ver no Instagram](https://www.instagram.com/hardmag.news/)
-
-### sábado, 28/11, 22:33 · Noite · 📤 publicado
-**What ruins a night out fastest?** (poll)
-
-<img src="https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-11-28/2026-11-28-poll-what-ruins-a-night-1.jpg" width="260">
-
-<details><summary>Legenda</summary>
-
-```
-You've waited all week, the lineup's good, your crew showed up on time for once. And then one thing goes wrong and kills the whole noite. We all have that one thing, and it's rarely the DJ. Whether you're into fast groove, bouncy, hard techno or a long house set, this one's for everyone who's been on a pista in Lisbon, Porto or anywhere else. Vote, then tell us in the comments about the night that got ruined, where it happened (no names needed if you'd rather not) and what the club could have done differently. Bonus points if you've got a fix nobody's tried yet. Tag the friend who was there with you.
-
-A: Phones in the air
-B: Weak sound system
-C: Endless queue
-D: Packed, no space
-
-Vote with the letter in the comments 👇
-
-📸 Ricardo Liberato, CC BY-SA 2.0, via Wikimedia Commons
-
-#hardmag #clubculture #lisbonnightlife #portonightlife #techno #hardtechno
-```
-</details>
-
-Verificado: caption ok (862 chars, 6 hashtags, 0 mentions) · 1 slide(s) online · story online · website article ok · Instagram accepted the post · Instagram accepted the story · [ver no Instagram](https://www.instagram.com/hardmag.news/)
 
