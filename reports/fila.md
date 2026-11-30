@@ -1,41 +1,10 @@
 # HARDMAG: fila de posts
 
-Atualizado segunda, 30/11, 11:43 (hora de Lisboa). Cada post é escrito, revisado pelo editor-chefe, renderizado e testado na API do Instagram até 2 dias antes do horário. No horário, só é publicado.
+Atualizado segunda, 30/11, 14:14 (hora de Lisboa). Cada post é escrito, revisado pelo editor-chefe, renderizado e testado na API do Instagram até 2 dias antes do horário. No horário, só é publicado.
 
-**Prontos:** 3 · **Horários ainda sem post (próximas 24 h):** segunda, 30/11, 22:27 Noite, terça, 01/12, 08:31 Notícias PT, terça, 01/12, 12:24 Almoço, terça, 01/12, 14:48 Artistas, terça, 01/12, 19:57 Cena, terça, 01/12, 22:48 Noite
+**Prontos:** 2 · **Horários ainda sem post (próximas 24 h):** segunda, 30/11, 22:27 Noite, terça, 01/12, 08:31 Notícias PT, terça, 01/12, 12:24 Almoço, terça, 01/12, 14:48 Artistas, terça, 01/12, 19:57 Cena, terça, 01/12, 22:48 Noite
 
 ## Próximos
-### segunda, 30/11, 12:11 · Almoço · ✅ pronto
-**What makes the perfect closing track?** (poll)
-
-<img src="https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-11-30/2026-11-30-poll-perfect-closing-track-1.jpg" width="260">
-
-<details><summary>Legenda</summary>
-
-```
-The lights come up and one record decides how the whole night gets remembered. Every DJ handles that last slot differently, and the pista is split too.
-
-The classic: a whole room singing a riff it already knows. That's the moment you talk about on the walk home. The critics say it's the safe choice.
-
-Slowing it down: the BPM drops, the groove loosens and you get time to breathe after hours at full speed. The critics say it lets the energy drain away before the end.
-
-Peak time, one last time: no comedown, keep it fast and hard right to the end. Fast groove and hard techno crowds swear by it. The critics say it's a cliff edge, not an ending.
-
-The unreleased ID: something nobody in the room has heard, and the last thing you Shazam before your phone dies. The critics say an ending should feel familiar, not leave you guessing.
-
-Our take: every one of these works at 6am. What doesn't is a closer that feels like it came from a different night.
-
-A: A classic everyone knows
-B: Slow it right down
-C: Peak time, one last time
-D: An unreleased ID
-
-#hardmag #closingtrack #fastgroove #bouncy #hardtechno #techno
-```
-</details>
-
-Verificado: caption ok (1113 chars, 6 hashtags, 0 mentions) · 1 slide(s) online · story online · website article ok · Instagram accepted the post · Instagram accepted the story
-
 ### segunda, 30/11, 14:53 · Artistas · ✅ pronto
 **Day party or all-nighter: which wins?** (poll)
 
@@ -92,6 +61,37 @@ Verificado: caption ok (1055 chars, 6 hashtags, 0 mentions) · 1 slide(s) online
 
 
 ## Recentes
+### segunda, 30/11, 12:11 · Almoço · 📤 publicado
+**What makes the perfect closing track?** (poll)
+
+<img src="https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-11-30/2026-11-30-poll-perfect-closing-track-1.jpg" width="260">
+
+<details><summary>Legenda</summary>
+
+```
+The lights come up and one record decides how the whole night gets remembered. Every DJ handles that last slot differently, and the pista is split too.
+
+The classic: a whole room singing a riff it already knows. That's the moment you talk about on the walk home. The critics say it's the safe choice.
+
+Slowing it down: the BPM drops, the groove loosens and you get time to breathe after hours at full speed. The critics say it lets the energy drain away before the end.
+
+Peak time, one last time: no comedown, keep it fast and hard right to the end. Fast groove and hard techno crowds swear by it. The critics say it's a cliff edge, not an ending.
+
+The unreleased ID: something nobody in the room has heard, and the last thing you Shazam before your phone dies. The critics say an ending should feel familiar, not leave you guessing.
+
+Our take: every one of these works at 6am. What doesn't is a closer that feels like it came from a different night.
+
+A: A classic everyone knows
+B: Slow it right down
+C: Peak time, one last time
+D: An unreleased ID
+
+#hardmag #closingtrack #fastgroove #bouncy #hardtechno #techno
+```
+</details>
+
+Verificado: caption ok (1113 chars, 6 hashtags, 0 mentions) · 1 slide(s) online · story online · website article ok · Instagram accepted the post · Instagram accepted the story · [ver no Instagram](https://www.instagram.com/hardmag.news/)
+
 ### segunda, 30/11, 12:11 · Almoço · ❌ falhou
 **This week in Lisbon & Porto, 30 Nov – 6 Dec** (agenda)
 
@@ -312,29 +312,4 @@ Vote with the letter in the comments 👇
 </details>
 
 Verificado: caption ok (770 chars, 6 hashtags, 0 mentions) · 1 slide(s) online · story online · website article ok · Instagram accepted the post · Instagram accepted the story
-
-### domingo, 29/11, 12:02 · Almoço · 📤 publicado
-**Joana Vasconcelos used to work the door at Lux** (news)
-
-<img src="https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-11-29/2026-11-29-joana-vasconcelos-used-to-work-the-door-at-lux-1.jpg" width="260"> <img src="https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-11-29/2026-11-29-joana-vasconcelos-used-to-work-the-door-at-lux-2.jpg" width="130"> <img src="https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-11-29/2026-11-29-joana-vasconcelos-used-to-work-the-door-at-lux-3.jpg" width="130"> <img src="https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-11-29/2026-11-29-joana-vasconcelos-used-to-work-the-door-at-lux-4.jpg" width="130"> <img src="https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-11-29/2026-11-29-joana-vasconcelos-used-to-work-the-door-at-lux-5.jpg" width="130">
-
-<details><summary>Legenda</summary>
-
-```
-Before the 45 to 48 exhibitions a year, Joana Vasconcelos worked the door at @luxfragil.
-
-She took the job to pay the bills and fund her first pieces, and Manuel Reis picked her for her karate. On Alta Definição she recalled one particularly dangerous night around 6am: a very drunk woman, a smashed bottle, and everyone else had already tried to get her out. Vasconcelos talked her down ("the sun is outside, we all need to go home"), took her free hand and walked her out.
-
-HARDMAG's take: Reis put a future major artist on his door team, and later brought her back to show her work. At Lux the art and the noite were never far apart.
-
-Full story → hardmag.pt/news/2026-11-29-joana-vasconcelos-used-to-work-the-door-at-lux/ (link in bio)
-
-Source: Dioguinho
-📸 via Dioguinho
-
-#luxfragil #lisboa #clubculture #nightlife #joanavasconcelos
-```
-</details>
-
-Verificado: caption ok (924 chars, 5 hashtags, 1 mentions) · 5 slide(s) online · video online · story online · website article ok · Instagram accepted the post (with motion cover) · Instagram accepted the story · [ver no Instagram](https://www.instagram.com/hardmag.news/)
 

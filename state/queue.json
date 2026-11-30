@@ -3481,7 +3481,7 @@
     "day": "2026-11-30",
     "slot": "pt-midday",
     "at": "2026-11-30T12:11:00.000Z",
-    "status": "ready",
+    "status": "posted",
     "preparedAt": "2026-11-30T09:41:34.667Z",
     "headline": "What makes the perfect closing track?",
     "kind": "poll",
@@ -3542,7 +3542,9 @@
     ],
     "previewMsgId": 110,
     "previewFor": "2026-11-30T09:41:34.667Z",
-    "reminded": true
+    "reminded": true,
+    "igMediaId": "18076762868593521",
+    "publishedAt": "2026-11-30T14:14:42.601Z"
   },
   {
     "key": "2026-11-30-pt-artists",
