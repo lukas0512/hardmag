@@ -1,8 +1,8 @@
 # HARDMAG: fila de posts
 
-Atualizado segunda, 30/11, 09:41 (hora de Lisboa). Cada post é escrito, revisado pelo editor-chefe, renderizado e testado na API do Instagram até 2 dias antes do horário. No horário, só é publicado.
+Atualizado segunda, 30/11, 10:01 (hora de Lisboa). Cada post é escrito, revisado pelo editor-chefe, renderizado e testado na API do Instagram até 2 dias antes do horário. No horário, só é publicado.
 
-**Prontos:** 2 · **Horários ainda sem post (próximas 24 h):** segunda, 30/11, 14:53 Artistas, segunda, 30/11, 19:26 Cena, segunda, 30/11, 22:27 Noite, terça, 01/12, 08:31 Notícias PT, terça, 01/12, 12:24 Almoço, terça, 01/12, 14:48 Artistas, terça, 01/12, 19:57 Cena, terça, 01/12, 22:48 Noite
+**Prontos:** 3 · **Horários ainda sem post (próximas 24 h):** segunda, 30/11, 19:26 Cena, segunda, 30/11, 22:27 Noite, terça, 01/12, 08:31 Notícias PT, terça, 01/12, 12:24 Almoço, terça, 01/12, 14:48 Artistas, terça, 01/12, 19:57 Cena, terça, 01/12, 22:48 Noite
 
 ## Próximos
 ### segunda, 30/11, 08:56 · Notícias PT · ✅ pronto
@@ -62,6 +62,31 @@ D: An unreleased ID
 </details>
 
 Verificado: caption ok (1113 chars, 6 hashtags, 0 mentions) · 1 slide(s) online · story online · website article ok · Instagram accepted the post · Instagram accepted the story
+
+### segunda, 30/11, 14:53 · Artistas · ✅ pronto
+**Day party or all-nighter: which wins?** (poll)
+
+<img src="https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-11-30/2026-11-30-poll-day-party-or-all-nighter-1.jpg" width="260">
+
+<details><summary>Legenda</summary>
+
+```
+Some ravers swear the best music only arrives after 4am. Others haven't seen a sunrise from a club since they discovered terraces, daylight and getting home before the metro stops.
+
+Day party: you dance in the sun, see your friends' faces, eat a real dinner after and still make it to work on Monday. A groovy set at 6pm has an energy of its own.
+
+All-nighter: the long build, the dark room and the 6am closing track. Fast groove and hard techno were made for the hours when the pista belongs only to the people who stayed.
+
+Lisbon does both, which is exactly why the malta can't agree. Ask your crew and you'll get a split.
+
+A: Day party
+B: All-nighter
+
+#hardmag #lisbonnightlife #clubculture #techno #hardtechno #fastgroove
+```
+</details>
+
+Verificado: caption ok (725 chars, 6 hashtags, 0 mentions) · 1 slide(s) online · story online · website article ok · Instagram accepted the post · Instagram accepted the story
 
 
 ## Recentes

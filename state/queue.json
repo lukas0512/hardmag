@@ -3540,5 +3540,66 @@
     ],
     "previewMsgId": 110,
     "previewFor": "2026-11-30T09:41:34.667Z"
+  },
+  {
+    "key": "2026-11-30-pt-artists",
+    "day": "2026-11-30",
+    "slot": "pt-artists",
+    "at": "2026-11-30T14:53:00.000Z",
+    "status": "ready",
+    "preparedAt": "2026-11-30T10:01:41.285Z",
+    "headline": "Day party or all-nighter: which wins?",
+    "kind": "poll",
+    "urls": [
+      "https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-11-30/2026-11-30-poll-day-party-or-all-nighter-1.jpg"
+    ],
+    "storyUrl": "https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-11-30/2026-11-30-poll-day-party-or-all-nighter-story.jpg",
+    "caption": "Some ravers swear the best music only arrives after 4am. Others haven't seen a sunrise from a club since they discovered terraces, daylight and getting home before the metro stops.\n\nDay party: you dance in the sun, see your friends' faces, eat a real dinner after and still make it to work on Monday. A groovy set at 6pm has an energy of its own.\n\nAll-nighter: the long build, the dark room and the 6am closing track. Fast groove and hard techno were made for the hours when the pista belongs only to the people who stayed.\n\nLisbon does both, which is exactly why the malta can't agree. Ask your crew and you'll get a split.\n\nA: Day party\nB: All-nighter\n\n#hardmag #lisbonnightlife #clubculture #techno #hardtechno #fastgroove",
+    "handles": [],
+    "article": {
+      "slug": "2026-11-30-poll-day-party-or-all-nighter",
+      "kicker": "COMMUNITY POLL",
+      "headline": "Day party or all-nighter: which wins?",
+      "highlight": [],
+      "standfirst": "Some ravers swear the best music only arrives after 4am. Others haven't seen a sunrise from a club since they discovered terraces, daylight and getting home before the metro stops.\n\nDay party: you dance in the sun, see your friends' faces, eat a real dinner after and still make it to work on Monday. A groovy set at 6pm has an energy of its own.\n\nAll-nighter: the long build, the dark room and the 6am closing track. Fast groove and hard techno were made for the hours when the pista belongs only to the people who stayed.\n\nLisbon does both, which is exactly why the malta can't agree. Ask your crew and you'll get a split.",
+      "body": [
+        "Some ravers swear the best music only arrives after 4am. Others haven't seen a sunrise from a club since they discovered terraces, daylight and getting home before the metro stops.\n\nDay party: you dance in the sun, see your friends' faces, eat a real dinner after and still make it to work on Monday. A groovy set at 6pm has an energy of its own.\n\nAll-nighter: the long build, the dark room and the 6am closing track. Fast groove and hard techno were made for the hours when the pista belongs only to the people who stayed.\n\nLisbon does both, which is exactly why the malta can't agree. Ask your crew and you'll get a split.",
+        "A: Day party",
+        "B: All-nighter"
+      ],
+      "source": "HARDMAG",
+      "sourceUrl": "https://www.instagram.com/hardmag.news/",
+      "hashtags": [
+        "hardmag",
+        "lisbonnightlife",
+        "clubculture",
+        "techno",
+        "hardtechno",
+        "fastgroove",
+        "bouncy",
+        "rave",
+        "portugal",
+        "dayparty"
+      ],
+      "issue": 57,
+      "beat": "pt",
+      "slot": "poll"
+    },
+    "posted": {
+      "id": "poll-2026-11-30",
+      "url": "https://hardmag.pt/news/2026-11-30-poll-day-party-or-all-nighter/",
+      "title": "Day party or all-nighter: which wins?",
+      "headline": "Day party or all-nighter: which wins?",
+      "source": "HARDMAG",
+      "slug": "2026-11-30-poll-day-party-or-all-nighter"
+    },
+    "checks": [
+      "caption ok (725 chars, 6 hashtags, 0 mentions)",
+      "1 slide(s) online",
+      "story online",
+      "website article ok",
+      "Instagram accepted the post",
+      "Instagram accepted the story"
+    ]
   }
 ]
