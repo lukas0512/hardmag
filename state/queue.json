@@ -4051,7 +4051,7 @@
     "day": "2026-12-01",
     "slot": "pt-artists",
     "at": "2026-12-01T14:48:00.000Z",
-    "status": "manual",
+    "status": "posted",
     "preparedAt": "2026-12-01T07:06:41.128Z",
     "headline": "Festival Cometa returns for second edition at ZABRA",
     "kind": "news",
@@ -4126,7 +4126,10 @@
     "refreshTried": "2026-12-01T12:25:03.483Z",
     "reminded": true,
     "manualSentAt": "2026-12-01T17:02:49.123Z",
-    "issue": 8
+    "issue": 8,
+    "igMediaId": "18122172581011011",
+    "publishedAt": "2026-12-01T19:23:22.219Z",
+    "manualBy": "auto"
   },
   {
     "key": "2026-12-01-pt-scene",

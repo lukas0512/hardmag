@@ -1,6 +1,6 @@
 # HARDMAG: fila de posts
 
-Atualizado terça, 01/12, 17:02 (hora de Lisboa). Cada post é escrito, revisado pelo editor-chefe, renderizado e testado na API do Instagram até 2 dias antes do horário. No horário, só é publicado.
+Atualizado terça, 01/12, 19:23 (hora de Lisboa). Cada post é escrito, revisado pelo editor-chefe, renderizado e testado na API do Instagram até 2 dias antes do horário. No horário, só é publicado.
 
 **Prontos:** 2 · **Horários ainda sem post (próximas 24 h):** quarta, 02/12, 08:50 Notícias PT, quarta, 02/12, 12:31 Almoço, quarta, 02/12, 15:08 Artistas, quarta, 02/12, 19:51 Cena, quarta, 02/12, 22:11 Noite
 
@@ -61,7 +61,7 @@ Verificado: caption ok (606 chars, 5 hashtags, 0 mentions) · 2 slide(s) online 
 
 
 ## Recentes
-### terça, 01/12, 14:48 · Artistas · 📲 no telemóvel
+### terça, 01/12, 14:48 · Artistas · 📤 publicado
 **Festival Cometa returns for second edition at ZABRA** (news)
 
 <img src="https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-12-01/2026-12-01-festival-cometa-returns-for-second-edition-at-zabr-1.jpg" width="260"> <img src="https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-12-01/2026-12-01-festival-cometa-returns-for-second-edition-at-zabr-2.jpg" width="130">
@@ -84,7 +84,7 @@ Source: A Cabine
 ```
 </details>
 
-Verificado: caption ok (1005 chars, 6 hashtags, 1 mentions) · 2 slide(s) online · video online · story online · website article ok · Instagram accepted the post (with motion cover) · Instagram accepted the story
+Verificado: caption ok (1005 chars, 6 hashtags, 1 mentions) · 2 slide(s) online · video online · story online · website article ok · Instagram accepted the post (with motion cover) · Instagram accepted the story · [ver no Instagram](https://www.instagram.com/hardmag.news/)
 
 ### terça, 01/12, 12:24 · Almoço · 📤 publicado
 **In 2015, Thom Yorke shared DJ Nigga Fox's "Weed"** (spotlight)
