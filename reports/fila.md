@@ -1,8 +1,8 @@
 # HARDMAG: fila de posts
 
-Atualizado terça, 01/12, 02:57 (hora de Lisboa). Cada post é escrito, revisado pelo editor-chefe, renderizado e testado na API do Instagram até 2 dias antes do horário. No horário, só é publicado.
+Atualizado terça, 01/12, 04:41 (hora de Lisboa). Cada post é escrito, revisado pelo editor-chefe, renderizado e testado na API do Instagram até 2 dias antes do horário. No horário, só é publicado.
 
-**Prontos:** 1 · **Horários ainda sem post (próximas 24 h):** terça, 01/12, 12:24 Almoço, terça, 01/12, 14:48 Artistas, terça, 01/12, 19:57 Cena, terça, 01/12, 22:48 Noite, quarta, 02/12, 08:50 Notícias PT, quarta, 02/12, 12:31 Almoço, quarta, 02/12, 15:08 Artistas, quarta, 02/12, 19:51 Cena, quarta, 02/12, 22:11 Noite
+**Prontos:** 2 · **Horários ainda sem post (próximas 24 h):** terça, 01/12, 14:48 Artistas, terça, 01/12, 19:57 Cena, terça, 01/12, 22:48 Noite, quarta, 02/12, 08:50 Notícias PT, quarta, 02/12, 12:31 Almoço, quarta, 02/12, 15:08 Artistas, quarta, 02/12, 19:51 Cena, quarta, 02/12, 22:11 Noite
 
 ## Próximos
 ### terça, 01/12, 08:31 · Notícias PT · ✅ pronto
@@ -29,6 +29,30 @@ Source: @attackmag
 </details>
 
 Verificado: caption ok (985 chars, 6 hashtags, 2 mentions) · 5 slide(s) online · video online · story online · website article ok · Instagram accepted the post (with motion cover) · Instagram accepted the story
+
+### terça, 01/12, 12:24 · Almoço · ✅ pronto
+**In 2015, Thom Yorke shared DJ Nigga Fox's "Weed"** (spotlight)
+
+<img src="https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-12-01/2026-12-01-in-2015-thom-yorke-shared-dj-nigga-foxs-weed-1.jpg" width="260"> <img src="https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-12-01/2026-12-01-in-2015-thom-yorke-shared-dj-nigga-foxs-weed-2.jpg" width="130"> <img src="https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-12-01/2026-12-01-in-2015-thom-yorke-shared-dj-nigga-foxs-weed-3.jpg" width="130"> <img src="https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-12-01/2026-12-01-in-2015-thom-yorke-shared-dj-nigga-foxs-weed-4.jpg" width="130"> <img src="https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-12-01/2026-12-01-in-2015-thom-yorke-shared-dj-nigga-foxs-weed-5.jpg" width="130">
+
+<details><summary>Legenda</summary>
+
+```
+Early 2015: few people knew Príncipe. Then Thom Yorke shared @djnigga.fox's "Weed" with the world.
+
+Rogério Brandão Luís was born in Luanda in 1990 to a Congolese mother and an Angolan father. He was raised on Lisbon's outskirts from age 4 and started making beats on his bedroom computer, mixing kuduro, afro house, tarraxinha and batida with an experimental edge. Príncipe discovered him in 2011, Warp Records released his Crânio in 2018, and in 2020 his soundtrack work opened CPH:DOX in Copenhagen.
+
+Our take: a Radiohead co-sign opens doors, but these rhythms never needed anyone's permission.
+
+Full story → hardmag.pt/news/2026-12-01-in-2015-thom-yorke-shared-dj-nigga-foxs-weed/ (link in bio)
+
+📸 Rogerio18, CC BY-SA 4.0, via Wikimedia Commons
+
+#djniggafox #principediscos #batida #kuduro #lisbon #warprecords
+```
+</details>
+
+Verificado: caption ok (816 chars, 6 hashtags, 1 mentions) · 5 slide(s) online · video online · story online · website article ok · Instagram accepted the post (with motion cover) · Instagram accepted the story
 
 
 ## Recentes
