@@ -3856,7 +3856,7 @@
     "day": "2026-12-01",
     "slot": "pt-news",
     "at": "2026-12-01T08:31:00.000Z",
-    "status": "manual",
+    "status": "posted",
     "preparedAt": "2026-12-01T00:52:38.231Z",
     "headline": "Steve Duda put Serum on a £50 Chinese synth",
     "kind": "news",
@@ -3945,14 +3945,17 @@
     "refreshTried": "2026-12-01T03:37:04.263Z",
     "reminded": true,
     "manualSentAt": "2026-12-01T12:24:08.626Z",
-    "issue": 7
+    "issue": 7,
+    "igMediaId": "18115668391879889",
+    "publishedAt": "2026-12-01T15:43:01.376Z",
+    "manualBy": "auto"
   },
   {
     "key": "2026-12-01-pt-midday",
     "day": "2026-12-01",
     "slot": "pt-midday",
     "at": "2026-12-01T12:24:00.000Z",
-    "status": "ready",
+    "status": "posted",
     "preparedAt": "2026-12-01T04:40:22.140Z",
     "headline": "In 2015, Thom Yorke shared DJ Nigga Fox's \"Weed\"",
     "kind": "spotlight",
@@ -4039,7 +4042,9 @@
     ],
     "previewMsgId": 156,
     "previewFor": "2026-12-01T04:40:22.140Z",
-    "reminded": true
+    "reminded": true,
+    "igMediaId": "17912161698332035",
+    "publishedAt": "2026-12-01T15:44:07.831Z"
   },
   {
     "key": "2026-12-01-pt-artists",

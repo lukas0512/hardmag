@@ -1,34 +1,10 @@
 # HARDMAG: fila de posts
 
-Atualizado terça, 01/12, 12:24 (hora de Lisboa). Cada post é escrito, revisado pelo editor-chefe, renderizado e testado na API do Instagram até 2 dias antes do horário. No horário, só é publicado.
+Atualizado terça, 01/12, 15:44 (hora de Lisboa). Cada post é escrito, revisado pelo editor-chefe, renderizado e testado na API do Instagram até 2 dias antes do horário. No horário, só é publicado.
 
-**Prontos:** 2 · **Horários ainda sem post (próximas 24 h):** terça, 01/12, 19:57 Cena, terça, 01/12, 22:48 Noite, quarta, 02/12, 08:50 Notícias PT, quarta, 02/12, 12:31 Almoço, quarta, 02/12, 15:08 Artistas, quarta, 02/12, 19:51 Cena, quarta, 02/12, 22:11 Noite
+**Prontos:** 1 · **Horários ainda sem post (próximas 24 h):** terça, 01/12, 19:57 Cena, terça, 01/12, 22:48 Noite, quarta, 02/12, 08:50 Notícias PT, quarta, 02/12, 12:31 Almoço, quarta, 02/12, 15:08 Artistas, quarta, 02/12, 19:51 Cena, quarta, 02/12, 22:11 Noite
 
 ## Próximos
-### terça, 01/12, 12:24 · Almoço · ✅ pronto
-**In 2015, Thom Yorke shared DJ Nigga Fox's "Weed"** (spotlight)
-
-<img src="https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-12-01/2026-12-01-in-2015-thom-yorke-shared-dj-nigga-foxs-weed-1.jpg" width="260"> <img src="https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-12-01/2026-12-01-in-2015-thom-yorke-shared-dj-nigga-foxs-weed-2.jpg" width="130"> <img src="https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-12-01/2026-12-01-in-2015-thom-yorke-shared-dj-nigga-foxs-weed-3.jpg" width="130"> <img src="https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-12-01/2026-12-01-in-2015-thom-yorke-shared-dj-nigga-foxs-weed-4.jpg" width="130"> <img src="https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-12-01/2026-12-01-in-2015-thom-yorke-shared-dj-nigga-foxs-weed-5.jpg" width="130">
-
-<details><summary>Legenda</summary>
-
-```
-Early 2015: few people knew Príncipe. Then Thom Yorke shared @djnigga.fox's "Weed" with the world.
-
-Rogério Brandão Luís was born in Luanda in 1990 to a Congolese mother and an Angolan father. He was raised on Lisbon's outskirts from age 4 and started making beats on his bedroom computer, mixing kuduro, afro house, tarraxinha and batida with an experimental edge. Príncipe discovered him in 2011, Warp Records released his Crânio in 2018, and in 2020 his soundtrack work opened CPH:DOX in Copenhagen.
-
-Our take: a Radiohead co-sign opens doors, but these rhythms never needed anyone's permission.
-
-Full story → hardmag.pt/news/2026-12-01-in-2015-thom-yorke-shared-dj-nigga-foxs-weed/ (link in bio)
-
-📸 Rogerio18, CC BY-SA 4.0, via Wikimedia Commons
-
-#djniggafox #principediscos #batida #kuduro #lisbon #warprecords
-```
-</details>
-
-Verificado: caption ok (816 chars, 6 hashtags, 1 mentions) · 5 slide(s) online · video online · story online · website article ok · Instagram accepted the post (with motion cover) · Instagram accepted the story
-
 ### terça, 01/12, 14:48 · Artistas · ✅ pronto
 **Festival Cometa returns for second edition at ZABRA** (news)
 
@@ -56,7 +32,31 @@ Verificado: caption ok (1005 chars, 6 hashtags, 1 mentions) · 2 slide(s) online
 
 
 ## Recentes
-### terça, 01/12, 08:31 · Notícias PT · 📲 no telemóvel
+### terça, 01/12, 12:24 · Almoço · 📤 publicado
+**In 2015, Thom Yorke shared DJ Nigga Fox's "Weed"** (spotlight)
+
+<img src="https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-12-01/2026-12-01-in-2015-thom-yorke-shared-dj-nigga-foxs-weed-1.jpg" width="260"> <img src="https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-12-01/2026-12-01-in-2015-thom-yorke-shared-dj-nigga-foxs-weed-2.jpg" width="130"> <img src="https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-12-01/2026-12-01-in-2015-thom-yorke-shared-dj-nigga-foxs-weed-3.jpg" width="130"> <img src="https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-12-01/2026-12-01-in-2015-thom-yorke-shared-dj-nigga-foxs-weed-4.jpg" width="130"> <img src="https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-12-01/2026-12-01-in-2015-thom-yorke-shared-dj-nigga-foxs-weed-5.jpg" width="130">
+
+<details><summary>Legenda</summary>
+
+```
+Early 2015: few people knew Príncipe. Then Thom Yorke shared @djnigga.fox's "Weed" with the world.
+
+Rogério Brandão Luís was born in Luanda in 1990 to a Congolese mother and an Angolan father. He was raised on Lisbon's outskirts from age 4 and started making beats on his bedroom computer, mixing kuduro, afro house, tarraxinha and batida with an experimental edge. Príncipe discovered him in 2011, Warp Records released his Crânio in 2018, and in 2020 his soundtrack work opened CPH:DOX in Copenhagen.
+
+Our take: a Radiohead co-sign opens doors, but these rhythms never needed anyone's permission.
+
+Full story → hardmag.pt/news/2026-12-01-in-2015-thom-yorke-shared-dj-nigga-foxs-weed/ (link in bio)
+
+📸 Rogerio18, CC BY-SA 4.0, via Wikimedia Commons
+
+#djniggafox #principediscos #batida #kuduro #lisbon #warprecords
+```
+</details>
+
+Verificado: caption ok (816 chars, 6 hashtags, 1 mentions) · 5 slide(s) online · video online · story online · website article ok · Instagram accepted the post (with motion cover) · Instagram accepted the story · [ver no Instagram](https://www.instagram.com/hardmag.news/)
+
+### terça, 01/12, 08:31 · Notícias PT · 📤 publicado
 **Steve Duda put Serum on a £50 Chinese synth** (news)
 
 <img src="https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-12-01/2026-12-01-steve-duda-put-serum-on-a-50-chinese-synth-1.jpg" width="260"> <img src="https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-12-01/2026-12-01-steve-duda-put-serum-on-a-50-chinese-synth-2.jpg" width="130"> <img src="https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-12-01/2026-12-01-steve-duda-put-serum-on-a-50-chinese-synth-3.jpg" width="130"> <img src="https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-12-01/2026-12-01-steve-duda-put-serum-on-a-50-chinese-synth-4.jpg" width="130"> <img src="https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-12-01/2026-12-01-steve-duda-put-serum-on-a-50-chinese-synth-5.jpg" width="130">
@@ -79,7 +79,7 @@ Source: @attackmag
 ```
 </details>
 
-Verificado: caption ok (985 chars, 6 hashtags, 2 mentions) · 5 slide(s) online · video online · story online · website article ok · Instagram accepted the post (with motion cover) · Instagram accepted the story
+Verificado: caption ok (985 chars, 6 hashtags, 2 mentions) · 5 slide(s) online · video online · story online · website article ok · Instagram accepted the post (with motion cover) · Instagram accepted the story · [ver no Instagram](https://www.instagram.com/hardmag.news/)
 
 ### segunda, 30/11, 22:27 · Noite · 📤 publicado
 **Doctors' orders: The Prodigy scrap four European shows** (news)
@@ -274,31 +274,4 @@ Tickets on Shotgun.
 </details>
 
 Verificado: –
-
-### segunda, 30/11, 08:56 · Notícias PT · 📤 publicado
-**What time should the club close?** (poll)
-
-<img src="https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-11-30/2026-11-30-poll-ideal-closing-time-1.jpg" width="260">
-
-<details><summary>Legenda</summary>
-
-```
-Every noite ends with the same fight: one half of your crew is ready for a bifana and bed, the other half is still waiting for the closing track.
-
-The case for an earlier close: the peak-time hours are the hours that count. Short nights keep the energy dense, the crowd sharp and the Monday survivable. Nobody's best memory happens at 9am in a half-empty room.
-
-The case for a late close: the best sets often start once the tourists leave. Long nights give a DJ room to build, and the people still on the floor after sunrise are the ones who really came to dance.
-
-Our take: you only find out which side you're on once the lights come up and you either feel relief or betrayal.
-
-A: 4am, then bed
-B: 6am, lights on
-C: 8am, sunglasses out
-D: Whenever the pista empties
-
-#hardmag #lisbonnightlife #clubculture #techno #hardtechno #fastgroove
-```
-</details>
-
-Verificado: caption ok (838 chars, 6 hashtags, 0 mentions) · 1 slide(s) online · story online · website article ok · Instagram accepted the post · Instagram accepted the story · [ver no Instagram](https://www.instagram.com/hardmag.news/)
 
