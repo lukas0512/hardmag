@@ -1,6 +1,6 @@
 # HARDMAG: fila de posts
 
-Atualizado terça, 01/12, 00:53 (hora de Lisboa). Cada post é escrito, revisado pelo editor-chefe, renderizado e testado na API do Instagram até 2 dias antes do horário. No horário, só é publicado.
+Atualizado terça, 01/12, 02:57 (hora de Lisboa). Cada post é escrito, revisado pelo editor-chefe, renderizado e testado na API do Instagram até 2 dias antes do horário. No horário, só é publicado.
 
 **Prontos:** 1 · **Horários ainda sem post (próximas 24 h):** terça, 01/12, 12:24 Almoço, terça, 01/12, 14:48 Artistas, terça, 01/12, 19:57 Cena, terça, 01/12, 22:48 Noite, quarta, 02/12, 08:50 Notícias PT, quarta, 02/12, 12:31 Almoço, quarta, 02/12, 15:08 Artistas, quarta, 02/12, 19:51 Cena, quarta, 02/12, 22:11 Noite
 
@@ -32,7 +32,7 @@ Verificado: caption ok (985 chars, 6 hashtags, 2 mentions) · 5 slide(s) online 
 
 
 ## Recentes
-### segunda, 30/11, 22:27 · Noite · 📲 no telemóvel
+### segunda, 30/11, 22:27 · Noite · 📤 publicado
 **Doctors' orders: The Prodigy scrap four European shows** (news)
 
 <img src="https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-11-30/2026-11-30-doctors-orders-the-prodigy-scrap-four-european-sho-1.jpg" width="260"> <img src="https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-11-30/2026-11-30-doctors-orders-the-prodigy-scrap-four-european-sho-2.jpg" width="130"> <img src="https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-11-30/2026-11-30-doctors-orders-the-prodigy-scrap-four-european-sho-3.jpg" width="130"> <img src="https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-11-30/2026-11-30-doctors-orders-the-prodigy-scrap-four-european-sho-4.jpg" width="130"> <img src="https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-11-30/2026-11-30-doctors-orders-the-prodigy-scrap-four-european-sho-5.jpg" width="130">
@@ -55,7 +55,7 @@ Source: Groove
 ```
 </details>
 
-Verificado: caption ok (830 chars, 5 hashtags, 0 mentions) · 5 slide(s) online · video online · story online · website article ok · Instagram accepted the post (with motion cover) · Instagram accepted the story
+Verificado: caption ok (830 chars, 5 hashtags, 0 mentions) · 5 slide(s) online · video online · story online · website article ok · Instagram accepted the post (with motion cover) · Instagram accepted the story · [ver no Instagram](https://www.instagram.com/hardmag.news/)
 
 ### segunda, 30/11, 19:26 · Cena · 📤 publicado
 **Earplugs on the dancefloor: always or never?** (poll)
