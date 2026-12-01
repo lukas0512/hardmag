@@ -1,7 +1,52 @@
 {
-  "lastRun": "2026-12-01T03:38:18.113Z",
-  "trends": "revisão constitucional (100+), futebol (500+), beatriz nogueira acidente carro (200+), tvi (1000+), catherine, princesa de gales (200+), spotify wrapped 2026 (100+), atletismo (100+), joão palhinha (100+), resultado benfica hoje (100+), classificações de cagliari calcio x ac milan (2000+)",
+  "lastRun": "2026-12-01T07:01:51.114Z",
+  "trends": "influenciador (100+), mavericks - celtics (100+), revisão constitucional (500+), futebol (1000+), beatriz nogueira acidente carro (200+), tvi (1000+), catherine, princesa de gales (200+), spotify wrapped 2026 (100+), indexante dos apoios sociais (2000+), atletismo (100+)",
   "stories": [
+    {
+      "title": "Festival Cometa organiza segunda edição este fim-de-semana",
+      "url": "https://acabine.pt/2026/11/festival-cometa-organiza-segunda-edicao-este-fim-de-semana/",
+      "source": "A Cabine",
+      "published": "2026-11-30T19:17:02.000Z",
+      "summary": "Festival Cometa first ran at Planeta Manas and calls itself a 'hybrid experience'. Its second edition is on 5 and 6 December, 15:00–23:00, at ZABRA in Lisbon. Saturday has a CSOM workshop at 15:00 (€20, includes materials and a day ticket), then music from 18:00 by David (DJ set), BLEID, Violet and Ndr0n (live). Sunday has a collective sound exercise, then Azulpidem live and a guided listening session with marum, Lou Drago, El Bango and Moreyia. There are installations by Carlgon, D1m4, Dan Padrino and Ricardo Postmodernbot. Tickets are on RA, and solidarity tickets are available by email.",
+      "portugal": true,
+      "image": "https://acabine.pt/wp-content/uploads/2026/11/marum-lou-drago-infinity-rug.jpg"
+    },
+    {
+      "title": "Vago celebra 5º aniversário ao longo desta semana",
+      "url": "https://acabine.pt/2026/11/vago-celebra-5o-aniversario-ao-longo-desta-semana/",
+      "source": "A Cabine",
+      "published": "2026-11-30T12:04:06.000Z",
+      "summary": "Vago, a bar on Rua das Gaivotas in Lisbon, marks its 5th anniversary with a week of free DJ nights. The run started on 30 November with journalist Shawn Reynaldo in conversation with Kaitlyn Davies. Next up are Vladimir Ivkovic (1 Dec), Fvbricia plus Dexter b2b Jen Cardini (2 Dec), Yen Sung and Avi Del Mono (3 Dec), and Helviofox plus André Granada b2b Telma (4 Dec). The main party, and the only paid event, is on Saturday 5 December in a warehouse in Ajuda. It starts with a Bar Alimentar lunch and a concert from 14:00 to 18:00, then Prosumer, DJ Caring and Gelato play. Tickets are on RA.",
+      "portugal": true,
+      "image": "https://acabine.pt/wp-content/uploads/2026/11/vago-5o-aniversario.jpg"
+    },
+    {
+      "title": "OCUPA está de regresso para mostrar o que se faz no distrito de Braga",
+      "url": "https://acabine.pt/2026/11/ocupa-esta-de-regresso-para-mostrar-o-que-se-faz-na-cidade-de-braga/",
+      "source": "A Cabine",
+      "published": "2026-11-30T14:57:19.000Z",
+      "summary": "The 11th edition of OCUPA, an electronic music and digital art showcase organised by Auaufeiomau, takes place in Braga on 4 and 5 December. Most of it is at gnration, with some sessions at Casa Rolão and PISO. The programme includes BVHZ, the electronic device orchestra ODE with Clube de Vídeo, joão ms (formerly Noxin), I'A'V, and José Gonçalves Rios & Israel Machado. There is also a modular synth workshop by Clube de Modulares and a talk on festival formats. Tickets are on Bol.pt or at gnration, and the other venues are free.",
+      "portugal": true,
+      "image": "https://acabine.pt/wp-content/uploads/2026/05/iav-cred-francisco-fidalgo.jpg"
+    },
+    {
+      "title": "Ombra Festival art director resigns over far-right Instagram posts",
+      "url": "https://ra.co/news/86495",
+      "source": "Resident Advisor",
+      "published": "2026-11-30T16:45:00",
+      "summary": "Sergi Ribó (Serx Einheri) had been art director of Barcelona's Ombra Festival since its first edition in 2018. He resigned on 30 November after reposting far-right 'Remigration Saves Europe' and 'Send Them Back' content from the Save Europe Act campaign. Ombra had posted an anti-discrimination statement on 26 November without naming him, which artists such as Clement Haktion and Venus Fatale criticised. Ribó says the posts were personal and that he does not support indiscriminate deportation. Director Raúl Gayo says the festival condemns hatred and discrimination. Ombra cancelled its 2026 edition and plans to return on 8–10 October next year.",
+      "portugal": false,
+      "image": "https://static.ra.co/images/news/2026/ombrafest.png"
+    },
+    {
+      "title": "16 Artists Join Suno Class Action as Judge Denies Dismissal",
+      "url": "https://www.hypebot.com/16-artists-join-suno-class-action-as-judge-denies-dismissal/",
+      "source": "Hypebot",
+      "published": "2026-11-30T14:25:03.000Z",
+      "summary": "Jason Isbell and David Lowery started a class action against AI music generator Suno in August. On 24 November, an amended complaint added 16 musicians, among them Detroit techno pioneer Carl Craig, The Chicks, and the estates of Willie Colón and Sam Moore, for 20 named plaintiffs in total. On 25 November, Judge Angel Kelley of the US District Court in Boston denied Suno's motion to dismiss. The case rests on name, image, likeness and right-of-publicity laws, not copyright. It alleges Suno's v6 model still accepts artist names as prompts. Suno says the claims lack merit.",
+      "portugal": false,
+      "image": "https://storage.ghost.io/c/3a/95/3a957c06-c825-4057-9939-0a274cc16d23/content/images/size/w1200/2026/11/Suno-Lawsuits.png"
+    },
     {
       "title": "Festival Emergente anuncia vencedores de open call e line up completo",
       "url": "https://musicfest.pt/festival-emergente-anuncia-vencedores-de-open-call-e-line-up-completo-117837/",

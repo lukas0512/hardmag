@@ -4036,5 +4036,81 @@
     ],
     "previewMsgId": 156,
     "previewFor": "2026-12-01T04:40:22.140Z"
+  },
+  {
+    "key": "2026-12-01-pt-artists",
+    "day": "2026-12-01",
+    "slot": "pt-artists",
+    "at": "2026-12-01T14:48:00.000Z",
+    "status": "ready",
+    "preparedAt": "2026-12-01T07:06:41.128Z",
+    "headline": "Festival Cometa returns for second edition at ZABRA",
+    "kind": "news",
+    "urls": [
+      "https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-12-01/2026-12-01-festival-cometa-returns-for-second-edition-at-zabr-1.jpg",
+      "https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-12-01/2026-12-01-festival-cometa-returns-for-second-edition-at-zabr-2.jpg"
+    ],
+    "videoUrl": "https://cdn.jsdelivr.net/gh/lukas0512/hardmag@media/media/2026-12-01/2026-12-01-festival-cometa-returns-for-second-edition-at-zabr-1.mp4",
+    "storyUrl": "https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-12-01/2026-12-01-festival-cometa-returns-for-second-edition-at-zabr-story.jpg",
+    "caption": "Two days, 15:00 to 23:00, and a weekend that starts with a workshop before the first record drops.\n\nFestival Cometa, born at @planetamanas and billed as a 'hybrid experience', runs its second edition on 5 and 6 December at ZABRA in Lisbon. Saturday has a CSOM workshop at 15:00 (€20, materials and a day ticket included), then David (DJ set), BLEID, Violet and Ndr0n (live) from 18:00. Sunday brings a collective sound exercise, Azulpidem live and a guided listening session with marum, Lou Drago, El Bango and Moreyia, plus installations by Carlgon, D1m4, Dan Padrino and Ricardo Postmodernbot. Tickets are on RA, and solidarity tickets are available by email.\n\nOur take: a noite that wraps up at 23:00 means you're in bed before your usual 6am closing track, and Monday-you will be grateful.\n\nFull story → hardmag.pt/news/2026-12-01-festival-cometa-returns-for-second-edition-at-zabr/ (link in bio)\n\nSource: A Cabine\n📸 via A Cabine\n\n#festivalcometa #zabra #lisbon #lisboa #planetamanas #lisbonnightlife",
+    "handles": [
+      "planetamanas"
+    ],
+    "article": {
+      "slug": "2026-12-01-festival-cometa-returns-for-second-edition-at-zabr",
+      "kicker": "FESTIVAL",
+      "headline": "Festival Cometa returns for second edition at ZABRA",
+      "highlight": [
+        "ZABRA"
+      ],
+      "standfirst": "Festival Cometa, which first ran at Planeta Manas and calls itself a 'hybrid experience', holds its second edition on 5 and 6 December at ZABRA in Lisbon, 15:00–23:00.",
+      "body": [
+        "Festival Cometa is back for a second edition, taking over ZABRA in Lisbon on 5 and 6 December from 15:00 to 23:00 on both days.",
+        "The festival first ran at Planeta Manas and describes itself as a 'hybrid experience'. That shows in the programme, where workshops and group listening sit next to DJ sets and live performances.",
+        "Saturday starts at 15:00 with a CSOM workshop. It costs €20, which covers materials and a day ticket. Music starts at 18:00 with David (DJ set), BLEID, Violet and Ndr0n (live).",
+        "Sunday begins with a collective sound exercise, followed by a live performance from Azulpidem and a guided listening session with marum, Lou Drago, El Bango and Moreyia.",
+        "Across the weekend there are installations by Carlgon, D1m4, Dan Padrino and Ricardo Postmodernbot.",
+        "Tickets are on sale through RA. Solidarity tickets are available by email."
+      ],
+      "source": "A Cabine",
+      "sourceUrl": "https://acabine.pt/2026/11/festival-cometa-organiza-segunda-edicao-este-fim-de-semana/",
+      "image": "https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-12-01/2026-12-01-festival-cometa-returns-for-second-edition-at-zabr.jpg",
+      "hashtags": [
+        "festivalcometa",
+        "zabra",
+        "lisbon",
+        "lisboa",
+        "planetamanas",
+        "lisbonnightlife"
+      ],
+      "issue": 63,
+      "points": [],
+      "beat": "pt",
+      "heat": 4,
+      "quality": {
+        "interest": 6,
+        "accuracy": 8,
+        "hook": 5
+      },
+      "slot": "pt-artists"
+    },
+    "posted": {
+      "id": "5a62c03e83f5",
+      "url": "https://acabine.pt/2026/11/festival-cometa-organiza-segunda-edicao-este-fim-de-semana/",
+      "title": "Festival Cometa organiza segunda edição este fim-de-semana",
+      "headline": "Festival Cometa returns for second edition at ZABRA",
+      "source": "A Cabine",
+      "slug": "2026-12-01-festival-cometa-returns-for-second-edition-at-zabr"
+    },
+    "storyAt": "2026-11-30T19:17:02.000Z",
+    "checks": [
+      "caption ok (1005 chars, 6 hashtags, 1 mentions)",
+      "2 slide(s) online",
+      "video online",
+      "story online",
+      "website article ok",
+      "Instagram accepted the post (with motion cover)",
+      "Instagram accepted the story"
+    ]
   }
 ]

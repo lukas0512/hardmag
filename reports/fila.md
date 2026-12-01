@@ -1,8 +1,8 @@
 # HARDMAG: fila de posts
 
-Atualizado terça, 01/12, 04:41 (hora de Lisboa). Cada post é escrito, revisado pelo editor-chefe, renderizado e testado na API do Instagram até 2 dias antes do horário. No horário, só é publicado.
+Atualizado terça, 01/12, 07:07 (hora de Lisboa). Cada post é escrito, revisado pelo editor-chefe, renderizado e testado na API do Instagram até 2 dias antes do horário. No horário, só é publicado.
 
-**Prontos:** 2 · **Horários ainda sem post (próximas 24 h):** terça, 01/12, 14:48 Artistas, terça, 01/12, 19:57 Cena, terça, 01/12, 22:48 Noite, quarta, 02/12, 08:50 Notícias PT, quarta, 02/12, 12:31 Almoço, quarta, 02/12, 15:08 Artistas, quarta, 02/12, 19:51 Cena, quarta, 02/12, 22:11 Noite
+**Prontos:** 3 · **Horários ainda sem post (próximas 24 h):** terça, 01/12, 19:57 Cena, terça, 01/12, 22:48 Noite, quarta, 02/12, 08:50 Notícias PT, quarta, 02/12, 12:31 Almoço, quarta, 02/12, 15:08 Artistas, quarta, 02/12, 19:51 Cena, quarta, 02/12, 22:11 Noite
 
 ## Próximos
 ### terça, 01/12, 08:31 · Notícias PT · ✅ pronto
@@ -53,6 +53,31 @@ Full story → hardmag.pt/news/2026-12-01-in-2015-thom-yorke-shared-dj-nigga-fox
 </details>
 
 Verificado: caption ok (816 chars, 6 hashtags, 1 mentions) · 5 slide(s) online · video online · story online · website article ok · Instagram accepted the post (with motion cover) · Instagram accepted the story
+
+### terça, 01/12, 14:48 · Artistas · ✅ pronto
+**Festival Cometa returns for second edition at ZABRA** (news)
+
+<img src="https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-12-01/2026-12-01-festival-cometa-returns-for-second-edition-at-zabr-1.jpg" width="260"> <img src="https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-12-01/2026-12-01-festival-cometa-returns-for-second-edition-at-zabr-2.jpg" width="130">
+
+<details><summary>Legenda</summary>
+
+```
+Two days, 15:00 to 23:00, and a weekend that starts with a workshop before the first record drops.
+
+Festival Cometa, born at @planetamanas and billed as a 'hybrid experience', runs its second edition on 5 and 6 December at ZABRA in Lisbon. Saturday has a CSOM workshop at 15:00 (€20, materials and a day ticket included), then David (DJ set), BLEID, Violet and Ndr0n (live) from 18:00. Sunday brings a collective sound exercise, Azulpidem live and a guided listening session with marum, Lou Drago, El Bango and Moreyia, plus installations by Carlgon, D1m4, Dan Padrino and Ricardo Postmodernbot. Tickets are on RA, and solidarity tickets are available by email.
+
+Our take: a noite that wraps up at 23:00 means you're in bed before your usual 6am closing track, and Monday-you will be grateful.
+
+Full story → hardmag.pt/news/2026-12-01-festival-cometa-returns-for-second-edition-at-zabr/ (link in bio)
+
+Source: A Cabine
+📸 via A Cabine
+
+#festivalcometa #zabra #lisbon #lisboa #planetamanas #lisbonnightlife
+```
+</details>
+
+Verificado: caption ok (1005 chars, 6 hashtags, 1 mentions) · 2 slide(s) online · video online · story online · website article ok · Instagram accepted the post (with motion cover) · Instagram accepted the story
 
 
 ## Recentes
