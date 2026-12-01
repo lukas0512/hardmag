@@ -1,8 +1,8 @@
 # HARDMAG: fila de posts
 
-Atualizado terça, 01/12, 15:45 (hora de Lisboa). Cada post é escrito, revisado pelo editor-chefe, renderizado e testado na API do Instagram até 2 dias antes do horário. No horário, só é publicado.
+Atualizado terça, 01/12, 16:13 (hora de Lisboa). Cada post é escrito, revisado pelo editor-chefe, renderizado e testado na API do Instagram até 2 dias antes do horário. No horário, só é publicado.
 
-**Prontos:** 2 · **Horários ainda sem post (próximas 24 h):** terça, 01/12, 22:48 Noite, quarta, 02/12, 08:50 Notícias PT, quarta, 02/12, 12:31 Almoço, quarta, 02/12, 15:08 Artistas, quarta, 02/12, 19:51 Cena, quarta, 02/12, 22:11 Noite
+**Prontos:** 3 · **Horários ainda sem post (próximas 24 h):** quarta, 02/12, 08:50 Notícias PT, quarta, 02/12, 12:31 Almoço, quarta, 02/12, 15:08 Artistas, quarta, 02/12, 19:51 Cena, quarta, 02/12, 22:11 Noite
 
 ## Próximos
 ### terça, 01/12, 14:48 · Artistas · ✅ pronto
@@ -58,6 +58,31 @@ D: 150 and up
 </details>
 
 Verificado: caption ok (980 chars, 6 hashtags, 0 mentions) · 1 slide(s) online · story online · website article ok · Instagram accepted the post · Instagram accepted the story
+
+### terça, 01/12, 22:48 · Noite · ✅ pronto
+**Jeff Mills: 200 records, two sets nightly, Liquid Room** (news)
+
+<img src="https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-12-01/2026-12-01-jeff-mills-200-records-two-sets-nightly-liquid-roo-1.jpg" width="260"> <img src="https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-12-01/2026-12-01-jeff-mills-200-records-two-sets-nightly-liquid-roo-2.jpg" width="130">
+
+<details><summary>Legenda</summary>
+
+```
+Test pressings in the crate, on a tour celebrating a set from 1995.
+
+Jeff Mills has written a letter on Instagram about the 'Live At Liquid Room' anniversary run, which wrapped at Komplexo Tempo in São Paulo on 21 November. He writes: '30 years on, the thrill and passion is still infectious.'
+
+HARDMAG's take: test pressings in the bag and local DJs on every bill is the opposite of a greatest-hits lap.
+
+Full story → hardmag.pt/news/2026-12-01-jeff-mills-200-records-two-sets-nightly-liquid-roo/ (link in bio)
+
+Source: We Rave You
+📸 via We Rave You
+
+#jeffmills #techno #liveatliquidroom #vinyl #saopaulo
+```
+</details>
+
+Verificado: caption ok (606 chars, 5 hashtags, 0 mentions) · 2 slide(s) online · video online · story online · website article ok · Instagram accepted the post (with motion cover) · Instagram accepted the story
 
 
 ## Recentes

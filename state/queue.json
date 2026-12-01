@@ -4190,5 +4190,77 @@
     ],
     "previewMsgId": 172,
     "previewFor": "2026-12-01T15:45:11.224Z"
+  },
+  {
+    "key": "2026-12-01-pt-night",
+    "day": "2026-12-01",
+    "slot": "pt-night",
+    "at": "2026-12-01T22:48:00.000Z",
+    "status": "ready",
+    "preparedAt": "2026-12-01T16:12:52.862Z",
+    "headline": "Jeff Mills: 200 records, two sets nightly, Liquid Room",
+    "kind": "news",
+    "urls": [
+      "https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-12-01/2026-12-01-jeff-mills-200-records-two-sets-nightly-liquid-roo-1.jpg",
+      "https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-12-01/2026-12-01-jeff-mills-200-records-two-sets-nightly-liquid-roo-2.jpg"
+    ],
+    "videoUrl": "https://cdn.jsdelivr.net/gh/lukas0512/hardmag@media/media/2026-12-01/2026-12-01-jeff-mills-200-records-two-sets-nightly-liquid-roo-1.mp4",
+    "storyUrl": "https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-12-01/2026-12-01-jeff-mills-200-records-two-sets-nightly-liquid-roo-story.jpg",
+    "caption": "Test pressings in the crate, on a tour celebrating a set from 1995.\n\nJeff Mills has written a letter on Instagram about the 'Live At Liquid Room' anniversary run, which wrapped at Komplexo Tempo in São Paulo on 21 November. He writes: '30 years on, the thrill and passion is still infectious.'\n\nHARDMAG's take: test pressings in the bag and local DJs on every bill is the opposite of a greatest-hits lap.\n\nFull story → hardmag.pt/news/2026-12-01-jeff-mills-200-records-two-sets-nightly-liquid-roo/ (link in bio)\n\nSource: We Rave You\n📸 via We Rave You\n\n#jeffmills #techno #liveatliquidroom #vinyl #saopaulo",
+    "handles": [],
+    "article": {
+      "slug": "2026-12-01-jeff-mills-200-records-two-sets-nightly-liquid-roo",
+      "kicker": "NEWS",
+      "headline": "Jeff Mills: 200 records, two sets nightly, Liquid Room",
+      "highlight": [
+        "200 records"
+      ],
+      "standfirst": "Jeff Mills has posted a letter on Instagram looking back on the 30th anniversary tour of 'Live At Liquid Room', the mix recorded at his 1995 set in Tokyo.",
+      "body": [
+        "Jeff Mills has shared a letter on Instagram looking back on the 30th anniversary tour of 'Live At Liquid Room', the mix recorded at his 1995 set in Tokyo. The tour ended at Komplexo Tempo in São Paulo on 21 November.",
+        "The format asked a lot of him. At each stop Mills played two sets in a single night, and he travelled with about 200 records, test pressings among them.",
+        "He also gave the cities on the route a place on the bill. Local DJs were invited to play in every city the tour visited, so each date shared the night with that city's own selectors.",
+        "In the letter he writes: '30 years on, the thrill and passion is still infectious.'",
+        "Put together, those choices are what set the run apart. The tour marked a recording made in Tokyo three decades ago, yet it carried test pressings in the crates, put local DJs on every lineup and had Mills playing twice a night, all the way to the final date in São Paulo. That is a very different thing from simply replaying an old set for an anniversary."
+      ],
+      "source": "We Rave You",
+      "sourceUrl": "https://weraveyou.com/2026/11/jeff-mills-live-at-liquid-room-30th-anniversary-tour-letter/",
+      "image": "https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-12-01/2026-12-01-jeff-mills-200-records-two-sets-nightly-liquid-roo.jpg",
+      "hashtags": [
+        "jeffmills",
+        "techno",
+        "liveatliquidroom",
+        "vinyl",
+        "saopaulo"
+      ],
+      "issue": 65,
+      "points": [],
+      "beat": "club",
+      "heat": 6,
+      "quality": {
+        "interest": 6,
+        "accuracy": 9,
+        "hook": 6
+      },
+      "slot": "pt-night"
+    },
+    "posted": {
+      "id": "46c690cb49ad",
+      "url": "https://weraveyou.com/2026/11/jeff-mills-live-at-liquid-room-30th-anniversary-tour-letter/",
+      "title": "Jeff Mills reflects on 'Live At Liquid Room' 30th anniversary tour in heartfelt letter",
+      "headline": "Jeff Mills: 200 records, two sets nightly, Liquid Room",
+      "source": "We Rave You",
+      "slug": "2026-12-01-jeff-mills-200-records-two-sets-nightly-liquid-roo"
+    },
+    "storyAt": "2026-12-01T09:28:58.000Z",
+    "checks": [
+      "caption ok (606 chars, 5 hashtags, 0 mentions)",
+      "2 slide(s) online",
+      "video online",
+      "story online",
+      "website article ok",
+      "Instagram accepted the post (with motion cover)",
+      "Instagram accepted the story"
+    ]
   }
 ]
