@@ -3759,7 +3759,7 @@
     "day": "2026-11-30",
     "slot": "pt-night",
     "at": "2026-11-30T22:27:00.000Z",
-    "status": "ready",
+    "status": "manual",
     "preparedAt": "2026-11-30T14:41:32.004Z",
     "headline": "Doctors' orders: The Prodigy scrap four European shows",
     "kind": "news",
@@ -3844,6 +3844,8 @@
     "previewMsgId": 131,
     "previewFor": "2026-11-30T14:41:32.004Z",
     "refreshTried": "2026-11-30T17:35:46.772Z",
-    "reminded": true
+    "reminded": true,
+    "manualSentAt": "2026-12-01T00:37:03.931Z",
+    "issue": 6
   }
 ]
