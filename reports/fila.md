@@ -1,35 +1,10 @@
 # HARDMAG: fila de posts
 
-Atualizado terça, 01/12, 16:13 (hora de Lisboa). Cada post é escrito, revisado pelo editor-chefe, renderizado e testado na API do Instagram até 2 dias antes do horário. No horário, só é publicado.
+Atualizado terça, 01/12, 17:02 (hora de Lisboa). Cada post é escrito, revisado pelo editor-chefe, renderizado e testado na API do Instagram até 2 dias antes do horário. No horário, só é publicado.
 
-**Prontos:** 3 · **Horários ainda sem post (próximas 24 h):** quarta, 02/12, 08:50 Notícias PT, quarta, 02/12, 12:31 Almoço, quarta, 02/12, 15:08 Artistas, quarta, 02/12, 19:51 Cena, quarta, 02/12, 22:11 Noite
+**Prontos:** 2 · **Horários ainda sem post (próximas 24 h):** quarta, 02/12, 08:50 Notícias PT, quarta, 02/12, 12:31 Almoço, quarta, 02/12, 15:08 Artistas, quarta, 02/12, 19:51 Cena, quarta, 02/12, 22:11 Noite
 
 ## Próximos
-### terça, 01/12, 14:48 · Artistas · ✅ pronto
-**Festival Cometa returns for second edition at ZABRA** (news)
-
-<img src="https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-12-01/2026-12-01-festival-cometa-returns-for-second-edition-at-zabr-1.jpg" width="260"> <img src="https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-12-01/2026-12-01-festival-cometa-returns-for-second-edition-at-zabr-2.jpg" width="130">
-
-<details><summary>Legenda</summary>
-
-```
-Two days, 15:00 to 23:00, and a weekend that starts with a workshop before the first record drops.
-
-Festival Cometa, born at @planetamanas and billed as a 'hybrid experience', runs its second edition on 5 and 6 December at ZABRA in Lisbon. Saturday has a CSOM workshop at 15:00 (€20, materials and a day ticket included), then David (DJ set), BLEID, Violet and Ndr0n (live) from 18:00. Sunday brings a collective sound exercise, Azulpidem live and a guided listening session with marum, Lou Drago, El Bango and Moreyia, plus installations by Carlgon, D1m4, Dan Padrino and Ricardo Postmodernbot. Tickets are on RA, and solidarity tickets are available by email.
-
-Our take: a noite that wraps up at 23:00 means you're in bed before your usual 6am closing track, and Monday-you will be grateful.
-
-Full story → hardmag.pt/news/2026-12-01-festival-cometa-returns-for-second-edition-at-zabr/ (link in bio)
-
-Source: A Cabine
-📸 via A Cabine
-
-#festivalcometa #zabra #lisbon #lisboa #planetamanas #lisbonnightlife
-```
-</details>
-
-Verificado: caption ok (1005 chars, 6 hashtags, 1 mentions) · 2 slide(s) online · video online · story online · website article ok · Instagram accepted the post (with motion cover) · Instagram accepted the story
-
 ### terça, 01/12, 19:57 · Cena · ✅ pronto
 **Peak time on the pista: which BPM feels right?** (poll)
 
@@ -86,6 +61,31 @@ Verificado: caption ok (606 chars, 5 hashtags, 0 mentions) · 2 slide(s) online 
 
 
 ## Recentes
+### terça, 01/12, 14:48 · Artistas · 📲 no telemóvel
+**Festival Cometa returns for second edition at ZABRA** (news)
+
+<img src="https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-12-01/2026-12-01-festival-cometa-returns-for-second-edition-at-zabr-1.jpg" width="260"> <img src="https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-12-01/2026-12-01-festival-cometa-returns-for-second-edition-at-zabr-2.jpg" width="130">
+
+<details><summary>Legenda</summary>
+
+```
+Two days, 15:00 to 23:00, and a weekend that starts with a workshop before the first record drops.
+
+Festival Cometa, born at @planetamanas and billed as a 'hybrid experience', runs its second edition on 5 and 6 December at ZABRA in Lisbon. Saturday has a CSOM workshop at 15:00 (€20, materials and a day ticket included), then David (DJ set), BLEID, Violet and Ndr0n (live) from 18:00. Sunday brings a collective sound exercise, Azulpidem live and a guided listening session with marum, Lou Drago, El Bango and Moreyia, plus installations by Carlgon, D1m4, Dan Padrino and Ricardo Postmodernbot. Tickets are on RA, and solidarity tickets are available by email.
+
+Our take: a noite that wraps up at 23:00 means you're in bed before your usual 6am closing track, and Monday-you will be grateful.
+
+Full story → hardmag.pt/news/2026-12-01-festival-cometa-returns-for-second-edition-at-zabr/ (link in bio)
+
+Source: A Cabine
+📸 via A Cabine
+
+#festivalcometa #zabra #lisbon #lisboa #planetamanas #lisbonnightlife
+```
+</details>
+
+Verificado: caption ok (1005 chars, 6 hashtags, 1 mentions) · 2 slide(s) online · video online · story online · website article ok · Instagram accepted the post (with motion cover) · Instagram accepted the story
+
 ### terça, 01/12, 12:24 · Almoço · 📤 publicado
 **In 2015, Thom Yorke shared DJ Nigga Fox's "Weed"** (spotlight)
 
@@ -267,65 +267,4 @@ D: An unreleased ID
 </details>
 
 Verificado: caption ok (1113 chars, 6 hashtags, 0 mentions) · 1 slide(s) online · story online · website article ok · Instagram accepted the post · Instagram accepted the story · [ver no Instagram](https://www.instagram.com/hardmag.news/)
-
-### segunda, 30/11, 12:11 · Almoço · ❌ falhou
-**This week in Lisbon & Porto, 30 Nov – 6 Dec** (agenda)
-
-> Erro: caption too long (2490/2200)
-
-<img src="https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-11-29/2026-11-30-this-week-lisbon-porto-1.jpg" width="260"> <img src="https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-11-29/2026-11-30-this-week-lisbon-porto-2.jpg" width="130"> <img src="https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-11-29/2026-11-30-this-week-lisbon-porto-3.jpg" width="130"> <img src="https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-11-29/2026-11-30-this-week-lisbon-porto-4.jpg" width="130"> <img src="https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-11-29/2026-11-30-this-week-lisbon-porto-5.jpg" width="130"> <img src="https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-11-29/2026-11-30-this-week-lisbon-porto-6.jpg" width="130"> <img src="https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-11-29/2026-11-30-this-week-lisbon-porto-7.jpg" width="130"> <img src="https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-11-29/2026-11-30-this-week-lisbon-porto-8.jpg" width="130">
-
-<details><summary>Legenda</summary>
-
-```
-€8 gets you Yasmin Regisford at KØMPLEX on Saturday, which is about the best deal on the pista all week. Our picks: Søliid Community bringing her hard groove with Ophell and Miyari, Balagan turning three at Moon Club with a techno-and-bounce night, and Teletech taking over Hard Club in Porto on Friday. Monday is a holiday eve, Ministerium turns 14 on Saturday and Setaoc Mass plays both cities. Translation: pace yourself, the week is longer than you think.
-
-MON 30
-LISBON
-16:00 · Certain People w/ Kee_ko, Kaesar @ Carmo Rooftop · house (Free) @carmo_rooftop @kaesar___
-23:59 · JÖAH (PT) w/ SAVO, Mirah (PT) (Kult At Secret Location - Chapter VI) @ Rive Rouge · house (€8) @soulset.pt @joah.ofcl
-05:00 · Billi w/ YokoO (Harbour) @ Harbour Music Shelter · house (€10)
-PORTO
-23:00 · Yanamaste w/ Sepypes @ Gare Porto · techno (Sold out) @gareporto @yanamaste
-23:59 · Jesus Del Campo w/ Luis XL Garcia, Nuno Clam, Dj Paul King’s @ Era Uma Vez no Porto · techno (€15)
-
-WED 2
-PORTO
-23:59 · Pedro Tabuada w/ Zeroth Aka DJ SMILE Aka Mark Schubert (Remember Maré Alta "Oporto Oficial After Hours") @ Era Uma Vez no Porto · house (€5)
-
-FRI 4
-LISBON
-23:45 · Artlab XIII @ KØMPLEX · hard techno (€5)
-23:59 · Setaoc Mass w/ more TBA @ Ministerium Club · techno (€15)
-23:59 · SAMIA GRIBL (BR) w/ B3LL (Below Zero | +351 Baddies Club) @ 1AM Nightclub · fast groove (€5)
-PORTO
-23:00 · Biia w/ VIL, CANCORD, LAVANE (Dystonia) @ Switch · hard techno (€15)
-★ 23:59 · Teletech w/ Deep Motion Music, Mr. Polska, Kander @ Hard Club · hard techno (€32) @deepmotionmusic @teletechuk
-
-SAT 5
-LISBON
-22:00 · Funkerwell w/ REVRAFFA, Zøe (Underground Signal) @ BD2J - Banda Democrática 2 de Janeiro · fast groove (€5)
-23:00 · Binh w/ Alexia Glensy, Residents (14 Years Of Ministerium) @ Ministerium Club · house (€15)
-★ 23:45 · Yasmin Regisford w/ Ophell, Sinnatro, Miyari (Søliid Community) @ KØMPLEX · fast groove (€8) @komplexlisbon @yasmin_regisford
-★ 23:59 · Hugo Prime w/ MIYARI, ANÍBAL, DJOOKE (Balagan 3rd Anniversary) @ Moon Club · bouncy (€18) @balagan_pt @Hugo_prime_music
-PORTO
-23:00 · Setaoc Mass w/ PBL, André Cascais @ Gare Porto · techno (€15)
-23:59 · Kntrlvrlst @ GATE 13 · hard techno (€10)
-
-SUN 6
-LISBON
-16:00 · 𝗥𝗨𝗜 𝗔𝗟𝗩𝗘𝗦 w/ Slim J, VULTURE, NeApo (Bungee Showcase) @ Carmo Rooftop · house (€2.50)
-18:00 · Hyenah w/ D-COMPOST, Khalil Suleman, Radin (Tuli) @ Rive Rouge · house (€10)
-
-★ = our picks.
-
-Tickets on Shotgun.
-
-@komplexlisbon
-
-#hardmag #lisbon #porto #techno #hardgroove #bouncy
-```
-</details>
-
-Verificado: –
 
