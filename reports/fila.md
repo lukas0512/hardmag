@@ -1,35 +1,10 @@
 # HARDMAG: fila de posts
 
-Atualizado terça, 01/12, 07:07 (hora de Lisboa). Cada post é escrito, revisado pelo editor-chefe, renderizado e testado na API do Instagram até 2 dias antes do horário. No horário, só é publicado.
+Atualizado terça, 01/12, 12:24 (hora de Lisboa). Cada post é escrito, revisado pelo editor-chefe, renderizado e testado na API do Instagram até 2 dias antes do horário. No horário, só é publicado.
 
-**Prontos:** 3 · **Horários ainda sem post (próximas 24 h):** terça, 01/12, 19:57 Cena, terça, 01/12, 22:48 Noite, quarta, 02/12, 08:50 Notícias PT, quarta, 02/12, 12:31 Almoço, quarta, 02/12, 15:08 Artistas, quarta, 02/12, 19:51 Cena, quarta, 02/12, 22:11 Noite
+**Prontos:** 2 · **Horários ainda sem post (próximas 24 h):** terça, 01/12, 19:57 Cena, terça, 01/12, 22:48 Noite, quarta, 02/12, 08:50 Notícias PT, quarta, 02/12, 12:31 Almoço, quarta, 02/12, 15:08 Artistas, quarta, 02/12, 19:51 Cena, quarta, 02/12, 22:11 Noite
 
 ## Próximos
-### terça, 01/12, 08:31 · Notícias PT · ✅ pronto
-**Steve Duda put Serum on a £50 Chinese synth** (news)
-
-<img src="https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-12-01/2026-12-01-steve-duda-put-serum-on-a-50-chinese-synth-1.jpg" width="260"> <img src="https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-12-01/2026-12-01-steve-duda-put-serum-on-a-50-chinese-synth-2.jpg" width="130"> <img src="https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-12-01/2026-12-01-steve-duda-put-serum-on-a-50-chinese-synth-3.jpg" width="130"> <img src="https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-12-01/2026-12-01-steve-duda-put-serum-on-a-50-chinese-synth-4.jpg" width="130"> <img src="https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-12-01/2026-12-01-steve-duda-put-serum-on-a-50-chinese-synth-5.jpg" width="130">
-
-<details><summary>Legenda</summary>
-
-```
-Serum costs $249 and never goes on sale. A stripped-down beta now runs on the £50 'Temu DX7'.
-
-Steve Duda of Xfer Records has ported it to M-VAVE's FM-1 as Shrub. On Reddit, he asked for testers "that aren't afraid to brick. In return I offer you nothing at all besides the thrill of the brick." Hackers had already turned the cheap FM box into a playground. Baud Girl's FM-1+VA came first. Hügelton Instruments' open-source Felucca let others build on it, and 3dSam's Sloop turned it into a groovebox. There were 203 community firmwares at the time of writing. You don't even need the hardware: Shrub runs in a browser editor, in a full browser emulation, and in fm1-emu, which also works as a plugin.
-
-HARDMAG's take: skip the thrill of the brick and start in the browser.
-
-Full story → hardmag.pt/news/2026-12-01-steve-duda-put-serum-on-a-50-chinese-synth/ (link in bio)
-
-Source: @attackmag
-📸 via @attackmag
-
-#serum #synthesizer #musicproduction #opensource #fmsynthesis #synthgear
-```
-</details>
-
-Verificado: caption ok (985 chars, 6 hashtags, 2 mentions) · 5 slide(s) online · video online · story online · website article ok · Instagram accepted the post (with motion cover) · Instagram accepted the story
-
 ### terça, 01/12, 12:24 · Almoço · ✅ pronto
 **In 2015, Thom Yorke shared DJ Nigga Fox's "Weed"** (spotlight)
 
@@ -81,6 +56,31 @@ Verificado: caption ok (1005 chars, 6 hashtags, 1 mentions) · 2 slide(s) online
 
 
 ## Recentes
+### terça, 01/12, 08:31 · Notícias PT · 📲 no telemóvel
+**Steve Duda put Serum on a £50 Chinese synth** (news)
+
+<img src="https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-12-01/2026-12-01-steve-duda-put-serum-on-a-50-chinese-synth-1.jpg" width="260"> <img src="https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-12-01/2026-12-01-steve-duda-put-serum-on-a-50-chinese-synth-2.jpg" width="130"> <img src="https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-12-01/2026-12-01-steve-duda-put-serum-on-a-50-chinese-synth-3.jpg" width="130"> <img src="https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-12-01/2026-12-01-steve-duda-put-serum-on-a-50-chinese-synth-4.jpg" width="130"> <img src="https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-12-01/2026-12-01-steve-duda-put-serum-on-a-50-chinese-synth-5.jpg" width="130">
+
+<details><summary>Legenda</summary>
+
+```
+Serum costs $249 and never goes on sale. A stripped-down beta now runs on the £50 'Temu DX7'.
+
+Steve Duda of Xfer Records has ported it to M-VAVE's FM-1 as Shrub. On Reddit, he asked for testers "that aren't afraid to brick. In return I offer you nothing at all besides the thrill of the brick." Hackers had already turned the cheap FM box into a playground. Baud Girl's FM-1+VA came first. Hügelton Instruments' open-source Felucca let others build on it, and 3dSam's Sloop turned it into a groovebox. There were 203 community firmwares at the time of writing. You don't even need the hardware: Shrub runs in a browser editor, in a full browser emulation, and in fm1-emu, which also works as a plugin.
+
+HARDMAG's take: skip the thrill of the brick and start in the browser.
+
+Full story → hardmag.pt/news/2026-12-01-steve-duda-put-serum-on-a-50-chinese-synth/ (link in bio)
+
+Source: @attackmag
+📸 via @attackmag
+
+#serum #synthesizer #musicproduction #opensource #fmsynthesis #synthgear
+```
+</details>
+
+Verificado: caption ok (985 chars, 6 hashtags, 2 mentions) · 5 slide(s) online · video online · story online · website article ok · Instagram accepted the post (with motion cover) · Instagram accepted the story
+
 ### segunda, 30/11, 22:27 · Noite · 📤 publicado
 **Doctors' orders: The Prodigy scrap four European shows** (news)
 
@@ -301,33 +301,4 @@ D: Whenever the pista empties
 </details>
 
 Verificado: caption ok (838 chars, 6 hashtags, 0 mentions) · 1 slide(s) online · story online · website article ok · Instagram accepted the post · Instagram accepted the story · [ver no Instagram](https://www.instagram.com/hardmag.news/)
-
-### domingo, 29/11, 22:27 · Noite · 📤 publicado
-**Raving solo or with your crew?** (poll)
-
-<img src="https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-11-29/2026-11-29-poll-alone-or-with-your-crew-1.jpg" width="260">
-
-<details><summary>Legenda</summary>
-
-```
-Ask anyone who has been at the front at 6am and half of them showed up alone.
-
-The case for solo: nobody wants to leave at 3am, nobody's stuck in the cloakroom queue, and you follow the set instead of the group chat. You dance however you want and nobody sees you.
-
-The case for the crew: the noite starts at the pre-drinks and ends at the bakery. Someone watches your drink, someone gets you home, and the drop where everyone loses it at once only feels that good because they're next to you.
-
-Then there's the middle option: you all walk in together, the crew splits up by the second hour, and you find each other again at the closing track.
-
-Our take: the best pistas run on both. The solo regulars keep the energy steady, the crews make the noise.
-
-A: Solo, always
-B: Crew or nothing
-C: Arrive together, end solo
-D: Depends on the lineup
-
-#hardmag #clubculture #lisboa #porto #techno #hardtechno
-```
-</details>
-
-Verificado: caption ok (899 chars, 6 hashtags, 0 mentions) · 1 slide(s) online · story online · website article ok · Instagram accepted the post · Instagram accepted the story · [ver no Instagram](https://www.instagram.com/hardmag.news/)
 
