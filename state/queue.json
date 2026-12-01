@@ -4124,5 +4124,68 @@
     "previewMsgId": 160,
     "previewFor": "2026-12-01T07:06:41.128Z",
     "refreshTried": "2026-12-01T12:25:03.483Z"
+  },
+  {
+    "key": "2026-12-01-pt-scene",
+    "day": "2026-12-01",
+    "slot": "pt-scene",
+    "at": "2026-12-01T19:57:00.000Z",
+    "status": "ready",
+    "preparedAt": "2026-12-01T15:45:11.224Z",
+    "headline": "Peak time on the pista: which BPM feels right?",
+    "kind": "poll",
+    "urls": [
+      "https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-12-01/2026-12-01-poll-the-bpm-that-feels-right-1.jpg"
+    ],
+    "storyUrl": "https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-12-01/2026-12-01-poll-the-bpm-that-feels-right-story.jpg",
+    "caption": "Ten years ago, 128 was \"techno tempo\". Now a fast groove set can start where an old peak used to end, bouncy hard house sits comfortably in the 140s, and some hard techno rooms are past 150 before 2am. That's the BPM arms race, and every night out picks a side.\n\nThe case for slower: under 130 the groove has room to breathe. Basslines roll, house selectors can build for hours, and you can still dance at 6am.\n\nThe case for faster: the speed is the energy. Percussive fast groove, bouncy kicks and hard techno drops hit harder at tempo, and a full pista at 150 is a different kind of release.\n\nThe honest middle: the right BPM depends on the room, the hour and how many hours you've already done. Even so, everyone has one number their legs believe in.\n\nTranslation: in Lisbon right now you can hear all four tempos on the same Saturday. You just have to choose your door.\n\nA: Under 130\nB: 130–140\nC: 140–150\nD: 150 and up\n\n#hardmag #fastgroove #bouncy #hardtechno #techno #house",
+    "handles": [],
+    "article": {
+      "slug": "2026-12-01-poll-the-bpm-that-feels-right",
+      "kicker": "COMMUNITY POLL",
+      "headline": "Peak time on the pista: which BPM feels right?",
+      "highlight": [],
+      "standfirst": "Ten years ago, 128 was \"techno tempo\". Now a fast groove set can start where an old peak used to end, bouncy hard house sits comfortably in the 140s, and some hard techno rooms are past 150 before 2am. That's the BPM arms race, and every night out picks a side.\n\nThe case for slower: under 130 the groove has room to breathe. Basslines roll, house selectors can build for hours, and you can still dance at 6am.\n\nThe case for faster: the speed is the energy. Percussive fast groove, bouncy kicks and hard techno drops hit harder at tempo, and a full pista at 150 is a different kind of release.\n\nThe honest middle: the right BPM depends on the room, the hour and how many hours you've already done. Even so, everyone has one number their legs believe in.\n\nTranslation: in Lisbon right now you can hear all four tempos on the same Saturday. You just have to choose your door.",
+      "body": [
+        "Ten years ago, 128 was \"techno tempo\". Now a fast groove set can start where an old peak used to end, bouncy hard house sits comfortably in the 140s, and some hard techno rooms are past 150 before 2am. That's the BPM arms race, and every night out picks a side.\n\nThe case for slower: under 130 the groove has room to breathe. Basslines roll, house selectors can build for hours, and you can still dance at 6am.\n\nThe case for faster: the speed is the energy. Percussive fast groove, bouncy kicks and hard techno drops hit harder at tempo, and a full pista at 150 is a different kind of release.\n\nThe honest middle: the right BPM depends on the room, the hour and how many hours you've already done. Even so, everyone has one number their legs believe in.\n\nTranslation: in Lisbon right now you can hear all four tempos on the same Saturday. You just have to choose your door.",
+        "A: Under 130",
+        "B: 130–140",
+        "C: 140–150",
+        "D: 150 and up"
+      ],
+      "source": "HARDMAG",
+      "sourceUrl": "https://www.instagram.com/hardmag.news/",
+      "hashtags": [
+        "#hardmag",
+        "#fastgroove",
+        "#bouncy",
+        "#hardtechno",
+        "#techno",
+        "#house",
+        "#bpm",
+        "#lisboa",
+        "#portugal",
+        "#clubculture"
+      ],
+      "issue": 64,
+      "beat": "pt",
+      "slot": "poll"
+    },
+    "posted": {
+      "id": "poll-2026-12-01",
+      "url": "https://hardmag.pt/news/2026-12-01-poll-the-bpm-that-feels-right/",
+      "title": "Peak time on the pista: which BPM feels right?",
+      "headline": "Peak time on the pista: which BPM feels right?",
+      "source": "HARDMAG",
+      "slug": "2026-12-01-poll-the-bpm-that-feels-right"
+    },
+    "checks": [
+      "caption ok (980 chars, 6 hashtags, 0 mentions)",
+      "1 slide(s) online",
+      "story online",
+      "website article ok",
+      "Instagram accepted the post",
+      "Instagram accepted the story"
+    ]
   }
 ]

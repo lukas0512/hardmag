@@ -1,8 +1,8 @@
 # HARDMAG: fila de posts
 
-Atualizado terça, 01/12, 15:44 (hora de Lisboa). Cada post é escrito, revisado pelo editor-chefe, renderizado e testado na API do Instagram até 2 dias antes do horário. No horário, só é publicado.
+Atualizado terça, 01/12, 15:45 (hora de Lisboa). Cada post é escrito, revisado pelo editor-chefe, renderizado e testado na API do Instagram até 2 dias antes do horário. No horário, só é publicado.
 
-**Prontos:** 1 · **Horários ainda sem post (próximas 24 h):** terça, 01/12, 19:57 Cena, terça, 01/12, 22:48 Noite, quarta, 02/12, 08:50 Notícias PT, quarta, 02/12, 12:31 Almoço, quarta, 02/12, 15:08 Artistas, quarta, 02/12, 19:51 Cena, quarta, 02/12, 22:11 Noite
+**Prontos:** 2 · **Horários ainda sem post (próximas 24 h):** terça, 01/12, 22:48 Noite, quarta, 02/12, 08:50 Notícias PT, quarta, 02/12, 12:31 Almoço, quarta, 02/12, 15:08 Artistas, quarta, 02/12, 19:51 Cena, quarta, 02/12, 22:11 Noite
 
 ## Próximos
 ### terça, 01/12, 14:48 · Artistas · ✅ pronto
@@ -29,6 +29,35 @@ Source: A Cabine
 </details>
 
 Verificado: caption ok (1005 chars, 6 hashtags, 1 mentions) · 2 slide(s) online · video online · story online · website article ok · Instagram accepted the post (with motion cover) · Instagram accepted the story
+
+### terça, 01/12, 19:57 · Cena · ✅ pronto
+**Peak time on the pista: which BPM feels right?** (poll)
+
+<img src="https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-12-01/2026-12-01-poll-the-bpm-that-feels-right-1.jpg" width="260">
+
+<details><summary>Legenda</summary>
+
+```
+Ten years ago, 128 was "techno tempo". Now a fast groove set can start where an old peak used to end, bouncy hard house sits comfortably in the 140s, and some hard techno rooms are past 150 before 2am. That's the BPM arms race, and every night out picks a side.
+
+The case for slower: under 130 the groove has room to breathe. Basslines roll, house selectors can build for hours, and you can still dance at 6am.
+
+The case for faster: the speed is the energy. Percussive fast groove, bouncy kicks and hard techno drops hit harder at tempo, and a full pista at 150 is a different kind of release.
+
+The honest middle: the right BPM depends on the room, the hour and how many hours you've already done. Even so, everyone has one number their legs believe in.
+
+Translation: in Lisbon right now you can hear all four tempos on the same Saturday. You just have to choose your door.
+
+A: Under 130
+B: 130–140
+C: 140–150
+D: 150 and up
+
+#hardmag #fastgroove #bouncy #hardtechno #techno #house
+```
+</details>
+
+Verificado: caption ok (980 chars, 6 hashtags, 0 mentions) · 1 slide(s) online · story online · website article ok · Instagram accepted the post · Instagram accepted the story
 
 
 ## Recentes
