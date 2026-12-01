@@ -4038,7 +4038,8 @@
       "Instagram accepted the story"
     ],
     "previewMsgId": 156,
-    "previewFor": "2026-12-01T04:40:22.140Z"
+    "previewFor": "2026-12-01T04:40:22.140Z",
+    "reminded": true
   },
   {
     "key": "2026-12-01-pt-artists",
@@ -4116,6 +4117,7 @@
       "Instagram accepted the story"
     ],
     "previewMsgId": 160,
-    "previewFor": "2026-12-01T07:06:41.128Z"
+    "previewFor": "2026-12-01T07:06:41.128Z",
+    "refreshTried": "2026-12-01T12:25:03.483Z"
   }
 ]
