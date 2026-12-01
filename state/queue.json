@@ -4123,7 +4123,8 @@
     ],
     "previewMsgId": 160,
     "previewFor": "2026-12-01T07:06:41.128Z",
-    "refreshTried": "2026-12-01T12:25:03.483Z"
+    "refreshTried": "2026-12-01T12:25:03.483Z",
+    "reminded": true
   },
   {
     "key": "2026-12-01-pt-scene",
@@ -4186,6 +4187,8 @@
       "website article ok",
       "Instagram accepted the post",
       "Instagram accepted the story"
-    ]
+    ],
+    "previewMsgId": 172,
+    "previewFor": "2026-12-01T15:45:11.224Z"
   }
 ]
