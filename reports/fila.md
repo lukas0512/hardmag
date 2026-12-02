@@ -1,35 +1,10 @@
 # HARDMAG: fila de posts
 
-Atualizado quarta, 02/12, 17:35 (hora de Lisboa). Cada post é escrito, revisado pelo editor-chefe, renderizado e testado na API do Instagram até 2 dias antes do horário. No horário, só é publicado.
+Atualizado quarta, 02/12, 22:06 (hora de Lisboa). Cada post é escrito, revisado pelo editor-chefe, renderizado e testado na API do Instagram até 2 dias antes do horário. No horário, só é publicado.
 
-**Prontos:** 2 · **Horários ainda sem post (próximas 24 h):** quinta, 03/12, 09:09 Notícias PT, quinta, 03/12, 12:07 Almoço, quinta, 03/12, 14:47 Artistas, quinta, 03/12, 19:45 Cena, quinta, 03/12, 22:46 Noite
+**Prontos:** 1 · **Horários ainda sem post (próximas 24 h):** quinta, 03/12, 09:09 Notícias PT, quinta, 03/12, 12:07 Almoço, quinta, 03/12, 14:47 Artistas, quinta, 03/12, 19:45 Cena, quinta, 03/12, 22:46 Noite
 
 ## Próximos
-### quarta, 02/12, 19:51 · Cena · ✅ pronto
-**Fatima Hajji headlines Sound Waves XL at Carlos Lopes** (news)
-
-<img src="https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-12-02/2026-12-02-fatima-hajji-headlines-sound-waves-xl-at-carlos-lo-1.jpg" width="260"> <img src="https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-12-02/2026-12-02-fatima-hajji-headlines-sound-waves-xl-at-carlos-lo-2.jpg" width="130"> <img src="https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-12-02/2026-12-02-fatima-hajji-headlines-sound-waves-xl-at-carlos-lo-3.jpg" width="130"> <img src="https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-12-02/2026-12-02-fatima-hajji-headlines-sound-waves-xl-at-carlos-lo-4.jpg" width="130">
-
-<details><summary>Legenda</summary>
-
-```
-Ravers from 35 countries in Esmoriz. Sound Waves brings @fatimahajji to Pavilhão Carlos Lopes, 19 December.
-
-The 21st-anniversary summer edition on 11 July nearly sold out and was the biggest in Sound Waves' history, with Adrián Mills flying the hard bounce flag. In Lisbon the Christmas edition moves to an XL format: Britain's Azyr and Russian duo Zapravka play alongside Fatima Hajji and resident Ornella, and tickets are already on sale.
-
-Our take: after a record summer, Sound Waves is betting the malta will fill a bigger room in December.
-
-Full story → hardmag.pt/news/2026-12-02-fatima-hajji-headlines-sound-waves-xl-at-carlos-lo/ (link in bio)
-
-Source: iNews (ineews.eu)
-📸 via iNews (ineews.eu)
-
-#hardtechno #soundwaves #lisboa #fatimahajji #schranz #hardbounce
-```
-</details>
-
-Verificado: caption ok (771 chars, 6 hashtags, 1 mentions) · 4 slide(s) online · story online · website article ok · Instagram accepted the post · Instagram accepted the story
-
 ### quarta, 02/12, 22:11 · Noite · ✅ pronto
 **TIDAL to cut 27M AI tracks, 6.3% of its catalogue** (news)
 
@@ -57,6 +32,31 @@ Verificado: caption ok (1126 chars, 6 hashtags, 0 mentions) · 5 slide(s) online
 
 
 ## Recentes
+### quarta, 02/12, 19:51 · Cena · 📲 no telemóvel
+**Fatima Hajji headlines Sound Waves XL at Carlos Lopes** (news)
+
+<img src="https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-12-02/2026-12-02-fatima-hajji-headlines-sound-waves-xl-at-carlos-lo-1.jpg" width="260"> <img src="https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-12-02/2026-12-02-fatima-hajji-headlines-sound-waves-xl-at-carlos-lo-2.jpg" width="130"> <img src="https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-12-02/2026-12-02-fatima-hajji-headlines-sound-waves-xl-at-carlos-lo-3.jpg" width="130"> <img src="https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-12-02/2026-12-02-fatima-hajji-headlines-sound-waves-xl-at-carlos-lo-4.jpg" width="130">
+
+<details><summary>Legenda</summary>
+
+```
+Ravers from 35 countries in Esmoriz. Sound Waves brings @fatimahajji to Pavilhão Carlos Lopes, 19 December.
+
+The 21st-anniversary summer edition on 11 July nearly sold out and was the biggest in Sound Waves' history, with Adrián Mills flying the hard bounce flag. In Lisbon the Christmas edition moves to an XL format: Britain's Azyr and Russian duo Zapravka play alongside Fatima Hajji and resident Ornella, and tickets are already on sale.
+
+Our take: after a record summer, Sound Waves is betting the malta will fill a bigger room in December.
+
+Full story → hardmag.pt/news/2026-12-02-fatima-hajji-headlines-sound-waves-xl-at-carlos-lo/ (link in bio)
+
+Source: iNews (ineews.eu)
+📸 via iNews (ineews.eu)
+
+#hardtechno #soundwaves #lisboa #fatimahajji #schranz #hardbounce
+```
+</details>
+
+Verificado: caption ok (771 chars, 6 hashtags, 1 mentions) · 4 slide(s) online · story online · website article ok · Instagram accepted the post · Instagram accepted the story
+
 ### quarta, 02/12, 15:08 · Artistas · 📤 publicado
 **Pete Tha Zouk: from Locomia to DJ Mag's #37** (spotlight)
 
@@ -232,29 +232,4 @@ Full story → hardmag.pt/news/2026-12-01-in-2015-thom-yorke-shared-dj-nigga-fox
 </details>
 
 Verificado: caption ok (816 chars, 6 hashtags, 1 mentions) · 5 slide(s) online · video online · story online · website article ok · Instagram accepted the post (with motion cover) · Instagram accepted the story · [ver no Instagram](https://www.instagram.com/hardmag.news/)
-
-### terça, 01/12, 08:31 · Notícias PT · 📤 publicado
-**Steve Duda put Serum on a £50 Chinese synth** (news)
-
-<img src="https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-12-01/2026-12-01-steve-duda-put-serum-on-a-50-chinese-synth-1.jpg" width="260"> <img src="https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-12-01/2026-12-01-steve-duda-put-serum-on-a-50-chinese-synth-2.jpg" width="130"> <img src="https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-12-01/2026-12-01-steve-duda-put-serum-on-a-50-chinese-synth-3.jpg" width="130"> <img src="https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-12-01/2026-12-01-steve-duda-put-serum-on-a-50-chinese-synth-4.jpg" width="130"> <img src="https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-12-01/2026-12-01-steve-duda-put-serum-on-a-50-chinese-synth-5.jpg" width="130">
-
-<details><summary>Legenda</summary>
-
-```
-Serum costs $249 and never goes on sale. A stripped-down beta now runs on the £50 'Temu DX7'.
-
-Steve Duda of Xfer Records has ported it to M-VAVE's FM-1 as Shrub. On Reddit, he asked for testers "that aren't afraid to brick. In return I offer you nothing at all besides the thrill of the brick." Hackers had already turned the cheap FM box into a playground. Baud Girl's FM-1+VA came first. Hügelton Instruments' open-source Felucca let others build on it, and 3dSam's Sloop turned it into a groovebox. There were 203 community firmwares at the time of writing. You don't even need the hardware: Shrub runs in a browser editor, in a full browser emulation, and in fm1-emu, which also works as a plugin.
-
-HARDMAG's take: skip the thrill of the brick and start in the browser.
-
-Full story → hardmag.pt/news/2026-12-01-steve-duda-put-serum-on-a-50-chinese-synth/ (link in bio)
-
-Source: @attackmag
-📸 via @attackmag
-
-#serum #synthesizer #musicproduction #opensource #fmsynthesis #synthgear
-```
-</details>
-
-Verificado: caption ok (985 chars, 6 hashtags, 2 mentions) · 5 slide(s) online · video online · story online · website article ok · Instagram accepted the post (with motion cover) · Instagram accepted the story · [ver no Instagram](https://www.instagram.com/hardmag.news/)
 
