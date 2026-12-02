@@ -4629,5 +4629,67 @@
     ],
     "previewMsgId": 208,
     "previewFor": "2026-12-02T12:27:55.372Z"
+  },
+  {
+    "key": "2026-12-02-pt-night",
+    "day": "2026-12-02",
+    "slot": "pt-night",
+    "at": "2026-12-02T22:11:00.000Z",
+    "status": "ready",
+    "preparedAt": "2026-12-02T14:29:26.576Z",
+    "headline": "Dark room or big lights?",
+    "kind": "poll",
+    "urls": [
+      "https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-12-02/2026-12-02-poll-dark-room-or-big-lights-1.jpg"
+    ],
+    "storyUrl": "https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-12-02/2026-12-02-poll-dark-room-or-big-lights-story.jpg",
+    "caption": "Some of the best nights you've had, you couldn't see your own hands. Others were lasers cutting through the smoke at the exact second the kick came back.\n\nThe dark room is the old club tradition: low light, a single strobe, nobody on show, just you, the system and the pista. Big production rides with the hard techno and bouncy boom: LED walls, lasers, CO2 cannons, a stage built for the drop. And it isn't only about taste. Fast groove and hard techno crowds move differently when they can see each other.\n\nDark room side: no light show, no distractions, fewer phones in the air, and you actually hear the record. Your ears do the work and the night feels like yours.\n\nBig lights side: production turns a set into an event, the drop hits harder when the room explodes with it, and at 150 BPM plus the visuals are part of the energy.\n\nOur take: the 6am closing track sounds better in the dark. The 2am peak, maybe not.\n\nA: Pitch black, one strobe\nB: Full lasers and LEDs\nC: Depends on the sound\n\n#hardmag #techno #hardtechno #fastgroove #bouncy #clubculture",
+    "handles": [],
+    "article": {
+      "slug": "2026-12-02-poll-dark-room-or-big-lights",
+      "kicker": "COMMUNITY POLL",
+      "headline": "Dark room or big lights?",
+      "highlight": [],
+      "standfirst": "Some of the best nights you've had, you couldn't see your own hands. Others were lasers cutting through the smoke at the exact second the kick came back.\n\nThe dark room is the old club tradition: low light, a single strobe, nobody on show, just you, the system and the pista. Big production rides with the hard techno and bouncy boom: LED walls, lasers, CO2 cannons, a stage built for the drop. And it isn't only about taste. Fast groove and hard techno crowds move differently when they can see each other.\n\nDark room side: no light show, no distractions, fewer phones in the air, and you actually hear the record. Your ears do the work and the night feels like yours.\n\nBig lights side: production turns a set into an event, the drop hits harder when the room explodes with it, and at 150 BPM plus the visuals are part of the energy.\n\nOur take: the 6am closing track sounds better in the dark. The 2am peak, maybe not.",
+      "body": [
+        "Some of the best nights you've had, you couldn't see your own hands. Others were lasers cutting through the smoke at the exact second the kick came back.\n\nThe dark room is the old club tradition: low light, a single strobe, nobody on show, just you, the system and the pista. Big production rides with the hard techno and bouncy boom: LED walls, lasers, CO2 cannons, a stage built for the drop. And it isn't only about taste. Fast groove and hard techno crowds move differently when they can see each other.\n\nDark room side: no light show, no distractions, fewer phones in the air, and you actually hear the record. Your ears do the work and the night feels like yours.\n\nBig lights side: production turns a set into an event, the drop hits harder when the room explodes with it, and at 150 BPM plus the visuals are part of the energy.\n\nOur take: the 6am closing track sounds better in the dark. The 2am peak, maybe not.",
+        "A: Pitch black, one strobe",
+        "B: Full lasers and LEDs",
+        "C: Depends on the sound"
+      ],
+      "source": "HARDMAG",
+      "sourceUrl": "https://www.instagram.com/hardmag.news/",
+      "hashtags": [
+        "hardmag",
+        "techno",
+        "hardtechno",
+        "fastgroove",
+        "bouncy",
+        "clubculture",
+        "lisboa",
+        "porto",
+        "rave",
+        "portugal"
+      ],
+      "issue": 69,
+      "beat": "pt",
+      "slot": "poll"
+    },
+    "posted": {
+      "id": "poll-2026-12-02",
+      "url": "https://hardmag.pt/news/2026-12-02-poll-dark-room-or-big-lights/",
+      "title": "Dark room or big lights?",
+      "headline": "Dark room or big lights?",
+      "source": "HARDMAG",
+      "slug": "2026-12-02-poll-dark-room-or-big-lights"
+    },
+    "checks": [
+      "caption ok (1058 chars, 6 hashtags, 0 mentions)",
+      "1 slide(s) online",
+      "story online",
+      "website article ok",
+      "Instagram accepted the post",
+      "Instagram accepted the story"
+    ]
   }
 ]

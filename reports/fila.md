@@ -1,8 +1,8 @@
 # HARDMAG: fila de posts
 
-Atualizado quarta, 02/12, 12:28 (hora de Lisboa). Cada post é escrito, revisado pelo editor-chefe, renderizado e testado na API do Instagram até 2 dias antes do horário. No horário, só é publicado.
+Atualizado quarta, 02/12, 14:29 (hora de Lisboa). Cada post é escrito, revisado pelo editor-chefe, renderizado e testado na API do Instagram até 2 dias antes do horário. No horário, só é publicado.
 
-**Prontos:** 3 · **Horários ainda sem post (próximas 24 h):** quarta, 02/12, 22:11 Noite, quinta, 03/12, 09:09 Notícias PT, quinta, 03/12, 12:07 Almoço, quinta, 03/12, 14:47 Artistas, quinta, 03/12, 19:45 Cena, quinta, 03/12, 22:46 Noite
+**Prontos:** 4 · **Horários ainda sem post (próximas 24 h):** quinta, 03/12, 09:09 Notícias PT, quinta, 03/12, 12:07 Almoço, quinta, 03/12, 14:47 Artistas, quinta, 03/12, 19:45 Cena, quinta, 03/12, 22:46 Noite
 
 ## Próximos
 ### quarta, 02/12, 12:31 · Almoço · ✅ pronto
@@ -78,6 +78,34 @@ Source: @musicbizworldwide
 </details>
 
 Verificado: caption ok (760 chars, 5 hashtags, 1 mentions) · 2 slide(s) online · video online · story online · website article ok · Instagram accepted the post (with motion cover) · Instagram accepted the story
+
+### quarta, 02/12, 22:11 · Noite · ✅ pronto
+**Dark room or big lights?** (poll)
+
+<img src="https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-12-02/2026-12-02-poll-dark-room-or-big-lights-1.jpg" width="260">
+
+<details><summary>Legenda</summary>
+
+```
+Some of the best nights you've had, you couldn't see your own hands. Others were lasers cutting through the smoke at the exact second the kick came back.
+
+The dark room is the old club tradition: low light, a single strobe, nobody on show, just you, the system and the pista. Big production rides with the hard techno and bouncy boom: LED walls, lasers, CO2 cannons, a stage built for the drop. And it isn't only about taste. Fast groove and hard techno crowds move differently when they can see each other.
+
+Dark room side: no light show, no distractions, fewer phones in the air, and you actually hear the record. Your ears do the work and the night feels like yours.
+
+Big lights side: production turns a set into an event, the drop hits harder when the room explodes with it, and at 150 BPM plus the visuals are part of the energy.
+
+Our take: the 6am closing track sounds better in the dark. The 2am peak, maybe not.
+
+A: Pitch black, one strobe
+B: Full lasers and LEDs
+C: Depends on the sound
+
+#hardmag #techno #hardtechno #fastgroove #bouncy #clubculture
+```
+</details>
+
+Verificado: caption ok (1058 chars, 6 hashtags, 0 mentions) · 1 slide(s) online · story online · website article ok · Instagram accepted the post · Instagram accepted the story
 
 
 ## Recentes
