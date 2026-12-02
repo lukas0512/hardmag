@@ -4554,5 +4554,77 @@
     ],
     "previewMsgId": 204,
     "previewFor": "2026-12-02T10:28:22.665Z"
+  },
+  {
+    "key": "2026-12-02-pt-scene",
+    "day": "2026-12-02",
+    "slot": "pt-scene",
+    "at": "2026-12-02T19:51:00.000Z",
+    "status": "ready",
+    "preparedAt": "2026-12-02T12:27:55.372Z",
+    "headline": "What Udio users typed is now evidence for Sony",
+    "kind": "news",
+    "urls": [
+      "https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-12-02/2026-12-02-what-udio-users-typed-is-now-evidence-for-sony-1.jpg",
+      "https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-12-02/2026-12-02-what-udio-users-typed-is-now-evidence-for-sony-2.jpg"
+    ],
+    "videoUrl": "https://cdn.jsdelivr.net/gh/lukas0512/hardmag@media/media/2026-12-02/2026-12-02-what-udio-users-typed-is-now-evidence-for-sony-1.mp4",
+    "storyUrl": "https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-12-02/2026-12-02-what-udio-users-typed-is-now-evidence-for-sony-story.jpg",
+    "caption": "The prompt box just became evidence: Sony Music gets a sample of Udio's logs by December 18.\n\nThe sample covers both sides: the text users typed and the tracks Udio generated from it. Music Business Worldwide reports that the logs are the latest evidence in Sony Music's copyright fight with Udio.\n\nHARDMAG's take: our read is that, paired together, prompts and outputs could show what users were asking the model to reproduce. So if you use AI tools for stems, references or sketches, assume the prompt is part of the record.\n\nFull story → hardmag.pt/news/2026-12-02-what-udio-users-typed-is-now-evidence-for-sony/ (link in bio)\n\nSource: @musicbizworldwide\n📸 Udio, Public domain, via Wikimedia Commons\n\n#aimusic #udio #sonymusic #musiccopyright #aiproduction",
+    "handles": [],
+    "article": {
+      "slug": "2026-12-02-what-udio-users-typed-is-now-evidence-for-sony",
+      "kicker": "INDUSTRY",
+      "headline": "What Udio users typed is now evidence for Sony",
+      "highlight": [
+        "Udio"
+      ],
+      "standfirst": "AI music platform Udio has been ordered to give Sony Music a sample of its prompt and output logs by December 18. Those logs record what users typed and the tracks the platform generated in response. Music Business Worldwide reports that they are the latest evidence in Sony Music's copyright fight with Udio.",
+      "body": [
+        "AI music platform Udio has been ordered to give Sony Music a sample of its prompt and output logs by December 18, Music Business Worldwide reports.",
+        "The logs record what users typed into Udio and the tracks the platform generated in response. According to Music Business Worldwide, they are the latest evidence in Sony Music's copyright fight with Udio. The order covers a sample of the logs. The material we have doesn't say how big that sample is.",
+        "Our read: a prompt on its own only shows what someone asked for, and an output on its own only shows what the platform produced. Paired together, prompts and outputs could show what users were asking the model to reproduce. That is our analysis, not the stated purpose of the order.",
+        "For producers who use AI tools for stems, reference tracks or quick sketches, the practical takeaway is simple: assume the prompt is part of the record. In this case, what users typed into a text-to-music platform has become evidence in a copyright dispute between that platform and Sony Music.",
+        "For now, the date to watch is December 18."
+      ],
+      "source": "Music Business Worldwide",
+      "sourceUrl": "https://www.musicbusinessworldwide.com/udio-ordered-to-hand-sony-music-a-sample-of-its-prompt-and-output-logs-by-december-18/",
+      "image": "https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-12-02/2026-12-02-what-udio-users-typed-is-now-evidence-for-sony-wiki.png",
+      "hashtags": [
+        "aimusic",
+        "udio",
+        "sonymusic",
+        "musiccopyright",
+        "aiproduction"
+      ],
+      "issue": 68,
+      "points": [],
+      "beat": "tech",
+      "heat": 5,
+      "quality": {
+        "interest": 6,
+        "accuracy": 8,
+        "hook": 7
+      },
+      "slot": "pt-scene"
+    },
+    "posted": {
+      "id": "3317c8b3ac6e",
+      "url": "https://www.musicbusinessworldwide.com/udio-ordered-to-hand-sony-music-a-sample-of-its-prompt-and-output-logs-by-december-18/",
+      "title": "Udio ordered to hand Sony Music a sample of its ‘prompt and output logs’ by December 18",
+      "headline": "What Udio users typed is now evidence for Sony",
+      "source": "Music Business Worldwide",
+      "slug": "2026-12-02-what-udio-users-typed-is-now-evidence-for-sony"
+    },
+    "storyAt": "2026-12-02T11:18:09.000Z",
+    "checks": [
+      "caption ok (760 chars, 5 hashtags, 1 mentions)",
+      "2 slide(s) online",
+      "video online",
+      "story online",
+      "website article ok",
+      "Instagram accepted the post (with motion cover)",
+      "Instagram accepted the story"
+    ]
   }
 ]

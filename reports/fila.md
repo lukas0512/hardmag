@@ -1,8 +1,8 @@
 # HARDMAG: fila de posts
 
-Atualizado quarta, 02/12, 11:04 (hora de Lisboa). Cada post é escrito, revisado pelo editor-chefe, renderizado e testado na API do Instagram até 2 dias antes do horário. No horário, só é publicado.
+Atualizado quarta, 02/12, 12:28 (hora de Lisboa). Cada post é escrito, revisado pelo editor-chefe, renderizado e testado na API do Instagram até 2 dias antes do horário. No horário, só é publicado.
 
-**Prontos:** 2 · **Horários ainda sem post (próximas 24 h):** quarta, 02/12, 19:51 Cena, quarta, 02/12, 22:11 Noite, quinta, 03/12, 09:09 Notícias PT, quinta, 03/12, 12:07 Almoço, quinta, 03/12, 14:47 Artistas, quinta, 03/12, 19:45 Cena, quinta, 03/12, 22:46 Noite
+**Prontos:** 3 · **Horários ainda sem post (próximas 24 h):** quarta, 02/12, 22:11 Noite, quinta, 03/12, 09:09 Notícias PT, quinta, 03/12, 12:07 Almoço, quinta, 03/12, 14:47 Artistas, quinta, 03/12, 19:45 Cena, quinta, 03/12, 22:46 Noite
 
 ## Próximos
 ### quarta, 02/12, 12:31 · Almoço · ✅ pronto
@@ -53,6 +53,31 @@ Full story → hardmag.pt/news/2026-12-02-pete-tha-zouk-from-locomia-to-dj-mags-
 </details>
 
 Verificado: caption ok (866 chars, 7 hashtags, 1 mentions) · 5 slide(s) online · video online · story online · website article ok · Instagram accepted the post (with motion cover) · Instagram accepted the story
+
+### quarta, 02/12, 19:51 · Cena · ✅ pronto
+**What Udio users typed is now evidence for Sony** (news)
+
+<img src="https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-12-02/2026-12-02-what-udio-users-typed-is-now-evidence-for-sony-1.jpg" width="260"> <img src="https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-12-02/2026-12-02-what-udio-users-typed-is-now-evidence-for-sony-2.jpg" width="130">
+
+<details><summary>Legenda</summary>
+
+```
+The prompt box just became evidence: Sony Music gets a sample of Udio's logs by December 18.
+
+The sample covers both sides: the text users typed and the tracks Udio generated from it. Music Business Worldwide reports that the logs are the latest evidence in Sony Music's copyright fight with Udio.
+
+HARDMAG's take: our read is that, paired together, prompts and outputs could show what users were asking the model to reproduce. So if you use AI tools for stems, references or sketches, assume the prompt is part of the record.
+
+Full story → hardmag.pt/news/2026-12-02-what-udio-users-typed-is-now-evidence-for-sony/ (link in bio)
+
+Source: @musicbizworldwide
+📸 Udio, Public domain, via Wikimedia Commons
+
+#aimusic #udio #sonymusic #musiccopyright #aiproduction
+```
+</details>
+
+Verificado: caption ok (760 chars, 5 hashtags, 1 mentions) · 2 slide(s) online · video online · story online · website article ok · Instagram accepted the post (with motion cover) · Instagram accepted the story
 
 
 ## Recentes
