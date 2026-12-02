@@ -1,35 +1,10 @@
 # HARDMAG: fila de posts
 
-Atualizado quarta, 02/12, 09:51 (hora de Lisboa). Cada post é escrito, revisado pelo editor-chefe, renderizado e testado na API do Instagram até 2 dias antes do horário. No horário, só é publicado.
+Atualizado quarta, 02/12, 10:03 (hora de Lisboa). Cada post é escrito, revisado pelo editor-chefe, renderizado e testado na API do Instagram até 2 dias antes do horário. No horário, só é publicado.
 
-**Prontos:** 2 · **Horários ainda sem post (próximas 24 h):** quarta, 02/12, 12:31 Almoço, quarta, 02/12, 15:08 Artistas, quarta, 02/12, 19:51 Cena, quarta, 02/12, 22:11 Noite, quinta, 03/12, 09:09 Notícias PT, quinta, 03/12, 12:07 Almoço, quinta, 03/12, 14:47 Artistas, quinta, 03/12, 19:45 Cena, quinta, 03/12, 22:46 Noite
+**Prontos:** 1 · **Horários ainda sem post (próximas 24 h):** quarta, 02/12, 12:31 Almoço, quarta, 02/12, 15:08 Artistas, quarta, 02/12, 19:51 Cena, quarta, 02/12, 22:11 Noite, quinta, 03/12, 09:09 Notícias PT, quinta, 03/12, 12:07 Almoço, quinta, 03/12, 14:47 Artistas, quinta, 03/12, 19:45 Cena, quinta, 03/12, 22:46 Noite
 
 ## Próximos
-### terça, 01/12, 22:48 · Noite · ✅ pronto
-**Jeff Mills: 200 records, two sets nightly, Liquid Room** (news)
-
-<img src="https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-12-01/2026-12-01-jeff-mills-200-records-two-sets-nightly-liquid-roo-1.jpg" width="260"> <img src="https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-12-01/2026-12-01-jeff-mills-200-records-two-sets-nightly-liquid-roo-2.jpg" width="130">
-
-<details><summary>Legenda</summary>
-
-```
-Test pressings in the crate, on a tour celebrating a set from 1995.
-
-Jeff Mills has written a letter on Instagram about the 'Live At Liquid Room' anniversary run, which wrapped at Komplexo Tempo in São Paulo on 21 November. He writes: '30 years on, the thrill and passion is still infectious.'
-
-HARDMAG's take: test pressings in the bag and local DJs on every bill is the opposite of a greatest-hits lap.
-
-Full story → hardmag.pt/news/2026-12-01-jeff-mills-200-records-two-sets-nightly-liquid-roo/ (link in bio)
-
-Source: We Rave You
-📸 via We Rave You
-
-#jeffmills #techno #liveatliquidroom #vinyl #saopaulo
-```
-</details>
-
-Verificado: caption ok (606 chars, 5 hashtags, 0 mentions) · 2 slide(s) online · video online · story online · website article ok · Instagram accepted the post (with motion cover) · Instagram accepted the story
-
 ### quarta, 02/12, 08:50 · Notícias PT · ✅ pronto
 **Branko: the Lisbon producer whose records travel** (spotlight)
 
@@ -56,6 +31,31 @@ Verificado: caption ok (854 chars, 6 hashtags, 1 mentions) · 5 slide(s) online 
 
 
 ## Recentes
+### terça, 01/12, 22:48 · Noite · ⌛ expirou
+**Jeff Mills: 200 records, two sets nightly, Liquid Room** (news)
+
+<img src="https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-12-01/2026-12-01-jeff-mills-200-records-two-sets-nightly-liquid-roo-1.jpg" width="260"> <img src="https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-12-01/2026-12-01-jeff-mills-200-records-two-sets-nightly-liquid-roo-2.jpg" width="130">
+
+<details><summary>Legenda</summary>
+
+```
+Test pressings in the crate, on a tour celebrating a set from 1995.
+
+Jeff Mills has written a letter on Instagram about the 'Live At Liquid Room' anniversary run, which wrapped at Komplexo Tempo in São Paulo on 21 November. He writes: '30 years on, the thrill and passion is still infectious.'
+
+HARDMAG's take: test pressings in the bag and local DJs on every bill is the opposite of a greatest-hits lap.
+
+Full story → hardmag.pt/news/2026-12-01-jeff-mills-200-records-two-sets-nightly-liquid-roo/ (link in bio)
+
+Source: We Rave You
+📸 via We Rave You
+
+#jeffmills #techno #liveatliquidroom #vinyl #saopaulo
+```
+</details>
+
+Verificado: caption ok (606 chars, 5 hashtags, 0 mentions) · 2 slide(s) online · video online · story online · website article ok · Instagram accepted the post (with motion cover) · Instagram accepted the story
+
 ### terça, 01/12, 19:57 · Cena · 📤 publicado
 **Peak time on the pista: which BPM feels right?** (poll)
 
@@ -235,29 +235,4 @@ PORTO
 </details>
 
 Verificado: 3 stories online · [ver no Instagram](https://www.instagram.com/hardmag.news/)
-
-### segunda, 30/11, 14:53 · Artistas · 📤 publicado
-**Day party or all-nighter: which wins?** (poll)
-
-<img src="https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-11-30/2026-11-30-poll-day-party-or-all-nighter-1.jpg" width="260">
-
-<details><summary>Legenda</summary>
-
-```
-Some ravers swear the best music only arrives after 4am. Others haven't seen a sunrise from a club since they discovered terraces, daylight and getting home before the metro stops.
-
-Day party: you dance in the sun, see your friends' faces, eat a real dinner after and still make it to work on Monday. A groovy set at 6pm has an energy of its own.
-
-All-nighter: the long build, the dark room and the 6am closing track. Fast groove and hard techno were made for the hours when the pista belongs only to the people who stayed.
-
-Lisbon does both, which is exactly why the malta can't agree. Ask your crew and you'll get a split.
-
-A: Day party
-B: All-nighter
-
-#hardmag #lisbonnightlife #clubculture #techno #hardtechno #fastgroove
-```
-</details>
-
-Verificado: caption ok (725 chars, 6 hashtags, 0 mentions) · 1 slide(s) online · story online · website article ok · Instagram accepted the post · Instagram accepted the story · [ver no Instagram](https://www.instagram.com/hardmag.news/)
 

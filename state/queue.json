@@ -4204,7 +4204,7 @@
     "day": "2026-12-01",
     "slot": "pt-night",
     "at": "2026-12-01T22:48:00.000Z",
-    "status": "ready",
+    "status": "expired",
     "preparedAt": "2026-12-01T16:12:52.862Z",
     "headline": "Jeff Mills: 200 records, two sets nightly, Liquid Room",
     "kind": "news",
