@@ -1,34 +1,10 @@
 # HARDMAG: fila de posts
 
-Atualizado quarta, 02/12, 17:07 (hora de Lisboa). Cada post é escrito, revisado pelo editor-chefe, renderizado e testado na API do Instagram até 2 dias antes do horário. No horário, só é publicado.
+Atualizado quarta, 02/12, 17:26 (hora de Lisboa). Cada post é escrito, revisado pelo editor-chefe, renderizado e testado na API do Instagram até 2 dias antes do horário. No horário, só é publicado.
 
-**Prontos:** 3 · **Horários ainda sem post (próximas 24 h):** quinta, 03/12, 09:09 Notícias PT, quinta, 03/12, 12:07 Almoço, quinta, 03/12, 14:47 Artistas, quinta, 03/12, 19:45 Cena, quinta, 03/12, 22:46 Noite
+**Prontos:** 2 · **Horários ainda sem post (próximas 24 h):** quinta, 03/12, 09:09 Notícias PT, quinta, 03/12, 12:07 Almoço, quinta, 03/12, 14:47 Artistas, quinta, 03/12, 19:45 Cena, quinta, 03/12, 22:46 Noite
 
 ## Próximos
-### quarta, 02/12, 15:08 · Artistas · ✅ pronto
-**Pete Tha Zouk: from Locomia to DJ Mag's #37** (spotlight)
-
-<img src="https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-12-02/2026-12-02-pete-tha-zouk-from-locomia-to-dj-mags-37-1.jpg" width="260"> <img src="https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-12-02/2026-12-02-pete-tha-zouk-from-locomia-to-dj-mags-37-2.jpg" width="130"> <img src="https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-12-02/2026-12-02-pete-tha-zouk-from-locomia-to-dj-mags-37-3.jpg" width="130"> <img src="https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-12-02/2026-12-02-pete-tha-zouk-from-locomia-to-dj-mags-37-4.jpg" width="130"> <img src="https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-12-02/2026-12-02-pete-tha-zouk-from-locomia-to-dj-mags-37-5.jpg" width="130">
-
-<details><summary>Legenda</summary>
-
-```
-In 2011 a DJ from Olhão hit #37 in the DJ Mag Top 100, the highest any Portuguese DJ had reached.
-
-@petethazouk started as a resident at Locomia, the seafront club on Praia de Santa Eulália where the world's best-known DJs played every summer. His early track "First Tribal Feeling" took him to Madrid, where he mastered it at the Chus & Ceballos studio. In 2003 he made "Solid Textures" with DJ Vibe for Low Pressings, and in 2012 he made his SWTMN debut.
-
-Our take: his real DJ school was a summer residency at Locomia, where he watched the touring headliners work up close. Every Portuguese resident stuck on a warm-up slot should take note.
-
-Full story → hardmag.pt/news/2026-12-02-pete-tha-zouk-from-locomia-to-dj-mags-37/ (link in bio)
-
-📸 Pete Tha Zouk, CC BY-SA 3.0, via Wikimedia Commons
-
-#petethazouk #portuguesedj #djmagtop100 #algarve #djvibe #housemusic
-```
-</details>
-
-Verificado: caption ok (866 chars, 7 hashtags, 1 mentions) · 5 slide(s) online · video online · story online · website article ok · Instagram accepted the post (with motion cover) · Instagram accepted the story
-
 ### quarta, 02/12, 19:51 · Cena · ✅ pronto
 **Fatima Hajji headlines Sound Waves XL at Carlos Lopes** (news)
 
@@ -84,6 +60,30 @@ Verificado: caption ok (1058 chars, 6 hashtags, 0 mentions) · 1 slide(s) online
 
 
 ## Recentes
+### quarta, 02/12, 15:08 · Artistas · 📤 publicado
+**Pete Tha Zouk: from Locomia to DJ Mag's #37** (spotlight)
+
+<img src="https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-12-02/2026-12-02-pete-tha-zouk-from-locomia-to-dj-mags-37-1.jpg" width="260"> <img src="https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-12-02/2026-12-02-pete-tha-zouk-from-locomia-to-dj-mags-37-2.jpg" width="130"> <img src="https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-12-02/2026-12-02-pete-tha-zouk-from-locomia-to-dj-mags-37-3.jpg" width="130"> <img src="https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-12-02/2026-12-02-pete-tha-zouk-from-locomia-to-dj-mags-37-4.jpg" width="130"> <img src="https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-12-02/2026-12-02-pete-tha-zouk-from-locomia-to-dj-mags-37-5.jpg" width="130">
+
+<details><summary>Legenda</summary>
+
+```
+In 2011 a DJ from Olhão hit #37 in the DJ Mag Top 100, the highest any Portuguese DJ had reached.
+
+@petethazouk started as a resident at Locomia, the seafront club on Praia de Santa Eulália where the world's best-known DJs played every summer. His early track "First Tribal Feeling" took him to Madrid, where he mastered it at the Chus & Ceballos studio. In 2003 he made "Solid Textures" with DJ Vibe for Low Pressings, and in 2012 he made his SWTMN debut.
+
+Our take: his real DJ school was a summer residency at Locomia, where he watched the touring headliners work up close. Every Portuguese resident stuck on a warm-up slot should take note.
+
+Full story → hardmag.pt/news/2026-12-02-pete-tha-zouk-from-locomia-to-dj-mags-37/ (link in bio)
+
+📸 Pete Tha Zouk, CC BY-SA 3.0, via Wikimedia Commons
+
+#petethazouk #portuguesedj #djmagtop100 #algarve #djvibe #housemusic
+```
+</details>
+
+Verificado: caption ok (866 chars, 7 hashtags, 1 mentions) · 5 slide(s) online · video online · story online · website article ok · Instagram accepted the post (with motion cover) · Instagram accepted the story · [ver no Instagram](https://www.instagram.com/hardmag.news/)
+
 ### quarta, 02/12, 12:31 · Almoço · 📤 publicado
 **Fatima Hajji leads Sound Waves' first XL Xmas edition** (news)
 
@@ -260,29 +260,4 @@ Source: @attackmag
 </details>
 
 Verificado: caption ok (985 chars, 6 hashtags, 2 mentions) · 5 slide(s) online · video online · story online · website article ok · Instagram accepted the post (with motion cover) · Instagram accepted the story · [ver no Instagram](https://www.instagram.com/hardmag.news/)
-
-### segunda, 30/11, 22:27 · Noite · 📤 publicado
-**Doctors' orders: The Prodigy scrap four European shows** (news)
-
-<img src="https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-11-30/2026-11-30-doctors-orders-the-prodigy-scrap-four-european-sho-1.jpg" width="260"> <img src="https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-11-30/2026-11-30-doctors-orders-the-prodigy-scrap-four-european-sho-2.jpg" width="130"> <img src="https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-11-30/2026-11-30-doctors-orders-the-prodigy-scrap-four-european-sho-3.jpg" width="130"> <img src="https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-11-30/2026-11-30-doctors-orders-the-prodigy-scrap-four-european-sho-4.jpg" width="130"> <img src="https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-11-30/2026-11-30-doctors-orders-the-prodigy-scrap-four-european-sho-5.jpg" width="130">
-
-<details><summary>Legenda</summary>
-
-```
-Four shows cancelled, Brussels was meant to close the tour, and the band hasn't said which member is ill.
-
-The Prodigy have called off Prague, Vienna, Amsterdam and Brussels on medical advice, with Liam Howlett and Maxim saying: "This decision is out of our control, we are totally disappointed." Their promise to fans: "We will be back at full strength soon." Their 2027 dates, including Rock am Ring and Rock im Park, are unaffected for now.
-
-Our take: no Portuguese date was on the line, but this is the band that took rave out from behind the decks and put it on a stage. Every snarling 6am pista in Lisbon still owes them something.
-
-Full story → hardmag.pt/news/2026-11-30-doctors-orders-the-prodigy-scrap-four-european-sho/ (link in bio)
-
-Source: Groove
-📸 via Groove
-
-#theprodigy #rave #raveculture #breakbeat #firestarter
-```
-</details>
-
-Verificado: caption ok (830 chars, 5 hashtags, 0 mentions) · 5 slide(s) online · video online · story online · website article ok · Instagram accepted the post (with motion cover) · Instagram accepted the story · [ver no Instagram](https://www.instagram.com/hardmag.news/)
 

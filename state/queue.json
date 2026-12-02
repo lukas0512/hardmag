@@ -4473,7 +4473,7 @@
     "day": "2026-12-02",
     "slot": "pt-artists",
     "at": "2026-12-02T15:08:00.000Z",
-    "status": "ready",
+    "status": "posted",
     "preparedAt": "2026-12-02T10:28:22.665Z",
     "headline": "Pete Tha Zouk: from Locomia to DJ Mag's #37",
     "kind": "spotlight",
@@ -4560,7 +4560,9 @@
     ],
     "previewMsgId": 204,
     "previewFor": "2026-12-02T10:28:22.665Z",
-    "reminded": true
+    "reminded": true,
+    "igMediaId": "18114719756234388",
+    "publishedAt": "2026-12-02T17:25:57.248Z"
   },
   {
     "key": "2026-12-02-pt-night",
