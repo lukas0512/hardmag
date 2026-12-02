@@ -4556,7 +4556,8 @@
       "Instagram accepted the story"
     ],
     "previewMsgId": 204,
-    "previewFor": "2026-12-02T10:28:22.665Z"
+    "previewFor": "2026-12-02T10:28:22.665Z",
+    "reminded": true
   },
   {
     "key": "2026-12-02-pt-night",
@@ -4704,6 +4705,8 @@
       "website article ok",
       "Instagram accepted the post",
       "Instagram accepted the story"
-    ]
+    ],
+    "previewMsgId": 225,
+    "previewFor": "2026-12-02T15:08:57.971Z"
   }
 ]
