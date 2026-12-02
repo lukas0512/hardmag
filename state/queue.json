@@ -4559,80 +4559,6 @@
     "previewFor": "2026-12-02T10:28:22.665Z"
   },
   {
-    "key": "2026-12-02-pt-scene",
-    "day": "2026-12-02",
-    "slot": "pt-scene",
-    "at": "2026-12-02T19:51:00.000Z",
-    "status": "ready",
-    "preparedAt": "2026-12-02T12:27:55.372Z",
-    "headline": "What Udio users typed is now evidence for Sony",
-    "kind": "news",
-    "urls": [
-      "https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-12-02/2026-12-02-what-udio-users-typed-is-now-evidence-for-sony-1.jpg",
-      "https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-12-02/2026-12-02-what-udio-users-typed-is-now-evidence-for-sony-2.jpg"
-    ],
-    "videoUrl": "https://cdn.jsdelivr.net/gh/lukas0512/hardmag@media/media/2026-12-02/2026-12-02-what-udio-users-typed-is-now-evidence-for-sony-1.mp4",
-    "storyUrl": "https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-12-02/2026-12-02-what-udio-users-typed-is-now-evidence-for-sony-story.jpg",
-    "caption": "The prompt box just became evidence: Sony Music gets a sample of Udio's logs by December 18.\n\nThe sample covers both sides: the text users typed and the tracks Udio generated from it. Music Business Worldwide reports that the logs are the latest evidence in Sony Music's copyright fight with Udio.\n\nHARDMAG's take: our read is that, paired together, prompts and outputs could show what users were asking the model to reproduce. So if you use AI tools for stems, references or sketches, assume the prompt is part of the record.\n\nFull story → hardmag.pt/news/2026-12-02-what-udio-users-typed-is-now-evidence-for-sony/ (link in bio)\n\nSource: @musicbizworldwide\n📸 Udio, Public domain, via Wikimedia Commons\n\n#aimusic #udio #sonymusic #musiccopyright #aiproduction",
-    "handles": [],
-    "article": {
-      "slug": "2026-12-02-what-udio-users-typed-is-now-evidence-for-sony",
-      "kicker": "INDUSTRY",
-      "headline": "What Udio users typed is now evidence for Sony",
-      "highlight": [
-        "Udio"
-      ],
-      "standfirst": "AI music platform Udio has been ordered to give Sony Music a sample of its prompt and output logs by December 18. Those logs record what users typed and the tracks the platform generated in response. Music Business Worldwide reports that they are the latest evidence in Sony Music's copyright fight with Udio.",
-      "body": [
-        "AI music platform Udio has been ordered to give Sony Music a sample of its prompt and output logs by December 18, Music Business Worldwide reports.",
-        "The logs record what users typed into Udio and the tracks the platform generated in response. According to Music Business Worldwide, they are the latest evidence in Sony Music's copyright fight with Udio. The order covers a sample of the logs. The material we have doesn't say how big that sample is.",
-        "Our read: a prompt on its own only shows what someone asked for, and an output on its own only shows what the platform produced. Paired together, prompts and outputs could show what users were asking the model to reproduce. That is our analysis, not the stated purpose of the order.",
-        "For producers who use AI tools for stems, reference tracks or quick sketches, the practical takeaway is simple: assume the prompt is part of the record. In this case, what users typed into a text-to-music platform has become evidence in a copyright dispute between that platform and Sony Music.",
-        "For now, the date to watch is December 18."
-      ],
-      "source": "Music Business Worldwide",
-      "sourceUrl": "https://www.musicbusinessworldwide.com/udio-ordered-to-hand-sony-music-a-sample-of-its-prompt-and-output-logs-by-december-18/",
-      "image": "https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-12-02/2026-12-02-what-udio-users-typed-is-now-evidence-for-sony-wiki.png",
-      "hashtags": [
-        "aimusic",
-        "udio",
-        "sonymusic",
-        "musiccopyright",
-        "aiproduction"
-      ],
-      "issue": 68,
-      "points": [],
-      "beat": "tech",
-      "heat": 5,
-      "quality": {
-        "interest": 6,
-        "accuracy": 8,
-        "hook": 7
-      },
-      "slot": "pt-scene"
-    },
-    "posted": {
-      "id": "3317c8b3ac6e",
-      "url": "https://www.musicbusinessworldwide.com/udio-ordered-to-hand-sony-music-a-sample-of-its-prompt-and-output-logs-by-december-18/",
-      "title": "Udio ordered to hand Sony Music a sample of its ‘prompt and output logs’ by December 18",
-      "headline": "What Udio users typed is now evidence for Sony",
-      "source": "Music Business Worldwide",
-      "slug": "2026-12-02-what-udio-users-typed-is-now-evidence-for-sony"
-    },
-    "storyAt": "2026-12-02T11:18:09.000Z",
-    "checks": [
-      "caption ok (760 chars, 5 hashtags, 1 mentions)",
-      "2 slide(s) online",
-      "video online",
-      "story online",
-      "website article ok",
-      "Instagram accepted the post (with motion cover)",
-      "Instagram accepted the story"
-    ],
-    "previewMsgId": 208,
-    "previewFor": "2026-12-02T12:27:55.372Z"
-  },
-  {
     "key": "2026-12-02-pt-night",
     "day": "2026-12-02",
     "slot": "pt-night",
@@ -4695,5 +4621,89 @@
     ],
     "previewMsgId": 212,
     "previewFor": "2026-12-02T14:29:26.576Z"
+  },
+  {
+    "key": "2026-12-02-pt-scene",
+    "day": "2026-12-02",
+    "slot": "pt-scene",
+    "at": "2026-12-02T19:51:00.000Z",
+    "status": "ready",
+    "preparedAt": "2026-12-02T15:08:57.971Z",
+    "headline": "Fatima Hajji headlines Sound Waves XL at Carlos Lopes",
+    "kind": "news",
+    "urls": [
+      "https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-12-02/2026-12-02-fatima-hajji-headlines-sound-waves-xl-at-carlos-lo-1.jpg",
+      "https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-12-02/2026-12-02-fatima-hajji-headlines-sound-waves-xl-at-carlos-lo-2.jpg",
+      "https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-12-02/2026-12-02-fatima-hajji-headlines-sound-waves-xl-at-carlos-lo-3.jpg",
+      "https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-12-02/2026-12-02-fatima-hajji-headlines-sound-waves-xl-at-carlos-lo-4.jpg"
+    ],
+    "storyUrl": "https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-12-02/2026-12-02-fatima-hajji-headlines-sound-waves-xl-at-carlos-lo-story.jpg",
+    "caption": "Ravers from 35 countries in Esmoriz. Sound Waves brings @fatimahajji to Pavilhão Carlos Lopes, 19 December.\n\nThe 21st-anniversary summer edition on 11 July nearly sold out and was the biggest in Sound Waves' history, with Adrián Mills flying the hard bounce flag. In Lisbon the Christmas edition moves to an XL format: Britain's Azyr and Russian duo Zapravka play alongside Fatima Hajji and resident Ornella, and tickets are already on sale.\n\nOur take: after a record summer, Sound Waves is betting the malta will fill a bigger room in December.\n\nFull story → hardmag.pt/news/2026-12-02-fatima-hajji-headlines-sound-waves-xl-at-carlos-lo/ (link in bio)\n\nSource: iNews (ineews.eu)\n📸 via iNews (ineews.eu)\n\n#hardtechno #soundwaves #lisboa #fatimahajji #schranz #hardbounce",
+    "handles": [
+      "fatimahajji"
+    ],
+    "article": {
+      "slug": "2026-12-02-fatima-hajji-headlines-sound-waves-xl-at-carlos-lo",
+      "kicker": "LINEUP",
+      "headline": "Fatima Hajji headlines Sound Waves XL at Carlos Lopes",
+      "highlight": [
+        "Fatima Hajji"
+      ],
+      "standfirst": "Sound Waves' 21st-anniversary summer edition on 11 July in Esmoriz was the biggest in its history. It nearly sold out, with ravers from 35 countries.",
+      "body": [
+        "Fatima Hajji will headline Sound Waves' Christmas edition on 19 December at Pavilhão Carlos Lopes in Lisbon. The Portuguese hard techno event is going back to one of its usual venues, and this is the first time the Christmas edition runs in XL format.",
+        "The Lisbon date comes after the biggest edition in Sound Waves' history. Its 21st-anniversary summer edition on 11 July in Esmoriz came close to selling out, with ravers from 35 countries. The source calls it proof that Sound Waves is the local reference for hard techno.",
+        "Fatima Hajji is billed as the queen of the genre and one of the most acclaimed and respected DJs in the world. She has just released a remix of the classic \"Atlantis\". British DJ Azyr is billed as a reference figure despite his youth. Russian duo Zapravka are also on the bill, and Ornella continues as resident. More artists are still to be announced, and tickets are on sale now.",
+        "The Esmoriz lineup covered the whole harder end of the scene. Restricted played, and Kuko and Johannes Schuster went back to back on a pure schranz set. Adrián Mills, billed as the leading name in hard bounce, represented that style. Trym played a set that moved through hard techno and trance, SPFDJ played, and Ornella held down her resident slot. An aftermovie of the edition is out.",
+        "So Sound Waves is going from a record summer on the coast to a bigger Christmas format in the capital. The 19 December edition will show whether that growth carries over to Lisbon."
+      ],
+      "source": "iNews (ineews.eu)",
+      "sourceUrl": "https://ineews.eu/new/2026/12/02/26021/",
+      "image": "https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-12-02/2026-12-02-fatima-hajji-headlines-sound-waves-xl-at-carlos-lo.jpg",
+      "hashtags": [
+        "hardtechno",
+        "soundwaves",
+        "lisboa",
+        "fatimahajji",
+        "schranz",
+        "hardbounce"
+      ],
+      "issue": 69,
+      "points": [
+        {
+          "title": "The Xmas XL lineup",
+          "text": "Fatima Hajji, billed as the queen of the genre, has just released a remix of the classic \"Atlantis\". Britain's Azyr is billed as a reference figure despite his youth. Zapravka are a Russian duo."
+        },
+        {
+          "title": "From Esmoriz to Lisbon",
+          "text": "Summer was on the coast in Esmoriz. Christmas moves to Lisbon in a bigger format. The July bill showed the range: schranz from Kuko b2b Johannes Schuster, hard bounce from Adrián Mills, hard techno and trance from Trym."
+        }
+      ],
+      "beat": "pt",
+      "heat": 6,
+      "quality": {
+        "interest": 7,
+        "accuracy": 8,
+        "hook": 6
+      },
+      "slot": "pt-scene"
+    },
+    "posted": {
+      "id": "b671aaad739a",
+      "url": "https://ineews.eu/new/2026/12/02/26021/",
+      "title": "Sound Waves encerra a temporada com uma summer edition memorável e apresenta a sua próxima edição com a Xmas xl Edition em Lisboa",
+      "headline": "Fatima Hajji headlines Sound Waves XL at Carlos Lopes",
+      "source": "iNews (ineews.eu)",
+      "slug": "2026-12-02-fatima-hajji-headlines-sound-waves-xl-at-carlos-lo"
+    },
+    "storyAt": "2026-12-02T00:00:00.000Z",
+    "checks": [
+      "caption ok (771 chars, 6 hashtags, 1 mentions)",
+      "4 slide(s) online",
+      "story online",
+      "website article ok",
+      "Instagram accepted the post",
+      "Instagram accepted the story"
+    ]
   }
 ]
