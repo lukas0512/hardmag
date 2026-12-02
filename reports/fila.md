@@ -1,8 +1,8 @@
 # HARDMAG: fila de posts
 
-Atualizado terça, 01/12, 22:03 (hora de Lisboa). Cada post é escrito, revisado pelo editor-chefe, renderizado e testado na API do Instagram até 2 dias antes do horário. No horário, só é publicado.
+Atualizado quarta, 02/12, 09:51 (hora de Lisboa). Cada post é escrito, revisado pelo editor-chefe, renderizado e testado na API do Instagram até 2 dias antes do horário. No horário, só é publicado.
 
-**Prontos:** 1 · **Horários ainda sem post (próximas 24 h):** quarta, 02/12, 08:50 Notícias PT, quarta, 02/12, 12:31 Almoço, quarta, 02/12, 15:08 Artistas, quarta, 02/12, 19:51 Cena, quarta, 02/12, 22:11 Noite
+**Prontos:** 2 · **Horários ainda sem post (próximas 24 h):** quarta, 02/12, 12:31 Almoço, quarta, 02/12, 15:08 Artistas, quarta, 02/12, 19:51 Cena, quarta, 02/12, 22:11 Noite, quinta, 03/12, 09:09 Notícias PT, quinta, 03/12, 12:07 Almoço, quinta, 03/12, 14:47 Artistas, quinta, 03/12, 19:45 Cena, quinta, 03/12, 22:46 Noite
 
 ## Próximos
 ### terça, 01/12, 22:48 · Noite · ✅ pronto
@@ -29,6 +29,30 @@ Source: We Rave You
 </details>
 
 Verificado: caption ok (606 chars, 5 hashtags, 0 mentions) · 2 slide(s) online · video online · story online · website article ok · Instagram accepted the post (with motion cover) · Instagram accepted the story
+
+### quarta, 02/12, 08:50 · Notícias PT · ✅ pronto
+**Branko: the Lisbon producer whose records travel** (spotlight)
+
+<img src="https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-12-02/2026-12-02-branko-the-lisbon-producer-whose-records-travel-1.jpg" width="260"> <img src="https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-12-02/2026-12-02-branko-the-lisbon-producer-whose-records-travel-2.jpg" width="130"> <img src="https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-12-02/2026-12-02-branko-the-lisbon-producer-whose-records-travel-3.jpg" width="130"> <img src="https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-12-02/2026-12-02-branko-the-lisbon-producer-whose-records-travel-4.jpg" width="130"> <img src="https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-12-02/2026-12-02-branko-the-lisbon-producer-whose-records-travel-5.jpg" width="130">
+
+<details><summary>Legenda</summary>
+
+```
+Cape Town, New York, Amsterdam, São Paulo: @brankoofficial built his debut album Atlas out of those four trips.
+
+João Barbosa, formerly J-Wow, first became known as part of Buraka Som Sistema, and every month his show Enchufada Na Zona goes out on NTS live from the label's Lisbon headquarters. His CV includes work with M.I.A. on her 2016 album AIM and an interval slot at the 2018 Eurovision final in his home city, alongside Sara Tavares, Mayra de Andrade and Dino D'Santiago.
+
+HARDMAG's take: Branko collects cities and voices abroad, then broadcasts them back out from Lisbon, and that two-way traffic is the whole point of his work.
+
+Full story → hardmag.pt/news/2026-12-02-branko-the-lisbon-producer-whose-records-travel/ (link in bio)
+
+📸 KingMak1, CC BY-SA 4.0, via Wikimedia Commons
+
+#branko #burakasomsistema #enchufada #lisbon #nts #clubmusic
+```
+</details>
+
+Verificado: caption ok (854 chars, 6 hashtags, 1 mentions) · 5 slide(s) online · video online · story online · website article ok · Instagram accepted the post (with motion cover) · Instagram accepted the story
 
 
 ## Recentes
