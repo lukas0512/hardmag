@@ -4367,5 +4367,95 @@
     "previewMsgId": 189,
     "previewFor": "2026-12-02T09:50:58.254Z",
     "reminded": true
+  },
+  {
+    "key": "2026-12-02-pt-midday",
+    "day": "2026-12-02",
+    "slot": "pt-midday",
+    "at": "2026-12-02T12:31:00.000Z",
+    "status": "ready",
+    "preparedAt": "2026-12-02T10:09:41.016Z",
+    "headline": "Fatima Hajji leads Sound Waves' first XL Xmas edition",
+    "kind": "news",
+    "urls": [
+      "https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-12-02/2026-12-02-fatima-hajji-leads-sound-waves-first-xl-xmas-editi-1.jpg",
+      "https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-12-02/2026-12-02-fatima-hajji-leads-sound-waves-first-xl-xmas-editi-2.jpg",
+      "https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-12-02/2026-12-02-fatima-hajji-leads-sound-waves-first-xl-xmas-editi-3.jpg",
+      "https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-12-02/2026-12-02-fatima-hajji-leads-sound-waves-first-xl-xmas-editi-4.jpg",
+      "https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-12-02/2026-12-02-fatima-hajji-leads-sound-waves-first-xl-xmas-editi-5.jpg"
+    ],
+    "videoUrl": "https://cdn.jsdelivr.net/gh/lukas0512/hardmag@media/media/2026-12-02/2026-12-02-fatima-hajji-leads-sound-waves-first-xl-xmas-editi-1.mp4",
+    "storyUrl": "https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-12-02/2026-12-02-fatima-hajji-leads-sound-waves-first-xl-xmas-editi-story.jpg",
+    "caption": "@fatimahajji plays Pavilhão Carlos Lopes on 19 December, the first Sound Waves Christmas edition in XL.\n\nShe arrives with her new remix of the classic \"Atlantis\" still fresh. Azyr, Zapravka and resident Ornella are on the bill too, after a July edition in Esmoriz that the organisers call the biggest in the festival's history. More names are still to be announced.\n\nHARDMAG's take: after its biggest edition, a hard techno festival could have played it safe. Sound Waves is going bigger in Lisbon instead, with one of the genre's most respected DJs on top. That's confidence in the malta.\n\nFull story → hardmag.pt/news/2026-12-02-fatima-hajji-leads-sound-waves-first-xl-xmas-editi/ (link in bio)\n\nSource: iNews (ineews.eu)\n📸 via iNews (ineews.eu)\n\n#hardtechno #soundwaves #fatimahajji #lisboa #schranz",
+    "handles": [
+      "fatimahajji"
+    ],
+    "article": {
+      "slug": "2026-12-02-fatima-hajji-leads-sound-waves-first-xl-xmas-editi",
+      "kicker": "LINEUP",
+      "headline": "Fatima Hajji leads Sound Waves' first XL Xmas edition",
+      "highlight": [
+        "Fatima Hajji"
+      ],
+      "standfirst": "Fatima Hajji headlines Sound Waves' Xmas XL Edition at Pavilhão Carlos Lopes in Lisbon on 19 December. It is the first time the Portuguese hard techno festival's Christmas event runs in XL format. She recently released a remix of the classic \"Atlantis\".",
+      "body": [
+        "Fatima Hajji headlines the Sound Waves Xmas XL Edition at Pavilhão Carlos Lopes in Lisbon on 19 December. Carlos Lopes is one of the Portuguese hard techno festival's usual venues, but this is the first time its Christmas event will run there in XL format.",
+        "Sound Waves bills Hajji as the queen of the genre and one of the most acclaimed and respected artists in the world. She recently released a remix of the classic \"Atlantis\". So far the rest of the bill is Azyr, a young British DJ the festival calls a reference despite his age, Russian duo Zapravka and Ornella, who stays on as resident. More artists are still to be announced, and tickets are already on sale.",
+        "The December date follows Sound Waves' 21st-anniversary summer edition, held in Esmoriz on 11 July. According to the organisers, thousands of ravers attended, the edition nearly sold out and it was the biggest in the festival's history, with people from 35 countries.",
+        "That edition leaned hard. Kuko went back to back with Johannes Schuster on a pure schranz set, and Restricted delivered what the festival calls a destructive set. Adrián Mills, described as the leading name in hard bounce, also played, and Trym moved between hard techno and trance. SPFDJ and resident Ornella stood out for their mixing and track selection.",
+        "An aftermovie from the Esmoriz edition has been published."
+      ],
+      "source": "iNews (ineews.eu)",
+      "sourceUrl": "https://ineews.eu/new/2026/12/02/26021/",
+      "image": "https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-12-02/2026-12-02-fatima-hajji-leads-sound-waves-first-xl-xmas-editi.jpg",
+      "hashtags": [
+        "hardtechno",
+        "soundwaves",
+        "fatimahajji",
+        "lisboa",
+        "schranz"
+      ],
+      "issue": 66,
+      "points": [
+        {
+          "title": "A first for Christmas",
+          "text": "Pavilhão Carlos Lopes is one of Sound Waves' regular Lisbon venues, but this is the first time its Christmas event runs there in XL format."
+        },
+        {
+          "title": "The Esmoriz highlights",
+          "text": "Kuko b2b Johannes Schuster played pure schranz and Restricted delivered a destructive set. Adrián Mills represented hard bounce, and Trym moved between hard techno and trance."
+        },
+        {
+          "title": "Still to come",
+          "text": "More artists are still to be announced for 19 December. Tickets are already on sale."
+        }
+      ],
+      "beat": "pt",
+      "heat": 6,
+      "quality": {
+        "interest": 6,
+        "accuracy": 9,
+        "hook": 7
+      },
+      "slot": "pt-midday"
+    },
+    "posted": {
+      "id": "b671aaad739a",
+      "url": "https://ineews.eu/new/2026/12/02/26021/",
+      "title": "Sound Waves encerra a temporada com uma summer edition memorável e apresenta a sua próxima edição com a Xmas xl Edition em Lisboa",
+      "headline": "Fatima Hajji leads Sound Waves' first XL Xmas edition",
+      "source": "iNews (ineews.eu)",
+      "slug": "2026-12-02-fatima-hajji-leads-sound-waves-first-xl-xmas-editi"
+    },
+    "storyAt": "2026-12-02T00:00:00.000Z",
+    "checks": [
+      "caption ok (803 chars, 5 hashtags, 1 mentions)",
+      "5 slide(s) online",
+      "video online",
+      "story online",
+      "website article ok",
+      "Instagram accepted the post (with motion cover)",
+      "Instagram accepted the story"
+    ]
   }
 ]

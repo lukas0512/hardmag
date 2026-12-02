@@ -1,8 +1,8 @@
 # HARDMAG: fila de posts
 
-Atualizado quarta, 02/12, 10:03 (hora de Lisboa). Cada post é escrito, revisado pelo editor-chefe, renderizado e testado na API do Instagram até 2 dias antes do horário. No horário, só é publicado.
+Atualizado quarta, 02/12, 10:10 (hora de Lisboa). Cada post é escrito, revisado pelo editor-chefe, renderizado e testado na API do Instagram até 2 dias antes do horário. No horário, só é publicado.
 
-**Prontos:** 1 · **Horários ainda sem post (próximas 24 h):** quarta, 02/12, 12:31 Almoço, quarta, 02/12, 15:08 Artistas, quarta, 02/12, 19:51 Cena, quarta, 02/12, 22:11 Noite, quinta, 03/12, 09:09 Notícias PT, quinta, 03/12, 12:07 Almoço, quinta, 03/12, 14:47 Artistas, quinta, 03/12, 19:45 Cena, quinta, 03/12, 22:46 Noite
+**Prontos:** 2 · **Horários ainda sem post (próximas 24 h):** quarta, 02/12, 15:08 Artistas, quarta, 02/12, 19:51 Cena, quarta, 02/12, 22:11 Noite, quinta, 03/12, 09:09 Notícias PT, quinta, 03/12, 12:07 Almoço, quinta, 03/12, 14:47 Artistas, quinta, 03/12, 19:45 Cena, quinta, 03/12, 22:46 Noite
 
 ## Próximos
 ### quarta, 02/12, 08:50 · Notícias PT · ✅ pronto
@@ -28,6 +28,31 @@ Full story → hardmag.pt/news/2026-12-02-branko-the-lisbon-producer-whose-recor
 </details>
 
 Verificado: caption ok (854 chars, 6 hashtags, 1 mentions) · 5 slide(s) online · video online · story online · website article ok · Instagram accepted the post (with motion cover) · Instagram accepted the story
+
+### quarta, 02/12, 12:31 · Almoço · ✅ pronto
+**Fatima Hajji leads Sound Waves' first XL Xmas edition** (news)
+
+<img src="https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-12-02/2026-12-02-fatima-hajji-leads-sound-waves-first-xl-xmas-editi-1.jpg" width="260"> <img src="https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-12-02/2026-12-02-fatima-hajji-leads-sound-waves-first-xl-xmas-editi-2.jpg" width="130"> <img src="https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-12-02/2026-12-02-fatima-hajji-leads-sound-waves-first-xl-xmas-editi-3.jpg" width="130"> <img src="https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-12-02/2026-12-02-fatima-hajji-leads-sound-waves-first-xl-xmas-editi-4.jpg" width="130"> <img src="https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-12-02/2026-12-02-fatima-hajji-leads-sound-waves-first-xl-xmas-editi-5.jpg" width="130">
+
+<details><summary>Legenda</summary>
+
+```
+@fatimahajji plays Pavilhão Carlos Lopes on 19 December, the first Sound Waves Christmas edition in XL.
+
+She arrives with her new remix of the classic "Atlantis" still fresh. Azyr, Zapravka and resident Ornella are on the bill too, after a July edition in Esmoriz that the organisers call the biggest in the festival's history. More names are still to be announced.
+
+HARDMAG's take: after its biggest edition, a hard techno festival could have played it safe. Sound Waves is going bigger in Lisbon instead, with one of the genre's most respected DJs on top. That's confidence in the malta.
+
+Full story → hardmag.pt/news/2026-12-02-fatima-hajji-leads-sound-waves-first-xl-xmas-editi/ (link in bio)
+
+Source: iNews (ineews.eu)
+📸 via iNews (ineews.eu)
+
+#hardtechno #soundwaves #fatimahajji #lisboa #schranz
+```
+</details>
+
+Verificado: caption ok (803 chars, 5 hashtags, 1 mentions) · 5 slide(s) online · video online · story online · website article ok · Instagram accepted the post (with motion cover) · Instagram accepted the story
 
 
 ## Recentes
