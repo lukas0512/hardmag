@@ -4375,7 +4375,7 @@
     "day": "2026-12-02",
     "slot": "pt-midday",
     "at": "2026-12-02T12:31:00.000Z",
-    "status": "ready",
+    "status": "manual",
     "preparedAt": "2026-12-02T10:09:41.016Z",
     "headline": "Fatima Hajji leads Sound Waves' first XL Xmas edition",
     "kind": "news",
@@ -4461,7 +4461,9 @@
     ],
     "previewMsgId": 197,
     "previewFor": "2026-12-02T10:09:41.016Z",
-    "reminded": true
+    "reminded": true,
+    "manualSentAt": "2026-12-02T14:45:29.358Z",
+    "issue": 9
   },
   {
     "key": "2026-12-02-pt-artists",
