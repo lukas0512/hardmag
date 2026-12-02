@@ -1,6 +1,6 @@
 # HARDMAG: fila de posts
 
-Atualizado quarta, 02/12, 15:09 (hora de Lisboa). Cada post é escrito, revisado pelo editor-chefe, renderizado e testado na API do Instagram até 2 dias antes do horário. No horário, só é publicado.
+Atualizado quarta, 02/12, 17:07 (hora de Lisboa). Cada post é escrito, revisado pelo editor-chefe, renderizado e testado na API do Instagram até 2 dias antes do horário. No horário, só é publicado.
 
 **Prontos:** 3 · **Horários ainda sem post (próximas 24 h):** quinta, 03/12, 09:09 Notícias PT, quinta, 03/12, 12:07 Almoço, quinta, 03/12, 14:47 Artistas, quinta, 03/12, 19:45 Cena, quinta, 03/12, 22:46 Noite
 
@@ -84,7 +84,7 @@ Verificado: caption ok (1058 chars, 6 hashtags, 0 mentions) · 1 slide(s) online
 
 
 ## Recentes
-### quarta, 02/12, 12:31 · Almoço · 📲 no telemóvel
+### quarta, 02/12, 12:31 · Almoço · 📤 publicado
 **Fatima Hajji leads Sound Waves' first XL Xmas edition** (news)
 
 <img src="https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-12-02/2026-12-02-fatima-hajji-leads-sound-waves-first-xl-xmas-editi-1.jpg" width="260"> <img src="https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-12-02/2026-12-02-fatima-hajji-leads-sound-waves-first-xl-xmas-editi-2.jpg" width="130"> <img src="https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-12-02/2026-12-02-fatima-hajji-leads-sound-waves-first-xl-xmas-editi-3.jpg" width="130"> <img src="https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-12-02/2026-12-02-fatima-hajji-leads-sound-waves-first-xl-xmas-editi-4.jpg" width="130"> <img src="https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-12-02/2026-12-02-fatima-hajji-leads-sound-waves-first-xl-xmas-editi-5.jpg" width="130">
@@ -107,7 +107,7 @@ Source: iNews (ineews.eu)
 ```
 </details>
 
-Verificado: caption ok (803 chars, 5 hashtags, 1 mentions) · 5 slide(s) online · video online · story online · website article ok · Instagram accepted the post (with motion cover) · Instagram accepted the story
+Verificado: caption ok (803 chars, 5 hashtags, 1 mentions) · 5 slide(s) online · video online · story online · website article ok · Instagram accepted the post (with motion cover) · Instagram accepted the story · [ver no Instagram](https://www.instagram.com/hardmag.news/)
 
 ### quarta, 02/12, 08:50 · Notícias PT · 📤 publicado
 **Branko: the Lisbon producer whose records travel** (spotlight)
