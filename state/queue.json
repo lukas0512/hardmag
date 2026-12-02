@@ -4565,70 +4565,6 @@
     "publishedAt": "2026-12-02T17:25:57.248Z"
   },
   {
-    "key": "2026-12-02-pt-night",
-    "day": "2026-12-02",
-    "slot": "pt-night",
-    "at": "2026-12-02T22:11:00.000Z",
-    "status": "ready",
-    "preparedAt": "2026-12-02T14:29:26.576Z",
-    "headline": "Dark room or big lights?",
-    "kind": "poll",
-    "urls": [
-      "https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-12-02/2026-12-02-poll-dark-room-or-big-lights-1.jpg"
-    ],
-    "storyUrl": "https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-12-02/2026-12-02-poll-dark-room-or-big-lights-story.jpg",
-    "caption": "Some of the best nights you've had, you couldn't see your own hands. Others were lasers cutting through the smoke at the exact second the kick came back.\n\nThe dark room is the old club tradition: low light, a single strobe, nobody on show, just you, the system and the pista. Big production rides with the hard techno and bouncy boom: LED walls, lasers, CO2 cannons, a stage built for the drop. And it isn't only about taste. Fast groove and hard techno crowds move differently when they can see each other.\n\nDark room side: no light show, no distractions, fewer phones in the air, and you actually hear the record. Your ears do the work and the night feels like yours.\n\nBig lights side: production turns a set into an event, the drop hits harder when the room explodes with it, and at 150 BPM plus the visuals are part of the energy.\n\nOur take: the 6am closing track sounds better in the dark. The 2am peak, maybe not.\n\nA: Pitch black, one strobe\nB: Full lasers and LEDs\nC: Depends on the sound\n\n#hardmag #techno #hardtechno #fastgroove #bouncy #clubculture",
-    "handles": [],
-    "article": {
-      "slug": "2026-12-02-poll-dark-room-or-big-lights",
-      "kicker": "COMMUNITY POLL",
-      "headline": "Dark room or big lights?",
-      "highlight": [],
-      "standfirst": "Some of the best nights you've had, you couldn't see your own hands. Others were lasers cutting through the smoke at the exact second the kick came back.\n\nThe dark room is the old club tradition: low light, a single strobe, nobody on show, just you, the system and the pista. Big production rides with the hard techno and bouncy boom: LED walls, lasers, CO2 cannons, a stage built for the drop. And it isn't only about taste. Fast groove and hard techno crowds move differently when they can see each other.\n\nDark room side: no light show, no distractions, fewer phones in the air, and you actually hear the record. Your ears do the work and the night feels like yours.\n\nBig lights side: production turns a set into an event, the drop hits harder when the room explodes with it, and at 150 BPM plus the visuals are part of the energy.\n\nOur take: the 6am closing track sounds better in the dark. The 2am peak, maybe not.",
-      "body": [
-        "Some of the best nights you've had, you couldn't see your own hands. Others were lasers cutting through the smoke at the exact second the kick came back.\n\nThe dark room is the old club tradition: low light, a single strobe, nobody on show, just you, the system and the pista. Big production rides with the hard techno and bouncy boom: LED walls, lasers, CO2 cannons, a stage built for the drop. And it isn't only about taste. Fast groove and hard techno crowds move differently when they can see each other.\n\nDark room side: no light show, no distractions, fewer phones in the air, and you actually hear the record. Your ears do the work and the night feels like yours.\n\nBig lights side: production turns a set into an event, the drop hits harder when the room explodes with it, and at 150 BPM plus the visuals are part of the energy.\n\nOur take: the 6am closing track sounds better in the dark. The 2am peak, maybe not.",
-        "A: Pitch black, one strobe",
-        "B: Full lasers and LEDs",
-        "C: Depends on the sound"
-      ],
-      "source": "HARDMAG",
-      "sourceUrl": "https://www.instagram.com/hardmag.news/",
-      "hashtags": [
-        "hardmag",
-        "techno",
-        "hardtechno",
-        "fastgroove",
-        "bouncy",
-        "clubculture",
-        "lisboa",
-        "porto",
-        "rave",
-        "portugal"
-      ],
-      "issue": 69,
-      "beat": "pt",
-      "slot": "poll"
-    },
-    "posted": {
-      "id": "poll-2026-12-02",
-      "url": "https://hardmag.pt/news/2026-12-02-poll-dark-room-or-big-lights/",
-      "title": "Dark room or big lights?",
-      "headline": "Dark room or big lights?",
-      "source": "HARDMAG",
-      "slug": "2026-12-02-poll-dark-room-or-big-lights"
-    },
-    "checks": [
-      "caption ok (1058 chars, 6 hashtags, 0 mentions)",
-      "1 slide(s) online",
-      "story online",
-      "website article ok",
-      "Instagram accepted the post",
-      "Instagram accepted the story"
-    ],
-    "previewMsgId": 212,
-    "previewFor": "2026-12-02T14:29:26.576Z"
-  },
-  {
     "key": "2026-12-02-pt-scene",
     "day": "2026-12-02",
     "slot": "pt-scene",
@@ -4713,5 +4649,95 @@
     ],
     "previewMsgId": 225,
     "previewFor": "2026-12-02T15:08:57.971Z"
+  },
+  {
+    "key": "2026-12-02-pt-night",
+    "day": "2026-12-02",
+    "slot": "pt-night",
+    "at": "2026-12-02T22:11:00.000Z",
+    "status": "ready",
+    "preparedAt": "2026-12-02T17:35:03.143Z",
+    "headline": "TIDAL to cut 27M AI tracks, 6.3% of its catalogue",
+    "kind": "news",
+    "urls": [
+      "https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-12-02/2026-12-02-tidal-to-cut-27m-ai-tracks-63-of-its-catalogue-1.jpg",
+      "https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-12-02/2026-12-02-tidal-to-cut-27m-ai-tracks-63-of-its-catalogue-2.jpg",
+      "https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-12-02/2026-12-02-tidal-to-cut-27m-ai-tracks-63-of-its-catalogue-3.jpg",
+      "https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-12-02/2026-12-02-tidal-to-cut-27m-ai-tracks-63-of-its-catalogue-4.jpg",
+      "https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-12-02/2026-12-02-tidal-to-cut-27m-ai-tracks-63-of-its-catalogue-5.jpg"
+    ],
+    "videoUrl": "https://cdn.jsdelivr.net/gh/lukas0512/hardmag@media/media/2026-12-02/2026-12-02-tidal-to-cut-27m-ai-tracks-63-of-its-catalogue-1.mp4",
+    "storyUrl": "https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-12-02/2026-12-02-tidal-to-cut-27m-ai-tracks-63-of-its-catalogue-story.jpg",
+    "caption": "Fully synthetic uploads to TIDAL over 90 days: 96% drew zero streams in three months. Nobody was listening.\n\nTIDAL is set to remove about 27 million prompt-made tracks, 6.3% of its catalogue, using detection tech from Ircam Amplify, after synthetic uploads peaked above 60% on 6 November, per TechnoBeatsCloud. Bandcamp shut the door in January and Udio and Suno have signed deals with majors. Meanwhile, on 29 November MEOMURU, a project by the human duo Glorywave built with Suno, won SBS Inkigayo with no singer on stage. If you're a Portuguese producer or label releasing through a distributor, from 9 December those filters will sit between you and the platform. AI-assisted work like plugins and stem separation stays allowed.\n\nHARDMAG's take, and it's only our opinion: the 909 was never the enemy. The prompt factory flooding the royalty pool is, and the malta making real records should be glad to see it go.\n\nFull story → hardmag.pt/news/2026-12-02-tidal-to-cut-27m-ai-tracks-63-of-its-catalogue/ (link in bio)\n\nSource: TechnoBeatsCloud\n📸 via TechnoBeatsCloud\n\n#aimusic #tidal #suno #bandcamp #musicindustry #techno",
+    "handles": [],
+    "article": {
+      "slug": "2026-12-02-tidal-to-cut-27m-ai-tracks-63-of-its-catalogue",
+      "kicker": "INDUSTRY",
+      "headline": "TIDAL to cut 27M AI tracks, 6.3% of its catalogue",
+      "highlight": [
+        "27M"
+      ],
+      "standfirst": "From 9 December, Block-owned TIDAL starts removing about 27 million tracks classified as 100% AI-generated: 6.3% of its catalogue, projected to pass 29 million by year-end. It will also auto-block 80,000–85,000 distributor submissions a day.",
+      "body": [
+        "From 9 December, TIDAL will start removing about 27 million tracks it has classified as 100% AI-generated, according to an opinion piece in TechnoBeatsCloud. That is 6.3% of the catalogue of the Block-owned platform, and the total is projected to pass 29 million by the end of the year. TIDAL will also automatically block between 80,000 and 85,000 daily submissions from distributors.",
+        "The figures TIDAL released explain why it is going further than labelling and demonetising. Over the last 90 days, 43% of all uploads were fully synthetic, peaking above 60% on 6 November. 94% of the flagged files were direct Suno output, and 96% of those synthetic songs drew zero streams in three months. More than 65,000 tracks have also been removed for impersonating real artists. The detection technology comes from Ircam Amplify, the commercial subsidiary of the French acoustic institute IRCAM.",
+        "The line is about how a track was made. Audio generated entirely from a prompt goes. Music that uses AI tools under human direction stays, so plugins and stem separation are still allowed. From 9 December, Portuguese producers and labels who release through distributors will be going through these filters.",
+        "Bandcamp took a similar stance on 13 January 2026, when its Keeping Bandcamp Human manifesto banned audio generated wholly or substantially by AI. The majors are moving the other way. After the lawsuits of 2024, Universal Music Group and Warner Music Group licensed Udio in late 2025, and Warner also signed a framework agreement with Suno. Sony Music is still in court. Goldman Sachs projects that this kind of licensing could lift recorded-music revenue by 10% by 2035.",
+        "On 29 November the debate reached South Korean TV. MEOMURU, a project by the human duo Glorywave made with Suno, won SBS's Inkigayo with 4,997 points for 'The Adult I Dreamed Of', beating TXT and ILLIT. No human singer was on stage to accept the trophy.",
+        "TechnoBeatsCloud argues that electronic music has been made with machines for four decades. In its view, the real threat to independent labels and club producers is mass-produced AI filler, not the tools themselves."
+      ],
+      "source": "TechnoBeatsCloud",
+      "sourceUrl": "https://technobeatscloud.com/en/magazine/purga-musica-ia-tidal-licencias-suno-udio-futuro-electronica",
+      "image": "https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-12-02/2026-12-02-tidal-to-cut-27m-ai-tracks-63-of-its-catalogue.jpg",
+      "hashtags": [
+        "aimusic",
+        "tidal",
+        "suno",
+        "bandcamp",
+        "musicindustry",
+        "techno"
+      ],
+      "issue": 70,
+      "points": [
+        {
+          "title": "Two sides of the industry",
+          "text": "Bandcamp banned wholly or substantially AI-generated audio on 13 January 2026. UMG and Warner licensed Udio, Warner signed with Suno, and Sony is still in court. Goldman Sachs projects licensing could lift record revenue 10% by 2035."
+        },
+        {
+          "title": "Nobody on stage",
+          "text": "On 29 November, MEOMURU won SBS Inkigayo with 4,997 points for 'The Adult I Dreamed Of', beating TXT and ILLIT. It's a project by the human duo Glorywave, who used Suno for melody, arrangement and vocals. No singer collected the trophy."
+        },
+        {
+          "title": "Where the line sits",
+          "text": "Prompt-only audio goes. AI tools used under human direction stay. TechnoBeatsCloud argues the threat to club producers is bulk AI slop that floods catalogues, imitates artists and drains royalties, not plugins or stem separation."
+        }
+      ],
+      "beat": "club",
+      "heat": 7,
+      "quality": {
+        "interest": 8,
+        "accuracy": 8,
+        "hook": 8
+      },
+      "slot": "pt-night"
+    },
+    "posted": {
+      "id": "ded187fe5f03",
+      "url": "https://technobeatscloud.com/en/magazine/purga-musica-ia-tidal-licencias-suno-udio-futuro-electronica",
+      "title": "The AI music purge on TIDAL and the electronic dilemma",
+      "headline": "TIDAL to cut 27M AI tracks, 6.3% of its catalogue",
+      "source": "TechnoBeatsCloud",
+      "slug": "2026-12-02-tidal-to-cut-27m-ai-tracks-63-of-its-catalogue"
+    },
+    "storyAt": "2026-12-02T06:38:01.113Z",
+    "checks": [
+      "caption ok (1126 chars, 6 hashtags, 0 mentions)",
+      "5 slide(s) online",
+      "video online",
+      "story online",
+      "website article ok",
+      "Instagram accepted the post (with motion cover)",
+      "Instagram accepted the story"
+    ]
   }
 ]

@@ -1,6 +1,6 @@
 # HARDMAG: fila de posts
 
-Atualizado quarta, 02/12, 17:26 (hora de Lisboa). Cada post é escrito, revisado pelo editor-chefe, renderizado e testado na API do Instagram até 2 dias antes do horário. No horário, só é publicado.
+Atualizado quarta, 02/12, 17:35 (hora de Lisboa). Cada post é escrito, revisado pelo editor-chefe, renderizado e testado na API do Instagram até 2 dias antes do horário. No horário, só é publicado.
 
 **Prontos:** 2 · **Horários ainda sem post (próximas 24 h):** quinta, 03/12, 09:09 Notícias PT, quinta, 03/12, 12:07 Almoço, quinta, 03/12, 14:47 Artistas, quinta, 03/12, 19:45 Cena, quinta, 03/12, 22:46 Noite
 
@@ -31,32 +31,29 @@ Source: iNews (ineews.eu)
 Verificado: caption ok (771 chars, 6 hashtags, 1 mentions) · 4 slide(s) online · story online · website article ok · Instagram accepted the post · Instagram accepted the story
 
 ### quarta, 02/12, 22:11 · Noite · ✅ pronto
-**Dark room or big lights?** (poll)
+**TIDAL to cut 27M AI tracks, 6.3% of its catalogue** (news)
 
-<img src="https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-12-02/2026-12-02-poll-dark-room-or-big-lights-1.jpg" width="260">
+<img src="https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-12-02/2026-12-02-tidal-to-cut-27m-ai-tracks-63-of-its-catalogue-1.jpg" width="260"> <img src="https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-12-02/2026-12-02-tidal-to-cut-27m-ai-tracks-63-of-its-catalogue-2.jpg" width="130"> <img src="https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-12-02/2026-12-02-tidal-to-cut-27m-ai-tracks-63-of-its-catalogue-3.jpg" width="130"> <img src="https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-12-02/2026-12-02-tidal-to-cut-27m-ai-tracks-63-of-its-catalogue-4.jpg" width="130"> <img src="https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-12-02/2026-12-02-tidal-to-cut-27m-ai-tracks-63-of-its-catalogue-5.jpg" width="130">
 
 <details><summary>Legenda</summary>
 
 ```
-Some of the best nights you've had, you couldn't see your own hands. Others were lasers cutting through the smoke at the exact second the kick came back.
+Fully synthetic uploads to TIDAL over 90 days: 96% drew zero streams in three months. Nobody was listening.
 
-The dark room is the old club tradition: low light, a single strobe, nobody on show, just you, the system and the pista. Big production rides with the hard techno and bouncy boom: LED walls, lasers, CO2 cannons, a stage built for the drop. And it isn't only about taste. Fast groove and hard techno crowds move differently when they can see each other.
+TIDAL is set to remove about 27 million prompt-made tracks, 6.3% of its catalogue, using detection tech from Ircam Amplify, after synthetic uploads peaked above 60% on 6 November, per TechnoBeatsCloud. Bandcamp shut the door in January and Udio and Suno have signed deals with majors. Meanwhile, on 29 November MEOMURU, a project by the human duo Glorywave built with Suno, won SBS Inkigayo with no singer on stage. If you're a Portuguese producer or label releasing through a distributor, from 9 December those filters will sit between you and the platform. AI-assisted work like plugins and stem separation stays allowed.
 
-Dark room side: no light show, no distractions, fewer phones in the air, and you actually hear the record. Your ears do the work and the night feels like yours.
+HARDMAG's take, and it's only our opinion: the 909 was never the enemy. The prompt factory flooding the royalty pool is, and the malta making real records should be glad to see it go.
 
-Big lights side: production turns a set into an event, the drop hits harder when the room explodes with it, and at 150 BPM plus the visuals are part of the energy.
+Full story → hardmag.pt/news/2026-12-02-tidal-to-cut-27m-ai-tracks-63-of-its-catalogue/ (link in bio)
 
-Our take: the 6am closing track sounds better in the dark. The 2am peak, maybe not.
+Source: TechnoBeatsCloud
+📸 via TechnoBeatsCloud
 
-A: Pitch black, one strobe
-B: Full lasers and LEDs
-C: Depends on the sound
-
-#hardmag #techno #hardtechno #fastgroove #bouncy #clubculture
+#aimusic #tidal #suno #bandcamp #musicindustry #techno
 ```
 </details>
 
-Verificado: caption ok (1058 chars, 6 hashtags, 0 mentions) · 1 slide(s) online · story online · website article ok · Instagram accepted the post · Instagram accepted the story
+Verificado: caption ok (1126 chars, 6 hashtags, 0 mentions) · 5 slide(s) online · video online · story online · website article ok · Instagram accepted the post (with motion cover) · Instagram accepted the story
 
 
 ## Recentes
