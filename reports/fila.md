@@ -1,34 +1,10 @@
 # HARDMAG: fila de posts
 
-Atualizado quarta, 02/12, 10:29 (hora de Lisboa). Cada post é escrito, revisado pelo editor-chefe, renderizado e testado na API do Instagram até 2 dias antes do horário. No horário, só é publicado.
+Atualizado quarta, 02/12, 11:04 (hora de Lisboa). Cada post é escrito, revisado pelo editor-chefe, renderizado e testado na API do Instagram até 2 dias antes do horário. No horário, só é publicado.
 
-**Prontos:** 3 · **Horários ainda sem post (próximas 24 h):** quarta, 02/12, 19:51 Cena, quarta, 02/12, 22:11 Noite, quinta, 03/12, 09:09 Notícias PT, quinta, 03/12, 12:07 Almoço, quinta, 03/12, 14:47 Artistas, quinta, 03/12, 19:45 Cena, quinta, 03/12, 22:46 Noite
+**Prontos:** 2 · **Horários ainda sem post (próximas 24 h):** quarta, 02/12, 19:51 Cena, quarta, 02/12, 22:11 Noite, quinta, 03/12, 09:09 Notícias PT, quinta, 03/12, 12:07 Almoço, quinta, 03/12, 14:47 Artistas, quinta, 03/12, 19:45 Cena, quinta, 03/12, 22:46 Noite
 
 ## Próximos
-### quarta, 02/12, 08:50 · Notícias PT · ✅ pronto
-**Branko: the Lisbon producer whose records travel** (spotlight)
-
-<img src="https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-12-02/2026-12-02-branko-the-lisbon-producer-whose-records-travel-1.jpg" width="260"> <img src="https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-12-02/2026-12-02-branko-the-lisbon-producer-whose-records-travel-2.jpg" width="130"> <img src="https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-12-02/2026-12-02-branko-the-lisbon-producer-whose-records-travel-3.jpg" width="130"> <img src="https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-12-02/2026-12-02-branko-the-lisbon-producer-whose-records-travel-4.jpg" width="130"> <img src="https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-12-02/2026-12-02-branko-the-lisbon-producer-whose-records-travel-5.jpg" width="130">
-
-<details><summary>Legenda</summary>
-
-```
-Cape Town, New York, Amsterdam, São Paulo: @brankoofficial built his debut album Atlas out of those four trips.
-
-João Barbosa, formerly J-Wow, first became known as part of Buraka Som Sistema, and every month his show Enchufada Na Zona goes out on NTS live from the label's Lisbon headquarters. His CV includes work with M.I.A. on her 2016 album AIM and an interval slot at the 2018 Eurovision final in his home city, alongside Sara Tavares, Mayra de Andrade and Dino D'Santiago.
-
-HARDMAG's take: Branko collects cities and voices abroad, then broadcasts them back out from Lisbon, and that two-way traffic is the whole point of his work.
-
-Full story → hardmag.pt/news/2026-12-02-branko-the-lisbon-producer-whose-records-travel/ (link in bio)
-
-📸 KingMak1, CC BY-SA 4.0, via Wikimedia Commons
-
-#branko #burakasomsistema #enchufada #lisbon #nts #clubmusic
-```
-</details>
-
-Verificado: caption ok (854 chars, 6 hashtags, 1 mentions) · 5 slide(s) online · video online · story online · website article ok · Instagram accepted the post (with motion cover) · Instagram accepted the story
-
 ### quarta, 02/12, 12:31 · Almoço · ✅ pronto
 **Fatima Hajji leads Sound Waves' first XL Xmas edition** (news)
 
@@ -80,6 +56,30 @@ Verificado: caption ok (866 chars, 7 hashtags, 1 mentions) · 5 slide(s) online 
 
 
 ## Recentes
+### quarta, 02/12, 08:50 · Notícias PT · 📤 publicado
+**Branko: the Lisbon producer whose records travel** (spotlight)
+
+<img src="https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-12-02/2026-12-02-branko-the-lisbon-producer-whose-records-travel-1.jpg" width="260"> <img src="https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-12-02/2026-12-02-branko-the-lisbon-producer-whose-records-travel-2.jpg" width="130"> <img src="https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-12-02/2026-12-02-branko-the-lisbon-producer-whose-records-travel-3.jpg" width="130"> <img src="https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-12-02/2026-12-02-branko-the-lisbon-producer-whose-records-travel-4.jpg" width="130"> <img src="https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-12-02/2026-12-02-branko-the-lisbon-producer-whose-records-travel-5.jpg" width="130">
+
+<details><summary>Legenda</summary>
+
+```
+Cape Town, New York, Amsterdam, São Paulo: @brankoofficial built his debut album Atlas out of those four trips.
+
+João Barbosa, formerly J-Wow, first became known as part of Buraka Som Sistema, and every month his show Enchufada Na Zona goes out on NTS live from the label's Lisbon headquarters. His CV includes work with M.I.A. on her 2016 album AIM and an interval slot at the 2018 Eurovision final in his home city, alongside Sara Tavares, Mayra de Andrade and Dino D'Santiago.
+
+HARDMAG's take: Branko collects cities and voices abroad, then broadcasts them back out from Lisbon, and that two-way traffic is the whole point of his work.
+
+Full story → hardmag.pt/news/2026-12-02-branko-the-lisbon-producer-whose-records-travel/ (link in bio)
+
+📸 KingMak1, CC BY-SA 4.0, via Wikimedia Commons
+
+#branko #burakasomsistema #enchufada #lisbon #nts #clubmusic
+```
+</details>
+
+Verificado: caption ok (854 chars, 6 hashtags, 1 mentions) · 5 slide(s) online · video online · story online · website article ok · Instagram accepted the post (with motion cover) · Instagram accepted the story · [ver no Instagram](https://www.instagram.com/hardmag.news/)
+
 ### terça, 01/12, 22:48 · Noite · ⌛ expirou
 **Jeff Mills: 200 records, two sets nightly, Liquid Room** (news)
 
@@ -261,27 +261,4 @@ D: Forgot them again
 </details>
 
 Verificado: caption ok (1055 chars, 6 hashtags, 0 mentions) · 1 slide(s) online · story online · website article ok · Instagram accepted the post · Instagram accepted the story · [ver no Instagram](https://www.instagram.com/hardmag.news/)
-
-### segunda, 30/11, 17:00 · Hoje (stories) · 📤 publicado
-**Today in Lisbon & Porto, MON 30** (today)
-
-
-
-<details><summary>Legenda</summary>
-
-```
-LISBON
-06:00–12:00 · Sandro Martins ®️ / LEEANDRO @ Titanic Sur Mer (by SLAY.LX) · tech house, techno, house · club · €10
-★ 16:00–23:59 · Certain People / Kee_ko / Kaesar @ Carmo Rooftop · house, acid house, dub techno · rooftop · Free
-23:30–06:00 · Heaven @ Zero Lisbon (by Heaven lisboa) · tech house, techno, minimal techno · club · €15
-23:59–06:00 · JÖAH (PT) / SAVO / Mirah (PT) @ Rive Rouge (by Soulset) · tech house, melodic house & techno, house · club · €8
-05:00–11:00 · Billi / YokoO @ Harbour Music Shelter · progressive house, acid house, melodic house & techno · club · €10
-
-PORTO
-23:00–06:00 · Yanamaste / Sepypes @ Gare Porto · deep techno, techno, dub techno · club · Sold out
-★ 23:59–06:06 · Jesus Del Campo / Luis XL Garcia / Nuno Clam / Dj Paul King’s @ Era Uma Vez no Porto... (by Prestige Invictus Music) · techno · club · €30
-```
-</details>
-
-Verificado: 3 stories online · [ver no Instagram](https://www.instagram.com/hardmag.news/)
 

@@ -1,5 +1,57 @@
 [
   {
+    "slug": "2026-12-02-branko-the-lisbon-producer-whose-records-travel",
+    "kicker": "ARTIST SPOTLIGHT",
+    "headline": "Branko: the Lisbon producer whose records travel",
+    "highlight": [
+      "Branko"
+    ],
+    "standfirst": "João Barbosa, formerly J-Wow, first became known as part of Buraka Som Sistema. As Branko, the Portuguese DJ and producer makes records that pull other cities into his sound.",
+    "body": [
+      "Cape Town, New York, Amsterdam, São Paulo. Those four cities fed Atlas, the 2015 debut album by Branko, and they sum up how the Portuguese DJ and producer works: he gathers sounds and voices from abroad and brings them back to Lisbon, where his label is based.",
+      "Branko is João Barbosa, born on 28 November 1980 and formerly known as J-Wow. He first became known as part of Buraka Som Sistema. Atlas featured Princess Nokia and DJ Sliink, plus Rodes Rollins on 'Out Of Sight (So Right)'. His track 'Let Me Go', featuring Mr. Carmack & Nonku Phiri, got traction on i-D, Hypebeast and The Fader.",
+      "Rolling Stone announced his second solo album, Nosso, on 22 January 2019. The guest list ran to Sango, Cosima, Mallu Magalhães, Dino d'Santiago, Catalina García of Monsieur Periné, Pierre Kwenders, Miles From Kinshasa, Umi Copper, PEDRO and Dengue Dengue Dengue. In 2024 he released 'Slide' featuring Jay Prince ahead of the album SOMA, which came out in March that year.",
+      "The traffic goes both ways. Branko oversees Enchufada Na Zona, a monthly radio show on NTS broadcast live from the label's headquarters in Lisbon. The show also inspired a compilation of the same name.",
+      "His credits outside his own records include Santigold, Anik Khan and M.I.A., with whom he worked on her 2016 album AIM. When Lisbon hosted the Eurovision Song Contest final in 2018, he was one of the interval acts, alongside Sara Tavares, Mayra de Andrade and Dino D'Santiago."
+    ],
+    "source": "HARDMAG",
+    "sourceUrl": "https://www.instagram.com/brankoofficial/",
+    "image": "https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-12-02/2026-12-02-branko-the-lisbon-producer-whose-records-travel-wiki.jpg",
+    "hashtags": [
+      "branko",
+      "burakasomsistema",
+      "enchufada",
+      "lisbon",
+      "nts",
+      "clubmusic"
+    ],
+    "issue": 66,
+    "points": [
+      {
+        "title": "Enchufada Na Zona",
+        "text": "A monthly NTS radio show overseen by Branko, broadcast live from the label's Lisbon headquarters. It also inspired a compilation of the same name."
+      },
+      {
+        "title": "The collaborators",
+        "text": "He worked with M.I.A. on her 2016 album AIM, plus Santigold and Anik Khan. 'Let Me Go' feat. Mr. Carmack & Nonku Phiri got traction on i-D, Hypebeast and The Fader."
+      },
+      {
+        "title": "A home-city stage",
+        "text": "He played the 2018 Eurovision final as an interval act in Lisbon, his home city, alongside Sara Tavares, Mayra de Andrade and Dino D'Santiago."
+      }
+    ],
+    "beat": "pt",
+    "heat": 7,
+    "quality": {
+      "interest": 7,
+      "accuracy": 8,
+      "hook": 6
+    },
+    "slot": "pt-news",
+    "date": "2026-12-02T11:04:42.792Z",
+    "igMediaId": "17956631673341314"
+  },
+  {
     "slug": "2026-12-01-poll-the-bpm-that-feels-right",
     "kicker": "COMMUNITY POLL",
     "headline": "Peak time on the pista: which BPM feels right?",

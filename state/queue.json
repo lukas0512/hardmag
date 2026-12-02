@@ -4279,7 +4279,7 @@
     "day": "2026-12-02",
     "slot": "pt-news",
     "at": "2026-12-02T08:50:00.000Z",
-    "status": "ready",
+    "status": "posted",
     "preparedAt": "2026-12-02T09:50:58.254Z",
     "headline": "Branko: the Lisbon producer whose records travel",
     "kind": "spotlight",
@@ -4366,7 +4366,9 @@
     ],
     "previewMsgId": 189,
     "previewFor": "2026-12-02T09:50:58.254Z",
-    "reminded": true
+    "reminded": true,
+    "igMediaId": "17956631673341314",
+    "publishedAt": "2026-12-02T11:04:42.792Z"
   },
   {
     "key": "2026-12-02-pt-midday",
