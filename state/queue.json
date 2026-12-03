@@ -4569,7 +4569,7 @@
     "day": "2026-12-02",
     "slot": "pt-scene",
     "at": "2026-12-02T19:51:00.000Z",
-    "status": "manual",
+    "status": "posted",
     "preparedAt": "2026-12-02T15:08:57.971Z",
     "headline": "Fatima Hajji headlines Sound Waves XL at Carlos Lopes",
     "kind": "news",
@@ -4651,14 +4651,17 @@
     "previewFor": "2026-12-02T15:08:57.971Z",
     "reminded": true,
     "manualSentAt": "2026-12-02T22:06:59.354Z",
-    "issue": 10
+    "issue": 10,
+    "igMediaId": "18346578343274046",
+    "publishedAt": "2026-12-03T09:44:38.613Z",
+    "manualBy": "auto"
   },
   {
     "key": "2026-12-02-pt-night",
     "day": "2026-12-02",
     "slot": "pt-night",
     "at": "2026-12-02T22:11:00.000Z",
-    "status": "ready",
+    "status": "expired",
     "preparedAt": "2026-12-02T17:35:03.143Z",
     "headline": "TIDAL to cut 27M AI tracks, 6.3% of its catalogue",
     "kind": "news",

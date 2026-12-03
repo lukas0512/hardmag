@@ -1,11 +1,14 @@
 # HARDMAG: fila de posts
 
-Atualizado quarta, 02/12, 22:06 (hora de Lisboa). Cada post é escrito, revisado pelo editor-chefe, renderizado e testado na API do Instagram até 2 dias antes do horário. No horário, só é publicado.
+Atualizado quinta, 03/12, 09:44 (hora de Lisboa). Cada post é escrito, revisado pelo editor-chefe, renderizado e testado na API do Instagram até 2 dias antes do horário. No horário, só é publicado.
 
-**Prontos:** 1 · **Horários ainda sem post (próximas 24 h):** quinta, 03/12, 09:09 Notícias PT, quinta, 03/12, 12:07 Almoço, quinta, 03/12, 14:47 Artistas, quinta, 03/12, 19:45 Cena, quinta, 03/12, 22:46 Noite
+**Prontos:** 0 · **Horários ainda sem post (próximas 24 h):** quinta, 03/12, 09:09 Notícias PT, quinta, 03/12, 12:07 Almoço, quinta, 03/12, 14:47 Artistas, quinta, 03/12, 19:45 Cena, quinta, 03/12, 22:46 Noite, sexta, 04/12, 08:47 Notícias PT, sexta, 04/12, 12:14 Almoço, sexta, 04/12, 14:57 Artistas, sexta, 04/12, 19:39 Cena, sexta, 04/12, 22:40 Noite
 
 ## Próximos
-### quarta, 02/12, 22:11 · Noite · ✅ pronto
+_Nada na fila agora._
+
+## Recentes
+### quarta, 02/12, 22:11 · Noite · ⌛ expirou
 **TIDAL to cut 27M AI tracks, 6.3% of its catalogue** (news)
 
 <img src="https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-12-02/2026-12-02-tidal-to-cut-27m-ai-tracks-63-of-its-catalogue-1.jpg" width="260"> <img src="https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-12-02/2026-12-02-tidal-to-cut-27m-ai-tracks-63-of-its-catalogue-2.jpg" width="130"> <img src="https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-12-02/2026-12-02-tidal-to-cut-27m-ai-tracks-63-of-its-catalogue-3.jpg" width="130"> <img src="https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-12-02/2026-12-02-tidal-to-cut-27m-ai-tracks-63-of-its-catalogue-4.jpg" width="130"> <img src="https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-12-02/2026-12-02-tidal-to-cut-27m-ai-tracks-63-of-its-catalogue-5.jpg" width="130">
@@ -30,9 +33,7 @@ Source: TechnoBeatsCloud
 
 Verificado: caption ok (1126 chars, 6 hashtags, 0 mentions) · 5 slide(s) online · video online · story online · website article ok · Instagram accepted the post (with motion cover) · Instagram accepted the story
 
-
-## Recentes
-### quarta, 02/12, 19:51 · Cena · 📲 no telemóvel
+### quarta, 02/12, 19:51 · Cena · 📤 publicado
 **Fatima Hajji headlines Sound Waves XL at Carlos Lopes** (news)
 
 <img src="https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-12-02/2026-12-02-fatima-hajji-headlines-sound-waves-xl-at-carlos-lo-1.jpg" width="260"> <img src="https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-12-02/2026-12-02-fatima-hajji-headlines-sound-waves-xl-at-carlos-lo-2.jpg" width="130"> <img src="https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-12-02/2026-12-02-fatima-hajji-headlines-sound-waves-xl-at-carlos-lo-3.jpg" width="130"> <img src="https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-12-02/2026-12-02-fatima-hajji-headlines-sound-waves-xl-at-carlos-lo-4.jpg" width="130">
@@ -55,7 +56,7 @@ Source: iNews (ineews.eu)
 ```
 </details>
 
-Verificado: caption ok (771 chars, 6 hashtags, 1 mentions) · 4 slide(s) online · story online · website article ok · Instagram accepted the post · Instagram accepted the story
+Verificado: caption ok (771 chars, 6 hashtags, 1 mentions) · 4 slide(s) online · story online · website article ok · Instagram accepted the post · Instagram accepted the story · [ver no Instagram](https://www.instagram.com/hardmag.news/)
 
 ### quarta, 02/12, 15:08 · Artistas · 📤 publicado
 **Pete Tha Zouk: from Locomia to DJ Mag's #37** (spotlight)
@@ -208,28 +209,4 @@ Source: A Cabine
 </details>
 
 Verificado: caption ok (1005 chars, 6 hashtags, 1 mentions) · 2 slide(s) online · video online · story online · website article ok · Instagram accepted the post (with motion cover) · Instagram accepted the story · [ver no Instagram](https://www.instagram.com/hardmag.news/)
-
-### terça, 01/12, 12:24 · Almoço · 📤 publicado
-**In 2015, Thom Yorke shared DJ Nigga Fox's "Weed"** (spotlight)
-
-<img src="https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-12-01/2026-12-01-in-2015-thom-yorke-shared-dj-nigga-foxs-weed-1.jpg" width="260"> <img src="https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-12-01/2026-12-01-in-2015-thom-yorke-shared-dj-nigga-foxs-weed-2.jpg" width="130"> <img src="https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-12-01/2026-12-01-in-2015-thom-yorke-shared-dj-nigga-foxs-weed-3.jpg" width="130"> <img src="https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-12-01/2026-12-01-in-2015-thom-yorke-shared-dj-nigga-foxs-weed-4.jpg" width="130"> <img src="https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-12-01/2026-12-01-in-2015-thom-yorke-shared-dj-nigga-foxs-weed-5.jpg" width="130">
-
-<details><summary>Legenda</summary>
-
-```
-Early 2015: few people knew Príncipe. Then Thom Yorke shared @djnigga.fox's "Weed" with the world.
-
-Rogério Brandão Luís was born in Luanda in 1990 to a Congolese mother and an Angolan father. He was raised on Lisbon's outskirts from age 4 and started making beats on his bedroom computer, mixing kuduro, afro house, tarraxinha and batida with an experimental edge. Príncipe discovered him in 2011, Warp Records released his Crânio in 2018, and in 2020 his soundtrack work opened CPH:DOX in Copenhagen.
-
-Our take: a Radiohead co-sign opens doors, but these rhythms never needed anyone's permission.
-
-Full story → hardmag.pt/news/2026-12-01-in-2015-thom-yorke-shared-dj-nigga-foxs-weed/ (link in bio)
-
-📸 Rogerio18, CC BY-SA 4.0, via Wikimedia Commons
-
-#djniggafox #principediscos #batida #kuduro #lisbon #warprecords
-```
-</details>
-
-Verificado: caption ok (816 chars, 6 hashtags, 1 mentions) · 5 slide(s) online · video online · story online · website article ok · Instagram accepted the post (with motion cover) · Instagram accepted the story · [ver no Instagram](https://www.instagram.com/hardmag.news/)
 
