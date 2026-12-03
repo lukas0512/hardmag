@@ -1,11 +1,35 @@
 # HARDMAG: fila de posts
 
-Atualizado quinta, 03/12, 09:44 (hora de Lisboa). Cada post é escrito, revisado pelo editor-chefe, renderizado e testado na API do Instagram até 2 dias antes do horário. No horário, só é publicado.
+Atualizado quinta, 03/12, 09:55 (hora de Lisboa). Cada post é escrito, revisado pelo editor-chefe, renderizado e testado na API do Instagram até 2 dias antes do horário. No horário, só é publicado.
 
-**Prontos:** 0 · **Horários ainda sem post (próximas 24 h):** quinta, 03/12, 09:09 Notícias PT, quinta, 03/12, 12:07 Almoço, quinta, 03/12, 14:47 Artistas, quinta, 03/12, 19:45 Cena, quinta, 03/12, 22:46 Noite, sexta, 04/12, 08:47 Notícias PT, sexta, 04/12, 12:14 Almoço, sexta, 04/12, 14:57 Artistas, sexta, 04/12, 19:39 Cena, sexta, 04/12, 22:40 Noite
+**Prontos:** 1 · **Horários ainda sem post (próximas 24 h):** quinta, 03/12, 12:07 Almoço, quinta, 03/12, 14:47 Artistas, quinta, 03/12, 19:45 Cena, quinta, 03/12, 22:46 Noite, sexta, 04/12, 08:47 Notícias PT, sexta, 04/12, 12:14 Almoço, sexta, 04/12, 14:57 Artistas, sexta, 04/12, 19:39 Cena, sexta, 04/12, 22:40 Noite
 
 ## Próximos
-_Nada na fila agora._
+### quinta, 03/12, 09:09 · Notícias PT · ✅ pronto
+**ZABRA maps Lisbon's extinct cultural spaces since 2016** (news)
+
+<img src="https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-12-03/2026-12-03-zabra-maps-lisbons-extinct-cultural-spaces-since-2-1.jpg" width="260"> <img src="https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-12-03/2026-12-03-zabra-maps-lisbons-extinct-cultural-spaces-since-2-2.jpg" width="130">
+
+<details><summary>Legenda</summary>
+
+```
+Since 2016, Lisbon has been losing cultural spaces. ZABRA has put them on a map.
+
+Lisboa Extinta charts the cultural spaces that have died out in the city over the past decade. Rimas e Batidas ran the piece under the line "Resistir para não desaparecer": resist so as not to disappear.
+
+HARDMAG's take: a pista is only as alive as the rooms that hold it. A map of the ones Lisbon has already lost is a warning about the ones still open.
+
+Full story → hardmag.pt/news/2026-12-03-zabra-maps-lisbons-extinct-cultural-spaces-since-2/ (link in bio)
+
+Source: @rimasebatidas
+📸 via @rimasebatidas
+
+#lisboa #lisboaextinta #lisbon #clubculture #nightlife #portugal
+```
+</details>
+
+Verificado: caption ok (655 chars, 6 hashtags, 2 mentions) · 2 slide(s) online · video online · story online · website article ok · Instagram accepted the post (with motion cover) · Instagram accepted the story
+
 
 ## Recentes
 ### quarta, 02/12, 22:11 · Noite · ⌛ expirou

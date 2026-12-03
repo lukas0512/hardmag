@@ -4748,5 +4748,75 @@
     "previewMsgId": 233,
     "previewFor": "2026-12-02T17:35:03.143Z",
     "reminded": true
+  },
+  {
+    "key": "2026-12-03-pt-news",
+    "day": "2026-12-03",
+    "slot": "pt-news",
+    "at": "2026-12-03T09:09:00.000Z",
+    "status": "ready",
+    "preparedAt": "2026-12-03T09:54:23.438Z",
+    "headline": "ZABRA maps Lisbon's extinct cultural spaces since 2016",
+    "kind": "news",
+    "urls": [
+      "https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-12-03/2026-12-03-zabra-maps-lisbons-extinct-cultural-spaces-since-2-1.jpg",
+      "https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-12-03/2026-12-03-zabra-maps-lisbons-extinct-cultural-spaces-since-2-2.jpg"
+    ],
+    "videoUrl": "https://cdn.jsdelivr.net/gh/lukas0512/hardmag@media/media/2026-12-03/2026-12-03-zabra-maps-lisbons-extinct-cultural-spaces-since-2-1.mp4",
+    "storyUrl": "https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-12-03/2026-12-03-zabra-maps-lisbons-extinct-cultural-spaces-since-2-story.jpg",
+    "caption": "Since 2016, Lisbon has been losing cultural spaces. ZABRA has put them on a map.\n\nLisboa Extinta charts the cultural spaces that have died out in the city over the past decade. Rimas e Batidas ran the piece under the line \"Resistir para não desaparecer\": resist so as not to disappear.\n\nHARDMAG's take: a pista is only as alive as the rooms that hold it. A map of the ones Lisbon has already lost is a warning about the ones still open.\n\nFull story → hardmag.pt/news/2026-12-03-zabra-maps-lisbons-extinct-cultural-spaces-since-2/ (link in bio)\n\nSource: @rimasebatidas\n📸 via @rimasebatidas\n\n#lisboa #lisboaextinta #lisbon #clubculture #nightlife #portugal",
+    "handles": [],
+    "article": {
+      "slug": "2026-12-03-zabra-maps-lisbons-extinct-cultural-spaces-since-2",
+      "kicker": "SCENE",
+      "headline": "ZABRA maps Lisbon's extinct cultural spaces since 2016",
+      "highlight": [
+        "ZABRA"
+      ],
+      "standfirst": "ZABRA's project Lisboa Extinta (\"Extinct Lisbon\") maps the cultural spaces that have died out in Lisbon since 2016. That covers about ten years of the city's cultural life.",
+      "body": [
+        "ZABRA's project Lisboa Extinta (\"Extinct Lisbon\") maps the cultural spaces that have died out in Lisbon since 2016. That covers about ten years of the city's cultural life.",
+        "Portuguese music outlet Rimas e Batidas ran the story under the line \"Resistir para não desaparecer\" (\"resist so as not to disappear\"). The coverage so far doesn't list the spaces on the map or say how many there are."
+      ],
+      "source": "Rimas e Batidas",
+      "sourceUrl": "https://www.rimasebatidas.pt/zabra-mapeia-os-espacos-culturais-que-se-extinguiram-desde-2016-em-lisboa-extinta/",
+      "image": "https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-12-03/2026-12-03-zabra-maps-lisbons-extinct-cultural-spaces-since-2.jpg",
+      "hashtags": [
+        "lisboa",
+        "lisboaextinta",
+        "lisbon",
+        "clubculture",
+        "nightlife",
+        "portugal"
+      ],
+      "issue": 69,
+      "points": [],
+      "beat": "pt",
+      "heat": 6,
+      "quality": {
+        "interest": 6,
+        "accuracy": 8,
+        "hook": 5
+      },
+      "slot": "pt-news"
+    },
+    "posted": {
+      "id": "0e843cc21471",
+      "url": "https://www.rimasebatidas.pt/zabra-mapeia-os-espacos-culturais-que-se-extinguiram-desde-2016-em-lisboa-extinta/",
+      "title": "ZABRA mapeia os espaços culturais que se extinguiram desde 2016 em Lisboa Extinta",
+      "headline": "ZABRA maps Lisbon's extinct cultural spaces since 2016",
+      "source": "Rimas e Batidas",
+      "slug": "2026-12-03-zabra-maps-lisbons-extinct-cultural-spaces-since-2"
+    },
+    "storyAt": "2026-12-02T11:48:32.000Z",
+    "checks": [
+      "caption ok (655 chars, 6 hashtags, 2 mentions)",
+      "2 slide(s) online",
+      "video online",
+      "story online",
+      "website article ok",
+      "Instagram accepted the post (with motion cover)",
+      "Instagram accepted the story"
+    ]
   }
 ]

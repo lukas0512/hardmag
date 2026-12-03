@@ -1,15 +1,24 @@
 {
-  "lastRun": "2026-12-02T21:08:50.821Z",
-  "trends": "bournemouth - brighton (200+), dazn (200+), parlamento (200+), aston villa - everton (100+), classificações de benfica b x avs sad (2000+), dominik prpić (200+), eintracht - borussia (100+), classificações de real sociedad x real madrid (5000+), cristiano ronaldo jr (500+), ação (100+)",
+  "lastRun": "2026-12-03T09:47:12.370Z",
+  "trends": "teddy swims (100+), bruno mars portugal (2000+), picadvanced (200+), georgina rodríguez (200+), greve função pública (200+), bitcoin (200+), fc viktoria plzeň (200+), clima (5000+), prisão (1000+), kiev (200+)",
   "stories": [
     {
       "title": "ZABRA mapeia os espaços culturais que se extinguiram desde 2016 em Lisboa Extinta",
       "url": "https://www.rimasebatidas.pt/zabra-mapeia-os-espacos-culturais-que-se-extinguiram-desde-2016-em-lisboa-extinta/",
       "source": "Rimas e Batidas",
       "published": "2026-12-02T11:48:32.000Z",
-      "summary": "ZABRA, the Lisbon experimental electronic music label founded in 2018 (now run by Carincur and João Pedro Fonseca), launched Lisboa Extinta (lisboaextinta.com), an online map of more than 30 independent cultural projects that have closed in Lisbon since 2016, including clubs, stages, studios and collectives, with each one's closing year, the activity it hosted and why it shut. On 13 December, at ZABRA's space on Avenida Infante D. Henrique, there will be free panels at 16:15 ('Cartografia do Desaparecimento') and 17:50 ('Cartografia da Resistência'), followed by a DJ set at 19:00. The testimonies will form the basis of a document for the city council and the Culture ministry. The article also notes that Casa Independente (Intendente) ends its programming after 14 years and that Sirigaita and Arroz Estúdios face uncertainty.",
+      "summary": "ZABRA, a Lisbon experimental electronic label founded in 2018 and now run by Carincur and João Pedro Fonseca, has launched Lisboa Extinta (lisboaextinta.com). The site maps more than 30 independent cultural spaces in Lisbon that have closed since 2016, including clubs, stages, studios and collectives, and records when each one closed and why. Casa Independente in Largo do Intendente is holding its final scheduled night after 14 years, following the sale of its building, and the article says Sirigaita and Arroz Estúdios face an uncertain future. ZABRA will present the platform on 13 December at its space on Avenida Infante D. Henrique, with free entry from 15:30, two panels and a DJ set from 19:00. The testimonies will feed a list of demands for Lisbon City Council and the Culture ministry.",
       "portugal": true,
       "image": "https://www.rimasebatidas.pt/wp-content/uploads/2026/12/Lisboa-Extinta.jpeg"
+    },
+    {
+      "title": "Bruno Mars regressa a Portugal em agosto de 2027 para concerto em Lisboa",
+      "url": "https://www.dn.pt/cultura/bruno-mars-regressa-a-portugal-em-agosto-de-2027-para-concerto-em-lisboa",
+      "source": "Diário de Notícias",
+      "published": "2026-12-03T09:35",
+      "summary": "Bruno Mars will play Estádio do Restelo in Lisbon on 14 August 2027 as part of The Romantic Tour. Janelle Monáe and Anderson .Paak, appearing as DJ Pee .Wee, are on the bill. Registration for the pre-sale is open on the artist's official site until 6 December at 22:59 (mainland Portugal time). The pre-sale opens on 10 December at 10:00 and general sale on 11 December at 10:00 via MEO Blueticket. This is mainstream pop tied to the 'bruno mars portugal' Google trend, so it is low priority for HARDMAG.",
+      "portugal": true,
+      "image": "https://media.assettype.com/dn%2F2026-12-03%2F9vtaglcn%2FCaptura-de-ecr%C3%A3-2026-12-03-093219.png?w=1200&amp;ar=40%3A21&amp;auto=format%2Ccompress&amp;ogImage=true&amp;mode=crop&amp;enlarge=true&amp;overlay=false&amp;overlay_position=bottom&amp;overlay_width=100"
     },
     {
       "title": "Festival Emergente vai realizar-se em 2026 e já se conhece o cartaz completo",
@@ -55,42 +64,6 @@
       "summary": "Dublin club Yamamori Tengu has named Mano Le Tough its 11th resident artist, with three dates in early 2027. On 6 February he plays with The Drifter and Sara Miller, on 6 March with Jonathan Kaspar (making his Irish debut), and on 10 April he plays all night.",
       "portugal": false,
       "image": "https://static.ra.co/images/news/2026/mltrp001.jpg"
-    },
-    {
-      "title": "Sound Waves encerra a temporada com uma summer edition memorável e apresenta a sua próxima edição com a Xmas XL Edition em Lisboa",
-      "url": "https://ineews.eu/new/2026/12/02/26021/",
-      "source": "ineews.eu",
-      "published": "2026-12-02",
-      "summary": "Hard techno event Sound Waves holds its Xmas XL Edition on 19 December at Pavilhão Carlos Lopes in Lisbon. It is the first time the Christmas edition runs in XL format at this venue. Confirmed so far are Fatima Hajji, British DJ Azyr, the Russian duo Zapravka and resident Ornella, with more names to come and tickets on Shotgun. The piece also looks back at the 21st-anniversary summer edition in Esmoriz on 11 July, which it calls the biggest in the event's history, with ravers from 35 countries and lineup names including Restricted, Kuko b2b Johannes Schuster, Adrián Mills, Trym and SPFDJ. Note: the page says this text was first published on 25 August 2026 and is being republished until the event, so the lineup may not be new.",
-      "portugal": true,
-      "image": "https://ineews.eu/new/wp-content/uploads/2026/08/481i_5O9hZQ.jpg"
-    },
-    {
-      "title": "The AI music purge on TIDAL and the electronic dilemma",
-      "url": "https://technobeatscloud.com/en/magazine/purga-musica-ia-tidal-licencias-suno-udio-futuro-electronica",
-      "source": "TechnoBeatsCloud",
-      "published": "2026-12-02T06:38:01.113Z",
-      "summary": "This opinion piece says TIDAL is removing about 27 million fully AI-generated tracks, around 6.3% of its catalogue, using detection technology from Ircam Amplify. Citing TIDAL figures, it says 43% of uploads in the last 90 days were fully synthetic, 94% of flagged files came from Suno and more than 65,000 tracks were removed for impersonating real artists. It also lists Bandcamp's ban on AI-generated audio, Universal and Warner's licensing deals with Udio and Warner's framework agreement with Suno. The dates in the article don't add up (it says the removals began 'starting December 9' but describes them in the past tense), so check the figures against the outlets it cites before using them.",
-      "portugal": false,
-      "image": "https://technobeatscloud.com/media-render/1200x675c/magazine/posts/b02f2326-a0b2-4e2c-8fbd-d15feadec746/cover01.webp"
-    },
-    {
-      "title": "CRSSD Festival 2027 Announces Lineup for Spring Edition",
-      "url": "https://www.ravejungle.com/2026/12/02/crssd-festival-2027-lineup/",
-      "source": "Rave Jungle",
-      "published": "2026-12-01T23:10:00.000Z",
-      "summary": "CRSSD Festival has announced the lineup for its Spring 2027 edition, set for March 13-14, 2027 at Waterfront Park in San Diego. Headliners are Adam Beyer, Disco Lines, Dennis Cruz, Joseph Capriati, Indira Paganotto, and Ellen Allien b2b Marcel Dettmann. Further down the bill are Portuguese act ØTTA, DJ Heartstring, Maceo Plex, Digitalism (live) and Anish Kumar b2b Sofia Kourtesis. General sale opens on December 2 at 2PM PT on the official CRSSD website.",
-      "portugal": true,
-      "image": "https://www.ravejungle.com/wp-content/uploads/2026/12/crssd-festival-2027-lineup-rave-jungle.jpg"
-    },
-    {
-      "title": "NOYSE On The Rise Of Hard Techno, Creative Freedom And Taking His Sound Global",
-      "url": "https://nexus.radio/news/noyse-on-the-rise-of-hard-techno-creative-freedom-and-taking-his-sound-global",
-      "source": "Nexus Radio",
-      "published": "2026-12-02T08:54:00.000Z",
-      "summary": "Italian hard techno DJ and producer NOYSE, who has over 210 million streams and views and releases on Spinnin' Records, Rave Culture and Smash The House, was interviewed at the Nexus Lounge during ADE's 30th anniversary. He talks about the growth of hard techno, support from Sara Landry, Nico Moreno and I Hate Models, and how AI could reshape music production, stressing quality and authenticity. He says he now makes his living entirely from DJing.",
-      "portugal": false,
-      "image": "https://nexus.radio/wp-content/uploads/2026/12/interview-ade-26-397-Custom-1792x1195.jpg"
     }
   ]
 }
