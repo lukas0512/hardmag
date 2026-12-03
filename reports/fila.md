@@ -1,8 +1,8 @@
 # HARDMAG: fila de posts
 
-Atualizado quinta, 03/12, 09:55 (hora de Lisboa). Cada post é escrito, revisado pelo editor-chefe, renderizado e testado na API do Instagram até 2 dias antes do horário. No horário, só é publicado.
+Atualizado quinta, 03/12, 10:11 (hora de Lisboa). Cada post é escrito, revisado pelo editor-chefe, renderizado e testado na API do Instagram até 2 dias antes do horário. No horário, só é publicado.
 
-**Prontos:** 1 · **Horários ainda sem post (próximas 24 h):** quinta, 03/12, 12:07 Almoço, quinta, 03/12, 14:47 Artistas, quinta, 03/12, 19:45 Cena, quinta, 03/12, 22:46 Noite, sexta, 04/12, 08:47 Notícias PT, sexta, 04/12, 12:14 Almoço, sexta, 04/12, 14:57 Artistas, sexta, 04/12, 19:39 Cena, sexta, 04/12, 22:40 Noite
+**Prontos:** 2 · **Horários ainda sem post (próximas 24 h):** quinta, 03/12, 14:47 Artistas, quinta, 03/12, 19:45 Cena, quinta, 03/12, 22:46 Noite, sexta, 04/12, 08:47 Notícias PT, sexta, 04/12, 12:14 Almoço, sexta, 04/12, 14:57 Artistas, sexta, 04/12, 19:39 Cena, sexta, 04/12, 22:40 Noite
 
 ## Próximos
 ### quinta, 03/12, 09:09 · Notícias PT · ✅ pronto
@@ -29,6 +29,30 @@ Source: @rimasebatidas
 </details>
 
 Verificado: caption ok (655 chars, 6 hashtags, 2 mentions) · 2 slide(s) online · video online · story online · website article ok · Instagram accepted the post (with motion cover) · Instagram accepted the story
+
+### quinta, 03/12, 12:07 · Almoço · ✅ pronto
+**3 things you didn't know about Pete Tha Zouk** (spotlight)
+
+<img src="https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-12-03/2026-12-03-3-things-you-didnt-know-about-pete-tha-zouk-1.jpg" width="260"> <img src="https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-12-03/2026-12-03-3-things-you-didnt-know-about-pete-tha-zouk-2.jpg" width="130"> <img src="https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-12-03/2026-12-03-3-things-you-didnt-know-about-pete-tha-zouk-3.jpg" width="130"> <img src="https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-12-03/2026-12-03-3-things-you-didnt-know-about-pete-tha-zouk-4.jpg" width="130"> <img src="https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-12-03/2026-12-03-3-things-you-didnt-know-about-pete-tha-zouk-5.jpg" width="130">
+
+<details><summary>Legenda</summary>
+
+```
+In 2011 @petethazouk went from #81 to #37 in the DJ Mag Top 100, a Portuguese record at the time.
+
+Before the chart, António Pedro, born in Olhão in 1978, was a resident at Locomia, the Santa Eulália beach club where the world's best-known DJs played every summer. His first track, “First Tribal Feeling” with Bruno Marciano, caught DJ Chus's attention, and he went to Madrid to master it at the Chus & Ceballos studio. In 2003 he and DJ Vibe made “Solid Textures” on Low Pressings, which won Best Single of the Year at the 2004 Dance Club awards.
+
+HARDMAG's take: no course beats a summer residency at Locomia, where the world's top DJs came through every year and a kid from Olhão could watch them up close.
+
+Full story → hardmag.pt/news/2026-12-03-3-things-you-didnt-know-about-pete-tha-zouk/ (link in bio)
+
+📸 Pete Tha Zouk, CC BY-SA 3.0, via Wikimedia Commons
+
+#petethazouk #portuguesedj #djmagtop100 #algarve #olhao
+```
+</details>
+
+Verificado: caption ok (921 chars, 7 hashtags, 1 mentions) · 5 slide(s) online · video online · story online · website article ok · Instagram accepted the post (with motion cover) · Instagram accepted the story
 
 
 ## Recentes
