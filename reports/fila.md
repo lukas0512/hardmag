@@ -1,8 +1,8 @@
 # HARDMAG: fila de posts
 
-Atualizado quinta, 03/12, 14:26 (hora de Lisboa). Cada post é escrito, revisado pelo editor-chefe, renderizado e testado na API do Instagram até 2 dias antes do horário. No horário, só é publicado.
+Atualizado quinta, 03/12, 15:27 (hora de Lisboa). Cada post é escrito, revisado pelo editor-chefe, renderizado e testado na API do Instagram até 2 dias antes do horário. No horário, só é publicado.
 
-**Prontos:** 2 · **Horários ainda sem post (próximas 24 h):** quinta, 03/12, 22:46 Noite, sexta, 04/12, 08:47 Notícias PT, sexta, 04/12, 12:14 Almoço, sexta, 04/12, 14:57 Artistas, sexta, 04/12, 19:39 Cena, sexta, 04/12, 22:40 Noite
+**Prontos:** 3 · **Horários ainda sem post (próximas 24 h):** sexta, 04/12, 08:47 Notícias PT, sexta, 04/12, 12:14 Almoço, sexta, 04/12, 14:57 Artistas, sexta, 04/12, 19:39 Cena, sexta, 04/12, 22:40 Noite
 
 ## Próximos
 ### quinta, 03/12, 14:47 · Artistas · ✅ pronto
@@ -54,6 +54,36 @@ Source: 5 Mag
 </details>
 
 Verificado: caption ok (840 chars, 6 hashtags, 0 mentions) · 5 slide(s) online · story online · website article ok · Instagram accepted the post · Instagram accepted the story
+
+### quinta, 03/12, 22:46 · Noite · ✅ pronto
+**Fast groove or bouncy: which owns the pista?** (poll)
+
+<img src="https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-12-03/2026-12-03-poll-fast-groove-or-bouncy-1.jpg" width="260">
+
+<details><summary>Legenda</summary>
+
+```
+Both sounds are fast. They pull you in different directions.
+
+Fast groove is techno played quick but kept loose: rolling percussion, swung hats, loops that push you forward without hitting you over the head. Bouncy comes out of hard house and hard groove: offbeat basslines, big stabs, a sound that's as much fun as it is hard.
+
+The case for fast groove: it keeps the floor moving for hours, it rewards close listening, and it still sounds like a club at 6am, not a fairground.
+
+The case for bouncy: it's the most joyful thing hard dance has had in years, it gets people dancing who'd never stand through a wall of kicks, and it doesn't take itself too seriously.
+
+Some selectors don't pick a side and cut between the two all night.
+
+Our take: in Lisbon the malta dances to both, and the DJ who blends them well is the one you'll be talking about at the after.
+
+A: Fast groove
+B: Bouncy
+C: Both in one set
+
+#fastgroove #bouncy #hardgroove #hardhouse #techno #lisbon
+```
+</details>
+
+Verificado: caption ok (965 chars, 6 hashtags, 0 mentions) · 1 slide(s) online · story online · website article ok · Instagram accepted the post · Instagram accepted the story
 
 
 ## Recentes

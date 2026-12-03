@@ -5087,5 +5087,66 @@
     "previewMsgId": 268,
     "previewFor": "2026-12-03T12:16:13.836Z",
     "refreshTried": "2026-12-03T15:05:20.427Z"
+  },
+  {
+    "key": "2026-12-03-pt-night",
+    "day": "2026-12-03",
+    "slot": "pt-night",
+    "at": "2026-12-03T22:46:00.000Z",
+    "status": "ready",
+    "preparedAt": "2026-12-03T15:27:30.699Z",
+    "headline": "Fast groove or bouncy: which owns the pista?",
+    "kind": "poll",
+    "urls": [
+      "https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-12-03/2026-12-03-poll-fast-groove-or-bouncy-1.jpg"
+    ],
+    "storyUrl": "https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-12-03/2026-12-03-poll-fast-groove-or-bouncy-story.jpg",
+    "caption": "Both sounds are fast. They pull you in different directions.\n\nFast groove is techno played quick but kept loose: rolling percussion, swung hats, loops that push you forward without hitting you over the head. Bouncy comes out of hard house and hard groove: offbeat basslines, big stabs, a sound that's as much fun as it is hard.\n\nThe case for fast groove: it keeps the floor moving for hours, it rewards close listening, and it still sounds like a club at 6am, not a fairground.\n\nThe case for bouncy: it's the most joyful thing hard dance has had in years, it gets people dancing who'd never stand through a wall of kicks, and it doesn't take itself too seriously.\n\nSome selectors don't pick a side and cut between the two all night.\n\nOur take: in Lisbon the malta dances to both, and the DJ who blends them well is the one you'll be talking about at the after.\n\nA: Fast groove\nB: Bouncy\nC: Both in one set\n\n#fastgroove #bouncy #hardgroove #hardhouse #techno #lisbon",
+    "handles": [],
+    "article": {
+      "slug": "2026-12-03-poll-fast-groove-or-bouncy",
+      "kicker": "COMMUNITY POLL",
+      "headline": "Fast groove or bouncy: which owns the pista?",
+      "highlight": [],
+      "standfirst": "Both sounds are fast. They pull you in different directions.\n\nFast groove is techno played quick but kept loose: rolling percussion, swung hats, loops that push you forward without hitting you over the head. Bouncy comes out of hard house and hard groove: offbeat basslines, big stabs, a sound that's as much fun as it is hard.\n\nThe case for fast groove: it keeps the floor moving for hours, it rewards close listening, and it still sounds like a club at 6am, not a fairground.\n\nThe case for bouncy: it's the most joyful thing hard dance has had in years, it gets people dancing who'd never stand through a wall of kicks, and it doesn't take itself too seriously.\n\nSome selectors don't pick a side and cut between the two all night.\n\nOur take: in Lisbon the malta dances to both, and the DJ who blends them well is the one you'll be talking about at the after.",
+      "body": [
+        "Both sounds are fast. They pull you in different directions.\n\nFast groove is techno played quick but kept loose: rolling percussion, swung hats, loops that push you forward without hitting you over the head. Bouncy comes out of hard house and hard groove: offbeat basslines, big stabs, a sound that's as much fun as it is hard.\n\nThe case for fast groove: it keeps the floor moving for hours, it rewards close listening, and it still sounds like a club at 6am, not a fairground.\n\nThe case for bouncy: it's the most joyful thing hard dance has had in years, it gets people dancing who'd never stand through a wall of kicks, and it doesn't take itself too seriously.\n\nSome selectors don't pick a side and cut between the two all night.\n\nOur take: in Lisbon the malta dances to both, and the DJ who blends them well is the one you'll be talking about at the after.",
+        "A: Fast groove",
+        "B: Bouncy",
+        "C: Both in one set"
+      ],
+      "source": "HARDMAG",
+      "sourceUrl": "https://www.instagram.com/hardmag.news/",
+      "hashtags": [
+        "fastgroove",
+        "bouncy",
+        "hardgroove",
+        "hardhouse",
+        "techno",
+        "lisbon",
+        "portugal",
+        "clubculture",
+        "hardmag"
+      ],
+      "issue": 73,
+      "beat": "pt",
+      "slot": "poll"
+    },
+    "posted": {
+      "id": "poll-2026-12-03",
+      "url": "https://hardmag.pt/news/2026-12-03-poll-fast-groove-or-bouncy/",
+      "title": "Fast groove or bouncy: which owns the pista?",
+      "headline": "Fast groove or bouncy: which owns the pista?",
+      "source": "HARDMAG",
+      "slug": "2026-12-03-poll-fast-groove-or-bouncy"
+    },
+    "checks": [
+      "caption ok (965 chars, 6 hashtags, 0 mentions)",
+      "1 slide(s) online",
+      "story online",
+      "website article ok",
+      "Instagram accepted the post",
+      "Instagram accepted the story"
+    ]
   }
 ]
