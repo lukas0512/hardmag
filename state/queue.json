@@ -4913,5 +4913,77 @@
     ],
     "previewMsgId": 253,
     "previewFor": "2026-12-03T10:10:37.541Z"
+  },
+  {
+    "key": "2026-12-03-pt-artists",
+    "day": "2026-12-03",
+    "slot": "pt-artists",
+    "at": "2026-12-03T14:47:00.000Z",
+    "status": "ready",
+    "preparedAt": "2026-12-03T10:38:23.452Z",
+    "headline": "HORST cancels club season, says Brussels refused 24 hours",
+    "kind": "news",
+    "urls": [
+      "https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-12-03/2026-12-03-horst-cancels-club-season-says-brussels-refused-24-1.jpg",
+      "https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-12-03/2026-12-03-horst-cancels-club-season-says-brussels-refused-24-2.jpg"
+    ],
+    "videoUrl": "https://cdn.jsdelivr.net/gh/lukas0512/hardmag@media/media/2026-12-03/2026-12-03-horst-cancels-club-season-says-brussels-refused-24-1.mp4",
+    "storyUrl": "https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-12-03/2026-12-03-horst-cancels-club-season-says-brussels-refused-24-story.jpg",
+    "caption": "24-hour New Year's weekender planned. Daytime-only January 1 approved.\n\nHORST Arts & Music has pulled every remaining Horst Club date in Brussels this season. Two things sit behind it. One is a disputed October intervention: police say officers were assaulted and two people were arrested, and eyewitnesses deny it. The other is the format: HORST says the city and police objected to 24 hours and that a daytime-only party wouldn't pay its way.\n\nOur take: the length of a party is part of its business model. Cut a 24-hour noite down to daytime only and you can shut a promoter down without ever banning a thing. Anyone running long-format parties in Lisbon or Porto should read this one closely.\n\nFull story → hardmag.pt/news/2026-12-03-horst-cancels-club-season-says-brussels-refused-24/ (link in bio)\n\nSource: Resident Advisor\n📸 via Resident Advisor\n\n#horst #brussels #nightlifepolicy #clubculture #24hourparty",
+    "handles": [],
+    "article": {
+      "slug": "2026-12-03-horst-cancels-club-season-says-brussels-refused-24",
+      "kicker": "NIGHTLIFE POLICY",
+      "headline": "HORST cancels club season, says Brussels refused 24 hours",
+      "highlight": [
+        "24 hours"
+      ],
+      "standfirst": "HORST Arts & Music has cancelled the rest of its Horst Club season in Brussels, including a 24-hour New Year's weekender and parties planned for February and March.",
+      "body": [
+        "HORST Arts & Music has cancelled the rest of its Horst Club season in Brussels. The cancelled dates include a 24-hour New Year's weekender and the parties planned for February and March.",
+        "The decision follows a police intervention at an October event, and the accounts of what happened conflict. Police say officers were assaulted and that two people were arrested. Eyewitnesses deny that version.",
+        "HORST also says the city and the police objected to the 24-hour format of the New Year's weekender. The mayor approved only a daytime event on January 1.",
+        "According to HORST, a daytime-only event would not be financially viable. So the New Year's party will not run in a shorter form. It has been cancelled along with the remaining club dates of the season.",
+        "Two issues sit behind the cancellation: a contested police account of the October event, and an official decision on how long the New Year's party could run. In HARDMAG's view, the second issue matters to promoters everywhere. The length of a party is part of its business model, and a ruling that allows only a daytime event can be enough to take a promoter's season off the calendar."
+      ],
+      "source": "Resident Advisor",
+      "sourceUrl": "https://ra.co/news/86518",
+      "image": "https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-12-03/2026-12-03-horst-cancels-club-season-says-brussels-refused-24.png",
+      "hashtags": [
+        "horst",
+        "brussels",
+        "nightlifepolicy",
+        "clubculture",
+        "24hourparty"
+      ],
+      "issue": 71,
+      "points": [],
+      "beat": "club",
+      "heat": 6,
+      "quality": {
+        "interest": 6,
+        "accuracy": 8,
+        "hook": 7
+      },
+      "slot": "pt-artists"
+    },
+    "posted": {
+      "id": "39daea58f7c3",
+      "url": "https://ra.co/news/86518",
+      "title": "Brussels festival HORST cancels remaining club events this season after police intervention",
+      "headline": "HORST cancels club season, says Brussels refused 24 hours",
+      "source": "Resident Advisor",
+      "slug": "2026-12-03-horst-cancels-club-season-says-brussels-refused-24"
+    },
+    "storyAt": "2026-12-02T16:00:00.000Z",
+    "checks": [
+      "caption ok (914 chars, 5 hashtags, 0 mentions)",
+      "2 slide(s) online",
+      "video online",
+      "story online",
+      "website article ok",
+      "Instagram accepted the post (with motion cover)",
+      "Instagram accepted the story"
+    ]
   }
 ]

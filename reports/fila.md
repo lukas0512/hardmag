@@ -1,8 +1,8 @@
 # HARDMAG: fila de posts
 
-Atualizado quinta, 03/12, 10:11 (hora de Lisboa). Cada post é escrito, revisado pelo editor-chefe, renderizado e testado na API do Instagram até 2 dias antes do horário. No horário, só é publicado.
+Atualizado quinta, 03/12, 10:40 (hora de Lisboa). Cada post é escrito, revisado pelo editor-chefe, renderizado e testado na API do Instagram até 2 dias antes do horário. No horário, só é publicado.
 
-**Prontos:** 2 · **Horários ainda sem post (próximas 24 h):** quinta, 03/12, 14:47 Artistas, quinta, 03/12, 19:45 Cena, quinta, 03/12, 22:46 Noite, sexta, 04/12, 08:47 Notícias PT, sexta, 04/12, 12:14 Almoço, sexta, 04/12, 14:57 Artistas, sexta, 04/12, 19:39 Cena, sexta, 04/12, 22:40 Noite
+**Prontos:** 3 · **Horários ainda sem post (próximas 24 h):** quinta, 03/12, 19:45 Cena, quinta, 03/12, 22:46 Noite, sexta, 04/12, 08:47 Notícias PT, sexta, 04/12, 12:14 Almoço, sexta, 04/12, 14:57 Artistas, sexta, 04/12, 19:39 Cena, sexta, 04/12, 22:40 Noite
 
 ## Próximos
 ### quinta, 03/12, 09:09 · Notícias PT · ✅ pronto
@@ -53,6 +53,31 @@ Full story → hardmag.pt/news/2026-12-03-3-things-you-didnt-know-about-pete-tha
 </details>
 
 Verificado: caption ok (921 chars, 7 hashtags, 1 mentions) · 5 slide(s) online · video online · story online · website article ok · Instagram accepted the post (with motion cover) · Instagram accepted the story
+
+### quinta, 03/12, 14:47 · Artistas · ✅ pronto
+**HORST cancels club season, says Brussels refused 24 hours** (news)
+
+<img src="https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-12-03/2026-12-03-horst-cancels-club-season-says-brussels-refused-24-1.jpg" width="260"> <img src="https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-12-03/2026-12-03-horst-cancels-club-season-says-brussels-refused-24-2.jpg" width="130">
+
+<details><summary>Legenda</summary>
+
+```
+24-hour New Year's weekender planned. Daytime-only January 1 approved.
+
+HORST Arts & Music has pulled every remaining Horst Club date in Brussels this season. Two things sit behind it. One is a disputed October intervention: police say officers were assaulted and two people were arrested, and eyewitnesses deny it. The other is the format: HORST says the city and police objected to 24 hours and that a daytime-only party wouldn't pay its way.
+
+Our take: the length of a party is part of its business model. Cut a 24-hour noite down to daytime only and you can shut a promoter down without ever banning a thing. Anyone running long-format parties in Lisbon or Porto should read this one closely.
+
+Full story → hardmag.pt/news/2026-12-03-horst-cancels-club-season-says-brussels-refused-24/ (link in bio)
+
+Source: Resident Advisor
+📸 via Resident Advisor
+
+#horst #brussels #nightlifepolicy #clubculture #24hourparty
+```
+</details>
+
+Verificado: caption ok (914 chars, 5 hashtags, 0 mentions) · 2 slide(s) online · video online · story online · website article ok · Instagram accepted the post (with motion cover) · Instagram accepted the story
 
 
 ## Recentes
