@@ -1,35 +1,10 @@
 # HARDMAG: fila de posts
 
-Atualizado quinta, 03/12, 10:40 (hora de Lisboa). Cada post é escrito, revisado pelo editor-chefe, renderizado e testado na API do Instagram até 2 dias antes do horário. No horário, só é publicado.
+Atualizado quinta, 03/12, 11:24 (hora de Lisboa). Cada post é escrito, revisado pelo editor-chefe, renderizado e testado na API do Instagram até 2 dias antes do horário. No horário, só é publicado.
 
-**Prontos:** 3 · **Horários ainda sem post (próximas 24 h):** quinta, 03/12, 19:45 Cena, quinta, 03/12, 22:46 Noite, sexta, 04/12, 08:47 Notícias PT, sexta, 04/12, 12:14 Almoço, sexta, 04/12, 14:57 Artistas, sexta, 04/12, 19:39 Cena, sexta, 04/12, 22:40 Noite
+**Prontos:** 2 · **Horários ainda sem post (próximas 24 h):** quinta, 03/12, 19:45 Cena, quinta, 03/12, 22:46 Noite, sexta, 04/12, 08:47 Notícias PT, sexta, 04/12, 12:14 Almoço, sexta, 04/12, 14:57 Artistas, sexta, 04/12, 19:39 Cena, sexta, 04/12, 22:40 Noite
 
 ## Próximos
-### quinta, 03/12, 09:09 · Notícias PT · ✅ pronto
-**ZABRA maps Lisbon's extinct cultural spaces since 2016** (news)
-
-<img src="https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-12-03/2026-12-03-zabra-maps-lisbons-extinct-cultural-spaces-since-2-1.jpg" width="260"> <img src="https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-12-03/2026-12-03-zabra-maps-lisbons-extinct-cultural-spaces-since-2-2.jpg" width="130">
-
-<details><summary>Legenda</summary>
-
-```
-Since 2016, Lisbon has been losing cultural spaces. ZABRA has put them on a map.
-
-Lisboa Extinta charts the cultural spaces that have died out in the city over the past decade. Rimas e Batidas ran the piece under the line "Resistir para não desaparecer": resist so as not to disappear.
-
-HARDMAG's take: a pista is only as alive as the rooms that hold it. A map of the ones Lisbon has already lost is a warning about the ones still open.
-
-Full story → hardmag.pt/news/2026-12-03-zabra-maps-lisbons-extinct-cultural-spaces-since-2/ (link in bio)
-
-Source: @rimasebatidas
-📸 via @rimasebatidas
-
-#lisboa #lisboaextinta #lisbon #clubculture #nightlife #portugal
-```
-</details>
-
-Verificado: caption ok (655 chars, 6 hashtags, 2 mentions) · 2 slide(s) online · video online · story online · website article ok · Instagram accepted the post (with motion cover) · Instagram accepted the story
-
 ### quinta, 03/12, 12:07 · Almoço · ✅ pronto
 **3 things you didn't know about Pete Tha Zouk** (spotlight)
 
@@ -81,6 +56,31 @@ Verificado: caption ok (914 chars, 5 hashtags, 0 mentions) · 2 slide(s) online 
 
 
 ## Recentes
+### quinta, 03/12, 09:09 · Notícias PT · 📲 no telemóvel
+**ZABRA maps Lisbon's extinct cultural spaces since 2016** (news)
+
+<img src="https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-12-03/2026-12-03-zabra-maps-lisbons-extinct-cultural-spaces-since-2-1.jpg" width="260"> <img src="https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-12-03/2026-12-03-zabra-maps-lisbons-extinct-cultural-spaces-since-2-2.jpg" width="130">
+
+<details><summary>Legenda</summary>
+
+```
+Since 2016, Lisbon has been losing cultural spaces. ZABRA has put them on a map.
+
+Lisboa Extinta charts the cultural spaces that have died out in the city over the past decade. Rimas e Batidas ran the piece under the line "Resistir para não desaparecer": resist so as not to disappear.
+
+HARDMAG's take: a pista is only as alive as the rooms that hold it. A map of the ones Lisbon has already lost is a warning about the ones still open.
+
+Full story → hardmag.pt/news/2026-12-03-zabra-maps-lisbons-extinct-cultural-spaces-since-2/ (link in bio)
+
+Source: @rimasebatidas
+📸 via @rimasebatidas
+
+#lisboa #lisboaextinta #lisbon #clubculture #nightlife #portugal
+```
+</details>
+
+Verificado: caption ok (655 chars, 6 hashtags, 2 mentions) · 2 slide(s) online · video online · story online · website article ok · Instagram accepted the post (with motion cover) · Instagram accepted the story
+
 ### quarta, 02/12, 22:11 · Noite · ⌛ expirou
 **TIDAL to cut 27M AI tracks, 6.3% of its catalogue** (news)
 
@@ -257,29 +257,4 @@ D: 150 and up
 </details>
 
 Verificado: caption ok (980 chars, 6 hashtags, 0 mentions) · 1 slide(s) online · story online · website article ok · Instagram accepted the post · Instagram accepted the story · [ver no Instagram](https://www.instagram.com/hardmag.news/)
-
-### terça, 01/12, 14:48 · Artistas · 📤 publicado
-**Festival Cometa returns for second edition at ZABRA** (news)
-
-<img src="https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-12-01/2026-12-01-festival-cometa-returns-for-second-edition-at-zabr-1.jpg" width="260"> <img src="https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-12-01/2026-12-01-festival-cometa-returns-for-second-edition-at-zabr-2.jpg" width="130">
-
-<details><summary>Legenda</summary>
-
-```
-Two days, 15:00 to 23:00, and a weekend that starts with a workshop before the first record drops.
-
-Festival Cometa, born at @planetamanas and billed as a 'hybrid experience', runs its second edition on 5 and 6 December at ZABRA in Lisbon. Saturday has a CSOM workshop at 15:00 (€20, materials and a day ticket included), then David (DJ set), BLEID, Violet and Ndr0n (live) from 18:00. Sunday brings a collective sound exercise, Azulpidem live and a guided listening session with marum, Lou Drago, El Bango and Moreyia, plus installations by Carlgon, D1m4, Dan Padrino and Ricardo Postmodernbot. Tickets are on RA, and solidarity tickets are available by email.
-
-Our take: a noite that wraps up at 23:00 means you're in bed before your usual 6am closing track, and Monday-you will be grateful.
-
-Full story → hardmag.pt/news/2026-12-01-festival-cometa-returns-for-second-edition-at-zabr/ (link in bio)
-
-Source: A Cabine
-📸 via A Cabine
-
-#festivalcometa #zabra #lisbon #lisboa #planetamanas #lisbonnightlife
-```
-</details>
-
-Verificado: caption ok (1005 chars, 6 hashtags, 1 mentions) · 2 slide(s) online · video online · story online · website article ok · Instagram accepted the post (with motion cover) · Instagram accepted the story · [ver no Instagram](https://www.instagram.com/hardmag.news/)
 
