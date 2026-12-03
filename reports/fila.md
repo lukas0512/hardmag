@@ -1,35 +1,10 @@
 # HARDMAG: fila de posts
 
-Atualizado quinta, 03/12, 19:26 (hora de Lisboa). Cada post é escrito, revisado pelo editor-chefe, renderizado e testado na API do Instagram até 2 dias antes do horário. No horário, só é publicado.
+Atualizado quinta, 03/12, 21:47 (hora de Lisboa). Cada post é escrito, revisado pelo editor-chefe, renderizado e testado na API do Instagram até 2 dias antes do horário. No horário, só é publicado.
 
-**Prontos:** 2 · **Horários ainda sem post (próximas 24 h):** sexta, 04/12, 08:47 Notícias PT, sexta, 04/12, 12:14 Almoço, sexta, 04/12, 14:57 Artistas, sexta, 04/12, 19:39 Cena, sexta, 04/12, 22:40 Noite
+**Prontos:** 1 · **Horários ainda sem post (próximas 24 h):** sexta, 04/12, 08:47 Notícias PT, sexta, 04/12, 12:14 Almoço, sexta, 04/12, 14:57 Artistas, sexta, 04/12, 19:39 Cena, sexta, 04/12, 22:40 Noite
 
 ## Próximos
-### quinta, 03/12, 19:45 · Cena · ✅ pronto
-**Steinberg gives away five vintage VSTs for free** (news)
-
-<img src="https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-12-03/2026-12-03-steinberg-gives-away-five-vintage-vsts-for-free-1.jpg" width="260"> <img src="https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-12-03/2026-12-03-steinberg-gives-away-five-vintage-vsts-for-free-2.jpg" width="130"> <img src="https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-12-03/2026-12-03-steinberg-gives-away-five-vintage-vsts-for-free-3.jpg" width="130"> <img src="https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-12-03/2026-12-03-steinberg-gives-away-five-vintage-vsts-for-free-4.jpg" width="130"> <img src="https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-12-03/2026-12-03-steinberg-gives-away-five-vintage-vsts-for-free-5.jpg" width="130">
-
-<details><summary>Legenda</summary>
-
-```
-The first VST instrument ever made is now free, and it runs on your 2026 laptop.
-
-Steinberg launched the VST standard in 1996. To mark 30 years, it's giving away the Classics Collection: Neon, the CS-50 poly synth, the VB-1 bass, the LM-7 drum sampler and the Karlette tape delay, all reworked for Windows 10+ and macOS Big Sur+. Back in the day, the company worked with producers like John Morales of M+M fame. The bundle is free with registration at steinberg.net.
-
-HARDMAG's take: a two-oscillator synth from the '90s through a distortion chain is basically a hard groove starter kit. Expect to hear Neon at 150 BPM on some pista soon.
-
-Full story → hardmag.pt/news/2026-12-03-steinberg-gives-away-five-vintage-vsts-for-free/ (link in bio)
-
-Source: 5 Mag
-📸 via 5 Mag
-
-#steinberg #vst #musicproduction #freeplugins #synths #producertools
-```
-</details>
-
-Verificado: caption ok (840 chars, 6 hashtags, 0 mentions) · 5 slide(s) online · story online · website article ok · Instagram accepted the post · Instagram accepted the story
-
 ### quinta, 03/12, 22:46 · Noite · ✅ pronto
 **Fast groove or bouncy: which owns the pista?** (poll)
 
@@ -62,6 +37,31 @@ Verificado: caption ok (965 chars, 6 hashtags, 0 mentions) · 1 slide(s) online 
 
 
 ## Recentes
+### quinta, 03/12, 19:45 · Cena · 📲 no telemóvel
+**Steinberg gives away five vintage VSTs for free** (news)
+
+<img src="https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-12-03/2026-12-03-steinberg-gives-away-five-vintage-vsts-for-free-1.jpg" width="260"> <img src="https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-12-03/2026-12-03-steinberg-gives-away-five-vintage-vsts-for-free-2.jpg" width="130"> <img src="https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-12-03/2026-12-03-steinberg-gives-away-five-vintage-vsts-for-free-3.jpg" width="130"> <img src="https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-12-03/2026-12-03-steinberg-gives-away-five-vintage-vsts-for-free-4.jpg" width="130"> <img src="https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-12-03/2026-12-03-steinberg-gives-away-five-vintage-vsts-for-free-5.jpg" width="130">
+
+<details><summary>Legenda</summary>
+
+```
+The first VST instrument ever made is now free, and it runs on your 2026 laptop.
+
+Steinberg launched the VST standard in 1996. To mark 30 years, it's giving away the Classics Collection: Neon, the CS-50 poly synth, the VB-1 bass, the LM-7 drum sampler and the Karlette tape delay, all reworked for Windows 10+ and macOS Big Sur+. Back in the day, the company worked with producers like John Morales of M+M fame. The bundle is free with registration at steinberg.net.
+
+HARDMAG's take: a two-oscillator synth from the '90s through a distortion chain is basically a hard groove starter kit. Expect to hear Neon at 150 BPM on some pista soon.
+
+Full story → hardmag.pt/news/2026-12-03-steinberg-gives-away-five-vintage-vsts-for-free/ (link in bio)
+
+Source: 5 Mag
+📸 via 5 Mag
+
+#steinberg #vst #musicproduction #freeplugins #synths #producertools
+```
+</details>
+
+Verificado: caption ok (840 chars, 6 hashtags, 0 mentions) · 5 slide(s) online · story online · website article ok · Instagram accepted the post · Instagram accepted the story
+
 ### quinta, 03/12, 14:47 · Artistas · 📤 publicado
 **HORST cancels club season, says Brussels refused 24 hours** (news)
 
@@ -234,28 +234,4 @@ Source: iNews (ineews.eu)
 </details>
 
 Verificado: caption ok (803 chars, 5 hashtags, 1 mentions) · 5 slide(s) online · video online · story online · website article ok · Instagram accepted the post (with motion cover) · Instagram accepted the story · [ver no Instagram](https://www.instagram.com/hardmag.news/)
-
-### quarta, 02/12, 08:50 · Notícias PT · 📤 publicado
-**Branko: the Lisbon producer whose records travel** (spotlight)
-
-<img src="https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-12-02/2026-12-02-branko-the-lisbon-producer-whose-records-travel-1.jpg" width="260"> <img src="https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-12-02/2026-12-02-branko-the-lisbon-producer-whose-records-travel-2.jpg" width="130"> <img src="https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-12-02/2026-12-02-branko-the-lisbon-producer-whose-records-travel-3.jpg" width="130"> <img src="https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-12-02/2026-12-02-branko-the-lisbon-producer-whose-records-travel-4.jpg" width="130"> <img src="https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-12-02/2026-12-02-branko-the-lisbon-producer-whose-records-travel-5.jpg" width="130">
-
-<details><summary>Legenda</summary>
-
-```
-Cape Town, New York, Amsterdam, São Paulo: @brankoofficial built his debut album Atlas out of those four trips.
-
-João Barbosa, formerly J-Wow, first became known as part of Buraka Som Sistema, and every month his show Enchufada Na Zona goes out on NTS live from the label's Lisbon headquarters. His CV includes work with M.I.A. on her 2016 album AIM and an interval slot at the 2018 Eurovision final in his home city, alongside Sara Tavares, Mayra de Andrade and Dino D'Santiago.
-
-HARDMAG's take: Branko collects cities and voices abroad, then broadcasts them back out from Lisbon, and that two-way traffic is the whole point of his work.
-
-Full story → hardmag.pt/news/2026-12-02-branko-the-lisbon-producer-whose-records-travel/ (link in bio)
-
-📸 KingMak1, CC BY-SA 4.0, via Wikimedia Commons
-
-#branko #burakasomsistema #enchufada #lisbon #nts #clubmusic
-```
-</details>
-
-Verificado: caption ok (854 chars, 6 hashtags, 1 mentions) · 5 slide(s) online · video online · story online · website article ok · Instagram accepted the post (with motion cover) · Instagram accepted the story · [ver no Instagram](https://www.instagram.com/hardmag.news/)
 

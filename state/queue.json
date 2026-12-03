@@ -5007,7 +5007,7 @@
     "day": "2026-12-03",
     "slot": "pt-scene",
     "at": "2026-12-03T19:45:00.000Z",
-    "status": "ready",
+    "status": "manual",
     "preparedAt": "2026-12-03T12:16:13.836Z",
     "headline": "Steinberg gives away five vintage VSTs for free",
     "kind": "news",
@@ -5092,7 +5092,9 @@
     "previewMsgId": 268,
     "previewFor": "2026-12-03T12:16:13.836Z",
     "refreshTried": "2026-12-03T15:05:20.427Z",
-    "reminded": true
+    "reminded": true,
+    "manualSentAt": "2026-12-03T21:47:19.246Z",
+    "issue": 13
   },
   {
     "key": "2026-12-03-pt-night",
