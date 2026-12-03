@@ -1,6 +1,6 @@
 # HARDMAG: fila de posts
 
-Atualizado quinta, 03/12, 12:16 (hora de Lisboa). Cada post é escrito, revisado pelo editor-chefe, renderizado e testado na API do Instagram até 2 dias antes do horário. No horário, só é publicado.
+Atualizado quinta, 03/12, 13:28 (hora de Lisboa). Cada post é escrito, revisado pelo editor-chefe, renderizado e testado na API do Instagram até 2 dias antes do horário. No horário, só é publicado.
 
 **Prontos:** 3 · **Horários ainda sem post (próximas 24 h):** quinta, 03/12, 22:46 Noite, sexta, 04/12, 08:47 Notícias PT, sexta, 04/12, 12:14 Almoço, sexta, 04/12, 14:57 Artistas, sexta, 04/12, 19:39 Cena, sexta, 04/12, 22:40 Noite
 
@@ -81,7 +81,7 @@ Verificado: caption ok (840 chars, 6 hashtags, 0 mentions) · 5 slide(s) online 
 
 
 ## Recentes
-### quinta, 03/12, 09:09 · Notícias PT · 📲 no telemóvel
+### quinta, 03/12, 09:09 · Notícias PT · 📤 publicado
 **ZABRA maps Lisbon's extinct cultural spaces since 2016** (news)
 
 <img src="https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-12-03/2026-12-03-zabra-maps-lisbons-extinct-cultural-spaces-since-2-1.jpg" width="260"> <img src="https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-12-03/2026-12-03-zabra-maps-lisbons-extinct-cultural-spaces-since-2-2.jpg" width="130">
@@ -104,7 +104,7 @@ Source: @rimasebatidas
 ```
 </details>
 
-Verificado: caption ok (655 chars, 6 hashtags, 2 mentions) · 2 slide(s) online · video online · story online · website article ok · Instagram accepted the post (with motion cover) · Instagram accepted the story
+Verificado: caption ok (655 chars, 6 hashtags, 2 mentions) · 2 slide(s) online · video online · story online · website article ok · Instagram accepted the post (with motion cover) · Instagram accepted the story · [ver no Instagram](https://www.instagram.com/hardmag.news/)
 
 ### quarta, 02/12, 22:11 · Noite · ⌛ expirou
 **TIDAL to cut 27M AI tracks, 6.3% of its catalogue** (news)

@@ -4754,7 +4754,7 @@
     "day": "2026-12-03",
     "slot": "pt-news",
     "at": "2026-12-03T09:09:00.000Z",
-    "status": "manual",
+    "status": "posted",
     "preparedAt": "2026-12-03T09:54:23.438Z",
     "headline": "ZABRA maps Lisbon's extinct cultural spaces since 2016",
     "kind": "news",
@@ -4822,7 +4822,10 @@
     "previewFor": "2026-12-03T09:54:23.438Z",
     "reminded": true,
     "manualSentAt": "2026-12-03T11:24:49.789Z",
-    "issue": 11
+    "issue": 11,
+    "igMediaId": "18097143932494868",
+    "publishedAt": "2026-12-03T13:28:02.780Z",
+    "manualBy": "auto"
   },
   {
     "key": "2026-12-03-pt-midday",
