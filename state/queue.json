@@ -4989,5 +4989,93 @@
     ],
     "previewMsgId": 257,
     "previewFor": "2026-12-03T10:38:23.452Z"
+  },
+  {
+    "key": "2026-12-03-pt-scene",
+    "day": "2026-12-03",
+    "slot": "pt-scene",
+    "at": "2026-12-03T19:45:00.000Z",
+    "status": "ready",
+    "preparedAt": "2026-12-03T12:16:13.836Z",
+    "headline": "Steinberg gives away five vintage VSTs for free",
+    "kind": "news",
+    "urls": [
+      "https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-12-03/2026-12-03-steinberg-gives-away-five-vintage-vsts-for-free-1.jpg",
+      "https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-12-03/2026-12-03-steinberg-gives-away-five-vintage-vsts-for-free-2.jpg",
+      "https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-12-03/2026-12-03-steinberg-gives-away-five-vintage-vsts-for-free-3.jpg",
+      "https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-12-03/2026-12-03-steinberg-gives-away-five-vintage-vsts-for-free-4.jpg",
+      "https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-12-03/2026-12-03-steinberg-gives-away-five-vintage-vsts-for-free-5.jpg"
+    ],
+    "storyUrl": "https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-12-03/2026-12-03-steinberg-gives-away-five-vintage-vsts-for-free-story.jpg",
+    "caption": "The first VST instrument ever made is now free, and it runs on your 2026 laptop.\n\nSteinberg launched the VST standard in 1996. To mark 30 years, it's giving away the Classics Collection: Neon, the CS-50 poly synth, the VB-1 bass, the LM-7 drum sampler and the Karlette tape delay, all reworked for Windows 10+ and macOS Big Sur+. Back in the day, the company worked with producers like John Morales of M+M fame. The bundle is free with registration at steinberg.net.\n\nHARDMAG's take: a two-oscillator synth from the '90s through a distortion chain is basically a hard groove starter kit. Expect to hear Neon at 150 BPM on some pista soon.\n\nFull story → hardmag.pt/news/2026-12-03-steinberg-gives-away-five-vintage-vsts-for-free/ (link in bio)\n\nSource: 5 Mag\n📸 via 5 Mag\n\n#steinberg #vst #musicproduction #freeplugins #synths #producertools",
+    "handles": [],
+    "article": {
+      "slug": "2026-12-03-steinberg-gives-away-five-vintage-vsts-for-free",
+      "kicker": "GEAR",
+      "headline": "Steinberg gives away five vintage VSTs for free",
+      "highlight": [
+        "Steinberg"
+      ],
+      "standfirst": "The VST standard turns 30. Steinberg released it in 1996, and it's the reason plugins work across very different DAWs.",
+      "body": [
+        "Steinberg is giving away five of its earliest plugins for free. The Classics Collection marks 30 years since the company introduced the VST standard in 1996, and every plugin in it has been rebuilt to run on current systems.",
+        "The headline item is Neon, a two-oscillator virtual synth and the first VST instrument ever made. The first plugins of any kind built on the standard came bundled with Cubase 3. The other four: the CS-50, a six-voice polyphonic synth; the VB-1, short for 'virtual bass one'; the LM-7 drum sampler; and Karlette, a tape delay and the only effect in the bundle.",
+        "The plugins work much as they did when they first came out, but now they run on Windows 10 and later and on macOS Big Sur and later. The bundle costs nothing, but you have to register and activate a license through steinberg.net.",
+        "Some context: VST, short for Virtual Studio Technology, is the reason a plugin works across very different DAWs. According to 5 Mag, the standard has made tens of thousands of tracks possible and let quite a few independent producers and developers make a living. Steinberg's history goes back further than 1996. Early on, it worked with top-level producers, including John Morales, the M+M remixer, who worked for both Steinberg and Atari. Atari's ST computer, launched in 1986, won over musicians because it had MIDI ports built in.",
+        "5 Mag is realistic about it: these plugins probably won't replace the modern tools you already use. If you want odd, throwback sounds from the early days of digital production, they could be just what you need.",
+        "If you work fast, raw and percussive, a cheap old two-oscillator synth and a tape delay give you a lot to work with, and in this case they cost nothing."
+      ],
+      "source": "5 Mag",
+      "sourceUrl": "https://5mag.net/gear/screen-grab/steinberg-free-vst-classics-collection/?utm_source=rss&utm_medium=rss&utm_campaign=steinberg-free-vst-classics-collection",
+      "image": "https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-12-03/2026-12-03-steinberg-gives-away-five-vintage-vsts-for-free.jpg",
+      "hashtags": [
+        "steinberg",
+        "vst",
+        "musicproduction",
+        "freeplugins",
+        "synths",
+        "producertools"
+      ],
+      "issue": 71,
+      "points": [
+        {
+          "title": "What's in the box",
+          "text": "Neon, a two-oscillator synth and the first VST instrument ever. CS-50, a six-voice poly synth. VB-1, the 'virtual bass one'. LM-7 drum sampler. Karlette tape delay, the only effect."
+        },
+        {
+          "title": "Will it run?",
+          "text": "They work basically as they did back then, now on Windows 10+ and macOS Big Sur+. The bundle is free but needs registration and license activation via steinberg.net."
+        },
+        {
+          "title": "Why it matters",
+          "text": "VST helped make tens of thousands of tracks possible and gave many independent producers and developers a living. 5 Mag's verdict: no replacement for modern tools, but good for quirky throwback sounds."
+        }
+      ],
+      "beat": "club",
+      "heat": 4,
+      "quality": {
+        "interest": 6,
+        "accuracy": 9,
+        "hook": 7
+      },
+      "slot": "pt-scene"
+    },
+    "posted": {
+      "id": "827521c733f6",
+      "url": "https://5mag.net/gear/screen-grab/steinberg-free-vst-classics-collection/?utm_source=rss&utm_medium=rss&utm_campaign=steinberg-free-vst-classics-collection",
+      "title": "Steinberg Induces Deep Studio Nostalgia with the Free Classics Collection VSTs",
+      "headline": "Steinberg gives away five vintage VSTs for free",
+      "source": "5 Mag",
+      "slug": "2026-12-03-steinberg-gives-away-five-vintage-vsts-for-free"
+    },
+    "storyAt": "2026-12-03T10:46:09.000Z",
+    "checks": [
+      "caption ok (840 chars, 6 hashtags, 0 mentions)",
+      "5 slide(s) online",
+      "story online",
+      "website article ok",
+      "Instagram accepted the post",
+      "Instagram accepted the story"
+    ]
   }
 ]

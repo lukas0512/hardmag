@@ -1,8 +1,8 @@
 # HARDMAG: fila de posts
 
-Atualizado quinta, 03/12, 11:24 (hora de Lisboa). Cada post é escrito, revisado pelo editor-chefe, renderizado e testado na API do Instagram até 2 dias antes do horário. No horário, só é publicado.
+Atualizado quinta, 03/12, 12:16 (hora de Lisboa). Cada post é escrito, revisado pelo editor-chefe, renderizado e testado na API do Instagram até 2 dias antes do horário. No horário, só é publicado.
 
-**Prontos:** 2 · **Horários ainda sem post (próximas 24 h):** quinta, 03/12, 19:45 Cena, quinta, 03/12, 22:46 Noite, sexta, 04/12, 08:47 Notícias PT, sexta, 04/12, 12:14 Almoço, sexta, 04/12, 14:57 Artistas, sexta, 04/12, 19:39 Cena, sexta, 04/12, 22:40 Noite
+**Prontos:** 3 · **Horários ainda sem post (próximas 24 h):** quinta, 03/12, 22:46 Noite, sexta, 04/12, 08:47 Notícias PT, sexta, 04/12, 12:14 Almoço, sexta, 04/12, 14:57 Artistas, sexta, 04/12, 19:39 Cena, sexta, 04/12, 22:40 Noite
 
 ## Próximos
 ### quinta, 03/12, 12:07 · Almoço · ✅ pronto
@@ -53,6 +53,31 @@ Source: Resident Advisor
 </details>
 
 Verificado: caption ok (914 chars, 5 hashtags, 0 mentions) · 2 slide(s) online · video online · story online · website article ok · Instagram accepted the post (with motion cover) · Instagram accepted the story
+
+### quinta, 03/12, 19:45 · Cena · ✅ pronto
+**Steinberg gives away five vintage VSTs for free** (news)
+
+<img src="https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-12-03/2026-12-03-steinberg-gives-away-five-vintage-vsts-for-free-1.jpg" width="260"> <img src="https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-12-03/2026-12-03-steinberg-gives-away-five-vintage-vsts-for-free-2.jpg" width="130"> <img src="https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-12-03/2026-12-03-steinberg-gives-away-five-vintage-vsts-for-free-3.jpg" width="130"> <img src="https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-12-03/2026-12-03-steinberg-gives-away-five-vintage-vsts-for-free-4.jpg" width="130"> <img src="https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-12-03/2026-12-03-steinberg-gives-away-five-vintage-vsts-for-free-5.jpg" width="130">
+
+<details><summary>Legenda</summary>
+
+```
+The first VST instrument ever made is now free, and it runs on your 2026 laptop.
+
+Steinberg launched the VST standard in 1996. To mark 30 years, it's giving away the Classics Collection: Neon, the CS-50 poly synth, the VB-1 bass, the LM-7 drum sampler and the Karlette tape delay, all reworked for Windows 10+ and macOS Big Sur+. Back in the day, the company worked with producers like John Morales of M+M fame. The bundle is free with registration at steinberg.net.
+
+HARDMAG's take: a two-oscillator synth from the '90s through a distortion chain is basically a hard groove starter kit. Expect to hear Neon at 150 BPM on some pista soon.
+
+Full story → hardmag.pt/news/2026-12-03-steinberg-gives-away-five-vintage-vsts-for-free/ (link in bio)
+
+Source: 5 Mag
+📸 via 5 Mag
+
+#steinberg #vst #musicproduction #freeplugins #synths #producertools
+```
+</details>
+
+Verificado: caption ok (840 chars, 6 hashtags, 0 mentions) · 5 slide(s) online · story online · website article ok · Instagram accepted the post · Instagram accepted the story
 
 
 ## Recentes
