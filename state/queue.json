@@ -4927,7 +4927,7 @@
     "day": "2026-12-03",
     "slot": "pt-artists",
     "at": "2026-12-03T14:47:00.000Z",
-    "status": "manual",
+    "status": "posted",
     "preparedAt": "2026-12-03T10:38:23.452Z",
     "headline": "HORST cancels club season, says Brussels refused 24 hours",
     "kind": "news",
@@ -4997,7 +4997,10 @@
     "previewFor": "2026-12-03T10:38:23.452Z",
     "reminded": true,
     "manualSentAt": "2026-12-03T17:05:51.106Z",
-    "issue": 12
+    "issue": 12,
+    "igMediaId": "18062097086803337",
+    "publishedAt": "2026-12-03T19:26:13.579Z",
+    "manualBy": "auto"
   },
   {
     "key": "2026-12-03-pt-scene",

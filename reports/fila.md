@@ -1,6 +1,6 @@
 # HARDMAG: fila de posts
 
-Atualizado quinta, 03/12, 17:05 (hora de Lisboa). Cada post é escrito, revisado pelo editor-chefe, renderizado e testado na API do Instagram até 2 dias antes do horário. No horário, só é publicado.
+Atualizado quinta, 03/12, 19:26 (hora de Lisboa). Cada post é escrito, revisado pelo editor-chefe, renderizado e testado na API do Instagram até 2 dias antes do horário. No horário, só é publicado.
 
 **Prontos:** 2 · **Horários ainda sem post (próximas 24 h):** sexta, 04/12, 08:47 Notícias PT, sexta, 04/12, 12:14 Almoço, sexta, 04/12, 14:57 Artistas, sexta, 04/12, 19:39 Cena, sexta, 04/12, 22:40 Noite
 
@@ -62,7 +62,7 @@ Verificado: caption ok (965 chars, 6 hashtags, 0 mentions) · 1 slide(s) online 
 
 
 ## Recentes
-### quinta, 03/12, 14:47 · Artistas · 📲 no telemóvel
+### quinta, 03/12, 14:47 · Artistas · 📤 publicado
 **HORST cancels club season, says Brussels refused 24 hours** (news)
 
 <img src="https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-12-03/2026-12-03-horst-cancels-club-season-says-brussels-refused-24-1.jpg" width="260"> <img src="https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-12-03/2026-12-03-horst-cancels-club-season-says-brussels-refused-24-2.jpg" width="130">
@@ -85,7 +85,7 @@ Source: Resident Advisor
 ```
 </details>
 
-Verificado: caption ok (914 chars, 5 hashtags, 0 mentions) · 2 slide(s) online · video online · story online · website article ok · Instagram accepted the post (with motion cover) · Instagram accepted the story
+Verificado: caption ok (914 chars, 5 hashtags, 0 mentions) · 2 slide(s) online · video online · story online · website article ok · Instagram accepted the post (with motion cover) · Instagram accepted the story · [ver no Instagram](https://www.instagram.com/hardmag.news/)
 
 ### quinta, 03/12, 12:07 · Almoço · 📤 publicado
 **3 things you didn't know about Pete Tha Zouk** (spotlight)
