@@ -1,15 +1,15 @@
 {
-  "lastRun": "2026-12-03T13:26:18.112Z",
-  "trends": "copa do mundo (200+), nos alive (500+), irã (200+), clube desportivo santa clara (100+), trabalhador (200+), sukhoi su-25 (100+), helena isabel (500+), conflito (200+), pobreza (200+), insolvência (200+)",
+  "lastRun": "2026-12-03T16:48:49.440Z",
+  "trends": "alemanha (200+), selena grande (500+), cristina ferreira (2000+), hospital dona estefânia (1000+), antónio guterres (100+), vacina contra o hpv (200+), preço combustíveis próxima semana (5000+), christopher nolan (500+), polônia (500+), espanha (5000+)",
   "stories": [
     {
-      "title": "Suno Launches AI Remixing Tool for Holiday Classics",
-      "url": "https://www.thebrief.news/en/standard/article/49484/suno-launches-ai-remixing-tool-for-holiday-classics",
-      "source": "The Brief (citing Billboard)",
-      "published": "2026-12-02T15:07:22.552Z",
-      "summary": "Suno launched an AI remixing tool that lets users cover, rewrite, mash up, sample, extend or crop more than 40 public-domain holiday songs, such as 'Jingle Bells' and 'Silent Night'. Suno says it plans a later feature where artists opt in to let fans rework their songs and get paid each time. Universal, Sony and the Elvis Presley estate have sued Suno, and those claims are undecided. Udio, Spotify and KLAY have promised similar remix features but haven't launched them.",
+      "title": "Skyline Festival Unveils 2027 Lineup",
+      "url": "https://respectmyregion.com/skyline-festival-unveils-2027-lineup/",
+      "source": "Respect My Region",
+      "published": "2026-12-02T17:22:00.000Z",
+      "summary": "Insomniac's Factory 93 announced the first lineup for Skyline 2027, a 21+ festival on 27–28 February 2027 at Ace*Mission in Los Angeles across four stages, with more than 60 artists expected. Names include Alarico B2B Dax J, Funk Tribu, Freddy K, Boys Noize B2B VTSS, Joy Orbison B2B Ben UFO, KETTAMA, Kerri Chandler, DJ Nobu and Donato Dozzy, and the Arts District stage will be hosted by Resident Advisor. Passes go on sale Friday 4 December at 12 PM PT. Note: the page gives no publication time, so it is unclear whether it falls inside the 24-hour window.",
       "portugal": false,
-      "image": "https://www.thebrief.news/en/standard/article/49484/suno-launches-ai-remixing-tool-for-holiday-classics/opengraph-image?99fd91dcd2b2fd56"
+      "image": "https://respectmyregion.com/wp-content/uploads/2026/12/641bb27e-747d-f621-4685-f9be825b1e58-scaled.png"
     },
     {
       "title": "Bruno Mars regressa a Portugal em agosto de 2027 para concerto em Lisboa",
@@ -19,33 +19,6 @@
       "summary": "Bruno Mars will play Estádio do Restelo in Lisbon on 14 August 2027 as part of The Romantic Tour. Janelle Monáe and Anderson .Paak, appearing as DJ Pee .Wee, are on the bill. Registration for the pre-sale is open on the artist's official site until 6 December at 22:59 (mainland Portugal time). The pre-sale opens on 10 December at 10:00 and general sale on 11 December at 10:00 via MEO Blueticket. This is mainstream pop tied to the 'bruno mars portugal' Google trend, so it is low priority for HARDMAG.",
       "portugal": true,
       "image": "https://media.assettype.com/dn%2F2026-12-03%2F9vtaglcn%2FCaptura-de-ecr%C3%A3-2026-12-03-093219.png?w=1200&amp;ar=40%3A21&amp;auto=format%2Ccompress&amp;ogImage=true&amp;mode=crop&amp;enlarge=true&amp;overlay=false&amp;overlay_position=bottom&amp;overlay_width=100"
-    },
-    {
-      "title": "Festival Emergente vai realizar-se em 2026 e já se conhece o cartaz completo",
-      "url": "https://artesonora.pt/festival-emergente-anuncia-cartaz-completo-para-2026/",
-      "source": "Arte Sonora",
-      "published": "2026-12-02T15:13:19.000Z",
-      "summary": "The 8th Festival Emergente, produced by Transiberia, runs 18–20 December 2026 at BOTA in Anjos, Lisbon, with six invited artists and ten 'Super Emergentes' projects picked from 129 open-call applications. Electronic-leaning acts include Lisbon live-coder Aeona Rex and Monstera (traditional Portuguese music, electronics and field recording), plus DJ sets from Faisca, Vidente and Marta San. Tickets cost €15 per day or €40 for a pass.",
-      "portugal": true,
-      "image": "https://artesonora.pt/wp-content/uploads/2026/09/artesonora-site_20260912_103751_0000.jpg"
-    },
-    {
-      "title": "Brussels festival HORST cancels remaining club events this season after police intervention",
-      "url": "https://ra.co/news/86518",
-      "source": "Resident Advisor",
-      "published": "2026-12-02T16:00:00+00:00",
-      "summary": "HORST Arts & Music has cancelled the rest of its Horst Club season, including a 24-hour New Year's weekender and parties planned for February and March, after a disputed police intervention at an October event. Police say officers were assaulted and two people were arrested, which eyewitnesses deny. HORST says the city and police objected to the 24-hour format, and the mayor approved only a daytime event on January 1, which HORST says would not be financially viable.",
-      "portugal": false,
-      "image": "https://static.ra.co/images/news/2026/horsttt.png"
-    },
-    {
-      "title": "Production workers at New York club Elsewhere win union recognition",
-      "url": "https://ra.co/news/86516",
-      "source": "Resident Advisor",
-      "published": "2026-12-02T14:00:00+00:00",
-      "summary": "About 40 production workers and stagehands at Brooklyn club Elsewhere have unionised with IATSE, which announced the win on 1 December after management voluntarily recognised the union. The organising committee said 'the nightlife industry makes a lot of money that rarely gets fairly distributed to the workers.' Elsewhere follows Pacha New York, Under the K Bridge and National Sawdust in unionising.",
-      "portugal": false,
-      "image": "https://static.ra.co/images/news/2026/mixcollage-02-dec-2026-12-40-pm-8304.jpg"
     },
     {
       "title": "Dublin club Yamamori Tengu enlists Mano Le Tough as new resident",
