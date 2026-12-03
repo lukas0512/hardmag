@@ -1,35 +1,10 @@
 # HARDMAG: fila de posts
 
-Atualizado quinta, 03/12, 15:27 (hora de Lisboa). Cada post é escrito, revisado pelo editor-chefe, renderizado e testado na API do Instagram até 2 dias antes do horário. No horário, só é publicado.
+Atualizado quinta, 03/12, 17:05 (hora de Lisboa). Cada post é escrito, revisado pelo editor-chefe, renderizado e testado na API do Instagram até 2 dias antes do horário. No horário, só é publicado.
 
-**Prontos:** 3 · **Horários ainda sem post (próximas 24 h):** sexta, 04/12, 08:47 Notícias PT, sexta, 04/12, 12:14 Almoço, sexta, 04/12, 14:57 Artistas, sexta, 04/12, 19:39 Cena, sexta, 04/12, 22:40 Noite
+**Prontos:** 2 · **Horários ainda sem post (próximas 24 h):** sexta, 04/12, 08:47 Notícias PT, sexta, 04/12, 12:14 Almoço, sexta, 04/12, 14:57 Artistas, sexta, 04/12, 19:39 Cena, sexta, 04/12, 22:40 Noite
 
 ## Próximos
-### quinta, 03/12, 14:47 · Artistas · ✅ pronto
-**HORST cancels club season, says Brussels refused 24 hours** (news)
-
-<img src="https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-12-03/2026-12-03-horst-cancels-club-season-says-brussels-refused-24-1.jpg" width="260"> <img src="https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-12-03/2026-12-03-horst-cancels-club-season-says-brussels-refused-24-2.jpg" width="130">
-
-<details><summary>Legenda</summary>
-
-```
-24-hour New Year's weekender planned. Daytime-only January 1 approved.
-
-HORST Arts & Music has pulled every remaining Horst Club date in Brussels this season. Two things sit behind it. One is a disputed October intervention: police say officers were assaulted and two people were arrested, and eyewitnesses deny it. The other is the format: HORST says the city and police objected to 24 hours and that a daytime-only party wouldn't pay its way.
-
-Our take: the length of a party is part of its business model. Cut a 24-hour noite down to daytime only and you can shut a promoter down without ever banning a thing. Anyone running long-format parties in Lisbon or Porto should read this one closely.
-
-Full story → hardmag.pt/news/2026-12-03-horst-cancels-club-season-says-brussels-refused-24/ (link in bio)
-
-Source: Resident Advisor
-📸 via Resident Advisor
-
-#horst #brussels #nightlifepolicy #clubculture #24hourparty
-```
-</details>
-
-Verificado: caption ok (914 chars, 5 hashtags, 0 mentions) · 2 slide(s) online · video online · story online · website article ok · Instagram accepted the post (with motion cover) · Instagram accepted the story
-
 ### quinta, 03/12, 19:45 · Cena · ✅ pronto
 **Steinberg gives away five vintage VSTs for free** (news)
 
@@ -87,6 +62,31 @@ Verificado: caption ok (965 chars, 6 hashtags, 0 mentions) · 1 slide(s) online 
 
 
 ## Recentes
+### quinta, 03/12, 14:47 · Artistas · 📲 no telemóvel
+**HORST cancels club season, says Brussels refused 24 hours** (news)
+
+<img src="https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-12-03/2026-12-03-horst-cancels-club-season-says-brussels-refused-24-1.jpg" width="260"> <img src="https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-12-03/2026-12-03-horst-cancels-club-season-says-brussels-refused-24-2.jpg" width="130">
+
+<details><summary>Legenda</summary>
+
+```
+24-hour New Year's weekender planned. Daytime-only January 1 approved.
+
+HORST Arts & Music has pulled every remaining Horst Club date in Brussels this season. Two things sit behind it. One is a disputed October intervention: police say officers were assaulted and two people were arrested, and eyewitnesses deny it. The other is the format: HORST says the city and police objected to 24 hours and that a daytime-only party wouldn't pay its way.
+
+Our take: the length of a party is part of its business model. Cut a 24-hour noite down to daytime only and you can shut a promoter down without ever banning a thing. Anyone running long-format parties in Lisbon or Porto should read this one closely.
+
+Full story → hardmag.pt/news/2026-12-03-horst-cancels-club-season-says-brussels-refused-24/ (link in bio)
+
+Source: Resident Advisor
+📸 via Resident Advisor
+
+#horst #brussels #nightlifepolicy #clubculture #24hourparty
+```
+</details>
+
+Verificado: caption ok (914 chars, 5 hashtags, 0 mentions) · 2 slide(s) online · video online · story online · website article ok · Instagram accepted the post (with motion cover) · Instagram accepted the story
+
 ### quinta, 03/12, 12:07 · Almoço · 📤 publicado
 **3 things you didn't know about Pete Tha Zouk** (spotlight)
 
@@ -258,29 +258,4 @@ Full story → hardmag.pt/news/2026-12-02-branko-the-lisbon-producer-whose-recor
 </details>
 
 Verificado: caption ok (854 chars, 6 hashtags, 1 mentions) · 5 slide(s) online · video online · story online · website article ok · Instagram accepted the post (with motion cover) · Instagram accepted the story · [ver no Instagram](https://www.instagram.com/hardmag.news/)
-
-### terça, 01/12, 22:48 · Noite · ⌛ expirou
-**Jeff Mills: 200 records, two sets nightly, Liquid Room** (news)
-
-<img src="https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-12-01/2026-12-01-jeff-mills-200-records-two-sets-nightly-liquid-roo-1.jpg" width="260"> <img src="https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-12-01/2026-12-01-jeff-mills-200-records-two-sets-nightly-liquid-roo-2.jpg" width="130">
-
-<details><summary>Legenda</summary>
-
-```
-Test pressings in the crate, on a tour celebrating a set from 1995.
-
-Jeff Mills has written a letter on Instagram about the 'Live At Liquid Room' anniversary run, which wrapped at Komplexo Tempo in São Paulo on 21 November. He writes: '30 years on, the thrill and passion is still infectious.'
-
-HARDMAG's take: test pressings in the bag and local DJs on every bill is the opposite of a greatest-hits lap.
-
-Full story → hardmag.pt/news/2026-12-01-jeff-mills-200-records-two-sets-nightly-liquid-roo/ (link in bio)
-
-Source: We Rave You
-📸 via We Rave You
-
-#jeffmills #techno #liveatliquidroom #vinyl #saopaulo
-```
-</details>
-
-Verificado: caption ok (606 chars, 5 hashtags, 0 mentions) · 2 slide(s) online · video online · story online · website article ok · Instagram accepted the post (with motion cover) · Instagram accepted the story
 
