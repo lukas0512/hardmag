@@ -1,15 +1,15 @@
 {
-  "lastRun": "2026-12-03T09:47:12.370Z",
-  "trends": "teddy swims (100+), bruno mars portugal (2000+), picadvanced (200+), georgina rodríguez (200+), greve função pública (200+), bitcoin (200+), fc viktoria plzeň (200+), clima (5000+), prisão (1000+), kiev (200+)",
+  "lastRun": "2026-12-03T13:26:18.112Z",
+  "trends": "copa do mundo (200+), nos alive (500+), irã (200+), clube desportivo santa clara (100+), trabalhador (200+), sukhoi su-25 (100+), helena isabel (500+), conflito (200+), pobreza (200+), insolvência (200+)",
   "stories": [
     {
-      "title": "ZABRA mapeia os espaços culturais que se extinguiram desde 2016 em Lisboa Extinta",
-      "url": "https://www.rimasebatidas.pt/zabra-mapeia-os-espacos-culturais-que-se-extinguiram-desde-2016-em-lisboa-extinta/",
-      "source": "Rimas e Batidas",
-      "published": "2026-12-02T11:48:32.000Z",
-      "summary": "ZABRA, a Lisbon experimental electronic label founded in 2018 and now run by Carincur and João Pedro Fonseca, has launched Lisboa Extinta (lisboaextinta.com). The site maps more than 30 independent cultural spaces in Lisbon that have closed since 2016, including clubs, stages, studios and collectives, and records when each one closed and why. Casa Independente in Largo do Intendente is holding its final scheduled night after 14 years, following the sale of its building, and the article says Sirigaita and Arroz Estúdios face an uncertain future. ZABRA will present the platform on 13 December at its space on Avenida Infante D. Henrique, with free entry from 15:30, two panels and a DJ set from 19:00. The testimonies will feed a list of demands for Lisbon City Council and the Culture ministry.",
-      "portugal": true,
-      "image": "https://www.rimasebatidas.pt/wp-content/uploads/2026/12/Lisboa-Extinta.jpeg"
+      "title": "Suno Launches AI Remixing Tool for Holiday Classics",
+      "url": "https://www.thebrief.news/en/standard/article/49484/suno-launches-ai-remixing-tool-for-holiday-classics",
+      "source": "The Brief (citing Billboard)",
+      "published": "2026-12-02T15:07:22.552Z",
+      "summary": "Suno launched an AI remixing tool that lets users cover, rewrite, mash up, sample, extend or crop more than 40 public-domain holiday songs, such as 'Jingle Bells' and 'Silent Night'. Suno says it plans a later feature where artists opt in to let fans rework their songs and get paid each time. Universal, Sony and the Elvis Presley estate have sued Suno, and those claims are undecided. Udio, Spotify and KLAY have promised similar remix features but haven't launched them.",
+      "portugal": false,
+      "image": "https://www.thebrief.news/en/standard/article/49484/suno-launches-ai-remixing-tool-for-holiday-classics/opengraph-image?99fd91dcd2b2fd56"
     },
     {
       "title": "Bruno Mars regressa a Portugal em agosto de 2027 para concerto em Lisboa",
@@ -46,15 +46,6 @@
       "summary": "About 40 production workers and stagehands at Brooklyn club Elsewhere have unionised with IATSE, which announced the win on 1 December after management voluntarily recognised the union. The organising committee said 'the nightlife industry makes a lot of money that rarely gets fairly distributed to the workers.' Elsewhere follows Pacha New York, Under the K Bridge and National Sawdust in unionising.",
       "portugal": false,
       "image": "https://static.ra.co/images/news/2026/mixcollage-02-dec-2026-12-40-pm-8304.jpg"
-    },
-    {
-      "title": "Behringer announces closure of German development centre",
-      "url": "https://ra.co/news/86515",
-      "source": "Resident Advisor",
-      "published": "2026-12-02T11:30:00+00:00",
-      "summary": "Behringer is closing its development centre in Willich, Germany, where the company was founded 37 years ago and where the WING and X32 digital mixers were developed. R&D teams in the UK, China and elsewhere will keep developing the mixers and maintaining firmware, and support, warranty and repairs continue. The closure comes as parent company Music Tribe restructures: founder Uli Behringer says it is moving toward AI-driven operations, has removed its traditional C-suite and is splitting into smaller 'Micro-Enterprises'.",
-      "portugal": false,
-      "image": "https://static.ra.co/images/news/2026/behringerr.png"
     },
     {
       "title": "Dublin club Yamamori Tengu enlists Mano Le Tough as new resident",
