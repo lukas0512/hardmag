@@ -4832,7 +4832,7 @@
     "day": "2026-12-03",
     "slot": "pt-midday",
     "at": "2026-12-03T12:07:00.000Z",
-    "status": "ready",
+    "status": "posted",
     "preparedAt": "2026-12-03T10:10:37.541Z",
     "headline": "3 things you didn't know about Pete Tha Zouk",
     "kind": "spotlight",
@@ -4918,7 +4918,9 @@
     ],
     "previewMsgId": 253,
     "previewFor": "2026-12-03T10:10:37.541Z",
-    "reminded": true
+    "reminded": true,
+    "igMediaId": "18439072600150178",
+    "publishedAt": "2026-12-03T14:26:00.515Z"
   },
   {
     "key": "2026-12-03-pt-artists",

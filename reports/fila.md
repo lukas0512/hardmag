@@ -1,34 +1,10 @@
 # HARDMAG: fila de posts
 
-Atualizado quinta, 03/12, 13:28 (hora de Lisboa). Cada post é escrito, revisado pelo editor-chefe, renderizado e testado na API do Instagram até 2 dias antes do horário. No horário, só é publicado.
+Atualizado quinta, 03/12, 14:26 (hora de Lisboa). Cada post é escrito, revisado pelo editor-chefe, renderizado e testado na API do Instagram até 2 dias antes do horário. No horário, só é publicado.
 
-**Prontos:** 3 · **Horários ainda sem post (próximas 24 h):** quinta, 03/12, 22:46 Noite, sexta, 04/12, 08:47 Notícias PT, sexta, 04/12, 12:14 Almoço, sexta, 04/12, 14:57 Artistas, sexta, 04/12, 19:39 Cena, sexta, 04/12, 22:40 Noite
+**Prontos:** 2 · **Horários ainda sem post (próximas 24 h):** quinta, 03/12, 22:46 Noite, sexta, 04/12, 08:47 Notícias PT, sexta, 04/12, 12:14 Almoço, sexta, 04/12, 14:57 Artistas, sexta, 04/12, 19:39 Cena, sexta, 04/12, 22:40 Noite
 
 ## Próximos
-### quinta, 03/12, 12:07 · Almoço · ✅ pronto
-**3 things you didn't know about Pete Tha Zouk** (spotlight)
-
-<img src="https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-12-03/2026-12-03-3-things-you-didnt-know-about-pete-tha-zouk-1.jpg" width="260"> <img src="https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-12-03/2026-12-03-3-things-you-didnt-know-about-pete-tha-zouk-2.jpg" width="130"> <img src="https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-12-03/2026-12-03-3-things-you-didnt-know-about-pete-tha-zouk-3.jpg" width="130"> <img src="https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-12-03/2026-12-03-3-things-you-didnt-know-about-pete-tha-zouk-4.jpg" width="130"> <img src="https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-12-03/2026-12-03-3-things-you-didnt-know-about-pete-tha-zouk-5.jpg" width="130">
-
-<details><summary>Legenda</summary>
-
-```
-In 2011 @petethazouk went from #81 to #37 in the DJ Mag Top 100, a Portuguese record at the time.
-
-Before the chart, António Pedro, born in Olhão in 1978, was a resident at Locomia, the Santa Eulália beach club where the world's best-known DJs played every summer. His first track, “First Tribal Feeling” with Bruno Marciano, caught DJ Chus's attention, and he went to Madrid to master it at the Chus & Ceballos studio. In 2003 he and DJ Vibe made “Solid Textures” on Low Pressings, which won Best Single of the Year at the 2004 Dance Club awards.
-
-HARDMAG's take: no course beats a summer residency at Locomia, where the world's top DJs came through every year and a kid from Olhão could watch them up close.
-
-Full story → hardmag.pt/news/2026-12-03-3-things-you-didnt-know-about-pete-tha-zouk/ (link in bio)
-
-📸 Pete Tha Zouk, CC BY-SA 3.0, via Wikimedia Commons
-
-#petethazouk #portuguesedj #djmagtop100 #algarve #olhao
-```
-</details>
-
-Verificado: caption ok (921 chars, 7 hashtags, 1 mentions) · 5 slide(s) online · video online · story online · website article ok · Instagram accepted the post (with motion cover) · Instagram accepted the story
-
 ### quinta, 03/12, 14:47 · Artistas · ✅ pronto
 **HORST cancels club season, says Brussels refused 24 hours** (news)
 
@@ -81,6 +57,30 @@ Verificado: caption ok (840 chars, 6 hashtags, 0 mentions) · 5 slide(s) online 
 
 
 ## Recentes
+### quinta, 03/12, 12:07 · Almoço · 📤 publicado
+**3 things you didn't know about Pete Tha Zouk** (spotlight)
+
+<img src="https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-12-03/2026-12-03-3-things-you-didnt-know-about-pete-tha-zouk-1.jpg" width="260"> <img src="https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-12-03/2026-12-03-3-things-you-didnt-know-about-pete-tha-zouk-2.jpg" width="130"> <img src="https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-12-03/2026-12-03-3-things-you-didnt-know-about-pete-tha-zouk-3.jpg" width="130"> <img src="https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-12-03/2026-12-03-3-things-you-didnt-know-about-pete-tha-zouk-4.jpg" width="130"> <img src="https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-12-03/2026-12-03-3-things-you-didnt-know-about-pete-tha-zouk-5.jpg" width="130">
+
+<details><summary>Legenda</summary>
+
+```
+In 2011 @petethazouk went from #81 to #37 in the DJ Mag Top 100, a Portuguese record at the time.
+
+Before the chart, António Pedro, born in Olhão in 1978, was a resident at Locomia, the Santa Eulália beach club where the world's best-known DJs played every summer. His first track, “First Tribal Feeling” with Bruno Marciano, caught DJ Chus's attention, and he went to Madrid to master it at the Chus & Ceballos studio. In 2003 he and DJ Vibe made “Solid Textures” on Low Pressings, which won Best Single of the Year at the 2004 Dance Club awards.
+
+HARDMAG's take: no course beats a summer residency at Locomia, where the world's top DJs came through every year and a kid from Olhão could watch them up close.
+
+Full story → hardmag.pt/news/2026-12-03-3-things-you-didnt-know-about-pete-tha-zouk/ (link in bio)
+
+📸 Pete Tha Zouk, CC BY-SA 3.0, via Wikimedia Commons
+
+#petethazouk #portuguesedj #djmagtop100 #algarve #olhao
+```
+</details>
+
+Verificado: caption ok (921 chars, 7 hashtags, 1 mentions) · 5 slide(s) online · video online · story online · website article ok · Instagram accepted the post (with motion cover) · Instagram accepted the story · [ver no Instagram](https://www.instagram.com/hardmag.news/)
+
 ### quinta, 03/12, 09:09 · Notícias PT · 📤 publicado
 **ZABRA maps Lisbon's extinct cultural spaces since 2016** (news)
 
@@ -253,33 +253,4 @@ Source: We Rave You
 </details>
 
 Verificado: caption ok (606 chars, 5 hashtags, 0 mentions) · 2 slide(s) online · video online · story online · website article ok · Instagram accepted the post (with motion cover) · Instagram accepted the story
-
-### terça, 01/12, 19:57 · Cena · 📤 publicado
-**Peak time on the pista: which BPM feels right?** (poll)
-
-<img src="https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-12-01/2026-12-01-poll-the-bpm-that-feels-right-1.jpg" width="260">
-
-<details><summary>Legenda</summary>
-
-```
-Ten years ago, 128 was "techno tempo". Now a fast groove set can start where an old peak used to end, bouncy hard house sits comfortably in the 140s, and some hard techno rooms are past 150 before 2am. That's the BPM arms race, and every night out picks a side.
-
-The case for slower: under 130 the groove has room to breathe. Basslines roll, house selectors can build for hours, and you can still dance at 6am.
-
-The case for faster: the speed is the energy. Percussive fast groove, bouncy kicks and hard techno drops hit harder at tempo, and a full pista at 150 is a different kind of release.
-
-The honest middle: the right BPM depends on the room, the hour and how many hours you've already done. Even so, everyone has one number their legs believe in.
-
-Translation: in Lisbon right now you can hear all four tempos on the same Saturday. You just have to choose your door.
-
-A: Under 130
-B: 130–140
-C: 140–150
-D: 150 and up
-
-#hardmag #fastgroove #bouncy #hardtechno #techno #house
-```
-</details>
-
-Verificado: caption ok (980 chars, 6 hashtags, 0 mentions) · 1 slide(s) online · story online · website article ok · Instagram accepted the post · Instagram accepted the story · [ver no Instagram](https://www.instagram.com/hardmag.news/)
 
