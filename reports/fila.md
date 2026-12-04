@@ -1,6 +1,6 @@
 # HARDMAG: fila de posts
 
-Atualizado sexta, 04/12, 17:04 (hora de Lisboa). Cada post é escrito, revisado pelo editor-chefe, renderizado e testado na API do Instagram até 2 dias antes do horário. No horário, só é publicado.
+Atualizado sexta, 04/12, 19:23 (hora de Lisboa). Cada post é escrito, revisado pelo editor-chefe, renderizado e testado na API do Instagram até 2 dias antes do horário. No horário, só é publicado.
 
 **Prontos:** 2 · **Horários ainda sem post (próximas 24 h):** sábado, 05/12, 09:06 Notícias PT, sábado, 05/12, 12:21 Almoço, sábado, 05/12, 15:17 Artistas, sábado, 05/12, 19:33 Cena, sábado, 05/12, 22:34 Noite
 
@@ -59,7 +59,7 @@ Verificado: caption ok (883 chars, 6 hashtags, 0 mentions) · 1 slide(s) online 
 
 
 ## Recentes
-### sexta, 04/12, 14:57 · Artistas · 📲 no telemóvel
+### sexta, 04/12, 14:57 · Artistas · 📤 publicado
 **Boa Viagem goes "Diving Into 2027" in Almada pool** (news)
 
 <img src="https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-12-04/2026-12-04-boa-viagem-goes-diving-into-2027-in-almada-pool-1.jpg" width="260"> <img src="https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-12-04/2026-12-04-boa-viagem-goes-diving-into-2027-in-almada-pool-2.jpg" width="130"> <img src="https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-12-04/2026-12-04-boa-viagem-goes-diving-into-2027-in-almada-pool-3.jpg" width="130"> <img src="https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-12-04/2026-12-04-boa-viagem-goes-diving-into-2027-in-almada-pool-4.jpg" width="130">
@@ -82,7 +82,7 @@ Source: NiT
 ```
 </details>
 
-Verificado: caption ok (847 chars, 6 hashtags, 0 mentions) · 4 slide(s) online · story online · website article ok · Instagram accepted the post · Instagram accepted the story
+Verificado: caption ok (847 chars, 6 hashtags, 0 mentions) · 4 slide(s) online · story online · website article ok · Instagram accepted the post · Instagram accepted the story · [ver no Instagram](https://www.instagram.com/hardmag.news/)
 
 ### sexta, 04/12, 12:14 · Almoço · 📤 publicado
 **Faro's Art Haus Club shuts: parties beat club nights** (news)

@@ -5345,7 +5345,7 @@
     "day": "2026-12-04",
     "slot": "pt-artists",
     "at": "2026-12-04T14:57:00.000Z",
-    "status": "manual",
+    "status": "posted",
     "preparedAt": "2026-12-04T10:09:43.241Z",
     "headline": "Boa Viagem goes \"Diving Into 2027\" in Almada pool",
     "kind": "news",
@@ -5425,7 +5425,10 @@
     "previewFor": "2026-12-04T10:09:43.241Z",
     "reminded": true,
     "manualSentAt": "2026-12-04T17:04:24.193Z",
-    "issue": 16
+    "issue": 16,
+    "igMediaId": "18144301453724469",
+    "publishedAt": "2026-12-04T19:23:23.555Z",
+    "manualBy": "auto"
   },
   {
     "key": "2026-12-04-pt-scene",
