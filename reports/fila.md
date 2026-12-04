@@ -1,8 +1,8 @@
 # HARDMAG: fila de posts
 
-Atualizado sexta, 04/12, 11:02 (hora de Lisboa). Cada post é escrito, revisado pelo editor-chefe, renderizado e testado na API do Instagram até 2 dias antes do horário. No horário, só é publicado.
+Atualizado sexta, 04/12, 11:59 (hora de Lisboa). Cada post é escrito, revisado pelo editor-chefe, renderizado e testado na API do Instagram até 2 dias antes do horário. No horário, só é publicado.
 
-**Prontos:** 2 · **Horários ainda sem post (próximas 24 h):** sexta, 04/12, 19:39 Cena, sexta, 04/12, 22:40 Noite, sábado, 05/12, 09:06 Notícias PT, sábado, 05/12, 12:21 Almoço, sábado, 05/12, 15:17 Artistas, sábado, 05/12, 19:33 Cena, sábado, 05/12, 22:34 Noite
+**Prontos:** 3 · **Horários ainda sem post (próximas 24 h):** sexta, 04/12, 22:40 Noite, sábado, 05/12, 09:06 Notícias PT, sábado, 05/12, 12:21 Almoço, sábado, 05/12, 15:17 Artistas, sábado, 05/12, 19:33 Cena, sábado, 05/12, 22:34 Noite
 
 ## Próximos
 ### sexta, 04/12, 12:14 · Almoço · ✅ pronto
@@ -54,6 +54,31 @@ Source: NiT
 </details>
 
 Verificado: caption ok (847 chars, 6 hashtags, 0 mentions) · 4 slide(s) online · story online · website article ok · Instagram accepted the post · Instagram accepted the story
+
+### sexta, 04/12, 19:39 · Cena · ✅ pronto
+**Burial drops 'Shy Occult' and 'Laters' on Hyperdub** (news)
+
+<img src="https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-12-04/2026-12-04-burial-drops-shy-occult-and-laters-on-hyperdub-1.jpg" width="260"> <img src="https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-12-04/2026-12-04-burial-drops-shy-occult-and-laters-on-hyperdub-2.jpg" width="130">
+
+<details><summary>Legenda</summary>
+
+```
+'Shy Occult' and 'Laters': two new Burial tracks on Hyperdub, out now.
+
+The surprise double-single is streaming today. A vinyl release is scheduled for March.
+
+HARDMAG's take: new Burial music is an event in itself, whatever tempo you dance to.
+
+Full story → hardmag.pt/news/2026-12-04-burial-drops-shy-occult-and-laters-on-hyperdub/ (link in bio)
+
+Source: @mixmag
+📸 via @mixmag
+
+#burial #hyperdub #vinyl #newmusic #electronicmusic
+```
+</details>
+
+Verificado: caption ok (432 chars, 5 hashtags, 2 mentions) · 2 slide(s) online · video online · story online · website article ok · Instagram accepted the post (with motion cover) · Instagram accepted the story
 
 
 ## Recentes

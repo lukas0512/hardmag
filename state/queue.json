@@ -5414,5 +5414,75 @@
     ],
     "previewMsgId": 309,
     "previewFor": "2026-12-04T10:09:43.241Z"
+  },
+  {
+    "key": "2026-12-04-pt-scene",
+    "day": "2026-12-04",
+    "slot": "pt-scene",
+    "at": "2026-12-04T19:39:00.000Z",
+    "status": "ready",
+    "preparedAt": "2026-12-04T11:58:25.691Z",
+    "headline": "Burial drops 'Shy Occult' and 'Laters' on Hyperdub",
+    "kind": "news",
+    "urls": [
+      "https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-12-04/2026-12-04-burial-drops-shy-occult-and-laters-on-hyperdub-1.jpg",
+      "https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-12-04/2026-12-04-burial-drops-shy-occult-and-laters-on-hyperdub-2.jpg"
+    ],
+    "videoUrl": "https://cdn.jsdelivr.net/gh/lukas0512/hardmag@media/media/2026-12-04/2026-12-04-burial-drops-shy-occult-and-laters-on-hyperdub-1.mp4",
+    "storyUrl": "https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-12-04/2026-12-04-burial-drops-shy-occult-and-laters-on-hyperdub-story.jpg",
+    "caption": "'Shy Occult' and 'Laters': two new Burial tracks on Hyperdub, out now.\n\nThe surprise double-single is streaming today. A vinyl release is scheduled for March.\n\nHARDMAG's take: new Burial music is an event in itself, whatever tempo you dance to.\n\nFull story → hardmag.pt/news/2026-12-04-burial-drops-shy-occult-and-laters-on-hyperdub/ (link in bio)\n\nSource: @mixmag\n📸 via @mixmag\n\n#burial #hyperdub #vinyl #newmusic #electronicmusic",
+    "handles": [],
+    "article": {
+      "slug": "2026-12-04-burial-drops-shy-occult-and-laters-on-hyperdub",
+      "kicker": "RELEASE",
+      "headline": "Burial drops 'Shy Occult' and 'Laters' on Hyperdub",
+      "highlight": [
+        "Burial"
+      ],
+      "standfirst": "Burial is back on Hyperdub with a surprise double-single, 'Shy Occult' and 'Laters', out now.",
+      "body": [
+        "Burial is back on Hyperdub with a surprise double-single.",
+        "The two tracks, 'Shy Occult' and 'Laters', are out now.",
+        "A vinyl release is scheduled for March."
+      ],
+      "source": "Mixmag",
+      "sourceUrl": "https://mixmag.net/read/burial-surprise-releases-two-new-tracks-hyperdub-news",
+      "image": "https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-12-04/2026-12-04-burial-drops-shy-occult-and-laters-on-hyperdub.jpg",
+      "hashtags": [
+        "burial",
+        "hyperdub",
+        "vinyl",
+        "newmusic",
+        "electronicmusic"
+      ],
+      "issue": 77,
+      "points": [],
+      "beat": "club",
+      "heat": 7,
+      "quality": {
+        "interest": 7,
+        "accuracy": 8,
+        "hook": 6
+      },
+      "slot": "pt-scene"
+    },
+    "posted": {
+      "id": "4c9b2f8854fb",
+      "url": "https://mixmag.net/read/burial-surprise-releases-two-new-tracks-hyperdub-news",
+      "title": "Burial returns to Hyperdub with surprise double-single",
+      "headline": "Burial drops 'Shy Occult' and 'Laters' on Hyperdub",
+      "source": "Mixmag",
+      "slug": "2026-12-04-burial-drops-shy-occult-and-laters-on-hyperdub"
+    },
+    "storyAt": "2026-12-04T11:30:00.000Z",
+    "checks": [
+      "caption ok (432 chars, 5 hashtags, 2 mentions)",
+      "2 slide(s) online",
+      "video online",
+      "story online",
+      "website article ok",
+      "Instagram accepted the post (with motion cover)",
+      "Instagram accepted the story"
+    ]
   }
 ]
