@@ -5104,7 +5104,7 @@
     "day": "2026-12-03",
     "slot": "pt-night",
     "at": "2026-12-03T22:46:00.000Z",
-    "status": "ready",
+    "status": "posted",
     "preparedAt": "2026-12-03T15:27:30.699Z",
     "headline": "Fast groove or bouncy: which owns the pista?",
     "kind": "poll",
@@ -5162,6 +5162,8 @@
     "previewMsgId": 273,
     "previewFor": "2026-12-03T15:27:30.699Z",
     "refreshTried": "2026-12-03T18:18:16.349Z",
-    "reminded": true
+    "reminded": true,
+    "igMediaId": "18168830863492461",
+    "publishedAt": "2026-12-04T00:46:21.885Z"
   }
 ]

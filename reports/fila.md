@@ -1,11 +1,14 @@
 # HARDMAG: fila de posts
 
-Atualizado sexta, 04/12, 00:07 (hora de Lisboa). Cada post é escrito, revisado pelo editor-chefe, renderizado e testado na API do Instagram até 2 dias antes do horário. No horário, só é publicado.
+Atualizado sexta, 04/12, 00:46 (hora de Lisboa). Cada post é escrito, revisado pelo editor-chefe, renderizado e testado na API do Instagram até 2 dias antes do horário. No horário, só é publicado.
 
-**Prontos:** 1 · **Horários ainda sem post (próximas 24 h):** sexta, 04/12, 08:47 Notícias PT, sexta, 04/12, 12:14 Almoço, sexta, 04/12, 14:57 Artistas, sexta, 04/12, 19:39 Cena, sexta, 04/12, 22:40 Noite, sábado, 05/12, 09:06 Notícias PT, sábado, 05/12, 12:21 Almoço, sábado, 05/12, 15:17 Artistas, sábado, 05/12, 19:33 Cena, sábado, 05/12, 22:34 Noite
+**Prontos:** 0 · **Horários ainda sem post (próximas 24 h):** sexta, 04/12, 08:47 Notícias PT, sexta, 04/12, 12:14 Almoço, sexta, 04/12, 14:57 Artistas, sexta, 04/12, 19:39 Cena, sexta, 04/12, 22:40 Noite, sábado, 05/12, 09:06 Notícias PT, sábado, 05/12, 12:21 Almoço, sábado, 05/12, 15:17 Artistas, sábado, 05/12, 19:33 Cena, sábado, 05/12, 22:34 Noite
 
 ## Próximos
-### quinta, 03/12, 22:46 · Noite · ✅ pronto
+_Nada na fila agora._
+
+## Recentes
+### quinta, 03/12, 22:46 · Noite · 📤 publicado
 **Fast groove or bouncy: which owns the pista?** (poll)
 
 <img src="https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-12-03/2026-12-03-poll-fast-groove-or-bouncy-1.jpg" width="260">
@@ -33,10 +36,8 @@ C: Both in one set
 ```
 </details>
 
-Verificado: caption ok (965 chars, 6 hashtags, 0 mentions) · 1 slide(s) online · story online · website article ok · Instagram accepted the post · Instagram accepted the story
+Verificado: caption ok (965 chars, 6 hashtags, 0 mentions) · 1 slide(s) online · story online · website article ok · Instagram accepted the post · Instagram accepted the story · [ver no Instagram](https://www.instagram.com/hardmag.news/)
 
-
-## Recentes
 ### quinta, 03/12, 19:45 · Cena · 📤 publicado
 **Steinberg gives away five vintage VSTs for free** (news)
 
@@ -209,29 +210,4 @@ Full story → hardmag.pt/news/2026-12-02-pete-tha-zouk-from-locomia-to-dj-mags-
 </details>
 
 Verificado: caption ok (866 chars, 7 hashtags, 1 mentions) · 5 slide(s) online · video online · story online · website article ok · Instagram accepted the post (with motion cover) · Instagram accepted the story · [ver no Instagram](https://www.instagram.com/hardmag.news/)
-
-### quarta, 02/12, 12:31 · Almoço · 📤 publicado
-**Fatima Hajji leads Sound Waves' first XL Xmas edition** (news)
-
-<img src="https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-12-02/2026-12-02-fatima-hajji-leads-sound-waves-first-xl-xmas-editi-1.jpg" width="260"> <img src="https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-12-02/2026-12-02-fatima-hajji-leads-sound-waves-first-xl-xmas-editi-2.jpg" width="130"> <img src="https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-12-02/2026-12-02-fatima-hajji-leads-sound-waves-first-xl-xmas-editi-3.jpg" width="130"> <img src="https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-12-02/2026-12-02-fatima-hajji-leads-sound-waves-first-xl-xmas-editi-4.jpg" width="130"> <img src="https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-12-02/2026-12-02-fatima-hajji-leads-sound-waves-first-xl-xmas-editi-5.jpg" width="130">
-
-<details><summary>Legenda</summary>
-
-```
-@fatimahajji plays Pavilhão Carlos Lopes on 19 December, the first Sound Waves Christmas edition in XL.
-
-She arrives with her new remix of the classic "Atlantis" still fresh. Azyr, Zapravka and resident Ornella are on the bill too, after a July edition in Esmoriz that the organisers call the biggest in the festival's history. More names are still to be announced.
-
-HARDMAG's take: after its biggest edition, a hard techno festival could have played it safe. Sound Waves is going bigger in Lisbon instead, with one of the genre's most respected DJs on top. That's confidence in the malta.
-
-Full story → hardmag.pt/news/2026-12-02-fatima-hajji-leads-sound-waves-first-xl-xmas-editi/ (link in bio)
-
-Source: iNews (ineews.eu)
-📸 via iNews (ineews.eu)
-
-#hardtechno #soundwaves #fatimahajji #lisboa #schranz
-```
-</details>
-
-Verificado: caption ok (803 chars, 5 hashtags, 1 mentions) · 5 slide(s) online · video online · story online · website article ok · Instagram accepted the post (with motion cover) · Instagram accepted the story · [ver no Instagram](https://www.instagram.com/hardmag.news/)
 
