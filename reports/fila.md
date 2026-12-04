@@ -1,35 +1,10 @@
 # HARDMAG: fila de posts
 
-Atualizado sexta, 04/12, 16:43 (hora de Lisboa). Cada post é escrito, revisado pelo editor-chefe, renderizado e testado na API do Instagram até 2 dias antes do horário. No horário, só é publicado.
+Atualizado sexta, 04/12, 17:04 (hora de Lisboa). Cada post é escrito, revisado pelo editor-chefe, renderizado e testado na API do Instagram até 2 dias antes do horário. No horário, só é publicado.
 
-**Prontos:** 3 · **Horários ainda sem post (próximas 24 h):** sábado, 05/12, 09:06 Notícias PT, sábado, 05/12, 12:21 Almoço, sábado, 05/12, 15:17 Artistas, sábado, 05/12, 19:33 Cena, sábado, 05/12, 22:34 Noite
+**Prontos:** 2 · **Horários ainda sem post (próximas 24 h):** sábado, 05/12, 09:06 Notícias PT, sábado, 05/12, 12:21 Almoço, sábado, 05/12, 15:17 Artistas, sábado, 05/12, 19:33 Cena, sábado, 05/12, 22:34 Noite
 
 ## Próximos
-### sexta, 04/12, 14:57 · Artistas · ✅ pronto
-**Boa Viagem goes "Diving Into 2027" in Almada pool** (news)
-
-<img src="https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-12-04/2026-12-04-boa-viagem-goes-diving-into-2027-in-almada-pool-1.jpg" width="260"> <img src="https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-12-04/2026-12-04-boa-viagem-goes-diving-into-2027-in-almada-pool-2.jpg" width="130"> <img src="https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-12-04/2026-12-04-boa-viagem-goes-diving-into-2027-in-almada-pool-3.jpg" width="130"> <img src="https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-12-04/2026-12-04-boa-viagem-goes-diving-into-2027-in-almada-pool-4.jpg" width="130">
-
-<details><summary>Legenda</summary>
-
-```
-This year's countdown happens inside a swimming pool. You won't need a swimsuit.
-
-Boa Viagem is taking "Diving Into 2027" to the old Piscinas de São Paulo in Almada, which closed in 2012 after decades of sporting life. The building came back in 2025 as an art space, hosting Kiluanji Kia Henda's exhibition "O Som é o Monumento". After July's 16-hour run from Quinta Mira Rio to Waikiki, the crew is keeping the whole night in one room this time, and the lineup is still under wraps.
-
-HARDMAG's take: a pool shut since 2012, reopened for art in 2025 and now hosting a dancefloor for New Year's. This is the kind of room Boa Viagem keeps looking for.
-
-Full story → hardmag.pt/news/2026-12-04-boa-viagem-goes-diving-into-2027-in-almada-pool/ (link in bio)
-
-Source: NiT
-📸 via NiT
-
-#almada #boaviagem #newyearseve #lisbonnightlife #housemusic #techno
-```
-</details>
-
-Verificado: caption ok (847 chars, 6 hashtags, 0 mentions) · 4 slide(s) online · story online · website article ok · Instagram accepted the post · Instagram accepted the story
-
 ### sexta, 04/12, 19:39 · Cena · ✅ pronto
 **Burial drops 'Shy Occult' and 'Laters' on Hyperdub** (news)
 
@@ -84,6 +59,31 @@ Verificado: caption ok (883 chars, 6 hashtags, 0 mentions) · 1 slide(s) online 
 
 
 ## Recentes
+### sexta, 04/12, 14:57 · Artistas · 📲 no telemóvel
+**Boa Viagem goes "Diving Into 2027" in Almada pool** (news)
+
+<img src="https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-12-04/2026-12-04-boa-viagem-goes-diving-into-2027-in-almada-pool-1.jpg" width="260"> <img src="https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-12-04/2026-12-04-boa-viagem-goes-diving-into-2027-in-almada-pool-2.jpg" width="130"> <img src="https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-12-04/2026-12-04-boa-viagem-goes-diving-into-2027-in-almada-pool-3.jpg" width="130"> <img src="https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-12-04/2026-12-04-boa-viagem-goes-diving-into-2027-in-almada-pool-4.jpg" width="130">
+
+<details><summary>Legenda</summary>
+
+```
+This year's countdown happens inside a swimming pool. You won't need a swimsuit.
+
+Boa Viagem is taking "Diving Into 2027" to the old Piscinas de São Paulo in Almada, which closed in 2012 after decades of sporting life. The building came back in 2025 as an art space, hosting Kiluanji Kia Henda's exhibition "O Som é o Monumento". After July's 16-hour run from Quinta Mira Rio to Waikiki, the crew is keeping the whole night in one room this time, and the lineup is still under wraps.
+
+HARDMAG's take: a pool shut since 2012, reopened for art in 2025 and now hosting a dancefloor for New Year's. This is the kind of room Boa Viagem keeps looking for.
+
+Full story → hardmag.pt/news/2026-12-04-boa-viagem-goes-diving-into-2027-in-almada-pool/ (link in bio)
+
+Source: NiT
+📸 via NiT
+
+#almada #boaviagem #newyearseve #lisbonnightlife #housemusic #techno
+```
+</details>
+
+Verificado: caption ok (847 chars, 6 hashtags, 0 mentions) · 4 slide(s) online · story online · website article ok · Instagram accepted the post · Instagram accepted the story
+
 ### sexta, 04/12, 12:14 · Almoço · 📤 publicado
 **Faro's Art Haus Club shuts: parties beat club nights** (news)
 
@@ -262,29 +262,4 @@ Source: @rimasebatidas
 </details>
 
 Verificado: caption ok (655 chars, 6 hashtags, 2 mentions) · 2 slide(s) online · video online · story online · website article ok · Instagram accepted the post (with motion cover) · Instagram accepted the story · [ver no Instagram](https://www.instagram.com/hardmag.news/)
-
-### quarta, 02/12, 22:11 · Noite · ⌛ expirou
-**TIDAL to cut 27M AI tracks, 6.3% of its catalogue** (news)
-
-<img src="https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-12-02/2026-12-02-tidal-to-cut-27m-ai-tracks-63-of-its-catalogue-1.jpg" width="260"> <img src="https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-12-02/2026-12-02-tidal-to-cut-27m-ai-tracks-63-of-its-catalogue-2.jpg" width="130"> <img src="https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-12-02/2026-12-02-tidal-to-cut-27m-ai-tracks-63-of-its-catalogue-3.jpg" width="130"> <img src="https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-12-02/2026-12-02-tidal-to-cut-27m-ai-tracks-63-of-its-catalogue-4.jpg" width="130"> <img src="https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-12-02/2026-12-02-tidal-to-cut-27m-ai-tracks-63-of-its-catalogue-5.jpg" width="130">
-
-<details><summary>Legenda</summary>
-
-```
-Fully synthetic uploads to TIDAL over 90 days: 96% drew zero streams in three months. Nobody was listening.
-
-TIDAL is set to remove about 27 million prompt-made tracks, 6.3% of its catalogue, using detection tech from Ircam Amplify, after synthetic uploads peaked above 60% on 6 November, per TechnoBeatsCloud. Bandcamp shut the door in January and Udio and Suno have signed deals with majors. Meanwhile, on 29 November MEOMURU, a project by the human duo Glorywave built with Suno, won SBS Inkigayo with no singer on stage. If you're a Portuguese producer or label releasing through a distributor, from 9 December those filters will sit between you and the platform. AI-assisted work like plugins and stem separation stays allowed.
-
-HARDMAG's take, and it's only our opinion: the 909 was never the enemy. The prompt factory flooding the royalty pool is, and the malta making real records should be glad to see it go.
-
-Full story → hardmag.pt/news/2026-12-02-tidal-to-cut-27m-ai-tracks-63-of-its-catalogue/ (link in bio)
-
-Source: TechnoBeatsCloud
-📸 via TechnoBeatsCloud
-
-#aimusic #tidal #suno #bandcamp #musicindustry #techno
-```
-</details>
-
-Verificado: caption ok (1126 chars, 6 hashtags, 0 mentions) · 5 slide(s) online · video online · story online · website article ok · Instagram accepted the post (with motion cover) · Instagram accepted the story
 
