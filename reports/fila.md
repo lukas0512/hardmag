@@ -1,8 +1,8 @@
 # HARDMAG: fila de posts
 
-Atualizado sexta, 04/12, 09:48 (hora de Lisboa). Cada post é escrito, revisado pelo editor-chefe, renderizado e testado na API do Instagram até 2 dias antes do horário. No horário, só é publicado.
+Atualizado sexta, 04/12, 10:10 (hora de Lisboa). Cada post é escrito, revisado pelo editor-chefe, renderizado e testado na API do Instagram até 2 dias antes do horário. No horário, só é publicado.
 
-**Prontos:** 2 · **Horários ainda sem post (próximas 24 h):** sexta, 04/12, 14:57 Artistas, sexta, 04/12, 19:39 Cena, sexta, 04/12, 22:40 Noite, sábado, 05/12, 09:06 Notícias PT, sábado, 05/12, 12:21 Almoço, sábado, 05/12, 15:17 Artistas, sábado, 05/12, 19:33 Cena, sábado, 05/12, 22:34 Noite
+**Prontos:** 3 · **Horários ainda sem post (próximas 24 h):** sexta, 04/12, 19:39 Cena, sexta, 04/12, 22:40 Noite, sábado, 05/12, 09:06 Notícias PT, sábado, 05/12, 12:21 Almoço, sábado, 05/12, 15:17 Artistas, sábado, 05/12, 19:33 Cena, sábado, 05/12, 22:34 Noite
 
 ## Próximos
 ### sexta, 04/12, 08:47 · Notícias PT · ✅ pronto
@@ -54,6 +54,31 @@ Source: A Cabine
 </details>
 
 Verificado: caption ok (865 chars, 5 hashtags, 0 mentions) · 5 slide(s) online · video online · story online · website article ok · Instagram accepted the post (with motion cover) · Instagram accepted the story
+
+### sexta, 04/12, 14:57 · Artistas · ✅ pronto
+**Boa Viagem goes "Diving Into 2027" in Almada pool** (news)
+
+<img src="https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-12-04/2026-12-04-boa-viagem-goes-diving-into-2027-in-almada-pool-1.jpg" width="260"> <img src="https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-12-04/2026-12-04-boa-viagem-goes-diving-into-2027-in-almada-pool-2.jpg" width="130"> <img src="https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-12-04/2026-12-04-boa-viagem-goes-diving-into-2027-in-almada-pool-3.jpg" width="130"> <img src="https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-12-04/2026-12-04-boa-viagem-goes-diving-into-2027-in-almada-pool-4.jpg" width="130">
+
+<details><summary>Legenda</summary>
+
+```
+This year's countdown happens inside a swimming pool. You won't need a swimsuit.
+
+Boa Viagem is taking "Diving Into 2027" to the old Piscinas de São Paulo in Almada, which closed in 2012 after decades of sporting life. The building came back in 2025 as an art space, hosting Kiluanji Kia Henda's exhibition "O Som é o Monumento". After July's 16-hour run from Quinta Mira Rio to Waikiki, the crew is keeping the whole night in one room this time, and the lineup is still under wraps.
+
+HARDMAG's take: a pool shut since 2012, reopened for art in 2025 and now hosting a dancefloor for New Year's. This is the kind of room Boa Viagem keeps looking for.
+
+Full story → hardmag.pt/news/2026-12-04-boa-viagem-goes-diving-into-2027-in-almada-pool/ (link in bio)
+
+Source: NiT
+📸 via NiT
+
+#almada #boaviagem #newyearseve #lisbonnightlife #housemusic #techno
+```
+</details>
+
+Verificado: caption ok (847 chars, 6 hashtags, 0 mentions) · 4 slide(s) online · story online · website article ok · Instagram accepted the post · Instagram accepted the story
 
 
 ## Recentes
