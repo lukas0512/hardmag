@@ -1,6 +1,6 @@
 # HARDMAG: fila de posts
 
-Atualizado sexta, 04/12, 15:08 (hora de Lisboa). Cada post é escrito, revisado pelo editor-chefe, renderizado e testado na API do Instagram até 2 dias antes do horário. No horário, só é publicado.
+Atualizado sexta, 04/12, 16:43 (hora de Lisboa). Cada post é escrito, revisado pelo editor-chefe, renderizado e testado na API do Instagram até 2 dias antes do horário. No horário, só é publicado.
 
 **Prontos:** 3 · **Horários ainda sem post (próximas 24 h):** sábado, 05/12, 09:06 Notícias PT, sábado, 05/12, 12:21 Almoço, sábado, 05/12, 15:17 Artistas, sábado, 05/12, 19:33 Cena, sábado, 05/12, 22:34 Noite
 
@@ -84,7 +84,7 @@ Verificado: caption ok (883 chars, 6 hashtags, 0 mentions) · 1 slide(s) online 
 
 
 ## Recentes
-### sexta, 04/12, 12:14 · Almoço · 📲 no telemóvel
+### sexta, 04/12, 12:14 · Almoço · 📤 publicado
 **Faro's Art Haus Club shuts: parties beat club nights** (news)
 
 <img src="https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-12-04/2026-12-04-faros-art-haus-club-shuts-parties-beat-club-nights-1.jpg" width="260"> <img src="https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-12-04/2026-12-04-faros-art-haus-club-shuts-parties-beat-club-nights-2.jpg" width="130"> <img src="https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-12-04/2026-12-04-faros-art-haus-club-shuts-parties-beat-club-nights-3.jpg" width="130"> <img src="https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-12-04/2026-12-04-faros-art-haus-club-shuts-parties-beat-club-nights-4.jpg" width="130"> <img src="https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-12-04/2026-12-04-faros-art-haus-club-shuts-parties-beat-club-nights-5.jpg" width="130">
@@ -107,7 +107,7 @@ Source: A Cabine
 ```
 </details>
 
-Verificado: caption ok (865 chars, 5 hashtags, 0 mentions) · 5 slide(s) online · video online · story online · website article ok · Instagram accepted the post (with motion cover) · Instagram accepted the story
+Verificado: caption ok (865 chars, 5 hashtags, 0 mentions) · 5 slide(s) online · video online · story online · website article ok · Instagram accepted the post (with motion cover) · Instagram accepted the story · [ver no Instagram](https://www.instagram.com/hardmag.news/)
 
 ### sexta, 04/12, 08:47 · Notícias PT · 📤 publicado
 **Lisbon promoter YYY Music launches label with DJ Dextro** (news)
