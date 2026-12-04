@@ -1252,7 +1252,8 @@
     "89c3e06dcd67": "2026-12-04T09:42:00.748Z",
     "0ef36e57db98": "2026-12-04T09:42:00.748Z",
     "5def72455ab4": "2026-12-04T09:42:00.748Z",
-    "225e27b55df2": "2026-12-04T10:02:00.058Z"
+    "225e27b55df2": "2026-12-04T10:02:00.058Z",
+    "3de32b097162": "2026-12-04T10:21:53.311Z"
   },
   "posted": [
     {
@@ -1980,6 +1981,16 @@
       "slug": "2026-12-03-poll-fast-groove-or-bouncy",
       "at": "2026-12-04T00:46:21.885Z",
       "igMediaId": "18168830863492461"
+    },
+    {
+      "id": "5def72455ab4",
+      "url": "https://observador.pt/2026/12/04/lisboa-psp-faz-operacao-no-cais-do-sodre-e-detem-dezenas-segurancas-suspeitos-de-agressoes-e-roubos-a-jovens/",
+      "title": "Cais do Sodré. PSP detém seguranças suspeitos de agressões",
+      "headline": "Doormen as suspects: 12 Pink Street guards detained",
+      "source": "Observador",
+      "at": "2026-12-04T10:26:28.678Z",
+      "igMediaId": "18122865847787606",
+      "slug": "2026-12-04-doormen-as-suspects-12-pink-street-guards-detained"
     }
   ]
 }

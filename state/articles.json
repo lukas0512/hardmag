@@ -1,5 +1,57 @@
 [
   {
+    "slug": "2026-12-04-doormen-as-suspects-12-pink-street-guards-detained",
+    "date": "2026-12-04T10:26:28.670Z",
+    "kicker": "NIGHTLIFE POLICY",
+    "headline": "Doormen as suspects: 12 Pink Street guards detained",
+    "highlight": [
+      "Pink Street"
+    ],
+    "standfirst": "Lisbon police (PSP) detained 12 private security guards, aged 29 to 50, on Rua Cor de Rosa (Pink Street) in Cais do Sodré early on Friday.",
+    "body": [
+      "The people paid to keep Lisbon's busiest bar strip safe are now the suspects. Early on Friday, Lisbon police (PSP) detained 12 private security guards, aged 29 to 50, on Rua Cor de Rosa, the Cais do Sodré street known as Pink Street. They are suspected of violently assaulting bar customers over recent months, both inside the venues and on the street. Most of the people targeted were young tourists, and some needed hospital treatment.",
+      "According to PSP, the suspects normally work at nightlife venues in the area, and the alleged assaults happened while they were on duty. The investigation began after several complaints reached PSP's criminal investigation squad. Over the following months, police and Lisbon's DIAP prosecutors worked to identify the suspects and the bars involved.",
+      "Dozens of officers moved in at around 03:00. They carried out 20 searches, 15 at homes and five at nightlife venues, and seized bladed weapons, firearms and other objects allegedly used in the assaults. Police are still working out how much was seized. CNN Portugal reports that the Liverpool and Coyote bars were reportedly among the places searched, and that robberies linked to the incidents are also suspected.",
+      "People who work on the street described the scene to Observador. Miguel Madeira, who has worked at a café on Rua Cor de Rosa for three years, said it was the first police operation of this size he had seen there. A colleague on shift saw police escort about 30 to 40 people. Madeira said drug problems and clashes between security staff and foreigners are common in the area.",
+      "A cleaner who has worked in four bars on the street for four years said that \"sometimes you see blood on the floor\". She added that business is bad because of the area's \"má fama\" (bad reputation).",
+      "The 12 are suspected of serious assault and robbery and remain in police custody. A first hearing before an investigating judge was expected on Friday. Until a court rules, they are suspects, not convicted offenders."
+    ],
+    "source": "Observador",
+    "sourceUrl": "https://observador.pt/2026/12/04/lisboa-psp-faz-operacao-no-cais-do-sodre-e-detem-dezenas-segurancas-suspeitos-de-agressoes-e-roubos-a-jovens/",
+    "image": "https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-12-04/2026-12-04-doormen-as-suspects-12-pink-street-guards-detained.jpg",
+    "hashtags": [
+      "lisbon",
+      "caisdosodre",
+      "pinkstreet",
+      "nightlifesafety",
+      "clubculture"
+    ],
+    "igMediaId": "18122865847787606",
+    "issue": 77,
+    "points": [
+      {
+        "title": "The 3am raid",
+        "text": "Dozens of officers moved in around 03:00 and carried out 20 searches: 15 homes and five nightlife venues. They seized bladed weapons and firearms. According to CNN Portugal, the Liverpool and Coyote bars were reportedly among the places searched."
+      },
+      {
+        "title": "Voices from the street",
+        "text": "Miguel Madeira, who has worked at a café there for three years, had never seen an operation this big. A colleague saw police escort 30–40 people. A cleaner at four bars mentions blood on the floor and the street's 'má fama' (bad reputation)."
+      },
+      {
+        "title": "What happens next",
+        "text": "The 12 are suspected of serious assault and robbery and remain in police custody. A first hearing before an investigating judge was expected on Friday. No court has ruled yet."
+      }
+    ],
+    "beat": "pt",
+    "heat": 8,
+    "quality": {
+      "interest": 7,
+      "accuracy": 9,
+      "hook": 7
+    },
+    "slot": "radar"
+  },
+  {
     "slug": "2026-12-03-poll-fast-groove-or-bouncy",
     "kicker": "COMMUNITY POLL",
     "headline": "Fast groove or bouncy: which owns the pista?",
