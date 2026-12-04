@@ -1,8 +1,8 @@
 # HARDMAG: fila de posts
 
-Atualizado sexta, 04/12, 14:23 (hora de Lisboa). Cada post é escrito, revisado pelo editor-chefe, renderizado e testado na API do Instagram até 2 dias antes do horário. No horário, só é publicado.
+Atualizado sexta, 04/12, 15:08 (hora de Lisboa). Cada post é escrito, revisado pelo editor-chefe, renderizado e testado na API do Instagram até 2 dias antes do horário. No horário, só é publicado.
 
-**Prontos:** 2 · **Horários ainda sem post (próximas 24 h):** sexta, 04/12, 22:40 Noite, sábado, 05/12, 09:06 Notícias PT, sábado, 05/12, 12:21 Almoço, sábado, 05/12, 15:17 Artistas, sábado, 05/12, 19:33 Cena, sábado, 05/12, 22:34 Noite
+**Prontos:** 3 · **Horários ainda sem post (próximas 24 h):** sábado, 05/12, 09:06 Notícias PT, sábado, 05/12, 12:21 Almoço, sábado, 05/12, 15:17 Artistas, sábado, 05/12, 19:33 Cena, sábado, 05/12, 22:34 Noite
 
 ## Próximos
 ### sexta, 04/12, 14:57 · Artistas · ✅ pronto
@@ -54,6 +54,33 @@ Source: @mixmag
 </details>
 
 Verificado: caption ok (432 chars, 5 hashtags, 2 mentions) · 2 slide(s) online · video online · story online · website article ok · Instagram accepted the post (with motion cover) · Instagram accepted the story
+
+### sexta, 04/12, 22:40 · Noite · ✅ pronto
+**Bouncy: guilty pleasure or the future?** (poll)
+
+<img src="https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-12-04/2026-12-04-poll-bouncy-guilty-pleasure-or-the-future-1.jpg" width="260">
+
+<details><summary>Legenda</summary>
+
+```
+A few years ago, admitting you liked hard house got you a look at the bar. Now the bouncy sound is all over lineups: hard house stabs, hoover basslines and kick patterns with a bounce that a lot of the malta grew up hearing as their older siblings' music.
+
+The case for the future: bouncy brings back fun, melody and a sense of humour to rooms that went dark and serious. It moves fast and fills floors, and a new generation of DJs treats it as their own sound, not a revival.
+
+The case for guilty pleasure: it borrows from late-90s and 2000s hard house, it leans on big, cheesy hooks, and plenty of people dance to it hard at 4am then call it a joke at brunch.
+
+The real split isn't about BPM. It's about whether a pista is allowed to smile at 140-plus.
+
+A: Guilty pleasure
+B: The future
+C: Just a phase
+D: No guilt at all
+
+#bouncy #hardhouse #hardgroove #fastgroove #lisbon #techno
+```
+</details>
+
+Verificado: caption ok (883 chars, 6 hashtags, 0 mentions) · 1 slide(s) online · story online · website article ok · Instagram accepted the post · Instagram accepted the story
 
 
 ## Recentes

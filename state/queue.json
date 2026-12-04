@@ -5493,5 +5493,66 @@
     "previewMsgId": 317,
     "previewFor": "2026-12-04T11:58:25.691Z",
     "refreshTried": "2026-12-04T14:43:18.184Z"
+  },
+  {
+    "key": "2026-12-04-pt-night",
+    "day": "2026-12-04",
+    "slot": "pt-night",
+    "at": "2026-12-04T22:40:00.000Z",
+    "status": "ready",
+    "preparedAt": "2026-12-04T15:08:12.823Z",
+    "headline": "Bouncy: guilty pleasure or the future?",
+    "kind": "poll",
+    "urls": [
+      "https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-12-04/2026-12-04-poll-bouncy-guilty-pleasure-or-the-future-1.jpg"
+    ],
+    "storyUrl": "https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-12-04/2026-12-04-poll-bouncy-guilty-pleasure-or-the-future-story.jpg",
+    "caption": "A few years ago, admitting you liked hard house got you a look at the bar. Now the bouncy sound is all over lineups: hard house stabs, hoover basslines and kick patterns with a bounce that a lot of the malta grew up hearing as their older siblings' music.\n\nThe case for the future: bouncy brings back fun, melody and a sense of humour to rooms that went dark and serious. It moves fast and fills floors, and a new generation of DJs treats it as their own sound, not a revival.\n\nThe case for guilty pleasure: it borrows from late-90s and 2000s hard house, it leans on big, cheesy hooks, and plenty of people dance to it hard at 4am then call it a joke at brunch.\n\nThe real split isn't about BPM. It's about whether a pista is allowed to smile at 140-plus.\n\nA: Guilty pleasure\nB: The future\nC: Just a phase\nD: No guilt at all\n\n#bouncy #hardhouse #hardgroove #fastgroove #lisbon #techno",
+    "handles": [],
+    "article": {
+      "slug": "2026-12-04-poll-bouncy-guilty-pleasure-or-the-future",
+      "kicker": "COMMUNITY POLL",
+      "headline": "Bouncy: guilty pleasure or the future?",
+      "highlight": [],
+      "standfirst": "A few years ago, admitting you liked hard house got you a look at the bar. Now the bouncy sound is all over lineups: hard house stabs, hoover basslines and kick patterns with a bounce that a lot of the malta grew up hearing as their older siblings' music.\n\nThe case for the future: bouncy brings back fun, melody and a sense of humour to rooms that went dark and serious. It moves fast and fills floors, and a new generation of DJs treats it as their own sound, not a revival.\n\nThe case for guilty pleasure: it borrows from late-90s and 2000s hard house, it leans on big, cheesy hooks, and plenty of people dance to it hard at 4am then call it a joke at brunch.\n\nThe real split isn't about BPM. It's about whether a pista is allowed to smile at 140-plus.",
+      "body": [
+        "A few years ago, admitting you liked hard house got you a look at the bar. Now the bouncy sound is all over lineups: hard house stabs, hoover basslines and kick patterns with a bounce that a lot of the malta grew up hearing as their older siblings' music.\n\nThe case for the future: bouncy brings back fun, melody and a sense of humour to rooms that went dark and serious. It moves fast and fills floors, and a new generation of DJs treats it as their own sound, not a revival.\n\nThe case for guilty pleasure: it borrows from late-90s and 2000s hard house, it leans on big, cheesy hooks, and plenty of people dance to it hard at 4am then call it a joke at brunch.\n\nThe real split isn't about BPM. It's about whether a pista is allowed to smile at 140-plus.",
+        "A: Guilty pleasure",
+        "B: The future",
+        "C: Just a phase",
+        "D: No guilt at all"
+      ],
+      "source": "HARDMAG",
+      "sourceUrl": "https://www.instagram.com/hardmag.news/",
+      "hashtags": [
+        "bouncy",
+        "hardhouse",
+        "hardgroove",
+        "fastgroove",
+        "lisbon",
+        "techno",
+        "clubculture",
+        "hardmag"
+      ],
+      "issue": 78,
+      "beat": "pt",
+      "slot": "poll"
+    },
+    "posted": {
+      "id": "poll-2026-12-04",
+      "url": "https://hardmag.pt/news/2026-12-04-poll-bouncy-guilty-pleasure-or-the-future/",
+      "title": "Bouncy: guilty pleasure or the future?",
+      "headline": "Bouncy: guilty pleasure or the future?",
+      "source": "HARDMAG",
+      "slug": "2026-12-04-poll-bouncy-guilty-pleasure-or-the-future"
+    },
+    "checks": [
+      "caption ok (883 chars, 6 hashtags, 0 mentions)",
+      "1 slide(s) online",
+      "story online",
+      "website article ok",
+      "Instagram accepted the post",
+      "Instagram accepted the story"
+    ]
   }
 ]

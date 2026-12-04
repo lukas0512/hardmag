@@ -1,7 +1,25 @@
 {
-  "lastRun": "2026-12-04T11:45:29.369Z",
-  "trends": "copa do mundo fifa de 2030 (200+), naftali bennett (100+), rua cor de rosa (100+), seleção marroquina de futebol (100+), dakota johnson (200+), gás natural (200+), elevador (100+), explosão (2000+), fenômeno natural (1000+), casal (1000+)",
+  "lastRun": "2026-12-04T15:05:12.384Z",
+  "trends": "força aérea (200+), tom holland (100+), sindicato (500+), garrett mcnamara (500+), finlândia (100+), tevez (100+), zodíaco (1000+), grande prémio de portugal (500+), daniela ruah (200+), salário (1000+)",
   "stories": [
+    {
+      "title": "Hard Dance Releases Week 49 2026: Track Release Radar",
+      "url": "https://www.hardcultr.com/releases/hard-dance-releases-week-49-2026-track-release-radar/",
+      "source": "Hardcultr",
+      "published": "2026-12-04T05:22:33.000Z",
+      "summary": "Hardcultr lists 45 hard dance releases from 28 November to 4 December 2026. They include five EPs: T78's TENT78 (#3), Cherry Moon Trax's Acid Dream, MAD DOG's Midnight Rituals, Jason Little's Fuck with the Wrong Guy and Svetec & VRTGØ's Return To The Classics. Also out: Dr Donk and Dikke Baap's official Toxicator 2026 anthem GIFTIG (Kontor), Da Tweekaz's Losing Gravity (Dirty Workz) and Reinier Zonneveld, Steve Aoki & Sofiloud's Acid Pogo (Dim Mak).",
+      "portugal": false,
+      "image": "https://www.hardcultr.com/wp-content/uploads/2026/12/hard-dance-releases-week-49-2026-track-release-radar.webp"
+    },
+    {
+      "title": "Festival Away From Home estreia-se em Portugal na Figueira da Foz",
+      "url": "https://www.diariocoimbra.pt/2026/12/04/festival-away-from-home-estreia-se-em-portugal-na-figueira-da-foz/",
+      "source": "Diário de Coimbra",
+      "published": "2026-12-04T12:25:22.000Z",
+      "summary": "The Away From Home Festival, founded by former One Direction member Louis Tomlinson, will hold its sixth edition at Praia do Relógio in Figueira da Foz on 23–24 July 2027. It is the festival's first edition in Portugal. Confirmed so far are Louis Tomlinson, Rag'n'Bone Man, Oliver Heldens, James Marriott, Cat Burns and Portuguese singer Bárbara Bandeira, with MOT – Memories of Tomorrow organising alongside Live Nation. The same beach also hosts Somnii on 9–11 July 2027.",
+      "portugal": true,
+      "image": "https://www.diariocoimbra.pt/wp-content/uploads/2026/12/Rag.webp"
+    },
     {
       "title": "PSP realiza operação na rua Cor-de-Rosa em Lisboa. Vários seguranças detidos por agressões",
       "url": "https://www.cmjornal.pt/portugal/detalhe/psp-realiza-operacao-na-rua-cor-de-rosa-em-lisboa-varios-segurancas-detidos-por-agressoes",
@@ -12,15 +30,6 @@
       "image": "https://cdn.cmjornal.pt/images/2015-04/img_1280x721uu2015-04-23-10-14-00-448694.jpg"
     },
     {
-      "title": "rekordbox 7.3.0 update automatically syncs USB libraries across compatible DJ equipment",
-      "url": "https://ra.co/news/86521",
-      "source": "Resident Advisor",
-      "published": "2026-12-03T12:30:00Z",
-      "summary": "rekordbox 7.3.0 automatically keeps the OneLibrary and Device Library USB export formats in sync, so DJs no longer have to manage them separately. It fixes a problem where the same USB drive could show different tracks or playlists depending on which gear it was plugged into. The update is free for all users, including those upgrading from versions 5 and 6, and works with the CDJ-3000X and CDJ-1500X (OneLibrary) and the CDJ-3000 (Device Library).",
-      "portugal": false,
-      "image": "https://static.ra.co/images/news/2026/rekordbox730.jpg"
-    },
-    {
       "title": "New York DJ allegedly assaulted by man sporting swastika armband",
       "url": "https://ra.co/news/86525",
       "source": "Resident Advisor",
@@ -28,15 +37,6 @@
       "summary": "Queens-based DJ Antiics (Ariel Orruel), who is of Latino heritage, says a man wearing a swastika armband made racist remarks and then attacked him with two others on the corner of Irving and Cooper Avenue in Ridgewood. He says he suffered a broken finger and a broken nose. The street is near the clubs Nowadays, Trans-Pecos and H0L0. The NYPD Hate Crime Task Force is investigating and no arrests had been made when the article was published.",
       "portugal": false,
       "image": "https://static.ra.co/images/news/2026/mixcollage-03-dec-2026-04-23-pm-9310.jpg"
-    },
-    {
-      "title": "DJ MARIA. announces new label, Satelles Records",
-      "url": "https://ra.co/news/86522",
-      "source": "Resident Advisor",
-      "published": "2026-12-03T15:00:00Z",
-      "summary": "DJ MARIA. is launching Satelles Records with a party at Tokyo club WOMB on 28 December, and the first release is planned for April. Profits from music sales will go to environmental organisations and projects. No roster has been announced yet.",
-      "portugal": false,
-      "image": "https://static.ra.co/images/news/2026/mixcollage-03-dec-2026-03-31-pm-8581.jpg"
     },
     {
       "title": "Art Haus Club vai fechar portas no final do ano",
@@ -55,15 +55,6 @@
       "summary": "YYY Music, a Lisbon techno promoter run by Luis Godinho, Myne, Vanhell and Peres, has started a record label. Its first release is 'Ecos da Noite Passada', a four-track EP by DJ Dextro, one of the collective's members, available only on Bandcamp for now. Dextro has been active since the 1990s, and in 2026 he released EPs on CLR, Illegal Alien Records, Mutual Rytm and SIDE B, plus one with Exos on X-IZE. YYY Music has previously booked Cleric and Phil Berg alongside local DJs.",
       "portugal": true,
       "image": "https://acabine.pt/wp-content/uploads/2025/05/dj-dextro-cred-iana-chironda.jpg"
-    },
-    {
-      "title": "Lázaro Pereira está de volta aos discos com \"Onirico\"",
-      "url": "https://acabine.pt/2026/12/lazaro-pereira-esta-de-volta-aos-discos-com-onirico/",
-      "source": "A Cabine",
-      "published": "2026-12-03T12:11:16.000Z",
-      "summary": "Lázaro Pereira, a producer from Caminha, released 'Onirico' in late November on Aurora Mística Records, a label run by Re:Axis. It is his first album since 'Amaterasu' (2018), and it includes remixes by Eafhm, Owl and Re:Axis. He used to produce as Dystopic L.; his last EP under that name, 'Microcosm', came out on the Mexican label ANAØH in 2020. The album is on Bandcamp only for now, with other platforms to follow in the coming weeks.",
-      "portugal": true,
-      "image": "https://acabine.pt/wp-content/uploads/2026/12/lazaro-pereira.jpg"
     }
   ]
 }
