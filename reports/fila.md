@@ -1,35 +1,10 @@
 # HARDMAG: fila de posts
 
-Atualizado sexta, 04/12, 13:22 (hora de Lisboa). Cada post é escrito, revisado pelo editor-chefe, renderizado e testado na API do Instagram até 2 dias antes do horário. No horário, só é publicado.
+Atualizado sexta, 04/12, 14:23 (hora de Lisboa). Cada post é escrito, revisado pelo editor-chefe, renderizado e testado na API do Instagram até 2 dias antes do horário. No horário, só é publicado.
 
-**Prontos:** 3 · **Horários ainda sem post (próximas 24 h):** sexta, 04/12, 22:40 Noite, sábado, 05/12, 09:06 Notícias PT, sábado, 05/12, 12:21 Almoço, sábado, 05/12, 15:17 Artistas, sábado, 05/12, 19:33 Cena, sábado, 05/12, 22:34 Noite
+**Prontos:** 2 · **Horários ainda sem post (próximas 24 h):** sexta, 04/12, 22:40 Noite, sábado, 05/12, 09:06 Notícias PT, sábado, 05/12, 12:21 Almoço, sábado, 05/12, 15:17 Artistas, sábado, 05/12, 19:33 Cena, sábado, 05/12, 22:34 Noite
 
 ## Próximos
-### sexta, 04/12, 12:14 · Almoço · ✅ pronto
-**Faro's Art Haus Club shuts: parties beat club nights** (news)
-
-<img src="https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-12-04/2026-12-04-faros-art-haus-club-shuts-parties-beat-club-nights-1.jpg" width="260"> <img src="https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-12-04/2026-12-04-faros-art-haus-club-shuts-parties-beat-club-nights-2.jpg" width="130"> <img src="https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-12-04/2026-12-04-faros-art-haus-club-shuts-parties-beat-club-nights-3.jpg" width="130"> <img src="https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-12-04/2026-12-04-faros-art-haus-club-shuts-parties-beat-club-nights-4.jpg" width="130"> <img src="https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-12-04/2026-12-04-faros-art-haus-club-shuts-parties-beat-club-nights-5.jpg" width="130">
-
-<details><summary>Legenda</summary>
-
-```
-550+ events in about 4.5 years: Faro's Art Haus Club bows out with a final party on New Year's Eve.
-
-The team cites 'a ausência de apoios e de condições', a lack of support and of the conditions to keep going. It's closing the venue, not the project, but there's no date or guarantee of a return. Tomorrow, 5 December, DJ Figueira (UNTITLED) plays with Lee Burton, and 'Baile da Baixa' with PL, S4do and Bieu s2 follows on 11 December.
-
-HARDMAG's take: one of the Algarve's club rooms is going dark for lack of support, and its own crew says the malta now picks bigger parties over the small club night. That's a hard equation for every small room in the country.
-
-Full story → hardmag.pt/news/2026-12-04-faros-art-haus-club-shuts-parties-beat-club-nights/ (link in bio)
-
-Source: A Cabine
-📸 via A Cabine
-
-#faro #algarve #clubculture #portugalnightlife #arthausclub
-```
-</details>
-
-Verificado: caption ok (865 chars, 5 hashtags, 0 mentions) · 5 slide(s) online · video online · story online · website article ok · Instagram accepted the post (with motion cover) · Instagram accepted the story
-
 ### sexta, 04/12, 14:57 · Artistas · ✅ pronto
 **Boa Viagem goes "Diving Into 2027" in Almada pool** (news)
 
@@ -82,6 +57,31 @@ Verificado: caption ok (432 chars, 5 hashtags, 2 mentions) · 2 slide(s) online 
 
 
 ## Recentes
+### sexta, 04/12, 12:14 · Almoço · 📲 no telemóvel
+**Faro's Art Haus Club shuts: parties beat club nights** (news)
+
+<img src="https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-12-04/2026-12-04-faros-art-haus-club-shuts-parties-beat-club-nights-1.jpg" width="260"> <img src="https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-12-04/2026-12-04-faros-art-haus-club-shuts-parties-beat-club-nights-2.jpg" width="130"> <img src="https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-12-04/2026-12-04-faros-art-haus-club-shuts-parties-beat-club-nights-3.jpg" width="130"> <img src="https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-12-04/2026-12-04-faros-art-haus-club-shuts-parties-beat-club-nights-4.jpg" width="130"> <img src="https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-12-04/2026-12-04-faros-art-haus-club-shuts-parties-beat-club-nights-5.jpg" width="130">
+
+<details><summary>Legenda</summary>
+
+```
+550+ events in about 4.5 years: Faro's Art Haus Club bows out with a final party on New Year's Eve.
+
+The team cites 'a ausência de apoios e de condições', a lack of support and of the conditions to keep going. It's closing the venue, not the project, but there's no date or guarantee of a return. Tomorrow, 5 December, DJ Figueira (UNTITLED) plays with Lee Burton, and 'Baile da Baixa' with PL, S4do and Bieu s2 follows on 11 December.
+
+HARDMAG's take: one of the Algarve's club rooms is going dark for lack of support, and its own crew says the malta now picks bigger parties over the small club night. That's a hard equation for every small room in the country.
+
+Full story → hardmag.pt/news/2026-12-04-faros-art-haus-club-shuts-parties-beat-club-nights/ (link in bio)
+
+Source: A Cabine
+📸 via A Cabine
+
+#faro #algarve #clubculture #portugalnightlife #arthausclub
+```
+</details>
+
+Verificado: caption ok (865 chars, 5 hashtags, 0 mentions) · 5 slide(s) online · video online · story online · website article ok · Instagram accepted the post (with motion cover) · Instagram accepted the story
+
 ### sexta, 04/12, 08:47 · Notícias PT · 📤 publicado
 **Lisbon promoter YYY Music launches label with DJ Dextro** (news)
 
@@ -260,29 +260,4 @@ Source: TechnoBeatsCloud
 </details>
 
 Verificado: caption ok (1126 chars, 6 hashtags, 0 mentions) · 5 slide(s) online · video online · story online · website article ok · Instagram accepted the post (with motion cover) · Instagram accepted the story
-
-### quarta, 02/12, 19:51 · Cena · 📤 publicado
-**Fatima Hajji headlines Sound Waves XL at Carlos Lopes** (news)
-
-<img src="https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-12-02/2026-12-02-fatima-hajji-headlines-sound-waves-xl-at-carlos-lo-1.jpg" width="260"> <img src="https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-12-02/2026-12-02-fatima-hajji-headlines-sound-waves-xl-at-carlos-lo-2.jpg" width="130"> <img src="https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-12-02/2026-12-02-fatima-hajji-headlines-sound-waves-xl-at-carlos-lo-3.jpg" width="130"> <img src="https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-12-02/2026-12-02-fatima-hajji-headlines-sound-waves-xl-at-carlos-lo-4.jpg" width="130">
-
-<details><summary>Legenda</summary>
-
-```
-Ravers from 35 countries in Esmoriz. Sound Waves brings @fatimahajji to Pavilhão Carlos Lopes, 19 December.
-
-The 21st-anniversary summer edition on 11 July nearly sold out and was the biggest in Sound Waves' history, with Adrián Mills flying the hard bounce flag. In Lisbon the Christmas edition moves to an XL format: Britain's Azyr and Russian duo Zapravka play alongside Fatima Hajji and resident Ornella, and tickets are already on sale.
-
-Our take: after a record summer, Sound Waves is betting the malta will fill a bigger room in December.
-
-Full story → hardmag.pt/news/2026-12-02-fatima-hajji-headlines-sound-waves-xl-at-carlos-lo/ (link in bio)
-
-Source: iNews (ineews.eu)
-📸 via iNews (ineews.eu)
-
-#hardtechno #soundwaves #lisboa #fatimahajji #schranz #hardbounce
-```
-</details>
-
-Verificado: caption ok (771 chars, 6 hashtags, 1 mentions) · 4 slide(s) online · story online · website article ok · Instagram accepted the post · Instagram accepted the story · [ver no Instagram](https://www.instagram.com/hardmag.news/)
 

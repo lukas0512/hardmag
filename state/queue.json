@@ -5248,7 +5248,7 @@
     "day": "2026-12-04",
     "slot": "pt-midday",
     "at": "2026-12-04T12:14:00.000Z",
-    "status": "ready",
+    "status": "manual",
     "preparedAt": "2026-12-04T09:47:12.204Z",
     "headline": "Faro's Art Haus Club shuts: parties beat club nights",
     "kind": "news",
@@ -5333,7 +5333,9 @@
     ],
     "previewMsgId": 302,
     "previewFor": "2026-12-04T09:47:12.204Z",
-    "reminded": true
+    "reminded": true,
+    "manualSentAt": "2026-12-04T14:23:00.270Z",
+    "issue": 15
   },
   {
     "key": "2026-12-04-pt-artists",
