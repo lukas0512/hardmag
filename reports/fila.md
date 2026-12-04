@@ -1,6 +1,6 @@
 # HARDMAG: fila de posts
 
-Atualizado sexta, 04/12, 11:59 (hora de Lisboa). Cada post é escrito, revisado pelo editor-chefe, renderizado e testado na API do Instagram até 2 dias antes do horário. No horário, só é publicado.
+Atualizado sexta, 04/12, 13:22 (hora de Lisboa). Cada post é escrito, revisado pelo editor-chefe, renderizado e testado na API do Instagram até 2 dias antes do horário. No horário, só é publicado.
 
 **Prontos:** 3 · **Horários ainda sem post (próximas 24 h):** sexta, 04/12, 22:40 Noite, sábado, 05/12, 09:06 Notícias PT, sábado, 05/12, 12:21 Almoço, sábado, 05/12, 15:17 Artistas, sábado, 05/12, 19:33 Cena, sábado, 05/12, 22:34 Noite
 
@@ -82,7 +82,7 @@ Verificado: caption ok (432 chars, 5 hashtags, 2 mentions) · 2 slide(s) online 
 
 
 ## Recentes
-### sexta, 04/12, 08:47 · Notícias PT · 📲 no telemóvel
+### sexta, 04/12, 08:47 · Notícias PT · 📤 publicado
 **Lisbon promoter YYY Music launches label with DJ Dextro** (news)
 
 <img src="https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-12-04/2026-12-04-lisbon-promoter-yyy-music-launches-label-with-dj-d-1.jpg" width="260"> <img src="https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-12-04/2026-12-04-lisbon-promoter-yyy-music-launches-label-with-dj-d-2.jpg" width="130">
@@ -105,7 +105,7 @@ Source: A Cabine
 ```
 </details>
 
-Verificado: caption ok (661 chars, 5 hashtags, 0 mentions) · 2 slide(s) online · story online · website article ok · Instagram accepted the post · Instagram accepted the story
+Verificado: caption ok (661 chars, 5 hashtags, 0 mentions) · 2 slide(s) online · story online · website article ok · Instagram accepted the post · Instagram accepted the story · [ver no Instagram](https://www.instagram.com/hardmag.news/)
 
 ### quinta, 03/12, 22:46 · Noite · 📤 publicado
 **Fast groove or bouncy: which owns the pista?** (poll)

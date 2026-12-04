@@ -5171,7 +5171,7 @@
     "day": "2026-12-04",
     "slot": "pt-news",
     "at": "2026-12-04T08:47:00.000Z",
-    "status": "manual",
+    "status": "posted",
     "preparedAt": "2026-12-04T08:26:26.808Z",
     "headline": "Lisbon promoter YYY Music launches label with DJ Dextro",
     "kind": "news",
@@ -5238,7 +5238,10 @@
     "previewFor": "2026-12-04T08:26:26.808Z",
     "reminded": true,
     "manualSentAt": "2026-12-04T11:02:35.350Z",
-    "issue": 14
+    "issue": 14,
+    "igMediaId": "18182105473443414",
+    "publishedAt": "2026-12-04T13:22:19.617Z",
+    "manualBy": "auto"
   },
   {
     "key": "2026-12-04-pt-midday",
