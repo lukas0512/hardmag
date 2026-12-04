@@ -1,35 +1,10 @@
 # HARDMAG: fila de posts
 
-Atualizado sexta, 04/12, 10:10 (hora de Lisboa). Cada post é escrito, revisado pelo editor-chefe, renderizado e testado na API do Instagram até 2 dias antes do horário. No horário, só é publicado.
+Atualizado sexta, 04/12, 11:02 (hora de Lisboa). Cada post é escrito, revisado pelo editor-chefe, renderizado e testado na API do Instagram até 2 dias antes do horário. No horário, só é publicado.
 
-**Prontos:** 3 · **Horários ainda sem post (próximas 24 h):** sexta, 04/12, 19:39 Cena, sexta, 04/12, 22:40 Noite, sábado, 05/12, 09:06 Notícias PT, sábado, 05/12, 12:21 Almoço, sábado, 05/12, 15:17 Artistas, sábado, 05/12, 19:33 Cena, sábado, 05/12, 22:34 Noite
+**Prontos:** 2 · **Horários ainda sem post (próximas 24 h):** sexta, 04/12, 19:39 Cena, sexta, 04/12, 22:40 Noite, sábado, 05/12, 09:06 Notícias PT, sábado, 05/12, 12:21 Almoço, sábado, 05/12, 15:17 Artistas, sábado, 05/12, 19:33 Cena, sábado, 05/12, 22:34 Noite
 
 ## Próximos
-### sexta, 04/12, 08:47 · Notícias PT · ✅ pronto
-**Lisbon promoter YYY Music launches label with DJ Dextro** (news)
-
-<img src="https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-12-04/2026-12-04-lisbon-promoter-yyy-music-launches-label-with-dj-d-1.jpg" width="260"> <img src="https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-12-04/2026-12-04-lisbon-promoter-yyy-music-launches-label-with-dj-d-2.jpg" width="130">
-
-<details><summary>Legenda</summary>
-
-```
-A Lisbon crew that has booked Cleric and Phil Berg alongside local DJs now puts out its own records.
-
-YYY Music's first release is 'Ecos da Noite Passada', a four-track EP by member DJ Dextro, on Bandcamp only for now. For Lisbon, that means a promoter giving one of its own a home on record, not just a slot on the bill.
-
-Our take: Dextro's 2026 ran across five labels, from CLR to X-IZE. Opening the label with him isn't testing the water. It sets the bar on day one.
-
-Full story → hardmag.pt/news/2026-12-04-lisbon-promoter-yyy-music-launches-label-with-dj-d/ (link in bio)
-
-Source: A Cabine
-📸 via A Cabine
-
-#techno #lisbon #lisboa #portugaltechno #yyymusic
-```
-</details>
-
-Verificado: caption ok (661 chars, 5 hashtags, 0 mentions) · 2 slide(s) online · story online · website article ok · Instagram accepted the post · Instagram accepted the story
-
 ### sexta, 04/12, 12:14 · Almoço · ✅ pronto
 **Faro's Art Haus Club shuts: parties beat club nights** (news)
 
@@ -82,6 +57,31 @@ Verificado: caption ok (847 chars, 6 hashtags, 0 mentions) · 4 slide(s) online 
 
 
 ## Recentes
+### sexta, 04/12, 08:47 · Notícias PT · 📲 no telemóvel
+**Lisbon promoter YYY Music launches label with DJ Dextro** (news)
+
+<img src="https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-12-04/2026-12-04-lisbon-promoter-yyy-music-launches-label-with-dj-d-1.jpg" width="260"> <img src="https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-12-04/2026-12-04-lisbon-promoter-yyy-music-launches-label-with-dj-d-2.jpg" width="130">
+
+<details><summary>Legenda</summary>
+
+```
+A Lisbon crew that has booked Cleric and Phil Berg alongside local DJs now puts out its own records.
+
+YYY Music's first release is 'Ecos da Noite Passada', a four-track EP by member DJ Dextro, on Bandcamp only for now. For Lisbon, that means a promoter giving one of its own a home on record, not just a slot on the bill.
+
+Our take: Dextro's 2026 ran across five labels, from CLR to X-IZE. Opening the label with him isn't testing the water. It sets the bar on day one.
+
+Full story → hardmag.pt/news/2026-12-04-lisbon-promoter-yyy-music-launches-label-with-dj-d/ (link in bio)
+
+Source: A Cabine
+📸 via A Cabine
+
+#techno #lisbon #lisboa #portugaltechno #yyymusic
+```
+</details>
+
+Verificado: caption ok (661 chars, 5 hashtags, 0 mentions) · 2 slide(s) online · story online · website article ok · Instagram accepted the post · Instagram accepted the story
+
 ### quinta, 03/12, 22:46 · Noite · 📤 publicado
 **Fast groove or bouncy: which owns the pista?** (poll)
 
@@ -260,28 +260,4 @@ Source: iNews (ineews.eu)
 </details>
 
 Verificado: caption ok (771 chars, 6 hashtags, 1 mentions) · 4 slide(s) online · story online · website article ok · Instagram accepted the post · Instagram accepted the story · [ver no Instagram](https://www.instagram.com/hardmag.news/)
-
-### quarta, 02/12, 15:08 · Artistas · 📤 publicado
-**Pete Tha Zouk: from Locomia to DJ Mag's #37** (spotlight)
-
-<img src="https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-12-02/2026-12-02-pete-tha-zouk-from-locomia-to-dj-mags-37-1.jpg" width="260"> <img src="https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-12-02/2026-12-02-pete-tha-zouk-from-locomia-to-dj-mags-37-2.jpg" width="130"> <img src="https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-12-02/2026-12-02-pete-tha-zouk-from-locomia-to-dj-mags-37-3.jpg" width="130"> <img src="https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-12-02/2026-12-02-pete-tha-zouk-from-locomia-to-dj-mags-37-4.jpg" width="130"> <img src="https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-12-02/2026-12-02-pete-tha-zouk-from-locomia-to-dj-mags-37-5.jpg" width="130">
-
-<details><summary>Legenda</summary>
-
-```
-In 2011 a DJ from Olhão hit #37 in the DJ Mag Top 100, the highest any Portuguese DJ had reached.
-
-@petethazouk started as a resident at Locomia, the seafront club on Praia de Santa Eulália where the world's best-known DJs played every summer. His early track "First Tribal Feeling" took him to Madrid, where he mastered it at the Chus & Ceballos studio. In 2003 he made "Solid Textures" with DJ Vibe for Low Pressings, and in 2012 he made his SWTMN debut.
-
-Our take: his real DJ school was a summer residency at Locomia, where he watched the touring headliners work up close. Every Portuguese resident stuck on a warm-up slot should take note.
-
-Full story → hardmag.pt/news/2026-12-02-pete-tha-zouk-from-locomia-to-dj-mags-37/ (link in bio)
-
-📸 Pete Tha Zouk, CC BY-SA 3.0, via Wikimedia Commons
-
-#petethazouk #portuguesedj #djmagtop100 #algarve #djvibe #housemusic
-```
-</details>
-
-Verificado: caption ok (866 chars, 7 hashtags, 1 mentions) · 5 slide(s) online · video online · story online · website article ok · Instagram accepted the post (with motion cover) · Instagram accepted the story · [ver no Instagram](https://www.instagram.com/hardmag.news/)
 
