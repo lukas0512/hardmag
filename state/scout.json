@@ -1,7 +1,61 @@
 {
-  "lastRun": "2026-12-04T01:17:23.651Z",
-  "trends": "joão palhinha (200+), cachorro (200+), rui borges (100+), júpiter (500+), tomás paçó (200+), taylor swift (100+), isabel calado malaria (2000+), ajax - den bosch (200+), metrô (500+), spurs - fulham (2000+)",
+  "lastRun": "2026-12-04T08:23:25.237Z",
+  "trends": "jogos santa casa (100+), antonio banderas (200+), terra (100+), nepal vs italy (200+), manchester united football club (500+), ator (5000+), feriado (200+), rockstar games (100+), helena coelho (200+), lil wayne (100+)",
   "stories": [
+    {
+      "title": "rekordbox 7.3.0 update automatically syncs USB libraries across compatible DJ equipment",
+      "url": "https://ra.co/news/86521",
+      "source": "Resident Advisor",
+      "published": "2026-12-03T12:30:00Z",
+      "summary": "rekordbox 7.3.0 automatically keeps the OneLibrary and Device Library USB export formats in sync, so DJs no longer have to manage them separately. It fixes a problem where the same USB drive could show different tracks or playlists depending on which gear it was plugged into. The update is free for all users, including those upgrading from versions 5 and 6, and works with the CDJ-3000X and CDJ-1500X (OneLibrary) and the CDJ-3000 (Device Library).",
+      "portugal": false,
+      "image": "https://static.ra.co/images/news/2026/rekordbox730.jpg"
+    },
+    {
+      "title": "New York DJ allegedly assaulted by man sporting swastika armband",
+      "url": "https://ra.co/news/86525",
+      "source": "Resident Advisor",
+      "published": "2026-12-03T17:30:00Z",
+      "summary": "Queens-based DJ Antiics (Ariel Orruel), who is of Latino heritage, says a man wearing a swastika armband made racist remarks and then attacked him with two others on the corner of Irving and Cooper Avenue in Ridgewood. He says he suffered a broken finger and a broken nose. The street is near the clubs Nowadays, Trans-Pecos and H0L0. The NYPD Hate Crime Task Force is investigating and no arrests had been made when the article was published.",
+      "portugal": false,
+      "image": "https://static.ra.co/images/news/2026/mixcollage-03-dec-2026-04-23-pm-9310.jpg"
+    },
+    {
+      "title": "Dekmantel At Dawn returns for 2027 with Carl Craig, Suzanne Ciani, Cobblestone Jazz",
+      "url": "https://ra.co/news/86520",
+      "source": "Resident Advisor",
+      "published": "2026-12-03T11:00:00Z",
+      "summary": "Dekmantel's morning programme At Dawn returns from 30 July to 1 August 2027, running 11:00 to 14:00 daily at the RADAR terrain in Amsterdamse Bos, co-presented with RA and open only to weekend ticket holders. Carl Craig premieres a new live show and Suzanne Ciani plays a one-off concert. Other bookings include CCL and Djrum playing together for the first time, Zip hosting a Perlon 30th-anniversary showcase, and Out Of Place Artefacts The Band with Barker, Peryl, Rødhåd and VRIL. The main festival runs 28 July to 1 August 2027, with its full lineup due in January.",
+      "portugal": false,
+      "image": "https://static.ra.co/images/news/2026/dmf26-jeffmillsatdawn-alexheuvink.jpg"
+    },
+    {
+      "title": "Lyon festival Nuits Sonores unveils first names for 2027",
+      "url": "https://ra.co/news/86523",
+      "source": "Resident Advisor",
+      "published": "2026-12-03T11:30:00Z",
+      "summary": "Nuits Sonores runs 5 to 9 May 2027 across venues in Lyon. The first names include Moodymann, Overmono, Adam Beyer, KI/KI and Modeselektor, plus DJ Hell b2b Marcel Dettmann and The Bug vs. Ghost Dubs. The festival will also mark 20 years of Ilian Tape with Skee Mask b2b Zenker Brothers and Commodo b2b Gantz.",
+      "portugal": false,
+      "image": "https://static.ra.co/images/news/2026/mixcollage-03-dec-2026-12-18-pm-204.jpg"
+    },
+    {
+      "title": "DJ MARIA. announces new label, Satelles Records",
+      "url": "https://ra.co/news/86522",
+      "source": "Resident Advisor",
+      "published": "2026-12-03T15:00:00Z",
+      "summary": "DJ MARIA. is launching Satelles Records with a party at Tokyo club WOMB on 28 December, and the first release is planned for April. Profits from music sales will go to environmental organisations and projects. No roster has been announced yet.",
+      "portugal": false,
+      "image": "https://static.ra.co/images/news/2026/mixcollage-03-dec-2026-03-31-pm-8581.jpg"
+    },
+    {
+      "title": "Copenhagen festival KUNE unveils first names for 2027",
+      "url": "https://ra.co/news/86519",
+      "source": "Resident Advisor",
+      "published": "2026-12-03T09:00:00Z",
+      "summary": "KUNE, held on the island of Ungdomsøen about half an hour from Copenhagen, has announced its first 2027 names. The DJs include Andy Martin, Aurora Halal, Ekkel, Lawrence and Sugar Free, and Innersha, Mikkel Rev, Pridi and Sindh will play live. The article does not give 2027 dates.",
+      "portugal": false,
+      "image": "https://static.ra.co/images/news/2026/kunefest.png"
+    },
     {
       "title": "Art Haus Club vai fechar portas no final do ano",
       "url": "https://acabine.pt/2026/12/art-haus-club-vai-fechar-portas-no-final-do-ano/",

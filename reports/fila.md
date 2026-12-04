@@ -1,34 +1,34 @@
 # HARDMAG: fila de posts
 
-Atualizado sexta, 04/12, 01:27 (hora de Lisboa). Cada post é escrito, revisado pelo editor-chefe, renderizado e testado na API do Instagram até 2 dias antes do horário. No horário, só é publicado.
+Atualizado sexta, 04/12, 08:26 (hora de Lisboa). Cada post é escrito, revisado pelo editor-chefe, renderizado e testado na API do Instagram até 2 dias antes do horário. No horário, só é publicado.
 
 **Prontos:** 1 · **Horários ainda sem post (próximas 24 h):** sexta, 04/12, 12:14 Almoço, sexta, 04/12, 14:57 Artistas, sexta, 04/12, 19:39 Cena, sexta, 04/12, 22:40 Noite, sábado, 05/12, 09:06 Notícias PT, sábado, 05/12, 12:21 Almoço, sábado, 05/12, 15:17 Artistas, sábado, 05/12, 19:33 Cena, sábado, 05/12, 22:34 Noite
 
 ## Próximos
 ### sexta, 04/12, 08:47 · Notícias PT · ✅ pronto
-**Art Haus Club to close its doors at year's end** (news)
+**Lisbon promoter YYY Music launches label with DJ Dextro** (news)
 
-<img src="https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-12-04/2026-12-04-art-haus-club-to-close-its-doors-at-years-end-1.jpg" width="260"> <img src="https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-12-04/2026-12-04-art-haus-club-to-close-its-doors-at-years-end-2.jpg" width="130">
+<img src="https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-12-04/2026-12-04-lisbon-promoter-yyy-music-launches-label-with-dj-d-1.jpg" width="260"> <img src="https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-12-04/2026-12-04-lisbon-promoter-yyy-music-launches-label-with-dj-d-2.jpg" width="130">
 
 <details><summary>Legenda</summary>
 
 ```
-One Lisbon door shuts at the end of the year: Art Haus Club is closing.
+A Lisbon crew that has booked Cleric and Phil Berg alongside local DJs now puts out its own records.
 
-That's the news from A Cabine. The Lisbon promoter now has a label arm too, and it will use it to keep pushing techno.
+YYY Music's first release is 'Ecos da Noite Passada', a four-track EP by member DJ Dextro, on Bandcamp only for now. For Lisbon, that means a promoter giving one of its own a home on record, not just a slot on the bill.
 
-Our take: losing a room hurts the noite, but a label keeps the sound going long after the last closing track.
+Our take: Dextro's 2026 ran across five labels, from CLR to X-IZE. Opening the label with him isn't testing the water. It sets the bar on day one.
 
-Full story → hardmag.pt/news/2026-12-04-art-haus-club-to-close-its-doors-at-years-end/ (link in bio)
+Full story → hardmag.pt/news/2026-12-04-lisbon-promoter-yyy-music-launches-label-with-dj-d/ (link in bio)
 
 Source: A Cabine
 📸 via A Cabine
 
-#techno #lisbon #lisboa #clubculture #portugal
+#techno #lisbon #lisboa #portugaltechno #yyymusic
 ```
 </details>
 
-Verificado: caption ok (486 chars, 5 hashtags, 0 mentions) · 2 slide(s) online · video online · story online · website article ok · Instagram accepted the post (with motion cover) · Instagram accepted the story
+Verificado: caption ok (661 chars, 5 hashtags, 0 mentions) · 2 slide(s) online · story online · website article ok · Instagram accepted the post · Instagram accepted the story
 
 
 ## Recentes
