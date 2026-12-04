@@ -1,8 +1,8 @@
 # HARDMAG: fila de posts
 
-Atualizado quinta, 03/12, 21:47 (hora de Lisboa). Cada post é escrito, revisado pelo editor-chefe, renderizado e testado na API do Instagram até 2 dias antes do horário. No horário, só é publicado.
+Atualizado sexta, 04/12, 00:07 (hora de Lisboa). Cada post é escrito, revisado pelo editor-chefe, renderizado e testado na API do Instagram até 2 dias antes do horário. No horário, só é publicado.
 
-**Prontos:** 1 · **Horários ainda sem post (próximas 24 h):** sexta, 04/12, 08:47 Notícias PT, sexta, 04/12, 12:14 Almoço, sexta, 04/12, 14:57 Artistas, sexta, 04/12, 19:39 Cena, sexta, 04/12, 22:40 Noite
+**Prontos:** 1 · **Horários ainda sem post (próximas 24 h):** sexta, 04/12, 08:47 Notícias PT, sexta, 04/12, 12:14 Almoço, sexta, 04/12, 14:57 Artistas, sexta, 04/12, 19:39 Cena, sexta, 04/12, 22:40 Noite, sábado, 05/12, 09:06 Notícias PT, sábado, 05/12, 12:21 Almoço, sábado, 05/12, 15:17 Artistas, sábado, 05/12, 19:33 Cena, sábado, 05/12, 22:34 Noite
 
 ## Próximos
 ### quinta, 03/12, 22:46 · Noite · ✅ pronto
@@ -37,7 +37,7 @@ Verificado: caption ok (965 chars, 6 hashtags, 0 mentions) · 1 slide(s) online 
 
 
 ## Recentes
-### quinta, 03/12, 19:45 · Cena · 📲 no telemóvel
+### quinta, 03/12, 19:45 · Cena · 📤 publicado
 **Steinberg gives away five vintage VSTs for free** (news)
 
 <img src="https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-12-03/2026-12-03-steinberg-gives-away-five-vintage-vsts-for-free-1.jpg" width="260"> <img src="https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-12-03/2026-12-03-steinberg-gives-away-five-vintage-vsts-for-free-2.jpg" width="130"> <img src="https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-12-03/2026-12-03-steinberg-gives-away-five-vintage-vsts-for-free-3.jpg" width="130"> <img src="https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-12-03/2026-12-03-steinberg-gives-away-five-vintage-vsts-for-free-4.jpg" width="130"> <img src="https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-12-03/2026-12-03-steinberg-gives-away-five-vintage-vsts-for-free-5.jpg" width="130">
@@ -60,7 +60,7 @@ Source: 5 Mag
 ```
 </details>
 
-Verificado: caption ok (840 chars, 6 hashtags, 0 mentions) · 5 slide(s) online · story online · website article ok · Instagram accepted the post · Instagram accepted the story
+Verificado: caption ok (840 chars, 6 hashtags, 0 mentions) · 5 slide(s) online · story online · website article ok · Instagram accepted the post · Instagram accepted the story · [ver no Instagram](https://www.instagram.com/hardmag.news/)
 
 ### quinta, 03/12, 14:47 · Artistas · 📤 publicado
 **HORST cancels club season, says Brussels refused 24 hours** (news)
