@@ -1,11 +1,35 @@
 # HARDMAG: fila de posts
 
-Atualizado sexta, 04/12, 00:46 (hora de Lisboa). Cada post é escrito, revisado pelo editor-chefe, renderizado e testado na API do Instagram até 2 dias antes do horário. No horário, só é publicado.
+Atualizado sexta, 04/12, 01:27 (hora de Lisboa). Cada post é escrito, revisado pelo editor-chefe, renderizado e testado na API do Instagram até 2 dias antes do horário. No horário, só é publicado.
 
-**Prontos:** 0 · **Horários ainda sem post (próximas 24 h):** sexta, 04/12, 08:47 Notícias PT, sexta, 04/12, 12:14 Almoço, sexta, 04/12, 14:57 Artistas, sexta, 04/12, 19:39 Cena, sexta, 04/12, 22:40 Noite, sábado, 05/12, 09:06 Notícias PT, sábado, 05/12, 12:21 Almoço, sábado, 05/12, 15:17 Artistas, sábado, 05/12, 19:33 Cena, sábado, 05/12, 22:34 Noite
+**Prontos:** 1 · **Horários ainda sem post (próximas 24 h):** sexta, 04/12, 12:14 Almoço, sexta, 04/12, 14:57 Artistas, sexta, 04/12, 19:39 Cena, sexta, 04/12, 22:40 Noite, sábado, 05/12, 09:06 Notícias PT, sábado, 05/12, 12:21 Almoço, sábado, 05/12, 15:17 Artistas, sábado, 05/12, 19:33 Cena, sábado, 05/12, 22:34 Noite
 
 ## Próximos
-_Nada na fila agora._
+### sexta, 04/12, 08:47 · Notícias PT · ✅ pronto
+**Art Haus Club to close its doors at year's end** (news)
+
+<img src="https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-12-04/2026-12-04-art-haus-club-to-close-its-doors-at-years-end-1.jpg" width="260"> <img src="https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-12-04/2026-12-04-art-haus-club-to-close-its-doors-at-years-end-2.jpg" width="130">
+
+<details><summary>Legenda</summary>
+
+```
+One Lisbon door shuts at the end of the year: Art Haus Club is closing.
+
+That's the news from A Cabine. The Lisbon promoter now has a label arm too, and it will use it to keep pushing techno.
+
+Our take: losing a room hurts the noite, but a label keeps the sound going long after the last closing track.
+
+Full story → hardmag.pt/news/2026-12-04-art-haus-club-to-close-its-doors-at-years-end/ (link in bio)
+
+Source: A Cabine
+📸 via A Cabine
+
+#techno #lisbon #lisboa #clubculture #portugal
+```
+</details>
+
+Verificado: caption ok (486 chars, 5 hashtags, 0 mentions) · 2 slide(s) online · video online · story online · website article ok · Instagram accepted the post (with motion cover) · Instagram accepted the story
+
 
 ## Recentes
 ### quinta, 03/12, 22:46 · Noite · 📤 publicado

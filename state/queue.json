@@ -5165,5 +5165,77 @@
     "reminded": true,
     "igMediaId": "18168830863492461",
     "publishedAt": "2026-12-04T00:46:21.885Z"
+  },
+  {
+    "key": "2026-12-04-pt-news",
+    "day": "2026-12-04",
+    "slot": "pt-news",
+    "at": "2026-12-04T08:47:00.000Z",
+    "status": "ready",
+    "preparedAt": "2026-12-04T01:25:15.193Z",
+    "headline": "Art Haus Club to close its doors at year's end",
+    "kind": "news",
+    "urls": [
+      "https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-12-04/2026-12-04-art-haus-club-to-close-its-doors-at-years-end-1.jpg",
+      "https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-12-04/2026-12-04-art-haus-club-to-close-its-doors-at-years-end-2.jpg"
+    ],
+    "videoUrl": "https://cdn.jsdelivr.net/gh/lukas0512/hardmag@media/media/2026-12-04/2026-12-04-art-haus-club-to-close-its-doors-at-years-end-1.mp4",
+    "storyUrl": "https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-12-04/2026-12-04-art-haus-club-to-close-its-doors-at-years-end-story.jpg",
+    "caption": "One Lisbon door shuts at the end of the year: Art Haus Club is closing.\n\nThat's the news from A Cabine. The Lisbon promoter now has a label arm too, and it will use it to keep pushing techno.\n\nOur take: losing a room hurts the noite, but a label keeps the sound going long after the last closing track.\n\nFull story → hardmag.pt/news/2026-12-04-art-haus-club-to-close-its-doors-at-years-end/ (link in bio)\n\nSource: A Cabine\n📸 via A Cabine\n\n#techno #lisbon #lisboa #clubculture #portugal",
+    "handles": [],
+    "article": {
+      "slug": "2026-12-04-art-haus-club-to-close-its-doors-at-years-end",
+      "kicker": "CLUB CULTURE",
+      "headline": "Art Haus Club to close its doors at year's end",
+      "highlight": [
+        "Art Haus Club"
+      ],
+      "standfirst": "Art Haus Club will close its doors at the end of the year, Portuguese music outlet A Cabine reports.",
+      "body": [
+        "Art Haus Club will close its doors at the end of the year, Portuguese music outlet A Cabine reports.",
+        "The closing doesn't mean the Lisbon promoter is leaving techno. According to the report, Art Haus Club now has an editorial arm, which in practice means a label. It plans to use it to keep pushing techno music.",
+        "So the story has two parts. The doors close at the end of the year, and the project moves into releasing music. A Cabine describes the label as a way for the promoter to continue its investment in techno.",
+        "For Lisbon's dancefloors, every closing in a city's club map counts. Each room that goes means one less place for local DJs to play and for ravers to find a pista on a weekend. That's why a promoter keeping a foothold in the scene through a label matters to the people who follow it.",
+        "HARDMAG will keep following Art Haus Club as its final months as a club and its new label activity play out. We'll report on both as more information comes out from the promoter and from A Cabine."
+      ],
+      "source": "A Cabine",
+      "sourceUrl": "https://acabine.pt/2026/12/art-haus-club-vai-fechar-portas-no-final-do-ano/",
+      "image": "https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-12-04/2026-12-04-art-haus-club-to-close-its-doors-at-years-end.jpg",
+      "hashtags": [
+        "techno",
+        "lisbon",
+        "lisboa",
+        "clubculture",
+        "portugal"
+      ],
+      "issue": 74,
+      "points": [],
+      "beat": "pt",
+      "heat": 7,
+      "quality": {
+        "interest": 7,
+        "accuracy": 8,
+        "hook": 5
+      },
+      "slot": "pt-news"
+    },
+    "posted": {
+      "id": "f27af03d9d12",
+      "url": "https://acabine.pt/2026/12/art-haus-club-vai-fechar-portas-no-final-do-ano/",
+      "title": "Art Haus Club vai fechar portas no final do ano",
+      "headline": "Art Haus Club to close its doors at year's end",
+      "source": "A Cabine",
+      "slug": "2026-12-04-art-haus-club-to-close-its-doors-at-years-end"
+    },
+    "storyAt": "2026-12-03T15:21:13.000Z",
+    "checks": [
+      "caption ok (486 chars, 5 hashtags, 0 mentions)",
+      "2 slide(s) online",
+      "video online",
+      "story online",
+      "website article ok",
+      "Instagram accepted the post (with motion cover)",
+      "Instagram accepted the story"
+    ]
   }
 ]
