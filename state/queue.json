@@ -5591,7 +5591,7 @@
     "day": "2026-12-05",
     "slot": "pt-scene",
     "at": "2026-12-05T19:33:00.000Z",
-    "status": "ready",
+    "status": "manual",
     "preparedAt": "2026-12-05T20:13:29.473Z",
     "headline": "YouTube cuts fully AI tracks, hunts voice clones",
     "kind": "news",
@@ -5660,7 +5660,9 @@
     ],
     "previewMsgId": 350,
     "previewFor": "2026-12-05T20:13:29.473Z",
-    "reminded": true
+    "reminded": true,
+    "manualSentAt": "2026-12-05T21:34:51.960Z",
+    "issue": 17
   },
   {
     "key": "2026-12-05-pt-night",
