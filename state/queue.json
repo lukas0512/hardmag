@@ -1,71 +1,5 @@
 [
   {
-    "key": "2026-11-21-pt-news",
-    "day": "2026-11-21",
-    "slot": "pt-news",
-    "at": "2026-11-21T08:50:00.000Z",
-    "status": "skipped",
-    "preparedAt": "2026-11-21T16:40:14.025Z",
-    "headline": "(sem post: pausa)",
-    "kind": "news",
-    "urls": [],
-    "caption": "",
-    "handles": [],
-    "article": {
-      "slug": "",
-      "kicker": "",
-      "headline": "(sem post: pausa)",
-      "highlight": [],
-      "standfirst": "",
-      "body": [],
-      "source": "",
-      "sourceUrl": "",
-      "hashtags": []
-    },
-    "posted": {
-      "id": "",
-      "url": "",
-      "title": "",
-      "headline": "(sem post: pausa)",
-      "source": "",
-      "slug": ""
-    },
-    "checks": []
-  },
-  {
-    "key": "2026-11-21-pt-artists",
-    "day": "2026-11-21",
-    "slot": "pt-artists",
-    "at": "2026-11-21T13:30:00.000Z",
-    "status": "skipped",
-    "preparedAt": "2026-11-21T16:40:14.025Z",
-    "headline": "Arca, Justice and Fcukers land on the GTA VI album (publicado à mão)",
-    "kind": "news",
-    "urls": [],
-    "caption": "",
-    "handles": [],
-    "article": {
-      "slug": "",
-      "kicker": "",
-      "headline": "Arca, Justice and Fcukers land on the GTA VI album (publicado à mão)",
-      "highlight": [],
-      "standfirst": "",
-      "body": [],
-      "source": "",
-      "sourceUrl": "",
-      "hashtags": []
-    },
-    "posted": {
-      "id": "",
-      "url": "",
-      "title": "",
-      "headline": "Arca, Justice and Fcukers land on the GTA VI album (publicado à mão)",
-      "source": "",
-      "slug": ""
-    },
-    "checks": []
-  },
-  {
     "key": "2026-11-21-pt-scene",
     "day": "2026-11-21",
     "slot": "pt-scene",
@@ -5639,5 +5573,79 @@
     ],
     "previewMsgId": 341,
     "previewFor": "2026-12-05T07:53:13.230Z"
+  },
+  {
+    "key": "2026-12-05-pt-artists",
+    "day": "2026-12-05",
+    "slot": "pt-artists",
+    "at": "2026-12-05T15:17:00.000Z",
+    "status": "ready",
+    "preparedAt": "2026-12-05T16:46:37.210Z",
+    "headline": "Club Kid: A24's party-promoter film previews in Portugal",
+    "kind": "news",
+    "urls": [
+      "https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-12-05/2026-12-05-club-kid-a24s-party-promoter-film-previews-in-port-1.jpg",
+      "https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-12-05/2026-12-05-club-kid-a24s-party-promoter-film-previews-in-port-2.jpg"
+    ],
+    "videoUrl": "https://cdn.jsdelivr.net/gh/lukas0512/hardmag@media/media/2026-12-05/2026-12-05-club-kid-a24s-party-promoter-film-previews-in-port-1.mp4",
+    "storyUrl": "https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-12-05/2026-12-05-club-kid-a24s-party-promoter-film-previews-in-port-story.jpg",
+    "caption": "A New York party promoter, a ten-year-old son he never knew about, and 15 Portuguese cinemas tomorrow.\n\nClub Kid, Jordan Firstman's new film on A24, is set in the heart of New York nightlife, and the promoter is the main character, not someone in the background. It previews across Portugal on Sunday, 6 December, with more special screenings before the national release on 10 December. It's pitched as irreverent, funny and surprisingly moving.\n\nHARDMAG's take: for once the person running the night gets the lead role. That alone is worth a Sunday ticket.\n\nFull story → hardmag.pt/news/2026-12-05-club-kid-a24s-party-promoter-film-previews-in-port/ (link in bio)\n\nSource: @comunidadeculturaearte\n📸 TKA201, CC BY-SA 4.0, via Wikimedia Commons\n\n#clubculture #nightlife #a24 #clubkid #newyorknightlife #portugal",
+    "handles": [],
+    "article": {
+      "slug": "2026-12-05-club-kid-a24s-party-promoter-film-previews-in-port",
+      "kicker": "CLUB CULTURE",
+      "headline": "Club Kid: A24's party-promoter film previews in Portugal",
+      "highlight": [
+        "Club Kid"
+      ],
+      "standfirst": "Jordan Firstman's Club Kid is set in the heart of New York nightlife: a party promoter's life turns upside down when he finds out he has a ten-year-old son.",
+      "body": [
+        "Club Kid, Jordan Firstman's film set in the heart of New York nightlife, reaches Portuguese screens before its official release. Preview screenings take place this Sunday, 6 December, in 15 cinemas run by different exhibitors. More special screenings follow around the country before the national release on 10 December.",
+        "The premise puts a club figure at the centre of the story. A New York party promoter's life turns upside down when he finds out he has a ten-year-old son. The film is pitched as irreverent, funny and surprisingly moving.",
+        "For a club-culture audience, that's the draw: the lead character's world is the night itself, not a backdrop for someone else's story.",
+        "Club Kid is described as one of the breakout films of the Cannes Film Festival and one of the most talked-about American independent films of the year.",
+        "It is part of the A24 catalogue. In just over a decade, the American independent producer and distributor has become one of the most influential names in contemporary cinema, with titles including Moonlight, Everything Everywhere All at Once and Past Lives. The studio is known for backing new voices and irreverent stories, and for drawing younger audiences in particular.",
+        "Key dates: preview screenings in 15 cinemas on Sunday, 6 December, more special screenings after that, and the national release on 10 December."
+      ],
+      "source": "Comunidade Cultura e Arte",
+      "sourceUrl": "https://comunidadeculturaearte.com/club-kid-de-jordan-firstman-chega-antecipadamente-aos-cinemas-portugueses-ja-este-domingo/",
+      "image": "https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-12-05/2026-12-05-club-kid-a24s-party-promoter-film-previews-in-port-wiki.jpg",
+      "hashtags": [
+        "clubculture",
+        "nightlife",
+        "a24",
+        "clubkid",
+        "newyorknightlife",
+        "portugal"
+      ],
+      "issue": 80,
+      "points": [],
+      "beat": "pt",
+      "heat": 4,
+      "quality": {
+        "interest": 6,
+        "accuracy": 8,
+        "hook": 7
+      },
+      "slot": "pt-artists"
+    },
+    "posted": {
+      "id": "f26274111d71",
+      "url": "https://comunidadeculturaearte.com/club-kid-de-jordan-firstman-chega-antecipadamente-aos-cinemas-portugueses-ja-este-domingo/",
+      "title": "“Club Kid”, de Jordan Firstman, chega antecipadamente aos cinemas portugueses já este domingo",
+      "headline": "Club Kid: A24's party-promoter film previews in Portugal",
+      "source": "Comunidade Cultura e Arte",
+      "slug": "2026-12-05-club-kid-a24s-party-promoter-film-previews-in-port"
+    },
+    "storyAt": "2026-12-04T17:40:28.000Z",
+    "checks": [
+      "caption ok (811 chars, 6 hashtags, 1 mentions)",
+      "2 slide(s) online",
+      "video online",
+      "story online",
+      "website article ok",
+      "Instagram accepted the post (with motion cover)",
+      "Instagram accepted the story"
+    ]
   }
 ]

@@ -1,8 +1,8 @@
 # HARDMAG: fila de posts
 
-Atualizado sábado, 05/12, 07:53 (hora de Lisboa). Cada post é escrito, revisado pelo editor-chefe, renderizado e testado na API do Instagram até 2 dias antes do horário. No horário, só é publicado.
+Atualizado sábado, 05/12, 16:47 (hora de Lisboa). Cada post é escrito, revisado pelo editor-chefe, renderizado e testado na API do Instagram até 2 dias antes do horário. No horário, só é publicado.
 
-**Prontos:** 2 · **Horários ainda sem post (próximas 24 h):** sábado, 05/12, 12:21 Almoço, sábado, 05/12, 15:17 Artistas, sábado, 05/12, 19:33 Cena, sábado, 05/12, 22:34 Noite, domingo, 06/12, 08:44 Notícias PT, domingo, 06/12, 12:28 Almoço, domingo, 06/12, 14:56 Artistas, domingo, 06/12, 19:37 Cena, domingo, 06/12, 22:38 Noite
+**Prontos:** 3 · **Horários ainda sem post (próximas 24 h):** sábado, 05/12, 19:33 Cena, sábado, 05/12, 22:34 Noite, domingo, 06/12, 08:44 Notícias PT, domingo, 06/12, 12:28 Almoço, domingo, 06/12, 14:56 Artistas, domingo, 06/12, 19:37 Cena, domingo, 06/12, 22:38 Noite
 
 ## Próximos
 ### sexta, 04/12, 22:40 · Noite · ✅ pronto
@@ -56,6 +56,31 @@ Source: @mixmag
 </details>
 
 Verificado: caption ok (447 chars, 5 hashtags, 2 mentions) · 2 slide(s) online · video online · story online · website article ok · Instagram accepted the post (with motion cover) · Instagram accepted the story
+
+### sábado, 05/12, 15:17 · Artistas · ✅ pronto
+**Club Kid: A24's party-promoter film previews in Portugal** (news)
+
+<img src="https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-12-05/2026-12-05-club-kid-a24s-party-promoter-film-previews-in-port-1.jpg" width="260"> <img src="https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-12-05/2026-12-05-club-kid-a24s-party-promoter-film-previews-in-port-2.jpg" width="130">
+
+<details><summary>Legenda</summary>
+
+```
+A New York party promoter, a ten-year-old son he never knew about, and 15 Portuguese cinemas tomorrow.
+
+Club Kid, Jordan Firstman's new film on A24, is set in the heart of New York nightlife, and the promoter is the main character, not someone in the background. It previews across Portugal on Sunday, 6 December, with more special screenings before the national release on 10 December. It's pitched as irreverent, funny and surprisingly moving.
+
+HARDMAG's take: for once the person running the night gets the lead role. That alone is worth a Sunday ticket.
+
+Full story → hardmag.pt/news/2026-12-05-club-kid-a24s-party-promoter-film-previews-in-port/ (link in bio)
+
+Source: @comunidadeculturaearte
+📸 TKA201, CC BY-SA 4.0, via Wikimedia Commons
+
+#clubculture #nightlife #a24 #clubkid #newyorknightlife #portugal
+```
+</details>
+
+Verificado: caption ok (811 chars, 6 hashtags, 1 mentions) · 2 slide(s) online · video online · story online · website article ok · Instagram accepted the post (with motion cover) · Instagram accepted the story
 
 
 ## Recentes
