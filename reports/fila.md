@@ -1,35 +1,10 @@
 # HARDMAG: fila de posts
 
-Atualizado sexta, 04/12, 19:23 (hora de Lisboa). Cada post é escrito, revisado pelo editor-chefe, renderizado e testado na API do Instagram até 2 dias antes do horário. No horário, só é publicado.
+Atualizado sábado, 05/12, 00:01 (hora de Lisboa). Cada post é escrito, revisado pelo editor-chefe, renderizado e testado na API do Instagram até 2 dias antes do horário. No horário, só é publicado.
 
-**Prontos:** 2 · **Horários ainda sem post (próximas 24 h):** sábado, 05/12, 09:06 Notícias PT, sábado, 05/12, 12:21 Almoço, sábado, 05/12, 15:17 Artistas, sábado, 05/12, 19:33 Cena, sábado, 05/12, 22:34 Noite
+**Prontos:** 1 · **Horários ainda sem post (próximas 24 h):** sábado, 05/12, 09:06 Notícias PT, sábado, 05/12, 12:21 Almoço, sábado, 05/12, 15:17 Artistas, sábado, 05/12, 19:33 Cena, sábado, 05/12, 22:34 Noite, domingo, 06/12, 08:44 Notícias PT, domingo, 06/12, 12:28 Almoço, domingo, 06/12, 14:56 Artistas, domingo, 06/12, 19:37 Cena, domingo, 06/12, 22:38 Noite
 
 ## Próximos
-### sexta, 04/12, 19:39 · Cena · ✅ pronto
-**Burial drops 'Shy Occult' and 'Laters' on Hyperdub** (news)
-
-<img src="https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-12-04/2026-12-04-burial-drops-shy-occult-and-laters-on-hyperdub-1.jpg" width="260"> <img src="https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-12-04/2026-12-04-burial-drops-shy-occult-and-laters-on-hyperdub-2.jpg" width="130">
-
-<details><summary>Legenda</summary>
-
-```
-'Shy Occult' and 'Laters': two new Burial tracks on Hyperdub, out now.
-
-The surprise double-single is streaming today. A vinyl release is scheduled for March.
-
-HARDMAG's take: new Burial music is an event in itself, whatever tempo you dance to.
-
-Full story → hardmag.pt/news/2026-12-04-burial-drops-shy-occult-and-laters-on-hyperdub/ (link in bio)
-
-Source: @mixmag
-📸 via @mixmag
-
-#burial #hyperdub #vinyl #newmusic #electronicmusic
-```
-</details>
-
-Verificado: caption ok (432 chars, 5 hashtags, 2 mentions) · 2 slide(s) online · video online · story online · website article ok · Instagram accepted the post (with motion cover) · Instagram accepted the story
-
 ### sexta, 04/12, 22:40 · Noite · ✅ pronto
 **Bouncy: guilty pleasure or the future?** (poll)
 
@@ -59,6 +34,31 @@ Verificado: caption ok (883 chars, 6 hashtags, 0 mentions) · 1 slide(s) online 
 
 
 ## Recentes
+### sexta, 04/12, 19:39 · Cena · ⌛ expirou
+**Burial drops 'Shy Occult' and 'Laters' on Hyperdub** (news)
+
+<img src="https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-12-04/2026-12-04-burial-drops-shy-occult-and-laters-on-hyperdub-1.jpg" width="260"> <img src="https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-12-04/2026-12-04-burial-drops-shy-occult-and-laters-on-hyperdub-2.jpg" width="130">
+
+<details><summary>Legenda</summary>
+
+```
+'Shy Occult' and 'Laters': two new Burial tracks on Hyperdub, out now.
+
+The surprise double-single is streaming today. A vinyl release is scheduled for March.
+
+HARDMAG's take: new Burial music is an event in itself, whatever tempo you dance to.
+
+Full story → hardmag.pt/news/2026-12-04-burial-drops-shy-occult-and-laters-on-hyperdub/ (link in bio)
+
+Source: @mixmag
+📸 via @mixmag
+
+#burial #hyperdub #vinyl #newmusic #electronicmusic
+```
+</details>
+
+Verificado: caption ok (432 chars, 5 hashtags, 2 mentions) · 2 slide(s) online · video online · story online · website article ok · Instagram accepted the post (with motion cover) · Instagram accepted the story
+
 ### sexta, 04/12, 14:57 · Artistas · 📤 publicado
 **Boa Viagem goes "Diving Into 2027" in Almada pool** (news)
 
@@ -237,29 +237,4 @@ Full story → hardmag.pt/news/2026-12-03-3-things-you-didnt-know-about-pete-tha
 </details>
 
 Verificado: caption ok (921 chars, 7 hashtags, 1 mentions) · 5 slide(s) online · video online · story online · website article ok · Instagram accepted the post (with motion cover) · Instagram accepted the story · [ver no Instagram](https://www.instagram.com/hardmag.news/)
-
-### quinta, 03/12, 09:09 · Notícias PT · 📤 publicado
-**ZABRA maps Lisbon's extinct cultural spaces since 2016** (news)
-
-<img src="https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-12-03/2026-12-03-zabra-maps-lisbons-extinct-cultural-spaces-since-2-1.jpg" width="260"> <img src="https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-12-03/2026-12-03-zabra-maps-lisbons-extinct-cultural-spaces-since-2-2.jpg" width="130">
-
-<details><summary>Legenda</summary>
-
-```
-Since 2016, Lisbon has been losing cultural spaces. ZABRA has put them on a map.
-
-Lisboa Extinta charts the cultural spaces that have died out in the city over the past decade. Rimas e Batidas ran the piece under the line "Resistir para não desaparecer": resist so as not to disappear.
-
-HARDMAG's take: a pista is only as alive as the rooms that hold it. A map of the ones Lisbon has already lost is a warning about the ones still open.
-
-Full story → hardmag.pt/news/2026-12-03-zabra-maps-lisbons-extinct-cultural-spaces-since-2/ (link in bio)
-
-Source: @rimasebatidas
-📸 via @rimasebatidas
-
-#lisboa #lisboaextinta #lisbon #clubculture #nightlife #portugal
-```
-</details>
-
-Verificado: caption ok (655 chars, 6 hashtags, 2 mentions) · 2 slide(s) online · video online · story online · website article ok · Instagram accepted the post (with motion cover) · Instagram accepted the story · [ver no Instagram](https://www.instagram.com/hardmag.news/)
 
