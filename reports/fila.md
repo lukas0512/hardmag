@@ -1,8 +1,8 @@
 # HARDMAG: fila de posts
 
-Atualizado sábado, 05/12, 20:16 (hora de Lisboa). Cada post é escrito, revisado pelo editor-chefe, renderizado e testado na API do Instagram até 2 dias antes do horário. No horário, só é publicado.
+Atualizado sábado, 05/12, 20:25 (hora de Lisboa). Cada post é escrito, revisado pelo editor-chefe, renderizado e testado na API do Instagram até 2 dias antes do horário. No horário, só é publicado.
 
-**Prontos:** 1 · **Horários ainda sem post (próximas 24 h):** sábado, 05/12, 22:34 Noite, domingo, 06/12, 08:44 Notícias PT, domingo, 06/12, 12:28 Almoço, domingo, 06/12, 14:56 Artistas, domingo, 06/12, 19:37 Cena, domingo, 06/12, 22:38 Noite
+**Prontos:** 2 · **Horários ainda sem post (próximas 24 h):** domingo, 06/12, 08:44 Notícias PT, domingo, 06/12, 12:28 Almoço, domingo, 06/12, 14:56 Artistas, domingo, 06/12, 19:37 Cena, domingo, 06/12, 22:38 Noite
 
 ## Próximos
 ### sábado, 05/12, 19:33 · Cena · ✅ pronto
@@ -29,6 +29,33 @@ Source: @musicbizworldwide
 </details>
 
 Verificado: caption ok (828 chars, 5 hashtags, 1 mentions) · 2 slide(s) online · video online · story online · website article ok · Instagram accepted the post (with motion cover) · Instagram accepted the story
+
+### sábado, 05/12, 22:34 · Noite · ✅ pronto
+**GTA VI: Justice drop 'Ambulance Ride', 'Speedboat Sunset'** (news)
+
+<img src="https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-12-05/2026-12-05-gta-vi-justice-drop-ambulance-ride-speedboat-sunse-1.jpg" width="260"> <img src="https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-12-05/2026-12-05-gta-vi-justice-drop-ambulance-ride-speedboat-sunse-2.jpg" width="130"> <img src="https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-12-05/2026-12-05-gta-vi-justice-drop-ambulance-ride-speedboat-sunse-3.jpg" width="130"> <img src="https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-12-05/2026-12-05-gta-vi-justice-drop-ambulance-ride-speedboat-sunse-4.jpg" width="130"> <img src="https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-12-05/2026-12-05-gta-vi-justice-drop-ambulance-ride-speedboat-sunse-5.jpg" width="130">
+
+<details><summary>Legenda</summary>
+
+```
+@etjusticepourtous just shared two more GTA VI instrumentals: 'Ambulance Ride' and 'Speedboat Sunset'.
+
+The first is a fast, white-knuckle cue for an early mission. The second is a slow synth drift that fans already caught in the artwork reveal and in Netflix's GTA VI: An Extended Look. Both join 'Pusher', Justice's first-ever collab with Gesaffelstein, and the opening song 'Starting From Zero', sung by Michael McDonald.
+
+Grand Theft Auto VI: Original Score is out Friday December 11 via Because Music, Ed Banger and Rockstar Games on 2xCD and 3xLP (limited crystal clear or standard black). You get 30 tracks, plus bonus digital tracks that make up a 3-hour suite of material from the game.
+
+HARDMAG's take: the duo behind 'Waters of Nazareth' now scores the biggest game around, and the Gesaffelstein track is the one club heads should dig for.
+
+Full story → hardmag.pt/news/2026-12-05-gta-vi-justice-drop-ambulance-ride-speedboat-sunse/ (link in bio)
+
+Source: Rave Jungle
+📸 via Rave Jungle
+
+#justice #edbanger #gesaffelstein #gta6 #frenchtouch #electronicmusic
+```
+</details>
+
+Verificado: caption ok (1068 chars, 6 hashtags, 1 mentions) · 5 slide(s) online · video online · story online · website article ok · Instagram accepted the post (with motion cover) · Instagram accepted the story
 
 
 ## Recentes
