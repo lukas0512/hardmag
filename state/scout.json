@@ -1,13 +1,40 @@
 {
-  "lastRun": "2026-12-05T19:57:44.566Z",
-  "trends": "braga - arouca (1000+), barcelona - celta de vigo (1000+), brentford - city (500+), nidal hasan (100+), drake (100+), bruna gomes (500+), russia guerra (100+), classificações de manchester united x coventry city (2000+), salário (1000+), gonçalo paciência (200+)",
+  "lastRun": "2026-12-05T23:40:41.428Z",
+  "trends": "tv 7 dias (100+), joão moutinho (100+), chicago med (100+), city (100+), fortnite status (2000+), totti (200+), classificações de barcelona x celta de vigo (1000+), sara curtis (500+), adesanya (500+), napoli - lecce (100+)",
   "stories": [
+    {
+      "title": "Francisco Monteiro \"atira-se\" a Kiko is Hot em publicação de Tânia Laranjo: \"O problema…\"",
+      "url": "https://www.hiper.fm/francisco-monteiro-atira-se-a-kiko-is-hot-em-publicacao-de-tania-laranjo-o-problema/",
+      "source": "Hiper FM",
+      "published": "2026-12-05T21:16:07.000Z",
+      "summary": "Kiko is Hot's booking for a DJ set at Coimbra's New Year's Eve party is under fire over an alleged €20,000 fee paid with public money. The city council has not confirmed the amount, and the article itself gives no figure. CMTV journalist Tânia Laranjo said the fee and the contract can be debated ('O dinheiro é público e não cai do céu') but that some of the criticism had become homophobic. Commentator Francisco Monteiro replied in her comments that 'o problema é o Kiko fazer com os outros aquilo que detesta que façam com ele'. On 5 December Kiko posted on Instagram about his career, writing 'Não sou o melhor DJ do mundo'.",
+      "portugal": true,
+      "image": "https://www.hiper.fm/wp-content/uploads/2026/12/kiko-francisco-1000x600.jpg"
+    },
+    {
+      "title": "Your YouTube subscription won't reward AI artists anymore",
+      "url": "https://www.androidpolice.com/youtube-clamps-down-on-ai-artists/",
+      "source": "Android Police",
+      "published": "2026-12-05T21:07:17.000Z",
+      "summary": "YouTube will stop paying music subscription revenue (Premium and YouTube Music) for fully AI-made tracks. The change is rolling out, but YouTube hasn't given a timeline. Its likeness-detection tool now also scans singing voices, so participating artists can choose whether to request removal of AI vocal clones. YouTube also says it will push human artists to subscribers and filter out low-quality AI content.",
+      "portugal": false,
+      "image": "https://static0.anpoimages.com/wordpress/wp-content/uploads/wm/2024/05/_j2w0010-1.JPG?w=1600&amp;h=900&amp;fit=crop"
+    },
+    {
+      "title": "New owners revealed for Glasgow's The Garage nightclub",
+      "url": "https://www.scottishnews.com/articles/new-owners-revealed-for-glasgows-the-garage-nightclub",
+      "source": "ScottishNews.com",
+      "published": "2026-12-05T13:44:02Z",
+      "summary": "Founder Donald MacLeod MBE confirmed that PRTY, a Scottish electronic music promoter founded in 2021 by five friends and associated with hard techno (its founders include DJ duo Jezza & Jod), has bought The Garage on Sauchiehall Street. Scotland's largest nightclub holds 1,806 people. The deal covers the business and a lease running to October 2038, not the building, and the price was not disclosed. The club went up for sale in July, opened in February 1994, and hosted Prince, Radiohead and Coldplay; plans under the new owners have not been announced.",
+      "portugal": false,
+      "image": "https://www.scottishnews.com/storage/04e0cebaea5f7a12393690e07ee2eb528eaa6438.jpg"
+    },
     {
       "title": "James Hype Sets New World Record, Mixing 1,004 Tracks in Just Two Hours",
       "url": "https://www.complex.com/music/a/jaelaniturnerwilliams/james-hype-project-1000-world-record-dj-set",
       "source": "Complex",
       "published": "2026-12-05T18:44:39Z",
-      "summary": "UK DJ and producer James Hype mixed 1,004 unique tracks in under two hours, about 7.2 seconds per track. He did it on 16 CDJ-3000X players and four mixers arranged in a circle, during his Project 1000 livestream on Friday 4 December, which streamed on YouTube in partnership with Red Bull. David Guetta, Afrojack, Kaskade, Laidback Luke and DMC champion RC3 appeared before the set. Hype called it a \"love letter to all the dance music tracks that I've loved through history\". Other coverage (Midnight Rebels) notes his team calls it a world record but no record body has confirmed it yet.",
+      "summary": "UK DJ James Hype mixed 1,004 unique tracks in under two hours during his Project 1000 livestream on 4 December. That works out to about 7.2 seconds per track, played on 16 CDJ-3000X players and four mixers arranged in a circle around him. The set streamed on his YouTube channel with Red Bull, with pre-show guests including David Guetta, Afrojack and Kaskade. Complex calls it a world record, but no official ruling from a record body was found.",
       "portugal": false,
       "image": "https://images.complex.com/complex/image/upload/c_crop,h_918,w_1632,x_0,y_0/g_auto:aoi_818_201_326_184,ar_1.91,c_fill,q_auto,w_1200/sanity-new/bpifl73oodqc0pyiisf0"
     }
