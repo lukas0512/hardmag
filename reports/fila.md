@@ -1,6 +1,6 @@
 # HARDMAG: fila de posts
 
-Atualizado sábado, 05/12, 21:34 (hora de Lisboa). Cada post é escrito, revisado pelo editor-chefe, renderizado e testado na API do Instagram até 2 dias antes do horário. No horário, só é publicado.
+Atualizado sábado, 05/12, 23:55 (hora de Lisboa). Cada post é escrito, revisado pelo editor-chefe, renderizado e testado na API do Instagram até 2 dias antes do horário. No horário, só é publicado.
 
 **Prontos:** 1 · **Horários ainda sem post (próximas 24 h):** domingo, 06/12, 08:44 Notícias PT, domingo, 06/12, 12:28 Almoço, domingo, 06/12, 14:56 Artistas, domingo, 06/12, 19:37 Cena, domingo, 06/12, 22:38 Noite
 
@@ -34,7 +34,7 @@ Verificado: caption ok (1068 chars, 6 hashtags, 1 mentions) · 5 slide(s) online
 
 
 ## Recentes
-### sábado, 05/12, 19:33 · Cena · 📲 no telemóvel
+### sábado, 05/12, 19:33 · Cena · 📤 publicado
 **YouTube cuts fully AI tracks, hunts voice clones** (news)
 
 <img src="https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-12-05/2026-12-05-youtube-cuts-fully-ai-tracks-hunts-voice-clones-1.jpg" width="260"> <img src="https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-12-05/2026-12-05-youtube-cuts-fully-ai-tracks-hunts-voice-clones-2.jpg" width="130">
@@ -57,7 +57,7 @@ Source: @musicbizworldwide
 ```
 </details>
 
-Verificado: caption ok (828 chars, 5 hashtags, 1 mentions) · 2 slide(s) online · video online · story online · website article ok · Instagram accepted the post (with motion cover) · Instagram accepted the story
+Verificado: caption ok (828 chars, 5 hashtags, 1 mentions) · 2 slide(s) online · video online · story online · website article ok · Instagram accepted the post (with motion cover) · Instagram accepted the story · [ver no Instagram](https://www.instagram.com/hardmag.news/)
 
 ### sábado, 05/12, 15:17 · Artistas · ⌛ expirou
 **Club Kid: A24's party-promoter film previews in Portugal** (news)

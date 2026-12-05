@@ -1,5 +1,44 @@
 [
   {
+    "slug": "2026-12-05-youtube-cuts-fully-ai-tracks-hunts-voice-clones",
+    "kicker": "INDUSTRY",
+    "headline": "YouTube cuts fully AI tracks, hunts voice clones",
+    "highlight": [
+      "voice clones"
+    ],
+    "standfirst": "YouTube is launching a tool to detect AI clones of artists' singing voices, Music Business Worldwide reports. No details yet on how the detector works or who gets access.",
+    "body": [
+      "YouTube is launching a tool to detect AI clones of artists' singing voices, and it is cutting fully AI-generated tracks out of its music subscription payouts, Music Business Worldwide reports.",
+      "The reasoning behind the payout change comes in one line: \"When fans pay for a music subscription on YouTube, that money should benefit the people who make the music,\" says the Google giant.",
+      "The word that matters most is \"fully\". The report doesn't say where YouTube draws the line on \"fully\" AI-generated, so AI-assisted tracks aren't addressed. It also gives no figures on how much money is involved.",
+      "On the voice tool, there are no details yet on how the detector works, who gets access or when it arrives.",
+      "HARDMAG's view: for club music, the voice-clone detector is the part to watch. A lot of house is built around a vocal, and so are the edits and bootlegs that live on one hook. Producers and vocalists in that world have the most riding on a tool like this.",
+      "For now, both measures are a statement of intent from one of music's biggest platforms, not a finished system."
+    ],
+    "source": "Music Business Worldwide",
+    "sourceUrl": "https://www.musicbusinessworldwide.com/youtube-is-cutting-fully-ai-generated-tracks-out-of-its-subscription-payouts-and-launching-a-tool-to-detect-ai-clones-of-artists-singing-voices/",
+    "image": "https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-12-05/2026-12-05-youtube-cuts-fully-ai-tracks-hunts-voice-clones-wiki.png",
+    "hashtags": [
+      "aimusic",
+      "youtube",
+      "royalties",
+      "vocalhouse",
+      "musicproducers"
+    ],
+    "issue": 81,
+    "points": [],
+    "beat": "tech",
+    "heat": 7,
+    "quality": {
+      "interest": 6,
+      "accuracy": 8,
+      "hook": 7
+    },
+    "slot": "pt-scene",
+    "date": "2026-12-05T23:55:01.234Z",
+    "igMediaId": "18127432621937589"
+  },
+  {
     "slug": "2026-12-04-boa-viagem-goes-diving-into-2027-in-almada-pool",
     "kicker": "CLUB CULTURE",
     "headline": "Boa Viagem goes \"Diving Into 2027\" in Almada pool",
