@@ -1,8 +1,8 @@
 # HARDMAG: fila de posts
 
-Atualizado sábado, 05/12, 16:47 (hora de Lisboa). Cada post é escrito, revisado pelo editor-chefe, renderizado e testado na API do Instagram até 2 dias antes do horário. No horário, só é publicado.
+Atualizado sábado, 05/12, 20:15 (hora de Lisboa). Cada post é escrito, revisado pelo editor-chefe, renderizado e testado na API do Instagram até 2 dias antes do horário. No horário, só é publicado.
 
-**Prontos:** 3 · **Horários ainda sem post (próximas 24 h):** sábado, 05/12, 19:33 Cena, sábado, 05/12, 22:34 Noite, domingo, 06/12, 08:44 Notícias PT, domingo, 06/12, 12:28 Almoço, domingo, 06/12, 14:56 Artistas, domingo, 06/12, 19:37 Cena, domingo, 06/12, 22:38 Noite
+**Prontos:** 4 · **Horários ainda sem post (próximas 24 h):** sábado, 05/12, 22:34 Noite, domingo, 06/12, 08:44 Notícias PT, domingo, 06/12, 12:28 Almoço, domingo, 06/12, 14:56 Artistas, domingo, 06/12, 19:37 Cena, domingo, 06/12, 22:38 Noite
 
 ## Próximos
 ### sexta, 04/12, 22:40 · Noite · ✅ pronto
@@ -81,6 +81,31 @@ Source: @comunidadeculturaearte
 </details>
 
 Verificado: caption ok (811 chars, 6 hashtags, 1 mentions) · 2 slide(s) online · video online · story online · website article ok · Instagram accepted the post (with motion cover) · Instagram accepted the story
+
+### sábado, 05/12, 19:33 · Cena · ✅ pronto
+**YouTube cuts fully AI tracks, hunts voice clones** (news)
+
+<img src="https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-12-05/2026-12-05-youtube-cuts-fully-ai-tracks-hunts-voice-clones-1.jpg" width="260"> <img src="https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-12-05/2026-12-05-youtube-cuts-fully-ai-tracks-hunts-voice-clones-2.jpg" width="130">
+
+<details><summary>Legenda</summary>
+
+```
+YouTube is building a detector for AI clones of artists' singing voices.
+
+It's also pulling fully AI-generated tracks out of its subscription payouts, per Music Business Worldwide: "When fans pay for a music subscription on YouTube, that money should benefit the people who make the music." No details yet on how the detector works or who gets access.
+
+HARDMAG's take: if your record lives on a vocal hook, from vocal house to the edit that closes the pista at 6am, that detector is the part of this to watch.
+
+Full story → hardmag.pt/news/2026-12-05-youtube-cuts-fully-ai-tracks-hunts-voice-clones/ (link in bio)
+
+Source: @musicbizworldwide
+📸 Lyles BBQ, Smile and Learn - English, The Flat Top King (previous screenshot: yumyotta), Public domain, via Wikimedia Commons
+
+#aimusic #youtube #royalties #vocalhouse #musicproducers
+```
+</details>
+
+Verificado: caption ok (828 chars, 5 hashtags, 1 mentions) · 2 slide(s) online · video online · story online · website article ok · Instagram accepted the post (with motion cover) · Instagram accepted the story
 
 
 ## Recentes

@@ -1,70 +1,5 @@
 [
   {
-    "key": "2026-11-21-pt-scene",
-    "day": "2026-11-21",
-    "slot": "pt-scene",
-    "at": "2026-11-21T19:54:00.000Z",
-    "status": "posted",
-    "preparedAt": "2026-11-21T16:49:24.086Z",
-    "headline": "Tresor condemns Helsing AI military event at Kraftwerk",
-    "kind": "news",
-    "urls": [
-      "https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-11-21/2026-11-21-tresor-condemns-helsing-ai-military-event-at-kraft-1.jpg",
-      "https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-11-21/2026-11-21-tresor-condemns-helsing-ai-military-event-at-kraft-2.jpg"
-    ],
-    "caption": "Tresor speaks out against a Helsing AI military event at Kraftwerk Berlin.\n\nThe Berlin institution issued a statement condemning the event. In its words, such an event \"has no place in the spaces our community has built\".\n\nShould club communities have a say in who else uses their venues? 👇\n\nFull story → hardmag.pt/news/2026-11-21-tresor-condemns-helsing-ai-military-event-at-kraft/ (link in bio)\n\nSource: @djmagofficial\n📸 via @djmagofficial\n\n#tresor #berlin #techno #clubculture #ai",
-    "handles": [],
-    "article": {
-      "slug": "2026-11-21-tresor-condemns-helsing-ai-military-event-at-kraft",
-      "kicker": "CLUB CULTURE",
-      "headline": "Tresor condemns Helsing AI military event at Kraftwerk",
-      "highlight": [
-        "Tresor"
-      ],
-      "standfirst": "Tresor has issued a statement condemning a military event held by Helsing AI at Kraftwerk Berlin.",
-      "body": [
-        "Tresor has issued a statement condemning a military event held by Helsing AI at Kraftwerk Berlin.",
-        "The Berlin institution said such an event \"has no place in the spaces our community has built\".",
-        "The statement puts the club at odds with the use of a Berlin space closely linked to its community for an event tied to AI and the military."
-      ],
-      "source": "DJ Mag",
-      "sourceUrl": "https://djmag.com/news/tresor-issues-statement-condemning-helsing-ai-military-event-kraftwerk-berlin",
-      "hashtags": [
-        "tresor",
-        "berlin",
-        "techno",
-        "clubculture",
-        "ai"
-      ],
-      "issue": 17,
-      "points": [],
-      "beat": "club",
-      "heat": 6,
-      "quality": {
-        "interest": 7,
-        "accuracy": 8,
-        "hook": 6
-      },
-      "slot": "pt-scene"
-    },
-    "posted": {
-      "id": "531aea260df0",
-      "url": "https://djmag.com/news/tresor-issues-statement-condemning-helsing-ai-military-event-kraftwerk-berlin",
-      "title": "Tresor issues statement condemning Helsing AI military event at Kraftwerk Berlin",
-      "headline": "Tresor condemns Helsing AI military event at Kraftwerk",
-      "source": "DJ Mag",
-      "slug": "2026-11-21-tresor-condemns-helsing-ai-military-event-at-kraft"
-    },
-    "checks": [
-      "caption ok (486 chars, 5 hashtags, 2 mentions)",
-      "2 slide(s) online",
-      "website article ok",
-      "Instagram accepted the post"
-    ],
-    "igMediaId": "18111072596202667",
-    "publishedAt": "2026-11-21T19:55:39.210Z"
-  },
-  {
     "key": "2026-11-22-pt-news",
     "day": "2026-11-22",
     "slot": "pt-news",
@@ -5650,5 +5585,78 @@
     "previewMsgId": 345,
     "previewFor": "2026-12-05T16:46:37.210Z",
     "reminded": true
+  },
+  {
+    "key": "2026-12-05-pt-scene",
+    "day": "2026-12-05",
+    "slot": "pt-scene",
+    "at": "2026-12-05T19:33:00.000Z",
+    "status": "ready",
+    "preparedAt": "2026-12-05T20:13:29.473Z",
+    "headline": "YouTube cuts fully AI tracks, hunts voice clones",
+    "kind": "news",
+    "urls": [
+      "https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-12-05/2026-12-05-youtube-cuts-fully-ai-tracks-hunts-voice-clones-1.jpg",
+      "https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-12-05/2026-12-05-youtube-cuts-fully-ai-tracks-hunts-voice-clones-2.jpg"
+    ],
+    "videoUrl": "https://cdn.jsdelivr.net/gh/lukas0512/hardmag@media/media/2026-12-05/2026-12-05-youtube-cuts-fully-ai-tracks-hunts-voice-clones-1.mp4",
+    "storyUrl": "https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-12-05/2026-12-05-youtube-cuts-fully-ai-tracks-hunts-voice-clones-story.jpg",
+    "caption": "YouTube is building a detector for AI clones of artists' singing voices.\n\nIt's also pulling fully AI-generated tracks out of its subscription payouts, per Music Business Worldwide: \"When fans pay for a music subscription on YouTube, that money should benefit the people who make the music.\" No details yet on how the detector works or who gets access.\n\nHARDMAG's take: if your record lives on a vocal hook, from vocal house to the edit that closes the pista at 6am, that detector is the part of this to watch.\n\nFull story → hardmag.pt/news/2026-12-05-youtube-cuts-fully-ai-tracks-hunts-voice-clones/ (link in bio)\n\nSource: @musicbizworldwide\n📸 Lyles BBQ, Smile and Learn - English, The Flat Top King (previous screenshot: yumyotta), Public domain, via Wikimedia Commons\n\n#aimusic #youtube #royalties #vocalhouse #musicproducers",
+    "handles": [],
+    "article": {
+      "slug": "2026-12-05-youtube-cuts-fully-ai-tracks-hunts-voice-clones",
+      "kicker": "INDUSTRY",
+      "headline": "YouTube cuts fully AI tracks, hunts voice clones",
+      "highlight": [
+        "voice clones"
+      ],
+      "standfirst": "YouTube is launching a tool to detect AI clones of artists' singing voices, Music Business Worldwide reports. No details yet on how the detector works or who gets access.",
+      "body": [
+        "YouTube is launching a tool to detect AI clones of artists' singing voices, and it is cutting fully AI-generated tracks out of its music subscription payouts, Music Business Worldwide reports.",
+        "The reasoning behind the payout change comes in one line: \"When fans pay for a music subscription on YouTube, that money should benefit the people who make the music,\" says the Google giant.",
+        "The word that matters most is \"fully\". The report doesn't say where YouTube draws the line on \"fully\" AI-generated, so AI-assisted tracks aren't addressed. It also gives no figures on how much money is involved.",
+        "On the voice tool, there are no details yet on how the detector works, who gets access or when it arrives.",
+        "HARDMAG's view: for club music, the voice-clone detector is the part to watch. A lot of house is built around a vocal, and so are the edits and bootlegs that live on one hook. Producers and vocalists in that world have the most riding on a tool like this.",
+        "For now, both measures are a statement of intent from one of music's biggest platforms, not a finished system."
+      ],
+      "source": "Music Business Worldwide",
+      "sourceUrl": "https://www.musicbusinessworldwide.com/youtube-is-cutting-fully-ai-generated-tracks-out-of-its-subscription-payouts-and-launching-a-tool-to-detect-ai-clones-of-artists-singing-voices/",
+      "image": "https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-12-05/2026-12-05-youtube-cuts-fully-ai-tracks-hunts-voice-clones-wiki.png",
+      "hashtags": [
+        "aimusic",
+        "youtube",
+        "royalties",
+        "vocalhouse",
+        "musicproducers"
+      ],
+      "issue": 81,
+      "points": [],
+      "beat": "tech",
+      "heat": 7,
+      "quality": {
+        "interest": 6,
+        "accuracy": 8,
+        "hook": 7
+      },
+      "slot": "pt-scene"
+    },
+    "posted": {
+      "id": "85a6420b57f0",
+      "url": "https://www.musicbusinessworldwide.com/youtube-is-cutting-fully-ai-generated-tracks-out-of-its-subscription-payouts-and-launching-a-tool-to-detect-ai-clones-of-artists-singing-voices/",
+      "title": "YouTube is cutting fully AI-generated tracks out of its subscription payouts – and launching a tool to detect AI clones of artists’ singing voices",
+      "headline": "YouTube cuts fully AI tracks, hunts voice clones",
+      "source": "Music Business Worldwide",
+      "slug": "2026-12-05-youtube-cuts-fully-ai-tracks-hunts-voice-clones"
+    },
+    "storyAt": "2026-12-05T08:20:10.000Z",
+    "checks": [
+      "caption ok (828 chars, 5 hashtags, 1 mentions)",
+      "2 slide(s) online",
+      "video online",
+      "story online",
+      "website article ok",
+      "Instagram accepted the post (with motion cover)",
+      "Instagram accepted the story"
+    ]
   }
 ]
