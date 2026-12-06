@@ -5672,7 +5672,7 @@
     "day": "2026-12-05",
     "slot": "pt-night",
     "at": "2026-12-05T22:34:00.000Z",
-    "status": "ready",
+    "status": "manual",
     "preparedAt": "2026-12-05T20:24:01.289Z",
     "headline": "GTA VI: Justice drop 'Ambulance Ride', 'Speedboat Sunset'",
     "kind": "news",
@@ -5760,6 +5760,8 @@
     ],
     "previewMsgId": 358,
     "previewFor": "2026-12-05T20:24:01.289Z",
-    "reminded": true
+    "reminded": true,
+    "manualSentAt": "2026-12-06T00:34:38.057Z",
+    "issue": 18
   }
 ]
