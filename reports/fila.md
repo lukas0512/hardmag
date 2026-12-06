@@ -1,35 +1,10 @@
 # HARDMAG: fila de posts
 
-Atualizado domingo, 06/12, 07:21 (hora de Lisboa). Cada post é escrito, revisado pelo editor-chefe, renderizado e testado na API do Instagram até 2 dias antes do horário. No horário, só é publicado.
+Atualizado domingo, 06/12, 13:19 (hora de Lisboa). Cada post é escrito, revisado pelo editor-chefe, renderizado e testado na API do Instagram até 2 dias antes do horário. No horário, só é publicado.
 
-**Prontos:** 3 · **Horários ainda sem post (próximas 24 h):** domingo, 06/12, 19:37 Cena, domingo, 06/12, 22:38 Noite, segunda, 07/12, 09:03 Notícias PT, segunda, 07/12, 12:04 Almoço, segunda, 07/12, 15:16 Artistas, segunda, 07/12, 19:31 Cena, segunda, 07/12, 22:32 Noite
+**Prontos:** 2 · **Horários ainda sem post (próximas 24 h):** domingo, 06/12, 19:37 Cena, domingo, 06/12, 22:38 Noite, segunda, 07/12, 09:03 Notícias PT, segunda, 07/12, 12:04 Almoço, segunda, 07/12, 15:16 Artistas, segunda, 07/12, 19:31 Cena, segunda, 07/12, 22:32 Noite
 
 ## Próximos
-### domingo, 06/12, 08:44 · Notícias PT · ✅ pronto
-**Hard techno promoter PRTY buys Glasgow's The Garage** (news)
-
-<img src="https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-12-06/2026-12-06-hard-techno-promoter-prty-buys-glasgows-the-garage-1.jpg" width="260"> <img src="https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-12-06/2026-12-06-hard-techno-promoter-prty-buys-glasgows-the-garage-2.jpg" width="130"> <img src="https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-12-06/2026-12-06-hard-techno-promoter-prty-buys-glasgows-the-garage-3.jpg" width="130"> <img src="https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-12-06/2026-12-06-hard-techno-promoter-prty-buys-glasgows-the-garage-4.jpg" width="130"> <img src="https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-12-06/2026-12-06-hard-techno-promoter-prty-buys-glasgows-the-garage-5.jpg" width="130">
-
-<details><summary>Legenda</summary>
-
-```
-Scotland's biggest nightclub now belongs to a hard techno promoter, its first new owner in more than 30 years.
-
-PRTY has bought The Garage on Sauchiehall Street: the business and the lease, which runs to October 2038, for an undisclosed price. Five friends started PRTY in 2021. Its founders include DJ duo Jezza & Jod, and it went from small club nights to arena shows at the OVO Hydro with NRG. The founder, Donald MacLeod, is stepping back to focus on Cathouse Rock Club and his other businesses.
-
-Our take: a rave crew owning its own 1,806-capacity room is the long game, and that pista will get louder.
-
-Full story → hardmag.pt/news/2026-12-06-hard-techno-promoter-prty-buys-glasgows-the-garage/ (link in bio)
-
-Source: ScottishNews.com
-📸 via ScottishNews.com
-
-#hardtechno #glasgow #clubculture #nightclubs #techno #prty
-```
-</details>
-
-Verificado: caption ok (825 chars, 6 hashtags, 0 mentions) · 5 slide(s) online · video online · story online · website article ok · Instagram accepted the post (with motion cover) · Instagram accepted the story
-
 ### domingo, 06/12, 12:28 · Almoço · ✅ pronto
 **1,004 tracks at 7.2 seconds each: James Hype's record** (news)
 
@@ -81,6 +56,31 @@ Verificado: caption ok (1051 chars, 6 hashtags, 1 mentions) · 5 slide(s) online
 
 
 ## Recentes
+### domingo, 06/12, 08:44 · Notícias PT · ⌛ expirou
+**Hard techno promoter PRTY buys Glasgow's The Garage** (news)
+
+<img src="https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-12-06/2026-12-06-hard-techno-promoter-prty-buys-glasgows-the-garage-1.jpg" width="260"> <img src="https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-12-06/2026-12-06-hard-techno-promoter-prty-buys-glasgows-the-garage-2.jpg" width="130"> <img src="https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-12-06/2026-12-06-hard-techno-promoter-prty-buys-glasgows-the-garage-3.jpg" width="130"> <img src="https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-12-06/2026-12-06-hard-techno-promoter-prty-buys-glasgows-the-garage-4.jpg" width="130"> <img src="https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-12-06/2026-12-06-hard-techno-promoter-prty-buys-glasgows-the-garage-5.jpg" width="130">
+
+<details><summary>Legenda</summary>
+
+```
+Scotland's biggest nightclub now belongs to a hard techno promoter, its first new owner in more than 30 years.
+
+PRTY has bought The Garage on Sauchiehall Street: the business and the lease, which runs to October 2038, for an undisclosed price. Five friends started PRTY in 2021. Its founders include DJ duo Jezza & Jod, and it went from small club nights to arena shows at the OVO Hydro with NRG. The founder, Donald MacLeod, is stepping back to focus on Cathouse Rock Club and his other businesses.
+
+Our take: a rave crew owning its own 1,806-capacity room is the long game, and that pista will get louder.
+
+Full story → hardmag.pt/news/2026-12-06-hard-techno-promoter-prty-buys-glasgows-the-garage/ (link in bio)
+
+Source: ScottishNews.com
+📸 via ScottishNews.com
+
+#hardtechno #glasgow #clubculture #nightclubs #techno #prty
+```
+</details>
+
+Verificado: caption ok (825 chars, 6 hashtags, 0 mentions) · 5 slide(s) online · video online · story online · website article ok · Instagram accepted the post (with motion cover) · Instagram accepted the story
+
 ### sábado, 05/12, 22:34 · Noite · 📤 publicado
 **GTA VI: Justice drop 'Ambulance Ride', 'Speedboat Sunset'** (news)
 
@@ -259,29 +259,4 @@ Source: NiT
 </details>
 
 Verificado: caption ok (847 chars, 6 hashtags, 0 mentions) · 4 slide(s) online · story online · website article ok · Instagram accepted the post · Instagram accepted the story · [ver no Instagram](https://www.instagram.com/hardmag.news/)
-
-### sexta, 04/12, 12:14 · Almoço · 📤 publicado
-**Faro's Art Haus Club shuts: parties beat club nights** (news)
-
-<img src="https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-12-04/2026-12-04-faros-art-haus-club-shuts-parties-beat-club-nights-1.jpg" width="260"> <img src="https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-12-04/2026-12-04-faros-art-haus-club-shuts-parties-beat-club-nights-2.jpg" width="130"> <img src="https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-12-04/2026-12-04-faros-art-haus-club-shuts-parties-beat-club-nights-3.jpg" width="130"> <img src="https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-12-04/2026-12-04-faros-art-haus-club-shuts-parties-beat-club-nights-4.jpg" width="130"> <img src="https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-12-04/2026-12-04-faros-art-haus-club-shuts-parties-beat-club-nights-5.jpg" width="130">
-
-<details><summary>Legenda</summary>
-
-```
-550+ events in about 4.5 years: Faro's Art Haus Club bows out with a final party on New Year's Eve.
-
-The team cites 'a ausência de apoios e de condições', a lack of support and of the conditions to keep going. It's closing the venue, not the project, but there's no date or guarantee of a return. Tomorrow, 5 December, DJ Figueira (UNTITLED) plays with Lee Burton, and 'Baile da Baixa' with PL, S4do and Bieu s2 follows on 11 December.
-
-HARDMAG's take: one of the Algarve's club rooms is going dark for lack of support, and its own crew says the malta now picks bigger parties over the small club night. That's a hard equation for every small room in the country.
-
-Full story → hardmag.pt/news/2026-12-04-faros-art-haus-club-shuts-parties-beat-club-nights/ (link in bio)
-
-Source: A Cabine
-📸 via A Cabine
-
-#faro #algarve #clubculture #portugalnightlife #arthausclub
-```
-</details>
-
-Verificado: caption ok (865 chars, 5 hashtags, 0 mentions) · 5 slide(s) online · video online · story online · website article ok · Instagram accepted the post (with motion cover) · Instagram accepted the story · [ver no Instagram](https://www.instagram.com/hardmag.news/)
 
