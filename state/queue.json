@@ -5859,5 +5859,87 @@
     "previewMsgId": 377,
     "previewFor": "2026-12-06T01:09:26.015Z",
     "refreshTried": "2026-12-06T03:54:02.117Z"
+  },
+  {
+    "key": "2026-12-06-pt-midday",
+    "day": "2026-12-06",
+    "slot": "pt-midday",
+    "at": "2026-12-06T12:28:00.000Z",
+    "status": "ready",
+    "preparedAt": "2026-12-06T04:48:06.947Z",
+    "headline": "1,004 tracks at 7.2 seconds each: James Hype's record",
+    "kind": "news",
+    "urls": [
+      "https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-12-06/2026-12-06-1004-tracks-at-72-seconds-each-james-hypes-record-1.jpg",
+      "https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-12-06/2026-12-06-1004-tracks-at-72-seconds-each-james-hypes-record-2.jpg",
+      "https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-12-06/2026-12-06-1004-tracks-at-72-seconds-each-james-hypes-record-3.jpg",
+      "https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-12-06/2026-12-06-1004-tracks-at-72-seconds-each-james-hypes-record-4.jpg"
+    ],
+    "storyUrl": "https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-12-06/2026-12-06-1004-tracks-at-72-seconds-each-james-hypes-record-story.jpg",
+    "caption": "16 CDJs. 4 mixers. 1,004 tracks. Under two hours.\n\nJames Hype set a world record for unique tracks in a single DJ set with Project 1000. It streamed live on his YouTube channel with Red Bull on Friday, December 4, and he switched tracks roughly every 7.2 seconds. He called it a \"love letter to all the dance music tracks that I've loved through history.\"\n\nHARDMAG's take: it's a stunt built for the stream and not for the pista, but anyone who's ever trainwrecked a single blend at 6am has to respect those hands.\n\nFull story → hardmag.pt/news/2026-12-06-1004-tracks-at-72-seconds-each-james-hypes-record/ (link in bio)\n\nSource: Complex\n📸 via Complex\n\n#jameshype #worldrecord #project1000 #cdj3000x #djculture",
+    "handles": [],
+    "article": {
+      "slug": "2026-12-06-1004-tracks-at-72-seconds-each-james-hypes-record",
+      "kicker": "NEWS",
+      "headline": "1,004 tracks at 7.2 seconds each: James Hype's record",
+      "highlight": [
+        "7.2 seconds"
+      ],
+      "standfirst": "UK DJ and producer James Hype set a world record on Friday, December 4. During his Project 1000 livestream, he mixed 1,004 unique tracks in a single set in under two hours.",
+      "body": [
+        "UK DJ and producer James Hype set a world record by mixing 1,004 unique tracks in a single DJ set, finishing in under two hours during his Project 1000 livestream on Friday, December 4.",
+        "The pace is what makes it hard. Hype gave himself roughly 7.2 seconds per track, which meant a new record about every seven seconds for the whole set. From each one he took only a hook, a vocal, a drum loop or a bassline before moving on, jumping between eras of dance music without dropping the beat.",
+        "A normal booth couldn't handle it. He used 16 CDJ-3000X multiplayers and four mixers, all fixed in a circle around him. Before the set, the stream showed fans how that circular stage was built.",
+        "The set went out live on Hype's YouTube channel in partnership with Red Bull. David Guetta, Afrojack, Kaskade, Laidback Luke and World DMC champion RC3 joined the pre-show.",
+        "Hype described Project 1000 as a \"love letter to all the dance music tracks that I've loved through history\", inspired by records he had listened to throughout his life.",
+        "Our take: this was a novelty built for the stream. It's closer to a DMC routine than to anything you'll hear at a 6am warehouse party, but it's still a serious test of hands and memory."
+      ],
+      "source": "Complex",
+      "sourceUrl": "https://www.complex.com/music/a/jaelaniturnerwilliams/james-hype-project-1000-world-record-dj-set",
+      "image": "https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-12-06/2026-12-06-1004-tracks-at-72-seconds-each-james-hypes-record.jpg",
+      "hashtags": [
+        "jameshype",
+        "worldrecord",
+        "project1000",
+        "cdj3000x",
+        "djculture"
+      ],
+      "issue": 81,
+      "points": [
+        {
+          "title": "Who showed up",
+          "text": "David Guetta, Afrojack, Kaskade, Laidback Luke and World DMC champion RC3 joined the pre-show. The stream also showed how the circular stage was built."
+        },
+        {
+          "title": "Why he did it",
+          "text": "Hype called Project 1000 a \"love letter to all the dance music tracks that I've loved through history\", inspired by records he'd listened to throughout his life."
+        }
+      ],
+      "beat": "club",
+      "heat": 6,
+      "quality": {
+        "interest": 6,
+        "accuracy": 8,
+        "hook": 8
+      },
+      "slot": "pt-midday"
+    },
+    "posted": {
+      "id": "0fa538830faa",
+      "url": "https://www.complex.com/music/a/jaelaniturnerwilliams/james-hype-project-1000-world-record-dj-set",
+      "title": "James Hype Sets New World Record, Mixing 1,004 Tracks in Just Two Hours",
+      "headline": "1,004 tracks at 7.2 seconds each: James Hype's record",
+      "source": "Complex",
+      "slug": "2026-12-06-1004-tracks-at-72-seconds-each-james-hypes-record"
+    },
+    "storyAt": "2026-12-05T18:44:39.000Z",
+    "checks": [
+      "caption ok (711 chars, 5 hashtags, 0 mentions)",
+      "4 slide(s) online",
+      "story online",
+      "website article ok",
+      "Instagram accepted the post",
+      "Instagram accepted the story"
+    ]
   }
 ]

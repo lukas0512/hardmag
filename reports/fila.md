@@ -1,8 +1,8 @@
 # HARDMAG: fila de posts
 
-Atualizado domingo, 06/12, 02:36 (hora de Lisboa). Cada post é escrito, revisado pelo editor-chefe, renderizado e testado na API do Instagram até 2 dias antes do horário. No horário, só é publicado.
+Atualizado domingo, 06/12, 04:48 (hora de Lisboa). Cada post é escrito, revisado pelo editor-chefe, renderizado e testado na API do Instagram até 2 dias antes do horário. No horário, só é publicado.
 
-**Prontos:** 1 · **Horários ainda sem post (próximas 24 h):** domingo, 06/12, 12:28 Almoço, domingo, 06/12, 14:56 Artistas, domingo, 06/12, 19:37 Cena, domingo, 06/12, 22:38 Noite, segunda, 07/12, 09:03 Notícias PT, segunda, 07/12, 12:04 Almoço, segunda, 07/12, 15:16 Artistas, segunda, 07/12, 19:31 Cena, segunda, 07/12, 22:32 Noite
+**Prontos:** 2 · **Horários ainda sem post (próximas 24 h):** domingo, 06/12, 14:56 Artistas, domingo, 06/12, 19:37 Cena, domingo, 06/12, 22:38 Noite, segunda, 07/12, 09:03 Notícias PT, segunda, 07/12, 12:04 Almoço, segunda, 07/12, 15:16 Artistas, segunda, 07/12, 19:31 Cena, segunda, 07/12, 22:32 Noite
 
 ## Próximos
 ### domingo, 06/12, 08:44 · Notícias PT · ✅ pronto
@@ -29,6 +29,31 @@ Source: ScottishNews.com
 </details>
 
 Verificado: caption ok (825 chars, 6 hashtags, 0 mentions) · 5 slide(s) online · video online · story online · website article ok · Instagram accepted the post (with motion cover) · Instagram accepted the story
+
+### domingo, 06/12, 12:28 · Almoço · ✅ pronto
+**1,004 tracks at 7.2 seconds each: James Hype's record** (news)
+
+<img src="https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-12-06/2026-12-06-1004-tracks-at-72-seconds-each-james-hypes-record-1.jpg" width="260"> <img src="https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-12-06/2026-12-06-1004-tracks-at-72-seconds-each-james-hypes-record-2.jpg" width="130"> <img src="https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-12-06/2026-12-06-1004-tracks-at-72-seconds-each-james-hypes-record-3.jpg" width="130"> <img src="https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-12-06/2026-12-06-1004-tracks-at-72-seconds-each-james-hypes-record-4.jpg" width="130">
+
+<details><summary>Legenda</summary>
+
+```
+16 CDJs. 4 mixers. 1,004 tracks. Under two hours.
+
+James Hype set a world record for unique tracks in a single DJ set with Project 1000. It streamed live on his YouTube channel with Red Bull on Friday, December 4, and he switched tracks roughly every 7.2 seconds. He called it a "love letter to all the dance music tracks that I've loved through history."
+
+HARDMAG's take: it's a stunt built for the stream and not for the pista, but anyone who's ever trainwrecked a single blend at 6am has to respect those hands.
+
+Full story → hardmag.pt/news/2026-12-06-1004-tracks-at-72-seconds-each-james-hypes-record/ (link in bio)
+
+Source: Complex
+📸 via Complex
+
+#jameshype #worldrecord #project1000 #cdj3000x #djculture
+```
+</details>
+
+Verificado: caption ok (711 chars, 5 hashtags, 0 mentions) · 4 slide(s) online · story online · website article ok · Instagram accepted the post · Instagram accepted the story
 
 
 ## Recentes
