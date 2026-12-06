@@ -1,36 +1,10 @@
 # HARDMAG: fila de posts
 
-Atualizado domingo, 06/12, 17:47 (hora de Lisboa). Cada post é escrito, revisado pelo editor-chefe, renderizado e testado na API do Instagram até 2 dias antes do horário. No horário, só é publicado.
+Atualizado domingo, 06/12, 21:41 (hora de Lisboa). Cada post é escrito, revisado pelo editor-chefe, renderizado e testado na API do Instagram até 2 dias antes do horário. No horário, só é publicado.
 
-**Prontos:** 2 · **Horários ainda sem post (próximas 24 h):** segunda, 07/12, 09:03 Notícias PT, segunda, 07/12, 12:04 Almoço, segunda, 07/12, 15:16 Artistas, segunda, 07/12, 19:31 Cena, segunda, 07/12, 22:32 Noite
+**Prontos:** 1 · **Horários ainda sem post (próximas 24 h):** segunda, 07/12, 09:03 Notícias PT, segunda, 07/12, 12:04 Almoço, segunda, 07/12, 15:16 Artistas, segunda, 07/12, 19:31 Cena, segunda, 07/12, 22:32 Noite
 
 ## Próximos
-### domingo, 06/12, 19:37 · Cena · ✅ pronto
-**Fast groove or hard techno: which owns the floor?** (poll)
-
-<img src="https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-12-06/2026-12-06-poll-fast-groove-vs-hard-techno-1.jpg" width="260">
-
-<details><summary>Legenda</summary>
-
-```
-They can run at the same BPM and still feel like two different nights. Fast groove means rolling percussion, swing and hats that keep your hips moving. Hard techno means distorted kicks, big builds and drops that hit you in the chest. Lineups mix them more every season, but the pista usually knows which one it came for.
-
-The case for fast groove: it rewards the long dance. You can do four hours without your legs giving up, and the best moments come from the groove, not the drop.
-
-The case for hard techno: nothing else unites a room like that. When the kick comes back after a break, the whole place moves together, and that moment is the reason a lot of people go out at all.
-
-Translation: the 6am crowd split on this a long time ago. Most of them just don't admit it.
-
-A: Fast groove
-B: Hard techno
-C: Both, same night
-
-#fastgroove #hardtechno #techno #lisboa #porto #clubculture
-```
-</details>
-
-Verificado: caption ok (886 chars, 6 hashtags, 0 mentions) · 1 slide(s) online · story online · website article ok · Instagram accepted the post · Instagram accepted the story
-
 ### domingo, 06/12, 22:38 · Noite · ✅ pronto
 **Lisbon or Porto for a night out?** (poll)
 
@@ -59,6 +33,32 @@ Verificado: caption ok (820 chars, 6 hashtags, 0 mentions) · 1 slide(s) online 
 
 
 ## Recentes
+### domingo, 06/12, 19:37 · Cena · 📤 publicado
+**Fast groove or hard techno: which owns the floor?** (poll)
+
+<img src="https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-12-06/2026-12-06-poll-fast-groove-vs-hard-techno-1.jpg" width="260">
+
+<details><summary>Legenda</summary>
+
+```
+They can run at the same BPM and still feel like two different nights. Fast groove means rolling percussion, swing and hats that keep your hips moving. Hard techno means distorted kicks, big builds and drops that hit you in the chest. Lineups mix them more every season, but the pista usually knows which one it came for.
+
+The case for fast groove: it rewards the long dance. You can do four hours without your legs giving up, and the best moments come from the groove, not the drop.
+
+The case for hard techno: nothing else unites a room like that. When the kick comes back after a break, the whole place moves together, and that moment is the reason a lot of people go out at all.
+
+Translation: the 6am crowd split on this a long time ago. Most of them just don't admit it.
+
+A: Fast groove
+B: Hard techno
+C: Both, same night
+
+#fastgroove #hardtechno #techno #lisboa #porto #clubculture
+```
+</details>
+
+Verificado: caption ok (886 chars, 6 hashtags, 0 mentions) · 1 slide(s) online · story online · website article ok · Instagram accepted the post · Instagram accepted the story · [ver no Instagram](https://www.instagram.com/hardmag.news/)
+
 ### domingo, 06/12, 14:56 · Artistas · 📤 publicado
 **DJ Marfox, the man who wired Lisbon's ghetto sound** (spotlight)
 
@@ -234,31 +234,4 @@ Source: @mixmag
 </details>
 
 Verificado: caption ok (447 chars, 5 hashtags, 2 mentions) · 2 slide(s) online · video online · story online · website article ok · Instagram accepted the post (with motion cover) · Instagram accepted the story
-
-### sexta, 04/12, 22:40 · Noite · ⌛ expirou
-**Bouncy: guilty pleasure or the future?** (poll)
-
-<img src="https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-12-04/2026-12-04-poll-bouncy-guilty-pleasure-or-the-future-1.jpg" width="260">
-
-<details><summary>Legenda</summary>
-
-```
-A few years ago, admitting you liked hard house got you a look at the bar. Now the bouncy sound is all over lineups: hard house stabs, hoover basslines and kick patterns with a bounce that a lot of the malta grew up hearing as their older siblings' music.
-
-The case for the future: bouncy brings back fun, melody and a sense of humour to rooms that went dark and serious. It moves fast and fills floors, and a new generation of DJs treats it as their own sound, not a revival.
-
-The case for guilty pleasure: it borrows from late-90s and 2000s hard house, it leans on big, cheesy hooks, and plenty of people dance to it hard at 4am then call it a joke at brunch.
-
-The real split isn't about BPM. It's about whether a pista is allowed to smile at 140-plus.
-
-A: Guilty pleasure
-B: The future
-C: Just a phase
-D: No guilt at all
-
-#bouncy #hardhouse #hardgroove #fastgroove #lisbon #techno
-```
-</details>
-
-Verificado: caption ok (883 chars, 6 hashtags, 0 mentions) · 1 slide(s) online · story online · website article ok · Instagram accepted the post · Instagram accepted the story
 
