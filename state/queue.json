@@ -5947,5 +5947,65 @@
     ],
     "previewMsgId": 390,
     "previewFor": "2026-12-06T07:21:04.353Z"
+  },
+  {
+    "key": "2026-12-06-pt-scene",
+    "day": "2026-12-06",
+    "slot": "pt-scene",
+    "at": "2026-12-06T19:37:00.000Z",
+    "status": "ready",
+    "preparedAt": "2026-12-06T13:20:38.243Z",
+    "headline": "Fast groove or hard techno: which owns the floor?",
+    "kind": "poll",
+    "urls": [
+      "https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-12-06/2026-12-06-poll-fast-groove-vs-hard-techno-1.jpg"
+    ],
+    "storyUrl": "https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-12-06/2026-12-06-poll-fast-groove-vs-hard-techno-story.jpg",
+    "caption": "They can run at the same BPM and still feel like two different nights. Fast groove means rolling percussion, swing and hats that keep your hips moving. Hard techno means distorted kicks, big builds and drops that hit you in the chest. Lineups mix them more every season, but the pista usually knows which one it came for.\n\nThe case for fast groove: it rewards the long dance. You can do four hours without your legs giving up, and the best moments come from the groove, not the drop.\n\nThe case for hard techno: nothing else unites a room like that. When the kick comes back after a break, the whole place moves together, and that moment is the reason a lot of people go out at all.\n\nTranslation: the 6am crowd split on this a long time ago. Most of them just don't admit it.\n\nA: Fast groove\nB: Hard techno\nC: Both, same night\n\n#fastgroove #hardtechno #techno #lisboa #porto #clubculture",
+    "handles": [],
+    "article": {
+      "slug": "2026-12-06-poll-fast-groove-vs-hard-techno",
+      "kicker": "COMMUNITY POLL",
+      "headline": "Fast groove or hard techno: which owns the floor?",
+      "highlight": [],
+      "standfirst": "They can run at the same BPM and still feel like two different nights. Fast groove means rolling percussion, swing and hats that keep your hips moving. Hard techno means distorted kicks, big builds and drops that hit you in the chest. Lineups mix them more every season, but the pista usually knows which one it came for.\n\nThe case for fast groove: it rewards the long dance. You can do four hours without your legs giving up, and the best moments come from the groove, not the drop.\n\nThe case for hard techno: nothing else unites a room like that. When the kick comes back after a break, the whole place moves together, and that moment is the reason a lot of people go out at all.\n\nTranslation: the 6am crowd split on this a long time ago. Most of them just don't admit it.",
+      "body": [
+        "They can run at the same BPM and still feel like two different nights. Fast groove means rolling percussion, swing and hats that keep your hips moving. Hard techno means distorted kicks, big builds and drops that hit you in the chest. Lineups mix them more every season, but the pista usually knows which one it came for.\n\nThe case for fast groove: it rewards the long dance. You can do four hours without your legs giving up, and the best moments come from the groove, not the drop.\n\nThe case for hard techno: nothing else unites a room like that. When the kick comes back after a break, the whole place moves together, and that moment is the reason a lot of people go out at all.\n\nTranslation: the 6am crowd split on this a long time ago. Most of them just don't admit it.",
+        "A: Fast groove",
+        "B: Hard techno",
+        "C: Both, same night"
+      ],
+      "source": "HARDMAG",
+      "sourceUrl": "https://www.instagram.com/hardmag.news/",
+      "hashtags": [
+        "fastgroove",
+        "hardtechno",
+        "techno",
+        "lisboa",
+        "porto",
+        "clubculture",
+        "ravept",
+        "hardmag"
+      ],
+      "issue": 82,
+      "beat": "pt",
+      "slot": "poll"
+    },
+    "posted": {
+      "id": "poll-2026-12-06",
+      "url": "https://hardmag.pt/news/2026-12-06-poll-fast-groove-vs-hard-techno/",
+      "title": "Fast groove or hard techno: which owns the floor?",
+      "headline": "Fast groove or hard techno: which owns the floor?",
+      "source": "HARDMAG",
+      "slug": "2026-12-06-poll-fast-groove-vs-hard-techno"
+    },
+    "checks": [
+      "caption ok (886 chars, 6 hashtags, 0 mentions)",
+      "1 slide(s) online",
+      "story online",
+      "website article ok",
+      "Instagram accepted the post",
+      "Instagram accepted the story"
+    ]
   }
 ]

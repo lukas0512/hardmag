@@ -1,8 +1,8 @@
 # HARDMAG: fila de posts
 
-Atualizado domingo, 06/12, 13:19 (hora de Lisboa). Cada post é escrito, revisado pelo editor-chefe, renderizado e testado na API do Instagram até 2 dias antes do horário. No horário, só é publicado.
+Atualizado domingo, 06/12, 13:20 (hora de Lisboa). Cada post é escrito, revisado pelo editor-chefe, renderizado e testado na API do Instagram até 2 dias antes do horário. No horário, só é publicado.
 
-**Prontos:** 2 · **Horários ainda sem post (próximas 24 h):** domingo, 06/12, 19:37 Cena, domingo, 06/12, 22:38 Noite, segunda, 07/12, 09:03 Notícias PT, segunda, 07/12, 12:04 Almoço, segunda, 07/12, 15:16 Artistas, segunda, 07/12, 19:31 Cena, segunda, 07/12, 22:32 Noite
+**Prontos:** 3 · **Horários ainda sem post (próximas 24 h):** domingo, 06/12, 22:38 Noite, segunda, 07/12, 09:03 Notícias PT, segunda, 07/12, 12:04 Almoço, segunda, 07/12, 15:16 Artistas, segunda, 07/12, 19:31 Cena, segunda, 07/12, 22:32 Noite
 
 ## Próximos
 ### domingo, 06/12, 12:28 · Almoço · ✅ pronto
@@ -53,6 +53,32 @@ Full story → hardmag.pt/news/2026-12-06-dj-marfox-the-man-who-wired-lisbons-gh
 </details>
 
 Verificado: caption ok (1051 chars, 6 hashtags, 1 mentions) · 5 slide(s) online · video online · story online · website article ok · Instagram accepted the post (with motion cover) · Instagram accepted the story
+
+### domingo, 06/12, 19:37 · Cena · ✅ pronto
+**Fast groove or hard techno: which owns the floor?** (poll)
+
+<img src="https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-12-06/2026-12-06-poll-fast-groove-vs-hard-techno-1.jpg" width="260">
+
+<details><summary>Legenda</summary>
+
+```
+They can run at the same BPM and still feel like two different nights. Fast groove means rolling percussion, swing and hats that keep your hips moving. Hard techno means distorted kicks, big builds and drops that hit you in the chest. Lineups mix them more every season, but the pista usually knows which one it came for.
+
+The case for fast groove: it rewards the long dance. You can do four hours without your legs giving up, and the best moments come from the groove, not the drop.
+
+The case for hard techno: nothing else unites a room like that. When the kick comes back after a break, the whole place moves together, and that moment is the reason a lot of people go out at all.
+
+Translation: the 6am crowd split on this a long time ago. Most of them just don't admit it.
+
+A: Fast groove
+B: Hard techno
+C: Both, same night
+
+#fastgroove #hardtechno #techno #lisboa #porto #clubculture
+```
+</details>
+
+Verificado: caption ok (886 chars, 6 hashtags, 0 mentions) · 1 slide(s) online · story online · website article ok · Instagram accepted the post · Instagram accepted the story
 
 
 ## Recentes
