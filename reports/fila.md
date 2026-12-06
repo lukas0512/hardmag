@@ -1,59 +1,10 @@
 # HARDMAG: fila de posts
 
-Atualizado domingo, 06/12, 13:20 (hora de Lisboa). Cada post é escrito, revisado pelo editor-chefe, renderizado e testado na API do Instagram até 2 dias antes do horário. No horário, só é publicado.
+Atualizado domingo, 06/12, 17:41 (hora de Lisboa). Cada post é escrito, revisado pelo editor-chefe, renderizado e testado na API do Instagram até 2 dias antes do horário. No horário, só é publicado.
 
-**Prontos:** 3 · **Horários ainda sem post (próximas 24 h):** domingo, 06/12, 22:38 Noite, segunda, 07/12, 09:03 Notícias PT, segunda, 07/12, 12:04 Almoço, segunda, 07/12, 15:16 Artistas, segunda, 07/12, 19:31 Cena, segunda, 07/12, 22:32 Noite
+**Prontos:** 1 · **Horários ainda sem post (próximas 24 h):** domingo, 06/12, 22:38 Noite, segunda, 07/12, 09:03 Notícias PT, segunda, 07/12, 12:04 Almoço, segunda, 07/12, 15:16 Artistas, segunda, 07/12, 19:31 Cena, segunda, 07/12, 22:32 Noite
 
 ## Próximos
-### domingo, 06/12, 12:28 · Almoço · ✅ pronto
-**1,004 tracks at 7.2 seconds each: James Hype's record** (news)
-
-<img src="https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-12-06/2026-12-06-1004-tracks-at-72-seconds-each-james-hypes-record-1.jpg" width="260"> <img src="https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-12-06/2026-12-06-1004-tracks-at-72-seconds-each-james-hypes-record-2.jpg" width="130"> <img src="https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-12-06/2026-12-06-1004-tracks-at-72-seconds-each-james-hypes-record-3.jpg" width="130"> <img src="https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-12-06/2026-12-06-1004-tracks-at-72-seconds-each-james-hypes-record-4.jpg" width="130">
-
-<details><summary>Legenda</summary>
-
-```
-16 CDJs. 4 mixers. 1,004 tracks. Under two hours.
-
-James Hype set a world record for unique tracks in a single DJ set with Project 1000. It streamed live on his YouTube channel with Red Bull on Friday, December 4, and he switched tracks roughly every 7.2 seconds. He called it a "love letter to all the dance music tracks that I've loved through history."
-
-HARDMAG's take: it's a stunt built for the stream and not for the pista, but anyone who's ever trainwrecked a single blend at 6am has to respect those hands.
-
-Full story → hardmag.pt/news/2026-12-06-1004-tracks-at-72-seconds-each-james-hypes-record/ (link in bio)
-
-Source: Complex
-📸 via Complex
-
-#jameshype #worldrecord #project1000 #cdj3000x #djculture
-```
-</details>
-
-Verificado: caption ok (711 chars, 5 hashtags, 0 mentions) · 4 slide(s) online · story online · website article ok · Instagram accepted the post · Instagram accepted the story
-
-### domingo, 06/12, 14:56 · Artistas · ✅ pronto
-**DJ Marfox, the man who wired Lisbon's ghetto sound** (spotlight)
-
-<img src="https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-12-06/2026-12-06-dj-marfox-the-man-who-wired-lisbons-ghetto-sound-1.jpg" width="260"> <img src="https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-12-06/2026-12-06-dj-marfox-the-man-who-wired-lisbons-ghetto-sound-2.jpg" width="130"> <img src="https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-12-06/2026-12-06-dj-marfox-the-man-who-wired-lisbons-ghetto-sound-3.jpg" width="130"> <img src="https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-12-06/2026-12-06-dj-marfox-the-man-who-wired-lisbons-ghetto-sound-4.jpg" width="130"> <img src="https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-12-06/2026-12-06-dj-marfox-the-man-who-wired-lisbons-ghetto-sound-5.jpg" width="130">
-
-<details><summary>Legenda</summary>
-
-```
-The founding document of Lisbon's ghetto sound wasn't a vinyl. It was 37 tracks on eMule.
-
-That 2006 compilation came from DJs do Guetto, the crew @djmarfox founded with DJ Pausas and DJ Fofuxo, and Príncipe Discos later reissued it as a free download. His records on Príncipe Discos (2011) and Enchufada (2013) were followed by Lucky Punch (Lit City Trax, 2014), which Dazed put in its top ten albums for August 2014, the same year Rolling Stone named him one of its "10 New Artists You Need to Know". On 13 March 2015 Warp announced Cargaa 1 (out 7 April), with Marfox as the central figure of what MR P called the "cream-of-the-crop purveyors of Lisbon's thrilling electronic dance scene."
-
-Our take: nine years from a free P2P file to Warp, and Lisbon's own labels built it first. That's the blueprint for every producer in this city.
-
-Full story → hardmag.pt/news/2026-12-06-dj-marfox-the-man-who-wired-lisbons-ghetto-sound/ (link in bio)
-
-📸 DJ Marfox, CC BY-SA 4.0, via Wikimedia Commons
-
-#djmarfox #batida #principediscos #lisbon #kuduro #warp
-```
-</details>
-
-Verificado: caption ok (1051 chars, 6 hashtags, 1 mentions) · 5 slide(s) online · video online · story online · website article ok · Instagram accepted the post (with motion cover) · Instagram accepted the story
-
 ### domingo, 06/12, 19:37 · Cena · ✅ pronto
 **Fast groove or hard techno: which owns the floor?** (poll)
 
@@ -82,6 +33,55 @@ Verificado: caption ok (886 chars, 6 hashtags, 0 mentions) · 1 slide(s) online 
 
 
 ## Recentes
+### domingo, 06/12, 14:56 · Artistas · 📤 publicado
+**DJ Marfox, the man who wired Lisbon's ghetto sound** (spotlight)
+
+<img src="https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-12-06/2026-12-06-dj-marfox-the-man-who-wired-lisbons-ghetto-sound-1.jpg" width="260"> <img src="https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-12-06/2026-12-06-dj-marfox-the-man-who-wired-lisbons-ghetto-sound-2.jpg" width="130"> <img src="https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-12-06/2026-12-06-dj-marfox-the-man-who-wired-lisbons-ghetto-sound-3.jpg" width="130"> <img src="https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-12-06/2026-12-06-dj-marfox-the-man-who-wired-lisbons-ghetto-sound-4.jpg" width="130"> <img src="https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-12-06/2026-12-06-dj-marfox-the-man-who-wired-lisbons-ghetto-sound-5.jpg" width="130">
+
+<details><summary>Legenda</summary>
+
+```
+The founding document of Lisbon's ghetto sound wasn't a vinyl. It was 37 tracks on eMule.
+
+That 2006 compilation came from DJs do Guetto, the crew @djmarfox founded with DJ Pausas and DJ Fofuxo, and Príncipe Discos later reissued it as a free download. His records on Príncipe Discos (2011) and Enchufada (2013) were followed by Lucky Punch (Lit City Trax, 2014), which Dazed put in its top ten albums for August 2014, the same year Rolling Stone named him one of its "10 New Artists You Need to Know". On 13 March 2015 Warp announced Cargaa 1 (out 7 April), with Marfox as the central figure of what MR P called the "cream-of-the-crop purveyors of Lisbon's thrilling electronic dance scene."
+
+Our take: nine years from a free P2P file to Warp, and Lisbon's own labels built it first. That's the blueprint for every producer in this city.
+
+Full story → hardmag.pt/news/2026-12-06-dj-marfox-the-man-who-wired-lisbons-ghetto-sound/ (link in bio)
+
+📸 DJ Marfox, CC BY-SA 4.0, via Wikimedia Commons
+
+#djmarfox #batida #principediscos #lisbon #kuduro #warp
+```
+</details>
+
+Verificado: caption ok (1051 chars, 6 hashtags, 1 mentions) · 5 slide(s) online · video online · story online · website article ok · Instagram accepted the post (with motion cover) · Instagram accepted the story · [ver no Instagram](https://www.instagram.com/hardmag.news/)
+
+### domingo, 06/12, 12:28 · Almoço · ⌛ expirou
+**1,004 tracks at 7.2 seconds each: James Hype's record** (news)
+
+<img src="https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-12-06/2026-12-06-1004-tracks-at-72-seconds-each-james-hypes-record-1.jpg" width="260"> <img src="https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-12-06/2026-12-06-1004-tracks-at-72-seconds-each-james-hypes-record-2.jpg" width="130"> <img src="https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-12-06/2026-12-06-1004-tracks-at-72-seconds-each-james-hypes-record-3.jpg" width="130"> <img src="https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-12-06/2026-12-06-1004-tracks-at-72-seconds-each-james-hypes-record-4.jpg" width="130">
+
+<details><summary>Legenda</summary>
+
+```
+16 CDJs. 4 mixers. 1,004 tracks. Under two hours.
+
+James Hype set a world record for unique tracks in a single DJ set with Project 1000. It streamed live on his YouTube channel with Red Bull on Friday, December 4, and he switched tracks roughly every 7.2 seconds. He called it a "love letter to all the dance music tracks that I've loved through history."
+
+HARDMAG's take: it's a stunt built for the stream and not for the pista, but anyone who's ever trainwrecked a single blend at 6am has to respect those hands.
+
+Full story → hardmag.pt/news/2026-12-06-1004-tracks-at-72-seconds-each-james-hypes-record/ (link in bio)
+
+Source: Complex
+📸 via Complex
+
+#jameshype #worldrecord #project1000 #cdj3000x #djculture
+```
+</details>
+
+Verificado: caption ok (711 chars, 5 hashtags, 0 mentions) · 4 slide(s) online · story online · website article ok · Instagram accepted the post · Instagram accepted the story
+
 ### domingo, 06/12, 08:44 · Notícias PT · ⌛ expirou
 **Hard techno promoter PRTY buys Glasgow's The Garage** (news)
 
@@ -235,54 +235,4 @@ D: No guilt at all
 </details>
 
 Verificado: caption ok (883 chars, 6 hashtags, 0 mentions) · 1 slide(s) online · story online · website article ok · Instagram accepted the post · Instagram accepted the story
-
-### sexta, 04/12, 19:39 · Cena · ⌛ expirou
-**Burial drops 'Shy Occult' and 'Laters' on Hyperdub** (news)
-
-<img src="https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-12-04/2026-12-04-burial-drops-shy-occult-and-laters-on-hyperdub-1.jpg" width="260"> <img src="https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-12-04/2026-12-04-burial-drops-shy-occult-and-laters-on-hyperdub-2.jpg" width="130">
-
-<details><summary>Legenda</summary>
-
-```
-'Shy Occult' and 'Laters': two new Burial tracks on Hyperdub, out now.
-
-The surprise double-single is streaming today. A vinyl release is scheduled for March.
-
-HARDMAG's take: new Burial music is an event in itself, whatever tempo you dance to.
-
-Full story → hardmag.pt/news/2026-12-04-burial-drops-shy-occult-and-laters-on-hyperdub/ (link in bio)
-
-Source: @mixmag
-📸 via @mixmag
-
-#burial #hyperdub #vinyl #newmusic #electronicmusic
-```
-</details>
-
-Verificado: caption ok (432 chars, 5 hashtags, 2 mentions) · 2 slide(s) online · video online · story online · website article ok · Instagram accepted the post (with motion cover) · Instagram accepted the story
-
-### sexta, 04/12, 14:57 · Artistas · 📤 publicado
-**Boa Viagem goes "Diving Into 2027" in Almada pool** (news)
-
-<img src="https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-12-04/2026-12-04-boa-viagem-goes-diving-into-2027-in-almada-pool-1.jpg" width="260"> <img src="https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-12-04/2026-12-04-boa-viagem-goes-diving-into-2027-in-almada-pool-2.jpg" width="130"> <img src="https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-12-04/2026-12-04-boa-viagem-goes-diving-into-2027-in-almada-pool-3.jpg" width="130"> <img src="https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-12-04/2026-12-04-boa-viagem-goes-diving-into-2027-in-almada-pool-4.jpg" width="130">
-
-<details><summary>Legenda</summary>
-
-```
-This year's countdown happens inside a swimming pool. You won't need a swimsuit.
-
-Boa Viagem is taking "Diving Into 2027" to the old Piscinas de São Paulo in Almada, which closed in 2012 after decades of sporting life. The building came back in 2025 as an art space, hosting Kiluanji Kia Henda's exhibition "O Som é o Monumento". After July's 16-hour run from Quinta Mira Rio to Waikiki, the crew is keeping the whole night in one room this time, and the lineup is still under wraps.
-
-HARDMAG's take: a pool shut since 2012, reopened for art in 2025 and now hosting a dancefloor for New Year's. This is the kind of room Boa Viagem keeps looking for.
-
-Full story → hardmag.pt/news/2026-12-04-boa-viagem-goes-diving-into-2027-in-almada-pool/ (link in bio)
-
-Source: NiT
-📸 via NiT
-
-#almada #boaviagem #newyearseve #lisbonnightlife #housemusic #techno
-```
-</details>
-
-Verificado: caption ok (847 chars, 6 hashtags, 0 mentions) · 4 slide(s) online · story online · website article ok · Instagram accepted the post · Instagram accepted the story · [ver no Instagram](https://www.instagram.com/hardmag.news/)
 
