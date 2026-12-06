@@ -5919,5 +5919,64 @@
     ],
     "previewMsgId": 394,
     "previewFor": "2026-12-06T13:20:38.243Z"
+  },
+  {
+    "key": "2026-12-06-pt-night",
+    "day": "2026-12-06",
+    "slot": "pt-night",
+    "at": "2026-12-06T22:38:00.000Z",
+    "status": "ready",
+    "preparedAt": "2026-12-06T17:47:43.354Z",
+    "headline": "Lisbon or Porto for a night out?",
+    "kind": "poll",
+    "urls": [
+      "https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-12-06/2026-12-06-poll-lisbon-or-porto-night-out-1.jpg"
+    ],
+    "storyUrl": "https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-12-06/2026-12-06-poll-lisbon-or-porto-night-out-story.jpg",
+    "caption": "Under three hours on the Alfa Pendular separates two very different nights, and the malta on each end will tell you theirs is the real one.\n\nThe case for Lisbon: density. Lux Frágil on the river, Ministerium under Praça do Comércio, hard techno at KØMPLEX, Planeta Manas and more, so on most weekends there's a room for whatever BPM you're chasing, and the bigger touring names usually land here first.\n\nThe case for Porto: fewer rooms, more focus. Gare Porto carries a big share of the city's club weight, the crowd tends to know each other, and people who travel up for it say the pista feels less like a queue and more like a community.\n\nTake: the best Portuguese weekend probably involves a train ticket either way.\n\nA: Lisbon\nB: Porto\nC: Depends on the lineup\n\n#hardmag #lisboa #porto #clubculture #techno #portugal",
+    "handles": [],
+    "article": {
+      "slug": "2026-12-06-poll-lisbon-or-porto-night-out",
+      "kicker": "COMMUNITY POLL",
+      "headline": "Lisbon or Porto for a night out?",
+      "highlight": [],
+      "standfirst": "Under three hours on the Alfa Pendular separates two very different nights, and the malta on each end will tell you theirs is the real one.\n\nThe case for Lisbon: density. Lux Frágil on the river, Ministerium under Praça do Comércio, hard techno at KØMPLEX, Planeta Manas and more, so on most weekends there's a room for whatever BPM you're chasing, and the bigger touring names usually land here first.\n\nThe case for Porto: fewer rooms, more focus. Gare Porto carries a big share of the city's club weight, the crowd tends to know each other, and people who travel up for it say the pista feels less like a queue and more like a community.\n\nTake: the best Portuguese weekend probably involves a train ticket either way.",
+      "body": [
+        "Under three hours on the Alfa Pendular separates two very different nights, and the malta on each end will tell you theirs is the real one.\n\nThe case for Lisbon: density. Lux Frágil on the river, Ministerium under Praça do Comércio, hard techno at KØMPLEX, Planeta Manas and more, so on most weekends there's a room for whatever BPM you're chasing, and the bigger touring names usually land here first.\n\nThe case for Porto: fewer rooms, more focus. Gare Porto carries a big share of the city's club weight, the crowd tends to know each other, and people who travel up for it say the pista feels less like a queue and more like a community.\n\nTake: the best Portuguese weekend probably involves a train ticket either way.",
+        "A: Lisbon",
+        "B: Porto",
+        "C: Depends on the lineup"
+      ],
+      "source": "HARDMAG",
+      "sourceUrl": "https://www.instagram.com/hardmag.news/",
+      "hashtags": [
+        "#hardmag",
+        "#lisboa",
+        "#porto",
+        "#clubculture",
+        "#techno",
+        "#portugal",
+        "#nightlife"
+      ],
+      "issue": 82,
+      "beat": "pt",
+      "slot": "poll"
+    },
+    "posted": {
+      "id": "poll-2026-12-06",
+      "url": "https://hardmag.pt/news/2026-12-06-poll-lisbon-or-porto-night-out/",
+      "title": "Lisbon or Porto for a night out?",
+      "headline": "Lisbon or Porto for a night out?",
+      "source": "HARDMAG",
+      "slug": "2026-12-06-poll-lisbon-or-porto-night-out"
+    },
+    "checks": [
+      "caption ok (820 chars, 6 hashtags, 0 mentions)",
+      "1 slide(s) online",
+      "story online",
+      "website article ok",
+      "Instagram accepted the post",
+      "Instagram accepted the story"
+    ]
   }
 ]

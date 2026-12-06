@@ -1,8 +1,8 @@
 # HARDMAG: fila de posts
 
-Atualizado domingo, 06/12, 17:41 (hora de Lisboa). Cada post é escrito, revisado pelo editor-chefe, renderizado e testado na API do Instagram até 2 dias antes do horário. No horário, só é publicado.
+Atualizado domingo, 06/12, 17:47 (hora de Lisboa). Cada post é escrito, revisado pelo editor-chefe, renderizado e testado na API do Instagram até 2 dias antes do horário. No horário, só é publicado.
 
-**Prontos:** 1 · **Horários ainda sem post (próximas 24 h):** domingo, 06/12, 22:38 Noite, segunda, 07/12, 09:03 Notícias PT, segunda, 07/12, 12:04 Almoço, segunda, 07/12, 15:16 Artistas, segunda, 07/12, 19:31 Cena, segunda, 07/12, 22:32 Noite
+**Prontos:** 2 · **Horários ainda sem post (próximas 24 h):** segunda, 07/12, 09:03 Notícias PT, segunda, 07/12, 12:04 Almoço, segunda, 07/12, 15:16 Artistas, segunda, 07/12, 19:31 Cena, segunda, 07/12, 22:32 Noite
 
 ## Próximos
 ### domingo, 06/12, 19:37 · Cena · ✅ pronto
@@ -30,6 +30,32 @@ C: Both, same night
 </details>
 
 Verificado: caption ok (886 chars, 6 hashtags, 0 mentions) · 1 slide(s) online · story online · website article ok · Instagram accepted the post · Instagram accepted the story
+
+### domingo, 06/12, 22:38 · Noite · ✅ pronto
+**Lisbon or Porto for a night out?** (poll)
+
+<img src="https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-12-06/2026-12-06-poll-lisbon-or-porto-night-out-1.jpg" width="260">
+
+<details><summary>Legenda</summary>
+
+```
+Under three hours on the Alfa Pendular separates two very different nights, and the malta on each end will tell you theirs is the real one.
+
+The case for Lisbon: density. Lux Frágil on the river, Ministerium under Praça do Comércio, hard techno at KØMPLEX, Planeta Manas and more, so on most weekends there's a room for whatever BPM you're chasing, and the bigger touring names usually land here first.
+
+The case for Porto: fewer rooms, more focus. Gare Porto carries a big share of the city's club weight, the crowd tends to know each other, and people who travel up for it say the pista feels less like a queue and more like a community.
+
+Take: the best Portuguese weekend probably involves a train ticket either way.
+
+A: Lisbon
+B: Porto
+C: Depends on the lineup
+
+#hardmag #lisboa #porto #clubculture #techno #portugal
+```
+</details>
+
+Verificado: caption ok (820 chars, 6 hashtags, 0 mentions) · 1 slide(s) online · story online · website article ok · Instagram accepted the post · Instagram accepted the story
 
 
 ## Recentes
