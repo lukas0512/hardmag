@@ -5853,7 +5853,8 @@
     ],
     "previewMsgId": 383,
     "previewFor": "2026-12-06T04:48:06.947Z",
-    "refreshTried": "2026-12-06T07:35:41.329Z"
+    "refreshTried": "2026-12-06T07:35:41.329Z",
+    "reminded": true
   },
   {
     "key": "2026-12-06-pt-artists",
@@ -6006,6 +6007,8 @@
       "website article ok",
       "Instagram accepted the post",
       "Instagram accepted the story"
-    ]
+    ],
+    "previewMsgId": 394,
+    "previewFor": "2026-12-06T13:20:38.243Z"
   }
 ]
