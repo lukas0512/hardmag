@@ -1,6 +1,6 @@
 # HARDMAG: fila de posts
 
-Atualizado domingo, 06/12, 01:10 (hora de Lisboa). Cada post é escrito, revisado pelo editor-chefe, renderizado e testado na API do Instagram até 2 dias antes do horário. No horário, só é publicado.
+Atualizado domingo, 06/12, 02:36 (hora de Lisboa). Cada post é escrito, revisado pelo editor-chefe, renderizado e testado na API do Instagram até 2 dias antes do horário. No horário, só é publicado.
 
 **Prontos:** 1 · **Horários ainda sem post (próximas 24 h):** domingo, 06/12, 12:28 Almoço, domingo, 06/12, 14:56 Artistas, domingo, 06/12, 19:37 Cena, domingo, 06/12, 22:38 Noite, segunda, 07/12, 09:03 Notícias PT, segunda, 07/12, 12:04 Almoço, segunda, 07/12, 15:16 Artistas, segunda, 07/12, 19:31 Cena, segunda, 07/12, 22:32 Noite
 
@@ -32,7 +32,7 @@ Verificado: caption ok (825 chars, 6 hashtags, 0 mentions) · 5 slide(s) online 
 
 
 ## Recentes
-### sábado, 05/12, 22:34 · Noite · 📲 no telemóvel
+### sábado, 05/12, 22:34 · Noite · 📤 publicado
 **GTA VI: Justice drop 'Ambulance Ride', 'Speedboat Sunset'** (news)
 
 <img src="https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-12-05/2026-12-05-gta-vi-justice-drop-ambulance-ride-speedboat-sunse-1.jpg" width="260"> <img src="https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-12-05/2026-12-05-gta-vi-justice-drop-ambulance-ride-speedboat-sunse-2.jpg" width="130"> <img src="https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-12-05/2026-12-05-gta-vi-justice-drop-ambulance-ride-speedboat-sunse-3.jpg" width="130"> <img src="https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-12-05/2026-12-05-gta-vi-justice-drop-ambulance-ride-speedboat-sunse-4.jpg" width="130"> <img src="https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-12-05/2026-12-05-gta-vi-justice-drop-ambulance-ride-speedboat-sunse-5.jpg" width="130">
@@ -57,7 +57,7 @@ Source: Rave Jungle
 ```
 </details>
 
-Verificado: caption ok (1068 chars, 6 hashtags, 1 mentions) · 5 slide(s) online · video online · story online · website article ok · Instagram accepted the post (with motion cover) · Instagram accepted the story
+Verificado: caption ok (1068 chars, 6 hashtags, 1 mentions) · 5 slide(s) online · video online · story online · website article ok · Instagram accepted the post (with motion cover) · Instagram accepted the story · [ver no Instagram](https://www.instagram.com/hardmag.news/)
 
 ### sábado, 05/12, 19:33 · Cena · 📤 publicado
 **YouTube cuts fully AI tracks, hunts voice clones** (news)
