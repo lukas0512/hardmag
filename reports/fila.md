@@ -1,8 +1,8 @@
 # HARDMAG: fila de posts
 
-Atualizado domingo, 06/12, 04:48 (hora de Lisboa). Cada post é escrito, revisado pelo editor-chefe, renderizado e testado na API do Instagram até 2 dias antes do horário. No horário, só é publicado.
+Atualizado domingo, 06/12, 07:21 (hora de Lisboa). Cada post é escrito, revisado pelo editor-chefe, renderizado e testado na API do Instagram até 2 dias antes do horário. No horário, só é publicado.
 
-**Prontos:** 2 · **Horários ainda sem post (próximas 24 h):** domingo, 06/12, 14:56 Artistas, domingo, 06/12, 19:37 Cena, domingo, 06/12, 22:38 Noite, segunda, 07/12, 09:03 Notícias PT, segunda, 07/12, 12:04 Almoço, segunda, 07/12, 15:16 Artistas, segunda, 07/12, 19:31 Cena, segunda, 07/12, 22:32 Noite
+**Prontos:** 3 · **Horários ainda sem post (próximas 24 h):** domingo, 06/12, 19:37 Cena, domingo, 06/12, 22:38 Noite, segunda, 07/12, 09:03 Notícias PT, segunda, 07/12, 12:04 Almoço, segunda, 07/12, 15:16 Artistas, segunda, 07/12, 19:31 Cena, segunda, 07/12, 22:32 Noite
 
 ## Próximos
 ### domingo, 06/12, 08:44 · Notícias PT · ✅ pronto
@@ -54,6 +54,30 @@ Source: Complex
 </details>
 
 Verificado: caption ok (711 chars, 5 hashtags, 0 mentions) · 4 slide(s) online · story online · website article ok · Instagram accepted the post · Instagram accepted the story
+
+### domingo, 06/12, 14:56 · Artistas · ✅ pronto
+**DJ Marfox, the man who wired Lisbon's ghetto sound** (spotlight)
+
+<img src="https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-12-06/2026-12-06-dj-marfox-the-man-who-wired-lisbons-ghetto-sound-1.jpg" width="260"> <img src="https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-12-06/2026-12-06-dj-marfox-the-man-who-wired-lisbons-ghetto-sound-2.jpg" width="130"> <img src="https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-12-06/2026-12-06-dj-marfox-the-man-who-wired-lisbons-ghetto-sound-3.jpg" width="130"> <img src="https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-12-06/2026-12-06-dj-marfox-the-man-who-wired-lisbons-ghetto-sound-4.jpg" width="130"> <img src="https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-12-06/2026-12-06-dj-marfox-the-man-who-wired-lisbons-ghetto-sound-5.jpg" width="130">
+
+<details><summary>Legenda</summary>
+
+```
+The founding document of Lisbon's ghetto sound wasn't a vinyl. It was 37 tracks on eMule.
+
+That 2006 compilation came from DJs do Guetto, the crew @djmarfox founded with DJ Pausas and DJ Fofuxo, and Príncipe Discos later reissued it as a free download. His records on Príncipe Discos (2011) and Enchufada (2013) were followed by Lucky Punch (Lit City Trax, 2014), which Dazed put in its top ten albums for August 2014, the same year Rolling Stone named him one of its "10 New Artists You Need to Know". On 13 March 2015 Warp announced Cargaa 1 (out 7 April), with Marfox as the central figure of what MR P called the "cream-of-the-crop purveyors of Lisbon's thrilling electronic dance scene."
+
+Our take: nine years from a free P2P file to Warp, and Lisbon's own labels built it first. That's the blueprint for every producer in this city.
+
+Full story → hardmag.pt/news/2026-12-06-dj-marfox-the-man-who-wired-lisbons-ghetto-sound/ (link in bio)
+
+📸 DJ Marfox, CC BY-SA 4.0, via Wikimedia Commons
+
+#djmarfox #batida #principediscos #lisbon #kuduro #warp
+```
+</details>
+
+Verificado: caption ok (1051 chars, 6 hashtags, 1 mentions) · 5 slide(s) online · video online · story online · website article ok · Instagram accepted the post (with motion cover) · Instagram accepted the story
 
 
 ## Recentes
