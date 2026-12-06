@@ -1,11 +1,35 @@
 # HARDMAG: fila de posts
 
-Atualizado domingo, 06/12, 00:34 (hora de Lisboa). Cada post é escrito, revisado pelo editor-chefe, renderizado e testado na API do Instagram até 2 dias antes do horário. No horário, só é publicado.
+Atualizado domingo, 06/12, 01:10 (hora de Lisboa). Cada post é escrito, revisado pelo editor-chefe, renderizado e testado na API do Instagram até 2 dias antes do horário. No horário, só é publicado.
 
-**Prontos:** 0 · **Horários ainda sem post (próximas 24 h):** domingo, 06/12, 08:44 Notícias PT, domingo, 06/12, 12:28 Almoço, domingo, 06/12, 14:56 Artistas, domingo, 06/12, 19:37 Cena, domingo, 06/12, 22:38 Noite, segunda, 07/12, 09:03 Notícias PT, segunda, 07/12, 12:04 Almoço, segunda, 07/12, 15:16 Artistas, segunda, 07/12, 19:31 Cena, segunda, 07/12, 22:32 Noite
+**Prontos:** 1 · **Horários ainda sem post (próximas 24 h):** domingo, 06/12, 12:28 Almoço, domingo, 06/12, 14:56 Artistas, domingo, 06/12, 19:37 Cena, domingo, 06/12, 22:38 Noite, segunda, 07/12, 09:03 Notícias PT, segunda, 07/12, 12:04 Almoço, segunda, 07/12, 15:16 Artistas, segunda, 07/12, 19:31 Cena, segunda, 07/12, 22:32 Noite
 
 ## Próximos
-_Nada na fila agora._
+### domingo, 06/12, 08:44 · Notícias PT · ✅ pronto
+**Hard techno promoter PRTY buys Glasgow's The Garage** (news)
+
+<img src="https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-12-06/2026-12-06-hard-techno-promoter-prty-buys-glasgows-the-garage-1.jpg" width="260"> <img src="https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-12-06/2026-12-06-hard-techno-promoter-prty-buys-glasgows-the-garage-2.jpg" width="130"> <img src="https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-12-06/2026-12-06-hard-techno-promoter-prty-buys-glasgows-the-garage-3.jpg" width="130"> <img src="https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-12-06/2026-12-06-hard-techno-promoter-prty-buys-glasgows-the-garage-4.jpg" width="130"> <img src="https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-12-06/2026-12-06-hard-techno-promoter-prty-buys-glasgows-the-garage-5.jpg" width="130">
+
+<details><summary>Legenda</summary>
+
+```
+Scotland's biggest nightclub now belongs to a hard techno promoter, its first new owner in more than 30 years.
+
+PRTY has bought The Garage on Sauchiehall Street: the business and the lease, which runs to October 2038, for an undisclosed price. Five friends started PRTY in 2021. Its founders include DJ duo Jezza & Jod, and it went from small club nights to arena shows at the OVO Hydro with NRG. The founder, Donald MacLeod, is stepping back to focus on Cathouse Rock Club and his other businesses.
+
+Our take: a rave crew owning its own 1,806-capacity room is the long game, and that pista will get louder.
+
+Full story → hardmag.pt/news/2026-12-06-hard-techno-promoter-prty-buys-glasgows-the-garage/ (link in bio)
+
+Source: ScottishNews.com
+📸 via ScottishNews.com
+
+#hardtechno #glasgow #clubculture #nightclubs #techno #prty
+```
+</details>
+
+Verificado: caption ok (825 chars, 6 hashtags, 0 mentions) · 5 slide(s) online · video online · story online · website article ok · Instagram accepted the post (with motion cover) · Instagram accepted the story
+
 
 ## Recentes
 ### sábado, 05/12, 22:34 · Noite · 📲 no telemóvel

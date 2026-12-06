@@ -5763,5 +5763,95 @@
     "reminded": true,
     "manualSentAt": "2026-12-06T00:34:38.057Z",
     "issue": 18
+  },
+  {
+    "key": "2026-12-06-pt-news",
+    "day": "2026-12-06",
+    "slot": "pt-news",
+    "at": "2026-12-06T08:44:00.000Z",
+    "status": "ready",
+    "preparedAt": "2026-12-06T01:09:26.015Z",
+    "headline": "Hard techno promoter PRTY buys Glasgow's The Garage",
+    "kind": "news",
+    "urls": [
+      "https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-12-06/2026-12-06-hard-techno-promoter-prty-buys-glasgows-the-garage-1.jpg",
+      "https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-12-06/2026-12-06-hard-techno-promoter-prty-buys-glasgows-the-garage-2.jpg",
+      "https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-12-06/2026-12-06-hard-techno-promoter-prty-buys-glasgows-the-garage-3.jpg",
+      "https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-12-06/2026-12-06-hard-techno-promoter-prty-buys-glasgows-the-garage-4.jpg",
+      "https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-12-06/2026-12-06-hard-techno-promoter-prty-buys-glasgows-the-garage-5.jpg"
+    ],
+    "videoUrl": "https://cdn.jsdelivr.net/gh/lukas0512/hardmag@media/media/2026-12-06/2026-12-06-hard-techno-promoter-prty-buys-glasgows-the-garage-1.mp4",
+    "storyUrl": "https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-12-06/2026-12-06-hard-techno-promoter-prty-buys-glasgows-the-garage-story.jpg",
+    "caption": "Scotland's biggest nightclub now belongs to a hard techno promoter, its first new owner in more than 30 years.\n\nPRTY has bought The Garage on Sauchiehall Street: the business and the lease, which runs to October 2038, for an undisclosed price. Five friends started PRTY in 2021. Its founders include DJ duo Jezza & Jod, and it went from small club nights to arena shows at the OVO Hydro with NRG. The founder, Donald MacLeod, is stepping back to focus on Cathouse Rock Club and his other businesses.\n\nOur take: a rave crew owning its own 1,806-capacity room is the long game, and that pista will get louder.\n\nFull story → hardmag.pt/news/2026-12-06-hard-techno-promoter-prty-buys-glasgows-the-garage/ (link in bio)\n\nSource: ScottishNews.com\n📸 via ScottishNews.com\n\n#hardtechno #glasgow #clubculture #nightclubs #techno #prty",
+    "handles": [],
+    "article": {
+      "slug": "2026-12-06-hard-techno-promoter-prty-buys-glasgows-the-garage",
+      "kicker": "CLUB CULTURE",
+      "headline": "Hard techno promoter PRTY buys Glasgow's The Garage",
+      "highlight": [
+        "PRTY"
+      ],
+      "standfirst": "The Garage on Glasgow's Sauchiehall Street has changed hands for the first time since opening in 1994. Founder Donald MacLeod MBE confirmed the buyer is PRTY, the electronic promoter best known for hard techno.",
+      "body": [
+        "Hard techno promoter PRTY has bought The Garage, the Glasgow nightclub on Sauchiehall Street. It's the first time the venue has changed hands in more than three decades. Founder Donald MacLeod MBE confirmed the sale. He put the club on the market in July so he could focus on Glasgow's Cathouse Rock Club and his music promotion and media businesses.",
+        "PRTY bought the business and its leasehold, not the building. The lease runs until October 2038, according to Creevy Darroch Leisure and Hospitality, the agents who handled the sale. The price hasn't been disclosed. The Garage has a licensed capacity of 1,806 and almost 24,000 square feet of space, which makes it Scotland's largest nightclub.",
+        "Five friends who shared a love of dance music founded PRTY in Scotland in 2021, and it has grown fast. The brand is closely tied to hard techno and has moved from small club nights to festivals and arena shows. Its founders include the Scottish DJ duo Jezza & Jod, who have played internationally and are residents at PRTY events. With NRG, PRTY has also staged shows at Glasgow's OVO Hydro featuring some of the biggest names in international techno.",
+        "The deal gives PRTY a permanent base, but it hasn't announced detailed plans for the venue. The Garage's website still advertises a large live music programme that runs into November 2027.",
+        "The building at 490 Sauchiehall Street has a long history as a place to dance. It was the Gainsborough Ballroom during the Second World War, then the Astoria Ballroom, and in 1968 it became the Electric Garden, where Pink Floyd played. MacLeod and his business partner at the time, Michele Pagliocca, opened The Garage in February 1994 with around £25,000. It became known for student nights, foam parties, the truck cab over the entrance and a surprise show by Prince in 1995. In June 2024 it cut its regular club nights to Thursday through Saturday because of rising operating costs.",
+        "MacLeod had one piece of advice for the new owners: \"Look after this grande dame, and she will look after you.\""
+      ],
+      "source": "ScottishNews.com",
+      "sourceUrl": "https://www.scottishnews.com/articles/new-owners-revealed-for-glasgows-the-garage-nightclub",
+      "image": "https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-12-06/2026-12-06-hard-techno-promoter-prty-buys-glasgows-the-garage.jpg",
+      "hashtags": [
+        "hardtechno",
+        "glasgow",
+        "clubculture",
+        "nightclubs",
+        "techno",
+        "prty"
+      ],
+      "issue": 79,
+      "points": [
+        {
+          "title": "From club nights to arenas",
+          "text": "Five friends founded PRTY in Scotland in 2021. It grew from small club nights into festivals and arena events, including shows at Glasgow's OVO Hydro with NRG."
+        },
+        {
+          "title": "A permanent home",
+          "text": "The deal gives PRTY its own base: 1,806 licensed capacity, almost 24,000 sq ft and three spaces: the main hall, G2 and The Attic. The lease runs until October 2038."
+        },
+        {
+          "title": "What's still unknown",
+          "text": "PRTY hasn't announced detailed plans yet. The venue's website still lists a big live music programme running into November 2027."
+        }
+      ],
+      "beat": "club",
+      "heat": 6,
+      "quality": {
+        "interest": 7,
+        "accuracy": 8,
+        "hook": 7
+      },
+      "slot": "pt-news"
+    },
+    "posted": {
+      "id": "e69850abf2a3",
+      "url": "https://www.scottishnews.com/articles/new-owners-revealed-for-glasgows-the-garage-nightclub",
+      "title": "New owners revealed for Glasgow's The Garage nightclub",
+      "headline": "Hard techno promoter PRTY buys Glasgow's The Garage",
+      "source": "ScottishNews.com",
+      "slug": "2026-12-06-hard-techno-promoter-prty-buys-glasgows-the-garage"
+    },
+    "storyAt": "2026-12-05T13:44:02.000Z",
+    "checks": [
+      "caption ok (825 chars, 6 hashtags, 0 mentions)",
+      "5 slide(s) online",
+      "video online",
+      "story online",
+      "website article ok",
+      "Instagram accepted the post (with motion cover)",
+      "Instagram accepted the story"
+    ]
   }
 ]
