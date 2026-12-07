@@ -1,8 +1,8 @@
 # HARDMAG: fila de posts
 
-Atualizado segunda, 07/12, 01:31 (hora de Lisboa). Cada post é escrito, revisado pelo editor-chefe, renderizado e testado na API do Instagram até 2 dias antes do horário. No horário, só é publicado.
+Atualizado segunda, 07/12, 04:48 (hora de Lisboa). Cada post é escrito, revisado pelo editor-chefe, renderizado e testado na API do Instagram até 2 dias antes do horário. No horário, só é publicado.
 
-**Prontos:** 1 · **Horários ainda sem post (próximas 24 h):** segunda, 07/12, 12:04 Almoço, segunda, 07/12, 15:16 Artistas, segunda, 07/12, 19:31 Cena, segunda, 07/12, 22:32 Noite, terça, 08/12, 08:41 Notícias PT, terça, 08/12, 12:11 Almoço, terça, 08/12, 14:45 Artistas, terça, 08/12, 19:25 Cena, terça, 08/12, 22:26 Noite
+**Prontos:** 2 · **Horários ainda sem post (próximas 24 h):** segunda, 07/12, 15:16 Artistas, segunda, 07/12, 19:31 Cena, segunda, 07/12, 22:32 Noite, terça, 08/12, 08:41 Notícias PT, terça, 08/12, 12:11 Almoço, terça, 08/12, 14:45 Artistas, terça, 08/12, 19:25 Cena, terça, 08/12, 22:26 Noite
 
 ## Próximos
 ### segunda, 07/12, 09:03 · Notícias PT · ✅ pronto
@@ -32,6 +32,32 @@ C: Film what you want
 </details>
 
 Verificado: caption ok (1151 chars, 6 hashtags, 0 mentions) · 1 slide(s) online · story online · website article ok · Instagram accepted the post · Instagram accepted the story
+
+### segunda, 07/12, 12:04 · Almoço · ✅ pronto
+**Hard techno or groovy techno: which owns the pista?** (poll)
+
+<img src="https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-12-07/2026-12-07-poll-hard-techno-vs-groovy-techno-1.jpg" width="260">
+
+<details><summary>Legenda</summary>
+
+```
+Same genre name, two different nights. One side runs at 150 BPM and up: distorted kicks, rave stabs, a crowd that treats the drop like a contact sport. The other sits lower and lets the percussion, hi-hats and swing do the work until 6am feels like 2am.
+
+The case for hard: it's the fastest-growing corner of the scene, it gets a whole room moving with nothing held back, and nobody leaves wondering if the night was loud enough.
+
+The case for groovy: it lasts. You can dance to it for eight hours, it leaves room for a DJ to build a set, and the room keeps its funk instead of just its force.
+
+In Lisbon and Porto, the malta often hear both on the same night, sometimes in back-to-back slots. The split shows at the bar afterwards, when everyone explains why the other half of the lineup was the warm-up.
+
+A: Hard techno
+B: Groovy techno
+C: Depends on the hour
+
+#hardtechno #techno #groovytechno #lisboa #porto #clubculture
+```
+</details>
+
+Verificado: caption ok (924 chars, 6 hashtags, 0 mentions) · 1 slide(s) online · story online · website article ok · Instagram accepted the post · Instagram accepted the story
 
 
 ## Recentes

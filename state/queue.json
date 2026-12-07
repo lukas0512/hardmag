@@ -5985,5 +5985,64 @@
     "previewMsgId": 403,
     "previewFor": "2026-12-07T01:30:41.604Z",
     "refreshTried": "2026-12-07T04:22:47.876Z"
+  },
+  {
+    "key": "2026-12-07-pt-midday",
+    "day": "2026-12-07",
+    "slot": "pt-midday",
+    "at": "2026-12-07T12:04:00.000Z",
+    "status": "ready",
+    "preparedAt": "2026-12-07T04:48:24.562Z",
+    "headline": "Hard techno or groovy techno: which owns the pista?",
+    "kind": "poll",
+    "urls": [
+      "https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-12-07/2026-12-07-poll-hard-techno-vs-groovy-techno-1.jpg"
+    ],
+    "storyUrl": "https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-12-07/2026-12-07-poll-hard-techno-vs-groovy-techno-story.jpg",
+    "caption": "Same genre name, two different nights. One side runs at 150 BPM and up: distorted kicks, rave stabs, a crowd that treats the drop like a contact sport. The other sits lower and lets the percussion, hi-hats and swing do the work until 6am feels like 2am.\n\nThe case for hard: it's the fastest-growing corner of the scene, it gets a whole room moving with nothing held back, and nobody leaves wondering if the night was loud enough.\n\nThe case for groovy: it lasts. You can dance to it for eight hours, it leaves room for a DJ to build a set, and the room keeps its funk instead of just its force.\n\nIn Lisbon and Porto, the malta often hear both on the same night, sometimes in back-to-back slots. The split shows at the bar afterwards, when everyone explains why the other half of the lineup was the warm-up.\n\nA: Hard techno\nB: Groovy techno\nC: Depends on the hour\n\n#hardtechno #techno #groovytechno #lisboa #porto #clubculture",
+    "handles": [],
+    "article": {
+      "slug": "2026-12-07-poll-hard-techno-vs-groovy-techno",
+      "kicker": "COMMUNITY POLL",
+      "headline": "Hard techno or groovy techno: which owns the pista?",
+      "highlight": [],
+      "standfirst": "Same genre name, two different nights. One side runs at 150 BPM and up: distorted kicks, rave stabs, a crowd that treats the drop like a contact sport. The other sits lower and lets the percussion, hi-hats and swing do the work until 6am feels like 2am.\n\nThe case for hard: it's the fastest-growing corner of the scene, it gets a whole room moving with nothing held back, and nobody leaves wondering if the night was loud enough.\n\nThe case for groovy: it lasts. You can dance to it for eight hours, it leaves room for a DJ to build a set, and the room keeps its funk instead of just its force.\n\nIn Lisbon and Porto, the malta often hear both on the same night, sometimes in back-to-back slots. The split shows at the bar afterwards, when everyone explains why the other half of the lineup was the warm-up.",
+      "body": [
+        "Same genre name, two different nights. One side runs at 150 BPM and up: distorted kicks, rave stabs, a crowd that treats the drop like a contact sport. The other sits lower and lets the percussion, hi-hats and swing do the work until 6am feels like 2am.\n\nThe case for hard: it's the fastest-growing corner of the scene, it gets a whole room moving with nothing held back, and nobody leaves wondering if the night was loud enough.\n\nThe case for groovy: it lasts. You can dance to it for eight hours, it leaves room for a DJ to build a set, and the room keeps its funk instead of just its force.\n\nIn Lisbon and Porto, the malta often hear both on the same night, sometimes in back-to-back slots. The split shows at the bar afterwards, when everyone explains why the other half of the lineup was the warm-up.",
+        "A: Hard techno",
+        "B: Groovy techno",
+        "C: Depends on the hour"
+      ],
+      "source": "HARDMAG",
+      "sourceUrl": "https://www.instagram.com/hardmag.news/",
+      "hashtags": [
+        "#hardtechno",
+        "#techno",
+        "#groovytechno",
+        "#lisboa",
+        "#porto",
+        "#clubculture",
+        "#hardmag"
+      ],
+      "issue": 84,
+      "beat": "pt",
+      "slot": "poll"
+    },
+    "posted": {
+      "id": "poll-2026-12-07",
+      "url": "https://hardmag.pt/news/2026-12-07-poll-hard-techno-vs-groovy-techno/",
+      "title": "Hard techno or groovy techno: which owns the pista?",
+      "headline": "Hard techno or groovy techno: which owns the pista?",
+      "source": "HARDMAG",
+      "slug": "2026-12-07-poll-hard-techno-vs-groovy-techno"
+    },
+    "checks": [
+      "caption ok (924 chars, 6 hashtags, 0 mentions)",
+      "1 slide(s) online",
+      "story online",
+      "website article ok",
+      "Instagram accepted the post",
+      "Instagram accepted the story"
+    ]
   }
 ]
