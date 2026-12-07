@@ -1,5 +1,53 @@
 [
   {
+    "slug": "2026-12-07-pink-street-bouncer-raid-2-remanded-7-banned",
+    "date": "2026-12-07T23:11:58.975Z",
+    "kicker": "NEWS",
+    "headline": "Pink Street bouncer raid: 2 remanded, 7 banned",
+    "highlight": [
+      "Pink Street"
+    ],
+    "standfirst": "Early Friday, Lisbon's PSP arrested 12 door staff aged 29 to 50 who work at Cais do Sodré nightlife venues. The case involves alleged assaults and robberies of young people. Police say the men are suspected of qualified assault, allegedly committed while working.",
+    "body": [
+      "Lisbon's PSP arrested twelve private security guards who work at nightlife venues in Cais do Sodré early on Friday. Observador reported that the operation targeted assaults and robberies of young people.",
+      "The men are aged between 29 and 50. Police say they are suspected of qualified offences against physical integrity (ofensas à integridade física qualificadas), the aggravated form of assault under Portuguese law. The assaults under investigation allegedly took place while the men were working security at the venues.",
+      "During the operation, police carried out 20 searches, five of them in bars and clubs. They seized bladed weapons, firearms and other objects allegedly used in the assaults under investigation.",
+      "On Monday, two of the 12 were remanded in pre-trial detention (prisão preventiva), and the measure was then converted to house arrest, a police source told Lusa.",
+      "Seven others were released pending trial. They must report to the authorities every week. They may not contact their co-defendants, the victims or anyone working at the bars, clubs and restaurants of Cais do Sodré. They are also barred from Rua Nova do Carvalho, the street better known as Pink Street, and the surrounding area.",
+      "The other three are under Termo de Identidade e Residência (TIR). This identity and residence order is the lightest coercive measure in Portuguese criminal procedure. One got it on Monday. The other two had already been freed early on Saturday after the Public Prosecutor heard them. None of the 12 has been convicted. All remain suspects awaiting trial."
+    ],
+    "source": "Observador",
+    "sourceUrl": "https://observador.pt/2026/12/07/prisao-preventiva-para-2-dos-12-segurancas-privados-detidos-pela-psp-no-cais-do-sodre/",
+    "image": "https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-12-07/2026-12-07-pink-street-bouncer-raid-2-remanded-7-banned.jpg",
+    "hashtags": [
+      "caisdosodre",
+      "pinkstreet",
+      "lisbonnightlife",
+      "clubsafety",
+      "lisboa"
+    ],
+    "igMediaId": "18172246300523850",
+    "issue": 88,
+    "points": [
+      {
+        "title": "No-contact orders",
+        "text": "The seven released may not contact their co-defendants, the victims or any staff at Cais do Sodré's bars, clubs and restaurants. They're also barred from Pink Street and its surroundings."
+      },
+      {
+        "title": "The TIR three",
+        "text": "One suspect got TIR on Monday. Two others had already been freed early on Saturday after the Public Prosecutor heard them, also under TIR."
+      }
+    ],
+    "beat": "pt",
+    "heat": 8,
+    "quality": {
+      "interest": 8,
+      "accuracy": 8,
+      "hook": 8
+    },
+    "slot": "radar"
+  },
+  {
     "slug": "2026-12-07-selfish-love-pedro-cazanovas-2009-portuguese-1",
     "kicker": "ARTIST SPOTLIGHT",
     "headline": "\"Selfish Love\", Pedro Cazanova's 2009 Portuguese #1",

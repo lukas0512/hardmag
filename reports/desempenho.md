@@ -1,6 +1,6 @@
 # HARDMAG: desempenho dos posts
 
-Atualizado em 2026-12-07 20:46 UTC · 76 posts analisados (com mais de 12h no ar).
+Atualizado em 2026-12-07 23:08 UTC · 76 posts analisados (com mais de 12h no ar).
 Pontuação = curtidas + 3×comentários + 4×salvos + 5×compartilhamentos.
 
 > Alcance, salvos e compartilhamentos aparecem quando o token tiver a permissão `instagram_manage_insights`.
@@ -13,8 +13,8 @@ Pontuação = curtidas + 3×comentários + 4×salvos + 5×compartilhamentos.
 ## Por editoria
 - **DID YOU KNOW**: média 46.3 (3)
 - **COMMUNITY POLL**: média 19.4 (20)
+- **FESTIVAL**: média 5.0 (2)
 - **THIS WEEKEND**: média 5.0 (1)
-- **FESTIVAL**: média 4.5 (2)
 - **IN MEMORIAM**: média 3.3 (3)
 - **ARTIST SPOTLIGHT**: média 2.7 (10)
 - **RELEASE**: média 1.4 (5)
@@ -28,7 +28,7 @@ Pontuação = curtidas + 3×comentários + 4×salvos + 5×compartilhamentos.
 - **MIX**: média 0.0 (1)
 
 ## Por horário (UTC)
-- **19h**: média 47.8 (8)
+- **19h**: média 47.9 (8)
 - **12h**: média 20.7 (7)
 - **17h**: média 5.3 (4)
 - **21h**: média 1.8 (6)
@@ -64,4 +64,4 @@ Pontuação = curtidas + 3×comentários + 4×salvos + 5×compartilhamentos.
 | DJ Ride wins DMC World Open title at London's KOKO | club/hard techno | 0 | 0 | – | – | – |
 
 ## O que o editor está usando agora
-Average engagement score by theme: Lisbon/Portugal 12.8 (46), club/hard techno 0.9 (27), AI/tech 0.7 (3). Best kickers: DID YOU KNOW 46.3, COMMUNITY POLL 19.4, THIS WEEKEND 5.0, FESTIVAL 4.5. Best posts: "Fast groove, bouncy or hard techno?" (48 likes, 47 comments); "DJ Marfox took his name from Star Fox" (125 likes, 3 comments); "Best hard techno DJ in Portugal right now?" (16 likes, 35 comments). Weakest: "Spotify vows to protect artists from misattributed AI tracks"; "Berlin Atonal condemns Kraftwerk over AI military event". Lean towards what works, but keep every theme in the mix.
+Average engagement score by theme: Lisbon/Portugal 12.8 (46), club/hard techno 0.9 (27), AI/tech 0.7 (3). Best kickers: DID YOU KNOW 46.3, COMMUNITY POLL 19.4, FESTIVAL 5.0, THIS WEEKEND 5.0. Best posts: "Fast groove, bouncy or hard techno?" (48 likes, 47 comments); "DJ Marfox took his name from Star Fox" (125 likes, 3 comments); "Best hard techno DJ in Portugal right now?" (16 likes, 35 comments). Weakest: "Spotify vows to protect artists from misattributed AI tracks"; "Berlin Atonal condemns Kraftwerk over AI military event". Lean towards what works, but keep every theme in the mix.
