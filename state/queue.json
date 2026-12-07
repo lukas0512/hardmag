@@ -6047,5 +6047,67 @@
     "previewMsgId": 406,
     "previewFor": "2026-12-07T04:48:24.562Z",
     "refreshTried": "2026-12-07T07:23:07.987Z"
+  },
+  {
+    "key": "2026-12-07-pt-artists",
+    "day": "2026-12-07",
+    "slot": "pt-artists",
+    "at": "2026-12-07T15:16:00.000Z",
+    "status": "ready",
+    "preparedAt": "2026-12-07T07:52:26.480Z",
+    "headline": "Behind the decks: vinyl or USB?",
+    "kind": "poll",
+    "urls": [
+      "https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-12-07/2026-12-07-poll-vinyl-vs-usb-1.jpg"
+    ],
+    "storyUrl": "https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-12-07/2026-12-07-poll-vinyl-vs-usb-story.jpg",
+    "caption": "Hard groove was born on wax. Its 90s sound was loops, tools and three-deck mixing on vinyl, and that's the root of the fast groove wave filling floors today. Now most of those tracks are new digital releases, cut fast and played at tempos where a slipping needle makes the whole room wince.\n\nThe case for vinyl: the selector has to commit. You can't carry 4,000 tracks, so every record is a choice, and you can hear it in a mix that breathes and drifts a little.\n\nThe case for USB: you get the same skill with fewer limits. Loops, edits, unreleased dubs from last night, and no crate dragged through the queue at the airport.\n\nSomewhere between them, a lot of DJs carry a bag of records and a stick in their back pocket.\n\nTranslation: at 6am in Lisbon, the malta on the floor won't see the format. They'll hear whether the blend lands.\n\nA: Vinyl, always\nB: USB, obviously\nC: Mix of both\nD: Only the pista matters\n\n#hardmag #vinyl #djing #hardgroove #fastgroove #techno",
+    "handles": [],
+    "article": {
+      "slug": "2026-12-07-poll-vinyl-vs-usb",
+      "kicker": "COMMUNITY POLL",
+      "headline": "Behind the decks: vinyl or USB?",
+      "highlight": [],
+      "standfirst": "Hard groove was born on wax. Its 90s sound was loops, tools and three-deck mixing on vinyl, and that's the root of the fast groove wave filling floors today. Now most of those tracks are new digital releases, cut fast and played at tempos where a slipping needle makes the whole room wince.\n\nThe case for vinyl: the selector has to commit. You can't carry 4,000 tracks, so every record is a choice, and you can hear it in a mix that breathes and drifts a little.\n\nThe case for USB: you get the same skill with fewer limits. Loops, edits, unreleased dubs from last night, and no crate dragged through the queue at the airport.\n\nSomewhere between them, a lot of DJs carry a bag of records and a stick in their back pocket.\n\nTranslation: at 6am in Lisbon, the malta on the floor won't see the format. They'll hear whether the blend lands.",
+      "body": [
+        "Hard groove was born on wax. Its 90s sound was loops, tools and three-deck mixing on vinyl, and that's the root of the fast groove wave filling floors today. Now most of those tracks are new digital releases, cut fast and played at tempos where a slipping needle makes the whole room wince.\n\nThe case for vinyl: the selector has to commit. You can't carry 4,000 tracks, so every record is a choice, and you can hear it in a mix that breathes and drifts a little.\n\nThe case for USB: you get the same skill with fewer limits. Loops, edits, unreleased dubs from last night, and no crate dragged through the queue at the airport.\n\nSomewhere between them, a lot of DJs carry a bag of records and a stick in their back pocket.\n\nTranslation: at 6am in Lisbon, the malta on the floor won't see the format. They'll hear whether the blend lands.",
+        "A: Vinyl, always",
+        "B: USB, obviously",
+        "C: Mix of both",
+        "D: Only the pista matters"
+      ],
+      "source": "HARDMAG",
+      "sourceUrl": "https://www.instagram.com/hardmag.news/",
+      "hashtags": [
+        "hardmag",
+        "vinyl",
+        "djing",
+        "hardgroove",
+        "fastgroove",
+        "techno",
+        "lisbon",
+        "portugal",
+        "clubculture"
+      ],
+      "issue": 85,
+      "beat": "pt",
+      "slot": "poll"
+    },
+    "posted": {
+      "id": "poll-2026-12-07",
+      "url": "https://hardmag.pt/news/2026-12-07-poll-vinyl-vs-usb/",
+      "title": "Behind the decks: vinyl or USB?",
+      "headline": "Behind the decks: vinyl or USB?",
+      "source": "HARDMAG",
+      "slug": "2026-12-07-poll-vinyl-vs-usb"
+    },
+    "checks": [
+      "caption ok (968 chars, 6 hashtags, 0 mentions)",
+      "1 slide(s) online",
+      "story online",
+      "website article ok",
+      "Instagram accepted the post",
+      "Instagram accepted the story"
+    ]
   }
 ]

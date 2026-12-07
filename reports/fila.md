@@ -1,8 +1,8 @@
 # HARDMAG: fila de posts
 
-Atualizado segunda, 07/12, 04:48 (hora de Lisboa). Cada post é escrito, revisado pelo editor-chefe, renderizado e testado na API do Instagram até 2 dias antes do horário. No horário, só é publicado.
+Atualizado segunda, 07/12, 07:52 (hora de Lisboa). Cada post é escrito, revisado pelo editor-chefe, renderizado e testado na API do Instagram até 2 dias antes do horário. No horário, só é publicado.
 
-**Prontos:** 2 · **Horários ainda sem post (próximas 24 h):** segunda, 07/12, 15:16 Artistas, segunda, 07/12, 19:31 Cena, segunda, 07/12, 22:32 Noite, terça, 08/12, 08:41 Notícias PT, terça, 08/12, 12:11 Almoço, terça, 08/12, 14:45 Artistas, terça, 08/12, 19:25 Cena, terça, 08/12, 22:26 Noite
+**Prontos:** 3 · **Horários ainda sem post (próximas 24 h):** segunda, 07/12, 19:31 Cena, segunda, 07/12, 22:32 Noite, terça, 08/12, 08:41 Notícias PT, terça, 08/12, 12:11 Almoço, terça, 08/12, 14:45 Artistas, terça, 08/12, 19:25 Cena, terça, 08/12, 22:26 Noite
 
 ## Próximos
 ### segunda, 07/12, 09:03 · Notícias PT · ✅ pronto
@@ -58,6 +58,35 @@ C: Depends on the hour
 </details>
 
 Verificado: caption ok (924 chars, 6 hashtags, 0 mentions) · 1 slide(s) online · story online · website article ok · Instagram accepted the post · Instagram accepted the story
+
+### segunda, 07/12, 15:16 · Artistas · ✅ pronto
+**Behind the decks: vinyl or USB?** (poll)
+
+<img src="https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-12-07/2026-12-07-poll-vinyl-vs-usb-1.jpg" width="260">
+
+<details><summary>Legenda</summary>
+
+```
+Hard groove was born on wax. Its 90s sound was loops, tools and three-deck mixing on vinyl, and that's the root of the fast groove wave filling floors today. Now most of those tracks are new digital releases, cut fast and played at tempos where a slipping needle makes the whole room wince.
+
+The case for vinyl: the selector has to commit. You can't carry 4,000 tracks, so every record is a choice, and you can hear it in a mix that breathes and drifts a little.
+
+The case for USB: you get the same skill with fewer limits. Loops, edits, unreleased dubs from last night, and no crate dragged through the queue at the airport.
+
+Somewhere between them, a lot of DJs carry a bag of records and a stick in their back pocket.
+
+Translation: at 6am in Lisbon, the malta on the floor won't see the format. They'll hear whether the blend lands.
+
+A: Vinyl, always
+B: USB, obviously
+C: Mix of both
+D: Only the pista matters
+
+#hardmag #vinyl #djing #hardgroove #fastgroove #techno
+```
+</details>
+
+Verificado: caption ok (968 chars, 6 hashtags, 0 mentions) · 1 slide(s) online · story online · website article ok · Instagram accepted the post · Instagram accepted the story
 
 
 ## Recentes
