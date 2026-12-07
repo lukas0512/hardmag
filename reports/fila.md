@@ -1,11 +1,14 @@
 # HARDMAG: fila de posts
 
-Atualizado domingo, 06/12, 21:41 (hora de Lisboa). Cada post é escrito, revisado pelo editor-chefe, renderizado e testado na API do Instagram até 2 dias antes do horário. No horário, só é publicado.
+Atualizado segunda, 07/12, 00:41 (hora de Lisboa). Cada post é escrito, revisado pelo editor-chefe, renderizado e testado na API do Instagram até 2 dias antes do horário. No horário, só é publicado.
 
-**Prontos:** 1 · **Horários ainda sem post (próximas 24 h):** segunda, 07/12, 09:03 Notícias PT, segunda, 07/12, 12:04 Almoço, segunda, 07/12, 15:16 Artistas, segunda, 07/12, 19:31 Cena, segunda, 07/12, 22:32 Noite
+**Prontos:** 0 · **Horários ainda sem post (próximas 24 h):** segunda, 07/12, 09:03 Notícias PT, segunda, 07/12, 12:04 Almoço, segunda, 07/12, 15:16 Artistas, segunda, 07/12, 19:31 Cena, segunda, 07/12, 22:32 Noite, terça, 08/12, 08:41 Notícias PT, terça, 08/12, 12:11 Almoço, terça, 08/12, 14:45 Artistas, terça, 08/12, 19:25 Cena, terça, 08/12, 22:26 Noite
 
 ## Próximos
-### domingo, 06/12, 22:38 · Noite · ✅ pronto
+_Nada na fila agora._
+
+## Recentes
+### domingo, 06/12, 22:38 · Noite · 📤 publicado
 **Lisbon or Porto for a night out?** (poll)
 
 <img src="https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-12-06/2026-12-06-poll-lisbon-or-porto-night-out-1.jpg" width="260">
@@ -29,10 +32,8 @@ C: Depends on the lineup
 ```
 </details>
 
-Verificado: caption ok (820 chars, 6 hashtags, 0 mentions) · 1 slide(s) online · story online · website article ok · Instagram accepted the post · Instagram accepted the story
+Verificado: caption ok (820 chars, 6 hashtags, 0 mentions) · 1 slide(s) online · story online · website article ok · Instagram accepted the post · Instagram accepted the story · [ver no Instagram](https://www.instagram.com/hardmag.news/)
 
-
-## Recentes
 ### domingo, 06/12, 19:37 · Cena · 📤 publicado
 **Fast groove or hard techno: which owns the floor?** (poll)
 
@@ -209,29 +210,4 @@ Source: @comunidadeculturaearte
 </details>
 
 Verificado: caption ok (811 chars, 6 hashtags, 1 mentions) · 2 slide(s) online · video online · story online · website article ok · Instagram accepted the post (with motion cover) · Instagram accepted the story
-
-### sábado, 05/12, 09:06 · Notícias PT · ⌛ expirou
-**Burial drops 'Shy Occult' and 'Laters' on Hyperdub** (news)
-
-<img src="https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-12-05/2026-12-05-burial-drops-shy-occult-and-laters-on-hyperdub-1.jpg" width="260"> <img src="https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-12-05/2026-12-05-burial-drops-shy-occult-and-laters-on-hyperdub-2.jpg" width="130">
-
-<details><summary>Legenda</summary>
-
-```
-No announcement, no teaser: two new Burial tracks just landed on Hyperdub.
-
-The surprise double-single pairs 'Shy Occult' with 'Laters', and both are out now. No rollout, just the music. That's still the best way to drop a record.
-
-The vinyl is scheduled for March.
-
-Full story → hardmag.pt/news/2026-12-05-burial-drops-shy-occult-and-laters-on-hyperdub/ (link in bio)
-
-Source: @mixmag
-📸 via @mixmag
-
-#burial #hyperdub #shyoccult #vinyl #newmusic
-```
-</details>
-
-Verificado: caption ok (447 chars, 5 hashtags, 2 mentions) · 2 slide(s) online · video online · story online · website article ok · Instagram accepted the post (with motion cover) · Instagram accepted the story
 
