@@ -1,7 +1,25 @@
 {
-  "lastRun": "2026-12-07T14:46:19.639Z",
-  "trends": "manchester united football club (1000+), vitória sport clube (5000+), sorteio europeu 2028 (1000+), carteira digital (200+), madrasta (200+), pedro teixeira (500+), dario amodei (500+), alice cook (100+), ruanda (500+), trabalho (200+)",
+  "lastRun": "2026-12-07T18:00:57.144Z",
+  "trends": "cláudia abreu (100+), treinador (1000+), família real espanhola (100+), accenture (100+), al wasl - al-ittihad (100+), leila pereira (500+), nuno graciano (200+), acidente de trabalho (100+), kuwait (500+), ruben amorim (2000+)",
   "stories": [
+    {
+      "title": "QUANT e LIBRA apresentam novo single fruto da residência artística Disquiet Matches",
+      "url": "https://www.rimasebatidas.pt/quant-e-libra-apresentam-novo-single-fruto-da-residencia-artistica-disquiet-matches/",
+      "source": "Rimas e Batidas",
+      "published": "2026-12-07T15:21:37.000Z",
+      "summary": "Brazilian producer QUANT and Portuguese rapper/singer LIBRA have made 'Give Us Time', a UK-garage single with live percussion and spoken word, through the Disquiet Matches artist residency promoted by Match Attack. It will be presented on Wednesday 9 December at 19:00 at Collect, LX Factory, Lisbon, with free entry and a talk with both artists hosted by Rui Miguel Abreu. The track comes out on streaming platforms on 11 December, and a mini-documentary goes online on 14 December.",
+      "portugal": true,
+      "image": "https://www.rimasebatidas.pt/wp-content/uploads/2026/12/QUANT-Libra.jpg"
+    },
+    {
+      "title": "Independent artists hope lawsuit stops their music from being used for AI training",
+      "url": "https://www.npr.org/2026/12/07/nx-s1-6053028/independent-artists-hope-lawsuit-stops-their-music-from-being-used-for-ai-training",
+      "source": "NPR",
+      "published": "2026-12-07T01:44:00-08:00",
+      "summary": "Thousands of independent musicians, led by country artist Tony Justice and joined by Curtiss King and DJ Pain 1, have joined class-action suits against AI music platforms Suno and Udio over training on their music without permission. The suits were filed last June by attorney Krystle Delgado, are now in discovery, and seek disclosure of the songs used for training. Suno argues training is fair use and says its models 'are built to create new songs, not reproduce existing ones'; Udio declined to comment.",
+      "portugal": false,
+      "image": "https://media.npr.org/include/images/facebook-default-wide-s1400-c85.jpg"
+    },
     {
       "title": "Faixa-a-faixa: Música Menor mas Feliz, de Pedro da Linha, explicado pelo próprio",
       "url": "https://www.rimasebatidas.pt/faixa-a-faixa-musica-menor-mas-feliz-de-pedro-da-linha-explicado-pelo-proprio/",
