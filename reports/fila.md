@@ -1,34 +1,10 @@
 # HARDMAG: fila de posts
 
-Atualizado segunda, 07/12, 17:24 (hora de Lisboa). Cada post é escrito, revisado pelo editor-chefe, renderizado e testado na API do Instagram até 2 dias antes do horário. No horário, só é publicado.
+Atualizado segunda, 07/12, 21:46 (hora de Lisboa). Cada post é escrito, revisado pelo editor-chefe, renderizado e testado na API do Instagram até 2 dias antes do horário. No horário, só é publicado.
 
-**Prontos:** 2 · **Horários ainda sem post (próximas 24 h):** terça, 08/12, 08:41 Notícias PT, terça, 08/12, 12:11 Almoço, terça, 08/12, 14:45 Artistas, terça, 08/12, 19:25 Cena, terça, 08/12, 22:26 Noite
+**Prontos:** 1 · **Horários ainda sem post (próximas 24 h):** terça, 08/12, 08:41 Notícias PT, terça, 08/12, 12:11 Almoço, terça, 08/12, 14:45 Artistas, terça, 08/12, 19:25 Cena, terça, 08/12, 22:26 Noite
 
 ## Próximos
-### segunda, 07/12, 19:31 · Cena · ✅ pronto
-**"Selfish Love", Pedro Cazanova's 2009 Portuguese #1** (spotlight)
-
-<img src="https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-12-07/2026-12-07-selfish-love-pedro-cazanovas-2009-portuguese-1-1.jpg" width="260"> <img src="https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-12-07/2026-12-07-selfish-love-pedro-cazanovas-2009-portuguese-1-2.jpg" width="130"> <img src="https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-12-07/2026-12-07-selfish-love-pedro-cazanovas-2009-portuguese-1-3.jpg" width="130"> <img src="https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-12-07/2026-12-07-selfish-love-pedro-cazanovas-2009-portuguese-1-4.jpg" width="130">
-
-<details><summary>Legenda</summary>
-
-```
-In 2009 a Lisbon house record went to #1 in Portugal: "Selfish Love".
-
-It came from @pedrocazanova, and his next single, "My First Luv", reached #9 in 2010. In 2013 he founded Symphonik Records. His self-titled debut album, with the single "Loose Control", followed in 2014.
-
-Our take: two Portuguese top-10 hits in back-to-back years, then a label of his own. That's a proper run.
-
-Full story → hardmag.pt/news/2026-12-07-selfish-love-pedro-cazanovas-2009-portuguese-1/ (link in bio)
-
-📸 Ray jay jay3001, CC BY-SA 3.0, via Wikimedia Commons
-
-#housemusic #portuguesehouse #lisbon #pedrocazanova #symphonikrecords
-```
-</details>
-
-Verificado: caption ok (612 chars, 7 hashtags, 1 mentions) · 4 slide(s) online · video online · story online · website article ok · Instagram accepted the post (with motion cover) · Instagram accepted the story
-
 ### segunda, 07/12, 22:32 · Noite · ✅ pronto
 **When do you actually walk into the club?** (poll)
 
@@ -60,6 +36,30 @@ Verificado: caption ok (1013 chars, 6 hashtags, 0 mentions) · 1 slide(s) online
 
 
 ## Recentes
+### segunda, 07/12, 19:31 · Cena · 📤 publicado
+**"Selfish Love", Pedro Cazanova's 2009 Portuguese #1** (spotlight)
+
+<img src="https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-12-07/2026-12-07-selfish-love-pedro-cazanovas-2009-portuguese-1-1.jpg" width="260"> <img src="https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-12-07/2026-12-07-selfish-love-pedro-cazanovas-2009-portuguese-1-2.jpg" width="130"> <img src="https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-12-07/2026-12-07-selfish-love-pedro-cazanovas-2009-portuguese-1-3.jpg" width="130"> <img src="https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-12-07/2026-12-07-selfish-love-pedro-cazanovas-2009-portuguese-1-4.jpg" width="130">
+
+<details><summary>Legenda</summary>
+
+```
+In 2009 a Lisbon house record went to #1 in Portugal: "Selfish Love".
+
+It came from @pedrocazanova, and his next single, "My First Luv", reached #9 in 2010. In 2013 he founded Symphonik Records. His self-titled debut album, with the single "Loose Control", followed in 2014.
+
+Our take: two Portuguese top-10 hits in back-to-back years, then a label of his own. That's a proper run.
+
+Full story → hardmag.pt/news/2026-12-07-selfish-love-pedro-cazanovas-2009-portuguese-1/ (link in bio)
+
+📸 Ray jay jay3001, CC BY-SA 3.0, via Wikimedia Commons
+
+#housemusic #portuguesehouse #lisbon #pedrocazanova #symphonikrecords
+```
+</details>
+
+Verificado: caption ok (612 chars, 7 hashtags, 1 mentions) · 4 slide(s) online · video online · story online · website article ok · Instagram accepted the post (with motion cover) · Instagram accepted the story · [ver no Instagram](https://www.instagram.com/hardmag.news/)
+
 ### segunda, 07/12, 15:16 · Artistas · 📤 publicado
 **Behind the decks: vinyl or USB?** (poll)
 
@@ -243,29 +243,4 @@ Source: Complex
 </details>
 
 Verificado: caption ok (711 chars, 5 hashtags, 0 mentions) · 4 slide(s) online · story online · website article ok · Instagram accepted the post · Instagram accepted the story
-
-### domingo, 06/12, 08:44 · Notícias PT · ⌛ expirou
-**Hard techno promoter PRTY buys Glasgow's The Garage** (news)
-
-<img src="https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-12-06/2026-12-06-hard-techno-promoter-prty-buys-glasgows-the-garage-1.jpg" width="260"> <img src="https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-12-06/2026-12-06-hard-techno-promoter-prty-buys-glasgows-the-garage-2.jpg" width="130"> <img src="https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-12-06/2026-12-06-hard-techno-promoter-prty-buys-glasgows-the-garage-3.jpg" width="130"> <img src="https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-12-06/2026-12-06-hard-techno-promoter-prty-buys-glasgows-the-garage-4.jpg" width="130"> <img src="https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-12-06/2026-12-06-hard-techno-promoter-prty-buys-glasgows-the-garage-5.jpg" width="130">
-
-<details><summary>Legenda</summary>
-
-```
-Scotland's biggest nightclub now belongs to a hard techno promoter, its first new owner in more than 30 years.
-
-PRTY has bought The Garage on Sauchiehall Street: the business and the lease, which runs to October 2038, for an undisclosed price. Five friends started PRTY in 2021. Its founders include DJ duo Jezza & Jod, and it went from small club nights to arena shows at the OVO Hydro with NRG. The founder, Donald MacLeod, is stepping back to focus on Cathouse Rock Club and his other businesses.
-
-Our take: a rave crew owning its own 1,806-capacity room is the long game, and that pista will get louder.
-
-Full story → hardmag.pt/news/2026-12-06-hard-techno-promoter-prty-buys-glasgows-the-garage/ (link in bio)
-
-Source: ScottishNews.com
-📸 via ScottishNews.com
-
-#hardtechno #glasgow #clubculture #nightclubs #techno #prty
-```
-</details>
-
-Verificado: caption ok (825 chars, 6 hashtags, 0 mentions) · 5 slide(s) online · video online · story online · website article ok · Instagram accepted the post (with motion cover) · Instagram accepted the story
 
