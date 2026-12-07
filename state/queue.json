@@ -5880,7 +5880,7 @@
     "day": "2026-12-07",
     "slot": "pt-artists",
     "at": "2026-12-07T15:16:00.000Z",
-    "status": "ready",
+    "status": "posted",
     "preparedAt": "2026-12-07T07:52:26.480Z",
     "headline": "Behind the decks: vinyl or USB?",
     "kind": "poll",
@@ -5939,7 +5939,9 @@
     "previewMsgId": 409,
     "previewFor": "2026-12-07T07:52:26.480Z",
     "refreshTried": "2026-12-07T10:23:14.103Z",
-    "reminded": true
+    "reminded": true,
+    "igMediaId": "18395618482227268",
+    "publishedAt": "2026-12-07T17:23:55.095Z"
   },
   {
     "key": "2026-12-07-pt-scene",

@@ -1,39 +1,10 @@
 # HARDMAG: fila de posts
 
-Atualizado segunda, 07/12, 14:54 (hora de Lisboa). Cada post é escrito, revisado pelo editor-chefe, renderizado e testado na API do Instagram até 2 dias antes do horário. No horário, só é publicado.
+Atualizado segunda, 07/12, 17:24 (hora de Lisboa). Cada post é escrito, revisado pelo editor-chefe, renderizado e testado na API do Instagram até 2 dias antes do horário. No horário, só é publicado.
 
-**Prontos:** 3 · **Horários ainda sem post (próximas 24 h):** terça, 08/12, 08:41 Notícias PT, terça, 08/12, 12:11 Almoço, terça, 08/12, 14:45 Artistas, terça, 08/12, 19:25 Cena, terça, 08/12, 22:26 Noite
+**Prontos:** 2 · **Horários ainda sem post (próximas 24 h):** terça, 08/12, 08:41 Notícias PT, terça, 08/12, 12:11 Almoço, terça, 08/12, 14:45 Artistas, terça, 08/12, 19:25 Cena, terça, 08/12, 22:26 Noite
 
 ## Próximos
-### segunda, 07/12, 15:16 · Artistas · ✅ pronto
-**Behind the decks: vinyl or USB?** (poll)
-
-<img src="https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-12-07/2026-12-07-poll-vinyl-vs-usb-1.jpg" width="260">
-
-<details><summary>Legenda</summary>
-
-```
-Hard groove was born on wax. Its 90s sound was loops, tools and three-deck mixing on vinyl, and that's the root of the fast groove wave filling floors today. Now most of those tracks are new digital releases, cut fast and played at tempos where a slipping needle makes the whole room wince.
-
-The case for vinyl: the selector has to commit. You can't carry 4,000 tracks, so every record is a choice, and you can hear it in a mix that breathes and drifts a little.
-
-The case for USB: you get the same skill with fewer limits. Loops, edits, unreleased dubs from last night, and no crate dragged through the queue at the airport.
-
-Somewhere between them, a lot of DJs carry a bag of records and a stick in their back pocket.
-
-Translation: at 6am in Lisbon, the malta on the floor won't see the format. They'll hear whether the blend lands.
-
-A: Vinyl, always
-B: USB, obviously
-C: Mix of both
-D: Only the pista matters
-
-#hardmag #vinyl #djing #hardgroove #fastgroove #techno
-```
-</details>
-
-Verificado: caption ok (968 chars, 6 hashtags, 0 mentions) · 1 slide(s) online · story online · website article ok · Instagram accepted the post · Instagram accepted the story
-
 ### segunda, 07/12, 19:31 · Cena · ✅ pronto
 **"Selfish Love", Pedro Cazanova's 2009 Portuguese #1** (spotlight)
 
@@ -89,6 +60,35 @@ Verificado: caption ok (1013 chars, 6 hashtags, 0 mentions) · 1 slide(s) online
 
 
 ## Recentes
+### segunda, 07/12, 15:16 · Artistas · 📤 publicado
+**Behind the decks: vinyl or USB?** (poll)
+
+<img src="https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-12-07/2026-12-07-poll-vinyl-vs-usb-1.jpg" width="260">
+
+<details><summary>Legenda</summary>
+
+```
+Hard groove was born on wax. Its 90s sound was loops, tools and three-deck mixing on vinyl, and that's the root of the fast groove wave filling floors today. Now most of those tracks are new digital releases, cut fast and played at tempos where a slipping needle makes the whole room wince.
+
+The case for vinyl: the selector has to commit. You can't carry 4,000 tracks, so every record is a choice, and you can hear it in a mix that breathes and drifts a little.
+
+The case for USB: you get the same skill with fewer limits. Loops, edits, unreleased dubs from last night, and no crate dragged through the queue at the airport.
+
+Somewhere between them, a lot of DJs carry a bag of records and a stick in their back pocket.
+
+Translation: at 6am in Lisbon, the malta on the floor won't see the format. They'll hear whether the blend lands.
+
+A: Vinyl, always
+B: USB, obviously
+C: Mix of both
+D: Only the pista matters
+
+#hardmag #vinyl #djing #hardgroove #fastgroove #techno
+```
+</details>
+
+Verificado: caption ok (968 chars, 6 hashtags, 0 mentions) · 1 slide(s) online · story online · website article ok · Instagram accepted the post · Instagram accepted the story · [ver no Instagram](https://www.instagram.com/hardmag.news/)
+
 ### segunda, 07/12, 12:04 · Almoço · 📤 publicado
 **Hard techno or groovy techno: which owns the pista?** (poll)
 
@@ -268,31 +268,4 @@ Source: ScottishNews.com
 </details>
 
 Verificado: caption ok (825 chars, 6 hashtags, 0 mentions) · 5 slide(s) online · video online · story online · website article ok · Instagram accepted the post (with motion cover) · Instagram accepted the story
-
-### sábado, 05/12, 22:34 · Noite · 📤 publicado
-**GTA VI: Justice drop 'Ambulance Ride', 'Speedboat Sunset'** (news)
-
-<img src="https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-12-05/2026-12-05-gta-vi-justice-drop-ambulance-ride-speedboat-sunse-1.jpg" width="260"> <img src="https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-12-05/2026-12-05-gta-vi-justice-drop-ambulance-ride-speedboat-sunse-2.jpg" width="130"> <img src="https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-12-05/2026-12-05-gta-vi-justice-drop-ambulance-ride-speedboat-sunse-3.jpg" width="130"> <img src="https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-12-05/2026-12-05-gta-vi-justice-drop-ambulance-ride-speedboat-sunse-4.jpg" width="130"> <img src="https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-12-05/2026-12-05-gta-vi-justice-drop-ambulance-ride-speedboat-sunse-5.jpg" width="130">
-
-<details><summary>Legenda</summary>
-
-```
-@etjusticepourtous just shared two more GTA VI instrumentals: 'Ambulance Ride' and 'Speedboat Sunset'.
-
-The first is a fast, white-knuckle cue for an early mission. The second is a slow synth drift that fans already caught in the artwork reveal and in Netflix's GTA VI: An Extended Look. Both join 'Pusher', Justice's first-ever collab with Gesaffelstein, and the opening song 'Starting From Zero', sung by Michael McDonald.
-
-Grand Theft Auto VI: Original Score is out Friday December 11 via Because Music, Ed Banger and Rockstar Games on 2xCD and 3xLP (limited crystal clear or standard black). You get 30 tracks, plus bonus digital tracks that make up a 3-hour suite of material from the game.
-
-HARDMAG's take: the duo behind 'Waters of Nazareth' now scores the biggest game around, and the Gesaffelstein track is the one club heads should dig for.
-
-Full story → hardmag.pt/news/2026-12-05-gta-vi-justice-drop-ambulance-ride-speedboat-sunse/ (link in bio)
-
-Source: Rave Jungle
-📸 via Rave Jungle
-
-#justice #edbanger #gesaffelstein #gta6 #frenchtouch #electronicmusic
-```
-</details>
-
-Verificado: caption ok (1068 chars, 6 hashtags, 1 mentions) · 5 slide(s) online · video online · story online · website article ok · Instagram accepted the post (with motion cover) · Instagram accepted the story · [ver no Instagram](https://www.instagram.com/hardmag.news/)
 
