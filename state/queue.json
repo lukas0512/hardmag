@@ -5920,5 +5920,67 @@
     "reminded": true,
     "igMediaId": "18122373263612251",
     "publishedAt": "2026-12-07T00:41:45.871Z"
+  },
+  {
+    "key": "2026-12-07-pt-news",
+    "day": "2026-12-07",
+    "slot": "pt-news",
+    "at": "2026-12-07T09:03:00.000Z",
+    "status": "ready",
+    "preparedAt": "2026-12-07T01:30:41.604Z",
+    "headline": "Phones on the dancefloor: yes or no?",
+    "kind": "poll",
+    "urls": [
+      "https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-12-07/2026-12-07-poll-phones-on-the-dancefloor-1.jpg"
+    ],
+    "storyUrl": "https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-12-07/2026-12-07-poll-phones-on-the-dancefloor-story.jpg",
+    "caption": "A small sticker over your camera at the door has become one of the most recognisable rules in club culture. Berlin made it famous, and the argument has been going ever since.\n\nThe case for a ban: the pista works when people are there, not filming it. No screens in your face during the drop, no worrying about ending up in someone's story at 6am, and a room where people let go.\n\nThe case for phones: a lot of us found this sound through clips. Fast groove, bouncy and hard techno grew on short videos of rooms going off, so the next generation of malta is finding the music the same way. Filming the moment is how a scene shows itself to the world, and DJs get booked off those clips.\n\nMost people land somewhere in the middle: film the one track you'll want to remember, then put the phone away. In practice, though, the middle mostly comes down to self-control at 4am.\n\nOur take: the best rooms we've danced in had phones in pockets, but none of us would have heard of half these DJs without someone filming.\n\nA: Sticker the cameras\nB: One clip, then pocket\nC: Film what you want\n\n#hardmag #clubculture #technolisboa #fastgroove #bouncy #hardtechno",
+    "handles": [],
+    "article": {
+      "slug": "2026-12-07-poll-phones-on-the-dancefloor",
+      "kicker": "COMMUNITY POLL",
+      "headline": "Phones on the dancefloor: yes or no?",
+      "highlight": [],
+      "standfirst": "A small sticker over your camera at the door has become one of the most recognisable rules in club culture. Berlin made it famous, and the argument has been going ever since.\n\nThe case for a ban: the pista works when people are there, not filming it. No screens in your face during the drop, no worrying about ending up in someone's story at 6am, and a room where people let go.\n\nThe case for phones: a lot of us found this sound through clips. Fast groove, bouncy and hard techno grew on short videos of rooms going off, so the next generation of malta is finding the music the same way. Filming the moment is how a scene shows itself to the world, and DJs get booked off those clips.\n\nMost people land somewhere in the middle: film the one track you'll want to remember, then put the phone away. In practice, though, the middle mostly comes down to self-control at 4am.\n\nOur take: the best rooms we've danced in had phones in pockets, but none of us would have heard of half these DJs without someone filming.",
+      "body": [
+        "A small sticker over your camera at the door has become one of the most recognisable rules in club culture. Berlin made it famous, and the argument has been going ever since.\n\nThe case for a ban: the pista works when people are there, not filming it. No screens in your face during the drop, no worrying about ending up in someone's story at 6am, and a room where people let go.\n\nThe case for phones: a lot of us found this sound through clips. Fast groove, bouncy and hard techno grew on short videos of rooms going off, so the next generation of malta is finding the music the same way. Filming the moment is how a scene shows itself to the world, and DJs get booked off those clips.\n\nMost people land somewhere in the middle: film the one track you'll want to remember, then put the phone away. In practice, though, the middle mostly comes down to self-control at 4am.\n\nOur take: the best rooms we've danced in had phones in pockets, but none of us would have heard of half these DJs without someone filming.",
+        "A: Sticker the cameras",
+        "B: One clip, then pocket",
+        "C: Film what you want"
+      ],
+      "source": "HARDMAG",
+      "sourceUrl": "https://www.instagram.com/hardmag.news/",
+      "hashtags": [
+        "hardmag",
+        "clubculture",
+        "technolisboa",
+        "fastgroove",
+        "bouncy",
+        "hardtechno",
+        "lisboa",
+        "porto",
+        "ravers",
+        "nophonepolicy"
+      ],
+      "issue": 83,
+      "beat": "pt",
+      "slot": "poll"
+    },
+    "posted": {
+      "id": "poll-2026-12-07",
+      "url": "https://hardmag.pt/news/2026-12-07-poll-phones-on-the-dancefloor/",
+      "title": "Phones on the dancefloor: yes or no?",
+      "headline": "Phones on the dancefloor: yes or no?",
+      "source": "HARDMAG",
+      "slug": "2026-12-07-poll-phones-on-the-dancefloor"
+    },
+    "checks": [
+      "caption ok (1151 chars, 6 hashtags, 0 mentions)",
+      "1 slide(s) online",
+      "story online",
+      "website article ok",
+      "Instagram accepted the post",
+      "Instagram accepted the story"
+    ]
   }
 ]
