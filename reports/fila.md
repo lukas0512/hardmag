@@ -1,8 +1,8 @@
 # HARDMAG: fila de posts
 
-Atualizado segunda, 07/12, 11:23 (hora de Lisboa). Cada post é escrito, revisado pelo editor-chefe, renderizado e testado na API do Instagram até 2 dias antes do horário. No horário, só é publicado.
+Atualizado segunda, 07/12, 11:48 (hora de Lisboa). Cada post é escrito, revisado pelo editor-chefe, renderizado e testado na API do Instagram até 2 dias antes do horário. No horário, só é publicado.
 
-**Prontos:** 2 · **Horários ainda sem post (próximas 24 h):** segunda, 07/12, 19:31 Cena, segunda, 07/12, 22:32 Noite, terça, 08/12, 08:41 Notícias PT, terça, 08/12, 12:11 Almoço, terça, 08/12, 14:45 Artistas, terça, 08/12, 19:25 Cena, terça, 08/12, 22:26 Noite
+**Prontos:** 3 · **Horários ainda sem post (próximas 24 h):** segunda, 07/12, 22:32 Noite, terça, 08/12, 08:41 Notícias PT, terça, 08/12, 12:11 Almoço, terça, 08/12, 14:45 Artistas, terça, 08/12, 19:25 Cena, terça, 08/12, 22:26 Noite
 
 ## Próximos
 ### segunda, 07/12, 12:04 · Almoço · ✅ pronto
@@ -59,6 +59,30 @@ D: Only the pista matters
 </details>
 
 Verificado: caption ok (968 chars, 6 hashtags, 0 mentions) · 1 slide(s) online · story online · website article ok · Instagram accepted the post · Instagram accepted the story
+
+### segunda, 07/12, 19:31 · Cena · ✅ pronto
+**"Selfish Love", Pedro Cazanova's 2009 Portuguese #1** (spotlight)
+
+<img src="https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-12-07/2026-12-07-selfish-love-pedro-cazanovas-2009-portuguese-1-1.jpg" width="260"> <img src="https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-12-07/2026-12-07-selfish-love-pedro-cazanovas-2009-portuguese-1-2.jpg" width="130"> <img src="https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-12-07/2026-12-07-selfish-love-pedro-cazanovas-2009-portuguese-1-3.jpg" width="130"> <img src="https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-12-07/2026-12-07-selfish-love-pedro-cazanovas-2009-portuguese-1-4.jpg" width="130">
+
+<details><summary>Legenda</summary>
+
+```
+In 2009 a Lisbon house record went to #1 in Portugal: "Selfish Love".
+
+It came from @pedrocazanova, and his next single, "My First Luv", reached #9 in 2010. In 2013 he founded Symphonik Records. His self-titled debut album, with the single "Loose Control", followed in 2014.
+
+Our take: two Portuguese top-10 hits in back-to-back years, then a label of his own. That's a proper run.
+
+Full story → hardmag.pt/news/2026-12-07-selfish-love-pedro-cazanovas-2009-portuguese-1/ (link in bio)
+
+📸 Ray jay jay3001, CC BY-SA 3.0, via Wikimedia Commons
+
+#housemusic #portuguesehouse #lisbon #pedrocazanova #symphonikrecords
+```
+</details>
+
+Verificado: caption ok (612 chars, 7 hashtags, 1 mentions) · 4 slide(s) online · video online · story online · website article ok · Instagram accepted the post (with motion cover) · Instagram accepted the story
 
 
 ## Recentes

@@ -6025,5 +6025,90 @@
     "previewMsgId": 409,
     "previewFor": "2026-12-07T07:52:26.480Z",
     "refreshTried": "2026-12-07T10:23:14.103Z"
+  },
+  {
+    "key": "2026-12-07-pt-scene",
+    "day": "2026-12-07",
+    "slot": "pt-scene",
+    "at": "2026-12-07T19:31:00.000Z",
+    "status": "ready",
+    "preparedAt": "2026-12-07T11:47:53.442Z",
+    "headline": "\"Selfish Love\", Pedro Cazanova's 2009 Portuguese #1",
+    "kind": "spotlight",
+    "urls": [
+      "https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-12-07/2026-12-07-selfish-love-pedro-cazanovas-2009-portuguese-1-1.jpg",
+      "https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-12-07/2026-12-07-selfish-love-pedro-cazanovas-2009-portuguese-1-2.jpg",
+      "https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-12-07/2026-12-07-selfish-love-pedro-cazanovas-2009-portuguese-1-3.jpg",
+      "https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-12-07/2026-12-07-selfish-love-pedro-cazanovas-2009-portuguese-1-4.jpg"
+    ],
+    "videoUrl": "https://cdn.jsdelivr.net/gh/lukas0512/hardmag@media/media/2026-12-07/2026-12-07-selfish-love-pedro-cazanovas-2009-portuguese-1-1.mp4",
+    "storyUrl": "https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-12-07/2026-12-07-selfish-love-pedro-cazanovas-2009-portuguese-1-story.jpg",
+    "caption": "In 2009 a Lisbon house record went to #1 in Portugal: \"Selfish Love\".\n\nIt came from @pedrocazanova, and his next single, \"My First Luv\", reached #9 in 2010. In 2013 he founded Symphonik Records. His self-titled debut album, with the single \"Loose Control\", followed in 2014.\n\nOur take: two Portuguese top-10 hits in back-to-back years, then a label of his own. That's a proper run.\n\nFull story → hardmag.pt/news/2026-12-07-selfish-love-pedro-cazanovas-2009-portuguese-1/ (link in bio)\n\n📸 Ray jay jay3001, CC BY-SA 3.0, via Wikimedia Commons\n\n#housemusic #portuguesehouse #lisbon #pedrocazanova #symphonikrecords",
+    "handles": [
+      "pedrocazanova"
+    ],
+    "article": {
+      "slug": "2026-12-07-selfish-love-pedro-cazanovas-2009-portuguese-1",
+      "kicker": "ARTIST SPOTLIGHT",
+      "headline": "\"Selfish Love\", Pedro Cazanova's 2009 Portuguese #1",
+      "highlight": [
+        "Selfish Love"
+      ],
+      "standfirst": "Pedro Cazanova, born Pedro Penedo in Lisbon on 16 May 1977, is a Portuguese house DJ and record producer.",
+      "body": [
+        "In 2009, \"Selfish Love\" by Lisbon house DJ and producer Pedro Cazanova went to #1 in Portugal. He followed it in 2010 with \"My First Luv\", which reached #9 on the Portuguese chart. That gave him two top-10 hits in back-to-back years.",
+        "Cazanova was born Pedro Penedo in Lisbon on 16 May 1977. He works as a house music disc jockey and record producer, and those two singles brought him mainstream success at home.",
+        "After the chart run, he started his own label. Symphonik Records was founded in 2013.",
+        "A year later, in 2014, he released his first album. It's titled simply \"Pedro Cazanova\" and includes the single \"Loose Control\".",
+        "Right now most of the talk on the pista is about hard groove and bounce. It's worth remembering that a Lisbon house producer had a Portuguese #1 more than fifteen years ago, then followed it with another top-10 single, a label and an album of his own."
+      ],
+      "source": "HARDMAG",
+      "sourceUrl": "https://www.instagram.com/pedrocazanova/",
+      "image": "https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-12-07/2026-12-07-selfish-love-pedro-cazanovas-2009-portuguese-1-wiki.jpg",
+      "hashtags": [
+        "housemusic",
+        "portuguesehouse",
+        "lisbon",
+        "pedrocazanova",
+        "symphonikrecords"
+      ],
+      "issue": 86,
+      "points": [
+        {
+          "title": "A label of his own",
+          "text": "In 2013, three years after \"My First Luv\", Cazanova founded his own label, Symphonik Records."
+        },
+        {
+          "title": "The debut album",
+          "text": "In 2014 he released his first album, titled simply \"Pedro Cazanova\". It includes the single \"Loose Control\"."
+        }
+      ],
+      "beat": "pt",
+      "heat": 7,
+      "quality": {
+        "interest": 6,
+        "accuracy": 9,
+        "hook": 6
+      },
+      "slot": "pt-scene"
+    },
+    "posted": {
+      "id": "spot-pedrocazanova-2026-12-07",
+      "url": "https://www.instagram.com/pedrocazanova/",
+      "title": "Pedro Cazanova, the Lisbon DJ who took house to #1",
+      "headline": "\"Selfish Love\", Pedro Cazanova's 2009 Portuguese #1",
+      "source": "HARDMAG",
+      "slug": "2026-12-07-selfish-love-pedro-cazanovas-2009-portuguese-1"
+    },
+    "featured": "Pedro Cazanova",
+    "checks": [
+      "caption ok (612 chars, 7 hashtags, 1 mentions)",
+      "4 slide(s) online",
+      "video online",
+      "story online",
+      "website article ok",
+      "Instagram accepted the post (with motion cover)",
+      "Instagram accepted the story"
+    ]
   }
 ]
