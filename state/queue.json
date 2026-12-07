@@ -6026,5 +6026,68 @@
     ],
     "previewMsgId": 416,
     "previewFor": "2026-12-07T11:47:53.442Z"
+  },
+  {
+    "key": "2026-12-07-pt-night",
+    "day": "2026-12-07",
+    "slot": "pt-night",
+    "at": "2026-12-07T22:32:00.000Z",
+    "status": "ready",
+    "preparedAt": "2026-12-07T14:53:56.710Z",
+    "headline": "When do you actually walk into the club?",
+    "kind": "poll",
+    "urls": [
+      "https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-12-07/2026-12-07-poll-best-time-to-arrive-1.jpg"
+    ],
+    "storyUrl": "https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-12-07/2026-12-07-poll-best-time-to-arrive-story.jpg",
+    "caption": "The poster sells you the headliner. When you walk in decides which noite you actually get.\n\nThe case for going early: you catch the warm-up, the set DJs quietly respect most, and you see the room build from a few people to a packed floor. Shorter queue, space to move, and you're settled in by the time it kicks off.\n\nThe case for going late: you skip the half-empty hours and land straight in the peak. Full room, the headliner on, everyone already locked in. If you're going till closing, you've saved your legs for the part that counts.\n\nThen there's the 5am crowd, who say the best stretch is the end, when only the people who really wanted to be there are still on the floor.\n\nOur take: the warm-up DJ is the most underrated slot in any club, and people who turn up at 4am are missing half the story. But we've also been the ones still dancing at 7am, so no judgement.\n\nA: Right at opening\nB: Around 2am\nC: Peak time, 3-4am\nD: After 5am\n\n#hardmag #lisbonnightlife #clubculture #techno #hardtechno #fastgroove",
+    "handles": [],
+    "article": {
+      "slug": "2026-12-07-poll-best-time-to-arrive",
+      "kicker": "COMMUNITY POLL",
+      "headline": "When do you actually walk into the club?",
+      "highlight": [],
+      "standfirst": "The poster sells you the headliner. When you walk in decides which noite you actually get.\n\nThe case for going early: you catch the warm-up, the set DJs quietly respect most, and you see the room build from a few people to a packed floor. Shorter queue, space to move, and you're settled in by the time it kicks off.\n\nThe case for going late: you skip the half-empty hours and land straight in the peak. Full room, the headliner on, everyone already locked in. If you're going till closing, you've saved your legs for the part that counts.\n\nThen there's the 5am crowd, who say the best stretch is the end, when only the people who really wanted to be there are still on the floor.\n\nOur take: the warm-up DJ is the most underrated slot in any club, and people who turn up at 4am are missing half the story. But we've also been the ones still dancing at 7am, so no judgement.",
+      "body": [
+        "The poster sells you the headliner. When you walk in decides which noite you actually get.\n\nThe case for going early: you catch the warm-up, the set DJs quietly respect most, and you see the room build from a few people to a packed floor. Shorter queue, space to move, and you're settled in by the time it kicks off.\n\nThe case for going late: you skip the half-empty hours and land straight in the peak. Full room, the headliner on, everyone already locked in. If you're going till closing, you've saved your legs for the part that counts.\n\nThen there's the 5am crowd, who say the best stretch is the end, when only the people who really wanted to be there are still on the floor.\n\nOur take: the warm-up DJ is the most underrated slot in any club, and people who turn up at 4am are missing half the story. But we've also been the ones still dancing at 7am, so no judgement.",
+        "A: Right at opening",
+        "B: Around 2am",
+        "C: Peak time, 3-4am",
+        "D: After 5am"
+      ],
+      "source": "HARDMAG",
+      "sourceUrl": "https://www.instagram.com/hardmag.news/",
+      "hashtags": [
+        "#hardmag",
+        "#lisbonnightlife",
+        "#clubculture",
+        "#techno",
+        "#hardtechno",
+        "#fastgroove",
+        "#bouncy",
+        "#raveportugal",
+        "#lisboa",
+        "#porto"
+      ],
+      "issue": 87,
+      "beat": "pt",
+      "slot": "poll"
+    },
+    "posted": {
+      "id": "poll-2026-12-07",
+      "url": "https://hardmag.pt/news/2026-12-07-poll-best-time-to-arrive/",
+      "title": "When do you actually walk into the club?",
+      "headline": "When do you actually walk into the club?",
+      "source": "HARDMAG",
+      "slug": "2026-12-07-poll-best-time-to-arrive"
+    },
+    "checks": [
+      "caption ok (1013 chars, 6 hashtags, 0 mentions)",
+      "1 slide(s) online",
+      "story online",
+      "website article ok",
+      "Instagram accepted the post",
+      "Instagram accepted the story"
+    ]
   }
 ]

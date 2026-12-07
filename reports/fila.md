@@ -1,8 +1,8 @@
 # HARDMAG: fila de posts
 
-Atualizado segunda, 07/12, 14:23 (hora de Lisboa). Cada post é escrito, revisado pelo editor-chefe, renderizado e testado na API do Instagram até 2 dias antes do horário. No horário, só é publicado.
+Atualizado segunda, 07/12, 14:54 (hora de Lisboa). Cada post é escrito, revisado pelo editor-chefe, renderizado e testado na API do Instagram até 2 dias antes do horário. No horário, só é publicado.
 
-**Prontos:** 2 · **Horários ainda sem post (próximas 24 h):** segunda, 07/12, 22:32 Noite, terça, 08/12, 08:41 Notícias PT, terça, 08/12, 12:11 Almoço, terça, 08/12, 14:45 Artistas, terça, 08/12, 19:25 Cena, terça, 08/12, 22:26 Noite
+**Prontos:** 3 · **Horários ainda sem post (próximas 24 h):** terça, 08/12, 08:41 Notícias PT, terça, 08/12, 12:11 Almoço, terça, 08/12, 14:45 Artistas, terça, 08/12, 19:25 Cena, terça, 08/12, 22:26 Noite
 
 ## Próximos
 ### segunda, 07/12, 15:16 · Artistas · ✅ pronto
@@ -57,6 +57,35 @@ Full story → hardmag.pt/news/2026-12-07-selfish-love-pedro-cazanovas-2009-port
 </details>
 
 Verificado: caption ok (612 chars, 7 hashtags, 1 mentions) · 4 slide(s) online · video online · story online · website article ok · Instagram accepted the post (with motion cover) · Instagram accepted the story
+
+### segunda, 07/12, 22:32 · Noite · ✅ pronto
+**When do you actually walk into the club?** (poll)
+
+<img src="https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-12-07/2026-12-07-poll-best-time-to-arrive-1.jpg" width="260">
+
+<details><summary>Legenda</summary>
+
+```
+The poster sells you the headliner. When you walk in decides which noite you actually get.
+
+The case for going early: you catch the warm-up, the set DJs quietly respect most, and you see the room build from a few people to a packed floor. Shorter queue, space to move, and you're settled in by the time it kicks off.
+
+The case for going late: you skip the half-empty hours and land straight in the peak. Full room, the headliner on, everyone already locked in. If you're going till closing, you've saved your legs for the part that counts.
+
+Then there's the 5am crowd, who say the best stretch is the end, when only the people who really wanted to be there are still on the floor.
+
+Our take: the warm-up DJ is the most underrated slot in any club, and people who turn up at 4am are missing half the story. But we've also been the ones still dancing at 7am, so no judgement.
+
+A: Right at opening
+B: Around 2am
+C: Peak time, 3-4am
+D: After 5am
+
+#hardmag #lisbonnightlife #clubculture #techno #hardtechno #fastgroove
+```
+</details>
+
+Verificado: caption ok (1013 chars, 6 hashtags, 0 mentions) · 1 slide(s) online · story online · website article ok · Instagram accepted the post · Instagram accepted the story
 
 
 ## Recentes
