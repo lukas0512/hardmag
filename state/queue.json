@@ -1,77 +1,5 @@
 [
   {
-    "key": "2026-11-24-pt-news",
-    "day": "2026-11-24",
-    "slot": "pt-news",
-    "at": "2026-11-24T08:56:00.000Z",
-    "status": "posted",
-    "preparedAt": "2026-11-23T16:21:13.973Z",
-    "headline": "SoundCloud cracks down on AI slop and spam",
-    "kind": "news",
-    "urls": [
-      "https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-11-23/2026-11-24-soundcloud-cracks-down-on-ai-slop-and-spam-1.jpg",
-      "https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-11-23/2026-11-24-soundcloud-cracks-down-on-ai-slop-and-spam-2.jpg"
-    ],
-    "storyUrl": "https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-11-23/2026-11-24-soundcloud-cracks-down-on-ai-slop-and-spam-story.jpg",
-    "caption": "SoundCloud can now withhold or claw back payouts from users who use AI to game its systems.\n\nThe platform is cracking down on \"AI slop, spam, and excessive uploads\" under new terms. The move comes weeks after SoundCloud struck AI deals with Moises and ElevenLabs.\n\nWhere should a platform draw the line between using AI as a tool and gaming the system? 👇\n\nFull story → hardmag.pt/news/2026-11-24-soundcloud-cracks-down-on-ai-slop-and-spam/ (link in bio)\n\nSource: @musicbizworldwide\n📸 via @musicbizworldwide\n\n#soundcloud #aimusic #musicindustry #musicproducer #streaming",
-    "handles": [],
-    "article": {
-      "slug": "2026-11-24-soundcloud-cracks-down-on-ai-slop-and-spam",
-      "kicker": "INDUSTRY",
-      "headline": "SoundCloud cracks down on AI slop and spam",
-      "highlight": [
-        "SoundCloud"
-      ],
-      "standfirst": "SoundCloud is cracking down on what it calls \"AI slop, spam, and excessive uploads\", according to Music Business Worldwide.",
-      "body": [
-        "SoundCloud is cracking down on what it calls \"AI slop, spam, and excessive uploads\", Music Business Worldwide reports. The platform has introduced new terms aimed at users who use AI to game its systems.",
-        "Under the updated terms, SoundCloud can withhold, reverse or recover payouts from those users. That covers the whole payment cycle: money can be held back before it is paid, cancelled, or recovered after it has already been paid out.",
-        "The timing stands out. The crackdown comes only weeks after SoundCloud struck AI deals with Moises and ElevenLabs. So the platform is partnering with AI companies on one side and setting financial penalties for AI misuse on the other.",
-        "SoundCloud has long been a home base for DJs and producers sharing tracks, edits and mixes. For anyone earning money from uploads there, the new terms tie payouts directly to how the platform's systems are used. Using AI to game those systems can now put that income at risk.",
-        "The three targets named in the crackdown are AI slop, spam and excessive uploads. Those are problems streaming services across the industry are trying to deal with as AI-generated audio becomes cheaper and faster to make."
-      ],
-      "source": "Music Business Worldwide",
-      "sourceUrl": "https://www.musicbusinessworldwide.com/soundcloud-cracks-down-on-ai-slop-spam-and-excessive-uploads-weeks-after-striking-ai-deals-with-moises-and-elevenlabs/",
-      "hashtags": [
-        "soundcloud",
-        "aimusic",
-        "musicindustry",
-        "musicproducer",
-        "streaming"
-      ],
-      "issue": 26,
-      "points": [],
-      "beat": "tech",
-      "heat": 6,
-      "quality": {
-        "interest": 6,
-        "accuracy": 9,
-        "hook": 5
-      },
-      "slot": "pt-news"
-    },
-    "posted": {
-      "id": "1ab09e9bef7c",
-      "url": "https://www.musicbusinessworldwide.com/soundcloud-cracks-down-on-ai-slop-spam-and-excessive-uploads-weeks-after-striking-ai-deals-with-moises-and-elevenlabs/",
-      "title": "SoundCloud cracks down on ‘AI slop, spam, and excessive uploads’ – weeks after striking AI deals with Moises and ElevenLabs",
-      "headline": "SoundCloud cracks down on AI slop and spam",
-      "source": "Music Business Worldwide",
-      "slug": "2026-11-24-soundcloud-cracks-down-on-ai-slop-and-spam"
-    },
-    "storyAt": "2026-11-23T10:16:46.000Z",
-    "checks": [
-      "caption ok (571 chars, 5 hashtags, 2 mentions)",
-      "2 slide(s) online",
-      "story online",
-      "website article ok",
-      "Instagram accepted the post",
-      "Instagram accepted the story"
-    ],
-    "refreshTried": "2026-11-24T06:17:08.137Z",
-    "igMediaId": "18150078289597503",
-    "publishedAt": "2026-11-24T09:09:34.977Z"
-  },
-  {
     "key": "2026-11-24-pt-artists",
     "day": "2026-11-24",
     "slot": "pt-artists",
@@ -1501,7 +1429,8 @@
     "previewFor": "2026-11-27T11:57:31.083Z",
     "approval": "rejected",
     "error": "rejected on Telegram",
-    "reminded": true
+    "reminded": true,
+    "board": "other"
   },
   {
     "key": "2026-11-27-pt-night",
@@ -1575,7 +1504,8 @@
     "previewFor": "2026-11-27T15:32:17.184Z",
     "approval": "rejected",
     "error": "rejected on Telegram",
-    "reminded": true
+    "reminded": true,
+    "board": "other"
   },
   {
     "key": "2026-11-27-pt-scene",
@@ -1642,7 +1572,8 @@
     "previewFor": "2026-11-27T16:13:23.338Z",
     "reminded": true,
     "igMediaId": "18650356876020207",
-    "publishedAt": "2026-11-27T21:46:59.380Z"
+    "publishedAt": "2026-11-27T21:46:59.380Z",
+    "board": "posted "
   },
   {
     "key": "2026-11-27-pt-night",
@@ -1719,7 +1650,8 @@
     "refreshTried": "2026-11-27T17:45:11.115Z",
     "reminded": true,
     "igMediaId": "18031870988860630",
-    "publishedAt": "2026-11-28T00:48:04.355Z"
+    "publishedAt": "2026-11-28T00:48:04.355Z",
+    "board": "posted "
   },
   {
     "key": "2026-11-28-pt-news",
@@ -1797,7 +1729,8 @@
     "previewFor": "2026-11-28T01:20:46.556Z",
     "refreshTried": "2026-11-28T04:11:10.763Z",
     "igMediaId": "17969257820984378",
-    "publishedAt": "2026-11-28T12:30:23.359Z"
+    "publishedAt": "2026-11-28T12:30:23.359Z",
+    "board": "posted "
   },
   {
     "key": "2026-11-28-pt-midday",
@@ -1875,7 +1808,8 @@
     "refreshTried": "2026-11-28T07:11:24.693Z",
     "reminded": true,
     "igMediaId": "18153377128562768",
-    "publishedAt": "2026-11-28T14:10:41.533Z"
+    "publishedAt": "2026-11-28T14:10:41.533Z",
+    "board": "posted "
   },
   {
     "key": "2026-11-28-pt-artists",
@@ -1970,7 +1904,8 @@
     "previewFor": "2026-11-28T07:38:11.974Z",
     "reminded": true,
     "igMediaId": "18036525026913073",
-    "publishedAt": "2026-11-28T17:11:04.140Z"
+    "publishedAt": "2026-11-28T17:11:04.140Z",
+    "board": "posted "
   },
   {
     "key": "2026-11-28-pt-scene",
@@ -2039,7 +1974,8 @@
     "previewFor": "2026-11-28T12:37:41.384Z",
     "reminded": true,
     "igMediaId": "18140769106632745",
-    "publishedAt": "2026-11-28T21:51:02.224Z"
+    "publishedAt": "2026-11-28T21:51:02.224Z",
+    "board": "posted "
   },
   {
     "key": "2026-11-28-pt-night",
@@ -2110,7 +2046,8 @@
     "refreshTried": "2026-11-28T17:51:04.104Z",
     "reminded": true,
     "igMediaId": "18010393104007296",
-    "publishedAt": "2026-11-29T00:51:22.505Z"
+    "publishedAt": "2026-11-29T00:51:22.505Z",
+    "board": "posted "
   },
   {
     "key": "2026-11-29-pt-news",
@@ -2192,7 +2129,8 @@
     "issue": 4,
     "igMediaId": "18176400676460924",
     "publishedAt": "2026-11-29T13:33:38.760Z",
-    "manualBy": "auto"
+    "manualBy": "auto",
+    "board": "posted "
   },
   {
     "key": "2026-11-29-pt-midday",
@@ -2292,7 +2230,8 @@
     "issue": 5,
     "igMediaId": "17899868838682659",
     "publishedAt": "2026-11-29T14:34:29.087Z",
-    "manualBy": "auto"
+    "manualBy": "auto",
+    "board": "posted "
   },
   {
     "key": "2026-11-29-pt-artists",
@@ -2360,7 +2299,8 @@
     "previewMsgId": 75,
     "previewFor": "2026-11-29T07:40:18.387Z",
     "error": "redone: stock photo and engagement ask (new rules)",
-    "reminded": true
+    "reminded": true,
+    "board": "failed"
   },
   {
     "key": "2026-11-29-pt-artists",
@@ -2428,7 +2368,8 @@
     "previewFor": "2026-11-29T10:42:45.356Z",
     "approval": "approved",
     "igMediaId": "18236929720323995",
-    "publishedAt": "2026-11-29T15:13:15.582Z"
+    "publishedAt": "2026-11-29T15:13:15.582Z",
+    "board": "posted "
   },
   {
     "key": "2026-11-29-pt-scene",
@@ -2496,7 +2437,8 @@
     "previewFor": "2026-11-29T11:33:22.338Z",
     "reminded": true,
     "igMediaId": "17946614988384801",
-    "publishedAt": "2026-11-29T21:34:15.015Z"
+    "publishedAt": "2026-11-29T21:34:15.015Z",
+    "board": "posted "
   },
   {
     "key": "2026-11-29-pt-today",
@@ -2554,7 +2496,8 @@
     "previewFor": "2026-11-29T14:16:46.346Z",
     "reminded": true,
     "igMediaId": "17970793911195686",
-    "publishedAt": "2026-11-29T19:14:12.356Z"
+    "publishedAt": "2026-11-29T19:14:12.356Z",
+    "board": "posted "
   },
   {
     "key": "2026-11-29-pt-night",
@@ -2623,7 +2566,8 @@
     "refreshTried": "2026-11-29T17:33:56.423Z",
     "reminded": true,
     "igMediaId": "18094465916507909",
-    "publishedAt": "2026-11-30T00:34:26.409Z"
+    "publishedAt": "2026-11-30T00:34:26.409Z",
+    "board": "posted "
   },
   {
     "key": "2026-11-30-pt-midday",
@@ -2848,7 +2792,8 @@
     "previewFor": "2026-11-30T01:40:16.265Z",
     "reminded": true,
     "igMediaId": "18130235812882091",
-    "publishedAt": "2026-11-30T11:14:21.875Z"
+    "publishedAt": "2026-11-30T11:14:21.875Z",
+    "board": "posted "
   },
   {
     "key": "2026-11-30-pt-midday",
@@ -2918,7 +2863,8 @@
     "previewFor": "2026-11-30T09:41:34.667Z",
     "reminded": true,
     "igMediaId": "18076762868593521",
-    "publishedAt": "2026-11-30T14:14:42.601Z"
+    "publishedAt": "2026-11-30T14:14:42.601Z",
+    "board": "posted "
   },
   {
     "key": "2026-11-30-pt-artists",
@@ -2984,7 +2930,8 @@
     "previewFor": "2026-11-30T10:01:41.285Z",
     "reminded": true,
     "igMediaId": "17976217875191029",
-    "publishedAt": "2026-11-30T16:55:04.528Z"
+    "publishedAt": "2026-11-30T16:55:04.528Z",
+    "board": "posted "
   },
   {
     "key": "2026-11-30-pt-scene",
@@ -3052,7 +2999,8 @@
     "previewFor": "2026-11-30T11:43:05.495Z",
     "reminded": true,
     "igMediaId": "18054436418817063",
-    "publishedAt": "2026-11-30T21:35:48.969Z"
+    "publishedAt": "2026-11-30T21:35:48.969Z",
+    "board": "posted "
   },
   {
     "key": "2026-11-30-pt-today",
@@ -3126,7 +3074,8 @@
     "previewFor": "2026-11-30T14:17:32.044Z",
     "reminded": true,
     "igMediaId": "18152141929602406",
-    "publishedAt": "2026-11-30T19:17:19.695Z"
+    "publishedAt": "2026-11-30T19:17:19.695Z",
+    "board": "posted "
   },
   {
     "key": "2026-11-30-pt-night",
@@ -3223,7 +3172,8 @@
     "issue": 6,
     "igMediaId": "17958794913037020",
     "publishedAt": "2026-12-01T02:57:44.728Z",
-    "manualBy": "auto"
+    "manualBy": "auto",
+    "board": "posted "
   },
   {
     "key": "2026-12-01-pt-news",
@@ -3322,7 +3272,8 @@
     "issue": 7,
     "igMediaId": "18115668391879889",
     "publishedAt": "2026-12-01T15:43:01.376Z",
-    "manualBy": "auto"
+    "manualBy": "auto",
+    "board": "posted "
   },
   {
     "key": "2026-12-01-pt-midday",
@@ -3418,7 +3369,8 @@
     "previewFor": "2026-12-01T04:40:22.140Z",
     "reminded": true,
     "igMediaId": "17912161698332035",
-    "publishedAt": "2026-12-01T15:44:07.831Z"
+    "publishedAt": "2026-12-01T15:44:07.831Z",
+    "board": "posted "
   },
   {
     "key": "2026-12-01-pt-artists",
@@ -3503,7 +3455,8 @@
     "issue": 8,
     "igMediaId": "18122172581011011",
     "publishedAt": "2026-12-01T19:23:22.219Z",
-    "manualBy": "auto"
+    "manualBy": "auto",
+    "board": "posted "
   },
   {
     "key": "2026-12-01-pt-scene",
@@ -3571,7 +3524,8 @@
     "previewFor": "2026-12-01T15:45:11.224Z",
     "reminded": true,
     "igMediaId": "18402634618160768",
-    "publishedAt": "2026-12-01T22:03:06.685Z"
+    "publishedAt": "2026-12-01T22:03:06.685Z",
+    "board": "posted "
   },
   {
     "key": "2026-12-01-pt-night",
@@ -3646,7 +3600,8 @@
     ],
     "previewMsgId": 177,
     "previewFor": "2026-12-01T16:12:52.862Z",
-    "refreshTried": "2026-12-01T18:02:51.183Z"
+    "refreshTried": "2026-12-01T18:02:51.183Z",
+    "board": "expired"
   },
   {
     "key": "2026-12-02-pt-news",
@@ -3742,7 +3697,8 @@
     "previewFor": "2026-12-02T09:50:58.254Z",
     "reminded": true,
     "igMediaId": "17956631673341314",
-    "publishedAt": "2026-12-02T11:04:42.792Z"
+    "publishedAt": "2026-12-02T11:04:42.792Z",
+    "board": "posted "
   },
   {
     "key": "2026-12-02-pt-midday",
@@ -3840,7 +3796,8 @@
     "issue": 9,
     "igMediaId": "18061400132570068",
     "publishedAt": "2026-12-02T17:06:59.664Z",
-    "manualBy": "auto"
+    "manualBy": "auto",
+    "board": "posted "
   },
   {
     "key": "2026-12-02-pt-artists",
@@ -3936,7 +3893,8 @@
     "previewFor": "2026-12-02T10:28:22.665Z",
     "reminded": true,
     "igMediaId": "18114719756234388",
-    "publishedAt": "2026-12-02T17:25:57.248Z"
+    "publishedAt": "2026-12-02T17:25:57.248Z",
+    "board": "posted "
   },
   {
     "key": "2026-12-02-pt-scene",
@@ -4028,7 +3986,8 @@
     "issue": 10,
     "igMediaId": "18346578343274046",
     "publishedAt": "2026-12-03T09:44:38.613Z",
-    "manualBy": "auto"
+    "manualBy": "auto",
+    "board": "posted "
   },
   {
     "key": "2026-12-02-pt-night",
@@ -4121,7 +4080,8 @@
     ],
     "previewMsgId": 233,
     "previewFor": "2026-12-02T17:35:03.143Z",
-    "reminded": true
+    "reminded": true,
+    "board": "expired"
   },
   {
     "key": "2026-12-03-pt-news",
@@ -4199,7 +4159,8 @@
     "issue": 11,
     "igMediaId": "18097143932494868",
     "publishedAt": "2026-12-03T13:28:02.780Z",
-    "manualBy": "auto"
+    "manualBy": "auto",
+    "board": "posted "
   },
   {
     "key": "2026-12-03-pt-midday",
@@ -4294,7 +4255,8 @@
     "previewFor": "2026-12-03T10:10:37.541Z",
     "reminded": true,
     "igMediaId": "18439072600150178",
-    "publishedAt": "2026-12-03T14:26:00.515Z"
+    "publishedAt": "2026-12-03T14:26:00.515Z",
+    "board": "posted "
   },
   {
     "key": "2026-12-03-pt-artists",
@@ -4374,7 +4336,8 @@
     "issue": 12,
     "igMediaId": "18062097086803337",
     "publishedAt": "2026-12-03T19:26:13.579Z",
-    "manualBy": "auto"
+    "manualBy": "auto",
+    "board": "posted "
   },
   {
     "key": "2026-12-03-pt-scene",
@@ -4471,7 +4434,8 @@
     "issue": 13,
     "igMediaId": "18123621538990822",
     "publishedAt": "2026-12-04T00:06:48.793Z",
-    "manualBy": "auto"
+    "manualBy": "auto",
+    "board": "posted "
   },
   {
     "key": "2026-12-03-pt-night",
@@ -4538,7 +4502,8 @@
     "refreshTried": "2026-12-03T18:18:16.349Z",
     "reminded": true,
     "igMediaId": "18168830863492461",
-    "publishedAt": "2026-12-04T00:46:21.885Z"
+    "publishedAt": "2026-12-04T00:46:21.885Z",
+    "board": "posted "
   },
   {
     "key": "2026-12-04-pt-news",
@@ -4615,7 +4580,8 @@
     "issue": 14,
     "igMediaId": "18182105473443414",
     "publishedAt": "2026-12-04T13:22:19.617Z",
-    "manualBy": "auto"
+    "manualBy": "auto",
+    "board": "posted "
   },
   {
     "key": "2026-12-04-pt-midday",
@@ -4712,7 +4678,8 @@
     "issue": 15,
     "igMediaId": "18100570673695754",
     "publishedAt": "2026-12-04T16:43:37.494Z",
-    "manualBy": "auto"
+    "manualBy": "auto",
+    "board": "posted "
   },
   {
     "key": "2026-12-04-pt-artists",
@@ -4802,7 +4769,8 @@
     "issue": 16,
     "igMediaId": "18144301453724469",
     "publishedAt": "2026-12-04T19:23:23.555Z",
-    "manualBy": "auto"
+    "manualBy": "auto",
+    "board": "posted "
   },
   {
     "key": "2026-12-04-pt-scene",
@@ -4876,7 +4844,8 @@
     "previewMsgId": 317,
     "previewFor": "2026-12-04T11:58:25.691Z",
     "refreshTried": "2026-12-04T14:43:18.184Z",
-    "reminded": true
+    "reminded": true,
+    "board": "expired"
   },
   {
     "key": "2026-12-04-pt-night",
@@ -4941,7 +4910,8 @@
     "previewMsgId": 328,
     "previewFor": "2026-12-04T15:08:12.823Z",
     "refreshTried": "2026-12-04T17:43:06.767Z",
-    "reminded": true
+    "reminded": true,
+    "board": "expired"
   },
   {
     "key": "2026-12-05-pt-news",
@@ -5012,7 +4982,8 @@
       "Instagram accepted the story"
     ],
     "previewMsgId": 341,
-    "previewFor": "2026-12-05T07:53:13.230Z"
+    "previewFor": "2026-12-05T07:53:13.230Z",
+    "board": "expired"
   },
   {
     "key": "2026-12-05-pt-artists",
@@ -5089,7 +5060,8 @@
     ],
     "previewMsgId": 345,
     "previewFor": "2026-12-05T16:46:37.210Z",
-    "reminded": true
+    "reminded": true,
+    "board": "expired"
   },
   {
     "key": "2026-12-05-pt-scene",
@@ -5170,7 +5142,8 @@
     "issue": 17,
     "igMediaId": "18127432621937589",
     "publishedAt": "2026-12-05T23:55:01.234Z",
-    "manualBy": "auto"
+    "manualBy": "auto",
+    "board": "posted "
   },
   {
     "key": "2026-12-05-pt-night",
@@ -5270,7 +5243,8 @@
     "issue": 18,
     "igMediaId": "18113144800913286",
     "publishedAt": "2026-12-06T02:36:30.536Z",
-    "manualBy": "auto"
+    "manualBy": "auto",
+    "board": "posted "
   },
   {
     "key": "2026-12-06-pt-news",
@@ -5363,7 +5337,8 @@
     ],
     "previewMsgId": 377,
     "previewFor": "2026-12-06T01:09:26.015Z",
-    "refreshTried": "2026-12-06T03:54:02.117Z"
+    "refreshTried": "2026-12-06T03:54:02.117Z",
+    "board": "expired"
   },
   {
     "key": "2026-12-06-pt-midday",
@@ -5449,7 +5424,8 @@
     "previewMsgId": 383,
     "previewFor": "2026-12-06T04:48:06.947Z",
     "refreshTried": "2026-12-06T07:35:41.329Z",
-    "reminded": true
+    "reminded": true,
+    "board": "expired"
   },
   {
     "key": "2026-12-06-pt-artists",
@@ -5544,7 +5520,8 @@
     "previewMsgId": 390,
     "previewFor": "2026-12-06T07:21:04.353Z",
     "igMediaId": "18117992354332200",
-    "publishedAt": "2026-12-06T17:41:39.590Z"
+    "publishedAt": "2026-12-06T17:41:39.590Z",
+    "board": "posted "
   },
   {
     "key": "2026-12-06-pt-scene",
@@ -5609,7 +5586,8 @@
     "previewFor": "2026-12-06T13:20:38.243Z",
     "reminded": true,
     "igMediaId": "18123415865050306",
-    "publishedAt": "2026-12-06T21:41:21.772Z"
+    "publishedAt": "2026-12-06T21:41:21.772Z",
+    "board": "posted "
   },
   {
     "key": "2026-12-06-pt-night",
@@ -5673,7 +5651,9 @@
     "previewFor": "2026-12-06T17:47:43.354Z",
     "reminded": true,
     "igMediaId": "18122373263612251",
-    "publishedAt": "2026-12-07T00:41:45.871Z"
+    "publishedAt": "2026-12-07T00:41:45.871Z",
+    "permalink": "https://www.instagram.com/p/DgoKmbbjSr8/",
+    "board": "posted link"
   },
   {
     "key": "2026-12-07-pt-news",
@@ -5741,7 +5721,9 @@
     "refreshTried": "2026-12-07T04:22:47.876Z",
     "reminded": true,
     "igMediaId": "17915590308308988",
-    "publishedAt": "2026-12-07T11:23:14.305Z"
+    "publishedAt": "2026-12-07T11:23:14.305Z",
+    "permalink": "https://www.instagram.com/p/DgpT_tpmmK6/",
+    "board": "posted link"
   },
   {
     "key": "2026-12-07-pt-midday",
@@ -5806,7 +5788,9 @@
     "refreshTried": "2026-12-07T07:23:07.987Z",
     "reminded": true,
     "igMediaId": "18461375860125659",
-    "publishedAt": "2026-12-07T14:23:31.347Z"
+    "publishedAt": "2026-12-07T14:23:31.347Z",
+    "permalink": "https://www.instagram.com/p/DgpopsVm4Xt/",
+    "board": "posted link"
   },
   {
     "key": "2026-12-07-pt-artists",
@@ -5874,7 +5858,9 @@
     "refreshTried": "2026-12-07T10:23:14.103Z",
     "reminded": true,
     "igMediaId": "18395618482227268",
-    "publishedAt": "2026-12-07T17:23:55.095Z"
+    "publishedAt": "2026-12-07T17:23:55.095Z",
+    "permalink": "https://www.instagram.com/p/Dgp9ShKmrDE/",
+    "board": "posted link"
   },
   {
     "key": "2026-12-07-pt-scene",
@@ -5964,14 +5950,16 @@
     "previewFor": "2026-12-07T11:47:53.442Z",
     "reminded": true,
     "igMediaId": "18108227192347359",
-    "publishedAt": "2026-12-07T21:46:10.172Z"
+    "publishedAt": "2026-12-07T21:46:10.172Z",
+    "permalink": "https://www.instagram.com/p/DgqbS6qjigd/",
+    "board": "posted link"
   },
   {
     "key": "2026-12-07-pt-night",
     "day": "2026-12-07",
     "slot": "pt-night",
     "at": "2026-12-07T22:32:00.000Z",
-    "status": "ready",
+    "status": "expired",
     "preparedAt": "2026-12-07T14:53:56.710Z",
     "headline": "When do you actually walk into the club?",
     "kind": "poll",
@@ -6031,14 +6019,15 @@
     "previewMsgId": 420,
     "previewFor": "2026-12-07T14:53:56.710Z",
     "refreshTried": "2026-12-07T17:58:32.759Z",
-    "reminded": true
+    "reminded": true,
+    "board": "new"
   },
   {
     "key": "2026-12-08-pt-news",
     "day": "2026-12-08",
     "slot": "pt-news",
     "at": "2026-12-08T08:41:00.000Z",
-    "status": "ready",
+    "status": "posted",
     "preparedAt": "2026-12-08T03:14:13.680Z",
     "headline": "Alkalino's Italo mix goes back to Alcântara",
     "kind": "news",
@@ -6122,6 +6111,9 @@
       "Instagram accepted the story"
     ],
     "previewMsgId": 430,
-    "previewFor": "2026-12-08T03:14:13.680Z"
+    "previewFor": "2026-12-08T03:14:13.680Z",
+    "board": "new",
+    "igMediaId": "18017365382764324",
+    "publishedAt": "2026-12-08T10:35:20.411Z"
   }
 ]

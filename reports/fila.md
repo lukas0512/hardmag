@@ -1,11 +1,39 @@
 # HARDMAG: fila de posts
 
-Atualizado terça, 08/12, 03:15 (hora de Lisboa). Cada post é escrito, revisado pelo editor-chefe, renderizado e testado na API do Instagram até 2 dias antes do horário. No horário, só é publicado.
+Atualizado terça, 08/12, 10:35 (hora de Lisboa). Cada post é escrito, revisado pelo editor-chefe, renderizado e testado na API do Instagram até 2 dias antes do horário. No horário, só é publicado.
 
-**Prontos:** 2 · **Horários ainda sem post (próximas 24 h):** terça, 08/12, 12:11 Almoço, terça, 08/12, 14:45 Artistas, terça, 08/12, 19:25 Cena, terça, 08/12, 22:26 Noite, quarta, 09/12, 09:00 Notícias PT, quarta, 09/12, 12:18 Almoço, quarta, 09/12, 15:05 Artistas, quarta, 09/12, 20:00 Cena, quarta, 09/12, 22:20 Noite
+**Prontos:** 0 · **Horários ainda sem post (próximas 24 h):** terça, 08/12, 12:11 Almoço, terça, 08/12, 14:45 Artistas, terça, 08/12, 19:25 Cena, terça, 08/12, 22:26 Noite, quarta, 09/12, 09:00 Notícias PT, quarta, 09/12, 12:18 Almoço, quarta, 09/12, 15:05 Artistas, quarta, 09/12, 20:00 Cena, quarta, 09/12, 22:20 Noite
 
 ## Próximos
-### segunda, 07/12, 22:32 · Noite · ✅ pronto
+_Nada na fila agora._
+
+## Recentes
+### terça, 08/12, 08:41 · Notícias PT · 📤 publicado
+**Alkalino's Italo mix goes back to Alcântara** (news)
+
+<img src="https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-12-08/2026-12-08-alkalinos-italo-mix-goes-back-to-alcantara-1.jpg" width="260"> <img src="https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-12-08/2026-12-08-alkalinos-italo-mix-goes-back-to-alcantara-2.jpg" width="130"> <img src="https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-12-08/2026-12-08-alkalinos-italo-mix-goes-back-to-alcantara-3.jpg" width="130"> <img src="https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-12-08/2026-12-08-alkalinos-italo-mix-goes-back-to-alcantara-4.jpg" width="130"> <img src="https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-12-08/2026-12-08-alkalinos-italo-mix-goes-back-to-alcantara-5.jpg" width="130">
+
+<details><summary>Legenda</summary>
+
+```
+Before he could afford records, Alkalino taped Italo off FM radio in Alcântara. Now it's a whole mix.
+
+His Italo Ransom Note Mix for The Ransom Note is built from the genre he loved first, before EBM, new beat, house and finally early-90s techno took over. His listening advice is to stay at home or close to a beach: "Definitely not in a dark room I would say, but then again… maybe with the right crowd." He has been based in Munich for 22 years and still DJs there every week with residencies, but he tours less since his daughter Andrea was born.
+
+Our take: a miúdo from Alcântara with 5,000 records and an old FM habit is exactly who you want on Italo duty.
+
+Full story → hardmag.pt/news/2026-12-08-alkalinos-italo-mix-goes-back-to-alcantara/ (link in bio)
+
+Source: The Ransom Note
+📸 via The Ransom Note
+
+#italodisco #alkalino #lisbon #discoedits #nudisco #theransomnote
+```
+</details>
+
+Verificado: caption ok (876 chars, 6 hashtags, 0 mentions) · 5 slide(s) online · video online · story online · website article ok · Instagram accepted the post (with motion cover) · Instagram accepted the story · [ver no Instagram](https://www.instagram.com/hardmag.news/)
+
+### segunda, 07/12, 22:32 · Noite · ⌛ expirou
 **When do you actually walk into the club?** (poll)
 
 <img src="https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-12-07/2026-12-07-poll-best-time-to-arrive-1.jpg" width="260">
@@ -34,33 +62,6 @@ D: After 5am
 
 Verificado: caption ok (1013 chars, 6 hashtags, 0 mentions) · 1 slide(s) online · story online · website article ok · Instagram accepted the post · Instagram accepted the story
 
-### terça, 08/12, 08:41 · Notícias PT · ✅ pronto
-**Alkalino's Italo mix goes back to Alcântara** (news)
-
-<img src="https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-12-08/2026-12-08-alkalinos-italo-mix-goes-back-to-alcantara-1.jpg" width="260"> <img src="https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-12-08/2026-12-08-alkalinos-italo-mix-goes-back-to-alcantara-2.jpg" width="130"> <img src="https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-12-08/2026-12-08-alkalinos-italo-mix-goes-back-to-alcantara-3.jpg" width="130"> <img src="https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-12-08/2026-12-08-alkalinos-italo-mix-goes-back-to-alcantara-4.jpg" width="130"> <img src="https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-12-08/2026-12-08-alkalinos-italo-mix-goes-back-to-alcantara-5.jpg" width="130">
-
-<details><summary>Legenda</summary>
-
-```
-Before he could afford records, Alkalino taped Italo off FM radio in Alcântara. Now it's a whole mix.
-
-His Italo Ransom Note Mix for The Ransom Note is built from the genre he loved first, before EBM, new beat, house and finally early-90s techno took over. His listening advice is to stay at home or close to a beach: "Definitely not in a dark room I would say, but then again… maybe with the right crowd." He has been based in Munich for 22 years and still DJs there every week with residencies, but he tours less since his daughter Andrea was born.
-
-Our take: a miúdo from Alcântara with 5,000 records and an old FM habit is exactly who you want on Italo duty.
-
-Full story → hardmag.pt/news/2026-12-08-alkalinos-italo-mix-goes-back-to-alcantara/ (link in bio)
-
-Source: The Ransom Note
-📸 via The Ransom Note
-
-#italodisco #alkalino #lisbon #discoedits #nudisco #theransomnote
-```
-</details>
-
-Verificado: caption ok (876 chars, 6 hashtags, 0 mentions) · 5 slide(s) online · video online · story online · website article ok · Instagram accepted the post (with motion cover) · Instagram accepted the story
-
-
-## Recentes
 ### segunda, 07/12, 19:31 · Cena · 📤 publicado
 **"Selfish Love", Pedro Cazanova's 2009 Portuguese #1** (spotlight)
 
@@ -219,53 +220,4 @@ C: Both, same night
 </details>
 
 Verificado: caption ok (886 chars, 6 hashtags, 0 mentions) · 1 slide(s) online · story online · website article ok · Instagram accepted the post · Instagram accepted the story · [ver no Instagram](https://www.instagram.com/hardmag.news/)
-
-### domingo, 06/12, 14:56 · Artistas · 📤 publicado
-**DJ Marfox, the man who wired Lisbon's ghetto sound** (spotlight)
-
-<img src="https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-12-06/2026-12-06-dj-marfox-the-man-who-wired-lisbons-ghetto-sound-1.jpg" width="260"> <img src="https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-12-06/2026-12-06-dj-marfox-the-man-who-wired-lisbons-ghetto-sound-2.jpg" width="130"> <img src="https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-12-06/2026-12-06-dj-marfox-the-man-who-wired-lisbons-ghetto-sound-3.jpg" width="130"> <img src="https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-12-06/2026-12-06-dj-marfox-the-man-who-wired-lisbons-ghetto-sound-4.jpg" width="130"> <img src="https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-12-06/2026-12-06-dj-marfox-the-man-who-wired-lisbons-ghetto-sound-5.jpg" width="130">
-
-<details><summary>Legenda</summary>
-
-```
-The founding document of Lisbon's ghetto sound wasn't a vinyl. It was 37 tracks on eMule.
-
-That 2006 compilation came from DJs do Guetto, the crew @djmarfox founded with DJ Pausas and DJ Fofuxo, and Príncipe Discos later reissued it as a free download. His records on Príncipe Discos (2011) and Enchufada (2013) were followed by Lucky Punch (Lit City Trax, 2014), which Dazed put in its top ten albums for August 2014, the same year Rolling Stone named him one of its "10 New Artists You Need to Know". On 13 March 2015 Warp announced Cargaa 1 (out 7 April), with Marfox as the central figure of what MR P called the "cream-of-the-crop purveyors of Lisbon's thrilling electronic dance scene."
-
-Our take: nine years from a free P2P file to Warp, and Lisbon's own labels built it first. That's the blueprint for every producer in this city.
-
-Full story → hardmag.pt/news/2026-12-06-dj-marfox-the-man-who-wired-lisbons-ghetto-sound/ (link in bio)
-
-📸 DJ Marfox, CC BY-SA 4.0, via Wikimedia Commons
-
-#djmarfox #batida #principediscos #lisbon #kuduro #warp
-```
-</details>
-
-Verificado: caption ok (1051 chars, 6 hashtags, 1 mentions) · 5 slide(s) online · video online · story online · website article ok · Instagram accepted the post (with motion cover) · Instagram accepted the story · [ver no Instagram](https://www.instagram.com/hardmag.news/)
-
-### domingo, 06/12, 12:28 · Almoço · ⌛ expirou
-**1,004 tracks at 7.2 seconds each: James Hype's record** (news)
-
-<img src="https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-12-06/2026-12-06-1004-tracks-at-72-seconds-each-james-hypes-record-1.jpg" width="260"> <img src="https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-12-06/2026-12-06-1004-tracks-at-72-seconds-each-james-hypes-record-2.jpg" width="130"> <img src="https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-12-06/2026-12-06-1004-tracks-at-72-seconds-each-james-hypes-record-3.jpg" width="130"> <img src="https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-12-06/2026-12-06-1004-tracks-at-72-seconds-each-james-hypes-record-4.jpg" width="130">
-
-<details><summary>Legenda</summary>
-
-```
-16 CDJs. 4 mixers. 1,004 tracks. Under two hours.
-
-James Hype set a world record for unique tracks in a single DJ set with Project 1000. It streamed live on his YouTube channel with Red Bull on Friday, December 4, and he switched tracks roughly every 7.2 seconds. He called it a "love letter to all the dance music tracks that I've loved through history."
-
-HARDMAG's take: it's a stunt built for the stream and not for the pista, but anyone who's ever trainwrecked a single blend at 6am has to respect those hands.
-
-Full story → hardmag.pt/news/2026-12-06-1004-tracks-at-72-seconds-each-james-hypes-record/ (link in bio)
-
-Source: Complex
-📸 via Complex
-
-#jameshype #worldrecord #project1000 #cdj3000x #djculture
-```
-</details>
-
-Verificado: caption ok (711 chars, 5 hashtags, 0 mentions) · 4 slide(s) online · story online · website article ok · Instagram accepted the post · Instagram accepted the story
 
