@@ -2,7 +2,7 @@
 // as dense lists (lineup, venue and promoter, sounds, kind of space, day or night), 5 a page.
 // Prepared on the Mac (Shotgun blocks GitHub's servers): scripts/guides-local.sh today, run by
 // ~/Library/LaunchAgents/pt.hardmag.today.plist. It goes into the queue like any post, is sent to
-// Telegram for approval, and GitHub publishes the stories at TODAY_AT (UTC).
+// Telegram (where it can be cancelled), and GitHub publishes the stories at TODAY_AT (UTC).
 //   node src/today.ts [--day YYYY-MM-DD] [--dry]
 import fs from "node:fs";
 import path from "node:path";

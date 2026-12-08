@@ -1,4 +1,4 @@
-// npm run telegram-setup: connects the Telegram bot that receives the phone hand-offs (src/handoff.ts).
+// npm run telegram-setup: connects the Telegram bot the editor works from (src/approvals.ts).
 // You paste the bot token from @BotFather (hidden), send any message to the bot, and this finds your
 // chat, sends a test message and saves TELEGRAM_BOT_TOKEN / TELEGRAM_CHAT_ID as GitHub secrets and in .env.
 // The token is never printed.

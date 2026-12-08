@@ -1,6 +1,6 @@
 name: HARDMAG — test the phone hand-off
 
-# Sends a [TESTE] hand-off (GitHub issue + Telegram if set up) for a queued post, without changing anything.
+# Sends a [TESTE] hand-off on Telegram (files, music, caption to copy) for a queued post, without changing anything.
 on:
   workflow_dispatch:
     inputs:
@@ -10,7 +10,6 @@ on:
 
 permissions:
   contents: read
-  issues: write
 
 jobs:
   test:

@@ -56,12 +56,17 @@ export type QueueItem = {
   error?: string;
   refreshTried?: string; // when we last looked for fresher news for this slot
   storyAt?: string; // when the source story came out (news only)
-  manualSentAt?: string; // hand-off sent (see handoff.ts)
-  issue?: number; // GitHub issue of the hand-off
+  manualSentAt?: string; // the editor took this post to publish from the phone (see handoff.ts)
+  issue?: number; // GitHub issue of an old hand-off (no longer created)
   manualBy?: "phone" | "auto"; // who published a hand-off post
-  previewMsgId?: number; // Telegram approval message (approvals.ts)
-  previewFor?: string; // preparedAt of the version that was sent for approval
+  previewMsgId?: number; // Telegram preview message (approvals.ts)
+  previewFor?: string; // preparedAt of the version that was sent to Telegram
+  previewAt?: string; // when this post first reached Telegram
+  replaces?: number; // preview message of the version this one replaced (fresher news took the slot)
   approval?: "approved" | "rejected";
+  asap?: boolean; // 🚀 on Telegram: goes out on this run, ahead of anything else that is due
+  board?: string; // the status last shown under the preview (approvals.ts keeps it in step with the queue)
+  permalink?: string; // the post on Instagram
   reminded?: boolean;
 };
 

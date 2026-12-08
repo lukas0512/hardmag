@@ -141,7 +141,10 @@ async function enqueue(p: { kind: QueueItem["kind"]; files: string[]; video?: st
     item.error = (e as Error).message.slice(0, 300);
     console.error(`  ✗ validation failed: ${item.error}`);
   }
-  const q = loadQueue().filter((i) => !(i.key === item.key && i.status === "ready"));
+  const all = loadQueue();
+  // A fresher story taking the slot: its preview on Telegram points back at the one it replaced.
+  item.replaces = all.find((i) => i.key === item.key && i.status === "ready")?.previewMsgId;
+  const q = all.filter((i) => !(i.key === item.key && i.status === "ready"));
   q.push(item);
   saveQueue(q);
   writeQueueReport();
@@ -158,8 +161,10 @@ const state = loadState();
 const postedTitles = new Set(state.posted.map((p) => normTitle(p.title)));
 const postedUrls = new Set(state.posted.map((p) => p.url));
 // Stories already waiting in the queue count as taken, so two slots never get the same story.
-const queued = loadQueue().filter((i) => i.status === "ready");
-for (const i of queued) {
+const queued = loadQueue().filter((i) => i.status === "ready" || i.status === "manual");
+// A story the editor turned down on Telegram (🔁 / 🗑) is never offered again.
+const turnedDown = loadQueue().filter((i) => i.approval === "rejected");
+for (const i of [...queued, ...turnedDown]) {
   postedUrls.add(i.posted.url);
   postedTitles.add(normTitle(i.posted.title));
 }
