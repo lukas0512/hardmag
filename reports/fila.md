@@ -1,32 +1,10 @@
 # HARDMAG: fila de posts
 
-Atualizado terça, 08/12, 14:58 (hora de Lisboa). Cada post é escrito, revisado pelo editor-chefe, renderizado e testado na API do Instagram até 2 dias antes do horário. No horário, só é publicado.
+Atualizado terça, 08/12, 19:58 (hora de Lisboa). Cada post é escrito, revisado pelo editor-chefe, renderizado e testado na API do Instagram até 2 dias antes do horário. No horário, só é publicado.
 
-**Prontos:** 2 · **Horários ainda sem post (próximas 24 h):** quarta, 09/12, 09:00 Notícias PT, quarta, 09/12, 12:18 Almoço, quarta, 09/12, 15:05 Artistas, quarta, 09/12, 20:00 Cena, quarta, 09/12, 22:20 Noite
+**Prontos:** 1 · **Horários ainda sem post (próximas 24 h):** quarta, 09/12, 09:00 Notícias PT, quarta, 09/12, 12:18 Almoço, quarta, 09/12, 15:05 Artistas, quarta, 09/12, 20:00 Cena, quarta, 09/12, 22:20 Noite
 
 ## Próximos
-### terça, 08/12, 19:25 · Cena · ✅ pronto
-**The after: house or techno?** (poll)
-
-<img src="https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-12-08/2026-12-08-poll-house-or-techno-for-the-after-1.jpg" width="260">
-
-<details><summary>Legenda</summary>
-
-```
-The club closes, the sun's up and the malta move on to the after. That's where the split starts: bring the groove back, or keep the pressure on.
-
-The case for house: After hours of pressure, warm basslines, vocals and disco loops get tired legs moving again and turn the morning social.
-The case for techno: The after is for the people who didn't want the night to end, so keep the kick driving and the room locked in.
-
-A: House
-B: Techno
-
-#hardmag #afterparty #housemusic #techno #lisboa #porto
-```
-</details>
-
-Verificado: caption ok (495 chars, 6 hashtags, 0 mentions) · 1 slide(s) online · story online · website article ok · Instagram accepted the post · Instagram accepted the story
-
 ### terça, 08/12, 22:26 · Noite · ✅ pronto
 **Magazino's idea becomes RTP Play docuseries** (news)
 
@@ -53,6 +31,28 @@ Verificado: caption ok (569 chars, 6 hashtags, 2 mentions) · 5 slide(s) online 
 
 
 ## Recentes
+### terça, 08/12, 19:25 · Cena · 📤 publicado
+**The after: house or techno?** (poll)
+
+<img src="https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-12-08/2026-12-08-poll-house-or-techno-for-the-after-1.jpg" width="260">
+
+<details><summary>Legenda</summary>
+
+```
+The club closes, the sun's up and the malta move on to the after. That's where the split starts: bring the groove back, or keep the pressure on.
+
+The case for house: After hours of pressure, warm basslines, vocals and disco loops get tired legs moving again and turn the morning social.
+The case for techno: The after is for the people who didn't want the night to end, so keep the kick driving and the room locked in.
+
+A: House
+B: Techno
+
+#hardmag #afterparty #housemusic #techno #lisboa #porto
+```
+</details>
+
+Verificado: caption ok (495 chars, 6 hashtags, 0 mentions) · 1 slide(s) online · story online · website article ok · Instagram accepted the post · Instagram accepted the story · [ver no Instagram](https://www.instagram.com/hardmag.news/)
+
 ### terça, 08/12, 14:45 · Artistas · 📤 publicado
 **Diego Miranda takes Ericeira to Ushuaïa Ibiza** (spotlight)
 
@@ -233,30 +233,4 @@ D: Only the pista matters
 </details>
 
 Verificado: caption ok (968 chars, 6 hashtags, 0 mentions) · 1 slide(s) online · story online · website article ok · Instagram accepted the post · Instagram accepted the story · [ver no Instagram](https://www.instagram.com/hardmag.news/)
-
-### segunda, 07/12, 12:04 · Almoço · 📤 publicado
-**Hard techno or groovy techno: which owns the pista?** (poll)
-
-<img src="https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-12-07/2026-12-07-poll-hard-techno-vs-groovy-techno-1.jpg" width="260">
-
-<details><summary>Legenda</summary>
-
-```
-Same genre name, two different nights. One side runs at 150 BPM and up: distorted kicks, rave stabs, a crowd that treats the drop like a contact sport. The other sits lower and lets the percussion, hi-hats and swing do the work until 6am feels like 2am.
-
-The case for hard: it's the fastest-growing corner of the scene, it gets a whole room moving with nothing held back, and nobody leaves wondering if the night was loud enough.
-
-The case for groovy: it lasts. You can dance to it for eight hours, it leaves room for a DJ to build a set, and the room keeps its funk instead of just its force.
-
-In Lisbon and Porto, the malta often hear both on the same night, sometimes in back-to-back slots. The split shows at the bar afterwards, when everyone explains why the other half of the lineup was the warm-up.
-
-A: Hard techno
-B: Groovy techno
-C: Depends on the hour
-
-#hardtechno #techno #groovytechno #lisboa #porto #clubculture
-```
-</details>
-
-Verificado: caption ok (924 chars, 6 hashtags, 0 mentions) · 1 slide(s) online · story online · website article ok · Instagram accepted the post · Instagram accepted the story · [ver no Instagram](https://www.instagram.com/hardmag.news/)
 
