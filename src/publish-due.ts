@@ -135,10 +135,13 @@ if (changed && !dry) {
   writeQueueReport();
   if (process.env.GITHUB_ACTIONS) {
     const sh = (cmd: string, a: string[]) => spawnSync(cmd, a, { stdio: "inherit" }).status === 0;
+    // --autostash below: files other steps changed and didn't commit (the Telegram offset, for one) used
+    // to make the pull refuse, so the push never happened and the published post was only saved if the
+    // run reached its last step.
     sh("git", ["add", "state/queue.json", "reports/fila.md", "state/state.json", "state/articles.json"]);
     if (spawnSync("git", ["diff", "--cached", "--quiet"]).status !== 0) {
       sh("git", ["commit", "-q", "-m", `publish: ${due?.key ?? handled?.key ?? "queue"}`]);
-      for (let i = 0; i < 3; i++) if ((sh("git", ["pull", "-q", "--rebase", "-X", "theirs"]) || (sh("git", ["rebase", "--abort"]), false)) && sh("git", ["push", "-q"])) break;
+      for (let i = 0; i < 3; i++) if ((sh("git", ["pull", "-q", "--rebase", "--autostash", "-X", "theirs"]) || (sh("git", ["rebase", "--abort"]), false)) && sh("git", ["push", "-q"])) break;
       if ((due?.status === "posted" && due.kind !== "today") || handled?.status === "posted") sh("gh", ["workflow", "run", "site.yml"]);
     }
   }
