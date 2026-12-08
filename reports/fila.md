@@ -1,34 +1,10 @@
 # HARDMAG: fila de posts
 
-Atualizado terça, 08/12, 14:44 (hora de Lisboa). Cada post é escrito, revisado pelo editor-chefe, renderizado e testado na API do Instagram até 2 dias antes do horário. No horário, só é publicado.
+Atualizado terça, 08/12, 14:58 (hora de Lisboa). Cada post é escrito, revisado pelo editor-chefe, renderizado e testado na API do Instagram até 2 dias antes do horário. No horário, só é publicado.
 
-**Prontos:** 3 · **Horários ainda sem post (próximas 24 h):** quarta, 09/12, 09:00 Notícias PT, quarta, 09/12, 12:18 Almoço, quarta, 09/12, 15:05 Artistas, quarta, 09/12, 20:00 Cena, quarta, 09/12, 22:20 Noite
+**Prontos:** 2 · **Horários ainda sem post (próximas 24 h):** quarta, 09/12, 09:00 Notícias PT, quarta, 09/12, 12:18 Almoço, quarta, 09/12, 15:05 Artistas, quarta, 09/12, 20:00 Cena, quarta, 09/12, 22:20 Noite
 
 ## Próximos
-### terça, 08/12, 14:45 · Artistas · ✅ pronto
-**Diego Miranda takes Ericeira to Ushuaïa Ibiza** (spotlight)
-
-<img src="https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-12-08/2026-12-08-diego-miranda-takes-ericeira-to-ushuaia-ibiza-1.jpg" width="260"> <img src="https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-12-08/2026-12-08-diego-miranda-takes-ericeira-to-ushuaia-ibiza-2.jpg" width="130"> <img src="https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-12-08/2026-12-08-diego-miranda-takes-ericeira-to-ushuaia-ibiza-3.jpg" width="130"> <img src="https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-12-08/2026-12-08-diego-miranda-takes-ericeira-to-ushuaia-ibiza-4.jpg" width="130">
-
-<details><summary>Legenda</summary>
-
-```
-In 2009 an Ericeira DJ scored a hit called "Ibiza for Dreams". By 2011 he was a regular at Ushuaïa.
-
-@djdiegomiranda went on to play Creamfields, Sensation White and Rock in Rio, and in 2011 MTV nominated him for Best Portuguese Act.
-
-Our take: Naming your breakout single after Ibiza, then landing an Ibiza booth, is a playbook Portuguese DJs could still borrow.
-
-Full story → hardmag.pt (link in bio)
-
-📸 DjDiegoMiranda, CC BY-SA 3.0, via Wikimedia Commons
-
-#diegomiranda #portugueseartists #ibiza #ericeira #housemusic
-```
-</details>
-
-Verificado: caption ok (521 chars, 5 hashtags, 1 mentions) · 4 slide(s) online · video online · story online · website article ok · Instagram accepted the post (with motion cover) · Instagram accepted the story
-
 ### terça, 08/12, 19:25 · Cena · ✅ pronto
 **The after: house or techno?** (poll)
 
@@ -77,6 +53,30 @@ Verificado: caption ok (569 chars, 6 hashtags, 2 mentions) · 5 slide(s) online 
 
 
 ## Recentes
+### terça, 08/12, 14:45 · Artistas · 📤 publicado
+**Diego Miranda takes Ericeira to Ushuaïa Ibiza** (spotlight)
+
+<img src="https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-12-08/2026-12-08-diego-miranda-takes-ericeira-to-ushuaia-ibiza-1.jpg" width="260"> <img src="https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-12-08/2026-12-08-diego-miranda-takes-ericeira-to-ushuaia-ibiza-2.jpg" width="130"> <img src="https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-12-08/2026-12-08-diego-miranda-takes-ericeira-to-ushuaia-ibiza-3.jpg" width="130"> <img src="https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-12-08/2026-12-08-diego-miranda-takes-ericeira-to-ushuaia-ibiza-4.jpg" width="130">
+
+<details><summary>Legenda</summary>
+
+```
+In 2009 an Ericeira DJ scored a hit called "Ibiza for Dreams". By 2011 he was a regular at Ushuaïa.
+
+@djdiegomiranda went on to play Creamfields, Sensation White and Rock in Rio, and in 2011 MTV nominated him for Best Portuguese Act.
+
+Our take: Naming your breakout single after Ibiza, then landing an Ibiza booth, is a playbook Portuguese DJs could still borrow.
+
+Full story → hardmag.pt (link in bio)
+
+📸 DjDiegoMiranda, CC BY-SA 3.0, via Wikimedia Commons
+
+#diegomiranda #portugueseartists #ibiza #ericeira #housemusic
+```
+</details>
+
+Verificado: caption ok (521 chars, 5 hashtags, 1 mentions) · 4 slide(s) online · video online · story online · website article ok · Instagram accepted the post (with motion cover) · Instagram accepted the story · [ver no Instagram](https://www.instagram.com/hardmag.news/)
+
 ### terça, 08/12, 14:45 · Artistas · ❌ falhou
 **Berghain turns 22 with Blawan live** (news)
 
@@ -259,32 +259,4 @@ C: Depends on the hour
 </details>
 
 Verificado: caption ok (924 chars, 6 hashtags, 0 mentions) · 1 slide(s) online · story online · website article ok · Instagram accepted the post · Instagram accepted the story · [ver no Instagram](https://www.instagram.com/hardmag.news/)
-
-### segunda, 07/12, 09:03 · Notícias PT · 📤 publicado
-**Phones on the dancefloor: yes or no?** (poll)
-
-<img src="https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-12-07/2026-12-07-poll-phones-on-the-dancefloor-1.jpg" width="260">
-
-<details><summary>Legenda</summary>
-
-```
-A small sticker over your camera at the door has become one of the most recognisable rules in club culture. Berlin made it famous, and the argument has been going ever since.
-
-The case for a ban: the pista works when people are there, not filming it. No screens in your face during the drop, no worrying about ending up in someone's story at 6am, and a room where people let go.
-
-The case for phones: a lot of us found this sound through clips. Fast groove, bouncy and hard techno grew on short videos of rooms going off, so the next generation of malta is finding the music the same way. Filming the moment is how a scene shows itself to the world, and DJs get booked off those clips.
-
-Most people land somewhere in the middle: film the one track you'll want to remember, then put the phone away. In practice, though, the middle mostly comes down to self-control at 4am.
-
-Our take: the best rooms we've danced in had phones in pockets, but none of us would have heard of half these DJs without someone filming.
-
-A: Sticker the cameras
-B: One clip, then pocket
-C: Film what you want
-
-#hardmag #clubculture #technolisboa #fastgroove #bouncy #hardtechno
-```
-</details>
-
-Verificado: caption ok (1151 chars, 6 hashtags, 0 mentions) · 1 slide(s) online · story online · website article ok · Instagram accepted the post · Instagram accepted the story · [ver no Instagram](https://www.instagram.com/hardmag.news/)
 
