@@ -1,8 +1,8 @@
 # HARDMAG: fila de posts
 
-Atualizado terça, 08/12, 12:17 (hora de Lisboa). Cada post é escrito, revisado pelo editor-chefe, renderizado e testado na API do Instagram até 2 dias antes do horário. No horário, só é publicado.
+Atualizado terça, 08/12, 14:44 (hora de Lisboa). Cada post é escrito, revisado pelo editor-chefe, renderizado e testado na API do Instagram até 2 dias antes do horário. No horário, só é publicado.
 
-**Prontos:** 2 · **Horários ainda sem post (próximas 24 h):** terça, 08/12, 22:26 Noite, quarta, 09/12, 09:00 Notícias PT, quarta, 09/12, 12:18 Almoço, quarta, 09/12, 15:05 Artistas, quarta, 09/12, 20:00 Cena, quarta, 09/12, 22:20 Noite
+**Prontos:** 3 · **Horários ainda sem post (próximas 24 h):** quarta, 09/12, 09:00 Notícias PT, quarta, 09/12, 12:18 Almoço, quarta, 09/12, 15:05 Artistas, quarta, 09/12, 20:00 Cena, quarta, 09/12, 22:20 Noite
 
 ## Próximos
 ### terça, 08/12, 14:45 · Artistas · ✅ pronto
@@ -50,6 +50,30 @@ B: Techno
 </details>
 
 Verificado: caption ok (495 chars, 6 hashtags, 0 mentions) · 1 slide(s) online · story online · website article ok · Instagram accepted the post · Instagram accepted the story
+
+### terça, 08/12, 22:26 · Noite · ✅ pronto
+**Magazino's idea becomes RTP Play docuseries** (news)
+
+<img src="https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-12-08/2026-12-08-magazinos-idea-becomes-rtp-play-docuseries-1.jpg" width="260"> <img src="https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-12-08/2026-12-08-magazinos-idea-becomes-rtp-play-docuseries-2.jpg" width="130"> <img src="https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-12-08/2026-12-08-magazinos-idea-becomes-rtp-play-docuseries-3.jpg" width="130"> <img src="https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-12-08/2026-12-08-magazinos-idea-becomes-rtp-play-docuseries-4.jpg" width="130"> <img src="https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-12-08/2026-12-08-magazinos-idea-becomes-rtp-play-docuseries-5.jpg" width="130">
+
+<details><summary>Legenda</summary>
+
+```
+Magazino's idea finally lands: Tudo Parece Perfeito premieres 9 December, only on RTP Play.
+
+Gonçalo Almeida's animated documentary series hears from nine DJs (DJ Vibe, Rui Vargas, Yen Sung, @moullinex, @violetakaviolet and more) and arrives five years to the day after Magazino died.
+
+Our take: Portuguese club history mostly lives in memories, so recording it in the DJs' own words matters more than another hype reel.
+
+Full story → hardmag.pt (link in bio)
+
+Source and photo: C7nema.net
+
+#magazino #portugueseclubculture #rtpplay #lisbonnightlife #housemusic #techno
+```
+</details>
+
+Verificado: caption ok (569 chars, 6 hashtags, 2 mentions) · 5 slide(s) online · story online · website article ok · Instagram accepted the post · Instagram accepted the story
 
 
 ## Recentes
