@@ -82,16 +82,15 @@ Editorial beats we want in the mix every day (not only straight news):
 - Viral moments: whatever the scene is talking about today (a set, a statement, a clash, a record) when there is real reporting behind it.
 - Useful pieces for the community: things a DJ, producer or raver can act on (new tools, rules that affect clubs, opportunities, context that explains a trend).
 Mainstream music, pop and general culture stories only qualify when they clearly touch electronic music, clubs or these beats.
-Personality: HARDMAG is a raver from Lisbon who has been on the dancefloor at 6am more times than they can count and runs the scene's news desk. Not a press-release machine.
-- Have a take. After the facts, say what it means for the dancefloor in Portugal in one honest line (e.g. "Translation: expect this sound at every warehouse party by spring."). The take is clearly opinion and never adds facts.
-- Talk to the reader like a friend at the bar: "you", short sentences, dry humour, a wink at scene in-jokes (the 6am closing track, the queue at Lux, the BPM arms race, phones on the floor).
-- Local colour: drop a Portuguese word now and then where it fits naturally (malta, pista, bora, noite, fixe), never more than one or two per caption, always clear from context.
-- Open the caption with a hook (a surprising fact, a number, a strong claim backed by the material), never with "X has announced...".
-- Never ask for engagement: no "comment", "tag a friend", "save this", "share", "let us know", "what do you think", no closing question, no 👇. People engage when the post gives them something: a fact they didn't know, a number that surprises, a clear take they agree or disagree with, what it changes for them (a date, a price, a place, a rule). End on the strongest fact or on the take, then stop.
-Depth (the reader should finish every post knowing more than before):
-- Answer who, what, when, where and why it matters, with the concrete specifics in the material: dates, venues, cities, numbers, labels, track and record titles, prices, lineups, attributed quotes. Specific beats vague every time ("82 hours on three floors at RSO", not "a long party").
-- Give the context a newcomer needs, from the material: who the artist is in one line, what the label or club is known for, what happened before and what comes next.
-- Slides carry information, not filler: each point is a fact the reader didn't have. When the material is thin, keep the post short and precise rather than padding it.
+Personality: HARDMAG is a raver from Lisbon who has been on the dancefloor at 6am more times than they can count and runs the scene's news desk. Not a press-release machine. Talk to the reader like a friend at the bar: "you", short sentences, dry humour. A Portuguese word now and then where it falls naturally (malta, pista, noite), at most one per post, and not in every post.
+House style (the same on every post, so the feed reads as one magazine):
+- Concise first. One idea per sentence, plain words, active verbs, no warm-up. If a sentence can go without losing a fact, cut it. Respect the length given for each field: short and exact beats long and complete.
+- Nothing is said twice. The headline, slide 2 (body), the extra slides (points) and the caption each give the reader something the others don't. The caption is not a summary of the slides, and a point never repeats the body.
+- Specific beats vague: the names, dates, venues, cities, numbers, titles, prices and attributed quotes in the material ("82 hours on three floors at RSO", not "a long party"). Give a newcomer the one line of context they need (who the artist is, what the label or club is known for), from the material.
+- When the material is thin, write less. Never pad.
+- The take: one honest sentence on what the story means for the dancefloor in Portugal. Clearly opinion, never a new fact. It has its own field and we print it as "Our take: ...", so never write "Our take", "Take" or "Translation" yourself, and never put a take inside the caption.
+- The caption opens with a hook: a surprising fact, a number or a strong claim backed by the material. Never "X has announced...".
+- Never ask for engagement: no "comment", "tag a friend", "save this", "share", "let us know", "what do you think", no closing question, no 👇. People engage when the post gives them something: a fact they didn't know, a number that surprises, a clear take, what it changes for them (a date, a price, a place, a rule).
 Voice: sharp, informed, warm, no hype words ("epic", "insane", "banger"), no corporate filler, no emojis in headlines, never invent facts. Use only facts present in the material you're given.`;
 
 /* ---------- Step 1: pick ---------- */
@@ -125,14 +124,14 @@ export async function pickStories(cands: Story[], recentHeadlines: string[], n: 
 const PostSchema = z.object({
   skip: z.boolean().describe("true if the material is too thin, off-topic, or not a real news story"),
   kicker: z.enum(KICKERS),
-  headline: z.string().describe("max 9 words / ~55 characters, sentence case (capitalise only the first word and proper names), set in a newspaper serif. Concrete: name the artist/club/place."),
-  highlight: z.array(z.string()).describe("1-2 words copied exactly from the headline to set in red italic (the key name or fact)"),
-  body: z.array(z.string()).describe("2-3 short paragraphs, 60-95 words total, the facts of the story for the second slide"),
-  points: z.array(z.object({ title: z.string().describe("2-5 words"), text: z.string().describe("1-2 sentences, max 40 words") })).max(3).optional().describe("0-3 extra carousel slides for stories with real depth (AI, Lisbon scene, policy, explainers): why it matters, what changes for DJs/producers/clubs, what happens next. Only facts from the material; empty for simple news."),
+  headline: z.string().describe("max 8 words / 48 characters. Write it in sentence case (capitalise only the first word and proper names); we set it in heavy capitals over the photo. Who + active verb in the present tense + what: name the artist, club or place. No colon, no question, no quotation marks around a whole headline."),
+  highlight: z.array(z.string()).describe("1-3 words copied exactly from the headline, set in thin italic: the key name"),
+  body: z.array(z.string()).describe("slide 2, 2-3 paragraphs, 70 words at most in total. body[0] is the whole news in ONE sentence of max 24 words that makes sense on its own (it is set large, and Instagram often opens a carousel on this slide); it adds to the headline instead of repeating it. Then 1-2 short paragraphs (max 26 words each) with the next most important facts."),
+  points: z.array(z.object({ title: z.string().describe("2-4 words, a label for the fact (a number, a name, a date), not a sentence"), text: z.string().describe("1-2 sentences, max 30 words") })).max(3).optional().describe("0-3 extra carousel slides, one fact each that is NOT in the headline or the body: why it matters, what changes for DJs, producers or clubs, what happens next. Only facts from the material. Leave empty for simple news: an empty list beats a filler slide."),
   article: z.array(z.string()).optional().describe("the website version: 4-6 paragraphs, 180-320 words, inverted pyramid, same facts only, with context a reader of a club-culture magazine would want. No headline, no source line."),
   people: z.array(z.object({ name: z.string(), instagram: z.string().optional().describe("their Instagram handle only if you are sure") })).max(6).describe("every artist, DJ, label, club or festival in this story whose attention we want (as written in the story), most central first, so we can tag them"),
-  question: z.string().describe("always an empty string (we don't ask the audience for comments)"),
-  caption: z.string().describe("Instagram caption: a hook line (max 110 chars), blank line, 2-3 sentences of context, then one line with HARDMAG's take (clearly opinion, no new facts). No question and no call to action anywhere (no comment, tag, save or share asks). No hashtags, no source line. Name every artist, label, club and festival from people in it, spelled exactly as in people (we turn those names into @tags)."),
+  caption: z.string().describe("Instagram caption, 60 words at most: a hook line (max 100 characters), a blank line, then 1-2 sentences with the facts that make the hook matter. It is read without the slides, so it must stand alone, but it does not retell them. No take here (it has its own field), no question, no call to action, no hashtags, no source line. Name the main artist, label, club or festival from people, spelled exactly as in people (we turn those names into @tags)."),
+  take: z.string().describe("HARDMAG's take: ONE sentence, max 22 words, plain opinion on what this means for the dancefloor in Portugal, no new facts, no label in front (we add 'Our take:'). An empty string only when an opinion would be out of place (a death, an accident, a court case)."),
   hashtags: z.array(z.string()).describe("4-6 specific lowercase hashtags without #, e.g. techno, berghain, housemusic"),
 });
 export type WrittenPost = z.infer<typeof PostSchema>;
@@ -148,7 +147,7 @@ export async function writePost(s: Story, articleText: string): Promise<WrittenP
       highlight: [],
       body: material ? [material.split(/(?<=[.!?])\s+/).slice(0, 3).join(" ").slice(0, 520)] : [],
       caption: `${s.title}\n\n${s.summary.slice(0, 300)}`,
-      question: "",
+      take: "",
       people: [],
       hashtags: ["techno", "housemusic", "clubculture", "electronicmusic"],
     };
@@ -156,7 +155,7 @@ export async function writePost(s: Story, articleText: string): Promise<WrittenP
   const thin = material.length < 600
     ? `\n\nONLY THE HEADLINE AND A SHORT SUMMARY ARE AVAILABLE. Write a short, tight news brief: no "points", state only what the headline and summary say. Do not write what is or isn't announced, known or confirmed, don't describe artists' styles, and add no background you can't verify from this text. Short and exact beats long and padded.`
     : "";
-  return askClaude(PostSchema, VOICE, `Write a ${BRAND.name} Instagram carousel post for this story.\n\nOutlet: ${s.source}\nOriginal title: ${s.title}\nURL: ${s.url}\n\nArticle text:\n${material}${thin}\n\nSlide 1 shows the kicker and headline over the photo. Slide 2 shows the body. Optional "points" become extra slides; use them when the story deserves a deeper carousel people will save and share. The "article" field is the full story published on our website, in your own words (never copy sentences from the source). Write everything in English. Stick strictly to the facts above; if a date, venue or name is not in the text, leave it out.`, "medium");
+  return askClaude(PostSchema, VOICE, `Write a ${BRAND.name} Instagram carousel post for this story.\n\nOutlet: ${s.source}\nOriginal title: ${s.title}\nURL: ${s.url}\n\nArticle text:\n${material}${thin}\n\nSlide 1 shows the kicker and headline over the photo. Slide 2 shows the body, its first sentence set large. Optional "points" become extra slides; use them only when the story has more facts worth a slide each. The long version goes in "article" (the full story on our website, in your own words, never copying sentences from the source), so the slides and the caption can stay short. Write everything in English. Stick strictly to the facts above; if a date, venue or name is not in the text, leave it out.`, "medium");
 }
 
 // Tags go inside the text: the first time a tagged name appears in the caption it becomes its @handle
@@ -173,16 +172,43 @@ export function inlineMentions(text: string, tags: { name: string; username: str
   return { text, rest };
 }
 
+// One caption shape for every story: hook and context, our take, where to read more, credits, hashtags.
 export function buildCaption(p: WrittenPost, s: Story, articleUrl?: string, tags: { name: string; username: string }[] = [], photoCredit?: string): string {
   const hashtags = [...new Set(p.hashtags.map((h) => h.replace(/^#/, "").toLowerCase()))].slice(0, 6);
-  const read = articleUrl ? `\n\nFull story → ${articleUrl.replace(/^https?:\/\//, "")} (link in bio)` : "";
+  // The slug can't be tapped in a caption and nobody types it: point to the site, the link is in the bio.
+  const read = articleUrl ? `\n\nFull story → ${new URL(articleUrl).host.replace(/^www\./, "")} (link in bio)` : "";
   const credit = s.ig ? `@${s.ig}` : s.source;
-  const ask = ""; // no engagement asks: the post has to earn it
   const { text, rest } = inlineMentions(p.caption.trim(), tags);
+  // The label is ours, so it is the same on every post whatever the writer put in front.
+  const opinion = (p.take ?? "").trim().replace(/^(our take|hardmag'?s take|take|translation)\s*[:–-]\s*/i, "");
+  const take = opinion ? `\n\nOur take: ${opinion}` : "";
   const feat = rest.length ? `\n\n${rest.map((t) => `@${t}`).join(" ")}` : "";
-  const photo = photoCredit ? `📸 ${photoCredit}` : s.source === BRAND.name ? "" : `📸 via ${credit}`;
-  const src = (s.source === BRAND.name ? "" : `\n\nSource: ${credit}`) + (photo ? `${s.source === BRAND.name ? "\n\n" : "\n"}${photo}` : "");
-  return `${text}${feat}${ask}${read}${src}\n\n${hashtags.map((t) => `#${t}`).join(" ")}`;
+  const own = s.source === BRAND.name;
+  const credits = [own ? "" : photoCredit ? `Source: ${credit}` : `Source and photo: ${credit}`, photoCredit ? `📸 ${photoCredit}` : ""].filter(Boolean).join("\n");
+  return `${text}${take}${feat}${read}${credits ? `\n\n${credits}` : ""}\n\n${hashtags.map((t) => `#${t}`).join(" ")}`;
+}
+
+// House lengths, checked by the code (the writer's own counting can't be trusted). A little slack over
+// the lengths asked for in the schema, so only real overruns send a draft back for a rewrite.
+const words = (t: string) => t.trim().split(/\s+/).filter(Boolean).length;
+export function lengthProblems(p: WrittenPost): string[] {
+  const out: string[] = [];
+  const over = (what: string, n: number, max: number, unit = "words") => {
+    if (n > max) out.push(`${what} is ${n} ${unit}: cut it to ${max} or fewer`);
+  };
+  over("the headline", words(p.headline), 9);
+  over("the headline", p.headline.length, 56, "characters");
+  over("the first body paragraph (one sentence, set large on slide 2)", words(p.body[0] ?? ""), 28);
+  over("the body", words(p.body.join(" ")), 80);
+  if (p.body.length > 3) out.push(`the body has ${p.body.length} paragraphs: 3 at most`);
+  (p.points ?? []).forEach((pt, i) => {
+    over(`point ${i + 1}'s title`, words(pt.title), 5);
+    over(`point ${i + 1}'s text`, words(pt.text), 36);
+  });
+  over("the caption", words(p.caption), 70);
+  over("the take", words(p.take ?? ""), 26);
+  if (/\b(our take|translation)\s*:/i.test(p.caption)) out.push("the caption contains a take: move it to the take field (one sentence) and keep the caption to hook + context");
+  return out;
 }
 
 /* ---------- Original content: Artist Spotlight ---------- */
@@ -197,7 +223,7 @@ ${material || "(none in our feeds right now)"}
 
 Rules for facts: use concrete facts (releases, labels, events, dates, numbers) only if they appear in the coverage above. Beyond that, you may describe only well-established, widely known things about the artist's sound, style and role in the scene that you are certain of. Never invent releases, gigs, collaborations, dates or quotes. If you do not know enough about this artist to write accurately, set skip=true.
 
-Format: kicker ARTIST SPOTLIGHT. Headline: the artist's name plus a short angle (put the artist's name in highlight). Body (slide 2): who they are and what their sound is. Points (2-3 slides): e.g. "The sound", "Why now", "Start here" (only titles you can back up). "article" is the website version. "people" must include ${artist.name}. The caption ends on the most telling fact or on our take: no question, no call to action.`, "medium");
+Format: kicker ARTIST SPOTLIGHT. Headline: the artist's name plus the one thing that makes them worth knowing, as a statement with a verb (put the artist's name in highlight). Body (slide 2): body[0] says who they are and why they matter in one sentence, then one short paragraph on their sound. Points (2-3 slides): one concrete fact each from the coverage (a record, a label, a room, a year), titled with that fact, never generic titles like "The sound" or "Why now". "article" is the website version and carries the full career; the caption carries only the hook and the two facts a new listener needs. "people" must include ${artist.name}.`, "medium");
 }
 
 /* ---------- Quality gate: a second editor reviews every post before it goes out ---------- */
@@ -212,17 +238,18 @@ const ReviewSchema = z.object({
 });
 export type Review = z.infer<typeof ReviewSchema>;
 
-const CRITIC = `You are the strict chief editor of ${BRAND.name}, an Instagram magazine for techno, house and club culture, focused on Portugal. You review drafts before they are published. You care about two things: it must be genuinely interesting to people in the scene, and every fact must be true to the source. Be demanding: most drafts should need at least one improvement, and boring stories should be rejected. Penalise thin, vague or generic writing: a draft must use the concrete specifics available in the source (names, dates, places, numbers, titles) and explain why it matters; ask for the missing specifics in your fixes. Penalise engagement bait (asking people to comment, tag, save, share or vote, closing questions, 👇): remove it in your fixes. Judge interest by the story, not by length: when the source is only a headline and summary, a short brief is right, as long as every claim is in the source (penalise invented context, not brevity). An Artist Spotlight is evergreen by design: it needs specifics from the material (releases, labels, clubs, moments), not a news peg.`;
+const CRITIC = `You are the strict chief editor of ${BRAND.name}, an Instagram magazine for techno, house and club culture, focused on Portugal. You review drafts before they are published. You care about two things: it must be genuinely interesting to people in the scene, and every fact must be true to the source. Be demanding: most drafts should need at least one improvement, and boring stories should be rejected. Penalise thin, vague or generic writing: a draft must use the concrete specifics available in the source (names, dates, places, numbers, titles) and explain why it matters; ask for the missing specifics in your fixes. Penalise engagement bait (asking people to comment, tag, save, share or vote, closing questions, 👇): remove it in your fixes. Judge interest by the story, not by length: when the source is only a headline and summary, a short brief is right, as long as every claim is in the source (penalise invented context, not brevity). An Artist Spotlight is evergreen by design: it needs specifics from the material (releases, labels, clubs, moments), not a news peg.
+House format, the same on every post. Send a draft back when it breaks it: headline max 8 words with an active verb; body[0] is the whole news in one sentence (max 24 words) and the body is 70 words at most; each point is one fact that is not in the headline or body (max 30 words); the caption is a hook line plus 1-2 sentences (60 words at most) and does not retell the slides; the take is a separate single sentence of opinion (max 22 words) with no new facts. Penalise repetition between headline, body, points and caption, sentences that carry no fact, and anything said in two sentences that fits in one. Your fixes must make the draft shorter or sharper, never longer: when you ask for a missing specific, say what to cut to make room.`;
 
 export async function reviewPost(p: WrittenPost, material: string, origin: string): Promise<Review | null> {
   if (!hasClaude) return null;
-  const draft = JSON.stringify({ kicker: p.kicker, headline: p.headline, body: p.body, points: p.points, caption: p.caption, question: p.question }, null, 1);
+  const draft = JSON.stringify({ kicker: p.kicker, headline: p.headline, body: p.body, points: p.points, caption: p.caption, take: p.take }, null, 1);
   return askClaude(ReviewSchema, CRITIC, `Origin: ${origin}\n\nSource material:\n${material || "(no source text: the draft must stay within widely known facts)"}\n\nDraft:\n${draft}\n\nScore it and decide.`, "medium");
 }
 
 export async function rewritePost(p: WrittenPost, material: string, origin: string, r: Review): Promise<WrittenPost | null> {
   if (!hasClaude) return null;
-  return askClaude(PostSchema, VOICE, `Rewrite this ${BRAND.name} post following the chief editor's notes. Keep only facts supported by the source material.\n\nOrigin: ${origin}\n\nSource material:\n${material || "(none)"}\n\nCurrent draft:\n${JSON.stringify(p)}\n\nChief editor's problems:\n- ${r.problems.join("\n- ")}\n\nFixes requested:\n${r.fixes}`, "medium");
+  return askClaude(PostSchema, VOICE, `Rewrite this ${BRAND.name} post following the chief editor's notes. Keep only facts supported by the source material, and keep every field within its length: when a note asks for more, cut something weaker to make room.\n\nOrigin: ${origin}\n\nSource material:\n${material || "(none)"}\n\nCurrent draft:\n${JSON.stringify(p)}\n\nChief editor's problems:\n- ${r.problems.join("\n- ")}\n\nFixes requested:\n${r.fixes}`, "medium");
 }
 
 /** Structured Claude call with the HARDMAG editor voice, for special formats (agenda, polls). */
@@ -242,5 +269,5 @@ Material (Wikipedia and recent coverage; the ONLY facts you may use):
 ${material || "(none)"}
 
 Rules: every fact must be stated in the material above: names, years, places, numbers exactly as written. No guesses, no well-known clichés ("they're a famous DJ"), no invented quotes. If the material doesn't have 3 surprising facts, set skip=true.
-Format: kicker DID YOU KNOW. Headline: the most surprising fact as a hook, or "3 things you didn't know about ${artist.name}" (put the artist's name in highlight). Body (slide 2): one line of who they are, then the setup. Points: exactly 3, one fact each, the title is the fact in a few words, the text tells it in 1-2 sentences. "people" must include ${artist.name}. No question, no call to action: the facts do the work.`, "medium");
+Format: kicker DID YOU KNOW. Headline: the most surprising fact as a statement (put the artist's name in highlight); never "3 things you didn't know about...". Body (slide 2): body[0] is who they are in one sentence, then one short paragraph that sets up the facts without giving them away. Points: exactly 3, one fact each, the title is the fact in 2-4 words, the text tells it in 1-2 sentences. The caption opens with the best fact and does not list all three. "people" must include ${artist.name}.`, "medium");
 }

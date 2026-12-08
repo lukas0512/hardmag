@@ -65,7 +65,7 @@ const Ev = z.object({
 const AgendaSchema = z.object({
   lisbon: z.array(Ev).max(8),
   porto: z.array(Ev).max(5),
-  caption: z.string().describe("Instagram caption: a hook line, then 1-2 sentences on the weekend's highlights. No hashtags."),
+  caption: z.string().describe("Instagram caption, 45 words at most: a hook line, then 1-2 sentences on the one or two nights you'd pick and why. No list (we add it), no hashtags, no question."),
   question: z.string().describe("the one thing worth knowing tonight, a fact not a question (unused in the caption)"),
   people: z.array(z.object({ name: z.string() })).describe("every venue in the picks (e.g. Lux Frágil, KØMPLEX, Ministerium, Gare Porto) plus artists and promoters named, so we can tag them"),
   hashtags: z.array(z.string()),
@@ -146,7 +146,7 @@ const WeekEv = z.object({
 });
 const WeekSchema = z.object({
   events: z.array(WeekEv).max(28),
-  caption: z.string().describe("hook line, then 1-2 sentences on the picks of the week and why, with personality. No list (we add it), no hashtags, no question."),
+  caption: z.string().describe("45 words at most: a hook line, then 1-2 sentences on the picks and why, with personality. No list (we add it), no hashtags, no question."),
   question: z.string().describe("the one thing worth knowing about this week, a fact not a question, max ~16 words, e.g. 'Fenrick's only Lisbon date this winter is Saturday at KØMPLEX.' Never ask the reader anything."),
   people: z.array(z.object({ name: z.string() })).describe("venues of the picks plus artists and promoters named, so we can tag them"),
   hashtags: z.array(z.string()),
@@ -200,11 +200,13 @@ const PollSchema = z.object({
   question: z.string().describe("max ~8 words, punchy, e.g. 'Phones on the dancefloor: yes or no?'"),
   highlight: z.array(z.string()).describe("1-2 words of the question to set in thin italic"),
   options: z.array(z.string()).min(2).max(4).describe("2-4 short options (names or positions), without letters or numbers in front"),
-  caption: z.string().describe("caption: the context that makes the question worth arguing about (a fact, a number, what changed recently), and the strongest case for each side in a line each. Informative, not a request: never ask people to comment, vote, tag or share. Do not list the options (we add them). No hashtags."),
+  context: z.string().describe("1-2 sentences, 35 words at most: what makes this worth arguing about right now (a fact, a number, what changed). Informative, not a request: never ask people to comment, vote, tag or share. No verdict."),
+  cases: z.array(z.object({ side: z.string().describe("the position in 1-3 words, e.g. 'vinyl', 'a ban'"), argument: z.string().describe("its strongest argument in ONE sentence, max 22 words") })).min(2).max(2).describe("the two main sides, argued equally well and at the same length"),
   people: z.array(z.object({ name: z.string() })).describe("artists/clubs among the options, so we can tag them"),
   hashtags: z.array(z.string()),
 });
-export type Poll = z.infer<typeof PollSchema>;
+// caption: built by us from the context and the two cases, so every poll reads the same way.
+export type Poll = z.infer<typeof PollSchema> & { caption: string };
 
 // state/poll-ideas.json: angles we asked for by hand, used first (one per poll), oldest first.
 const IDEAS = path.join(ROOT, "state", "poll-ideas.json");
@@ -220,14 +222,17 @@ Our account is still small, so polls should be things everyone can answer. Angle
 - Name-free debates (most polls): house or techno for the after; deep house or tech house; disco edits at peak time; Sunday day party with house; classic house records vs new ones; fast groove or bouncy; bouncy: guilty pleasure or the future; fast groove vs hard techno; hard techno vs groovy techno; vinyl vs USB; phones on the dancefloor; ideal closing time; day party or all-nighter; front row or back of the room; alone or with your crew; the BPM that feels right; earplugs or not; best time to arrive; festival or club; dark room or big lights; Lisbon or Porto for a night out; what makes a perfect closing track; what ruins a night.
 - With names (rarely, 3 options only): best club in Lisbon; best club in Porto; best Portuguese festival for electronic music.
 ${angle ? `Use exactly this angle: ${angle}\n` : ""}Recently used topics (avoid): ${used.slice(-12).join(", ") || "none"}.
-Be neutral: options must be a fair, representative set (the names people would actually argue about), never stacked to favour one club, artist or sound. Club polls in Lisbon should cover the main rooms across sounds (e.g. KØMPLEX, Lux Frágil, Ministerium, Planeta Manas). Mix angles: house, techno and club culture in general as much as fast groove, bouncy and hard techno. Never hint at a preferred answer.
+Be neutral: options must be a fair, representative set (the names people would actually argue about), never stacked to favour one club, artist or sound. Club polls in Lisbon should cover the main rooms across sounds (e.g. KØMPLEX, Lux Frágil, Ministerium, Planeta Manas). Mix angles: house, techno and club culture in general as much as fast groove, bouncy and hard techno. A poll carries no take from us: never hint at a preferred answer, in the context or in the cases.
+Keep it short: the whole caption is the context plus one sentence per side. No middle-ground paragraph, no closing line.
 Rules: when options are people, clubs or festivals, use only names from this verified list (exact spelling): ${verifiedNames.join(", ")}. Otherwise 3-4 short options (2-4 words each). Keep it respectful: celebrate, don't mock anyone.`,
   );
-  if (poll && poll.options.length === 1) poll.options = [];
-  if (poll) poll.options = poll.options.map((o) => o.replace(/^\s*[A-Ea-e1-5][).:\-]\s*/, "").trim());
-  if (poll && fromIdeas) fs.writeFileSync(IDEAS, JSON.stringify(ideas.slice(1), null, 2) + "\n");
-  if (poll) fs.writeFileSync(POLLS, JSON.stringify([...used, poll.topic].slice(-50), null, 2) + "\n");
-  return poll;
+  if (!poll) return null;
+  if (poll.options.length === 1) poll.options = [];
+  poll.options = poll.options.map((o) => o.replace(/^\s*[A-Ea-e1-5][).:\-]\s*/, "").trim());
+  const caption = `${poll.context.trim()}\n\n${poll.cases.map((c) => `The case for ${c.side.trim().replace(/^the case for\s+/i, "")}: ${c.argument.trim()}`).join("\n")}`;
+  if (fromIdeas) fs.writeFileSync(IDEAS, JSON.stringify(ideas.slice(1), null, 2) + "\n");
+  fs.writeFileSync(POLLS, JSON.stringify([...used, poll.topic].slice(-50), null, 2) + "\n");
+  return { ...poll, caption };
 }
 
 /* ---------- Shotgun pages: event image, artists and venues with their own Instagram links ---------- */

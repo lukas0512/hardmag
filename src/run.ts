@@ -5,10 +5,10 @@ import { spawnSync } from "node:child_process";
 import path from "node:path";
 import { CONFIG, PATHS, BRAND, ROOT } from "./config.ts";
 import { fetchStories, fetchArticle, downloadImage, downloadBest, type Story } from "./fetch.ts";
-import { pickStories, writePost, reviewPost, rewritePost, writeSpotlight, writeCuriosity, buildCaption, hasClaude, type WrittenPost } from "./write.ts";
+import { pickStories, writePost, reviewPost, rewritePost, writeSpotlight, writeCuriosity, buildCaption, lengthProblems, hasClaude, type WrittenPost } from "./write.ts";
 import { postSlides, agendaCover, agendaList, pollCover, storyFrame, weekBoard, weekGenres, weekDay, weekSave, type PostContent, type Slide, type WeekItem } from "./templates.ts";
 import { writeAgenda, agendaSlidesData, writePoll, writeWeek, dayLabel, GENRES, shotgunDetails, shotgunPortrait } from "./formats.ts";
-import { preparePhoto } from "./photo.ts";
+import { preparePhoto, prepareBanner } from "./photo.ts";
 import { wikiPhoto, libraryPhoto } from "./library.ts";
 import { scoutStories } from "./scout.ts";
 import { renderCoverVideo, renderAnimation, STORY_BEATS } from "./video.ts";
@@ -124,7 +124,7 @@ async function enqueue(p: { kind: QueueItem["kind"]; files: string[]; video?: st
   const cta = { poll: ["The debate", "Both sides in our latest post"], agenda: p.article.slot === "week" ? ["Your week", "Day by day, by sound · latest post"] : p.article.slot === "tonight" ? ["Tonight", "Where to go · latest post"] : ["Your weekend", "Full guide on our latest post"] }[p.kind as "poll" | "agenda"] ?? ["New on HARDMAG", "Swipe the post · full story on hardmag.pt"];
   let storyUrl: string | undefined;
   try {
-    const [storyFile] = await renderSlides([storyFrame(path.resolve(p.files[0]), p.article.slug, p.article.issue, p.kind === "spotlight" ? "Spotlight" : p.kind === "poll" ? "Poll" : p.kind === "agenda" ? (p.article.slot === "week" ? "This week" : p.article.slot === "tonight" ? "Tonight" : "Weekend guide") : "News", cta[0], cta[1])], path.dirname(p.files[0]));
+    const [storyFile] = await renderSlides([storyFrame(path.resolve(p.files[0]), p.article.slug, p.article.issue, p.kind === "spotlight" ? "Feature" : p.kind === "poll" ? "Debate" : p.kind === "agenda" ? (p.article.slot === "week" ? "This week" : p.article.slot === "tonight" ? "Tonight" : "This weekend") : "News", cta[0], cta[1])], path.dirname(p.files[0]));
     storyUrl = await hostImage(storyFile);
   } catch (e) {
     console.warn(`  [story] ${(e as Error).message.slice(0, 120)}`);
@@ -229,7 +229,9 @@ const weekGuideOut = (() => {
   return state.posted.some((p) => p.id?.startsWith("week-") && p.id.slice(5) >= monday) || loadQueue().some((i) => i.article?.slot === "week" && i.day >= monday && ["ready", "posted", "manual"].includes(i.status));
 })();
 // Wednesday evening: what's on tonight too (midweek is when house and techno nights get missed).
-const format0 = refresh ? "" : fmtArg >= 0 ? args[fmtArg + 1] : slot === "pt-midday" && (weekday === 1 || (weekday === 2 && !weekGuideOut)) ? "week" : slot === "pt-night" && weekday === 4 ? "agenda" : slot === "pt-scene" && [3, 5, 6].includes(weekday) ? "tonight" : slot === "pt-scene" && [0, 2].includes(weekday) ? "poll" : "";
+// The fallback runs (--any, --last) come after a guide that could not be built: they go straight to
+// news instead of scraping Shotgun again (three failed scrapes cost minutes on every attempt).
+const format0 = refresh ? "" : fmtArg >= 0 ? args[fmtArg + 1] : anyStory ? "" : slot === "pt-midday" && (weekday === 1 || (weekday === 2 && !weekGuideOut)) ? "week" : slot === "pt-night" && weekday === 4 ? "agenda" : slot === "pt-scene" && [3, 5, 6].includes(weekday) ? "tonight" : slot === "pt-scene" && [0, 2].includes(weekday) ? "poll" : "";
 // A guide that already went out today (posted by hand earlier) isn't made twice: the slot takes news instead.
 const guideDone = ["week", "agenda"].includes(format0) && state.posted.some((p) => p.id === `${format0}-${prepareDay || new Date().toISOString().slice(0, 10)}`);
 if (guideDone) console.log(`${format0}: already posted today, this slot takes news`);
@@ -303,6 +305,7 @@ if (format && !tip) {
       if (coverNight.city === "Porto") pages.reverse();
       const total = 2 + nights.length + 1;
       const picks = items.filter((e) => e.pick).length;
+      if (coverPhoto) coverPhoto = (await prepareBanner(coverPhoto)) ?? coverPhoto;
       slides.push(weekBoard(slug, T, w.label, pages, items.length, picks, total, issue, new Date(), coverPhoto));
       slides.push(weekGenres(slug, groups, issue, new Date(), 2, total, T));
       nights.forEach(([d, xs]) => slides.push(weekDay(slug, d, xs.slice(0, 7), issue, new Date(), slides.length + 1, total, T)));
@@ -352,8 +355,9 @@ if (format && !tip) {
       kicker = tonight ? "TONIGHT" : "WEEKEND GUIDE";
       headline = tonight ? `Tonight in Lisbon & Porto, ${a.label}` : `Weekend guide: Lisbon & Porto, ${a.label}`;
       const real = await libraryPhoto(slug, ["crowd", "dancefloor", "club"]);
+      const shot = real ? await preparePhoto(real.file) : undefined;
       if (real) agendaCredit = real.credit;
-      slides.push(agendaCover(slug, tonight ? `Where to go <span class="hl">tonight</span>` : `Lisbon &amp; Porto <span class="hl">this weekend</span>`, `${a.label} · ${a.lisbon.length + a.porto.length} parties worth your night`, tonight ? "Tonight" : "Weekend guide", issue, new Date(), total, real?.file));
+      slides.push(agendaCover(slug, tonight ? `Where to go <span class="hl">tonight</span>` : `Lisbon &amp; Porto <span class="hl">this weekend</span>`, `${a.label} · ${a.lisbon.length + a.porto.length} parties worth your night`, tonight ? "Tonight" : "Weekend guide", issue, new Date(), total, shot?.file ?? real?.file, shot ? { top: shot.top, bottom: shot.bottom } : undefined));
       parts.lisbon.forEach((items, i) => slides.push(agendaList(slug, parts.lisbon.length > 1 ? `Lisbon <span class="hl">${i + 1}/${parts.lisbon.length}</span>` : "Lisbon", items, issue, new Date(), slides.length + 1, total, tonight ? "Tonight" : "Weekend")));
       if (parts.porto.length) slides.push(agendaList(slug, "Porto", parts.porto, issue, new Date(), slides.length + 1, total, tonight ? "Tonight" : "Weekend"));
       const list = (city: string, xs: typeof a.lisbon) => xs.length ? `\n\n${city.toUpperCase()}\n${xs.map((e) => `${e.day} ${e.time} · ${e.name} @ ${e.venue}${e.price ? ` (${e.price})` : ""}`).join("\n")}` : "";
@@ -374,7 +378,7 @@ if (format && !tip) {
       const real = await libraryPhoto(slug, ["crowd", "dancefloor", "club"]);
       const prepared = real ? await preparePhoto(real.file) : undefined;
       if (real) console.log(`  poll photo: ${real.credit}`);
-      slides = [pollCover(slug, pl.question, pl.highlight, pl.options, issue, new Date(), prepared?.mode === "bleed" ? prepared.file : real?.file)];
+      slides = [pollCover(slug, pl.question, pl.highlight, pl.options, issue, new Date(), prepared?.file ?? real?.file, prepared ? { top: prepared.top, bottom: prepared.bottom } : undefined)];
       caption = pl.options.length
         ? `${pl.caption.trim()}\n\n${pl.options.map((o, i) => `${String.fromCharCode(65 + i)}: ${o}`).join("\n")}`
         : pl.caption.trim();
@@ -439,6 +443,12 @@ if (format && !tip) {
     saveState(state);
     process.exit(0);
   }
+}
+// --guide-only (scripts/guides-local.sh): the guide or nothing. If it wasn't built (no listings, or it
+// is already out), the slot keeps whatever it has instead of getting a second news post.
+if (args.includes("--guide-only")) {
+  console.log("guide not built: the slot is left as it is");
+  process.exit(0);
 }
 
 // Feeds plus the web scout (Claude's web search + Google Trends Portugal, every few hours).
@@ -612,7 +622,15 @@ for (const s of queue) {
       written = null;
       break;
     }
-    if (good && (r.verdict === "publish" || round === ROUNDS - 1)) break; // never ship an unreviewed rewrite
+    // House lengths are counted here, not left to the editor's eye: a draft that runs long goes back
+    // once more. On the last round a good draft still goes out (the slides shrink text to fit).
+    const long = lengthProblems(written);
+    if (long.length) console.log(`  too long: ${long.join("; ")}`);
+    if (good && ((r.verdict === "publish" && !long.length) || round === ROUNDS - 1)) break; // never ship an unreviewed rewrite
+    if (long.length) {
+      r.problems.push(...long);
+      r.fixes = `${r.fixes}\nLengths (counted, not negotiable): ${long.join("; ")}. Cut the weakest sentence first; never drop a name, date or number to save words.`.trim();
+    }
     const better: WrittenPost | null = await rewritePost(written, material, origin, r);
     if (!better || better.skip) {
       written = null;
@@ -687,6 +705,7 @@ for (const s of queue) {
       imagePath: photo?.file,
       photoMode: photo?.mode,
       photoHeight: photo?.height,
+      photoTone: photo ? { top: photo.top, bottom: photo.bottom } : undefined,
   };
   const files = await renderSlides(postSlides(content), outDir);
   // Music: a permitted track by the artist this story is about (none: the clip goes out silent).
@@ -813,6 +832,22 @@ function tryTonight(ref: number): boolean {
   if (!prepare) return r.status === 0;
   return loadQueue().some((i) => i.key === `${day}-${slot}` && i.status === "ready");
 }
+// Nothing worth posting for this slot: say so in the queue. Without the marker the planner sees an
+// empty slot and prepares it again on every run, which burns editor calls and holds back the radar.
+function leaveEmpty(why: string) {
+  if (!prepare) return;
+  const key = `${prepareDay}-${slot}`;
+  const q = loadQueue();
+  if (q.some((i) => i.key === key && i.status !== "failed")) return;
+  q.push({
+    key, day: prepareDay, slot, at: slotTime(prepareDay, slot).toISOString(), status: "skipped", preparedAt: new Date().toISOString(),
+    headline: `(no post: ${why})`, kind: "news", urls: [], caption: "", handles: [], checks: [], error: why,
+    article: { slug: key, kicker: "", headline: "", highlight: [], standfirst: "", body: [], source: BRAND.name, sourceUrl: "", hashtags: [] },
+    posted: { id: `empty-${key}`, url: "", title: "", headline: "", source: BRAND.name, slug: key },
+  });
+  saveQueue(q);
+  writeQueueReport();
+}
 // Portugal slots never fall back to foreign news first: nothing Portuguese cleared the bar, so the
 // slot becomes a community poll (if none went out in the last day), and only then any good story.
 if (refresh && done === 0) {
@@ -848,6 +883,7 @@ if (done === 0 && slot.startsWith("pt-") && !tip && fmtArg < 0 && anyStory && !r
   // At most one poll a day: a day of polls reads like a dead account.
   if (lastResort && loadQueue().some((i) => i.kind === "poll" && !["failed", "skipped"].includes(i.status) && i.day === (prepareDay || new Date().toISOString().slice(0, 10)))) {
     console.log("\nnothing cleared the bar and today already has a poll: the slot stays empty");
+    leaveEmpty("nothing cleared the bar, and today already has a poll");
     process.exit(0);
   }
   const next = lastResort ? args.filter((a) => a !== "--any" && a !== "--last").concat("--format", "poll") : [...args, "--last"];

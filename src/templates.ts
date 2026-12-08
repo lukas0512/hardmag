@@ -17,8 +17,9 @@ export type PostContent = {
   issue?: number;          // catalog number: HM.0001
   points?: { title: string; text: string }[]; // extra carousel slides (why it matters, what's next)
   imagePath?: string;      // local file (already sized by photo.ts); absent -> typographic cover
-  photoMode?: "bleed" | "framed"; // framed: photo keeps its shape across the top
-  photoHeight?: number;    // px height of a framed photo
+  photoMode?: "bleed" | "framed"; // kept for older callers: photo.ts now always returns a full cover
+  photoHeight?: number;
+  photoTone?: { top: number; bottom: number }; // brightness (0-1) behind the stamp and behind the headline
 };
 
 const css = pathToFileURL(`${ROOT}/brand/brand.css`).href;
@@ -39,10 +40,25 @@ export const stamp = (issue?: number, label = "News") =>
 
 const crop = `<div class="crop"><i></i><i></i><i></i><i></i></div>`;
 
-// Level meter: lights up a little more with every post in the catalog.
-const meter = (issue?: number) => {
-  const on = issue ? ((issue - 1) % 12) + 1 : 6;
+// Level meter = where you are in the carousel: it fills up as you swipe and is full on the last slide.
+// (It used to follow the catalog number, which told the reader nothing.) Single images show it full.
+const meter = (index = 1, total = 1) => {
+  const on = Math.max(1, Math.round((Math.min(index, total) / total) * 12));
   return `<span class="meter">${Array.from({ length: 12 }, (_, i) => `<b class="${i < on ? "on" : ""}"></b>`).join("")}</span>`;
+};
+
+// The section printed on the stamp. The kicker above the headline carries the topic.
+const sectionOf = (kicker: string) => (/SPOTLIGHT|DID YOU KNOW/i.test(kicker) ? "Feature" : "News");
+
+// Text slides share one fine grid, so every page of a carousel sits on the same paper.
+const gridBg = "body{background-image:linear-gradient(rgba(244,244,242,.05) 1px,transparent 1px),linear-gradient(90deg,rgba(244,244,242,.05) 1px,transparent 1px);background-size:90px 90px}";
+// Where the content of a text slide starts, the same on every slide.
+const TOP = 290;
+// Text scrims over a photo, as strong as the photo needs: a bright photo gets more, a dark one less.
+const shadeOf = (tone?: { top: number; bottom: number }, from = 60) => {
+  const t = tone ?? { top: 0.35, bottom: 0.35 };
+  const a = (x: number) => Math.min(0.97, x).toFixed(2);
+  return `linear-gradient(180deg,rgba(11,11,12,${a(0.2 + 0.42 * t.top)}) 0%,rgba(11,11,12,0) 22%,rgba(11,11,12,0) ${Math.round(from - 12 * t.bottom)}%,rgba(11,11,12,${a(0.5 + 0.4 * t.bottom)}) ${from + 12}%,rgba(11,11,12,${a(0.84 + 0.12 * t.bottom)}) ${from + 26}%,rgba(11,11,12,.97) 100%)`;
 };
 
 // Highlighted words (the key name) are set in thin italic.
@@ -70,39 +86,38 @@ document.fonts.ready.then(() => {
 </script>`;
 
 const page = (body: string, extraCss: string, h: number) => `<!doctype html><html><head><meta charset="utf-8">
-<link rel="stylesheet" href="${css}"><style>:root{--grade:contrast(1.12) saturate(1.32) brightness(1.04)}.top-right,.kick{color:#f4f4f2!important;text-shadow:0 1px 3px rgba(0,0,0,.7),0 2px 18px rgba(0,0,0,.6)}.kick *{color:inherit!important}html,body{height:${h}px;overflow:hidden;position:relative}${extraCss}</style></head>
+<link rel="stylesheet" href="${css}"><style>.top-right,.kick{color:#f4f4f2!important;text-shadow:0 1px 3px rgba(0,0,0,.7),0 2px 18px rgba(0,0,0,.6)}.kick *{color:inherit!important}html,body{height:${h}px;overflow:hidden;position:relative}${extraCss}</style></head>
 <body>${body}${fitScript}</body></html>`;
 
 const frameCss = `
   .top-left{position:absolute;top:80px;left:var(--frame);z-index:2}
-  .top-right{position:absolute;top:92px;right:86px;font-size:19px;text-align:right;line-height:1.4;z-index:2}
+  .top-right{position:absolute;top:80px;right:var(--frame);padding:12px 12px 9px;font-size:19px;text-align:right;line-height:1.4;z-index:2}
+  .top-right.plate{background:rgba(11,11,12,.82);text-shadow:none}
   .kick{display:inline-flex;align-items:center;gap:10px;font-size:21px;margin-bottom:22px}
   .kick::before{content:"";width:12px;height:12px;background:var(--white)}
-  .row{display:flex;justify-content:space-between;align-items:center;margin-top:30px;padding-top:18px;border-top:2px solid rgba(244,244,242,.5);font-size:17px}`;
+  .row{display:grid;grid-template-columns:1fr auto 1fr;align-items:center;gap:24px;margin-top:30px;padding-top:18px;border-top:2px solid rgba(244,244,242,.5);font-size:17px}
+  .row>:last-child{text-align:right}
+  .row>span{white-space:nowrap;overflow:hidden;text-overflow:ellipsis}`;
 
 /* ---------- Slide 1: cover ---------- */
 // overlay: renders everything except the photo, on a transparent page (the video's top layer).
 export function cover(p: PostContent, total: number, overlay = false): Slide {
   const hasImg = Boolean(p.imagePath);
-  const framed = hasImg && p.photoMode === "framed";
-  const ph = p.photoHeight ?? 1350;
   const bg = hasImg
-    ? `${overlay ? "" : `<img class="ph${framed ? " framed" : ""}" src="${pathToFileURL(p.imagePath!).href}">`}<div class="shade${framed ? " framed" : ""}"></div>`
+    ? `${overlay ? "" : `<img class="ph" src="${pathToFileURL(p.imagePath!).href}">`}<div class="shade"></div>`
     : `<div class="type-bg"></div>`;
   const body = `
   ${bg}${crop}
-  <div class="top-left">${stamp(p.issue)}</div>
-  <div class="top-right mono">${dotDate(p.date)}<br>${total > 1 ? "Swipe →" : ""}</div>
+  <div class="top-left">${stamp(p.issue, sectionOf(p.kicker))}</div>
+  <div class="top-right mono${hasImg ? " plate" : ""}">${dotDate(p.date)}${total > 1 ? `<br>1 / ${total}` : ""}</div>
   <section>
     <div class="mono kick">${esc(p.kicker)}</div>
     <h1 class="head headline" data-fit data-max="${hasImg ? 300 : 760}" data-min="48">${paintHeadline(p.headline, p.highlight)}</h1>
-    <div class="mono row"><span>${esc(BRAND.handle)}</span>${meter(p.issue)}<span>Full story → ${esc(site())}</span></div>
+    <div class="mono row"><span>${esc(BRAND.handle)}</span>${meter(1, total)}<span>${total > 1 ? "Swipe →" : `Full story → ${esc(site())}`}</span></div>
   </section>`;
   const extra = `${frameCss}
-  .ph{position:absolute;inset:0;width:1080px;height:1350px;object-fit:cover;object-position:50% 30%;filter:var(--grade)}
-  .shade{position:absolute;inset:0;background:linear-gradient(180deg,rgba(11,11,12,.25) 0%,rgba(11,11,12,0) 16%,rgba(11,11,12,0) 60%,rgba(11,11,12,.78) 80%,rgba(11,11,12,.95) 100%)}
-  .ph.framed{inset:auto;top:0;left:0;width:1080px;height:${ph}px;object-fit:none;filter:var(--grade)}
-  .shade.framed{inset:auto;top:0;left:0;width:1080px;height:${ph + 2}px;background:linear-gradient(180deg,rgba(11,11,12,.35) 0%,rgba(11,11,12,0) 20%,rgba(11,11,12,0) 62%,rgba(11,11,12,.7) 86%,var(--black) 100%)}
+  .ph{position:absolute;inset:0;width:1080px;height:1350px;object-fit:cover;object-position:50% 30%}
+  .shade{position:absolute;inset:0;background:${shadeOf(p.photoTone)}}
   .type-bg{position:absolute;inset:0;background:var(--black);background-image:linear-gradient(rgba(244,244,242,.05) 1px,transparent 1px),linear-gradient(90deg,rgba(244,244,242,.05) 1px,transparent 1px);background-size:90px 90px}
   section{position:absolute;left:var(--frame);right:var(--frame);bottom:92px}
   .headline{font-size:${hasImg ? 76 : 140}px;max-height:${hasImg ? 300 : 760}px}
@@ -110,26 +125,34 @@ export function cover(p: PostContent, total: number, overlay = false): Slide {
   return { html: page(body, extra, 1350), width: 1080, height: 1350, name: overlay ? `${p.slug}-overlay` : `${p.slug}-1`, transparent: overlay };
 }
 
+// Footer of an inside slide: the same three slots on every page (handle, progress, what to do next).
+const footer = (index: number, total: number, last = `Full story → ${esc(site())}`) =>
+  `<footer class="mono row"><span>${esc(BRAND.handle)}</span>${meter(index, total)}<span>${index < total ? "Swipe →" : last}</span></footer>`;
+const footerCss = `footer.row{position:absolute;left:var(--frame);right:var(--frame);bottom:92px;margin:0}`;
+
 /* ---------- Slide 2: the story ---------- */
+// The headline is on the cover, so it isn't repeated here. The first paragraph is the whole news in
+// one line, set large: Instagram often reopens a carousel on slide 2, and it has to make sense alone.
 export function story(p: PostContent, index: number, total: number): Slide {
-  const paras = p.body.map((t, i) => `<p class="${i === 0 ? "lead" : ""}">${esc(t)}</p>`).join("");
+  const [lead, ...rest] = p.body;
+  const via = p.source && p.source !== BRAND.name ? ` · via ${esc(p.source)}` : "";
   const body = `
   ${crop}
-  <div class="top-left">${stamp(p.issue)}</div>
+  <div class="top-left">${stamp(p.issue, sectionOf(p.kicker))}</div>
   <div class="top-right mono">${dotDate(p.date)}<br>${index} / ${total}</div>
   <main>
-    <div class="mono kick">${esc(p.kicker)}</div>
-    <h2 class="head h2" data-fit data-max="250" data-min="40">${paintHeadline(p.headline, p.highlight)}</h2>
-    <div class="text" data-fit data-max="600" data-min="24">${paras}</div>
+    <div class="mono kick">${esc(p.kicker)}${via}</div>
+    <div class="text" data-fit data-max="800" data-min="24"><p class="lead">${esc(lead ?? "")}</p>${rest.length ? `<hr>${rest.map((t) => `<p>${esc(t)}</p>`).join("")}` : ""}</div>
   </main>
-  <footer class="mono row"><span>${esc(BRAND.handle)}</span>${meter(p.issue)}<span>Read on ${esc(site())} · link in bio</span></footer>`;
-  const extra = `${frameCss}
-  main{position:absolute;top:290px;left:var(--frame);right:var(--frame)}
-  .h2{font-size:64px;margin-bottom:40px;max-height:250px;overflow:hidden}
-  .text{font-size:36px;line-height:1.38;color:#cfd0d2;max-height:600px;font-weight:400;letter-spacing:-.01em}
+  ${footer(index, total)}`;
+  const extra = `${frameCss}${gridBg}
+  main{position:absolute;top:${TOP}px;left:var(--frame);right:var(--frame)}
+  .kick{margin-bottom:34px}
+  .text{font-size:42px;line-height:1.38;color:#cfd0d2;max-height:800px;font-weight:400;letter-spacing:-.01em}
+  .text .lead{font-size:1.52em;line-height:1.14;color:var(--white);font-weight:700;letter-spacing:-.03em}
+  .text hr{border:0;border-top:2px solid rgba(244,244,242,.5);width:120px;margin:1.05em 0 1em}
   .text p+p{margin-top:.7em}
-  .text .lead{color:var(--white);font-weight:600}
-  footer.row{position:absolute;left:var(--frame);right:var(--frame);bottom:92px;margin:0}`;
+  ${footerCss}`;
   return { html: page(body, extra, 1350), width: 1080, height: 1350, name: `${p.slug}-${index}` };
 }
 
@@ -137,21 +160,20 @@ export function story(p: PostContent, index: number, total: number): Slide {
 export function point(p: PostContent, pt: { title: string; text: string }, n: number, index: number, total: number): Slide {
   const body = `
   ${crop}
-  <div class="top-left">${stamp(p.issue)}</div>
+  <div class="top-left">${stamp(p.issue, sectionOf(p.kicker))}</div>
   <div class="top-right mono">${dotDate(p.date)}<br>${index} / ${total}</div>
   <main>
     <div class="num mono">${String(n).padStart(2, "0")}</div>
     <h2 class="head ptitle" data-fit data-max="330" data-min="56">${esc(pt.title)}</h2>
-    <p class="ptext" data-fit data-max="420" data-min="30">${esc(pt.text)}</p>
+    <p class="ptext" data-fit data-max="460" data-min="30">${esc(pt.text)}</p>
   </main>
-  <footer class="mono row"><span>${esc(p.kicker)}</span>${meter(p.issue)}<span>${index < total ? "Swipe →" : `Full story → ${esc(site())}`}</span></footer>`;
-  const extra = `${frameCss}
-  body{background-image:linear-gradient(rgba(244,244,242,.05) 1px,transparent 1px),linear-gradient(90deg,rgba(244,244,242,.05) 1px,transparent 1px);background-size:90px 90px}
-  main{position:absolute;left:var(--frame);right:var(--frame);top:330px}
+  ${footer(index, total)}`;
+  const extra = `${frameCss}${gridBg}
+  main{position:absolute;left:var(--frame);right:var(--frame);top:${TOP}px}
   .num{font-size:30px;padding-bottom:18px;margin-bottom:34px;border-bottom:2px solid rgba(244,244,242,.5);width:120px}
   .ptitle{font-size:120px;margin-bottom:44px;max-height:330px}
-  .ptext{font-size:48px;line-height:1.3;font-weight:400;letter-spacing:-.015em;color:#dcdcda;max-height:420px}
-  footer.row{position:absolute;left:var(--frame);right:var(--frame);bottom:92px;margin:0}`;
+  .ptext{font-size:48px;line-height:1.3;font-weight:400;letter-spacing:-.015em;color:#dcdcda;max-height:460px}
+  ${footerCss}`;
   return { html: page(body, extra, 1350), width: 1080, height: 1350, name: `${p.slug}-${index}` };
 }
 
@@ -196,7 +218,7 @@ export function statement(slug: string, kicker: string, lines: string, sub: stri
   ${crop}
   <div class="top-left">${stamp(undefined, kicker)}</div>
   <h1 class="head big" data-fit data-max="820" data-min="70">${lines}</h1>
-  <footer class="mono row"><span>${esc(sub)}</span>${meter(undefined)}<span>${esc(site())}</span></footer>`;
+  <footer class="mono row"><span>${esc(sub)}</span>${meter()}<span>${esc(site())}</span></footer>`;
   const white = variant === "white";
   const extra = `${frameCss}
   ${white ? "body{background:var(--white);color:var(--black)} .crop i{border-color:var(--black)} .stamp{background:var(--black);color:var(--white)} .stamp .n{border-color:var(--white)} .row{border-color:rgba(11,11,12,.5)!important} .meter b{background:rgba(11,11,12,.2)} .meter b.on{background:var(--black)}" : "body{background-image:linear-gradient(rgba(244,244,242,.05) 1px,transparent 1px),linear-gradient(90deg,rgba(244,244,242,.05) 1px,transparent 1px);background-size:90px 90px}"}
@@ -207,22 +229,20 @@ export function statement(slug: string, kicker: string, lines: string, sub: stri
 
 /* ---------- Weekend agenda & community polls (typographic) ---------- */
 
-const gridBg = "body{background-image:linear-gradient(rgba(244,244,242,.05) 1px,transparent 1px),linear-gradient(90deg,rgba(244,244,242,.05) 1px,transparent 1px);background-size:90px 90px}";
-
 export type AgendaItem = { day: string; time: string; name: string; venue: string; price?: string; tags?: string };
 
-export function agendaCover(slug: string, title: string, subtitle: string, kicker: string, issue: number | undefined, date: Date, total: number, imagePath?: string): Slide {
+export function agendaCover(slug: string, title: string, subtitle: string, kicker: string, issue: number | undefined, date: Date, total: number, imagePath?: string, tone?: { top: number; bottom: number }): Slide {
   const img = imagePath ? `<img class="ph" src="${pathToFileURL(imagePath).href}"><div class="shade"></div>` : "";
   const body = `${img}${crop}
   <div class="top-left">${stamp(issue, kicker)}</div>
-  <div class="top-right mono">${dotDate(date)}<br>Swipe →</div>
+  <div class="top-right mono${imagePath ? " plate" : ""}">${dotDate(date)}<br>1 / ${total}</div>
   <section><div class="mono kick">${esc(kicker)}</div>
   <h1 class="head big" data-fit data-max="${imagePath ? 360 : 700}" data-min="60">${title}</h1>
   <p class="sub mono">${esc(subtitle)}</p>
-  <div class="mono row"><span>${esc(BRAND.handle)}</span>${meter(issue)}<span>1 / ${total}</span></div></section>`;
+  <div class="mono row"><span>${esc(BRAND.handle)}</span>${meter(1, total)}<span>Swipe →</span></div></section>`;
   const extra = `${frameCss}${imagePath ? "" : gridBg}
-  .ph{position:absolute;inset:0;width:1080px;height:1350px;object-fit:cover;filter:var(--grade)}
-  .shade{position:absolute;inset:0;background:linear-gradient(180deg,rgba(11,11,12,.3) 0%,rgba(11,11,12,0) 16%,rgba(11,11,12,0) 48%,rgba(11,11,12,.82) 68%,rgba(11,11,12,.96) 100%)}
+  .ph{position:absolute;inset:0;width:1080px;height:1350px;object-fit:cover}
+  .shade{position:absolute;inset:0;background:${shadeOf(tone, 50)}}
   section{position:absolute;left:var(--frame);right:var(--frame);bottom:92px}
   .big{font-size:${imagePath ? 104 : 150}px;max-height:${imagePath ? 360 : 700}px}
   .sub{font-size:26px;margin-top:30px;color:#cfd0d2;line-height:1.5}`;
@@ -237,7 +257,7 @@ export function agendaList(slug: string, heading: string, items: AgendaItem[], i
   <div class="top-left">${stamp(issue, label)}</div>
   <div class="top-right mono">${dotDate(date)}<br>${index} / ${total}</div>
   <main><h2 class="head h2">${heading}</h2><div class="list" data-fit data-max="860" data-min="20">${rows}</div></main>
-  <footer class="mono row"><span>${esc(BRAND.handle)}</span>${meter(issue)}<span>${index < total ? "Swipe →" : "Tickets: link in bio"}</span></footer>`;
+  ${footer(index, total, "Tickets on Shotgun")}`;
   const extra = `${frameCss}${gridBg}
   main{position:absolute;top:270px;left:var(--frame);right:var(--frame)}
   .h2{font-size:84px;margin-bottom:26px}
@@ -250,7 +270,7 @@ export function agendaList(slug: string, heading: string, items: AgendaItem[], i
   return { html: page(body, extra, 1350), width: 1080, height: 1350, name: `${slug}-${index}` };
 }
 
-export function pollCover(slug: string, question: string, highlight: string[], options: string[], issue: number | undefined, date: Date, imagePath?: string): Slide {
+export function pollCover(slug: string, question: string, highlight: string[], options: string[], issue: number | undefined, date: Date, imagePath?: string, tone?: { top: number; bottom: number }): Slide {
   // No options = a nomination: people tag their pick in the comments.
   const nominate = !options.length;
   const opts = nominate
@@ -259,15 +279,15 @@ export function pollCover(slug: string, question: string, highlight: string[], o
   const img = imagePath ? `<img class="ph" src="${pathToFileURL(imagePath).href}"><div class="shade"></div>` : "";
   const body = `${img}${crop}
   <div class="top-left">${stamp(issue, "Debate")}</div>
-  <div class="top-right mono">${dotDate(date)}<br>Both sides in the caption</div>
+  <div class="top-right mono${imagePath ? " plate" : ""}">${dotDate(date)}<br>Both sides in the caption</div>
   <main><div class="mono kick">The debate</div>
   <h1 class="head q" data-fit data-max="${imagePath ? 260 : 420}" data-min="44">${paintHeadline(question, highlight)}</h1>
   <div class="opts" data-fit data-max="${imagePath ? 300 : 520}" data-min="22">${opts}</div></main>
-  <footer class="mono row"><span>${esc(BRAND.handle)}</span>${meter(issue)}<span>${dotDate(date)}</span></footer>`;
+  <footer class="mono row"><span>${esc(BRAND.handle)}</span>${meter()}<span>${esc(site())}</span></footer>`;
   // With a photo: the photo carries the top two thirds, question and options sit low and smaller.
   const extra = `${frameCss}${imagePath ? "" : gridBg}
-  .ph{position:absolute;inset:0;width:1080px;height:1350px;object-fit:cover;filter:var(--grade)}
-  .shade{position:absolute;inset:0;background:linear-gradient(180deg,rgba(11,11,12,.3) 0%,rgba(11,11,12,0) 16%,rgba(11,11,12,0) 40%,rgba(11,11,12,.82) 62%,rgba(11,11,12,.96) 100%)}
+  .ph{position:absolute;inset:0;width:1080px;height:1350px;object-fit:cover}
+  .shade{position:absolute;inset:0;background:${shadeOf(tone, 42)}}
   main{position:absolute;bottom:${imagePath ? 170 : 200}px;left:var(--frame);right:var(--frame)}
   .q{font-size:${imagePath ? 70 : 118}px;max-height:${imagePath ? 260 : 420}px;margin-bottom:${imagePath ? 26 : 40}px}
   .opts{font-size:${imagePath ? 32 : 52}px;max-height:${imagePath ? 300 : 520}px}
@@ -337,13 +357,13 @@ export function weekBoard(slug: string, title: string, label: string, pages: { c
   const img = imagePath ? `<img class="ph" src="${pathToFileURL(imagePath).href}"><div class="shade"></div>` : "";
   const body = `${img}${crop}
   <div class="top-left">${stamp(issue, title)}</div>
-  <div class="top-right mono">${esc(label)}<br>Swipe →</div>
+  <div class="top-right mono${imagePath ? " plate" : ""}">${esc(label)}<br>1 / ${total}</div>
   <header><div class="mono kick">Next departures · Lisbon &amp; Porto</div>
   <h1 class="head big">${esc(hA)} <span class="hl">${esc(hB ?? "")}</span></h1>
   <p class="sub0 mono">${nights} nights · ★ ${picks} we wouldn't miss</p></header>
   <div class="board"><div class="bh mono"><span class="tabs">${tabs}</span><span><b class="dot"></b> <span id="more">${data[0].more ? `+${data[0].more} more inside` : "Day by day inside"}</span></span></div>
   <div class="cols mono"><span style="width:${3 * 39 - 4}px">Night</span><span style="width:${5 * 39 + 12}px">Time</span><span>Who plays</span></div>${rows}</div>
-  <footer class="mono row"><span>${esc(BRAND.handle)}</span>${meter(issue)}<span>1 / ${total}</span></footer>
+  <footer class="mono row"><span>${esc(BRAND.handle)}</span>${meter(1, total)}<span>Swipe →</span></footer>
   <script>
   const B = ${beat}, D = ${JSON.stringify(data)}, F = ${JSON.stringify(FLAP)}, R = ${rowsN}, N = ${N};
   const hash = (a, b) => { let h = (a * 374761393 + b * 668265263) | 0; h = (h ^ (h >>> 13)) * 1274126177; return ((h ^ (h >>> 16)) >>> 0) % F.length; };
@@ -378,8 +398,8 @@ export function weekBoard(slug: string, title: string, label: string, pages: { c
   window.draw(0);
   </script>`;
   const extra = `${frameCss}${imagePath ? "" : gridBg}
-  .ph{position:absolute;left:0;top:0;width:1080px;height:600px;object-fit:cover;object-position:50% 30%;filter:var(--grade)}
-  .shade{position:absolute;left:0;top:0;width:1080px;height:602px;background:linear-gradient(180deg,rgba(11,11,12,.35) 0%,rgba(11,11,12,0) 18%,rgba(11,11,12,0) 58%,rgba(11,11,12,.8) 86%,#0b0b0c 100%)}
+  .ph{position:absolute;left:0;top:0;width:1080px;height:600px;object-fit:cover;object-position:50% 30%}
+  .shade{position:absolute;left:0;top:0;width:1080px;height:602px;background:linear-gradient(180deg,rgba(11,11,12,.35) 0%,rgba(11,11,12,0) 18%,rgba(11,11,12,0) 30%,rgba(11,11,12,.74) 54%,rgba(11,11,12,.93) 80%,#0b0b0c 100%)}
   header{position:absolute;top:${imagePath ? 330 : 250}px;left:var(--frame);right:var(--frame)}
   .big{font-size:${imagePath ? 112 : 132}px;line-height:.86;white-space:nowrap;text-shadow:0 2px 24px rgba(0,0,0,.5)}
   .sub0{font-size:26px;margin-top:${imagePath ? 12 : 20}px;color:#e2e3e5}
@@ -410,7 +430,7 @@ export function weekGenres(slug: string, groups: [string, WeekItem[]][], issue: 
   <div class="top-left">${stamp(issue, label)}</div>
   <div class="top-right mono">${dotDate(date)}<br>${index} / ${total}</div>
   <main><h2 class="head h2">Pick your <span class="hl">sound</span></h2><div class="list" data-fit data-max="800" data-min="20">${blocks}</div></main>
-  <footer class="mono row"><span>${esc(BRAND.handle)}</span>${meter(issue)}<span>Day by day →</span></footer>`;
+  <footer class="mono row"><span>${esc(BRAND.handle)}</span>${meter(index, total)}<span>Day by day →</span></footer>`;
   const extra = `${frameCss}${chipCss}${gridBg}
   main{position:absolute;top:270px;left:var(--frame);right:var(--frame)}
   .h2{font-size:96px;margin-bottom:30px}
@@ -440,7 +460,7 @@ export function weekDay(slug: string, day: string, items: WeekItem[], issue: num
   <div class="top-left">${stamp(issue, label)}</div>
   <div class="top-right mono">${dotDate(date)}<br>${index} / ${total}</div>
   <main><h2 class="head h2">${esc(dow)} <span class="hl">${esc(dd ?? "")}</span></h2><div class="list" data-fit data-max="760" data-min="20">${city("Lisbon")}${city("Porto")}</div></main>
-  <footer class="mono row"><span>${esc(BRAND.handle)}</span>${meter(issue)}<span>${index < total ? "Swipe →" : "Tickets on Shotgun"}</span></footer>`;
+  ${footer(index, total, "Tickets on Shotgun")}`;
   const extra = `${frameCss}${chipCss}${gridBg}
   main{position:absolute;top:250px;left:var(--frame);right:var(--frame)}
   .h2{font-size:150px;margin-bottom:18px}
@@ -467,7 +487,7 @@ export function weekSave(slug: string, question: string, issue: number | undefin
   <main><div class="mono kick">Before you go</div>
   <h2 class="head h2">Doors,<br><span class="hl">lineups</span><br>&amp; tickets.</h2>
   <p class="q">${esc(question)}</p><p class="mono s">Every night in this guide is on Shotgun · ★ our picks</p></main>
-  <footer class="mono row"><span>${esc(BRAND.handle)}</span>${meter(issue)}<span>${esc(next)}</span></footer>`;
+  ${footer(index, total, esc(next))}`;
   const extra = `${frameCss}${gridBg}
   main{position:absolute;left:var(--frame);right:var(--frame);top:360px}
   .h2{font-size:150px;line-height:.9}
