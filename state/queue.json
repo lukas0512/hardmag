@@ -6020,7 +6020,7 @@
     "previewFor": "2026-12-07T14:53:56.710Z",
     "refreshTried": "2026-12-07T17:58:32.759Z",
     "reminded": true,
-    "board": "new"
+    "board": "expired"
   },
   {
     "key": "2026-12-08-pt-news",
@@ -6112,9 +6112,10 @@
     ],
     "previewMsgId": 430,
     "previewFor": "2026-12-08T03:14:13.680Z",
-    "board": "new",
+    "board": "posted link",
     "igMediaId": "18017365382764324",
-    "publishedAt": "2026-12-08T10:35:20.411Z"
+    "publishedAt": "2026-12-08T10:35:20.411Z",
+    "permalink": "https://www.instagram.com/p/DgrzU6bFSTd/"
   },
   {
     "key": "2026-12-08-pt-midday",
@@ -6203,6 +6204,10 @@
       "website article ok",
       "Instagram accepted the post (with motion cover)",
       "Instagram accepted the story"
-    ]
+    ],
+    "previewMsgId": 437,
+    "previewFor": "2026-12-08T10:42:41.273Z",
+    "previewAt": "2026-12-08T10:43:36.411Z",
+    "board": "new"
   }
 ]
