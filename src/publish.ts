@@ -1,6 +1,7 @@
 // Hosts rendered images publicly (GitHub raw) and publishes to Instagram.
 import fs from "node:fs";
 import path from "node:path";
+import crypto from "node:crypto";
 import { CONFIG } from "./config.ts";
 
 const sleep = (ms: number) => new Promise((r) => setTimeout(r, ms));
@@ -38,12 +39,21 @@ export async function hostImage(file: string): Promise<string> {
   if (!CONFIG.mediaRepo || !CONFIG.githubToken) throw new Error("MEDIA_REPO and GITHUB_TOKEN are required to host images");
   await ensureMediaBranch();
   const day = new Date().toISOString().slice(0, 10);
-  const rel = `media/${day}/${path.basename(file)}`;
-  const r = await gh("PUT", `/repos/${CONFIG.mediaRepo}/contents/${rel}`, {
-    message: `media: ${path.basename(file)}`,
-    content: fs.readFileSync(file).toString("base64"),
-    branch: CONFIG.mediaBranch,
-  });
+  const bytes = fs.readFileSync(file);
+  const put = (rel: string) => gh("PUT", `/repos/${CONFIG.mediaRepo}/contents/${rel}`, { message: `media: ${path.basename(rel)}`, content: bytes.toString("base64"), branch: CONFIG.mediaBranch });
+  let rel = `media/${day}/${path.basename(file)}`;
+  let r = await put(rel);
+  if (r.status === 422) {
+    // The name is taken today. The same bytes: nothing to do. Other bytes (another render of the same
+    // story, or a different file that happens to share the name): this file gets a name of its own, so
+    // a post never shows whatever was uploaded there first.
+    const blob = crypto.createHash("sha1").update(`blob ${bytes.length}\0`).update(bytes).digest("hex");
+    const there = await gh("GET", `/repos/${CONFIG.mediaRepo}/contents/${rel}?ref=${CONFIG.mediaBranch}`);
+    if (there.status === 200 && there.json.sha !== blob) {
+      rel = rel.replace(/(\.\w+)$/, `-${blob.slice(0, 8)}$1`);
+      r = await put(rel);
+    }
+  }
   if (r.status >= 300 && r.status !== 422) throw new Error(`upload failed ${r.status}: ${JSON.stringify(r.json)}`);
   // Videos go through jsDelivr, which serves them as video/mp4 (raw.githubusercontent does not).
   const url = file.endsWith(".mp4")
