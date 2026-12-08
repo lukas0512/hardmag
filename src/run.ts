@@ -621,7 +621,8 @@ for (const s of queue) {
     console.log(`  review: interest ${r.interest}, accuracy ${r.accuracy}, hook ${r.hook} → ${r.verdict}${r.problems.length ? ` (${r.problems.slice(0, 2).join("; ")})` : ""}`);
     const good = r.interest >= MIN_QUALITY && r.accuracy >= 8 && r.hook >= MIN_QUALITY - 1;
     const score = r.interest + r.hook;
-    if (r.verdict !== "reject" && r.interest >= MIN_QUALITY - 1 && r.accuracy >= 8 && r.hook >= MIN_QUALITY - 2 && (!fallback || score > fallback.score))
+    // On a tie the later draft of the same story wins: it already carries the fixes of the earlier rounds.
+    if (r.verdict !== "reject" && r.interest >= MIN_QUALITY - 1 && r.accuracy >= 8 && r.hook >= MIN_QUALITY - 2 && (!fallback || score > fallback.score || (fallback.s === s && score === fallback.score)))
       fallback = { s, score, article, written, quality: { ...quality } };
     if (r.verdict === "reject" || (round === ROUNDS - 1 && !good)) {
       written = null;
