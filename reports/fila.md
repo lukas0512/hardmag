@@ -1,11 +1,34 @@
 # HARDMAG: fila de posts
 
-Atualizado terça, 08/12, 10:35 (hora de Lisboa). Cada post é escrito, revisado pelo editor-chefe, renderizado e testado na API do Instagram até 2 dias antes do horário. No horário, só é publicado.
+Atualizado terça, 08/12, 10:43 (hora de Lisboa). Cada post é escrito, revisado pelo editor-chefe, renderizado e testado na API do Instagram até 2 dias antes do horário. No horário, só é publicado.
 
-**Prontos:** 0 · **Horários ainda sem post (próximas 24 h):** terça, 08/12, 12:11 Almoço, terça, 08/12, 14:45 Artistas, terça, 08/12, 19:25 Cena, terça, 08/12, 22:26 Noite, quarta, 09/12, 09:00 Notícias PT, quarta, 09/12, 12:18 Almoço, quarta, 09/12, 15:05 Artistas, quarta, 09/12, 20:00 Cena, quarta, 09/12, 22:20 Noite
+**Prontos:** 1 · **Horários ainda sem post (próximas 24 h):** terça, 08/12, 14:45 Artistas, terça, 08/12, 19:25 Cena, terça, 08/12, 22:26 Noite, quarta, 09/12, 09:00 Notícias PT, quarta, 09/12, 12:18 Almoço, quarta, 09/12, 15:05 Artistas, quarta, 09/12, 20:00 Cena, quarta, 09/12, 22:20 Noite
 
 ## Próximos
-_Nada na fila agora._
+### terça, 08/12, 12:11 · Almoço · ✅ pronto
+**Carl Cox played the Millennium twice** (spotlight)
+
+<img src="https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-12-08/2026-12-08-carl-cox-played-the-millennium-twice-1.jpg" width="260"> <img src="https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-12-08/2026-12-08-carl-cox-played-the-millennium-twice-2.jpg" width="130"> <img src="https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-12-08/2026-12-08-carl-cox-played-the-millennium-twice-3.jpg" width="130"> <img src="https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-12-08/2026-12-08-carl-cox-played-the-millennium-twice-4.jpg" width="130"> <img src="https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-12-08/2026-12-08-carl-cox-played-the-millennium-twice-5.jpg" width="130">
+
+<details><summary>Legenda</summary>
+
+```
+@carlcoxofficial saw in the year 2000 twice, behind the decks both times.
+
+On New Year's Eve 1999 he played in Sydney, Australia, then flew back over the International Date Line and played midnight again in Hawaii. Not bad for a man who bought his first DJ equipment with a £1,000 grant from The Prince's Trust.
+
+Our take: Every young DJ in Lisbon or Porto chasing a viral clip should study Cox: the long game and three decks still win.
+
+Full story → hardmag.pt (link in bio)
+
+📸 Sergey Kozak, CC BY 2.0, via Wikimedia Commons
+
+#carlcox #techno #housemusic #ravehistory #spaceibiza #acidhouse
+```
+</details>
+
+Verificado: caption ok (592 chars, 6 hashtags, 1 mentions) · 5 slide(s) online · video online · story online · website article ok · Instagram accepted the post (with motion cover) · Instagram accepted the story
+
 
 ## Recentes
 ### terça, 08/12, 08:41 · Notícias PT · 📤 publicado

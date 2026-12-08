@@ -6115,5 +6115,94 @@
     "board": "new",
     "igMediaId": "18017365382764324",
     "publishedAt": "2026-12-08T10:35:20.411Z"
+  },
+  {
+    "key": "2026-12-08-pt-midday",
+    "day": "2026-12-08",
+    "slot": "pt-midday",
+    "at": "2026-12-08T12:11:00.000Z",
+    "status": "ready",
+    "preparedAt": "2026-12-08T10:42:41.273Z",
+    "headline": "Carl Cox played the Millennium twice",
+    "kind": "spotlight",
+    "urls": [
+      "https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-12-08/2026-12-08-carl-cox-played-the-millennium-twice-1.jpg",
+      "https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-12-08/2026-12-08-carl-cox-played-the-millennium-twice-2.jpg",
+      "https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-12-08/2026-12-08-carl-cox-played-the-millennium-twice-3.jpg",
+      "https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-12-08/2026-12-08-carl-cox-played-the-millennium-twice-4.jpg",
+      "https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-12-08/2026-12-08-carl-cox-played-the-millennium-twice-5.jpg"
+    ],
+    "videoUrl": "https://cdn.jsdelivr.net/gh/lukas0512/hardmag@media/media/2026-12-08/2026-12-08-carl-cox-played-the-millennium-twice-1.mp4",
+    "storyUrl": "https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-12-08/2026-12-08-carl-cox-played-the-millennium-twice-story.jpg",
+    "caption": "@carlcoxofficial saw in the year 2000 twice, behind the decks both times.\n\nOn New Year's Eve 1999 he played in Sydney, Australia, then flew back over the International Date Line and played midnight again in Hawaii. Not bad for a man who bought his first DJ equipment with a £1,000 grant from The Prince's Trust.\n\nOur take: Every young DJ in Lisbon or Porto chasing a viral clip should study Cox: the long game and three decks still win.\n\nFull story → hardmag.pt (link in bio)\n\n📸 Sergey Kozak, CC BY 2.0, via Wikimedia Commons\n\n#carlcox #techno #housemusic #ravehistory #spaceibiza #acidhouse",
+    "handles": [
+      "carlcoxofficial"
+    ],
+    "article": {
+      "slug": "2026-12-08-carl-cox-played-the-millennium-twice",
+      "kicker": "DID YOU KNOW",
+      "headline": "Carl Cox played the Millennium twice",
+      "highlight": [
+        "Carl Cox"
+      ],
+      "standfirst": "Carl Cox is the British house and techno DJ who ran \"Music is Revolution\" at Space Ibiza from 2001 to 2016.",
+      "body": [
+        "Carl Cox is the British house and techno DJ who ran \"Music is Revolution\" at Space Ibiza from 2001 to 2016.",
+        "On New Year's Eve 1999 he played Sydney, then flew back over the International Date Line and did it again in Hawaii.",
+        "He started at 15 as a mobile DJ playing disco. The road from there is stranger than you think."
+      ],
+      "source": "HARDMAG",
+      "sourceUrl": "https://www.instagram.com/carlcoxofficial/",
+      "image": "https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-12-08/2026-12-08-carl-cox-played-the-millennium-twice-wiki.jpg",
+      "hashtags": [
+        "carlcox",
+        "techno",
+        "housemusic",
+        "ravehistory",
+        "spaceibiza",
+        "acidhouse"
+      ],
+      "issue": 89,
+      "points": [
+        {
+          "title": "£1,000 from royalty",
+          "text": "At 24, Cox bought his first DJ equipment with £1,000 from The Prince's Trust. In November 2026, Prince William handed him an OBE at Windsor Castle."
+        },
+        {
+          "title": "Shoom, night one",
+          "text": "He played the first night of Danny Rampling's Shoom in 1987, the Balearic and acid house night Rampling started in London after coming back from Ibiza."
+        },
+        {
+          "title": "Three decks, 1995",
+          "text": "Cox became known for three-deck mixing, which was rare back then. In 1995 Mixmag said he was \"absolutely smashing three decks to bits\"."
+        }
+      ],
+      "beat": "club",
+      "heat": 7,
+      "quality": {
+        "interest": 6,
+        "accuracy": 9,
+        "hook": 7
+      },
+      "slot": "pt-midday"
+    },
+    "posted": {
+      "id": "dyk-carlcoxofficial-2026-12-08",
+      "url": "https://www.instagram.com/carlcoxofficial/",
+      "title": "Carl Cox played the Millennium twice",
+      "headline": "Carl Cox played the Millennium twice",
+      "source": "HARDMAG",
+      "slug": "2026-12-08-carl-cox-played-the-millennium-twice"
+    },
+    "featured": "Carl Cox",
+    "checks": [
+      "caption ok (592 chars, 6 hashtags, 1 mentions)",
+      "5 slide(s) online",
+      "video online",
+      "story online",
+      "website article ok",
+      "Instagram accepted the post (with motion cover)",
+      "Instagram accepted the story"
+    ]
   }
 ]
