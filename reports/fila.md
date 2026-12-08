@@ -1,11 +1,14 @@
 # HARDMAG: fila de posts
 
-Atualizado terça, 08/12, 19:58 (hora de Lisboa). Cada post é escrito, revisado pelo editor-chefe, renderizado e testado na API do Instagram até 2 dias antes do horário. No horário, só é publicado.
+Atualizado terça, 08/12, 22:39 (hora de Lisboa). Cada post é escrito, revisado pelo editor-chefe, renderizado e testado na API do Instagram até 2 dias antes do horário. No horário, só é publicado.
 
-**Prontos:** 1 · **Horários ainda sem post (próximas 24 h):** quarta, 09/12, 09:00 Notícias PT, quarta, 09/12, 12:18 Almoço, quarta, 09/12, 15:05 Artistas, quarta, 09/12, 20:00 Cena, quarta, 09/12, 22:20 Noite
+**Prontos:** 0 · **Horários ainda sem post (próximas 24 h):** quarta, 09/12, 09:00 Notícias PT, quarta, 09/12, 12:18 Almoço, quarta, 09/12, 15:05 Artistas, quarta, 09/12, 20:00 Cena, quarta, 09/12, 22:20 Noite
 
 ## Próximos
-### terça, 08/12, 22:26 · Noite · ✅ pronto
+_Nada na fila agora._
+
+## Recentes
+### terça, 08/12, 22:26 · Noite · 📤 publicado
 **Magazino's idea becomes RTP Play docuseries** (news)
 
 <img src="https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-12-08/2026-12-08-magazinos-idea-becomes-rtp-play-docuseries-1.jpg" width="260"> <img src="https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-12-08/2026-12-08-magazinos-idea-becomes-rtp-play-docuseries-2.jpg" width="130"> <img src="https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-12-08/2026-12-08-magazinos-idea-becomes-rtp-play-docuseries-3.jpg" width="130"> <img src="https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-12-08/2026-12-08-magazinos-idea-becomes-rtp-play-docuseries-4.jpg" width="130"> <img src="https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-12-08/2026-12-08-magazinos-idea-becomes-rtp-play-docuseries-5.jpg" width="130">
@@ -27,10 +30,8 @@ Source and photo: C7nema.net
 ```
 </details>
 
-Verificado: caption ok (569 chars, 6 hashtags, 2 mentions) · 5 slide(s) online · story online · website article ok · Instagram accepted the post · Instagram accepted the story
+Verificado: caption ok (569 chars, 6 hashtags, 2 mentions) · 5 slide(s) online · story online · website article ok · Instagram accepted the post · Instagram accepted the story · [ver no Instagram](https://www.instagram.com/hardmag.news/)
 
-
-## Recentes
 ### terça, 08/12, 19:25 · Cena · 📤 publicado
 **The after: house or techno?** (poll)
 
@@ -204,33 +205,4 @@ Full story → hardmag.pt/news/2026-12-07-selfish-love-pedro-cazanovas-2009-port
 </details>
 
 Verificado: caption ok (612 chars, 7 hashtags, 1 mentions) · 4 slide(s) online · video online · story online · website article ok · Instagram accepted the post (with motion cover) · Instagram accepted the story · [ver no Instagram](https://www.instagram.com/hardmag.news/)
-
-### segunda, 07/12, 15:16 · Artistas · 📤 publicado
-**Behind the decks: vinyl or USB?** (poll)
-
-<img src="https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-12-07/2026-12-07-poll-vinyl-vs-usb-1.jpg" width="260">
-
-<details><summary>Legenda</summary>
-
-```
-Hard groove was born on wax. Its 90s sound was loops, tools and three-deck mixing on vinyl, and that's the root of the fast groove wave filling floors today. Now most of those tracks are new digital releases, cut fast and played at tempos where a slipping needle makes the whole room wince.
-
-The case for vinyl: the selector has to commit. You can't carry 4,000 tracks, so every record is a choice, and you can hear it in a mix that breathes and drifts a little.
-
-The case for USB: you get the same skill with fewer limits. Loops, edits, unreleased dubs from last night, and no crate dragged through the queue at the airport.
-
-Somewhere between them, a lot of DJs carry a bag of records and a stick in their back pocket.
-
-Translation: at 6am in Lisbon, the malta on the floor won't see the format. They'll hear whether the blend lands.
-
-A: Vinyl, always
-B: USB, obviously
-C: Mix of both
-D: Only the pista matters
-
-#hardmag #vinyl #djing #hardgroove #fastgroove #techno
-```
-</details>
-
-Verificado: caption ok (968 chars, 6 hashtags, 0 mentions) · 1 slide(s) online · story online · website article ok · Instagram accepted the post · Instagram accepted the story · [ver no Instagram](https://www.instagram.com/hardmag.news/)
 

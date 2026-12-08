@@ -6303,7 +6303,7 @@
     "day": "2026-12-08",
     "slot": "pt-night",
     "at": "2026-12-08T22:26:00.000Z",
-    "status": "ready",
+    "status": "posted",
     "preparedAt": "2026-12-08T14:43:24.024Z",
     "headline": "Magazino's idea becomes RTP Play docuseries",
     "kind": "news",
@@ -6391,6 +6391,8 @@
     "previewFor": "2026-12-08T14:43:24.024Z",
     "previewAt": "2026-12-08T14:44:20.317Z",
     "board": "new",
-    "refreshTried": "2026-12-08T17:41:35.066Z"
+    "refreshTried": "2026-12-08T17:41:35.066Z",
+    "igMediaId": "18489673795115044",
+    "publishedAt": "2026-12-08T22:39:31.504Z"
   }
 ]
