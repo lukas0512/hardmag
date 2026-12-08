@@ -21,6 +21,9 @@ export function nextArtist(lane?: RegExp, minDays = 0): Artist | undefined {
     .filter((a) => !lane || lane.test(a.lane))
     .filter((a) => a.photo)
     .filter((a) => !featured[a.handle] || Date.now() - Date.parse(featured[a.handle]) > minDays * 864e5)
+    // Dropped by the editor in the last day: not again. When this artist was the only one left, every
+    // retry of the slot wrote and reviewed the same spotlight from scratch (five times in one run).
+    .filter((a) => !tried[a.handle] || Date.now() - Date.parse(tried[a.handle]) > 20 * 36e5)
     .sort((a, b) => last(a).slice(0, 10).localeCompare(last(b).slice(0, 10)) || Number(!a.wiki) - Number(!b.wiki))[0];
 }
 
