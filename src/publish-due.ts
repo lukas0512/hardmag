@@ -1,11 +1,13 @@
 // Publishes the queued post whose slot time has come (prepared and validated hours earlier by
 // `npm run prepare`). No writing or rendering here: it only builds the container and publishes,
 // so it takes a minute. Posts not published within PUBLISH_WINDOW_H of their time expire.
+// A post goes out at its time unless the editor dropped it on Telegram (approvals.ts): silence is a yes.
+// What happened to each post is shown back on Telegram by approvals.ts at the end of the run.
 import { spawnSync } from "node:child_process";
 import { CONFIG } from "./config.ts";
 import { loadQueue, saveQueue, PUBLISH_WINDOW_H, tooOld, type QueueItem } from "./queue.ts";
 import { awaitingApproval } from "./approvals.ts";
-import { isManual, sendHandoff, findManualPost, issueClosed, closeIssue, MANUAL_WAIT_H } from "./handoff.ts";
+import { findManualPost, manualDeadline } from "./handoff.ts";
 import { writeQueueReport } from "./queue-status.ts";
 import { publishToInstagram, publishStory } from "./publish.ts";
 import { saveArticle } from "./articles.ts";
@@ -34,8 +36,8 @@ for (const i of q.filter((i) => i.status === "ready" && Date.parse(i.at) <= now 
 }
 // A late guide waits for the morning (09:00 UTC) rather than going out in the middle of the night.
 const heldForMorning = (i: (typeof q)[number]) => i.kind === "agenda" && now - Date.parse(i.at) > PUBLISH_WINDOW_H * 36e5 && new Date(now).getUTCHours() < 9;
-for (const i of q.filter((i) => i.status === "ready" && Date.parse(i.at) <= now && awaitingApproval(i, now))) console.log(`waiting for approval on Telegram: ${i.key}`);
-const due = q.filter((i) => i.status === "ready" && Date.parse(i.at) <= now && !heldForMorning(i) && !awaitingApproval(i, now)).sort((a, b) => Date.parse(a.at) - Date.parse(b.at))[0];
+for (const i of q.filter((i) => i.status === "ready" && Date.parse(i.at) <= now && awaitingApproval(i, now))) console.log(`held for the editor on Telegram: ${i.key}`);
+const due = q.filter((i) => i.status === "ready" && Date.parse(i.at) <= now && !heldForMorning(i) && !awaitingApproval(i, now)).sort((a, b) => Number(Boolean(b.asap)) - Number(Boolean(a.asap)) || Date.parse(a.at) - Date.parse(b.at))[0];
 async function publishStories(i: QueueItem): Promise<string[]> {
   const ids: string[] = [];
   for (const v of i.storyVideos?.length ? i.storyVideos : i.storyUrl ? [i.storyUrl] : []) {
@@ -82,33 +84,31 @@ async function publishNow(i: QueueItem) {
   await publishStories(i);
 }
 
-// Hand-offs waiting on the phone: done when the post shows up on Instagram (or the issue is closed);
-// after MANUAL_WAIT_H we publish it ourselves, without music.
+// Posts the editor took to publish from the phone (📲 on Telegram): done when the post shows up on
+// Instagram; past the deadline we publish it ourselves, without music.
 let handled: QueueItem | undefined;
 for (const i of q.filter((i) => i.status === "manual")) {
   if (dry || !CONFIG.igToken) break;
   const found = await findManualPost(i, i.manualSentAt ?? i.at).catch(() => undefined);
-  if (found || issueClosed(i.issue)) {
-    console.log(`hand-off done: ${i.key} — posted from the phone${found ? ` (${found})` : ""}`);
+  if (found) {
+    console.log(`hand-off done: ${i.key} — posted from the phone (${found})`);
     markPosted(i, found);
     i.manualBy = "phone";
     await publishStories(i);
-    closeIssue(i.issue, "✅ Visto no Instagram. Stories publicados.");
     changed = true;
     handled = i;
-  } else if (now - Date.parse(i.manualSentAt ?? i.at) > MANUAL_WAIT_H * 36e5) {
+  } else if (now > manualDeadline(i)) {
     console.log(`hand-off timed out: ${i.key}, publishing without music`);
     try {
       await publishNow(i);
       i.manualBy = "auto";
-      closeIssue(i.issue, "⏱️ Não apareceu no Instagram a tempo: publiquei eu, sem música.");
     } catch (e) {
       i.error = (e as Error).message.slice(0, 300);
       console.error(`  ✗ publish failed: ${i.error}`);
     }
     changed = true;
     handled = i;
-  } else console.log(`hand-off waiting: ${i.key} (sent ${i.manualSentAt?.slice(11, 16)} UTC)`);
+  } else console.log(`hand-off waiting: ${i.key} (until ${new Date(manualDeadline(i)).toISOString().slice(11, 16)} UTC)`);
 }
 
 if (!due) {
@@ -117,25 +117,18 @@ if (!due) {
   console.log(`publish: ${due.key} — ${due.headline} (planned ${due.at.slice(11, 16)} UTC)`);
   if (dry) {
     console.log("  dry run: not publishing");
-  } else if (isManual(due)) {
-    const r = await sendHandoff(due);
-    console.log(`  📲 sent to the phone: issue #${r.issue ?? "-"}, telegram ${r.telegram ? "yes" : "no"}; music: ${r.music.map((m) => `${m.artist} – ${m.title}`).join(" | ") || "-"}`);
-    if (r.issue || r.telegram) {
-      due.status = "manual";
-      due.manualSentAt = new Date().toISOString();
-      due.issue = r.issue;
-    } else {
-      console.warn("  hand-off couldn't be delivered, publishing now without music");
-      try {
-        await publishNow(due);
-      } catch (e) {
-        due.error = (e as Error).message.slice(0, 300);
-      }
-    }
-    changed = true;
   } else {
     try {
-      await publishNow(due);
+      // Already on Instagram? (posted by hand from the preview, or a run that published and died before
+      // saving.) Then it only needs recording: never the same post twice.
+      const already = due.kind === "today" ? undefined : await findManualPost(due, due.previewAt ?? due.preparedAt).catch(() => undefined);
+      if (already) {
+        console.log(`  already on Instagram (${already}): recording it`);
+        markPosted(due, already);
+        due.manualBy = "phone";
+        await publishStories(due);
+      } else await publishNow(due);
+      due.error = undefined;
     } catch (e) {
       due.error = (e as Error).message.slice(0, 300);
       console.error(`  ✗ publish failed: ${due.error}`);
@@ -158,5 +151,5 @@ if (changed && !dry) {
     }
   }
 }
-if (due && !["posted", "manual"].includes(due.status) && !dry && CONFIG.igToken) process.exitCode = 1;
+if (due && due.status !== "posted" && !dry && CONFIG.igToken) process.exitCode = 1;
 process.exit();

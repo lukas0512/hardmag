@@ -65,7 +65,7 @@ const Ev = z.object({
 const AgendaSchema = z.object({
   lisbon: z.array(Ev).max(8),
   porto: z.array(Ev).max(5),
-  caption: z.string().describe("Instagram caption: a hook line, then 1-2 sentences on the weekend's highlights. No hashtags."),
+  caption: z.string().describe("Instagram caption, 45 words at most: a hook line, then 1-2 sentences on the one or two nights you'd pick and why. No list (we add it), no hashtags, no question."),
   question: z.string().describe("the one thing worth knowing tonight, a fact not a question (unused in the caption)"),
   people: z.array(z.object({ name: z.string() })).describe("every venue in the picks (e.g. Lux Frágil, KØMPLEX, Ministerium, Gare Porto) plus artists and promoters named, so we can tag them"),
   hashtags: z.array(z.string()),
@@ -100,7 +100,7 @@ export async function writeAgenda(mode: "weekend" | "tonight" | "week" = "weeken
     AgendaSchema,
     tonight
       ? `Build HARDMAG's "${mode === "week" ? "This week" : "Tonight"} in Lisbon & Porto" guide: only parties ${when} (evening to the early hours). 3-6 for Lisbon, up to 4 for Porto. Write the caption like a friend telling you where to go ${mode === "week" ? "this week" : "tonight"}: a hook, the one or two nights you'd pick and why, with personality. The rest of these rules still apply:
-We are HARDMAG: our core is fast groove and bouncy (bounce, hard house, hard groove), next to hard techno, with techno and house around them. Be fair: pick on merit, keep the mix varied (different venues and sounds). Use only what is in the listings below (names, venues, times, prices). Times in 24h. Order by day, then time.
+We are HARDMAG: house and techno are our two pillars and weigh the same; fast groove, bouncy (bounce, hard house, hard groove) and hard techno are our signature lanes inside techno. Be fair: pick on merit, keep the mix varied (different venues and sounds). Use only what is in the listings below (names, venues, times, prices). Times in 24h. Order by day, then time.
 
 Shotgun listings ([city] text | link):
 ${shotgun}
@@ -108,8 +108,8 @@ ${shotgun}
 Lux Frágil programme (Lisbon):
 ${lux}`
       : `Build the HARDMAG weekend guide for Lisbon and Porto, ${label} (${from.toISOString().slice(0, 10)} to ${to.toISOString().slice(0, 10)}, Friday to Sunday night).
-We are HARDMAG: our core is fast groove and bouncy (bounce, hard house, hard groove), next to hard techno, with techno and house around them. Be a fair, independent curator: pick on merit (lineup, occasion, sound, value), no venue or promoter gets favours, and keep the mix varied (different venues and sounds, at most 2 nights from the same venue per city). The caption highlights the weekend's strongest nights, whoever runs them; don't build it around one club.
-Pick the best electronic parties (fast groove, bouncy/hard house, hard groove, hard techno, techno, house, minimal; fast groove and bouncy nights first) for a club-literate audience: credible lineups, good venues, anniversaries, special nights. 5-8 for Lisbon, up to 5 for Porto. Skip anything outside those dates, duplicates, kickboxing/wellness gimmicks, pure psytrance/EDM.
+We are HARDMAG: house and techno are our two pillars and weigh the same; fast groove, bouncy (bounce, hard house, hard groove) and hard techno are our signature lanes inside techno. Be a fair, independent curator: pick on merit (lineup, occasion, sound, value), no venue or promoter gets favours, and keep the mix varied (different venues and sounds, at most 2 nights from the same venue per city). The caption highlights the weekend's strongest nights, whoever runs them; don't build it around one club.
+Pick the best electronic parties (house, techno, minimal, fast groove, bouncy/hard house, hard groove, hard techno), with a fair balance between house and techno nights, for a club-literate audience: credible lineups, good venues, anniversaries, special nights. 5-8 for Lisbon, up to 5 for Porto. Skip anything outside those dates, duplicates, kickboxing/wellness gimmicks, pure psytrance/EDM.
 Use only what is in the listings below (names, venues, times, prices). Times in 24h. Order by day, then time.
 
 Shotgun listings ([city] text | link):
@@ -146,7 +146,7 @@ const WeekEv = z.object({
 });
 const WeekSchema = z.object({
   events: z.array(WeekEv).max(28),
-  caption: z.string().describe("hook line, then 1-2 sentences on the picks of the week and why, with personality. No list (we add it), no hashtags, no question."),
+  caption: z.string().describe("45 words at most: a hook line, then 1-2 sentences on the picks and why, with personality. No list (we add it), no hashtags, no question."),
   question: z.string().describe("the one thing worth knowing about this week, a fact not a question, max ~16 words, e.g. 'Fenrick's only Lisbon date this winter is Saturday at KØMPLEX.' Never ask the reader anything."),
   people: z.array(z.object({ name: z.string() })).describe("venues of the picks plus artists and promoters named, so we can tag them"),
   hashtags: z.array(z.string()),
@@ -175,8 +175,8 @@ export async function writeWeek(mode: "week" | "weekend" | "today" = "week", tod
   const out = await askClaudeJson(
     WeekSchema,
     `${mode === "today" ? `Build HARDMAG's "Today in Lisbon & Porto" stories: the electronic parties on ${iso(from)} (${DOW[from.getUTCDay()]}), day parties and nights, listed per city.` : `Build HARDMAG's "This week in Lisbon & Porto": the electronic nights from ${iso(from)} (${DOW[from.getUTCDay()]}) to ${iso(to)} (${DOW[to.getUTCDay()]}), shown day by day and by sound.`}
-We are HARDMAG: our core is fast groove, bouncy and hard techno, with techno, house and minimal around them. Be a fair curator: pick on merit (lineup, occasion, sound, value), keep venues and sounds varied (at most 2 nights per venue per city), no favours.
-Pick ${mode === "today" ? "every good party that day: up to 10 in Lisbon and up to 5 in Porto (fewer is fine on a quiet day; never pad with weak ones)" : mode === "weekend" ? "10-16 nights in total, up to 6 per night" : "14-24 nights in total, spread over the week (every night that has something good), up to 6 per day"}, Lisbon and Porto both covered (about a third in Porto when the listings allow). Fast groove, bouncy and hard techno nights first, then the best techno, house and minimal. Skip duplicates, anything outside those dates, wellness/kickboxing gimmicks, pure psytrance or EDM.
+We are HARDMAG: house and techno are our two pillars and weigh the same; fast groove, bouncy and hard techno are our signature lanes, minimal around them. Be a fair curator: pick on merit (lineup, occasion, sound, value), keep venues and sounds varied (at most 2 nights per venue per city), no favours.
+Pick ${mode === "today" ? "every good party that day: up to 10 in Lisbon and up to 5 in Porto (fewer is fine on a quiet day; never pad with weak ones)" : mode === "weekend" ? "10-16 nights in total, up to 6 per night" : "14-24 nights in total, spread over the week (every night that has something good), up to 6 per day"}, Lisbon and Porto both covered (about a third in Porto when the listings allow). Balance the sounds: the best house nights (deep, disco, afro, minimal) get as much room as the best techno, fast groove, bouncy and hard techno nights. Skip duplicates, anything outside those dates, wellness/kickboxing gimmicks, pure psytrance or EDM.
 Mark ${mode === "today" ? "1-2 picks of the day" : `2-3 picks${mode === "weekend" ? " of the weekend" : " of the week"}`}; the first pick should be the night with the most recognisable headliner. Use only what is in the listings below (names, venues, times, prices). Shotgun lists genres after the price: use them to choose the one main genre.
 
 Shotgun listings ([city] text | link):
@@ -200,11 +200,13 @@ const PollSchema = z.object({
   question: z.string().describe("max ~8 words, punchy, e.g. 'Phones on the dancefloor: yes or no?'"),
   highlight: z.array(z.string()).describe("1-2 words of the question to set in thin italic"),
   options: z.array(z.string()).min(2).max(4).describe("2-4 short options (names or positions), without letters or numbers in front"),
-  caption: z.string().describe("caption: the context that makes the question worth arguing about (a fact, a number, what changed recently), and the strongest case for each side in a line each. Informative, not a request: never ask people to comment, vote, tag or share. Do not list the options (we add them). No hashtags."),
+  context: z.string().describe("1-2 sentences, 35 words at most: what makes this worth arguing about right now (a fact, a number, what changed). Informative, not a request: never ask people to comment, vote, tag or share. No verdict."),
+  cases: z.array(z.object({ side: z.string().describe("the position in 1-3 words, e.g. 'vinyl', 'a ban'"), argument: z.string().describe("its strongest argument in ONE sentence, max 22 words") })).min(2).max(2).describe("the two main sides, argued equally well and at the same length"),
   people: z.array(z.object({ name: z.string() })).describe("artists/clubs among the options, so we can tag them"),
   hashtags: z.array(z.string()),
 });
-export type Poll = z.infer<typeof PollSchema>;
+// caption: built by us from the context and the two cases, so every poll reads the same way.
+export type Poll = z.infer<typeof PollSchema> & { caption: string };
 
 // state/poll-ideas.json: angles we asked for by hand, used first (one per poll), oldest first.
 const IDEAS = path.join(ROOT, "state", "poll-ideas.json");
@@ -215,19 +217,22 @@ export async function writePoll(verifiedNames: string[], angle = ""): Promise<Po
   if (fromIdeas) angle = ideas[0];
   const poll = await askClaudeJson(
     PollSchema,
-    `Create a HARDMAG community poll for our audience in Portugal (fast groove, bouncy, hard techno, techno, house, club culture). It must be a question the scene is genuinely split on, backed by context, so people want to weigh in without being asked.
-Our account is still small, so polls should be things everyone can answer. Angles to rotate (pick one we haven't used recently):
-- Name-free debates (most polls): fast groove or bouncy; bouncy: guilty pleasure or the future; fast groove vs hard techno; hard techno vs groovy techno; vinyl vs USB; phones on the dancefloor; ideal closing time; day party or all-nighter; front row or back of the room; alone or with your crew; the BPM that feels right; earplugs or not; best time to arrive; festival or club; dark room or big lights; Lisbon or Porto for a night out; what makes a perfect closing track; what ruins a night.
+    `Create a HARDMAG community poll for our audience in Portugal (house, techno, fast groove, bouncy, hard techno, club culture). It must be a question the scene is genuinely split on, backed by context, so people want to weigh in without being asked.
+Our account is still small, so polls should be things everyone can answer. Angles to rotate (pick one we haven't used recently, and never a near-copy of a recent one: BPM, fast groove vs X and phones questions have been done to death):
+- Name-free debates (most polls): house or techno for the after; deep house or tech house; disco edits at peak time; Sunday day party with house; classic house records vs new ones; fast groove or bouncy; bouncy: guilty pleasure or the future; fast groove vs hard techno; hard techno vs groovy techno; vinyl vs USB; phones on the dancefloor; ideal closing time; day party or all-nighter; front row or back of the room; alone or with your crew; the BPM that feels right; earplugs or not; best time to arrive; festival or club; dark room or big lights; Lisbon or Porto for a night out; what makes a perfect closing track; what ruins a night.
 - With names (rarely, 3 options only): best club in Lisbon; best club in Porto; best Portuguese festival for electronic music.
 ${angle ? `Use exactly this angle: ${angle}\n` : ""}Recently used topics (avoid): ${used.slice(-12).join(", ") || "none"}.
-Be neutral: options must be a fair, representative set (the names people would actually argue about), never stacked to favour one club, artist or sound. Club polls in Lisbon should cover the main rooms across sounds (e.g. KØMPLEX, Lux Frágil, Ministerium, Planeta Manas). Mix angles: most about fast groove, bouncy and hard techno, others about techno, house and club culture in general. Never hint at a preferred answer.
+Be neutral: options must be a fair, representative set (the names people would actually argue about), never stacked to favour one club, artist or sound. Club polls in Lisbon should cover the main rooms across sounds (e.g. KØMPLEX, Lux Frágil, Ministerium, Planeta Manas). Mix angles: house, techno and club culture in general as much as fast groove, bouncy and hard techno. A poll carries no take from us: never hint at a preferred answer, in the context or in the cases.
+Keep it short: the whole caption is the context plus one sentence per side. No middle-ground paragraph, no closing line.
 Rules: when options are people, clubs or festivals, use only names from this verified list (exact spelling): ${verifiedNames.join(", ")}. Otherwise 3-4 short options (2-4 words each). Keep it respectful: celebrate, don't mock anyone.`,
   );
-  if (poll && poll.options.length === 1) poll.options = [];
-  if (poll) poll.options = poll.options.map((o) => o.replace(/^\s*[A-Ea-e1-5][).:\-]\s*/, "").trim());
-  if (poll && fromIdeas) fs.writeFileSync(IDEAS, JSON.stringify(ideas.slice(1), null, 2) + "\n");
-  if (poll) fs.writeFileSync(POLLS, JSON.stringify([...used, poll.topic].slice(-50), null, 2) + "\n");
-  return poll;
+  if (!poll) return null;
+  if (poll.options.length === 1) poll.options = [];
+  poll.options = poll.options.map((o) => o.replace(/^\s*[A-Ea-e1-5][).:\-]\s*/, "").trim());
+  const caption = `${poll.context.trim()}\n\n${poll.cases.map((c) => `The case for ${c.side.trim().replace(/^the case for\s+/i, "")}: ${c.argument.trim()}`).join("\n")}`;
+  if (fromIdeas) fs.writeFileSync(IDEAS, JSON.stringify(ideas.slice(1), null, 2) + "\n");
+  fs.writeFileSync(POLLS, JSON.stringify([...used, poll.topic].slice(-50), null, 2) + "\n");
+  return { ...poll, caption };
 }
 
 /* ---------- Shotgun pages: event image, artists and venues with their own Instagram links ---------- */

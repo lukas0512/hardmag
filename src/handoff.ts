@@ -1,22 +1,19 @@
-// Hand-off for posts that should go out with music from Instagram's own library (trending audio).
-// The API can't pick library music and copyrighted audio baked into our video gets muted, so for these
-// posts we don't publish: at the slot time we send the ready post (files, caption, 3 matching music
-// suggestions) to the phone, as a GitHub issue (push from the GitHub app) and on Telegram when set up.
-// The post is then considered done when it shows up on our Instagram (same caption opening) or the
-// issue is closed. If nothing happens within MANUAL_WAIT_H, it goes out automatically without music.
-import { spawnSync } from "node:child_process";
+// Hand-off: a post the editor chose to publish from the phone (📲 on its Telegram preview), to add music
+// from Instagram's own library. The API can't pick library music and copyrighted audio baked into our
+// video gets muted, so this is the only way a post gets trending audio.
+// It is opt-in per post. It used to be automatic for whole kinds of post, which held every one of them
+// back for hours waiting for a phone that (in practice) never posted them.
+// When asked: the files, the caption on its own (to copy) and 3 matching music suggestions go to the
+// chat. The post is done when it shows up on our Instagram (same caption opening); if it hasn't by
+// MANUAL_WAIT_H after its time, it goes out automatically, without music.
 import { z } from "zod";
 import { CONFIG } from "./config.ts";
 import { askClaudeJson } from "./write.ts";
 import type { QueueItem } from "./queue.ts";
 
-export const MANUAL_WAIT_H = Number(process.env.MANUAL_WAIT_H || 2);
-// Which kinds go through the phone. Default: the guides. "all" sends everything; "" turns it off.
-const KINDS = (process.env.MANUAL_KINDS ?? "agenda").split(",").map((s) => s.trim()).filter(Boolean);
-export const isManual = (i: QueueItem) => KINDS.includes("all") || KINDS.includes(i.kind);
-
-const owner = () => (process.env.GITHUB_REPOSITORY || CONFIG.mediaRepo || "").split("/")[0];
-const repo = () => process.env.GITHUB_REPOSITORY || CONFIG.mediaRepo;
+export const MANUAL_WAIT_H = Number(process.env.MANUAL_WAIT_H || 1);
+/** Until when a post taken to the phone is left alone: its time (or the moment it was taken, if later) plus the wait. */
+export const manualDeadline = (i: QueueItem) => Math.max(Date.parse(i.at), Date.parse(i.manualSentAt ?? i.at)) + MANUAL_WAIT_H * 36e5;
 
 /* ---------- music suggestions ---------- */
 
@@ -46,31 +43,7 @@ Caption opening: ${i.caption.slice(0, 600)}`,
 
 /* ---------- delivery ---------- */
 
-const hhmm = (iso: string) => new Date(iso).toLocaleTimeString("pt-PT", { timeZone: "Europe/Lisbon", hour: "2-digit", minute: "2-digit" });
-
-function body(i: QueueItem, music: Suggestion[], deadline: string, test: boolean) {
-  const files = [...(i.videoUrl ? [`- Capa animada (vídeo): ${i.videoUrl}`] : []), ...i.urls.slice(i.videoUrl ? 1 : 0).map((u, n) => `- Slide ${n + (i.videoUrl ? 2 : 1)}: ${u}`)];
-  return `@${owner()} ${test ? "**TESTE**: isto é só um ensaio, não publiques.\n\n" : ""}Post pronto para publicares com música do Instagram.
-
-**1. Guarda os ficheiros** (abre cada link e guarda no telemóvel, por esta ordem):
-${files.join("\n")}
-
-**2. Música** (procura no ecrã de música do Instagram e escolhe a que estiver lá):
-${music.length ? music.map((m, n) => `${n + 1}. **${m.artist} – ${m.title}** (${m.why})`).join("\n") : "- (sem sugestões desta vez: escolhe um techno/house em alta que combine)"}
-
-**3. Legenda** (copia tudo):
-\`\`\`
-${i.caption}
-\`\`\`
-${i.slideHandles?.some((s) => s.length) ? `\nMarcações nas fotos (opcional, a legenda já menciona): ${[...new Set(i.slideHandles.flat())].map((h) => "@" + h).join(" ")}\n` : ""}
-**4. Publica.** Eu dou conta sozinho quando o post aparecer no Instagram e publico os stories a seguir. Se até às **${deadline}** não aparecer nada, publico eu sem música.`;
-}
-
-function gh(args: string[], input?: string) {
-  const r = spawnSync("gh", args, { encoding: "utf8", input });
-  if (r.status !== 0) throw new Error(`gh ${args.slice(0, 2).join(" ")}: ${r.stderr.slice(0, 200)}`);
-  return r.stdout.trim();
-}
+const hhmm = (iso: string | number) => new Date(iso).toLocaleTimeString("pt-PT", { timeZone: "Europe/Lisbon", hour: "2-digit", minute: "2-digit" });
 
 export async function telegram(method: string, payload: Record<string, unknown>) {
   const token = process.env.TELEGRAM_BOT_TOKEN;
@@ -90,7 +63,7 @@ export async function sendAlbum(items: { type: "video" | "photo"; url: string }[
     if (!r.ok) throw new Error(`download ${it.url}: ${r.status}`);
     const name = `f${n}.${it.type === "video" ? "mp4" : "jpg"}`;
     form.set(name, new Blob([await r.arrayBuffer()], { type: it.type === "video" ? "video/mp4" : "image/jpeg" }), name);
-    media.push({ type: it.type, media: `attach://${name}`, ...(it.type === "video" ? { supports_streaming: true } : {}), ...(n === 0 && caption ? { caption } : {}) });
+    media.push({ type: it.type, media: `attach://${name}`, ...(it.type === "video" ? { supports_streaming: true } : {}), ...(n === 0 && caption ? { caption: caption.slice(0, 1024) } : {}) });
   }
   form.set("media", JSON.stringify(media));
   const res = await fetch(`https://api.telegram.org/bot${process.env.TELEGRAM_BOT_TOKEN}/sendMediaGroup`, { method: "POST", body: form });
@@ -98,43 +71,24 @@ export async function sendAlbum(items: { type: "video" | "photo"; url: string }[
   if (!j.ok) throw new Error(`telegram sendMediaGroup: ${j.description}`);
 }
 
-async function sendTelegram(i: QueueItem, music: Suggestion[], deadline: string, issueUrl: string, test: boolean) {
+/** Sends the post to the chat ready to publish by hand: files, music, and the caption alone (tap to copy). */
+export async function sendHandoff(i: QueueItem, test = false): Promise<{ telegram: boolean; music: Suggestion[] }> {
   const chat_id = process.env.TELEGRAM_CHAT_ID;
-  if (!process.env.TELEGRAM_BOT_TOKEN || !chat_id) return false;
+  if (!process.env.TELEGRAM_BOT_TOKEN || !chat_id) return { telegram: false, music: [] };
+  const music = await suggestMusic(i).catch(() => []);
   const items = [...(i.videoUrl ? [{ type: "video" as const, url: i.videoUrl }] : []), ...i.urls.slice(i.videoUrl ? 1 : 0).map((url) => ({ type: "photo" as const, url }))];
   try {
-    await sendAlbum(items);
+    await sendAlbum(items, "Guarda estes ficheiros, por esta ordem");
   } catch (e) {
-    console.warn(`  telegram album failed (${(e as Error).message}), sending links only`);
+    console.warn(`  telegram album failed (${(e as Error).message})`);
   }
   await telegram("sendMessage", {
     chat_id,
     disable_web_page_preview: true,
-    text: `${test ? "🧪 TESTE (não publicar)\n\n" : ""}📲 ${i.headline}\n\n🎵 Música:\n${music.map((m, n) => `${n + 1}. ${m.artist} – ${m.title} (${m.why})`).join("\n") || "escolhe um techno/house em alta"}\n\nGuarda o álbum acima pela ordem, escolhe a música no Instagram e cola a legenda da mensagem seguinte. Se até às ${deadline} não publicares, publico eu sem música.\n${issueUrl}`,
+    text: `${test ? "🧪 TESTE (não publicar)\n\n" : ""}📲 ${i.headline}\n\n🎵 Música (procura no Instagram):\n${music.map((m, n) => `${n + 1}. ${m.artist} – ${m.title} (${m.why})`).join("\n") || "escolhe um techno/house em alta que combine"}\n\nA legenda vai na mensagem seguinte: toca nela para copiar. Dou conta sozinho quando o post aparecer no Instagram e publico os stories a seguir. Se até às ${hhmm(test ? Date.now() + MANUAL_WAIT_H * 36e5 : manualDeadline({ ...i, manualSentAt: new Date().toISOString() }))} não aparecer, publico eu sem música.`,
   });
-  await telegram("sendMessage", { chat_id, text: i.caption.slice(0, 4096) });
-  return true;
-}
-
-/** Sends the hand-off. Returns the issue number. */
-export async function sendHandoff(i: QueueItem, test = false): Promise<{ issue?: number; telegram: boolean; music: Suggestion[] }> {
-  const music = await suggestMusic(i);
-  const deadline = hhmm(new Date(Date.now() + MANUAL_WAIT_H * 36e5).toISOString());
-  let issue: number | undefined;
-  let url = "";
-  try {
-    url = gh(["issue", "create", "-R", repo(), "--title", `${test ? "[TESTE] " : ""}📲 Publicar com música: ${i.headline}`, "--body-file", "-"], body(i, music, deadline, test));
-    issue = Number(url.split("/").pop());
-  } catch (e) {
-    console.warn(`  issue failed: ${(e as Error).message}`);
-  }
-  let tg = false;
-  try {
-    tg = await sendTelegram(i, music, deadline, url, test);
-  } catch (e) {
-    console.warn(`  telegram failed: ${(e as Error).message}`);
-  }
-  return { issue, telegram: tg, music };
+  await telegram("sendMessage", { chat_id, text: i.caption.slice(0, 4096), entities: [{ type: "pre", offset: 0, length: i.caption.slice(0, 4096).length }] }); // JS counts UTF-16 units, like Telegram
+  return { telegram: true, music };
 }
 
 /* ---------- was it posted? ---------- */
@@ -150,22 +104,6 @@ export async function findManualPost(i: QueueItem, since: string): Promise<strin
   return j.data?.find((m) => Date.parse(m.timestamp) >= Date.parse(since) - 6e4 && norm(m.caption ?? "") === want)?.id;
 }
 
-export function issueClosed(n?: number) {
-  if (!n) return false;
-  try {
-    return gh(["issue", "view", String(n), "-R", repo(), "--json", "state", "-q", ".state"]) === "CLOSED";
-  } catch {
-    return false;
-  }
-}
-
-export function closeIssue(n: number | undefined, comment: string) {
-  if (!n) return;
-  try {
-    gh(["issue", "close", String(n), "-R", repo(), "--comment", comment]);
-  } catch {}
-}
-
 // Manual test: node src/handoff.ts --test <queue key> (sends a [TESTE] hand-off for that post, changes nothing).
 if (process.argv[1]?.endsWith("handoff.ts") && process.argv.includes("--test")) {
   const { loadQueue } = await import("./queue.ts");
@@ -174,6 +112,6 @@ if (process.argv[1]?.endsWith("handoff.ts") && process.argv.includes("--test")) 
   const item = q.filter((i) => !key || i.key === key).filter((i) => i.status !== "failed").pop();
   if (!item) throw new Error(`no queue item ${key}`);
   const r = await sendHandoff(item, true);
-  console.log(`test hand-off for ${item.key}: issue #${r.issue ?? "-"}, telegram ${r.telegram ? "sent" : "not set up"}`);
+  console.log(`test hand-off for ${item.key}: telegram ${r.telegram ? "sent" : "not set up"}`);
   console.log(r.music.map((m) => `  🎵 ${m.artist} – ${m.title} (${m.why})`).join("\n"));
 }

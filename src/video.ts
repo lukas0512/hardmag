@@ -37,7 +37,7 @@ export async function renderCoverVideo(p: PostContent, total: number, outDir: st
     const photo =
       `[0:v]scale=2160:-2:flags=lanczos,zoompan=z='1+0.08*on/${frames}':d=${frames}:` +
       `x='iw/2-(iw/zoom/2)':y='ih/2-(ih/zoom/2)':s=1080x${h}:fps=${FPS},` +
-      `eq=contrast=1.05:saturation=0.9,pad=1080:1350:0:0:color=0x0b0b0c[bg];` +
+      `pad=1080:1350:0:0:color=0x0b0b0c[bg];` + // no colour change here: the photo already carries the finish (photo.ts)
       `[1:v]format=rgba[ov];[bg][ov]overlay=0:0:format=auto,format=yuv420p[v]`;
     const r = spawnSync(
       "ffmpeg",

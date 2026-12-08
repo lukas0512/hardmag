@@ -111,7 +111,7 @@ export async function fetchStories(firstSeen: Record<string, string> = {}): Prom
 
 /* ---------- Article page: text + og:image ---------- */
 
-export type Article = { text: string; ogImage?: string };
+export type Article = { text: string; ogImage?: string; images?: string[] };
 
 export async function fetchArticle(url: string): Promise<Article> {
   try {
@@ -128,7 +128,16 @@ export async function fetchArticle(url: string): Promise<Article> {
     const paras = [...body.matchAll(/<p[^>]*>([\s\S]*?)<\/p>/gi)]
       .map((m) => strip(m[1]))
       .filter((t) => t.length > 60);
-    return { text: paras.join("\n").slice(0, 7000), ogImage: decodeEntities(meta("og:image") || meta("twitter:image") || "") || undefined };
+    // Photos inside the article body: often the clean, full-size original of a branded og:image social card.
+    const inArticle = body !== html; // whole-page images are mostly ads and related-story thumbnails
+    const images = !inArticle ? [] : [...body.matchAll(/<img\b[^>]*>/gi)].map((m) => {
+      const tag = m[0];
+      const attr = (n: string) => tag.match(new RegExp(`\\s${n}=["']([^"']+)`, "i"))?.[1];
+      const set = attr("srcset") || attr("data-srcset");
+      const best = set?.split(",").map((x) => x.trim().split(/\s+/)).sort((a, b) => parseInt(b[1] ?? "0") - parseInt(a[1] ?? "0"))[0]?.[0];
+      return decodeEntities(best || attr("data-src") || attr("src") || "");
+    }).filter((u) => /^https?:\/\//.test(u) && !/logo|avatar|icon|sprite|placeholder|gravatar|\.svg|\.gif/i.test(u));
+    return { text: paras.join("\n").slice(0, 7000), ogImage: decodeEntities(meta("og:image") || meta("twitter:image") || "") || undefined, images: [...new Set(images)].slice(0, 4) };
   } catch (e) {
     console.warn(`  [article] fetch failed: ${(e as Error).message}`);
     return { text: "" };
@@ -161,4 +170,45 @@ export async function downloadImage(url: string, name: string): Promise<string |
     console.warn(`  [img] download failed: ${(e as Error).message}`);
     return;
   }
+}
+
+/* ---------- Best photo: biggest clean version among the candidates ---------- */
+
+// Full-size variants of a resized image URL (WordPress "-1200x630" suffixes, wp.com/Jetpack resize params).
+export function upgradeUrl(url: string): string[] {
+  const out: string[] = [];
+  const wp = url.replace(/-\d{2,4}x\d{2,4}(?=\.(?:jpe?g|png|webp)(?:$|\?))/i, "");
+  if (wp !== url) out.push(wp);
+  try {
+    const u = new URL(url);
+    if (/(^|\.)wp\.com$/.test(u.hostname) || u.searchParams.has("resize") || u.searchParams.has("fit")) {
+      for (const k of ["resize", "fit", "w", "h", "crop"]) u.searchParams.delete(k);
+      if (u.toString() !== url) out.push(u.toString());
+    }
+  } catch {}
+  return [...out, url];
+}
+
+// Downloads up to `max` candidates (full-size variants first) and keeps the one with the most pixels.
+// A branded social card (logo baked in, 1200x630) usually loses to the original photo in the article.
+export async function downloadBest(urls: (string | undefined)[], name: string, max = 4): Promise<string | undefined> {
+  const tried = new Set<string>();
+  let best: { file: string; px: number } | undefined;
+  let n = 0;
+  for (const raw of urls) {
+    if (!raw || n >= max) continue;
+    for (const url of upgradeUrl(raw.replace(/&amp;/g, "&"))) {
+      if (tried.has(url)) continue;
+      tried.add(url);
+      const file = await downloadImage(url, `${name}-${tried.size}`);
+      if (!file) continue;
+      n++;
+      const { width = 0, height = 0 } = imageSize(fs.readFileSync(file));
+      if (width / height > 2.2 || height / width > 2) break; // banners and strips
+      // The first candidate (og:image) wins unless another is clearly bigger.
+      if (!best || width * height > best.px * 1.5) best = { file, px: width * height };
+      break; // got this candidate's biggest variant
+    }
+  }
+  return best?.file;
 }

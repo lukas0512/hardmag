@@ -4,11 +4,11 @@ import fs from "node:fs";
 import { spawnSync } from "node:child_process";
 import path from "node:path";
 import { CONFIG, PATHS, BRAND, ROOT } from "./config.ts";
-import { fetchStories, fetchArticle, downloadImage, type Story } from "./fetch.ts";
-import { pickStories, writePost, reviewPost, rewritePost, writeSpotlight, writeCuriosity, buildCaption, hasClaude, type WrittenPost } from "./write.ts";
+import { fetchStories, fetchArticle, downloadImage, downloadBest, type Story } from "./fetch.ts";
+import { pickStories, writePost, reviewPost, rewritePost, writeSpotlight, writeCuriosity, buildCaption, lengthProblems, hasClaude, type WrittenPost } from "./write.ts";
 import { postSlides, agendaCover, agendaList, pollCover, storyFrame, weekBoard, weekGenres, weekDay, weekSave, type PostContent, type Slide, type WeekItem } from "./templates.ts";
 import { writeAgenda, agendaSlidesData, writePoll, writeWeek, dayLabel, GENRES, shotgunDetails, shotgunPortrait } from "./formats.ts";
-import { preparePhoto } from "./photo.ts";
+import { preparePhoto, prepareBanner } from "./photo.ts";
 import { wikiPhoto, libraryPhoto } from "./library.ts";
 import { scoutStories } from "./scout.ts";
 import { renderCoverVideo, renderAnimation, STORY_BEATS } from "./video.ts";
@@ -36,18 +36,18 @@ const radar = args.includes("--radar");
 const RADAR_PT_MIN_HEAT = Number(process.env.RADAR_PT_MIN_HEAT ?? 8);
 const RADAR_GLOBAL_MIN_HEAT = Number(process.env.RADAR_GLOBAL_MIN_HEAT ?? 10);
 // Portugal first in everything: a story from abroad only goes out when it's this hot (1-10).
-const GLOBAL_MIN_HEAT = Number(process.env.GLOBAL_MIN_HEAT ?? 9);
+const GLOBAL_MIN_HEAT = Number(process.env.GLOBAL_MIN_HEAT ?? 8);
 const RADAR_DAILY_MAX = Number(process.env.RADAR_DAILY_MAX ?? 7); // 5 scheduled + up to 2 breaking
 const RADAR_GAP_MIN = Number(process.env.RADAR_GAP_MIN ?? 75);
 // --slot NAME: daily themed slot (one theme per post, so the feed covers every niche).
 const SLOTS: Record<string, string> = {
   lisbon: "Lisbon & Portugal: Portuguese clubs, DJs, producers, labels, festivals, nightlife policy. A Portuguese-language source story is ideal.",
-  club: "Hard techno and club culture: hard techno artists and parties, techno and house scenes, clubs, festivals, lineups.",
+  club: "House, techno and club culture: house and techno artists, labels and parties, hard techno and fast groove, clubs, festivals, lineups.",
   tech: "AI, technology and the industry: AI in music, production tools and gear, streaming and royalties, and the debates the scene is having right now.",
   artists: "Artists: news about a specific DJ or producer (new release, big set, statement, milestone, viral moment) that the artist would want to share.",
   // Portugal focus (current schedule: 3 posts a day)
   "pt-news": "Portugal first: news from Lisbon, Porto and the rest of Portugal (clubs, festivals, nightlife policy, venues opening or closing, the scene). A Portuguese-language source story is ideal.",
-  "pt-artists": "Portuguese artists, DJs, producers, labels and clubs: releases, gigs, milestones, achievements abroad. If no Portuguese story is worth it, an international artist with a Portugal date or link.",
+  "pt-artists": "Portuguese artists, DJs, producers, labels and clubs, house as much as techno: releases, gigs, milestones, achievements abroad. If no Portuguese story is worth it, an international artist with a Portugal date or link.",
   "pt-midday": "Portugal first, lunchtime: fresh Portuguese scene news (lineups announced, parties, clubs, festivals, Portuguese artists' releases and gigs). The day's second look at what's happening.",
   "pt-night": "For the night crowd in Portugal: what's on and what's coming (lineups, party and festival announcements, club news in Lisbon and Porto), Portuguese artists' news, or the scene story people will talk about on the way out.",
   "pt-scene": "What matters to ravers in Portugal tonight: Portuguese scene news (parties, clubs, lineups, festivals, Portuguese artists). From abroad only something with a Portugal angle (artists touring Portugal, festivals with Portuguese dates) or so big the Portuguese scene is talking about it.",
@@ -124,7 +124,7 @@ async function enqueue(p: { kind: QueueItem["kind"]; files: string[]; video?: st
   const cta = { poll: ["The debate", "Both sides in our latest post"], agenda: p.article.slot === "week" ? ["Your week", "Day by day, by sound · latest post"] : p.article.slot === "tonight" ? ["Tonight", "Where to go · latest post"] : ["Your weekend", "Full guide on our latest post"] }[p.kind as "poll" | "agenda"] ?? ["New on HARDMAG", "Swipe the post · full story on hardmag.pt"];
   let storyUrl: string | undefined;
   try {
-    const [storyFile] = await renderSlides([storyFrame(path.resolve(p.files[0]), p.article.slug, p.article.issue, p.kind === "spotlight" ? "Spotlight" : p.kind === "poll" ? "Poll" : p.kind === "agenda" ? (p.article.slot === "week" ? "This week" : p.article.slot === "tonight" ? "Tonight" : "Weekend guide") : "News", cta[0], cta[1])], path.dirname(p.files[0]));
+    const [storyFile] = await renderSlides([storyFrame(path.resolve(p.files[0]), p.article.slug, p.article.issue, p.kind === "spotlight" ? "Feature" : p.kind === "poll" ? "Debate" : p.kind === "agenda" ? (p.article.slot === "week" ? "This week" : p.article.slot === "tonight" ? "Tonight" : "This weekend") : "News", cta[0], cta[1])], path.dirname(p.files[0]));
     storyUrl = await hostImage(storyFile);
   } catch (e) {
     console.warn(`  [story] ${(e as Error).message.slice(0, 120)}`);
@@ -141,7 +141,10 @@ async function enqueue(p: { kind: QueueItem["kind"]; files: string[]; video?: st
     item.error = (e as Error).message.slice(0, 300);
     console.error(`  ✗ validation failed: ${item.error}`);
   }
-  const q = loadQueue().filter((i) => !(i.key === item.key && i.status === "ready"));
+  const all = loadQueue();
+  // A fresher story taking the slot: its preview on Telegram points back at the one it replaced.
+  item.replaces = all.find((i) => i.key === item.key && i.status === "ready")?.previewMsgId;
+  const q = all.filter((i) => !(i.key === item.key && i.status === "ready"));
   q.push(item);
   saveQueue(q);
   writeQueueReport();
@@ -158,8 +161,10 @@ const state = loadState();
 const postedTitles = new Set(state.posted.map((p) => normTitle(p.title)));
 const postedUrls = new Set(state.posted.map((p) => p.url));
 // Stories already waiting in the queue count as taken, so two slots never get the same story.
-const queued = loadQueue().filter((i) => i.status === "ready");
-for (const i of queued) {
+const queued = loadQueue().filter((i) => i.status === "ready" || i.status === "manual");
+// A story the editor turned down on Telegram (🔁 / 🗑) is never offered again.
+const turnedDown = loadQueue().filter((i) => i.approval === "rejected");
+for (const i of [...queued, ...turnedDown]) {
   postedUrls.add(i.posted.url);
   postedTitles.add(normTitle(i.posted.title));
 }
@@ -222,7 +227,16 @@ const fmtArg = args.indexOf("--format");
 const weekday = (prepareDay ? new Date(`${prepareDay}T12:00:00Z`) : new Date()).getUTCDay();
 // Thursday night: the weekend guide. Friday and Saturday evening: what's on tonight. Sun-Thu evening: a poll.
 // Monday midday: the week's parties (Mon-Thu).
-const format0 = refresh ? "" : fmtArg >= 0 ? args[fmtArg + 1] : slot === "pt-midday" && weekday === 1 ? "week" : slot === "pt-night" && weekday === 4 ? "agenda" : slot === "pt-scene" && [5, 6].includes(weekday) ? "tonight" : slot === "pt-scene" && [0, 2].includes(weekday) ? "poll" : "";
+// The week guide is the post people save: if Monday's didn't go out (e.g. it failed), Tuesday midday tries again.
+const weekGuideOut = (() => {
+  const d0 = prepareDay ? new Date(`${prepareDay}T12:00:00Z`) : new Date();
+  const monday = new Date(d0.getTime() - ((d0.getUTCDay() + 6) % 7) * 864e5).toISOString().slice(0, 10);
+  return state.posted.some((p) => p.id?.startsWith("week-") && p.id.slice(5) >= monday) || loadQueue().some((i) => i.article?.slot === "week" && i.day >= monday && ["ready", "posted", "manual"].includes(i.status));
+})();
+// Wednesday evening: what's on tonight too (midweek is when house and techno nights get missed).
+// The fallback runs (--any, --last) come after a guide that could not be built: they go straight to
+// news instead of scraping Shotgun again (three failed scrapes cost minutes on every attempt).
+const format0 = refresh ? "" : fmtArg >= 0 ? args[fmtArg + 1] : anyStory ? "" : slot === "pt-midday" && (weekday === 1 || (weekday === 2 && !weekGuideOut)) ? "week" : slot === "pt-night" && weekday === 4 ? "agenda" : slot === "pt-scene" && [3, 5, 6].includes(weekday) ? "tonight" : slot === "pt-scene" && [0, 2].includes(weekday) ? "poll" : "";
 // A guide that already went out today (posted by hand earlier) isn't made twice: the slot takes news instead.
 const guideDone = ["week", "agenda"].includes(format0) && state.posted.some((p) => p.id === `${format0}-${prepareDay || new Date().toISOString().slice(0, 10)}`);
 if (guideDone) console.log(`${format0}: already posted today, this slot takes news`);
@@ -296,6 +310,7 @@ if (format && !tip) {
       if (coverNight.city === "Porto") pages.reverse();
       const total = 2 + nights.length + 1;
       const picks = items.filter((e) => e.pick).length;
+      if (coverPhoto) coverPhoto = (await prepareBanner(coverPhoto)) ?? coverPhoto;
       slides.push(weekBoard(slug, T, w.label, pages, items.length, picks, total, issue, new Date(), coverPhoto));
       slides.push(weekGenres(slug, groups, issue, new Date(), 2, total, T));
       nights.forEach(([d, xs]) => slides.push(weekDay(slug, d, xs.slice(0, 7), issue, new Date(), slides.length + 1, total, T)));
@@ -317,9 +332,16 @@ if (format && !tip) {
       const ordered = [...items].sort((x, y) => Number(!x.pick) - Number(!y.pick));
       const withAt = new Map(ordered.map((e) => [e, at(e)]));
       const line = (e: WeekItem) => `${e.pick ? "★ " : ""}${e.time} · ${e.headliner || e.name}${e.support?.length ? ` w/ ${e.support.slice(0, 3).join(", ")}` : ""}${e.party ? ` (${e.party})` : ""} @ ${e.venue} · ${e.genre.toLowerCase()}${e.price ? ` (${e.price})` : ""}${withAt.get(e) ?? ""}`;
-      const lines = nights
-        .map(([d, xs]) => `\n\n${d}${["Lisbon", "Porto"].map((c) => { const ys = xs.filter((e) => (e.city === "Porto" ? "Porto" : "Lisbon") === c); return ys.length ? `\n${c.toUpperCase()}\n${ys.map(line).join("\n")}` : ""; }).join("")}`)
+      // Short form when the full list doesn't fit Instagram's 2200 characters: no support acts, no prices,
+      // then only our picks and the first nights of each day (the slides carry the full list).
+      const short = (e: WeekItem) => `${e.pick ? "★ " : ""}${e.time} · ${e.headliner || e.name} @ ${e.venue}${withAt.get(e) ?? ""}`;
+      const build = (fmt: (e: WeekItem) => string, perDay = 99) => nights
+        .map(([d, xs]) => `\n\n${d}${["Lisbon", "Porto"].map((c) => { const ys = xs.filter((e) => (e.city === "Porto" ? "Porto" : "Lisbon") === c).filter((e, i) => e.pick || i < perDay); return ys.length ? `\n${c.toUpperCase()}\n${ys.map(fmt).join("\n")}` : ""; }).join("")}`)
         .join("");
+      const tail = 420; // tags line and hashtags added later
+      const fixed = w.caption.trim().length + 300;
+      const lines = [build(line), build(short), build(short, 3), build(short, 2), build(short, 1)].find((x) => x.length + fixed + tail <= 2200) ?? build(short, 1);
+      if (lines !== build(line)) console.log("  caption: short list (full one is on the slides)");
       const onCover = coverPhoto ? `\n\nOn the cover: ${coverNight.headliner}, ${coverNight.day} at ${coverNight.venue} (${coverNight.name}).` : "";
       coverTrack = pickTrack([coverNight.headliner ?? "", ...items.filter((e) => e.pick).map((e) => e.headliner ?? "")], [coverNight.genre, ...items.filter((e) => e.pick).map((e) => e.genre)], slug);
       if (coverTrack) console.log(`  music: ${trackCredit(coverTrack)}`);
@@ -338,8 +360,9 @@ if (format && !tip) {
       kicker = tonight ? "TONIGHT" : "WEEKEND GUIDE";
       headline = tonight ? `Tonight in Lisbon & Porto, ${a.label}` : `Weekend guide: Lisbon & Porto, ${a.label}`;
       const real = await libraryPhoto(slug, ["crowd", "dancefloor", "club"]);
+      const shot = real ? await preparePhoto(real.file) : undefined;
       if (real) agendaCredit = real.credit;
-      slides.push(agendaCover(slug, tonight ? `Where to go <span class="hl">tonight</span>` : `Lisbon &amp; Porto <span class="hl">this weekend</span>`, `${a.label} · ${a.lisbon.length + a.porto.length} parties worth your night`, tonight ? "Tonight" : "Weekend guide", issue, new Date(), total, real?.file));
+      slides.push(agendaCover(slug, tonight ? `Where to go <span class="hl">tonight</span>` : `Lisbon &amp; Porto <span class="hl">this weekend</span>`, `${a.label} · ${a.lisbon.length + a.porto.length} parties worth your night`, tonight ? "Tonight" : "Weekend guide", issue, new Date(), total, shot?.file ?? real?.file, shot ? { top: shot.top, bottom: shot.bottom } : undefined));
       parts.lisbon.forEach((items, i) => slides.push(agendaList(slug, parts.lisbon.length > 1 ? `Lisbon <span class="hl">${i + 1}/${parts.lisbon.length}</span>` : "Lisbon", items, issue, new Date(), slides.length + 1, total, tonight ? "Tonight" : "Weekend")));
       if (parts.porto.length) slides.push(agendaList(slug, "Porto", parts.porto, issue, new Date(), slides.length + 1, total, tonight ? "Tonight" : "Weekend"));
       const list = (city: string, xs: typeof a.lisbon) => xs.length ? `\n\n${city.toUpperCase()}\n${xs.map((e) => `${e.day} ${e.time} · ${e.name} @ ${e.venue}${e.price ? ` (${e.price})` : ""}`).join("\n")}` : "";
@@ -360,7 +383,7 @@ if (format && !tip) {
       const real = await libraryPhoto(slug, ["crowd", "dancefloor", "club"]);
       const prepared = real ? await preparePhoto(real.file) : undefined;
       if (real) console.log(`  poll photo: ${real.credit}`);
-      slides = [pollCover(slug, pl.question, pl.highlight, pl.options, issue, new Date(), prepared?.mode === "bleed" ? prepared.file : real?.file)];
+      slides = [pollCover(slug, pl.question, pl.highlight, pl.options, issue, new Date(), prepared?.file ?? real?.file, prepared ? { top: prepared.top, bottom: prepared.bottom } : undefined)];
       caption = pl.options.length
         ? `${pl.caption.trim()}\n\n${pl.options.map((o, i) => `${String.fromCharCode(65 + i)}: ${o}`).join("\n")}`
         : pl.caption.trim();
@@ -374,7 +397,11 @@ if (format && !tip) {
     const slug = slides[0].name.replace(/-1$/, "");
     const tags = resolveTags(people);
     const tagLine = tags.length ? `\n\n${tags.map((t) => "@" + t.username).join(" ")}` : "";
-    const fullCaption = `${caption}${tagLine}\n\n${[...new Set(hashtags.map((h) => h.replace(/^#/, "").toLowerCase()))].slice(0, 6).map((h) => "#" + h).join(" ")}`;
+    const tagsLine = `\n\n${[...new Set(hashtags.map((h) => h.replace(/^#/, "").toLowerCase()))].slice(0, 6).map((h) => "#" + h).join(" ")}`;
+    // Never let a guide fail on Instagram's 2200-character limit: drop the tag line, then the hashtags.
+    let fullCaption = `${caption}${tagLine}${tagsLine}`;
+    if (fullCaption.length > 2200) fullCaption = `${caption}${tagsLine}`;
+    if (fullCaption.length > 2200) fullCaption = caption.slice(0, 2190).replace(/\n[^\n]*$/, "");
     const outDir = path.join(PATHS.out, slug);
     const files = await renderSlides(slides, outDir);
     const video = animated ? (await renderAnimation(slides[0], outDir, coverTrack)).video : undefined;
@@ -421,6 +448,12 @@ if (format && !tip) {
     saveState(state);
     process.exit(0);
   }
+}
+// --guide-only (scripts/guides-local.sh): the guide or nothing. If it wasn't built (no listings, or it
+// is already out), the slot keeps whatever it has instead of getting a second news post.
+if (args.includes("--guide-only")) {
+  console.log("guide not built: the slot is left as it is");
+  process.exit(0);
 }
 
 // Feeds plus the web scout (Claude's web search + Google Trends Portugal, every few hours).
@@ -528,7 +561,7 @@ async function newsPicks() {
   if (slot.startsWith("pt-") && !anyStory && !radar) return p;
   if (!abroad.length) return p;
   const minHeat = radar ? RADAR_GLOBAL_MIN_HEAT : lastResort ? 4 : GLOBAL_MIN_HEAT;
-  const g = (await pickStories(abroad.slice(0, 80), recent, n, `${focus}${breaking} We're a Portuguese channel: from outside Portugal only pick something so big that ravers in Portugal are talking about it too (a legend, a landmark club, a scene-wide change). Fast groove, bouncy and hard techno come first. Return none if nothing is that big.`, lessons)).filter((x) => x.heat >= minHeat);
+  const g = (await pickStories(abroad.slice(0, 80), recent, n, `${focus}${breaking} We're a Portuguese channel: from outside Portugal only pick something so big that ravers in Portugal are talking about it too (a legend, a landmark label or club, a record everyone will play, a scene-wide change). House and techno count the same; keep the feed varied in sound. Return none if nothing is that big.`, lessons)).filter((x) => x.heat >= minHeat);
   if (!g.length) console.log(`  nothing from abroad at heat ${minHeat}+`);
   return [...p, ...g];
 }
@@ -594,7 +627,15 @@ for (const s of queue) {
       written = null;
       break;
     }
-    if (good && (r.verdict === "publish" || round === ROUNDS - 1)) break; // never ship an unreviewed rewrite
+    // House lengths are counted here, not left to the editor's eye: a draft that runs long goes back
+    // once more. On the last round a good draft still goes out (the slides shrink text to fit).
+    const long = lengthProblems(written);
+    if (long.length) console.log(`  too long: ${long.join("; ")}`);
+    if (good && ((r.verdict === "publish" && !long.length) || round === ROUNDS - 1)) break; // never ship an unreviewed rewrite
+    if (long.length) {
+      r.problems.push(...long);
+      r.fixes = `${r.fixes}\nLengths (counted, not negotiable): ${long.join("; ")}. Cut the weakest sentence first; never drop a name, date or number to save words.`.trim();
+    }
     const better: WrittenPost | null = await rewritePost(written, material, origin, r);
     if (!better || better.skip) {
       written = null;
@@ -614,9 +655,7 @@ for (const s of queue) {
   // og:image is usually the biggest version; feed thumbnails are often ~600px.
   let imagePath: string | undefined;
   let photoCredit: string | undefined; // set when the photo isn't the source's own press photo
-  for (const url of [article.ogImage, s.feedImage]) {
-    if (url && (imagePath = await downloadImage(url.replace(/&amp;/g, "&"), slug))) break;
-  }
+  imagePath = await downloadBest([article.ogImage, ...((article as { images?: string[] }).images ?? []), s.feedImage], slug);
   // No press photo: the artist's own Wikipedia photo (spotlights), else a scene photo from our library.
   // A real photo always beats a type-only cover.
   // A spotlight shows the artist or doesn't go out: never a stand-in photo.
@@ -671,6 +710,7 @@ for (const s of queue) {
       imagePath: photo?.file,
       photoMode: photo?.mode,
       photoHeight: photo?.height,
+      photoTone: photo ? { top: photo.top, bottom: photo.bottom } : undefined,
   };
   const files = await renderSlides(postSlides(content), outDir);
   // Music: a permitted track by the artist this story is about (none: the clip goes out silent).
@@ -785,6 +825,34 @@ for (const s of queue) {
 
 await closeRenderer();
 saveState(state);
+// Fallback "Tonight in Lisbon & Porto" guide for an afternoon/evening slot with no news worth posting,
+// when no guide is out or queued that day. True when it queued a post.
+function tryTonight(ref: number): boolean {
+  const day = prepareDay || new Date().toISOString().slice(0, 10);
+  const q0 = loadQueue();
+  if (!["pt-artists", "pt-scene", "pt-night"].includes(slot) || q0.some((i) => i.kind === "agenda" && i.day === day && i.status !== "failed")) return false;
+  if (new Date(ref).getUTCHours() < 14) return false;
+  console.log("\nnothing Portuguese cleared the bar: trying tonight's parties in Lisbon & Porto");
+  const r = spawnSync(process.execPath, [process.argv[1], ...args.filter((a) => a !== "--any" && a !== "--last"), "--format", "tonight"], { stdio: "inherit" });
+  if (!prepare) return r.status === 0;
+  return loadQueue().some((i) => i.key === `${day}-${slot}` && i.status === "ready");
+}
+// Nothing worth posting for this slot: say so in the queue. Without the marker the planner sees an
+// empty slot and prepares it again on every run, which burns editor calls and holds back the radar.
+function leaveEmpty(why: string) {
+  if (!prepare) return;
+  const key = `${prepareDay}-${slot}`;
+  const q = loadQueue();
+  if (q.some((i) => i.key === key && i.status !== "failed")) return;
+  q.push({
+    key, day: prepareDay, slot, at: slotTime(prepareDay, slot).toISOString(), status: "skipped", preparedAt: new Date().toISOString(),
+    headline: `(no post: ${why})`, kind: "news", urls: [], caption: "", handles: [], checks: [], error: why,
+    article: { slug: key, kicker: "", headline: "", highlight: [], standfirst: "", body: [], source: BRAND.name, sourceUrl: "", hashtags: [] },
+    posted: { id: `empty-${key}`, url: "", title: "", headline: "", source: BRAND.name, slug: key },
+  });
+  saveQueue(q);
+  writeQueueReport();
+}
 // Portugal slots never fall back to foreign news first: nothing Portuguese cleared the bar, so the
 // slot becomes a community poll (if none went out in the last day), and only then any good story.
 if (refresh && done === 0) {
@@ -802,9 +870,12 @@ if (refresh && done === 0) {
 }
 if (done === 0 && slot.startsWith("pt-") && !tip && fmtArg < 0 && !anyStory && !refresh) {
   const ref = prepare ? slotTime(prepareDay, slot).getTime() : Date.now();
+  // Afternoon and evening: what's on tonight in Lisbon and Porto is more useful than a poll.
+  if (tryTonight(ref)) process.exit(0);
   const pollNear = loadQueue().some((i) => i.kind === "poll" && i.status !== "failed" && Math.abs(Date.parse(i.at) - ref) < 48 * 36e5); // at most one poll every two days
-  const next = pollNear ? ["--any"] : ["--format", "poll"];
-  console.log(`\nnothing Portuguese cleared the bar: trying ${pollNear ? "a huge story from abroad" : "a community poll"}`);
+  // A good house or techno story from abroad beats a poll: try it first, the poll is the last resort.
+  const next = ["--any"];
+  console.log(`\nnothing Portuguese cleared the bar: trying a big story from abroad${pollNear ? "" : " (then a poll)"}`);
   const r = spawnSync(process.execPath, [process.argv[1], ...args, ...next], { stdio: "inherit" });
   process.exit(r.status ?? 1);
 }
@@ -813,6 +884,13 @@ if (done === 0 && slot.startsWith("pt-") && !tip && fmtArg < 0 && !anyStory && !
 if (done === 0 && slot.startsWith("pt-") && !tip && fmtArg < 0 && anyStory && !refresh) {
   // A poll already runs near this slot: rather than another poll, take the best story from abroad at
   // the normal bar (--last). Only if even that fails does the slot get a poll.
+  if (lastResort && tryTonight(prepare ? slotTime(prepareDay, slot).getTime() : Date.now())) process.exit(0);
+  // At most one poll a day: a day of polls reads like a dead account.
+  if (lastResort && loadQueue().some((i) => i.kind === "poll" && !["failed", "skipped"].includes(i.status) && i.day === (prepareDay || new Date().toISOString().slice(0, 10)))) {
+    console.log("\nnothing cleared the bar and today already has a poll: the slot stays empty");
+    leaveEmpty("nothing cleared the bar, and today already has a poll");
+    process.exit(0);
+  }
   const next = lastResort ? args.filter((a) => a !== "--any" && a !== "--last").concat("--format", "poll") : [...args, "--last"];
   console.log(`\nnothing from abroad was big enough: ${lastResort ? "a community poll instead" : "trying the best story from abroad at the normal bar"}`);
   const r = spawnSync(process.execPath, [process.argv[1], ...next], { stdio: "inherit" });
