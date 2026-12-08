@@ -1,7 +1,43 @@
 {
-  "lastRun": "2026-12-08T14:40:06.724Z",
-  "trends": "hugo félix (100+), associazione sportiva roma (200+), envelhecimento (200+), protesto (200+), manchester city football club (500+), hildeberto pereira (500+), matthew perry (200+), imaculada conceição feriado (500+), bastonário (2000+), volodymyr zelensky (1000+)",
+  "lastRun": "2026-12-08T17:43:06.218Z",
+  "trends": "roubo (100+), maastricht (200+), chámpions league (100+), frank miller (200+), classificações de amarante fc x avs sad (200+), roma sporting (200+), 1.ª companhia (500+), al-gharafa - al-nassr (5000+), sebastián coates (200+), nicolás maduro (200+)",
   "stories": [
+    {
+      "title": "Carl Craig joins musicians' class-action lawsuit against Suno",
+      "url": "https://ra.co/news/86550",
+      "source": "Resident Advisor",
+      "published": "2026-12-08T10:30:00",
+      "summary": "Detroit techno producer Carl Craig is one of 20 named plaintiffs in a proposed class-action lawsuit against the AI music generator Suno. The case is led by Jason Isbell, and an amended complaint was filed on November 24 in the US District Court for the District of Massachusetts. The complaint says Suno commercially exploited musicians' names, voices and likenesses without consent, and that it generated music using Craig's name as a prompt. Craig's representatives confirmed his involvement to RA, and Unmixed Magazine reported it first.",
+      "portugal": false,
+      "image": "https://static.ra.co/images/news/2026/carlcraigy.png"
+    },
+    {
+      "title": "Team behind Budapest's Atno to step away from venue",
+      "url": "https://ra.co/news/86548",
+      "source": "Resident Advisor",
+      "published": "2026-12-08T09:00:00",
+      "summary": "Atno's team will hand over the Budapest club and community space at the end of December 2026, after nearly two years. They say they have reached their financial and energy limits. Cofounder André Várkonyi says revenue fell short of 2026 expectations, and taxes, utilities and building maintenance added unexpected costs. He calls for venues like Atno to get their own category, tax benefits and operating grants. Atno opened in May 2025, and Carl H, Double O and Valeria Croft are still booked before it closes.",
+      "portugal": false,
+      "image": "https://static.ra.co/images/news/2026/atno_int_szabo_r._janos.jpg"
+    },
+    {
+      "title": "James Blake-affiliated Vault streaming service has shut down",
+      "url": "https://ra.co/news/86552",
+      "source": "Resident Advisor",
+      "published": "2026-12-08T17:30:00",
+      "summary": "Vault, a subscription platform where artists shared unreleased music with paying fans, will close permanently on December 31. It announced on its site on December 8 that it could not make the business sustainable. Vault launched in 2024 and was backed by James Blake after he criticised streaming royalties, which RA puts at about $0.003–0.005 per stream on services like Spotify. Its founder is David Greenstein, who also created the Web3 platform Sound.xyz.",
+      "portugal": false,
+      "image": "https://static.ra.co/images/news/2026/mixcollage-08-dec-2026-10-08-am-8774.jpg"
+    },
+    {
+      "title": "Nils Frahm releases new album, Room For The Elephant",
+      "url": "https://ra.co/news/86551",
+      "source": "Resident Advisor",
+      "published": "2026-12-08T11:15:00",
+      "summary": "Nils Frahm released Room For The Elephant on December 8 on LEITER. It is a double album of seven tracks running over 85 minutes, recorded at his Berlin Funkhaus studio after a nearly three-year world tour. It includes glass harmonica played by Nina Frahm, Juno-60 arpeggios and pump organ, and two track titles reference John Cage. Frahm calls the record 'psycho-active' rather than ambient.",
+      "portugal": false,
+      "image": "https://static.ra.co/images/news/2026/frahmdog.jpg"
+    },
     {
       "title": "Tudo Parece Perfeito: Os bastidores da música eletrónica portuguesa chegam à RTP Play",
       "url": "https://c7nema.net/tv-musica/item/150496-tudo-parece-perfeito-os-bastidores-da-musica-eletronica-portuguesa-chegam-a-rtp-play.html",
@@ -28,15 +64,6 @@
       "summary": "Berghain's 22nd birthday Klubnacht starts at 22:00 on Saturday 12 December 2026, with 25 acts across three floors. The Berghain floor has Blawan (live), Joel Mull, Akua, Cecilia Tosh, Stranger and Zvrra, among others. Panorama Bar has Jane Fitz, Head High, Barbara Preisinger, Karine b2b Shakolin and MATISA, and KMRU and Joy Guidry play live in the Halle. Ben Klock is not on the bill and plays on 19 December instead; entry is door-only.",
       "portugal": false,
       "image": "https://www.technoairlines.com/wp-content/uploads/2026/12/berghain-birthday-2026-winter-night-snow-berlin.jpg"
-    },
-    {
-      "title": "QUANT e LIBRA apresentam novo single fruto da residência artística Disquiet Matches",
-      "url": "https://www.rimasebatidas.pt/quant-e-libra-apresentam-novo-single-fruto-da-residencia-artistica-disquiet-matches/",
-      "source": "Rimas e Batidas",
-      "published": "2026-12-07T15:21:37.000Z",
-      "summary": "Brazilian producer QUANT and Portuguese rapper and singer LIBRA made the single 'Give Us Time', a take on UK garage, during Match Attack's Disquiet Matches residency. It is unveiled on Wednesday 9 December from 19:00 at Collect in LX Factory, Lisbon, with free entry, a talk moderated by Rui Miguel Abreu and a mini documentary. The single is out on streaming platforms on Friday 11 December, and the documentary goes online on 14 December.",
-      "portugal": true,
-      "image": "https://www.rimasebatidas.pt/wp-content/uploads/2026/12/QUANT-Libra.jpg"
     },
     {
       "title": "Suno to add 'Liner Notes' and 'Human-Authored' badges in coming weeks",
