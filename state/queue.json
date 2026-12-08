@@ -6122,7 +6122,7 @@
     "day": "2026-12-08",
     "slot": "pt-midday",
     "at": "2026-12-08T12:11:00.000Z",
-    "status": "ready",
+    "status": "posted",
     "preparedAt": "2026-12-08T10:42:41.273Z",
     "headline": "Carl Cox played the Millennium twice",
     "kind": "spotlight",
@@ -6208,7 +6208,9 @@
     "previewMsgId": 437,
     "previewFor": "2026-12-08T10:42:41.273Z",
     "previewAt": "2026-12-08T10:43:36.411Z",
-    "board": "new"
+    "board": "new",
+    "igMediaId": "18587042719074661",
+    "publishedAt": "2026-12-08T12:17:15.447Z"
   },
   {
     "key": "2026-12-08-pt-artists",

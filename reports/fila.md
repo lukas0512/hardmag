@@ -1,34 +1,10 @@
 # HARDMAG: fila de posts
 
-Atualizado terça, 08/12, 11:37 (hora de Lisboa). Cada post é escrito, revisado pelo editor-chefe, renderizado e testado na API do Instagram até 2 dias antes do horário. No horário, só é publicado.
+Atualizado terça, 08/12, 12:17 (hora de Lisboa). Cada post é escrito, revisado pelo editor-chefe, renderizado e testado na API do Instagram até 2 dias antes do horário. No horário, só é publicado.
 
-**Prontos:** 3 · **Horários ainda sem post (próximas 24 h):** terça, 08/12, 22:26 Noite, quarta, 09/12, 09:00 Notícias PT, quarta, 09/12, 12:18 Almoço, quarta, 09/12, 15:05 Artistas, quarta, 09/12, 20:00 Cena, quarta, 09/12, 22:20 Noite
+**Prontos:** 2 · **Horários ainda sem post (próximas 24 h):** terça, 08/12, 22:26 Noite, quarta, 09/12, 09:00 Notícias PT, quarta, 09/12, 12:18 Almoço, quarta, 09/12, 15:05 Artistas, quarta, 09/12, 20:00 Cena, quarta, 09/12, 22:20 Noite
 
 ## Próximos
-### terça, 08/12, 12:11 · Almoço · ✅ pronto
-**Carl Cox played the Millennium twice** (spotlight)
-
-<img src="https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-12-08/2026-12-08-carl-cox-played-the-millennium-twice-1.jpg" width="260"> <img src="https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-12-08/2026-12-08-carl-cox-played-the-millennium-twice-2.jpg" width="130"> <img src="https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-12-08/2026-12-08-carl-cox-played-the-millennium-twice-3.jpg" width="130"> <img src="https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-12-08/2026-12-08-carl-cox-played-the-millennium-twice-4.jpg" width="130"> <img src="https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-12-08/2026-12-08-carl-cox-played-the-millennium-twice-5.jpg" width="130">
-
-<details><summary>Legenda</summary>
-
-```
-@carlcoxofficial saw in the year 2000 twice, behind the decks both times.
-
-On New Year's Eve 1999 he played in Sydney, Australia, then flew back over the International Date Line and played midnight again in Hawaii. Not bad for a man who bought his first DJ equipment with a £1,000 grant from The Prince's Trust.
-
-Our take: Every young DJ in Lisbon or Porto chasing a viral clip should study Cox: the long game and three decks still win.
-
-Full story → hardmag.pt (link in bio)
-
-📸 Sergey Kozak, CC BY 2.0, via Wikimedia Commons
-
-#carlcox #techno #housemusic #ravehistory #spaceibiza #acidhouse
-```
-</details>
-
-Verificado: caption ok (592 chars, 6 hashtags, 1 mentions) · 5 slide(s) online · video online · story online · website article ok · Instagram accepted the post (with motion cover) · Instagram accepted the story
-
 ### terça, 08/12, 14:45 · Artistas · ✅ pronto
 **Diego Miranda takes Ericeira to Ushuaïa Ibiza** (spotlight)
 
@@ -102,6 +78,30 @@ Source and photo: Techno Airlines
 </details>
 
 Verificado: –
+
+### terça, 08/12, 12:11 · Almoço · 📤 publicado
+**Carl Cox played the Millennium twice** (spotlight)
+
+<img src="https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-12-08/2026-12-08-carl-cox-played-the-millennium-twice-1.jpg" width="260"> <img src="https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-12-08/2026-12-08-carl-cox-played-the-millennium-twice-2.jpg" width="130"> <img src="https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-12-08/2026-12-08-carl-cox-played-the-millennium-twice-3.jpg" width="130"> <img src="https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-12-08/2026-12-08-carl-cox-played-the-millennium-twice-4.jpg" width="130"> <img src="https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-12-08/2026-12-08-carl-cox-played-the-millennium-twice-5.jpg" width="130">
+
+<details><summary>Legenda</summary>
+
+```
+@carlcoxofficial saw in the year 2000 twice, behind the decks both times.
+
+On New Year's Eve 1999 he played in Sydney, Australia, then flew back over the International Date Line and played midnight again in Hawaii. Not bad for a man who bought his first DJ equipment with a £1,000 grant from The Prince's Trust.
+
+Our take: Every young DJ in Lisbon or Porto chasing a viral clip should study Cox: the long game and three decks still win.
+
+Full story → hardmag.pt (link in bio)
+
+📸 Sergey Kozak, CC BY 2.0, via Wikimedia Commons
+
+#carlcox #techno #housemusic #ravehistory #spaceibiza #acidhouse
+```
+</details>
+
+Verificado: caption ok (592 chars, 6 hashtags, 1 mentions) · 5 slide(s) online · video online · story online · website article ok · Instagram accepted the post (with motion cover) · Instagram accepted the story · [ver no Instagram](https://www.instagram.com/hardmag.news/)
 
 ### terça, 08/12, 08:41 · Notícias PT · 📤 publicado
 **Alkalino's Italo mix goes back to Alcântara** (news)
@@ -263,30 +263,4 @@ C: Film what you want
 </details>
 
 Verificado: caption ok (1151 chars, 6 hashtags, 0 mentions) · 1 slide(s) online · story online · website article ok · Instagram accepted the post · Instagram accepted the story · [ver no Instagram](https://www.instagram.com/hardmag.news/)
-
-### domingo, 06/12, 22:38 · Noite · 📤 publicado
-**Lisbon or Porto for a night out?** (poll)
-
-<img src="https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-12-06/2026-12-06-poll-lisbon-or-porto-night-out-1.jpg" width="260">
-
-<details><summary>Legenda</summary>
-
-```
-Under three hours on the Alfa Pendular separates two very different nights, and the malta on each end will tell you theirs is the real one.
-
-The case for Lisbon: density. Lux Frágil on the river, Ministerium under Praça do Comércio, hard techno at KØMPLEX, Planeta Manas and more, so on most weekends there's a room for whatever BPM you're chasing, and the bigger touring names usually land here first.
-
-The case for Porto: fewer rooms, more focus. Gare Porto carries a big share of the city's club weight, the crowd tends to know each other, and people who travel up for it say the pista feels less like a queue and more like a community.
-
-Take: the best Portuguese weekend probably involves a train ticket either way.
-
-A: Lisbon
-B: Porto
-C: Depends on the lineup
-
-#hardmag #lisboa #porto #clubculture #techno #portugal
-```
-</details>
-
-Verificado: caption ok (820 chars, 6 hashtags, 0 mentions) · 1 slide(s) online · story online · website article ok · Instagram accepted the post · Instagram accepted the story · [ver no Instagram](https://www.instagram.com/hardmag.news/)
 
