@@ -1,8 +1,8 @@
 # HARDMAG: fila de posts
 
-Atualizado terça, 08/12, 11:11 (hora de Lisboa). Cada post é escrito, revisado pelo editor-chefe, renderizado e testado na API do Instagram até 2 dias antes do horário. No horário, só é publicado.
+Atualizado terça, 08/12, 11:37 (hora de Lisboa). Cada post é escrito, revisado pelo editor-chefe, renderizado e testado na API do Instagram até 2 dias antes do horário. No horário, só é publicado.
 
-**Prontos:** 2 · **Horários ainda sem post (próximas 24 h):** terça, 08/12, 19:25 Cena, terça, 08/12, 22:26 Noite, quarta, 09/12, 09:00 Notícias PT, quarta, 09/12, 12:18 Almoço, quarta, 09/12, 15:05 Artistas, quarta, 09/12, 20:00 Cena, quarta, 09/12, 22:20 Noite
+**Prontos:** 3 · **Horários ainda sem post (próximas 24 h):** terça, 08/12, 22:26 Noite, quarta, 09/12, 09:00 Notícias PT, quarta, 09/12, 12:18 Almoço, quarta, 09/12, 15:05 Artistas, quarta, 09/12, 20:00 Cena, quarta, 09/12, 22:20 Noite
 
 ## Próximos
 ### terça, 08/12, 12:11 · Almoço · ✅ pronto
@@ -52,6 +52,28 @@ Full story → hardmag.pt (link in bio)
 </details>
 
 Verificado: caption ok (521 chars, 5 hashtags, 1 mentions) · 4 slide(s) online · video online · story online · website article ok · Instagram accepted the post (with motion cover) · Instagram accepted the story
+
+### terça, 08/12, 19:25 · Cena · ✅ pronto
+**The after: house or techno?** (poll)
+
+<img src="https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-12-08/2026-12-08-poll-house-or-techno-for-the-after-1.jpg" width="260">
+
+<details><summary>Legenda</summary>
+
+```
+The club closes, the sun's up and the malta move on to the after. That's where the split starts: bring the groove back, or keep the pressure on.
+
+The case for house: After hours of pressure, warm basslines, vocals and disco loops get tired legs moving again and turn the morning social.
+The case for techno: The after is for the people who didn't want the night to end, so keep the kick driving and the room locked in.
+
+A: House
+B: Techno
+
+#hardmag #afterparty #housemusic #techno #lisboa #porto
+```
+</details>
+
+Verificado: caption ok (495 chars, 6 hashtags, 0 mentions) · 1 slide(s) online · story online · website article ok · Instagram accepted the post · Instagram accepted the story
 
 
 ## Recentes

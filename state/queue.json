@@ -6380,5 +6380,64 @@
     "previewFor": "2026-12-08T11:11:10.539Z",
     "previewAt": "2026-12-08T11:12:03.456Z",
     "board": "new"
+  },
+  {
+    "key": "2026-12-08-pt-scene",
+    "day": "2026-12-08",
+    "slot": "pt-scene",
+    "at": "2026-12-08T19:25:00.000Z",
+    "status": "ready",
+    "preparedAt": "2026-12-08T11:37:16.744Z",
+    "headline": "The after: house or techno?",
+    "kind": "poll",
+    "urls": [
+      "https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-12-08/2026-12-08-poll-house-or-techno-for-the-after-1.jpg"
+    ],
+    "storyUrl": "https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-12-08/2026-12-08-poll-house-or-techno-for-the-after-story.jpg",
+    "caption": "The club closes, the sun's up and the malta move on to the after. That's where the split starts: bring the groove back, or keep the pressure on.\n\nThe case for house: After hours of pressure, warm basslines, vocals and disco loops get tired legs moving again and turn the morning social.\nThe case for techno: The after is for the people who didn't want the night to end, so keep the kick driving and the room locked in.\n\nA: House\nB: Techno\n\n#hardmag #afterparty #housemusic #techno #lisboa #porto",
+    "handles": [],
+    "article": {
+      "slug": "2026-12-08-poll-house-or-techno-for-the-after",
+      "kicker": "COMMUNITY POLL",
+      "headline": "The after: house or techno?",
+      "highlight": [],
+      "standfirst": "The club closes, the sun's up and the malta move on to the after. That's where the split starts: bring the groove back, or keep the pressure on.\n\nThe case for house: After hours of pressure, warm basslines, vocals and disco loops get tired legs moving again and turn the morning social.\nThe case for techno: The after is for the people who didn't want the night to end, so keep the kick driving and the room locked in.",
+      "body": [
+        "The club closes, the sun's up and the malta move on to the after. That's where the split starts: bring the groove back, or keep the pressure on.\n\nThe case for house: After hours of pressure, warm basslines, vocals and disco loops get tired legs moving again and turn the morning social.\nThe case for techno: The after is for the people who didn't want the night to end, so keep the kick driving and the room locked in.",
+        "A: House",
+        "B: Techno"
+      ],
+      "source": "HARDMAG",
+      "sourceUrl": "https://www.instagram.com/hardmag.news/",
+      "hashtags": [
+        "#hardmag",
+        "#afterparty",
+        "#housemusic",
+        "#techno",
+        "#lisboa",
+        "#porto",
+        "#clubculture",
+        "#ravept"
+      ],
+      "issue": 91,
+      "beat": "pt",
+      "slot": "poll"
+    },
+    "posted": {
+      "id": "poll-2026-12-08",
+      "url": "https://hardmag.pt/news/2026-12-08-poll-house-or-techno-for-the-after/",
+      "title": "The after: house or techno?",
+      "headline": "The after: house or techno?",
+      "source": "HARDMAG",
+      "slug": "2026-12-08-poll-house-or-techno-for-the-after"
+    },
+    "checks": [
+      "caption ok (495 chars, 6 hashtags, 0 mentions)",
+      "1 slide(s) online",
+      "story online",
+      "website article ok",
+      "Instagram accepted the post",
+      "Instagram accepted the story"
+    ]
   }
 ]
