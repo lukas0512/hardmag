@@ -1,8 +1,8 @@
 # HARDMAG: fila de posts
 
-Atualizado segunda, 07/12, 21:46 (hora de Lisboa). Cada post é escrito, revisado pelo editor-chefe, renderizado e testado na API do Instagram até 2 dias antes do horário. No horário, só é publicado.
+Atualizado terça, 08/12, 03:15 (hora de Lisboa). Cada post é escrito, revisado pelo editor-chefe, renderizado e testado na API do Instagram até 2 dias antes do horário. No horário, só é publicado.
 
-**Prontos:** 1 · **Horários ainda sem post (próximas 24 h):** terça, 08/12, 08:41 Notícias PT, terça, 08/12, 12:11 Almoço, terça, 08/12, 14:45 Artistas, terça, 08/12, 19:25 Cena, terça, 08/12, 22:26 Noite
+**Prontos:** 2 · **Horários ainda sem post (próximas 24 h):** terça, 08/12, 12:11 Almoço, terça, 08/12, 14:45 Artistas, terça, 08/12, 19:25 Cena, terça, 08/12, 22:26 Noite, quarta, 09/12, 09:00 Notícias PT, quarta, 09/12, 12:18 Almoço, quarta, 09/12, 15:05 Artistas, quarta, 09/12, 20:00 Cena, quarta, 09/12, 22:20 Noite
 
 ## Próximos
 ### segunda, 07/12, 22:32 · Noite · ✅ pronto
@@ -33,6 +33,31 @@ D: After 5am
 </details>
 
 Verificado: caption ok (1013 chars, 6 hashtags, 0 mentions) · 1 slide(s) online · story online · website article ok · Instagram accepted the post · Instagram accepted the story
+
+### terça, 08/12, 08:41 · Notícias PT · ✅ pronto
+**Alkalino's Italo mix goes back to Alcântara** (news)
+
+<img src="https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-12-08/2026-12-08-alkalinos-italo-mix-goes-back-to-alcantara-1.jpg" width="260"> <img src="https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-12-08/2026-12-08-alkalinos-italo-mix-goes-back-to-alcantara-2.jpg" width="130"> <img src="https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-12-08/2026-12-08-alkalinos-italo-mix-goes-back-to-alcantara-3.jpg" width="130"> <img src="https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-12-08/2026-12-08-alkalinos-italo-mix-goes-back-to-alcantara-4.jpg" width="130"> <img src="https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-12-08/2026-12-08-alkalinos-italo-mix-goes-back-to-alcantara-5.jpg" width="130">
+
+<details><summary>Legenda</summary>
+
+```
+Before he could afford records, Alkalino taped Italo off FM radio in Alcântara. Now it's a whole mix.
+
+His Italo Ransom Note Mix for The Ransom Note is built from the genre he loved first, before EBM, new beat, house and finally early-90s techno took over. His listening advice is to stay at home or close to a beach: "Definitely not in a dark room I would say, but then again… maybe with the right crowd." He has been based in Munich for 22 years and still DJs there every week with residencies, but he tours less since his daughter Andrea was born.
+
+Our take: a miúdo from Alcântara with 5,000 records and an old FM habit is exactly who you want on Italo duty.
+
+Full story → hardmag.pt/news/2026-12-08-alkalinos-italo-mix-goes-back-to-alcantara/ (link in bio)
+
+Source: The Ransom Note
+📸 via The Ransom Note
+
+#italodisco #alkalino #lisbon #discoedits #nudisco #theransomnote
+```
+</details>
+
+Verificado: caption ok (876 chars, 6 hashtags, 0 mentions) · 5 slide(s) online · video online · story online · website article ok · Instagram accepted the post (with motion cover) · Instagram accepted the story
 
 
 ## Recentes
