@@ -1,6 +1,6 @@
 # HARDMAG: desempenho dos posts
 
-Atualizado em 2026-12-08 17:44 UTC · 81 posts analisados (com mais de 12h no ar).
+Atualizado em 2026-12-08 21:22 UTC · 81 posts analisados (com mais de 12h no ar).
 Pontuação = curtidas + 3×comentários + 4×salvos + 5×compartilhamentos.
 
 > Alcance, salvos e compartilhamentos aparecem quando o token tiver a permissão `instagram_manage_insights`.
@@ -42,7 +42,7 @@ Pontuação = curtidas + 3×comentários + 4×salvos + 5×compartilhamentos.
 - **11h**: média 0.8 (4)
 - **16h**: média 0.7 (3)
 - **23h**: média 0.5 (2)
-- **00h**: média 0.3 (6)
+- **00h**: média 0.5 (6)
 - **08h**: média 0.0 (1)
 
 ## Melhores posts
