@@ -200,7 +200,9 @@ export async function downloadBest(urls: (string | undefined)[], name: string, m
     for (const url of upgradeUrl(raw.replace(/&amp;/g, "&"))) {
       if (tried.has(url)) continue;
       tried.add(url);
-      const file = await downloadImage(url, `${name}-${tried.size}`);
+      // "-photoN", never "-N": the slides are <slug>-N.jpg, and on the media host a photo with a slide's
+      // name took that slide's place (the upload of an existing name is kept as it is).
+      const file = await downloadImage(url, `${name}-photo${tried.size}`);
       if (!file) continue;
       n++;
       const { width = 0, height = 0 } = imageSize(fs.readFileSync(file));
