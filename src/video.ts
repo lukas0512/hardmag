@@ -67,12 +67,10 @@ export async function renderCoverVideo(p: PostContent, total: number, outDir: st
   }
 }
 
-// Renders a slide whose page defines window.draw(t) as a clip of `beats` beats (default 4 bars) over the same kick loop.
-// Returns the clip and its first frame (the finished design, used as the still/thumbnail).
-// stillAt: the second whose frame is kept as the still (a reel's cover is its settled headline, not its empty first frame).
-export async function renderAnimation(slide: Slide, outDir: string, track?: Track, beats = 16, stillAt = 0): Promise<{ video?: string; still: string }> {
+// Frames of an animated slide (its page defines window.draw(t)) encoded as a clip, with `audio` when given.
+// stillAt: the second whose frame is kept as the still.
+async function encodeAnimation(slide: Slide, outDir: string, secs: number, stillAt: number, audio: { input: string[]; output: string[] }, rate: string[] = []): Promise<{ video?: string; still: string }> {
   const dir = path.join(outDir, `${slide.name}-frames`);
-  const secs = +(BEAT * beats).toFixed(3);
   const frames = Math.round(secs * FPS);
   const files = await renderFrames(slide, dir, frames, FPS);
   const still = path.join(outDir, `${slide.name}.jpg`);
@@ -84,9 +82,9 @@ export async function renderAnimation(slide: Slide, outDir: string, track?: Trac
     [
       "-y", "-loglevel", "error",
       "-framerate", String(FPS), "-i", path.join(dir, "%04d.jpg"),
-      ...audioIn(track, secs),
-      "-map", "0:v", ...audioOut(track, 1, secs), "-t", String(secs),
-      "-c:v", "libx264", "-profile:v", "high", "-preset", "medium", "-crf", "19", "-pix_fmt", "yuv420p",
+      ...audio.input,
+      "-map", "0:v", ...audio.output, "-t", String(secs),
+      "-c:v", "libx264", "-profile:v", "high", "-preset", "medium", "-crf", "19", ...rate, "-pix_fmt", "yuv420p",
       "-movflags", "+faststart", out,
     ],
     { encoding: "utf8" },
@@ -97,4 +95,18 @@ export async function renderAnimation(slide: Slide, outDir: string, track?: Trac
     return { still };
   }
   return { video: out, still };
+}
+
+// A clip of `beats` beats (default 4 bars) at the house tempo, over a permitted track when one fits.
+// Returns the clip and a still (by default the first frame, the finished design, used as the thumbnail).
+export function renderAnimation(slide: Slide, outDir: string, track?: Track, beats = 16, stillAt = 0): Promise<{ video?: string; still: string }> {
+  const secs = +(BEAT * beats).toFixed(3);
+  return encodeAnimation(slide, outDir, secs, stillAt, { input: audioIn(track, secs), output: audioOut(track, 1, secs) });
+}
+
+// A reel: `secs` long, over its own loop (beat.ts, a WAV cut to length: no fades, so it loops) or silent.
+// The bitrate is capped: moving grain is expensive to encode and would triple the file for nothing the eye sees.
+export function renderReel(slide: Slide, outDir: string, secs: number, stillAt: number, wav?: string): Promise<{ video?: string; still: string }> {
+  const audio = wav ? { input: ["-i", wav], output: ["-map", "1:a", "-c:a", "aac", "-b:a", "256k"] } : { input: [], output: ["-an"] };
+  return encodeAnimation(slide, outDir, secs, stillAt, audio, ["-maxrate", "9M", "-bufsize", "18M"]);
 }

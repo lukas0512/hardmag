@@ -583,80 +583,217 @@ export function storyDay(slug: string, title: string, day: string, city: string,
   return { html: page(body, extra, 1920), width: 1080, height: 1920, name: `${slug}-story-${day.replace(/\s+/g, "").toLowerCase()}-${city.toLowerCase()}-${pg.page}` };
 }
 
-/* ---------- Reel (1080x1920, animated): a news post told as a vertical video ---------- */
-// 8 bars at 130 BPM (about 15 s), one idea per scene and every change on the bar:
-//   bars 1-2  the headline lands word by word over the photo
-//   bars 3-4  the news in one sentence
-//   bars 5-6  the facts (the post's extra slides), one per bar
-//   bars 7-8  our take, then where to read on
-// Kept between y 220 and 1500 and clear of the right edge low down: Instagram draws its own header,
+/* ---------- Reel (1080x1920, animated): a post told as a vertical video ---------- */
+// Cut like a flyer in motion. The photo never leaves the screen and the camera cuts in on it with every
+// scene; the type is as wide as the frame; every change lands on a beat of the loop (beat.ts).
+//   hook   8 beats   the headline, stacked line by line on the beat, the camera a step closer each time
+//   facts  18 beats  one white stamp each (a year, a sum, a place) and the sentence that explains it
+//   take   6 beats   our opinion, word by word, in the break of the loop
+//   end    8 beats   the drop: the HARDMAG stamp and where to read on
+// Everything stays between y 250 and 1480 and clear of the right edge: Instagram draws its header,
 // caption and buttons over the rest. window.draw(t) sets the frame at t seconds.
-export const REEL_BEATS = 32;
-export function newsReel(p: PostContent & { take?: string }, beat = 60 / 130): Slide {
-  const BAR = 4 * beat;
-  const mark = new Set(p.highlight.flatMap((h) => h.split(/\s+/)).map((w) => w.toUpperCase().replace(/[^\p{L}\p{N}]/gu, "")));
-  const words = p.headline.split(/\s+/);
-  // Words come in on the half beat; a long headline starts sooner so it is all there by the second bar.
-  const step = Math.min(beat / 2, (BAR * 0.95) / words.length);
-  const headline = words.map((w, i) => `<span class="wd${mark.has(w.toUpperCase().replace(/[^\p{L}\p{N}]/gu, "")) ? " hl" : ""}" data-at="${(0.2 + i * step).toFixed(3)}">${esc(w)}</span>`).join(" ");
-  const facts = (p.points?.length ? p.points.map((x) => ({ title: x.title, text: x.text })) : p.body.slice(1).map((text) => ({ title: "", text }))).slice(0, 2);
-  const scenes: { at: number; len: number; html: string }[] = [{ at: 0, len: 2 * BAR, html: `<div class="mono kick">${esc(p.kicker)}</div><h1 class="head hd" data-fit data-max="760" data-min="64">${headline}</h1>` }];
-  let at = 2 * BAR;
-  const add = (len: number, html: string) => (scenes.push({ at, len, html }), (at += len));
-  add(facts.length ? 2 * BAR : 4 * BAR, `<div class="mono kick">The news</div><p class="lead" data-fit data-max="900" data-min="44">${esc(p.body[0] ?? "")}</p>`);
-  facts.forEach((f, i) => add(facts.length === 1 ? 2 * BAR : BAR, `<div class="mono kick">${String(i + 1).padStart(2, "0")} / ${String(facts.length).padStart(2, "0")}</div>${f.title ? `<h2 class="head pt" data-fit data-max="330" data-min="56">${esc(f.title)}</h2>` : ""}<p class="tx" data-fit data-max="560" data-min="38">${esc(f.text)}</p>`));
-  if (p.take) add(BAR, `<div class="mono kick">Our take</div><p class="take" data-fit data-max="820" data-min="44">${esc(p.take)}</p>`);
-  add(REEL_BEATS * beat - at, `<div class="end">${stamp(p.issue, "News")}<div class="head go">Full story<br><span class="hl">${esc(site())}</span></div><div class="mono fl">Follow ${esc(BRAND.handle)} · the scene, daily</div></div>`);
-  const total = REEL_BEATS * beat;
-  const body = `
-  ${p.imagePath ? `<img class="ph" id="ph" src="${pathToFileURL(p.imagePath).href}">` : ""}<div class="shade"></div><div class="paper" id="paper"></div>${crop}
-  <div class="top-left">${stamp(p.issue, sectionOf(p.kicker))}</div>
-  <div class="top-right mono plate">${dotDate(p.date)}</div>
-  ${scenes.map((s, i) => `<section class="sc${i === 0 ? " first" : ""}" data-in="${s.at.toFixed(3)}" data-out="${(s.at + s.len).toFixed(3)}">${s.html}</section>`).join("\n  ")}
-  <div class="mono row"><span>${esc(BRAND.handle)}</span><span class="meter">${Array.from({ length: 12 }, () => "<b></b>").join("")}</span><span>${esc(site())}</span></div>
-  <script>
-  const TOTAL = ${total.toFixed(3)}, PAPER = ${(2 * BAR).toFixed(3)}, HAS_PHOTO = ${Boolean(p.imagePath)};
-  const cl = (x) => Math.min(1, Math.max(0, x)), ease = (k) => 1 - Math.pow(1 - cl(k), 3);
-  const ph = document.getElementById('ph'), paper = document.getElementById('paper');
-  const scenes = [...document.querySelectorAll('.sc')], cells = [...document.querySelectorAll('.meter b')];
-  window.draw = (t) => {
-    if (ph) ph.style.transform = 'scale(' + (1 + 0.2 * Math.min(1, t / TOTAL)) + ')';
-    paper.style.opacity = HAS_PHOTO ? ease((t - PAPER + 0.1) / 0.3) : 1;
-    for (const s of scenes) {
-      const a = +s.dataset.in, b = +s.dataset.out, last = b >= TOTAL - 0.01;
-      const k = (a === 0 ? 1 : ease((t - a) / 0.24)) * (last ? 1 : 1 - ease((t - (b - 0.12)) / 0.12));
-      s.style.opacity = t >= a - 0.001 && (last || t < b) ? k : 0;
-      s.style.transform = 'translateY(' + (a === 0 ? 0 : 46 * (1 - ease((t - a) / 0.3))) + 'px)';
+export type ReelScript = { hook: string[]; facts: { key: string; line: string }[]; take?: string };
+export type ReelScene = { kind: "hook" | "fact" | "take" | "end"; beats: number };
+export type ReelContent = {
+  slug: string;
+  kicker: string;
+  highlight: string[];
+  issue?: number;
+  date: Date;
+  script: ReelScript;
+  photo?: { file: string; back: string; height: number; fx: number; fy: number; maxZoom: number }; // photo.ts prepareReelPhoto
+  grain?: string; // data URI of a noise tile; it jumps every frame, which is what makes a still read as film
+  bpm: number;
+};
+
+export function reelScenes(s: ReelScript): ReelScene[] {
+  const n = Math.max(1, Math.min(3, s.facts.length));
+  return [
+    { kind: "hook", beats: 8 },
+    ...s.facts.slice(0, n).map(() => ({ kind: "fact" as const, beats: [18, 9, 6][n - 1] })),
+    ...(s.take ? [{ kind: "take" as const, beats: 6 }] : []),
+    { kind: "end", beats: 8 },
+  ];
+}
+
+// A headline cut into stacked lines of one or two words (what writeReel does with more care).
+export function stackLines(headline: string, max = 11): string[] {
+  const words = headline.trim().split(/\s+/);
+  const build = (limit: number) => {
+    const lines: string[] = [];
+    for (const w of words) {
+      const last = lines[lines.length - 1];
+      if (last !== undefined && `${last} ${w}`.length <= limit) lines[lines.length - 1] = `${last} ${w}`;
+      else lines.push(w);
     }
-    for (const w of document.querySelectorAll('.wd')) {
-      const k = ease((t - +w.dataset.at) / 0.18);
-      w.style.opacity = k;
-      w.style.transform = 'translateY(' + (34 * (1 - k)) + 'px)';
-    }
-    const on = Math.min(12, Math.floor((t / TOTAL) * 12) + 1);
-    cells.forEach((c, i) => c.classList.toggle('on', i < on));
+    return lines;
   };
-  window.draw(0);
+  let lines = build(max);
+  for (let limit = max + 1; lines.length > 5 && limit < 30; limit++) lines = build(limit);
+  // A single short word left alone at the end reads as an accident, unless it is the punchline of a short stack.
+  if (lines.length > 3 && lines[lines.length - 1].length <= 3) lines.splice(-2, 2, `${lines[lines.length - 2]} ${lines[lines.length - 1]}`);
+  return lines;
+}
+
+export function reel(p: ReelContent): Slide {
+  const beat = 60 / p.bpm;
+  const norm = (w: string) => w.toUpperCase().replace(/[^\p{L}\p{N}]/gu, "");
+  const marks = new Set(p.highlight.flatMap((h) => h.split(/\s+/)).map(norm));
+  const paint = (line: string) => line.split(/\s+/).map((w) => (marks.has(norm(w)) ? `<span class="hl">${esc(w)}</span>` : esc(w))).join(" ").replace(/<\/span> <span class="hl">/g, " ");
+  const wordsOf = (text: string) => text.trim().split(/\s+/).map((w) => `<span class="w">${esc(w)}</span>`).join(" ");
+  const scenes = reelScenes(p.script);
+  const facts = p.script.facts.slice(0, 3);
+  let at = 0, fact = 0;
+  const timed = scenes.map((s) => ({ k: s.kind, a: +(at * beat).toFixed(4), b: +((at += s.beats) * beat).toFixed(4), n: s.kind === "fact" ? fact++ : 0 }));
+  const total = at * beat;
+  const PH = p.photo?.height ?? 1920; // the photo's window: the top of the frame, or all of it
+  const html = scenes.map((s, i) => {
+    if (s.kind === "hook")
+      return `<section class="sc hook"><div class="mono kick">${esc(p.kicker)}</div><h1 class="head stack">${p.script.hook.map((l) => `<span class="ln"><span class="in">${paint(l)}</span></span>`).join("")}</h1></section>`;
+    if (s.kind === "fact") {
+      const f = facts[timed[i].n];
+      return `<section class="sc fact"><div class="mono cnt"><span>${String(timed[i].n + 1).padStart(2, "0")}</span><i></i><span>${String(facts.length).padStart(2, "0")}</span></div><div class="head key"><span class="slab">${esc(f.key)}</span></div><p class="line" data-fit data-max="236" data-min="40">${wordsOf(f.line)}</p></section>`;
+    }
+    if (s.kind === "take")
+      return `<section class="sc take"><div class="mono kick">Our take</div><p class="quote" data-fit data-max="660" data-min="64">${wordsOf(p.script.take ?? "")}</p></section>`;
+    return `<section class="sc end"><div class="big">${stamp(p.issue, sectionOf(p.kicker))}</div><div class="head go"><span class="ln"><span class="in"><span class="hl">Full story</span></span></span><span class="ln"><span class="in">${esc(site())}</span></span></div><div class="mono fl">Follow ${esc(BRAND.handle)} · the scene, daily</div></section>`;
+  });
+  const ticker = [BRAND.name, p.kicker, catalog(p.issue), `Full story on ${site()}`].map((x) => `<b>${esc(x)}</b>`).join("<u></u>") + "<u></u>";
+  const body = `
+  <div id="bk"></div><div id="cam">${p.photo ? `<img id="ph" src="${pathToFileURL(p.photo.file).href}">` : ""}</div>
+  <div id="shade"></div><div id="under"></div><div id="grain"></div><div id="flash"></div>${crop}
+  <div class="seg">${scenes.map((s) => `<i style="flex:${s.beats}"><b></b></i>`).join("")}</div>
+  <div class="top-left" id="tl">${stamp(p.issue, sectionOf(p.kicker))}</div>
+  <div class="top-right mono plate"><span class="meter">${Array.from({ length: 12 }, () => "<b></b>").join("")}</span><span>${dotDate(p.date)}</span></div>
+  ${html.join("\n  ")}
+  <div class="mono tick"><div id="tk">${Array.from({ length: 6 }, () => `<span>${ticker}</span>`).join("")}</div></div>
+  <script>
+  var B = ${beat.toFixed(5)}, TOTAL = ${total.toFixed(4)}, SC = ${JSON.stringify(timed)};
+  var FX = ${p.photo?.fx ?? 540}, FY = ${p.photo?.fy ?? 400}, MZ = ${(p.photo?.maxZoom ?? 1.3).toFixed(3)}, PH = ${PH};
+  var cl = function (x) { return Math.min(1, Math.max(0, x)); };
+  var o3 = function (k) { return 1 - Math.pow(1 - cl(k), 3); }, o5 = function (k) { return 1 - Math.pow(1 - cl(k), 5); };
+  var $ = function (q, el) { return [].slice.call((el || document).querySelectorAll(q)); };
+  var ph = document.getElementById('ph'), bk = document.getElementById('bk'), under = document.getElementById('under'), flash = document.getElementById('flash'), grain = document.getElementById('grain'), tk = document.getElementById('tk'), tl = document.getElementById('tl');
+  var secs = $('.sc'), segs = $('.seg b'), cells = $('.meter b'), tickW = 600;
+  var hookIn = $('.hook .in'), endIn = $('.end .in'), big = document.querySelector('.end .big'), fl = document.querySelector('.end .fl');
+  var STEP = hookIn.length > 1 ? (Math.min(MZ, 1.5) - 1) / (hookIn.length - 1) : 0;
+  // Type as wide as the frame: every line is sized to the column, the stack then capped in height.
+  function fitW(el, target, max, min) {
+    el.style.fontSize = '100px';
+    var size = Math.max(min, Math.min(max, 100 * target / el.getBoundingClientRect().width));
+    el.style.fontSize = size + 'px';
+    return size;
+  }
+  document.fonts.ready.then(function () {
+    var col = document.querySelector('.sc').getBoundingClientRect().width;
+    // The headline: every line as wide as the column while the stack fits; a long headline lowers the
+    // ceiling instead, so its short lines stop growing and the long ones stay full width.
+    var stack = document.querySelector('.stack');
+    for (var cap = 300; cap >= 90; cap -= 10) {
+      hookIn.forEach(function (el) { fitW(el, col, cap, 60); });
+      if (stack.getBoundingClientRect().height <= 700) break;
+    }
+    $('.slab').forEach(function (el) { fitW(el, col, 360, 110); });
+    fitW(endIn[1], col, 240, 80); fitW(endIn[0], col * 0.8, 200, 70);
+    fitW(document.querySelector('.end .stamp .w'), col - 84, 260, 90);
+    tickW = tk.firstElementChild.getBoundingClientRect().width;
+    window.draw(0);
+  });
+  window.draw = function (t) {
+    t = Math.min(t, TOTAL - 0.0001);
+    var i = 0; while (i < SC.length - 1 && t >= SC[i].b - 0.0005) i++;
+    var s = SC[i], u = t - s.a, d = s.b - s.a, r = u / d;
+    var beatAt = t / B, sinceKick = (beatAt - Math.floor(beatAt + 0.0005)) * B;
+    var kick = s.k === 'take' ? 0 : Math.exp(-Math.max(0, sinceKick) / 0.09);
+    var hit = i > 0 ? Math.exp(-u / 0.07) : 0;
+    // Camera: zoom z about the subject, which is then moved to (gx, gy) as far as the photo allows.
+    var z = 1, gx = FX, gy = FY, look = '', mono = 0, dim = 0.36;
+    if (s.k === 'hook') {
+      var st = 0; for (var j = 1; j < hookIn.length; j++) st += o5((t - j * B) / 0.16);
+      z = 1 + STEP * st + 0.008 * u / B; gx = 540; gy = PH * 0.5; look = 'brightness(' + (1 + 0.07 * kick).toFixed(3) + ')';
+    } else if (s.k === 'fact') {
+      var v = s.n % 3;
+      if (v === 0) { z = 1 + 0.55 * (MZ - 1) - 0.04 * r; gx = 540; gy = PH * 0.6; }
+      else if (v === 1) { z = 1.12 + 0.04 * r; gx = 470 + 60 * r; gy = PH * 0.5; }
+      else { z = 1 + 0.8 * (MZ - 1) + 0.04 * r; gx = 560; gy = PH * 0.62; }
+      mono = 1; look = 'grayscale(1) brightness(' + (1.16 + 0.1 * kick).toFixed(3) + ') contrast(1.05)';
+    } else if (s.k === 'take') {
+      z = 1 + 0.35 * (MZ - 1) + 0.05 * r; gx = 540; gy = PH * 0.5; dim = 0.3; look = 'brightness(.62) blur(9px)';
+    } else {
+      z = 1.05 + 0.03 * r; mono = 1; dim = 0.3; look = 'grayscale(1) contrast(1.1) brightness(' + (0.5 + 0.14 * kick).toFixed(3) + ')';
+    }
+    z *= 1 + 0.012 * kick + 0.05 * hit;
+    if (ph) {
+      var tx = Math.max(-(1080 - FX) * (z - 1), Math.min(FX * (z - 1), gx - FX)), ty = Math.max(-(PH - FY) * (z - 1), Math.min(FY * (z - 1), gy - FY));
+      ph.style.transformOrigin = FX + 'px ' + FY + 'px';
+      ph.style.transform = 'translate(' + tx.toFixed(2) + 'px,' + ty.toFixed(2) + 'px) scale(' + z.toFixed(4) + ')';
+      ph.style.filter = look;
+      bk.style.filter = 'blur(34px) saturate(1.25) grayscale(' + mono + ') brightness(' + (dim + 0.05 * kick).toFixed(3) + ')';
+    }
+    under.style.transform = 'translateY(' + (s.k === 'fact' ? 150 : 0) + 'px)'; // the scrim starts where the text does
+    // A flash on every cut: soft at the start and into the break, hard on the drop.
+    flash.style.opacity = ((i === 0 ? 0.25 : s.k === 'take' ? 0.3 : s.k === 'end' ? 0.8 : 0.55) * (1 - o3(u / 0.22))).toFixed(3);
+    var f = Math.round(t * 30);
+    grain.style.transform = 'translate(' + ((f * 97) % 256) + 'px,' + ((f * 57) % 256) + 'px)';
+    secs.forEach(function (el, j) { el.style.visibility = j === i ? 'visible' : 'hidden'; });
+    segs.forEach(function (el, j) { el.style.transform = 'scaleX(' + cl((t - SC[j].a) / (SC[j].b - SC[j].a)).toFixed(4) + ')'; });
+    var on = s.k === 'take' ? 2 + Math.round(2 * Math.exp(-((beatAt * 2) % 1) * B / 2 / 0.05)) : Math.round(3 + 9 * Math.exp(-Math.max(0, sinceKick) / 0.16));
+    cells.forEach(function (c, j) { c.className = j < on ? 'on' : ''; });
+    tk.style.transform = 'translateX(' + (-((t * 110) % tickW)).toFixed(2) + 'px)';
+    tl.style.opacity = s.k === 'end' ? 0 : 1;
+    var el = secs[i];
+    if (s.k === 'hook') hookIn.forEach(function (ln, j) { ln.style.transform = 'translateY(' + (j === 0 ? 0 : 112 * (1 - o5((t - j * B) / 0.22))).toFixed(2) + '%)'; });
+    if (s.k === 'fact') {
+      el.querySelector('.slab').style.clipPath = 'inset(0 ' + (100 * (1 - o5(u / 0.2))).toFixed(2) + '% 0 0)';
+      $('.w', el).forEach(function (w, j) { var k = o3((u - 0.5 * B - j * 0.045) / 0.22); w.style.opacity = k.toFixed(3); w.style.transform = 'translateY(' + (22 * (1 - k)).toFixed(2) + 'px)'; });
+      el.querySelector('.cnt i').style.transform = 'scaleX(' + cl(r).toFixed(4) + ')';
+    }
+    if (s.k === 'take') {
+      var ws = $('.w', el), step = Math.min(B / 2, (d - 1.3 * B) / ws.length);
+      ws.forEach(function (w, j) { var k = o3((u - 0.08 - j * step) / 0.16); w.style.opacity = k.toFixed(3); w.style.transform = 'translateY(' + (18 * (1 - k)).toFixed(2) + 'px)'; });
+    }
+    if (s.k === 'end') {
+      var k0 = o5(u / 0.22);
+      big.style.transform = 'scale(' + (1.3 - 0.3 * k0).toFixed(4) + ')'; big.style.opacity = cl(u / 0.04).toFixed(3);
+      endIn.forEach(function (ln, j) { ln.style.transform = 'translateY(' + (112 * (1 - o5((u - (j + 1) * B) / 0.22))).toFixed(2) + '%)'; });
+      fl.style.opacity = o3((u - 3 * B) / 0.25).toFixed(3);
+    }
+  };
   </script>`;
   const extra = `${frameCss}
   html,body{width:1080px}
-  .ph{position:absolute;left:0;top:0;width:1080px;height:1920px;object-fit:cover;transform-origin:50% 38%}
-  .shade{position:absolute;inset:0;background:linear-gradient(180deg,rgba(11,11,12,.62) 0%,rgba(11,11,12,.1) 20%,rgba(11,11,12,0) 34%,rgba(11,11,12,.66) 56%,rgba(11,11,12,.93) 76%,#0b0b0c 100%)}
-  .paper{position:absolute;inset:0;background-color:rgba(11,11,12,${p.imagePath ? ".88" : "1"});background-image:linear-gradient(rgba(244,244,242,.05) 1px,transparent 1px),linear-gradient(90deg,rgba(244,244,242,.05) 1px,transparent 1px);background-size:90px 90px;opacity:0}
-  .crop i:nth-child(1),.crop i:nth-child(2){top:170px}.crop i:nth-child(3),.crop i:nth-child(4){bottom:370px}
-  .top-left{top:220px;left:72px}.top-left .stamp .w{font-size:50px}
-  .top-right{top:220px;right:72px;font-size:21px}
-  .sc{position:absolute;left:72px;right:132px;bottom:520px;opacity:0;will-change:transform,opacity}
-  .sc.first{right:72px}
-  .kick{font-size:25px;margin-bottom:26px}
-  .hd{font-size:122px;line-height:.9}
-  .wd{display:inline-block;opacity:0;will-change:transform,opacity}
-  .lead{font-size:76px;font-weight:700;line-height:1.08;letter-spacing:-.035em}
-  .pt{font-size:104px;margin-bottom:30px}
-  .tx{font-size:54px;font-weight:500;line-height:1.2;letter-spacing:-.02em;color:#e9e9e6}
-  .take{font-size:74px;font-style:italic;font-weight:300;line-height:1.1;letter-spacing:-.03em}
-  .end .stamp{margin-bottom:54px}.end .stamp .w{font-size:112px}.end .stamp .n{font-size:26px;padding-top:12px}
-  .go{font-size:112px}.fl{font-size:25px;margin-top:40px;color:#c9cacc}
-  .row{position:absolute;left:72px;right:72px;bottom:430px;margin:0;font-size:20px}`;
+  body{background-color:#0b0b0c;background-image:linear-gradient(rgba(244,244,242,.05) 1px,transparent 1px),linear-gradient(90deg,rgba(244,244,242,.05) 1px,transparent 1px);background-size:90px 90px}
+  #bk{position:absolute;inset:-70px;${p.photo ? `background:url(${pathToFileURL(p.photo.back).href}) center/cover` : "display:none"}}
+  #cam{position:absolute;left:0;top:0;width:1080px;height:${PH}px;overflow:hidden${PH < 1920 ? ";-webkit-mask-image:linear-gradient(180deg,#000 0,#000 calc(100% - 300px),transparent 100%);mask-image:linear-gradient(180deg,#000 0,#000 calc(100% - 300px),transparent 100%)" : ""}}
+  #ph{position:absolute;left:0;top:0;width:1080px;height:${PH}px;will-change:transform,filter}
+  #shade{position:absolute;inset:0;background:linear-gradient(180deg,rgba(11,11,12,.42) 0,rgba(11,11,12,.12) 260px,rgba(11,11,12,0) 400px)}
+  #under{position:absolute;left:0;right:0;top:-200px;height:2320px;background:linear-gradient(180deg,rgba(11,11,12,0) 760px,rgba(11,11,12,.5) 960px,rgba(11,11,12,.8) 1160px,rgba(11,11,12,.8) ${Math.max(1160, PH + 200)}px,rgba(11,11,12,${PH < 1920 ? ".45" : ".92"}) 2120px)}
+  #grain{position:absolute;inset:-256px;${p.grain ? `background-image:url(${p.grain});` : ""}background-size:256px 256px;mix-blend-mode:overlay;opacity:.38}
+  #flash{position:absolute;inset:0;background:#f4f4f2;opacity:0}
+  .crop i:nth-child(1),.crop i:nth-child(2){top:190px}.crop i:nth-child(3),.crop i:nth-child(4){bottom:380px}
+  .seg{position:absolute;left:72px;right:72px;top:250px;display:flex;gap:8px}
+  .seg i{height:5px;background:rgba(244,244,242,.32);position:relative;overflow:hidden;box-shadow:0 0 12px rgba(11,11,12,.45)}
+  .seg b{position:absolute;inset:0;background:#f4f4f2;transform-origin:0 50%;transform:scaleX(0)}
+  .top-left{top:284px;left:72px}.top-left .stamp{padding:14px 16px 11px;gap:6px}.top-left .stamp .w{font-size:44px}.top-left .stamp .n{font-size:14px;padding-top:6px}
+  .top-right{top:284px;right:72px;font-size:19px;display:flex;align-items:center;gap:16px;line-height:1}
+  .sc{position:absolute;left:72px;right:120px;bottom:530px;visibility:hidden}
+  .kick{font-size:25px;margin-bottom:24px}
+  .stack{line-height:.88;text-shadow:0 2px 26px rgba(0,0,0,.4)}
+  .ln{display:block;overflow:hidden;padding:.13em .05em .07em 0;margin:-.13em 0 -.07em}
+  .in{display:inline-block;white-space:nowrap;will-change:transform}
+  .cnt{display:flex;align-items:center;gap:16px;font-size:25px;margin-bottom:24px;text-shadow:0 1px 3px rgba(0,0,0,.7)}
+  .cnt i{flex:1;height:3px;background:#f4f4f2;transform-origin:0 50%}
+  .key{line-height:.86}
+  .slab{display:inline-block;white-space:nowrap;background:#f4f4f2;color:#0b0b0c;padding:.1em .1em .04em}
+  .line{font-size:62px;font-weight:600;line-height:1.12;letter-spacing:-.025em;margin-top:34px;text-shadow:0 2px 20px rgba(0,0,0,.55)}
+  .w{display:inline-block;will-change:transform,opacity}
+  .quote{font-size:176px;font-style:italic;font-weight:300;line-height:.98;letter-spacing:-.04em}
+  .end .big{transform-origin:50% 60%;margin-bottom:46px}
+  .end .stamp{display:flex;padding:36px 42px 28px;gap:14px}.end .stamp .w{align-self:flex-start;white-space:nowrap}.end .stamp .n{font-size:27px;border-top-width:3px;padding-top:14px}
+  .go{line-height:.86}
+  .fl{font-size:25px;margin-top:38px;color:#e2e2df}
+  .tick{position:absolute;left:72px;right:72px;bottom:440px;height:54px;overflow:hidden;border-top:2px solid rgba(244,244,242,.5);font-size:21px;line-height:56px;color:#e2e2df}
+  #tk{white-space:nowrap;will-change:transform}
+  #tk span{display:inline-block}#tk b{font-weight:500}#tk u{display:inline-block;width:9px;height:9px;background:#f4f4f2;margin:0 22px 2px;text-decoration:none}`;
   return { html: page(body, extra, 1920), width: 1080, height: 1920, name: `${p.slug}-reel` };
 }

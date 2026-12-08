@@ -24,7 +24,8 @@
     "queue": "node src/queue-status.ts",
     "grid": "node src/grid.ts",
     "telegram-setup": "node src/telegram-setup.ts",
-    "handoff-test": "node src/handoff.ts --test"
+    "handoff-test": "node src/handoff.ts --test",
+    "reel": "node src/reel.ts"
   },
   "dependencies": {
     "image-size": "^2.1.0",

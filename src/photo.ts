@@ -70,6 +70,38 @@ async function luma(img: Buffer, top: number, height: number, width: number): Pr
   return sum / Math.ceil(band.length / 16) / 255;
 }
 
+// A photo `height` px tall at the top of a width x full canvas, feathered into its own mirror image below,
+// heavily blurred and darkened. Because the backdrop continues the photo's bottom edge, the feather has no
+// seam (a centre-cropped copy put the photo's bright spots in the wrong place and they showed through as a band).
+async function overBlur(front: Buffer, width: number, full: number, height: number): Promise<Buffer> {
+  const mask = Buffer.from(
+    `<svg xmlns="http://www.w3.org/2000/svg" width="${width}" height="${height}"><defs><linearGradient id="g" x1="0" y1="0" x2="0" y2="1">` +
+      `<stop offset="0" stop-color="#fff"/><stop offset="${((height - FEATHER) / height).toFixed(3)}" stop-color="#fff"/><stop offset="1" stop-color="#000"/>` +
+      `</linearGradient></defs><rect width="${width}" height="${height}" fill="url(#g)"/></svg>`,
+  );
+  const alpha = await sharp(mask).extractChannel(0).raw().toBuffer();
+  const rgb = await sharp(front).removeAlpha().raw().toBuffer();
+  const rgba = Buffer.alloc(width * height * 4);
+  for (let i = 0, j = 0; i < width * height; i++, j += 3) {
+    rgba[i * 4] = rgb[j]; rgba[i * 4 + 1] = rgb[j + 1]; rgba[i * 4 + 2] = rgb[j + 2]; rgba[i * 4 + 3] = alpha[i];
+  }
+  const faded = await sharp(rgba, { raw: { width, height, channels: 4 } }).png().toBuffer();
+  // Mirror down to the bottom of the canvas (a mirror can be at most as tall as what it reflects, so in steps).
+  let mirrored = await sharp(front).removeAlpha().png().toBuffer();
+  for (let have = height; have < full; ) {
+    const add = Math.min(full - have, have);
+    mirrored = await sharp(mirrored).extend({ bottom: add, extendWith: "mirror" }).png().toBuffer();
+    have += add;
+  }
+  const back = await sharp(mirrored)
+    .resize(Math.round(width / 4), Math.round(full / 4), { fit: "fill" })
+    .blur(18)
+    .modulate({ brightness: 0.45, saturation: 0.9 })
+    .resize(width, full, { kernel: "cubic" })
+    .toBuffer();
+  return sharp(back).composite([{ input: faded, top: 0, left: 0 }]).png().toBuffer();
+}
+
 export async function preparePhoto(src: string): Promise<PreparedPhoto | undefined> {
   try {
     const meta = await sharp(src).rotate().metadata();
@@ -100,30 +132,7 @@ export async function preparePhoto(src: string): Promise<PreparedPhoto | undefin
       .resize(W, height, { fit: "cover", position: sharp.strategy.attention, kernel: "lanczos3" })
       .sharpen(scale > 1.05 ? { sigma: Math.min(1.2, 0.5 + (scale - 1) * 0.6) } : undefined)
       .toBuffer();
-    // Alpha mask: opaque, then fading out over the last FEATHER px.
-    const mask = Buffer.from(
-      `<svg xmlns="http://www.w3.org/2000/svg" width="${W}" height="${height}"><defs><linearGradient id="g" x1="0" y1="0" x2="0" y2="1">` +
-        `<stop offset="0" stop-color="#fff"/><stop offset="${((height - FEATHER) / height).toFixed(3)}" stop-color="#fff"/><stop offset="1" stop-color="#000"/>` +
-        `</linearGradient></defs><rect width="${W}" height="${height}" fill="url(#g)"/></svg>`,
-    );
-    const alpha = await sharp(mask).extractChannel(0).raw().toBuffer();
-    const rgb = await sharp(front).removeAlpha().raw().toBuffer();
-    const rgba = Buffer.alloc(W * height * 4);
-    for (let i = 0, j = 0; i < W * height; i++, j += 3) {
-      rgba[i * 4] = rgb[j]; rgba[i * 4 + 1] = rgb[j + 1]; rgba[i * 4 + 2] = rgb[j + 2]; rgba[i * 4 + 3] = alpha[i];
-    }
-    const faded = await sharp(rgba, { raw: { width: W, height, channels: 4 } }).png().toBuffer();
-    // Backdrop: the photo continued downwards as its own mirror image, heavily blurred and darkened.
-    // Because it continues the photo's bottom edge, the feather has no seam (a centre-cropped copy
-    // put the photo's bright spots in the wrong place and they showed through as a band).
-    const mirrored = await sharp(front).removeAlpha().extend({ bottom: H - height, extendWith: "mirror" }).png().toBuffer();
-    const back = await sharp(mirrored)
-      .resize(Math.round(W / 4), Math.round(H / 4), { fit: "fill" })
-      .blur(18)
-      .modulate({ brightness: 0.45, saturation: 0.9 })
-      .resize(W, H, { kernel: "cubic" })
-      .toBuffer();
-    const layout = await sharp(back).composite([{ input: faded, top: 0, left: 0 }]).png().toBuffer();
+    const layout = await overBlur(front, W, H, height);
     // The composite fills the cover, so the templates treat it as full bleed.
     return done(layout, "bleed", scale);
   } catch (e) {
@@ -146,5 +155,57 @@ export async function prepareBanner(src: string, width = W, height = 600, tag = 
   }
 }
 
-// A photo cropped to 9:16 for a reel, a fifth larger than the frame so it can push in without going soft.
-export const prepareVertical = (src: string) => prepareBanner(src, 1296, 2304, "vertical");
+// Where the subject is, as a fraction of the photo's width and height. sharp's attention crop only reports
+// the axis it cuts along, so it is asked twice: for the most interesting column, then for the most
+// interesting band of that column.
+async function focalPoint(img: Buffer, w: number, h: number): Promise<{ x: number; y: number }> {
+  const k = 480 / Math.max(w, h);
+  const sw = Math.max(40, Math.round(w * k)), sh = Math.max(40, Math.round(h * k));
+  const small = await sharp(img).resize(sw, sh, { fit: "fill" }).toBuffer();
+  const cw = Math.round(sw * 0.4), ch = Math.round(sh * 0.4);
+  const a = await sharp(small).resize(cw, sh, { fit: "cover", position: sharp.strategy.attention }).toBuffer({ resolveWithObject: true });
+  const left = Math.max(0, Math.min(sw - cw, -(a.info.cropOffsetLeft ?? -(sw - cw) / 2)));
+  const column = await sharp(small).extract({ left, top: 0, width: cw, height: sh }).toBuffer();
+  const b = await sharp(column).resize(cw, ch, { fit: "cover", position: sharp.strategy.attention }).toBuffer({ resolveWithObject: true });
+  const top = Math.max(0, Math.min(sh - ch, -(b.info.cropOffsetTop ?? -(sh - ch) / 2)));
+  return { x: (left + cw / 2) / sw, y: (top + ch / 2) / sh };
+}
+
+// A photo for a reel (1080x1920). The photo plays in a window across the top of the frame, `height` px
+// tall, and runs into `back`, a small blurred copy that fills the frame behind the text. fx, fy: where the
+// subject sits in the window. maxZoom: how far the camera may cut in before the photo goes soft.
+export type ReelPhoto = { file: string; back: string; height: number; fx: number; fy: number; maxZoom: number };
+const RW = 1080, RH = 1920;
+
+// A wide or square photo keeps most of its width: a 9:16 cut of a landscape shot is one face, badly cropped.
+// It starts as wide as it can and the camera does the cutting in. Only a tall photo fills the whole frame.
+export async function prepareReelPhoto(src: string): Promise<ReelPhoto | undefined> {
+  try {
+    const toned = await (await tone(src)).toBuffer();
+    const meta = await sharp(toned).metadata();
+    const w = meta.width ?? 0, h = meta.height ?? 0;
+    if (!w || !h) return;
+    const f = await focalPoint(toned, w, h);
+    const px = (0.75 * f.x + 0.125) * w, py = f.y * h; // pulled a little to the centre: the estimate is rough
+    const tall = w / h <= 0.65;
+    // Window height: the photo's own shape, between a floor (less for a small photo, which must not be blown up) and a ceiling.
+    const height = tall ? RH : Math.round(Math.min(1250, Math.max((RW * h) / w, Math.min(1150, Math.max(720, 1.25 * h)))));
+    const scale = Math.max(RW / w, height / h); // frame px per photo px
+    const cw = Math.min(w, RW / scale), ch = Math.min(h, height / scale);
+    const left = Math.round(Math.max(0, Math.min(w - cw, px - cw / 2)));
+    const top = Math.round(Math.max(0, Math.min(h - ch, py - (tall ? 0.36 : 0.45) * ch)));
+    // A wide photo has room to cut in on. A portrait is usually a close-up already: cutting in further is an eye and a nose.
+    const closeUp = Math.min(2, Math.max(1.3, 1.3 + (w / h - 0.8) * 1.75));
+    const k = Math.min(2, Math.max(1, 1 / scale));
+    const W2 = Math.round((RW * k) / 2) * 2, H2 = Math.round((height * k) / 2) * 2;
+    const cut = sharp(toned).extract({ left, top, width: Math.min(w - left, Math.round(cw)), height: Math.min(h - top, Math.round(ch)) });
+    const file = outFile(src, "reel"), back = outFile(src, "reel-back");
+    const big = await cut.clone().resize(W2, H2, { fit: "fill", kernel: "lanczos3" }).sharpen(scale > 1.05 ? { sigma: Math.min(1.2, 0.5 + (scale - 1) * 0.6) } : undefined).toBuffer();
+    fs.writeFileSync(file, await finish(big, W2, H2));
+    await cut.clone().resize(270, 480, { fit: "cover" }).blur(5).jpeg({ quality: 85 }).toFile(back);
+    return { file, back, height, fx: Math.round((px - left) * scale), fy: Math.round((py - top) * scale), maxZoom: Math.min(closeUp, Math.max(1.12, 1.45 / scale)) };
+  } catch (e) {
+    console.warn(`  [img] could not prepare reel photo: ${(e as Error).message}`);
+    return;
+  }
+}
