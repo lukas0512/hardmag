@@ -253,6 +253,57 @@ export async function rewritePost(p: WrittenPost, material: string, origin: stri
   return askClaude(PostSchema, VOICE, `Rewrite this ${BRAND.name} post following the chief editor's notes. Keep only facts supported by the source material, and keep every field within its length: when a note asks for more, cut something weaker to make room.\n\nOrigin: ${origin}\n\nSource material:\n${material || "(none)"}\n\nCurrent draft:\n${JSON.stringify(p)}\n\nChief editor's problems:\n- ${r.problems.join("\n- ")}\n\nFixes requested:\n${r.fixes}`, "medium");
 }
 
+/* ---------- Reel script ---------- */
+// A reel is read at a glance, one idea per screen, so it gets its own words instead of the article's sentences.
+const ReelSchema = z.object({
+  hook: z.array(z.string()).min(2).max(4).describe("the headline cut into 2-4 stacked lines of one to three words (14 characters at most a line): the same words in the same order, the artist's, club's or label's name on a line of its own when it fits"),
+  facts: z.array(z.object({
+    key: z.string().describe("the fact as one stamp, 10 characters at most: a year, a number, a sum of money, a place or a name from the post (1999, £1,000, 3 DECKS, HAWAII). Never a sentence, never a generic word like NEWS or FACT"),
+    line: z.string().describe("ONE plain sentence, 11 words at most, that makes the stamp make sense to someone who has not read the post"),
+  })).min(2).max(3).describe("the 3 strongest facts of the post, in the order of the story; the first one pays off the headline"),
+  take: z.string().describe("our take in 10 words at most: a statement, no question. An empty string when the post has no take"),
+});
+type ReelWords = z.infer<typeof ReelSchema>;
+
+const reelProblems = (r: ReelWords, headline: string): string[] => {
+  const flat = (t: string) => t.toLowerCase().replace(/[^\p{L}\p{N}]+/gu, " ").trim();
+  const out: string[] = [];
+  if (flat(r.hook.join(" ")) !== flat(headline)) out.push("hook: must be the headline's own words in the same order, only cut into lines");
+  for (const l of r.hook) if (l.length > 16) out.push(`hook line "${l}" is longer than 14 characters`);
+  for (const f of r.facts) {
+    if (f.key.length > 12) out.push(`key "${f.key}" is longer than 10 characters`);
+    if (words(f.line) > 13) out.push(`line "${f.line}" is longer than 11 words`);
+  }
+  if (words(r.take) > 12) out.push("take is longer than 10 words");
+  return out;
+};
+
+export async function writeReel(p: { kicker: string; headline: string; body: string[]; points?: { title: string; text: string }[]; take?: string }): Promise<{ hook: string[]; facts: { key: string; line: string }[]; take?: string } | null> {
+  if (!hasClaude) return null;
+  const prompt = `Cut this HARDMAG post into the script of a 17-second Reel. It is read on a phone, one idea per screen, each screen up for two and a half seconds: every word has to earn its place.
+
+- hook: the headline, cut into stacked lines.
+- facts: three screens. Each is a stamp (a year, a number, a sum, a place, a name) and one short sentence that explains it. Tell them in the order of the story, so the three screens read as one.
+- take: our take from the post, tightened.
+
+Only what is in the post, with its exact names, numbers and dates. No new claims, no questions, no calls to action, no emojis, no hashtags.
+
+POST
+Kicker: ${p.kicker}
+Headline: ${p.headline}
+Story: ${p.body.join(" ")}
+${(p.points ?? []).map((x) => `Fact: ${x.title}. ${x.text}`).join("\n")}
+Our take: ${p.take || "(none)"}`;
+  let r = await askClaude(ReelSchema, VOICE, prompt, "low");
+  let problems = r ? reelProblems(r, p.headline) : [];
+  if (r && problems.length) {
+    r = await askClaude(ReelSchema, VOICE, `${prompt}\n\nYour last script broke these limits, fix them and change nothing else:\n- ${problems.join("\n- ")}\n\nLAST SCRIPT\n${JSON.stringify(r)}`, "low");
+    problems = r ? reelProblems(r, p.headline) : [];
+  }
+  if (!r || problems.length) return null;
+  return { hook: r.hook.map((l) => l.trim()), facts: r.facts.map((f) => ({ key: f.key.trim(), line: f.line.trim() })), take: r.take.trim() || undefined };
+}
+
 /** Structured Claude call with the HARDMAG editor voice, for special formats (agenda, polls). */
 export function askClaudeJson<T extends z.ZodType>(schema: T, prompt: string, web = false): Promise<z.infer<T> | null> {
   if (!hasClaude) return Promise.resolve(null);
