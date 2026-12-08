@@ -86,6 +86,20 @@ export function slotTime(day: string, slot: string): Date {
   return new Date(Date.UTC(+day.slice(0, 4), +day.slice(5, 7) - 1, +day.slice(8, 10), h, m + offset));
 }
 
+// A ready post whose time passed by more than the publish window is not going out any more. Guides
+// keep 36 h: a guide missed at night goes out the next morning instead of being lost.
+export function expireOld(q: QueueItem[], now = Date.now()): boolean {
+  let changed = false;
+  for (const i of q) {
+    if (i.status === "ready" && now - Date.parse(i.at) > (i.kind === "agenda" ? 36 : PUBLISH_WINDOW_H) * 36e5) {
+      i.status = "expired";
+      changed = true;
+      console.log(`expired: ${i.key} (${i.headline})`);
+    }
+  }
+  return changed;
+}
+
 // The next slots from now on, in order.
 export function upcoming(now = new Date(), days = 2): { day: string; slot: string; at: Date }[] {
   const out: { day: string; slot: string; at: Date }[] = [];
