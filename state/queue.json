@@ -6209,5 +6209,87 @@
     "previewFor": "2026-12-08T10:42:41.273Z",
     "previewAt": "2026-12-08T10:43:36.411Z",
     "board": "new"
+  },
+  {
+    "key": "2026-12-08-pt-artists",
+    "day": "2026-12-08",
+    "slot": "pt-artists",
+    "at": "2026-12-08T14:45:00.000Z",
+    "status": "failed",
+    "preparedAt": "2026-12-08T11:05:21.151Z",
+    "headline": "Berghain turns 22 with Blawan live",
+    "kind": "news",
+    "urls": [
+      "https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-12-08/2026-12-08-berghain-turns-22-with-blawan-live-1.jpg",
+      "https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-12-08/2026-12-08-berghain-turns-22-with-blawan-live-2.jpg",
+      "https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-12-08/2026-12-08-berghain-turns-22-with-blawan-live-3.jpg",
+      "https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-12-08/2026-12-08-berghain-turns-22-with-blawan-live-4.jpg",
+      "https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-12-08/2026-12-08-berghain-turns-22-with-blawan-live-5.jpg"
+    ],
+    "videoUrl": "https://cdn.jsdelivr.net/gh/lukas0512/hardmag@media/media/2026-12-08/2026-12-08-berghain-turns-22-with-blawan-live-1.mp4",
+    "storyUrl": "https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-12-08/2026-12-08-berghain-turns-22-with-blawan-live-story.jpg",
+    "caption": "Berghain's birthday starts at 22:00, two hours earlier than a normal Klubnacht.\n\nThe Berlin club turns 22 on Saturday 12 December. Blawan plays live on the main floor, Jane Fitz and Head High take Panorama Bar, and KMRU plays live in the Halle. There are no advance tickets, so it comes down to the queue.\n\nOur take: A live headliner and an experimental third room on the biggest night of the year is a move Lisbon's clubs could steal.\n\nFull story → hardmag.pt (link in bio)\n\nSource and photo: Techno Airlines\n\n#berghain #techno #panoramabar #blawan #berlin #klubnacht",
+    "handles": [],
+    "article": {
+      "slug": "2026-12-08-berghain-turns-22-with-blawan-live",
+      "kicker": "LINEUP",
+      "headline": "Berghain turns 22 with Blawan live",
+      "highlight": [
+        "Berghain"
+      ],
+      "standfirst": "Blawan plays live, Jane Fitz leads Panorama Bar and KMRU opens the Halle on Saturday 12 December, from 22:00.",
+      "body": [
+        "Berghain turns 22 on Saturday 12 December, and the Berlin club has published the full bill for its Geburtstags Klubnacht. Blawan headlines the main floor with a live set, Jane Fitz and Head High lead Panorama Bar, and the Halle opens as an experimental floor with KMRU and Joy Guidry playing live. Doors open at 22:00, two hours before a regular Klubnacht starts.",
+        "In all, 25 acts play across three floors. Blawan has been building raw, percussive techno from drums, modular synths and a bit of distortion since the early 2010s, with releases on Hessle Audio, R&S and his own Ternesc. He shares the floor with Joel Mull, the Parabel label boss who has been active in Stockholm and Berlin since the 90s, plus Akua, Andy Martin, Cecilia Tosh, Christian AB, Decoder, Emily Jeanne, Stranger and Zvrra.",
+        "Upstairs there are ten names. Jane Fitz came up through London's record shops and is known for long blends across house, acid, dub and ambient. Head High is René Pawlowitz's alias for 90s rave and breakbeat. LADYMONIX, MATISA, Makam and Karine b2b Shakolin are also on the bill.",
+        "In the Halle, the former turbine hall of the Friedrichshain power station, the Elektroakustischer Salon hosts Joy Guidry, KMRU, Annna, Marylou, and Richard Akingbehin with GAVSBORG. KMRU layers field recordings and drones on labels like Editions Mego and Touch. Compared with 2024's 20 Jahre Berghain, a Friday-start marathon built on back-to-backs, this year has fewer big names and more room.",
+        "There are no Klubnacht tickets, so the best measure of demand is Resident Advisor. On 7 December, 308 people had marked the birthday as going, more than any other Klubnacht in December or January. Getting in works like any other weekend: queue, door, and a sticker over your phone camera. Expect a longer line than usual."
+      ],
+      "source": "Techno Airlines",
+      "sourceUrl": "https://www.technoairlines.com/blog/berghain-birthday-2026-klubnacht-lineup",
+      "image": "https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-12-08/2026-12-08-berghain-turns-22-with-blawan-live-3.jpg",
+      "hashtags": [
+        "berghain",
+        "techno",
+        "panoramabar",
+        "blawan",
+        "berlin",
+        "klubnacht"
+      ],
+      "issue": 90,
+      "points": [
+        {
+          "title": "The Halle floor",
+          "text": "The experimental Elektroakustischer Salon moves into the old turbine hall for the night, with Houston bassoonist Joy Guidry and Nairobi-born KMRU both playing live."
+        },
+        {
+          "title": "308 going",
+          "text": "On 7 December, the birthday led every Klubnacht in December and January on Resident Advisor. Only Live From Earth with Boys Noize drew more, with 878."
+        },
+        {
+          "title": "Why December",
+          "text": "Panorama Bar opened on 15 October 2004, but Berghain's official opening came on 18 December 2004. That's why the party lands in December."
+        }
+      ],
+      "beat": "club",
+      "heat": 7,
+      "quality": {
+        "interest": 7,
+        "accuracy": 8,
+        "hook": 6
+      },
+      "slot": "pt-artists"
+    },
+    "posted": {
+      "id": "a2b804e6dbcb",
+      "url": "https://www.technoairlines.com/blog/berghain-birthday-2026-klubnacht-lineup",
+      "title": "Berghain Birthday 2026: The 22nd Anniversary Klubnacht Line-up on 12 December",
+      "headline": "Berghain turns 22 with Blawan live",
+      "source": "Techno Airlines",
+      "slug": "2026-12-08-berghain-turns-22-with-blawan-live"
+    },
+    "storyAt": "2026-12-07T21:05:40.000Z",
+    "checks": [],
+    "error": "slide not usable: https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-12-08/2026-12-08-berghain-turns-22-with-blawan-live-3.jpg (image/jpeg, 15775 bytes)"
   }
 ]

@@ -1,6 +1,6 @@
 # HARDMAG: fila de posts
 
-Atualizado terça, 08/12, 10:43 (hora de Lisboa). Cada post é escrito, revisado pelo editor-chefe, renderizado e testado na API do Instagram até 2 dias antes do horário. No horário, só é publicado.
+Atualizado terça, 08/12, 11:05 (hora de Lisboa). Cada post é escrito, revisado pelo editor-chefe, renderizado e testado na API do Instagram até 2 dias antes do horário. No horário, só é publicado.
 
 **Prontos:** 1 · **Horários ainda sem post (próximas 24 h):** terça, 08/12, 14:45 Artistas, terça, 08/12, 19:25 Cena, terça, 08/12, 22:26 Noite, quarta, 09/12, 09:00 Notícias PT, quarta, 09/12, 12:18 Almoço, quarta, 09/12, 15:05 Artistas, quarta, 09/12, 20:00 Cena, quarta, 09/12, 22:20 Noite
 
@@ -31,6 +31,32 @@ Verificado: caption ok (592 chars, 6 hashtags, 1 mentions) · 5 slide(s) online 
 
 
 ## Recentes
+### terça, 08/12, 14:45 · Artistas · ❌ falhou
+**Berghain turns 22 with Blawan live** (news)
+
+> Erro: slide not usable: https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-12-08/2026-12-08-berghain-turns-22-with-blawan-live-3.jpg (image/jpeg, 15775 bytes)
+
+<img src="https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-12-08/2026-12-08-berghain-turns-22-with-blawan-live-1.jpg" width="260"> <img src="https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-12-08/2026-12-08-berghain-turns-22-with-blawan-live-2.jpg" width="130"> <img src="https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-12-08/2026-12-08-berghain-turns-22-with-blawan-live-3.jpg" width="130"> <img src="https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-12-08/2026-12-08-berghain-turns-22-with-blawan-live-4.jpg" width="130"> <img src="https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-12-08/2026-12-08-berghain-turns-22-with-blawan-live-5.jpg" width="130">
+
+<details><summary>Legenda</summary>
+
+```
+Berghain's birthday starts at 22:00, two hours earlier than a normal Klubnacht.
+
+The Berlin club turns 22 on Saturday 12 December. Blawan plays live on the main floor, Jane Fitz and Head High take Panorama Bar, and KMRU plays live in the Halle. There are no advance tickets, so it comes down to the queue.
+
+Our take: A live headliner and an experimental third room on the biggest night of the year is a move Lisbon's clubs could steal.
+
+Full story → hardmag.pt (link in bio)
+
+Source and photo: Techno Airlines
+
+#berghain #techno #panoramabar #blawan #berlin #klubnacht
+```
+</details>
+
+Verificado: –
+
 ### terça, 08/12, 08:41 · Notícias PT · 📤 publicado
 **Alkalino's Italo mix goes back to Alcântara** (news)
 
@@ -217,30 +243,4 @@ C: Depends on the lineup
 </details>
 
 Verificado: caption ok (820 chars, 6 hashtags, 0 mentions) · 1 slide(s) online · story online · website article ok · Instagram accepted the post · Instagram accepted the story · [ver no Instagram](https://www.instagram.com/hardmag.news/)
-
-### domingo, 06/12, 19:37 · Cena · 📤 publicado
-**Fast groove or hard techno: which owns the floor?** (poll)
-
-<img src="https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-12-06/2026-12-06-poll-fast-groove-vs-hard-techno-1.jpg" width="260">
-
-<details><summary>Legenda</summary>
-
-```
-They can run at the same BPM and still feel like two different nights. Fast groove means rolling percussion, swing and hats that keep your hips moving. Hard techno means distorted kicks, big builds and drops that hit you in the chest. Lineups mix them more every season, but the pista usually knows which one it came for.
-
-The case for fast groove: it rewards the long dance. You can do four hours without your legs giving up, and the best moments come from the groove, not the drop.
-
-The case for hard techno: nothing else unites a room like that. When the kick comes back after a break, the whole place moves together, and that moment is the reason a lot of people go out at all.
-
-Translation: the 6am crowd split on this a long time ago. Most of them just don't admit it.
-
-A: Fast groove
-B: Hard techno
-C: Both, same night
-
-#fastgroove #hardtechno #techno #lisboa #porto #clubculture
-```
-</details>
-
-Verificado: caption ok (886 chars, 6 hashtags, 0 mentions) · 1 slide(s) online · story online · website article ok · Instagram accepted the post · Instagram accepted the story · [ver no Instagram](https://www.instagram.com/hardmag.news/)
 
