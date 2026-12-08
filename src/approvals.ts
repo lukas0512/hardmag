@@ -18,7 +18,7 @@ import path from "node:path";
 import { spawnSync } from "node:child_process";
 import { z } from "zod";
 import { ROOT, CONFIG } from "./config.ts";
-import { loadQueue, saveQueue, PUBLISH_WINDOW_H, type QueueItem } from "./queue.ts";
+import { loadQueue, saveQueue, expireOld, PUBLISH_WINDOW_H, type QueueItem } from "./queue.ts";
 import { telegram, sendAlbum, sendHandoff, manualDeadline } from "./handoff.ts";
 
 export const APPROVAL_HOLD_H = Number(process.env.APPROVAL_HOLD_H || 0); // not the old APPROVAL_WAIT_H: a value left in the repo settings mustn't bring the wait back unasked
@@ -356,6 +356,7 @@ if (process.argv[1]?.endsWith("approvals.ts")) {
       changed = (await safe(processAnswers(q), false)) || changed;
     }
     if (!process.argv.includes("--answers")) {
+      changed = expireOld(q) || changed; // the publisher only runs when something is due: a post that missed its window is caught here
       changed = (await safe(sendPreviews(q), false)) || changed;
       changed = (await safe(syncBoards(q), false)) || changed;
     }

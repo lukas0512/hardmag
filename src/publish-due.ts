@@ -5,7 +5,7 @@
 // What happened to each post is shown back on Telegram by approvals.ts at the end of the run.
 import { spawnSync } from "node:child_process";
 import { CONFIG } from "./config.ts";
-import { loadQueue, saveQueue, PUBLISH_WINDOW_H, tooOld, type QueueItem } from "./queue.ts";
+import { loadQueue, saveQueue, expireOld, PUBLISH_WINDOW_H, tooOld, type QueueItem } from "./queue.ts";
 import { awaitingApproval } from "./approvals.ts";
 import { findManualPost, manualDeadline } from "./handoff.ts";
 import { writeQueueReport } from "./queue-status.ts";
@@ -17,15 +17,7 @@ const dry = process.argv.includes("--dry");
 const now = Date.now();
 const q = loadQueue();
 
-let changed = false;
-for (const i of q) {
-  // Guides keep 36 h: a guide missed at night goes out the next morning instead of being lost.
-  if (i.status === "ready" && now - Date.parse(i.at) > (i.kind === "agenda" ? 36 : PUBLISH_WINDOW_H) * 36e5) {
-    i.status = "expired";
-    changed = true;
-    console.log(`expired: ${i.key} (${i.headline})`);
-  }
-}
+let changed = expireOld(q, now);
 
 // Last line of defence: we're a news channel, old news never goes out.
 for (const i of q.filter((i) => i.status === "ready" && Date.parse(i.at) <= now && tooOld(i, now))) {
