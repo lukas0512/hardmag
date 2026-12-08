@@ -69,13 +69,14 @@ export async function renderCoverVideo(p: PostContent, total: number, outDir: st
 
 // Renders a slide whose page defines window.draw(t) as a clip of `beats` beats (default 4 bars) over the same kick loop.
 // Returns the clip and its first frame (the finished design, used as the still/thumbnail).
-export async function renderAnimation(slide: Slide, outDir: string, track?: Track, beats = 16): Promise<{ video?: string; still: string }> {
+// stillAt: the second whose frame is kept as the still (a reel's cover is its settled headline, not its empty first frame).
+export async function renderAnimation(slide: Slide, outDir: string, track?: Track, beats = 16, stillAt = 0): Promise<{ video?: string; still: string }> {
   const dir = path.join(outDir, `${slide.name}-frames`);
   const secs = +(BEAT * beats).toFixed(3);
   const frames = Math.round(secs * FPS);
   const files = await renderFrames(slide, dir, frames, FPS);
   const still = path.join(outDir, `${slide.name}.jpg`);
-  fs.copyFileSync(files[0], still);
+  fs.copyFileSync(files[Math.min(files.length - 1, Math.round(stillAt * FPS))], still);
   if (!hasFfmpeg) return { still };
   const out = path.join(outDir, `${slide.name}.mp4`);
   const r = spawnSync(

@@ -582,3 +582,81 @@ export function storyDay(slug: string, title: string, day: string, city: string,
   .c1{font-size:46px;letter-spacing:-.03em}.c2{display:flex;justify-content:space-between;font-size:21px;margin-top:10px;color:#cfd0d2}`;
   return { html: page(body, extra, 1920), width: 1080, height: 1920, name: `${slug}-story-${day.replace(/\s+/g, "").toLowerCase()}-${city.toLowerCase()}-${pg.page}` };
 }
+
+/* ---------- Reel (1080x1920, animated): a news post told as a vertical video ---------- */
+// 8 bars at 130 BPM (about 15 s), one idea per scene and every change on the bar:
+//   bars 1-2  the headline lands word by word over the photo
+//   bars 3-4  the news in one sentence
+//   bars 5-6  the facts (the post's extra slides), one per bar
+//   bars 7-8  our take, then where to read on
+// Kept between y 220 and 1500 and clear of the right edge low down: Instagram draws its own header,
+// caption and buttons over the rest. window.draw(t) sets the frame at t seconds.
+export const REEL_BEATS = 32;
+export function newsReel(p: PostContent & { take?: string }, beat = 60 / 130): Slide {
+  const BAR = 4 * beat;
+  const mark = new Set(p.highlight.flatMap((h) => h.split(/\s+/)).map((w) => w.toUpperCase().replace(/[^\p{L}\p{N}]/gu, "")));
+  const words = p.headline.split(/\s+/);
+  // Words come in on the half beat; a long headline starts sooner so it is all there by the second bar.
+  const step = Math.min(beat / 2, (BAR * 0.95) / words.length);
+  const headline = words.map((w, i) => `<span class="wd${mark.has(w.toUpperCase().replace(/[^\p{L}\p{N}]/gu, "")) ? " hl" : ""}" data-at="${(0.2 + i * step).toFixed(3)}">${esc(w)}</span>`).join(" ");
+  const facts = (p.points?.length ? p.points.map((x) => ({ title: x.title, text: x.text })) : p.body.slice(1).map((text) => ({ title: "", text }))).slice(0, 2);
+  const scenes: { at: number; len: number; html: string }[] = [{ at: 0, len: 2 * BAR, html: `<div class="mono kick">${esc(p.kicker)}</div><h1 class="head hd" data-fit data-max="760" data-min="64">${headline}</h1>` }];
+  let at = 2 * BAR;
+  const add = (len: number, html: string) => (scenes.push({ at, len, html }), (at += len));
+  add(facts.length ? 2 * BAR : 4 * BAR, `<div class="mono kick">The news</div><p class="lead" data-fit data-max="900" data-min="44">${esc(p.body[0] ?? "")}</p>`);
+  facts.forEach((f, i) => add(facts.length === 1 ? 2 * BAR : BAR, `<div class="mono kick">${String(i + 1).padStart(2, "0")} / ${String(facts.length).padStart(2, "0")}</div>${f.title ? `<h2 class="head pt" data-fit data-max="330" data-min="56">${esc(f.title)}</h2>` : ""}<p class="tx" data-fit data-max="560" data-min="38">${esc(f.text)}</p>`));
+  if (p.take) add(BAR, `<div class="mono kick">Our take</div><p class="take" data-fit data-max="820" data-min="44">${esc(p.take)}</p>`);
+  add(REEL_BEATS * beat - at, `<div class="end">${stamp(p.issue, "News")}<div class="head go">Full story<br><span class="hl">${esc(site())}</span></div><div class="mono fl">Follow ${esc(BRAND.handle)} · the scene, daily</div></div>`);
+  const total = REEL_BEATS * beat;
+  const body = `
+  ${p.imagePath ? `<img class="ph" id="ph" src="${pathToFileURL(p.imagePath).href}">` : ""}<div class="shade"></div><div class="paper" id="paper"></div>${crop}
+  <div class="top-left">${stamp(p.issue, sectionOf(p.kicker))}</div>
+  <div class="top-right mono plate">${dotDate(p.date)}</div>
+  ${scenes.map((s, i) => `<section class="sc${i === 0 ? " first" : ""}" data-in="${s.at.toFixed(3)}" data-out="${(s.at + s.len).toFixed(3)}">${s.html}</section>`).join("\n  ")}
+  <div class="mono row"><span>${esc(BRAND.handle)}</span><span class="meter">${Array.from({ length: 12 }, () => "<b></b>").join("")}</span><span>${esc(site())}</span></div>
+  <script>
+  const TOTAL = ${total.toFixed(3)}, PAPER = ${(2 * BAR).toFixed(3)}, HAS_PHOTO = ${Boolean(p.imagePath)};
+  const cl = (x) => Math.min(1, Math.max(0, x)), ease = (k) => 1 - Math.pow(1 - cl(k), 3);
+  const ph = document.getElementById('ph'), paper = document.getElementById('paper');
+  const scenes = [...document.querySelectorAll('.sc')], cells = [...document.querySelectorAll('.meter b')];
+  window.draw = (t) => {
+    if (ph) ph.style.transform = 'scale(' + (1 + 0.2 * Math.min(1, t / TOTAL)) + ')';
+    paper.style.opacity = HAS_PHOTO ? ease((t - PAPER + 0.1) / 0.3) : 1;
+    for (const s of scenes) {
+      const a = +s.dataset.in, b = +s.dataset.out, last = b >= TOTAL - 0.01;
+      const k = (a === 0 ? 1 : ease((t - a) / 0.24)) * (last ? 1 : 1 - ease((t - (b - 0.12)) / 0.12));
+      s.style.opacity = t >= a - 0.001 && (last || t < b) ? k : 0;
+      s.style.transform = 'translateY(' + (a === 0 ? 0 : 46 * (1 - ease((t - a) / 0.3))) + 'px)';
+    }
+    for (const w of document.querySelectorAll('.wd')) {
+      const k = ease((t - +w.dataset.at) / 0.18);
+      w.style.opacity = k;
+      w.style.transform = 'translateY(' + (34 * (1 - k)) + 'px)';
+    }
+    const on = Math.min(12, Math.floor((t / TOTAL) * 12) + 1);
+    cells.forEach((c, i) => c.classList.toggle('on', i < on));
+  };
+  window.draw(0);
+  </script>`;
+  const extra = `${frameCss}
+  html,body{width:1080px}
+  .ph{position:absolute;left:0;top:0;width:1080px;height:1920px;object-fit:cover;transform-origin:50% 38%}
+  .shade{position:absolute;inset:0;background:linear-gradient(180deg,rgba(11,11,12,.62) 0%,rgba(11,11,12,.1) 20%,rgba(11,11,12,0) 34%,rgba(11,11,12,.66) 56%,rgba(11,11,12,.93) 76%,#0b0b0c 100%)}
+  .paper{position:absolute;inset:0;background-color:rgba(11,11,12,${p.imagePath ? ".88" : "1"});background-image:linear-gradient(rgba(244,244,242,.05) 1px,transparent 1px),linear-gradient(90deg,rgba(244,244,242,.05) 1px,transparent 1px);background-size:90px 90px;opacity:0}
+  .crop i:nth-child(1),.crop i:nth-child(2){top:170px}.crop i:nth-child(3),.crop i:nth-child(4){bottom:370px}
+  .top-left{top:220px;left:72px}.top-left .stamp .w{font-size:50px}
+  .top-right{top:220px;right:72px;font-size:21px}
+  .sc{position:absolute;left:72px;right:132px;bottom:520px;opacity:0;will-change:transform,opacity}
+  .sc.first{right:72px}
+  .kick{font-size:25px;margin-bottom:26px}
+  .hd{font-size:122px;line-height:.9}
+  .wd{display:inline-block;opacity:0;will-change:transform,opacity}
+  .lead{font-size:76px;font-weight:700;line-height:1.08;letter-spacing:-.035em}
+  .pt{font-size:104px;margin-bottom:30px}
+  .tx{font-size:54px;font-weight:500;line-height:1.2;letter-spacing:-.02em;color:#e9e9e6}
+  .take{font-size:74px;font-style:italic;font-weight:300;line-height:1.1;letter-spacing:-.03em}
+  .end .stamp{margin-bottom:54px}.end .stamp .w{font-size:112px}.end .stamp .n{font-size:26px;padding-top:12px}
+  .go{font-size:112px}.fl{font-size:25px;margin-top:40px;color:#c9cacc}
+  .row{position:absolute;left:72px;right:72px;bottom:430px;margin:0;font-size:20px}`;
+  return { html: page(body, extra, 1920), width: 1080, height: 1920, name: `${p.slug}-reel` };
+}

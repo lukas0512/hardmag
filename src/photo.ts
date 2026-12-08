@@ -133,9 +133,9 @@ export async function preparePhoto(src: string): Promise<PreparedPhoto | undefin
 }
 
 // A photo cropped to a banner (the strip across the top of a guide's cover), with the same tone and finish.
-export async function prepareBanner(src: string, width = W, height = 600): Promise<string | undefined> {
+export async function prepareBanner(src: string, width = W, height = 600, tag = "banner"): Promise<string | undefined> {
   try {
-    const out = outFile(src, "banner");
+    const out = outFile(src, tag);
     const toned = await (await tone(src)).toBuffer();
     const cropped = await sharp(toned).resize(width, height, { fit: "cover", position: sharp.strategy.attention, kernel: "lanczos3" }).toBuffer();
     fs.writeFileSync(out, await finish(cropped, width, height));
@@ -145,3 +145,6 @@ export async function prepareBanner(src: string, width = W, height = 600): Promi
     return;
   }
 }
+
+// A photo cropped to 9:16 for a reel, a fifth larger than the frame so it can push in without going soft.
+export const prepareVertical = (src: string) => prepareBanner(src, 1296, 2304, "vertical");
