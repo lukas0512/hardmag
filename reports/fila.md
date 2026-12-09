@@ -1,11 +1,34 @@
 # HARDMAG: fila de posts
 
-Atualizado terça, 08/12, 22:39 (hora de Lisboa). Cada post é escrito, revisado pelo editor-chefe, renderizado e testado na API do Instagram até 2 dias antes do horário. No horário, só é publicado.
+Atualizado quarta, 09/12, 01:28 (hora de Lisboa). Cada post é escrito, revisado pelo editor-chefe, renderizado e testado na API do Instagram até 2 dias antes do horário. No horário, só é publicado.
 
-**Prontos:** 0 · **Horários ainda sem post (próximas 24 h):** quarta, 09/12, 09:00 Notícias PT, quarta, 09/12, 12:18 Almoço, quarta, 09/12, 15:05 Artistas, quarta, 09/12, 20:00 Cena, quarta, 09/12, 22:20 Noite
+**Prontos:** 1 · **Horários ainda sem post (próximas 24 h):** quarta, 09/12, 12:18 Almoço, quarta, 09/12, 15:05 Artistas, quarta, 09/12, 20:00 Cena, quarta, 09/12, 22:20 Noite, quinta, 10/12, 08:47 Notícias PT, quinta, 10/12, 11:56 Almoço, quinta, 10/12, 14:45 Artistas, quinta, 10/12, 19:29 Cena, quinta, 10/12, 22:20 Noite
 
 ## Próximos
-_Nada na fila agora._
+### quarta, 09/12, 09:00 · Notícias PT · ✅ pronto
+**Carl Craig joins class action against Suno** (news)
+
+<img src="https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-12-09/2026-12-09-carl-craig-joins-class-action-against-suno-1.jpg" width="260"> <img src="https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-12-09/2026-12-09-carl-craig-joins-class-action-against-suno-2.jpg" width="130"> <img src="https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-12-09/2026-12-09-carl-craig-joins-class-action-against-suno-3.jpg" width="130">
+
+<details><summary>Legenda</summary>
+
+```
+Suno allegedly generated music from the prompt 'Carl Craig'. Now he's suing.
+
+The Detroit techno artist is one of 20 named plaintiffs in a proposed class action against Suno, led by Jason Isbell and filed in a Massachusetts federal court. Their complaint centres on artists' identities being used without consent.
+
+Our take: If an artist's name can be a prompt without asking, AI music has a consent problem the whole scene should care about.
+
+Full story → hardmag.pt (link in bio)
+
+Source and photo: Resident Advisor
+
+#carlcraig #detroittechno #suno #aimusic #techno #musicrights
+```
+</details>
+
+Verificado: caption ok (580 chars, 6 hashtags, 0 mentions) · 3 slide(s) online · video online · story online · website article ok · Instagram accepted the post (with motion cover) · Instagram accepted the story
+
 
 ## Recentes
 ### terça, 08/12, 22:26 · Noite · 📤 publicado

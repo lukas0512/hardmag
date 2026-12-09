@@ -1,79 +1,5 @@
 [
   {
-    "key": "2026-11-24-pt-night",
-    "day": "2026-11-24",
-    "slot": "pt-night",
-    "at": "2026-11-24T22:47:00.000Z",
-    "status": "posted",
-    "preparedAt": "2026-11-24T19:41:19.600Z",
-    "headline": "TIDAL to ban AI-generated tracks \"entirely\" next month",
-    "kind": "news",
-    "urls": [
-      "https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-11-24/2026-11-24-tidal-to-ban-ai-generated-tracks-entirely-next-mon-1.jpg",
-      "https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-11-24/2026-11-24-tidal-to-ban-ai-generated-tracks-entirely-next-mon-2.jpg"
-    ],
-    "videoUrl": "https://cdn.jsdelivr.net/gh/lukas0512/hardmag@media/media/2026-11-24/2026-11-24-tidal-to-ban-ai-generated-tracks-entirely-next-mon-1.mp4",
-    "storyUrl": "https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-11-24/2026-11-24-tidal-to-ban-ai-generated-tracks-entirely-next-mon-story.jpg",
-    "caption": "Tagging them wasn't enough. TIDAL says AI-generated tracks get banned \"entirely\" next month.\n\nPer Mixmag, the streaming service says it has labelled and demonetised 100% of AI tracks on its platform since July. What the ban means in practice, whether it hits tracks already up or only new uploads, isn't spelled out yet.\n\nHARDMAG's take: one major streamer is now treating AI tracks as something to ban, not just label. For the malta releasing tunes from a bedroom in Lisbon or Porto, the real question is whether Spotify and Beatport follow.\n\nWhere do you draw the line on AI in the music you dance to and play? 👇\n\nFull story → hardmag.pt/news/2026-11-24-tidal-to-ban-ai-generated-tracks-entirely-next-mon/ (link in bio)\n\nSource: @mixmag\n📸 via @mixmag\n\n#tidal #aimusic #streaming #musicindustry #musicproduction",
-    "handles": [],
-    "article": {
-      "slug": "2026-11-24-tidal-to-ban-ai-generated-tracks-entirely-next-mon",
-      "kicker": "INDUSTRY",
-      "headline": "TIDAL to ban AI-generated tracks \"entirely\" next month",
-      "highlight": [
-        "TIDAL"
-      ],
-      "standfirst": "TIDAL says it will ban AI-generated tracks \"entirely\" next month, per Mixmag.",
-      "body": [
-        "TIDAL says it will ban AI-generated tracks from its platform \"entirely\" next month, Mixmag reports. The word \"entirely\" is the streaming service's own, quoted in Mixmag's headline.",
-        "The ban follows an earlier step. TIDAL says that since July it has labelled and demonetised 100% of all AI tracks on the platform. In other words, AI-generated music was marked as such and earned nothing.",
-        "A ban is a different kind of policy. Labelling and demonetising tells listeners what they are hearing and stops payments. A ban says this music isn't allowed on the service at all.",
-        "What the ban covers in practice isn't spelled out in the material available. It doesn't say whether tracks already on TIDAL will be taken down or whether the rule only applies to new uploads, or how TIDAL defines and detects an AI-generated track.",
-        "For producers and labels distributing music to TIDAL, including the many independent artists in Portugal who release through digital distributors, it's worth watching the details when the policy takes effect next month."
-      ],
-      "source": "Mixmag",
-      "sourceUrl": "https://mixmag.net/read/tidal-ban-ai-generated-track-entirely-december-news",
-      "image": "https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-11-24/2026-11-24-tidal-to-ban-ai-generated-tracks-entirely-next-mon.jpg",
-      "hashtags": [
-        "tidal",
-        "aimusic",
-        "streaming",
-        "musicindustry",
-        "musicproduction"
-      ],
-      "issue": 27,
-      "points": [],
-      "beat": "club",
-      "heat": 8,
-      "quality": {
-        "interest": 7,
-        "accuracy": 8,
-        "hook": 6
-      },
-      "slot": "pt-night"
-    },
-    "posted": {
-      "id": "9b9949331247",
-      "url": "https://mixmag.net/read/tidal-ban-ai-generated-track-entirely-december-news",
-      "title": "TIDAL to ban AI-generated track “entirely” next month",
-      "headline": "TIDAL to ban AI-generated tracks \"entirely\" next month",
-      "source": "Mixmag",
-      "slug": "2026-11-24-tidal-to-ban-ai-generated-tracks-entirely-next-mon"
-    },
-    "storyAt": "2026-11-24T19:34:47.701Z",
-    "checks": [
-      "caption ok (814 chars, 5 hashtags, 2 mentions)",
-      "2 slide(s) online",
-      "video online",
-      "story online",
-      "website article ok",
-      "Instagram accepted the post (with motion cover)",
-      "Instagram accepted the story"
-    ],
-    "igMediaId": "18134548588886413",
-    "publishedAt": "2026-11-24T22:52:54.344Z"
-  },
-  {
     "key": "2026-11-25-pt-news",
     "day": "2026-11-25",
     "slot": "pt-news",
@@ -6395,5 +6321,84 @@
     "igMediaId": "18489673795115044",
     "publishedAt": "2026-12-08T22:39:31.504Z",
     "permalink": "https://www.instagram.com/p/DgtGMYNDubq/"
+  },
+  {
+    "key": "2026-12-09-pt-news",
+    "day": "2026-12-09",
+    "slot": "pt-news",
+    "at": "2026-12-09T09:00:00.000Z",
+    "status": "ready",
+    "preparedAt": "2026-12-09T01:26:56.504Z",
+    "headline": "Carl Craig joins class action against Suno",
+    "kind": "news",
+    "urls": [
+      "https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-12-09/2026-12-09-carl-craig-joins-class-action-against-suno-1.jpg",
+      "https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-12-09/2026-12-09-carl-craig-joins-class-action-against-suno-2.jpg",
+      "https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-12-09/2026-12-09-carl-craig-joins-class-action-against-suno-3.jpg"
+    ],
+    "videoUrl": "https://cdn.jsdelivr.net/gh/lukas0512/hardmag@media/media/2026-12-09/2026-12-09-carl-craig-joins-class-action-against-suno-1.mp4",
+    "storyUrl": "https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-12-09/2026-12-09-carl-craig-joins-class-action-against-suno-story.jpg",
+    "caption": "Suno allegedly generated music from the prompt 'Carl Craig'. Now he's suing.\n\nThe Detroit techno artist is one of 20 named plaintiffs in a proposed class action against Suno, led by Jason Isbell and filed in a Massachusetts federal court. Their complaint centres on artists' identities being used without consent.\n\nOur take: If an artist's name can be a prompt without asking, AI music has a consent problem the whole scene should care about.\n\nFull story → hardmag.pt (link in bio)\n\nSource and photo: Resident Advisor\n\n#carlcraig #detroittechno #suno #aimusic #techno #musicrights",
+    "handles": [],
+    "article": {
+      "slug": "2026-12-09-carl-craig-joins-class-action-against-suno",
+      "kicker": "INDUSTRY",
+      "headline": "Carl Craig joins class action against Suno",
+      "highlight": [
+        "Carl Craig"
+      ],
+      "standfirst": "Carl Craig is one of 20 named plaintiffs suing AI music generator Suno in a proposed class action led by Jason Isbell.",
+      "body": [
+        "Detroit techno artist Carl Craig is one of 20 named plaintiffs in a proposed class action against the AI music generator Suno. Jason Isbell leads the case, and Craig's representatives have confirmed he is involved.",
+        "The amended complaint was filed on November 24 in the US District Court for the District of Massachusetts. In a proposed class action, named plaintiffs sue on behalf of a wider group who say they were harmed in the same way. Here, that group is musicians.",
+        "The complaint is about identity. It alleges that Suno commercially used musicians' names, voices, likenesses and artistic identities without their consent.",
+        "Craig's part of the filing is specific. The complaint alleges that Suno generated music when his name was used as a prompt. These are claims in a complaint, not findings of a court.",
+        "For DJs and producers, the case goes beyond one artist. At its centre is a question that matters to anyone whose name stands for a sound: can an AI generator use that name without asking? The Massachusetts court will now hear the musicians' side of that argument."
+      ],
+      "source": "Resident Advisor",
+      "sourceUrl": "https://ra.co/news/86550",
+      "image": "https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-12-09/2026-12-09-carl-craig-joins-class-action-against-suno-photo1.png",
+      "hashtags": [
+        "carlcraig",
+        "detroittechno",
+        "suno",
+        "aimusic",
+        "techno",
+        "musicrights"
+      ],
+      "issue": 93,
+      "points": [
+        {
+          "title": "Confirmed",
+          "text": "Craig's representatives confirmed his involvement in the case."
+        }
+      ],
+      "beat": "club",
+      "heat": 7,
+      "quality": {
+        "interest": 7,
+        "accuracy": 9,
+        "hook": 8
+      },
+      "slot": "pt-news"
+    },
+    "posted": {
+      "id": "24d43b1c75e0",
+      "url": "https://ra.co/news/86550",
+      "title": "Carl Craig joins musicians' class-action lawsuit against Suno",
+      "headline": "Carl Craig joins class action against Suno",
+      "source": "Resident Advisor",
+      "slug": "2026-12-09-carl-craig-joins-class-action-against-suno"
+    },
+    "storyAt": "2026-12-08T10:30:00.000Z",
+    "checks": [
+      "caption ok (580 chars, 6 hashtags, 0 mentions)",
+      "3 slide(s) online",
+      "video online",
+      "story online",
+      "website article ok",
+      "Instagram accepted the post (with motion cover)",
+      "Instagram accepted the story"
+    ]
   }
 ]
