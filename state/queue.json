@@ -6287,7 +6287,7 @@
     "day": "2026-12-09",
     "slot": "pt-artists",
     "at": "2026-12-09T15:05:00.000Z",
-    "status": "ready",
+    "status": "posted",
     "preparedAt": "2026-12-09T10:26:09.258Z",
     "headline": "Branko takes NOS Alive solo after Buraka",
     "kind": "news",
@@ -6376,7 +6376,9 @@
     "previewMsgId": 472,
     "previewFor": "2026-12-09T10:26:09.258Z",
     "previewAt": "2026-12-09T10:27:16.233Z",
-    "board": "new"
+    "board": "new",
+    "igMediaId": "18225158260343137",
+    "publishedAt": "2026-12-09T15:22:40.894Z"
   },
   {
     "key": "2026-12-09-pt-scene",

@@ -1,34 +1,10 @@
 # HARDMAG: fila de posts
 
-Atualizado quarta, 09/12, 14:32 (hora de Lisboa). Cada post é escrito, revisado pelo editor-chefe, renderizado e testado na API do Instagram até 2 dias antes do horário. No horário, só é publicado.
+Atualizado quarta, 09/12, 15:22 (hora de Lisboa). Cada post é escrito, revisado pelo editor-chefe, renderizado e testado na API do Instagram até 2 dias antes do horário. No horário, só é publicado.
 
-**Prontos:** 3 · **Horários ainda sem post (próximas 24 h):** quinta, 10/12, 08:47 Notícias PT, quinta, 10/12, 11:56 Almoço, quinta, 10/12, 14:45 Artistas, quinta, 10/12, 19:29 Cena, quinta, 10/12, 22:20 Noite
+**Prontos:** 2 · **Horários ainda sem post (próximas 24 h):** quinta, 10/12, 08:47 Notícias PT, quinta, 10/12, 11:56 Almoço, quinta, 10/12, 14:45 Artistas, quinta, 10/12, 19:29 Cena, quinta, 10/12, 22:20 Noite
 
 ## Próximos
-### quarta, 09/12, 15:05 · Artistas · ✅ pronto
-**Branko takes NOS Alive solo after Buraka** (news)
-
-<img src="https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-12-09/2026-12-09-branko-takes-nos-alive-solo-after-buraka-1.jpg" width="260"> <img src="https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-12-09/2026-12-09-branko-takes-nos-alive-solo-after-buraka-2.jpg" width="130"> <img src="https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-12-09/2026-12-09-branko-takes-nos-alive-solo-after-buraka-3.jpg" width="130"> <img src="https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-12-09/2026-12-09-branko-takes-nos-alive-solo-after-buraka-4.jpg" width="130"> <img src="https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-12-09/2026-12-09-branko-takes-nos-alive-solo-after-buraka-5.jpg" width="130">
-
-<details><summary>Legenda</summary>
-
-```
-Last July it was the Buraka Som Sistema reunion. Next July it's just his name.
-
-@brankoofficial plays NOS Alive's Heineken stage in Algés on 10 July 2027, the same day as Seu Jorge and James Blake. Day tickets cost €89.
-
-Our take: After the Buraka reunion, a solo Branko set might be the more revealing one: his own sound, not the nostalgia.
-
-Full story → hardmag.pt (link in bio)
-
-Source and photo: NiT
-
-#branko #nosalive #burakasomsistema #enchufada #lisboa #kuduro
-```
-</details>
-
-Verificado: caption ok (467 chars, 6 hashtags, 1 mentions) · 5 slide(s) online · video online · story online · website article ok · Instagram accepted the post (with motion cover) · Instagram accepted the story
-
 ### quarta, 09/12, 20:00 · Cena · ✅ pronto
 **Ex-Goldman banker steers Beatport's new PE round** (news)
 
@@ -81,6 +57,30 @@ Verificado: caption ok (399 chars, 5 hashtags, 1 mentions) · 2 slide(s) online 
 
 
 ## Recentes
+### quarta, 09/12, 15:05 · Artistas · 📤 publicado
+**Branko takes NOS Alive solo after Buraka** (news)
+
+<img src="https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-12-09/2026-12-09-branko-takes-nos-alive-solo-after-buraka-1.jpg" width="260"> <img src="https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-12-09/2026-12-09-branko-takes-nos-alive-solo-after-buraka-2.jpg" width="130"> <img src="https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-12-09/2026-12-09-branko-takes-nos-alive-solo-after-buraka-3.jpg" width="130"> <img src="https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-12-09/2026-12-09-branko-takes-nos-alive-solo-after-buraka-4.jpg" width="130"> <img src="https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-12-09/2026-12-09-branko-takes-nos-alive-solo-after-buraka-5.jpg" width="130">
+
+<details><summary>Legenda</summary>
+
+```
+Last July it was the Buraka Som Sistema reunion. Next July it's just his name.
+
+@brankoofficial plays NOS Alive's Heineken stage in Algés on 10 July 2027, the same day as Seu Jorge and James Blake. Day tickets cost €89.
+
+Our take: After the Buraka reunion, a solo Branko set might be the more revealing one: his own sound, not the nostalgia.
+
+Full story → hardmag.pt (link in bio)
+
+Source and photo: NiT
+
+#branko #nosalive #burakasomsistema #enchufada #lisboa #kuduro
+```
+</details>
+
+Verificado: caption ok (467 chars, 6 hashtags, 1 mentions) · 5 slide(s) online · video online · story online · website article ok · Instagram accepted the post (with motion cover) · Instagram accepted the story · [ver no Instagram](https://www.instagram.com/hardmag.news/)
+
 ### quarta, 09/12, 12:18 · Almoço · 📤 publicado
 **Richie Hawtin scored a Winter Olympics opening** (spotlight)
 
@@ -248,29 +248,4 @@ Full story → hardmag.pt (link in bio)
 </details>
 
 Verificado: caption ok (592 chars, 6 hashtags, 1 mentions) · 5 slide(s) online · video online · story online · website article ok · Instagram accepted the post (with motion cover) · Instagram accepted the story · [ver no Instagram](https://www.instagram.com/hardmag.news/)
-
-### terça, 08/12, 08:41 · Notícias PT · 📤 publicado
-**Alkalino's Italo mix goes back to Alcântara** (news)
-
-<img src="https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-12-08/2026-12-08-alkalinos-italo-mix-goes-back-to-alcantara-1.jpg" width="260"> <img src="https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-12-08/2026-12-08-alkalinos-italo-mix-goes-back-to-alcantara-2.jpg" width="130"> <img src="https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-12-08/2026-12-08-alkalinos-italo-mix-goes-back-to-alcantara-3.jpg" width="130"> <img src="https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-12-08/2026-12-08-alkalinos-italo-mix-goes-back-to-alcantara-4.jpg" width="130"> <img src="https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-12-08/2026-12-08-alkalinos-italo-mix-goes-back-to-alcantara-5.jpg" width="130">
-
-<details><summary>Legenda</summary>
-
-```
-Before he could afford records, Alkalino taped Italo off FM radio in Alcântara. Now it's a whole mix.
-
-His Italo Ransom Note Mix for The Ransom Note is built from the genre he loved first, before EBM, new beat, house and finally early-90s techno took over. His listening advice is to stay at home or close to a beach: "Definitely not in a dark room I would say, but then again… maybe with the right crowd." He has been based in Munich for 22 years and still DJs there every week with residencies, but he tours less since his daughter Andrea was born.
-
-Our take: a miúdo from Alcântara with 5,000 records and an old FM habit is exactly who you want on Italo duty.
-
-Full story → hardmag.pt/news/2026-12-08-alkalinos-italo-mix-goes-back-to-alcantara/ (link in bio)
-
-Source: The Ransom Note
-📸 via The Ransom Note
-
-#italodisco #alkalino #lisbon #discoedits #nudisco #theransomnote
-```
-</details>
-
-Verificado: caption ok (876 chars, 6 hashtags, 0 mentions) · 5 slide(s) online · video online · story online · website article ok · Instagram accepted the post (with motion cover) · Instagram accepted the story · [ver no Instagram](https://www.instagram.com/hardmag.news/)
 
