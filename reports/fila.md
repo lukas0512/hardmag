@@ -1,8 +1,8 @@
 # HARDMAG: fila de posts
 
-Atualizado quarta, 09/12, 10:26 (hora de Lisboa). Cada post é escrito, revisado pelo editor-chefe, renderizado e testado na API do Instagram até 2 dias antes do horário. No horário, só é publicado.
+Atualizado quarta, 09/12, 12:14 (hora de Lisboa). Cada post é escrito, revisado pelo editor-chefe, renderizado e testado na API do Instagram até 2 dias antes do horário. No horário, só é publicado.
 
-**Prontos:** 2 · **Horários ainda sem post (próximas 24 h):** quarta, 09/12, 20:00 Cena, quarta, 09/12, 22:20 Noite, quinta, 10/12, 08:47 Notícias PT, quinta, 10/12, 11:56 Almoço, quinta, 10/12, 14:45 Artistas, quinta, 10/12, 19:29 Cena, quinta, 10/12, 22:20 Noite
+**Prontos:** 3 · **Horários ainda sem post (próximas 24 h):** quarta, 09/12, 22:20 Noite, quinta, 10/12, 08:47 Notícias PT, quinta, 10/12, 11:56 Almoço, quinta, 10/12, 14:45 Artistas, quinta, 10/12, 19:29 Cena, quinta, 10/12, 22:20 Noite
 
 ## Próximos
 ### quarta, 09/12, 12:18 · Almoço · ✅ pronto
@@ -52,6 +52,32 @@ Source and photo: NiT
 </details>
 
 Verificado: caption ok (467 chars, 6 hashtags, 1 mentions) · 5 slide(s) online · video online · story online · website article ok · Instagram accepted the post (with motion cover) · Instagram accepted the story
+
+### quarta, 09/12, 20:00 · Cena · ✅ pronto
+**Ex-Goldman banker steers Beatport's new PE round** (news)
+
+<img src="https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-12-09/2026-12-09-ex-goldman-banker-steers-beatports-new-pe-round-1.jpg" width="260"> <img src="https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-12-09/2026-12-09-ex-goldman-banker-steers-beatports-new-pe-round-2.jpg" width="130"> <img src="https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-12-09/2026-12-09-ex-goldman-banker-steers-beatports-new-pe-round-3.jpg" width="130"> <img src="https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-12-09/2026-12-09-ex-goldman-banker-steers-beatports-new-pe-round-4.jpg" width="130"> <img src="https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-12-09/2026-12-09-ex-goldman-banker-steers-beatports-new-pe-round-5.jpg" width="130">
+
+<details><summary>Legenda</summary>
+
+```
+The store you buy your tracks from just took more private equity money.
+
+Square Nine Capital is refinancing and recapitalising Beatport, whose incoming CEO Matt Gralen started at Goldman Sachs. 5 Mag says the platform keeps adding new fees on top of its 50% cut of sales.
+
+Our take: If you sell on Beatport from Lisbon or Porto, read every new fee: whoever sets them answers to investors, not the pista.
+
+@boilerroomtv
+
+Full story → hardmag.pt (link in bio)
+
+Source and photo: 5 Mag
+
+#beatport #musicindustry #privateequity #djlife #techno #housemusic
+```
+</details>
+
+Verificado: caption ok (551 chars, 6 hashtags, 1 mentions) · 5 slide(s) online · video online · story online · website article ok · Instagram accepted the post (with motion cover) · Instagram accepted the story
 
 
 ## Recentes

@@ -1,79 +1,5 @@
 [
   {
-    "key": "2026-11-25-pt-midday",
-    "day": "2026-11-25",
-    "slot": "pt-midday",
-    "at": "2026-11-25T12:05:00.000Z",
-    "status": "posted",
-    "preparedAt": "2026-11-25T04:15:37.366Z",
-    "headline": "Jamaica Suk, Berlin techno's \"gentle soul\", has died",
-    "kind": "news",
-    "urls": [
-      "https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-11-25/2026-11-25-jamaica-suk-berlin-technos-gentle-soul-has-died-1.jpg",
-      "https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-11-25/2026-11-25-jamaica-suk-berlin-technos-gentle-soul-has-died-2.jpg"
-    ],
-    "videoUrl": "https://cdn.jsdelivr.net/gh/lukas0512/hardmag@media/media/2026-11-25/2026-11-25-jamaica-suk-berlin-technos-gentle-soul-has-died-1.mp4",
-    "storyUrl": "https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-11-25/2026-11-25-jamaica-suk-berlin-technos-gentle-soul-has-died-story.jpg",
-    "caption": "Berlin techno has lost a “wonderful, gentle soul”.\n\nJamaica Suk, the DJ, producer and label founder, has died, Mixmag reports. The people who knew her remember someone who uplifted everyone around her.\n\nRest in peace, Jamaica.\n\nDid you ever catch Jamaica Suk behind the decks? Share your memories below 👇\n\nFull story → hardmag.pt/news/2026-11-25-jamaica-suk-berlin-technos-gentle-soul-has-died/ (link in bio)\n\nSource: @mixmag\n📸 via @mixmag\n\n#techno #berlintechno #inmemoriam #jamaicasuk #berlin",
-    "handles": [],
-    "article": {
-      "slug": "2026-11-25-jamaica-suk-berlin-technos-gentle-soul-has-died",
-      "kicker": "IN MEMORIAM",
-      "headline": "Jamaica Suk, Berlin techno's \"gentle soul\", has died",
-      "highlight": [
-        "Jamaica Suk"
-      ],
-      "standfirst": "Jamaica Suk, the Berlin techno DJ, producer and label founder, has died, Mixmag reports.",
-      "body": [
-        "Jamaica Suk, the Berlin techno DJ, producer and label founder, has died, Mixmag reports.",
-        "Tributes remember her as a “wonderful, gentle soul”, someone who uplifted the people around her.",
-        "Her work covered the booth, the studio and the label side of the scene, and the words chosen to remember her are about how she treated other people.",
-        "HARDMAG sends its condolences to her family, her friends and everyone who knew her, played alongside her or danced to her music. Rest in peace, Jamaica."
-      ],
-      "source": "Mixmag",
-      "sourceUrl": "https://mixmag.net/read/berlin-techno-dj-producer-jamaica-suk-has-died-news",
-      "image": "https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-11-25/2026-11-25-jamaica-suk-berlin-technos-gentle-soul-has-died.jpg",
-      "hashtags": [
-        "techno",
-        "berlintechno",
-        "inmemoriam",
-        "jamaicasuk",
-        "berlin"
-      ],
-      "issue": 29,
-      "points": [],
-      "beat": "club",
-      "heat": 7,
-      "quality": {
-        "interest": 6,
-        "accuracy": 9,
-        "hook": 7
-      },
-      "slot": "pt-midday"
-    },
-    "posted": {
-      "id": "87e4a4e53d33",
-      "url": "https://mixmag.net/read/berlin-techno-dj-producer-jamaica-suk-has-died-news",
-      "title": "Berlin techno DJ and producer Jamaica Suk has died",
-      "headline": "Jamaica Suk, Berlin techno's \"gentle soul\", has died",
-      "source": "Mixmag",
-      "slug": "2026-11-25-jamaica-suk-berlin-technos-gentle-soul-has-died"
-    },
-    "storyAt": "2026-11-24T15:11:42.248Z",
-    "checks": [
-      "caption ok (496 chars, 5 hashtags, 2 mentions)",
-      "2 slide(s) online",
-      "video online",
-      "story online",
-      "website article ok",
-      "Instagram accepted the post (with motion cover)",
-      "Instagram accepted the story"
-    ],
-    "refreshTried": "2026-11-25T07:13:07.066Z",
-    "igMediaId": "18351834943250125",
-    "publishedAt": "2026-11-25T12:14:07.586Z"
-  },
-  {
     "key": "2026-11-25-pt-artists",
     "day": "2026-11-25",
     "slot": "pt-artists",
@@ -6524,5 +6450,97 @@
     "previewFor": "2026-12-09T10:26:09.258Z",
     "previewAt": "2026-12-09T10:27:16.233Z",
     "board": "new"
+  },
+  {
+    "key": "2026-12-09-pt-scene",
+    "day": "2026-12-09",
+    "slot": "pt-scene",
+    "at": "2026-12-09T20:00:00.000Z",
+    "status": "ready",
+    "preparedAt": "2026-12-09T12:13:54.949Z",
+    "headline": "Ex-Goldman banker steers Beatport's new PE round",
+    "kind": "news",
+    "urls": [
+      "https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-12-09/2026-12-09-ex-goldman-banker-steers-beatports-new-pe-round-1.jpg",
+      "https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-12-09/2026-12-09-ex-goldman-banker-steers-beatports-new-pe-round-2.jpg",
+      "https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-12-09/2026-12-09-ex-goldman-banker-steers-beatports-new-pe-round-3.jpg",
+      "https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-12-09/2026-12-09-ex-goldman-banker-steers-beatports-new-pe-round-4.jpg",
+      "https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-12-09/2026-12-09-ex-goldman-banker-steers-beatports-new-pe-round-5.jpg"
+    ],
+    "videoUrl": "https://cdn.jsdelivr.net/gh/lukas0512/hardmag@media/media/2026-12-09/2026-12-09-ex-goldman-banker-steers-beatports-new-pe-round-1.mp4",
+    "storyUrl": "https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-12-09/2026-12-09-ex-goldman-banker-steers-beatports-new-pe-round-story.jpg",
+    "caption": "The store you buy your tracks from just took more private equity money.\n\nSquare Nine Capital is refinancing and recapitalising Beatport, whose incoming CEO Matt Gralen started at Goldman Sachs. 5 Mag says the platform keeps adding new fees on top of its 50% cut of sales.\n\nOur take: If you sell on Beatport from Lisbon or Porto, read every new fee: whoever sets them answers to investors, not the pista.\n\n@boilerroomtv\n\nFull story → hardmag.pt (link in bio)\n\nSource and photo: 5 Mag\n\n#beatport #musicindustry #privateequity #djlife #techno #housemusic",
+    "handles": [
+      "boilerroomtv"
+    ],
+    "article": {
+      "slug": "2026-12-09-ex-goldman-banker-steers-beatports-new-pe-round",
+      "kicker": "INDUSTRY",
+      "headline": "Ex-Goldman banker steers Beatport's new PE round",
+      "highlight": [
+        "Beatport's"
+      ],
+      "standfirst": "Private equity firm Square Nine Capital is refinancing and recapitalising Beatport, believed to be controlled by Axar Capital, on undisclosed terms.",
+      "body": [
+        "Beatport is taking fresh private equity money. Square Nine Capital is refinancing the dance music download store and adding a recapitalisation. Neither side has disclosed the terms.",
+        "The platform is believed to be controlled by another private equity firm, Axar Capital, though the size of Axar's stake isn't clear. In its statement, Square Nine said it had \"tremendous respect\" for Axar and what it had built with Beatport's management. Square Nine managing partner Nicole Musicco wrote on LinkedIn that she looked forward to supporting incoming CEO Matt Gralen, Axar and the Beatport team.",
+        "The business press reported the deal first. Music outlets took almost a week to notice it. When they did, they pointed to past statements from Gralen and his predecessor, Robb McDaniels, both of whom have hinted at an acquisition spree aimed at real-world businesses. Beatport has history there: it came out of the 2016 bankruptcy of SFX, Robert FX Sillerman's EDM conglomerate.",
+        "5 Mag looked at who has been running Beatport. Gralen started his career at Goldman Sachs and worked at investment bank Raine Group as recently as 2016. While McDaniels was CEO, he also worked as a venture advisor for TechInvest, a private equity firm in Dubai.",
+        "5 Mag argues that this is no accident. It says the job is to squeeze money out of both buyers and sellers. As proof, it points to new Beatport features that charge fees on top of the store's 50% cut of sales, for services artists and labels used to get for free.",
+        "Beatport isn't the only one. Boiler Room and Superstruct are also owned by private equity firms. 5 Mag argues it's now quicker to list the electronic music businesses that haven't taken private equity money than the ones that have."
+      ],
+      "source": "5 Mag",
+      "sourceUrl": "https://5mag.net/features/galaxy-brain/why-is-every-ceo-of-beatport-an-investment-banker/?utm_source=rss&utm_medium=rss&utm_campaign=why-is-every-ceo-of-beatport-an-investment-banker",
+      "image": "https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-12-09/2026-12-09-ex-goldman-banker-steers-beatports-new-pe-round-photo1.jpg",
+      "hashtags": [
+        "beatport",
+        "musicindustry",
+        "privateequity",
+        "djlife",
+        "techno",
+        "housemusic"
+      ],
+      "issue": 96,
+      "points": [
+        {
+          "title": "Been here before",
+          "text": "Beatport came out of the 2016 bankruptcy of SFX, Robert FX Sillerman's EDM conglomerate. Now Gralen and McDaniels have both hinted at an acquisition spree targeting real-world businesses."
+        },
+        {
+          "title": "5 Mag's charge",
+          "text": "5 Mag says Beatport keeps adding fees on top of its 50% cut of sales, for things artists and labels once got for free."
+        },
+        {
+          "title": "Not alone",
+          "text": "Boiler Room and Superstruct are also owned by private equity firms. 5 Mag argues the list of dance music businesses without PE money is now the shorter one."
+        }
+      ],
+      "beat": "club",
+      "heat": 5,
+      "quality": {
+        "interest": 6,
+        "accuracy": 8,
+        "hook": 7
+      },
+      "slot": "pt-scene"
+    },
+    "posted": {
+      "id": "e4c7143588a5",
+      "url": "https://5mag.net/features/galaxy-brain/why-is-every-ceo-of-beatport-an-investment-banker/?utm_source=rss&utm_medium=rss&utm_campaign=why-is-every-ceo-of-beatport-an-investment-banker",
+      "title": "Why Is Every CEO of Beatport an Investment Banker?",
+      "headline": "Ex-Goldman banker steers Beatport's new PE round",
+      "source": "5 Mag",
+      "slug": "2026-12-09-ex-goldman-banker-steers-beatports-new-pe-round"
+    },
+    "storyAt": "2026-12-08T20:04:02.000Z",
+    "checks": [
+      "caption ok (551 chars, 6 hashtags, 1 mentions)",
+      "5 slide(s) online",
+      "video online",
+      "story online",
+      "website article ok",
+      "Instagram accepted the post (with motion cover)",
+      "Instagram accepted the story"
+    ]
   }
 ]
