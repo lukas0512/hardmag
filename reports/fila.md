@@ -1,6 +1,6 @@
 # HARDMAG: fila de posts
 
-Atualizado quarta, 09/12, 09:01 (hora de Lisboa). Cada post é escrito, revisado pelo editor-chefe, renderizado e testado na API do Instagram até 2 dias antes do horário. No horário, só é publicado.
+Atualizado quarta, 09/12, 10:26 (hora de Lisboa). Cada post é escrito, revisado pelo editor-chefe, renderizado e testado na API do Instagram até 2 dias antes do horário. No horário, só é publicado.
 
 **Prontos:** 2 · **Horários ainda sem post (próximas 24 h):** quarta, 09/12, 20:00 Cena, quarta, 09/12, 22:20 Noite, quinta, 10/12, 08:47 Notícias PT, quinta, 10/12, 11:56 Almoço, quinta, 10/12, 14:45 Artistas, quinta, 10/12, 19:29 Cena, quinta, 10/12, 22:20 Noite
 
@@ -30,30 +30,28 @@ Full story → hardmag.pt (link in bio)
 Verificado: caption ok (508 chars, 6 hashtags, 1 mentions) · 5 slide(s) online · video online · story online · website article ok · Instagram accepted the post (with motion cover) · Instagram accepted the story
 
 ### quarta, 09/12, 15:05 · Artistas · ✅ pronto
-**Terminal V Croatia books Kraviz, Klock, Rødhåd** (news)
+**Branko takes NOS Alive solo after Buraka** (news)
 
-<img src="https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-12-09/2026-12-09-terminal-v-croatia-books-kraviz-klock-rdhad-1.jpg" width="260"> <img src="https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-12-09/2026-12-09-terminal-v-croatia-books-kraviz-klock-rdhad-2.jpg" width="130"> <img src="https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-12-09/2026-12-09-terminal-v-croatia-books-kraviz-klock-rdhad-3.jpg" width="130"> <img src="https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-12-09/2026-12-09-terminal-v-croatia-books-kraviz-klock-rdhad-4.jpg" width="130"> <img src="https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-12-09/2026-12-09-terminal-v-croatia-books-kraviz-klock-rdhad-5.jpg" width="130">
+<img src="https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-12-09/2026-12-09-branko-takes-nos-alive-solo-after-buraka-1.jpg" width="260"> <img src="https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-12-09/2026-12-09-branko-takes-nos-alive-solo-after-buraka-2.jpg" width="130"> <img src="https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-12-09/2026-12-09-branko-takes-nos-alive-solo-after-buraka-3.jpg" width="130"> <img src="https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-12-09/2026-12-09-branko-takes-nos-alive-solo-after-buraka-4.jpg" width="130"> <img src="https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-12-09/2026-12-09-branko-takes-nos-alive-solo-after-buraka-5.jpg" width="130">
 
 <details><summary>Legenda</summary>
 
 ```
-@ninakraviz, Ben Klock and Rødhåd head to the Adriatic.
+Last July it was the Buraka Som Sistema reunion. Next July it's just his name.
 
-Terminal V Croatia returns to The Garden Resort in Tisno from 15 to 19 July 2027, after last year's edition drew fans from more than 50 countries. General sale opens today at 10am CET.
+@brankoofficial plays NOS Alive's Heineken stage in Algés on 10 July 2027, the same day as Seu Jorge and James Blake. Day tickets cost €89.
 
-Our take: For Portuguese ravers planning summer, the horsegiirL-to-I Hate Models spread is a better reason to fly to Tisno than the headliners.
-
-@ihatemodels1 @djheartstring
+Our take: After the Buraka reunion, a solo Branko set might be the more revealing one: his own sound, not the nostalgia.
 
 Full story → hardmag.pt (link in bio)
 
-Source and photo: EDMTunes
+Source and photo: NiT
 
-#terminalv #techno #hardtechno #tisno #croatia #festival
+#branko #nosalive #burakasomsistema #enchufada #lisboa #kuduro
 ```
 </details>
 
-Verificado: caption ok (541 chars, 6 hashtags, 3 mentions) · 5 slide(s) online · video online · story online · website article ok · Instagram accepted the post (with motion cover) · Instagram accepted the story
+Verificado: caption ok (467 chars, 6 hashtags, 1 mentions) · 5 slide(s) online · video online · story online · website article ok · Instagram accepted the post (with motion cover) · Instagram accepted the story
 
 
 ## Recentes

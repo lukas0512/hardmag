@@ -1,7 +1,43 @@
 {
-  "lastRun": "2026-12-09T04:43:43.282Z",
-  "trends": "google (100+), hawks - celtics (200+), presidente da câmara municipal (200+), anthropic (200+), aston villa x psg (100+), havre athletic club (1000+), manuel antonio correia (2000+), magali (200+), chave euromilhões hoje (1000+), classificações de bayern x slavia praha (1000+)",
+  "lastRun": "2026-12-09T10:23:25.849Z",
+  "trends": "notícia (500+), colisão (1000+), idoso (200+), voo (200+), pobreza (100+), catherine, princesa de gales (200+), corrente oceânica (100+), mclaren (100+), póvoa de varzim (100+), enzo fernández (100+)",
   "stories": [
+    {
+      "title": "Carl Craig joins musicians' class-action lawsuit against Suno",
+      "url": "https://ra.co/news/86550",
+      "source": "Resident Advisor",
+      "published": "2026-12-08T10:30:00Z",
+      "summary": "Detroit techno figure Carl Craig is one of 20 named plaintiffs in a proposed class action against the AI music generator Suno. The lawsuit is led by Jason Isbell and was amended on November 24 in the U.S. District Court for the District of Massachusetts. It claims Suno profited from musicians' names, voices, likenesses and artistic identities without consent, and says Suno generated music using Craig's name as a prompt. Craig's representatives confirmed his involvement to RA, and other named plaintiffs include David Lowery, Ezra Furman and Phil Elverum.",
+      "portugal": false,
+      "image": "https://static.ra.co/images/news/2026/carlcraigy.png"
+    },
+    {
+      "title": "Detroit's Movement Festival unveils first names for 2027",
+      "url": "https://ra.co/news/86556",
+      "source": "Resident Advisor",
+      "published": "2026-12-08T18:45:00Z",
+      "summary": "Movement returns to Hart Plaza in Detroit from May 29 to 31, 2027. The first wave includes local names such as Kevin Saunderson, DJ Minx, Richie Hawtin and a joint Carl Craig and Seth Troxler set. Takuya Nakamura, Cloonee and KETTAMA make their festival debuts, and Amelie Lens, Honey Dijon, MK, Fatima Hajji and Rødhåd are also among the early names. More artists will be announced in the coming months.",
+      "portugal": false,
+      "image": "https://static.ra.co/images/news/2026/mixcollage-08-dec-2026-01-38-pm-5584.jpg"
+    },
+    {
+      "title": "James Blake-affiliated Vault streaming service will shut down",
+      "url": "https://ra.co/news/86552",
+      "source": "Resident Advisor",
+      "published": "2026-12-08T17:30:00Z",
+      "summary": "Vault, a platform where artists shared unreleased music with fans for a monthly fee, will close permanently on December 31. Its operators said they could not make it sustainable, even after trying to offset costs by helping artists sell music and merch. The service launched in 2024 as an alternative to mainstream streaming, and James Blake backed it partly because of his criticism of streaming royalty rates. David Greenstein, who also created Sound.xyz, founded it.",
+      "portugal": false,
+      "image": "https://static.ra.co/images/news/2026/mixcollage-08-dec-2026-10-08-am-8774.jpg"
+    },
+    {
+      "title": "Nils Frahm releases new album, Room For The Elephant",
+      "url": "https://ra.co/news/86551",
+      "source": "Resident Advisor",
+      "published": "2026-12-08T11:15:00Z",
+      "summary": "Nils Frahm released Room For The Elephant on December 8 via LEITER. It is a seven-track double album of more than 85 minutes, recorded over winter nights at his Funkhaus studio in Berlin after a nearly three-year world tour. It is his first new solo music since 2025's Night and features glass harmonica played by Nina Frahm, Juno-60 arpeggios and pump organ. Frahm calls the record \"psycho-active\" rather than ambient.",
+      "portugal": false,
+      "image": "https://static.ra.co/images/news/2026/frahmdog.jpg"
+    },
     {
       "title": "Terminal V Croatia 2027 Reveals First Lineup Wave",
       "url": "https://www.edmtunes.com/2026/12/08/terminal-v-croatia-2027-reveals-first-lineup-wave/",
@@ -21,51 +57,6 @@
       "image": "https://edm.com/wp-content/uploads/2026/01/dsc03659-scaled-1.jpg"
     },
     {
-      "title": "Carl Craig joins musicians' class-action lawsuit against Suno",
-      "url": "https://ra.co/news/86550",
-      "source": "Resident Advisor",
-      "published": "2026-12-08T10:30:00",
-      "summary": "Detroit techno artist Carl Craig is one of 20 named plaintiffs in a proposed class action against the AI music generator Suno, led by Jason Isbell. The amended complaint was filed on November 24 in the US District Court for the District of Massachusetts. It alleges Suno used musicians' names, voices, likenesses and artistic identities commercially without consent, including generating music with Craig's name as a prompt. His representatives confirmed he is involved.",
-      "portugal": false,
-      "image": "https://static.ra.co/images/news/2026/carlcraigy.png"
-    },
-    {
-      "title": "Detroit's Movement Festival unveils first names for 2027",
-      "url": "https://ra.co/news/86556",
-      "source": "Resident Advisor",
-      "published": "2026-12-08T18:45:00",
-      "summary": "Movement returns to Hart Plaza, Detroit, from May 29 to 31, 2027. First names include Kevin Saunderson, DJ Minx, Richie Hawtin, a Carl Craig b2b Seth Troxler set, Amelie Lens, Honey Dijon, MK, Fatima Hajji and Rødhåd. DJ_Dave, Beltran, KETTAMA and Takuya Nakamura make their festival debuts, and more acts will be announced in the coming months.",
-      "portugal": false,
-      "image": "https://static.ra.co/images/news/2026/mixcollage-08-dec-2026-01-38-pm-5584.jpg"
-    },
-    {
-      "title": "Team behind Budapest's Atno to step away from venue",
-      "url": "https://ra.co/news/86548",
-      "source": "Resident Advisor",
-      "published": "2026-12-08T09:00:00",
-      "summary": "The team running Budapest club and community space Atno, which opened in May 2025, will hand over operations at the end of December, saying they have reached their financial and personal limits. Cofounder André Várkonyi said 2026 revenue fell short and that taxes, utilities and maintenance costs added pressure, with no major grants or sponsorships expected. He called for institutional support for underground venues in Hungary, such as specific categorisation, tax benefits and operating grants.",
-      "portugal": false,
-      "image": "https://static.ra.co/images/news/2026/atno_int_szabo_r._janos.jpg"
-    },
-    {
-      "title": "James Blake-affiliated Vault streaming service will shut down",
-      "url": "https://ra.co/news/86552",
-      "source": "Resident Advisor",
-      "published": "2026-12-08T17:30:00",
-      "summary": "Vault, a subscription platform where artists shared unreleased music with paying fans, will close permanently on December 31 because it could not become financially viable. It launched in 2024 and was backed by James Blake after he criticised the royalty rates paid by services like Spotify. It was founded by David Greenstein, who also created Sound.xyz.",
-      "portugal": false,
-      "image": "https://static.ra.co/images/news/2026/mixcollage-08-dec-2026-10-08-am-8774.jpg"
-    },
-    {
-      "title": "Nils Frahm releases new album, Room For The Elephant",
-      "url": "https://ra.co/news/86551",
-      "source": "Resident Advisor",
-      "published": "2026-12-08T11:15:00",
-      "summary": "Nils Frahm released Room For The Elephant on December 8 on LEITER. It is a double album of seven tracks running over 85 minutes, recorded at his Berlin Funkhaus studio after a nearly three-year world tour. It includes glass harmonica played by Nina Frahm, Juno-60 arpeggios and pump organ, and two track titles reference John Cage. Frahm calls the record 'psycho-active' rather than ambient.",
-      "portugal": false,
-      "image": "https://static.ra.co/images/news/2026/frahmdog.jpg"
-    },
-    {
       "title": "Tudo Parece Perfeito: Os bastidores da música eletrónica portuguesa chegam à RTP Play",
       "url": "https://c7nema.net/tv-musica/item/150496-tudo-parece-perfeito-os-bastidores-da-musica-eletronica-portuguesa-chegam-a-rtp-play.html",
       "source": "C7nema.net",
@@ -73,15 +64,6 @@
       "summary": "'Tudo Parece Perfeito', a documentary series directed by Gonçalo Almeida about Portuguese electronic music, premieres on Wednesday 9 December, exclusively on RTP Play. Nine DJs from different generations speak: Carlos Manaça, Diana Oliveira, DJ Vibe, Gusta-vo, Magazino, Moullinex, Rui Vargas, Violet and Yen Sung. They cover first gigs, tours, family, setbacks and the loneliness after the dancefloor high. Jorge Coelho's illustrations and Bruno Carnide's animation recreate some of their stories as motion comics. The project was conceived by Magazino (Luís Costa) and began as a crowdfunded feature in 2021. The premiere falls on the fifth anniversary of his death from leukaemia, on 9 December 2021, at age 44.",
       "portugal": true,
       "image": "https://c7nema.net/wp-content/uploads/2026/12/maxresdefault-6.webp"
-    },
-    {
-      "title": "Fred again.. India debut in Gurugram hit by entry chaos and crowd complaints",
-      "url": "https://weraveyou.com/2026/12/fred-again-india-debut-gurugram-crowd-complaints/",
-      "source": "We Rave You",
-      "published": "2026-12-08T07:03:06.000Z",
-      "summary": "Fred again..'s first show in India, on Saturday 5 December at Leisure Valley Ground in Gurugram, drew complaints from attendees. They reported barricade-jumping, skipped ticket and wristband checks, people getting in without tickets, failed card top-ups, an hour-long wait for a drink, a reported power cut and heavy traffic, though many still praised the set. At the time of writing there was no public response from promoter BookMyShow Live, the venue or Fred's team. Shows follow in Mumbai on 8–9 December and Bengaluru on 12–13 December.",
-      "portugal": false,
-      "image": "https://weraveyou.com/wp-content/uploads/2025/12/Fred-again.-@theobatterham-2-scaled.jpg"
     }
   ]
 }
