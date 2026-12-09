@@ -6549,5 +6549,75 @@
     "previewFor": "2026-12-09T12:13:54.949Z",
     "previewAt": "2026-12-09T12:14:59.367Z",
     "board": "new"
+  },
+  {
+    "key": "2026-12-09-pt-night",
+    "day": "2026-12-09",
+    "slot": "pt-night",
+    "at": "2026-12-09T22:20:00.000Z",
+    "status": "ready",
+    "preparedAt": "2026-12-09T14:31:36.421Z",
+    "headline": "Daft Punk's Bangalter curates Kyoto festival",
+    "kind": "news",
+    "urls": [
+      "https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-12-09/2026-12-09-daft-punks-bangalter-curates-kyoto-festival-1.jpg",
+      "https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-12-09/2026-12-09-daft-punks-bangalter-curates-kyoto-festival-2.jpg"
+    ],
+    "videoUrl": "https://cdn.jsdelivr.net/gh/lukas0512/hardmag@media/media/2026-12-09/2026-12-09-daft-punks-bangalter-curates-kyoto-festival-1.mp4",
+    "storyUrl": "https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-12-09/2026-12-09-daft-punks-bangalter-curates-kyoto-festival-story.jpg",
+    "caption": "Daft Punk's Thomas Bangalter is curating a festival in Japan.\n\nHe'll curate a range of musical experiences at Kyotophonie, Kyoto's biannual festival, next year.\n\nOur take: Bangalter picking the music, not playing it, is the most interesting post-Daft Punk move he could make.\n\nFull story → hardmag.pt (link in bio)\n\nSource and photo: @mixmag\n\n#daftpunk #thomasbangalter #kyotophonie #kyoto #festival",
+    "handles": [],
+    "article": {
+      "slug": "2026-12-09-daft-punks-bangalter-curates-kyoto-festival",
+      "kicker": "FESTIVAL",
+      "headline": "Daft Punk's Bangalter curates Kyoto festival",
+      "highlight": [
+        "Daft Punk"
+      ],
+      "standfirst": "Daft Punk's Thomas Bangalter will curate a range of musical experiences for Kyotophonie, the biannual festival in Kyoto, Japan, next year.",
+      "body": [
+        "Thomas Bangalter, one half of Daft Punk, will curate a range of musical experiences for Kyotophonie next year, Mixmag reports.",
+        "Kyotophonie is a biannual music festival in Kyoto, Japan.",
+        "No lineup, dates or other details have been announced yet."
+      ],
+      "source": "Mixmag",
+      "sourceUrl": "https://mixmag.net/read/daft-punk-thomas-bangalter-curate-japanese-music-festival-news",
+      "image": "https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-12-09/2026-12-09-daft-punks-bangalter-curates-kyoto-festival-photo1.jpg",
+      "hashtags": [
+        "daftpunk",
+        "thomasbangalter",
+        "kyotophonie",
+        "kyoto",
+        "festival"
+      ],
+      "issue": 97,
+      "points": [],
+      "beat": "club",
+      "heat": 6,
+      "quality": {
+        "interest": 6,
+        "accuracy": 8,
+        "hook": 6
+      },
+      "slot": "pt-night"
+    },
+    "posted": {
+      "id": "a106eeb55c0b",
+      "url": "https://mixmag.net/read/daft-punk-thomas-bangalter-curate-japanese-music-festival-news",
+      "title": "Daft Punk’s Thomas Bangalter to curate music festival in Japan",
+      "headline": "Daft Punk's Bangalter curates Kyoto festival",
+      "source": "Mixmag",
+      "slug": "2026-12-09-daft-punks-bangalter-curates-kyoto-festival"
+    },
+    "storyAt": "2026-12-09T12:40:00.000Z",
+    "checks": [
+      "caption ok (399 chars, 5 hashtags, 1 mentions)",
+      "2 slide(s) online",
+      "video online",
+      "story online",
+      "website article ok",
+      "Instagram accepted the post (with motion cover)",
+      "Instagram accepted the story"
+    ]
   }
 ]

@@ -1,8 +1,8 @@
 # HARDMAG: fila de posts
 
-Atualizado quarta, 09/12, 12:21 (hora de Lisboa). Cada post é escrito, revisado pelo editor-chefe, renderizado e testado na API do Instagram até 2 dias antes do horário. No horário, só é publicado.
+Atualizado quarta, 09/12, 14:32 (hora de Lisboa). Cada post é escrito, revisado pelo editor-chefe, renderizado e testado na API do Instagram até 2 dias antes do horário. No horário, só é publicado.
 
-**Prontos:** 2 · **Horários ainda sem post (próximas 24 h):** quarta, 09/12, 22:20 Noite, quinta, 10/12, 08:47 Notícias PT, quinta, 10/12, 11:56 Almoço, quinta, 10/12, 14:45 Artistas, quinta, 10/12, 19:29 Cena, quinta, 10/12, 22:20 Noite
+**Prontos:** 3 · **Horários ainda sem post (próximas 24 h):** quinta, 10/12, 08:47 Notícias PT, quinta, 10/12, 11:56 Almoço, quinta, 10/12, 14:45 Artistas, quinta, 10/12, 19:29 Cena, quinta, 10/12, 22:20 Noite
 
 ## Próximos
 ### quarta, 09/12, 15:05 · Artistas · ✅ pronto
@@ -54,6 +54,30 @@ Source and photo: 5 Mag
 </details>
 
 Verificado: caption ok (551 chars, 6 hashtags, 1 mentions) · 5 slide(s) online · video online · story online · website article ok · Instagram accepted the post (with motion cover) · Instagram accepted the story
+
+### quarta, 09/12, 22:20 · Noite · ✅ pronto
+**Daft Punk's Bangalter curates Kyoto festival** (news)
+
+<img src="https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-12-09/2026-12-09-daft-punks-bangalter-curates-kyoto-festival-1.jpg" width="260"> <img src="https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-12-09/2026-12-09-daft-punks-bangalter-curates-kyoto-festival-2.jpg" width="130">
+
+<details><summary>Legenda</summary>
+
+```
+Daft Punk's Thomas Bangalter is curating a festival in Japan.
+
+He'll curate a range of musical experiences at Kyotophonie, Kyoto's biannual festival, next year.
+
+Our take: Bangalter picking the music, not playing it, is the most interesting post-Daft Punk move he could make.
+
+Full story → hardmag.pt (link in bio)
+
+Source and photo: @mixmag
+
+#daftpunk #thomasbangalter #kyotophonie #kyoto #festival
+```
+</details>
+
+Verificado: caption ok (399 chars, 5 hashtags, 1 mentions) · 2 slide(s) online · video online · story online · website article ok · Instagram accepted the post (with motion cover) · Instagram accepted the story
 
 
 ## Recentes
