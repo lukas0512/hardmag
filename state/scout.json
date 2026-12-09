@@ -1,15 +1,15 @@
 {
-  "lastRun": "2026-12-09T10:23:25.849Z",
-  "trends": "notícia (500+), colisão (1000+), idoso (200+), voo (200+), pobreza (100+), catherine, princesa de gales (200+), corrente oceânica (100+), mclaren (100+), póvoa de varzim (100+), enzo fernández (100+)",
+  "lastRun": "2026-12-09T13:44:39.140Z",
+  "trends": "pênalti (500+), geran-5 (200+), playstation (200+), jackpot (100+), radar (200+), renault (200+), elon musk (100+), alvaro pacheco (200+), gripe aviária (100+), ofi crete fc (500+)",
   "stories": [
     {
-      "title": "Carl Craig joins musicians' class-action lawsuit against Suno",
-      "url": "https://ra.co/news/86550",
-      "source": "Resident Advisor",
-      "published": "2026-12-08T10:30:00Z",
-      "summary": "Detroit techno figure Carl Craig is one of 20 named plaintiffs in a proposed class action against the AI music generator Suno. The lawsuit is led by Jason Isbell and was amended on November 24 in the U.S. District Court for the District of Massachusetts. It claims Suno profited from musicians' names, voices, likenesses and artistic identities without consent, and says Suno generated music using Craig's name as a prompt. Craig's representatives confirmed his involvement to RA, and other named plaintiffs include David Lowery, Ezra Furman and Phil Elverum.",
+      "title": "Tidal Moves to Drop Fully AI-Generated Music",
+      "url": "https://wisevoter.com/world/2026/12/08/tidal-removes-fully-ai-generated-music",
+      "source": "Wisevoter",
+      "published": "2026-12-08T18:37:27.000Z",
+      "summary": "Tidal began a crackdown the week of December 8 and will remove tracks it identifies as 100% AI-generated from its catalog by the start of 2027. About 27 million songs (roughly 6.3% of the catalog) are tagged as entirely AI-generated, and Tidal says 43% of tracks delivered over the past 90 days were fully machine-made. Robert Andersen of parent company Block said 'something more drastic needs to be done,' estimated 80,000 to 85,000 rejections a day and urged other platforms to follow. Tracks made partly with AI remain allowed, and Tidal has not defined where the line falls.",
       "portugal": false,
-      "image": "https://static.ra.co/images/news/2026/carlcraigy.png"
+      "image": "https://images.highwise.com/stories/521140-1796756610652.jpg"
     },
     {
       "title": "Detroit's Movement Festival unveils first names for 2027",
@@ -30,15 +30,6 @@
       "image": "https://static.ra.co/images/news/2026/mixcollage-08-dec-2026-10-08-am-8774.jpg"
     },
     {
-      "title": "Nils Frahm releases new album, Room For The Elephant",
-      "url": "https://ra.co/news/86551",
-      "source": "Resident Advisor",
-      "published": "2026-12-08T11:15:00Z",
-      "summary": "Nils Frahm released Room For The Elephant on December 8 via LEITER. It is a seven-track double album of more than 85 minutes, recorded over winter nights at his Funkhaus studio in Berlin after a nearly three-year world tour. It is his first new solo music since 2025's Night and features glass harmonica played by Nina Frahm, Juno-60 arpeggios and pump organ. Frahm calls the record \"psycho-active\" rather than ambient.",
-      "portugal": false,
-      "image": "https://static.ra.co/images/news/2026/frahmdog.jpg"
-    },
-    {
       "title": "Terminal V Croatia 2027 Reveals First Lineup Wave",
       "url": "https://www.edmtunes.com/2026/12/08/terminal-v-croatia-2027-reveals-first-lineup-wave/",
       "source": "EDMTunes",
@@ -55,15 +46,6 @@
       "summary": "Paxahau announced the first wave for Movement 2027, 29-31 May at Hart Plaza in Detroit, with tickets on sale now. Returning names include Amelie Lens, Richie Hawtin, Adam Beyer, Honey Dijon and Rødhåd, with Detroit artists MK and Kevin Saunderson, plus a special Carl Craig b2b Seth Troxler set. Cloonee, &ME, Kettama, Interplanetary Criminal, DJ_Dave and Beltran are playing Movement for the first time.",
       "portugal": false,
       "image": "https://edm.com/wp-content/uploads/2026/01/dsc03659-scaled-1.jpg"
-    },
-    {
-      "title": "Tudo Parece Perfeito: Os bastidores da música eletrónica portuguesa chegam à RTP Play",
-      "url": "https://c7nema.net/tv-musica/item/150496-tudo-parece-perfeito-os-bastidores-da-musica-eletronica-portuguesa-chegam-a-rtp-play.html",
-      "source": "C7nema.net",
-      "published": "2026-12-08T10:36:29.000Z",
-      "summary": "'Tudo Parece Perfeito', a documentary series directed by Gonçalo Almeida about Portuguese electronic music, premieres on Wednesday 9 December, exclusively on RTP Play. Nine DJs from different generations speak: Carlos Manaça, Diana Oliveira, DJ Vibe, Gusta-vo, Magazino, Moullinex, Rui Vargas, Violet and Yen Sung. They cover first gigs, tours, family, setbacks and the loneliness after the dancefloor high. Jorge Coelho's illustrations and Bruno Carnide's animation recreate some of their stories as motion comics. The project was conceived by Magazino (Luís Costa) and began as a crowdfunded feature in 2021. The premiere falls on the fifth anniversary of his death from leukaemia, on 9 December 2021, at age 44.",
-      "portugal": true,
-      "image": "https://c7nema.net/wp-content/uploads/2026/12/maxresdefault-6.webp"
     }
   ]
 }
