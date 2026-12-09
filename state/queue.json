@@ -6484,72 +6484,88 @@
     "slot": "pt-night",
     "at": "2026-12-09T22:20:00.000Z",
     "status": "ready",
-    "preparedAt": "2026-12-09T14:31:36.421Z",
-    "headline": "Daft Punk's Bangalter curates Kyoto festival",
+    "preparedAt": "2026-12-09T17:29:00.678Z",
+    "headline": "Buraka's RIOT releases debut album Croma",
     "kind": "news",
     "urls": [
-      "https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-12-09/2026-12-09-daft-punks-bangalter-curates-kyoto-festival-1.jpg",
-      "https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-12-09/2026-12-09-daft-punks-bangalter-curates-kyoto-festival-2.jpg"
+      "https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-12-09/2026-12-09-burakas-riot-releases-debut-album-croma-1.jpg",
+      "https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-12-09/2026-12-09-burakas-riot-releases-debut-album-croma-2.jpg",
+      "https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-12-09/2026-12-09-burakas-riot-releases-debut-album-croma-3.jpg",
+      "https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-12-09/2026-12-09-burakas-riot-releases-debut-album-croma-4.jpg",
+      "https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-12-09/2026-12-09-burakas-riot-releases-debut-album-croma-5.jpg"
     ],
-    "videoUrl": "https://cdn.jsdelivr.net/gh/lukas0512/hardmag@media/media/2026-12-09/2026-12-09-daft-punks-bangalter-curates-kyoto-festival-1.mp4",
-    "storyUrl": "https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-12-09/2026-12-09-daft-punks-bangalter-curates-kyoto-festival-story.jpg",
-    "caption": "Daft Punk's Thomas Bangalter is curating a festival in Japan.\n\nHe'll curate a range of musical experiences at Kyotophonie, Kyoto's biannual festival, next year.\n\nOur take: Bangalter picking the music, not playing it, is the most interesting post-Daft Punk move he could make.\n\nFull story → hardmag.pt (link in bio)\n\nSource and photo: @mixmag\n\n#daftpunk #thomasbangalter #kyotophonie #kyoto #festival",
+    "videoUrl": "https://cdn.jsdelivr.net/gh/lukas0512/hardmag@media/media/2026-12-09/2026-12-09-burakas-riot-releases-debut-album-croma-1.mp4",
+    "storyUrl": "https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-12-09/2026-12-09-burakas-riot-releases-debut-album-croma-story.jpg",
+    "caption": "Buraka Som Sistema's RIOT drops 'Croma', his first solo album.\n\nTen tracks of afro house, dubstep and Brazilian funk on Mar Records, with Del Groove, Selma Uamusse and Supa Squad.\n\nOur take: After Buraka, Cool Train Crew and Metalheadz, a full album under Pité's own name feels overdue.\n\nFull story → hardmag.pt (link in bio)\n\nSource and photo: A Cabine\n\n#riot #burakasomsistema #afrohouse #drumandbass #lisbon",
     "handles": [],
     "article": {
-      "slug": "2026-12-09-daft-punks-bangalter-curates-kyoto-festival",
-      "kicker": "FESTIVAL",
-      "headline": "Daft Punk's Bangalter curates Kyoto festival",
+      "slug": "2026-12-09-burakas-riot-releases-debut-album-croma",
+      "kicker": "RELEASE",
+      "headline": "Buraka's RIOT releases debut album Croma",
       "highlight": [
-        "Daft Punk"
+        "RIOT"
       ],
-      "standfirst": "Daft Punk's Thomas Bangalter will curate a range of musical experiences for Kyotophonie, the biannual festival in Kyoto, Japan, next year.",
+      "standfirst": "RIOT, aka Buraka Som Sistema's Rui Pité, releases his first solo album under his own name, 'Croma', on Mar Records.",
       "body": [
-        "Thomas Bangalter, one half of Daft Punk, will curate a range of musical experiences for Kyotophonie next year, Mixmag reports.",
-        "Kyotophonie is a biannual music festival in Kyoto, Japan.",
-        "No lineup, dates or other details have been announced yet."
+        "RIOT has released 'Croma', his first solo album under his own name. The record is out now on Mar Records.",
+        "RIOT is the project of Rui Pité, the DJ, producer and drummer best known from Buraka Som Sistema. 'Croma' is the first time he has put a full-length record out under his own name.",
+        "The album runs to ten tracks and moves through afro house, dubstep and Brazilian funk. Three guests appear across it: Del Groove, Selma Uamusse and Supa Squad.",
+        "It isn't his first solo release. 'Croma' follows 'O Toque', the EP Pité put out in 2023.",
+        "Buraka is only part of his story. Pité was also in Cool Train Crew, a Lisbon drum & bass crew, and his productions have come out on Skalator, Counterpoint and Metalheadz.",
+        "So the album draws on several scenes at once: the Buraka years, the Lisbon drum & bass crew and those labels. On 'Croma' they all go out under one name, his own, and the guest list keeps the record rooted in the people around him."
       ],
-      "source": "Mixmag",
-      "sourceUrl": "https://mixmag.net/read/daft-punk-thomas-bangalter-curate-japanese-music-festival-news",
-      "image": "https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-12-09/2026-12-09-daft-punks-bangalter-curates-kyoto-festival-photo1.jpg",
+      "source": "A Cabine",
+      "sourceUrl": "https://acabine.pt/2026/12/croma-riot-lanca-primeiro-album/",
+      "image": "https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-12-09/2026-12-09-burakas-riot-releases-debut-album-croma-photo1.jpg",
       "hashtags": [
-        "daftpunk",
-        "thomasbangalter",
-        "kyotophonie",
-        "kyoto",
-        "festival"
+        "riot",
+        "burakasomsistema",
+        "afrohouse",
+        "drumandbass",
+        "lisbon"
       ],
-      "issue": 97,
-      "points": [],
-      "beat": "club",
-      "heat": 6,
+      "issue": 98,
+      "points": [
+        {
+          "title": "2023: 'O Toque'",
+          "text": "His first solo album follows the 2023 EP 'O Toque'."
+        },
+        {
+          "title": "Cool Train Crew",
+          "text": "He was part of Lisbon drum & bass crew Cool Train Crew."
+        },
+        {
+          "title": "Skalator, Counterpoint, Metalheadz",
+          "text": "He has released on Skalator, Counterpoint and Metalheadz."
+        }
+      ],
+      "beat": "pt",
+      "heat": 7,
       "quality": {
-        "interest": 6,
-        "accuracy": 8,
-        "hook": 6
+        "interest": 7,
+        "accuracy": 10,
+        "hook": 7
       },
       "slot": "pt-night"
     },
     "posted": {
-      "id": "a106eeb55c0b",
-      "url": "https://mixmag.net/read/daft-punk-thomas-bangalter-curate-japanese-music-festival-news",
-      "title": "Daft Punk’s Thomas Bangalter to curate music festival in Japan",
-      "headline": "Daft Punk's Bangalter curates Kyoto festival",
-      "source": "Mixmag",
-      "slug": "2026-12-09-daft-punks-bangalter-curates-kyoto-festival"
+      "id": "286c67d29954",
+      "url": "https://acabine.pt/2026/12/croma-riot-lanca-primeiro-album/",
+      "title": "\"Croma\": RIOT lança primeiro álbum",
+      "headline": "Buraka's RIOT releases debut album Croma",
+      "source": "A Cabine",
+      "slug": "2026-12-09-burakas-riot-releases-debut-album-croma"
     },
-    "storyAt": "2026-12-09T12:40:00.000Z",
+    "storyAt": "2026-12-09T14:25:24.000Z",
     "checks": [
-      "caption ok (399 chars, 5 hashtags, 1 mentions)",
-      "2 slide(s) online",
+      "caption ok (410 chars, 5 hashtags, 0 mentions)",
+      "5 slide(s) online",
       "video online",
       "story online",
       "website article ok",
       "Instagram accepted the post (with motion cover)",
       "Instagram accepted the story"
     ],
-    "previewMsgId": 483,
-    "previewFor": "2026-12-09T14:31:36.421Z",
-    "previewAt": "2026-12-09T14:41:53.956Z",
-    "board": "new"
+    "replaces": 483
   }
 ]

@@ -1,6 +1,6 @@
 # HARDMAG: fila de posts
 
-Atualizado quarta, 09/12, 15:22 (hora de Lisboa). Cada post é escrito, revisado pelo editor-chefe, renderizado e testado na API do Instagram até 2 dias antes do horário. No horário, só é publicado.
+Atualizado quarta, 09/12, 17:29 (hora de Lisboa). Cada post é escrito, revisado pelo editor-chefe, renderizado e testado na API do Instagram até 2 dias antes do horário. No horário, só é publicado.
 
 **Prontos:** 2 · **Horários ainda sem post (próximas 24 h):** quinta, 10/12, 08:47 Notícias PT, quinta, 10/12, 11:56 Almoço, quinta, 10/12, 14:45 Artistas, quinta, 10/12, 19:29 Cena, quinta, 10/12, 22:20 Noite
 
@@ -32,28 +32,28 @@ Source and photo: 5 Mag
 Verificado: caption ok (551 chars, 6 hashtags, 1 mentions) · 5 slide(s) online · video online · story online · website article ok · Instagram accepted the post (with motion cover) · Instagram accepted the story
 
 ### quarta, 09/12, 22:20 · Noite · ✅ pronto
-**Daft Punk's Bangalter curates Kyoto festival** (news)
+**Buraka's RIOT releases debut album Croma** (news)
 
-<img src="https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-12-09/2026-12-09-daft-punks-bangalter-curates-kyoto-festival-1.jpg" width="260"> <img src="https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-12-09/2026-12-09-daft-punks-bangalter-curates-kyoto-festival-2.jpg" width="130">
+<img src="https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-12-09/2026-12-09-burakas-riot-releases-debut-album-croma-1.jpg" width="260"> <img src="https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-12-09/2026-12-09-burakas-riot-releases-debut-album-croma-2.jpg" width="130"> <img src="https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-12-09/2026-12-09-burakas-riot-releases-debut-album-croma-3.jpg" width="130"> <img src="https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-12-09/2026-12-09-burakas-riot-releases-debut-album-croma-4.jpg" width="130"> <img src="https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-12-09/2026-12-09-burakas-riot-releases-debut-album-croma-5.jpg" width="130">
 
 <details><summary>Legenda</summary>
 
 ```
-Daft Punk's Thomas Bangalter is curating a festival in Japan.
+Buraka Som Sistema's RIOT drops 'Croma', his first solo album.
 
-He'll curate a range of musical experiences at Kyotophonie, Kyoto's biannual festival, next year.
+Ten tracks of afro house, dubstep and Brazilian funk on Mar Records, with Del Groove, Selma Uamusse and Supa Squad.
 
-Our take: Bangalter picking the music, not playing it, is the most interesting post-Daft Punk move he could make.
+Our take: After Buraka, Cool Train Crew and Metalheadz, a full album under Pité's own name feels overdue.
 
 Full story → hardmag.pt (link in bio)
 
-Source and photo: @mixmag
+Source and photo: A Cabine
 
-#daftpunk #thomasbangalter #kyotophonie #kyoto #festival
+#riot #burakasomsistema #afrohouse #drumandbass #lisbon
 ```
 </details>
 
-Verificado: caption ok (399 chars, 5 hashtags, 1 mentions) · 2 slide(s) online · video online · story online · website article ok · Instagram accepted the post (with motion cover) · Instagram accepted the story
+Verificado: caption ok (410 chars, 5 hashtags, 0 mentions) · 5 slide(s) online · video online · story online · website article ok · Instagram accepted the post (with motion cover) · Instagram accepted the story
 
 
 ## Recentes

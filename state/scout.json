@@ -1,7 +1,43 @@
 {
-  "lastRun": "2026-12-09T13:44:39.140Z",
-  "trends": "pênalti (500+), geran-5 (200+), playstation (200+), jackpot (100+), radar (200+), renault (200+), elon musk (100+), alvaro pacheco (200+), gripe aviária (100+), ofi crete fc (500+)",
+  "lastRun": "2026-12-09T17:25:37.232Z",
+  "trends": "youth league (100+), júlio isidro (2000+), palmeiras - toluca (2000+), georgina rodríguez (500+), arnold schwarzenegger (100+), james bond (1000+), serviço nacional de saúde (2000+), tomás aranda (100+), dmitry peskov (100+), victor froholdt (1000+)",
   "stories": [
+    {
+      "title": "\"Croma\": RIOT lança primeiro álbum",
+      "url": "https://acabine.pt/2026/12/croma-riot-lanca-primeiro-album/",
+      "source": "A Cabine",
+      "published": "2026-12-09T14:25:24.000Z",
+      "summary": "RIOT is Rui Pité, the DJ, producer and drummer best known from Buraka Som Sistema. He has released his first solo album under his own name, 'Croma', on Mar Records: ten tracks across afro house, dubstep and Brazilian funk, with guests Del Groove, Selma Uamusse and Supa Squad. It follows his 2023 EP 'O Toque'. Pité was also in the Lisbon drum & bass crew Cool Train Crew and has released on Skalator, Counterpoint and Metalheadz.",
+      "portugal": true,
+      "image": "https://acabine.pt/wp-content/uploads/2026/12/riot-cred-paulo-segadaes.jpg"
+    },
+    {
+      "title": "Detroit's Movement Festival unveils first names for 2027",
+      "url": "https://ra.co/news/86556",
+      "source": "Resident Advisor",
+      "published": "2026-12-08T18:45:00",
+      "summary": "Movement returns to Detroit's Hart Plaza from 29 to 31 May 2027. The first wave includes Kevin Saunderson, DJ Minx, Richie Hawtin, Carl Craig b2b Seth Troxler, Amelie Lens, Honey Dijon, MK, Fatima Hajji and Rødhåd, with DJ_Dave, Takuya Nakamura and KETTAMA making their festival debuts. More names will follow in the coming months.",
+      "portugal": false,
+      "image": "https://static.ra.co/images/news/2026/mixcollage-08-dec-2026-01-38-pm-5584.jpg"
+    },
+    {
+      "title": "Finland's Solstice Festival reveals first names for 2027",
+      "url": "https://ra.co/news/86559",
+      "source": "Resident Advisor",
+      "published": "2026-12-09T11:30:00",
+      "summary": "Solstice Festival returns to Ruka, Finland, from 24 to 26 June 2027. The first names include Helena Hauff, PLO Man, Rhadoo, Richie Hawtin, Decoder, Beatrice M., Juliana Huxtable and adobeprincess, plus Tiga with Zyntherius and Evian Christ with Torus. Live acts include Aurora Halal. A Winter Solstice event follows on 19 December in Helsinki with Aleksi Perälä and Cassy.",
+      "portugal": false,
+      "image": "https://static.ra.co/images/news/2026/ottolinnanmaki_fri_solstice26-47(1).jpg"
+    },
+    {
+      "title": "James Blake-affiliated Vault streaming service will shut down",
+      "url": "https://ra.co/news/86552",
+      "source": "Resident Advisor",
+      "published": "2026-12-08T17:30:00",
+      "summary": "Vault, a platform backed by James Blake where fans paid a monthly fee to hear artists' unreleased music, will close permanently on 31 December. The company said it could not make the business sustainable, even after adding music and merch sales. Blake had backed it after criticising streaming royalty rates as too low.",
+      "portugal": false,
+      "image": "https://static.ra.co/images/news/2026/mixcollage-08-dec-2026-10-08-am-8774.jpg"
+    },
     {
       "title": "Tidal Moves to Drop Fully AI-Generated Music",
       "url": "https://wisevoter.com/world/2026/12/08/tidal-removes-fully-ai-generated-music",
@@ -10,33 +46,6 @@
       "summary": "Tidal began a crackdown the week of December 8 and will remove tracks it identifies as 100% AI-generated from its catalog by the start of 2027. About 27 million songs (roughly 6.3% of the catalog) are tagged as entirely AI-generated, and Tidal says 43% of tracks delivered over the past 90 days were fully machine-made. Robert Andersen of parent company Block said 'something more drastic needs to be done,' estimated 80,000 to 85,000 rejections a day and urged other platforms to follow. Tracks made partly with AI remain allowed, and Tidal has not defined where the line falls.",
       "portugal": false,
       "image": "https://images.highwise.com/stories/521140-1796756610652.jpg"
-    },
-    {
-      "title": "Detroit's Movement Festival unveils first names for 2027",
-      "url": "https://ra.co/news/86556",
-      "source": "Resident Advisor",
-      "published": "2026-12-08T18:45:00Z",
-      "summary": "Movement returns to Hart Plaza in Detroit from May 29 to 31, 2027. The first wave includes local names such as Kevin Saunderson, DJ Minx, Richie Hawtin and a joint Carl Craig and Seth Troxler set. Takuya Nakamura, Cloonee and KETTAMA make their festival debuts, and Amelie Lens, Honey Dijon, MK, Fatima Hajji and Rødhåd are also among the early names. More artists will be announced in the coming months.",
-      "portugal": false,
-      "image": "https://static.ra.co/images/news/2026/mixcollage-08-dec-2026-01-38-pm-5584.jpg"
-    },
-    {
-      "title": "James Blake-affiliated Vault streaming service will shut down",
-      "url": "https://ra.co/news/86552",
-      "source": "Resident Advisor",
-      "published": "2026-12-08T17:30:00Z",
-      "summary": "Vault, a platform where artists shared unreleased music with fans for a monthly fee, will close permanently on December 31. Its operators said they could not make it sustainable, even after trying to offset costs by helping artists sell music and merch. The service launched in 2024 as an alternative to mainstream streaming, and James Blake backed it partly because of his criticism of streaming royalty rates. David Greenstein, who also created Sound.xyz, founded it.",
-      "portugal": false,
-      "image": "https://static.ra.co/images/news/2026/mixcollage-08-dec-2026-10-08-am-8774.jpg"
-    },
-    {
-      "title": "Terminal V Croatia 2027 Reveals First Lineup Wave",
-      "url": "https://www.edmtunes.com/2026/12/08/terminal-v-croatia-2027-reveals-first-lineup-wave/",
-      "source": "EDMTunes",
-      "published": "2026-12-08T15:17:30.000Z",
-      "summary": "Terminal V's fourth Croatian edition runs 15-19 July 2027 at The Garden Resort in Tisno, promising 100+ artists, boat parties and afterparties at Barbarella's. First wave: Nina Kraviz, Ben Klock, Rødhåd, I Hate Models, Nico Moreno, Clara Cuvé, Triptykh, VTSS, horsegiirL, DJ HEARTSTRING and more. Presale ran 8 December, with general sale on 9 December at 9am GMT via terminalvcroatia.com.",
-      "portugal": false,
-      "image": "https://www.edmtunes.com/wp-content/uploads/2026/12/Screenshot-2026-12-03-at-12.36.33.png"
     },
     {
       "title": "Amelie Lens, Richie Hawtin and More Announced for 2027 Movement Festival Lineup",
