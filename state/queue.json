@@ -6264,7 +6264,7 @@
     "day": "2026-12-09",
     "slot": "pt-midday",
     "at": "2026-12-09T12:18:00.000Z",
-    "status": "ready",
+    "status": "posted",
     "preparedAt": "2026-12-09T04:46:53.782Z",
     "headline": "Richie Hawtin scored a Winter Olympics opening",
     "kind": "spotlight",
@@ -6353,7 +6353,9 @@
     "previewMsgId": 460,
     "previewFor": "2026-12-09T04:46:53.782Z",
     "previewAt": "2026-12-09T04:49:15.467Z",
-    "board": "new"
+    "board": "new",
+    "igMediaId": "18082333229435217",
+    "publishedAt": "2026-12-09T12:21:32.777Z"
   },
   {
     "key": "2026-12-09-pt-artists",
