@@ -6428,7 +6428,7 @@
     "day": "2026-12-09",
     "slot": "pt-night",
     "at": "2026-12-09T22:20:00.000Z",
-    "status": "ready",
+    "status": "posted",
     "preparedAt": "2026-12-09T17:29:00.678Z",
     "headline": "Buraka's RIOT releases debut album Croma",
     "kind": "news",
@@ -6514,6 +6514,8 @@
     "previewMsgId": 489,
     "previewFor": "2026-12-09T17:29:00.678Z",
     "previewAt": "2026-12-09T17:30:09.579Z",
-    "board": "new"
+    "board": "new",
+    "igMediaId": "18142079056656291",
+    "publishedAt": "2026-12-09T22:22:58.608Z"
   }
 ]

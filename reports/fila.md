@@ -1,11 +1,14 @@
 # HARDMAG: fila de posts
 
-Atualizado quarta, 09/12, 20:03 (hora de Lisboa). Cada post é escrito, revisado pelo editor-chefe, renderizado e testado na API do Instagram até 2 dias antes do horário. No horário, só é publicado.
+Atualizado quarta, 09/12, 22:23 (hora de Lisboa). Cada post é escrito, revisado pelo editor-chefe, renderizado e testado na API do Instagram até 2 dias antes do horário. No horário, só é publicado.
 
-**Prontos:** 1 · **Horários ainda sem post (próximas 24 h):** quinta, 10/12, 08:47 Notícias PT, quinta, 10/12, 11:56 Almoço, quinta, 10/12, 14:45 Artistas, quinta, 10/12, 19:29 Cena, quinta, 10/12, 22:20 Noite
+**Prontos:** 0 · **Horários ainda sem post (próximas 24 h):** quinta, 10/12, 08:47 Notícias PT, quinta, 10/12, 11:56 Almoço, quinta, 10/12, 14:45 Artistas, quinta, 10/12, 19:29 Cena, quinta, 10/12, 22:20 Noite
 
 ## Próximos
-### quarta, 09/12, 22:20 · Noite · ✅ pronto
+_Nada na fila agora._
+
+## Recentes
+### quarta, 09/12, 22:20 · Noite · 📤 publicado
 **Buraka's RIOT releases debut album Croma** (news)
 
 <img src="https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-12-09/2026-12-09-burakas-riot-releases-debut-album-croma-1.jpg" width="260"> <img src="https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-12-09/2026-12-09-burakas-riot-releases-debut-album-croma-2.jpg" width="130"> <img src="https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-12-09/2026-12-09-burakas-riot-releases-debut-album-croma-3.jpg" width="130"> <img src="https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-12-09/2026-12-09-burakas-riot-releases-debut-album-croma-4.jpg" width="130"> <img src="https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-12-09/2026-12-09-burakas-riot-releases-debut-album-croma-5.jpg" width="130">
@@ -27,10 +30,8 @@ Source and photo: A Cabine
 ```
 </details>
 
-Verificado: caption ok (410 chars, 5 hashtags, 0 mentions) · 5 slide(s) online · video online · story online · website article ok · Instagram accepted the post (with motion cover) · Instagram accepted the story
+Verificado: caption ok (410 chars, 5 hashtags, 0 mentions) · 5 slide(s) online · video online · story online · website article ok · Instagram accepted the post (with motion cover) · Instagram accepted the story · [ver no Instagram](https://www.instagram.com/hardmag.news/)
 
-
-## Recentes
 ### quarta, 09/12, 20:00 · Cena · 📤 publicado
 **Ex-Goldman banker steers Beatport's new PE round** (news)
 
@@ -198,30 +199,4 @@ Full story → hardmag.pt (link in bio)
 </details>
 
 Verificado: caption ok (521 chars, 5 hashtags, 1 mentions) · 4 slide(s) online · video online · story online · website article ok · Instagram accepted the post (with motion cover) · Instagram accepted the story · [ver no Instagram](https://www.instagram.com/hardmag.news/)
-
-### terça, 08/12, 14:45 · Artistas · ❌ falhou
-**Berghain turns 22 with Blawan live** (news)
-
-> Erro: slide not usable: https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-12-08/2026-12-08-berghain-turns-22-with-blawan-live-3.jpg (image/jpeg, 15775 bytes)
-
-<img src="https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-12-08/2026-12-08-berghain-turns-22-with-blawan-live-1.jpg" width="260"> <img src="https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-12-08/2026-12-08-berghain-turns-22-with-blawan-live-2.jpg" width="130"> <img src="https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-12-08/2026-12-08-berghain-turns-22-with-blawan-live-3.jpg" width="130"> <img src="https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-12-08/2026-12-08-berghain-turns-22-with-blawan-live-4.jpg" width="130"> <img src="https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-12-08/2026-12-08-berghain-turns-22-with-blawan-live-5.jpg" width="130">
-
-<details><summary>Legenda</summary>
-
-```
-Berghain's birthday starts at 22:00, two hours earlier than a normal Klubnacht.
-
-The Berlin club turns 22 on Saturday 12 December. Blawan plays live on the main floor, Jane Fitz and Head High take Panorama Bar, and KMRU plays live in the Halle. There are no advance tickets, so it comes down to the queue.
-
-Our take: A live headliner and an experimental third room on the biggest night of the year is a move Lisbon's clubs could steal.
-
-Full story → hardmag.pt (link in bio)
-
-Source and photo: Techno Airlines
-
-#berghain #techno #panoramabar #blawan #berlin #klubnacht
-```
-</details>
-
-Verificado: –
 

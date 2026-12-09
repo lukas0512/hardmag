@@ -1,5 +1,57 @@
 [
   {
+    "slug": "2026-12-09-burakas-riot-releases-debut-album-croma",
+    "kicker": "RELEASE",
+    "headline": "Buraka's RIOT releases debut album Croma",
+    "highlight": [
+      "RIOT"
+    ],
+    "standfirst": "RIOT, aka Buraka Som Sistema's Rui Pité, releases his first solo album under his own name, 'Croma', on Mar Records.",
+    "body": [
+      "RIOT has released 'Croma', his first solo album under his own name. The record is out now on Mar Records.",
+      "RIOT is the project of Rui Pité, the DJ, producer and drummer best known from Buraka Som Sistema. 'Croma' is the first time he has put a full-length record out under his own name.",
+      "The album runs to ten tracks and moves through afro house, dubstep and Brazilian funk. Three guests appear across it: Del Groove, Selma Uamusse and Supa Squad.",
+      "It isn't his first solo release. 'Croma' follows 'O Toque', the EP Pité put out in 2023.",
+      "Buraka is only part of his story. Pité was also in Cool Train Crew, a Lisbon drum & bass crew, and his productions have come out on Skalator, Counterpoint and Metalheadz.",
+      "So the album draws on several scenes at once: the Buraka years, the Lisbon drum & bass crew and those labels. On 'Croma' they all go out under one name, his own, and the guest list keeps the record rooted in the people around him."
+    ],
+    "source": "A Cabine",
+    "sourceUrl": "https://acabine.pt/2026/12/croma-riot-lanca-primeiro-album/",
+    "image": "https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-12-09/2026-12-09-burakas-riot-releases-debut-album-croma-photo1.jpg",
+    "hashtags": [
+      "riot",
+      "burakasomsistema",
+      "afrohouse",
+      "drumandbass",
+      "lisbon"
+    ],
+    "issue": 98,
+    "points": [
+      {
+        "title": "2023: 'O Toque'",
+        "text": "His first solo album follows the 2023 EP 'O Toque'."
+      },
+      {
+        "title": "Cool Train Crew",
+        "text": "He was part of Lisbon drum & bass crew Cool Train Crew."
+      },
+      {
+        "title": "Skalator, Counterpoint, Metalheadz",
+        "text": "He has released on Skalator, Counterpoint and Metalheadz."
+      }
+    ],
+    "beat": "pt",
+    "heat": 7,
+    "quality": {
+      "interest": 7,
+      "accuracy": 10,
+      "hook": 7
+    },
+    "slot": "pt-night",
+    "date": "2026-12-09T22:22:58.608Z",
+    "igMediaId": "18142079056656291"
+  },
+  {
     "slug": "2026-12-09-ex-goldman-banker-steers-beatports-new-pe-round",
     "kicker": "INDUSTRY",
     "headline": "Ex-Goldman banker steers Beatport's new PE round",
