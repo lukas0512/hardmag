@@ -1,8 +1,8 @@
 # HARDMAG: fila de posts
 
-Atualizado quarta, 09/12, 04:48 (hora de Lisboa). Cada post é escrito, revisado pelo editor-chefe, renderizado e testado na API do Instagram até 2 dias antes do horário. No horário, só é publicado.
+Atualizado quarta, 09/12, 07:34 (hora de Lisboa). Cada post é escrito, revisado pelo editor-chefe, renderizado e testado na API do Instagram até 2 dias antes do horário. No horário, só é publicado.
 
-**Prontos:** 2 · **Horários ainda sem post (próximas 24 h):** quarta, 09/12, 15:05 Artistas, quarta, 09/12, 20:00 Cena, quarta, 09/12, 22:20 Noite, quinta, 10/12, 08:47 Notícias PT, quinta, 10/12, 11:56 Almoço, quinta, 10/12, 14:45 Artistas, quinta, 10/12, 19:29 Cena, quinta, 10/12, 22:20 Noite
+**Prontos:** 3 · **Horários ainda sem post (próximas 24 h):** quarta, 09/12, 20:00 Cena, quarta, 09/12, 22:20 Noite, quinta, 10/12, 08:47 Notícias PT, quinta, 10/12, 11:56 Almoço, quinta, 10/12, 14:45 Artistas, quinta, 10/12, 19:29 Cena, quinta, 10/12, 22:20 Noite
 
 ## Próximos
 ### quarta, 09/12, 09:00 · Notícias PT · ✅ pronto
@@ -52,6 +52,32 @@ Full story → hardmag.pt (link in bio)
 </details>
 
 Verificado: caption ok (508 chars, 6 hashtags, 1 mentions) · 5 slide(s) online · video online · story online · website article ok · Instagram accepted the post (with motion cover) · Instagram accepted the story
+
+### quarta, 09/12, 15:05 · Artistas · ✅ pronto
+**Terminal V Croatia books Kraviz, Klock, Rødhåd** (news)
+
+<img src="https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-12-09/2026-12-09-terminal-v-croatia-books-kraviz-klock-rdhad-1.jpg" width="260"> <img src="https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-12-09/2026-12-09-terminal-v-croatia-books-kraviz-klock-rdhad-2.jpg" width="130"> <img src="https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-12-09/2026-12-09-terminal-v-croatia-books-kraviz-klock-rdhad-3.jpg" width="130"> <img src="https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-12-09/2026-12-09-terminal-v-croatia-books-kraviz-klock-rdhad-4.jpg" width="130"> <img src="https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-12-09/2026-12-09-terminal-v-croatia-books-kraviz-klock-rdhad-5.jpg" width="130">
+
+<details><summary>Legenda</summary>
+
+```
+@ninakraviz, Ben Klock and Rødhåd head to the Adriatic.
+
+Terminal V Croatia returns to The Garden Resort in Tisno from 15 to 19 July 2027, after last year's edition drew fans from more than 50 countries. General sale opens today at 10am CET.
+
+Our take: For Portuguese ravers planning summer, the horsegiirL-to-I Hate Models spread is a better reason to fly to Tisno than the headliners.
+
+@ihatemodels1 @djheartstring
+
+Full story → hardmag.pt (link in bio)
+
+Source and photo: EDMTunes
+
+#terminalv #techno #hardtechno #tisno #croatia #festival
+```
+</details>
+
+Verificado: caption ok (541 chars, 6 hashtags, 3 mentions) · 5 slide(s) online · video online · story online · website article ok · Instagram accepted the post (with motion cover) · Instagram accepted the story
 
 
 ## Recentes

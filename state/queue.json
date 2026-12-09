@@ -6501,5 +6501,99 @@
     "previewFor": "2026-12-09T04:46:53.782Z",
     "previewAt": "2026-12-09T04:49:15.467Z",
     "board": "new"
+  },
+  {
+    "key": "2026-12-09-pt-artists",
+    "day": "2026-12-09",
+    "slot": "pt-artists",
+    "at": "2026-12-09T15:05:00.000Z",
+    "status": "ready",
+    "preparedAt": "2026-12-09T07:32:59.981Z",
+    "headline": "Terminal V Croatia books Kraviz, Klock, Rødhåd",
+    "kind": "news",
+    "urls": [
+      "https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-12-09/2026-12-09-terminal-v-croatia-books-kraviz-klock-rdhad-1.jpg",
+      "https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-12-09/2026-12-09-terminal-v-croatia-books-kraviz-klock-rdhad-2.jpg",
+      "https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-12-09/2026-12-09-terminal-v-croatia-books-kraviz-klock-rdhad-3.jpg",
+      "https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-12-09/2026-12-09-terminal-v-croatia-books-kraviz-klock-rdhad-4.jpg",
+      "https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-12-09/2026-12-09-terminal-v-croatia-books-kraviz-klock-rdhad-5.jpg"
+    ],
+    "videoUrl": "https://cdn.jsdelivr.net/gh/lukas0512/hardmag@media/media/2026-12-09/2026-12-09-terminal-v-croatia-books-kraviz-klock-rdhad-1.mp4",
+    "storyUrl": "https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-12-09/2026-12-09-terminal-v-croatia-books-kraviz-klock-rdhad-story.jpg",
+    "caption": "@ninakraviz, Ben Klock and Rødhåd head to the Adriatic.\n\nTerminal V Croatia returns to The Garden Resort in Tisno from 15 to 19 July 2027, after last year's edition drew fans from more than 50 countries. General sale opens today at 10am CET.\n\nOur take: For Portuguese ravers planning summer, the horsegiirL-to-I Hate Models spread is a better reason to fly to Tisno than the headliners.\n\n@ihatemodels1 @djheartstring\n\nFull story → hardmag.pt (link in bio)\n\nSource and photo: EDMTunes\n\n#terminalv #techno #hardtechno #tisno #croatia #festival",
+    "handles": [
+      "ninakraviz",
+      "ihatemodels1",
+      "djheartstring"
+    ],
+    "article": {
+      "slug": "2026-12-09-terminal-v-croatia-books-kraviz-klock-rdhad",
+      "kicker": "LINEUP",
+      "headline": "Terminal V Croatia books Kraviz, Klock, Rødhåd",
+      "highlight": [
+        "Terminal V Croatia"
+      ],
+      "standfirst": "Terminal V Croatia's fourth edition returns to The Garden Resort, Tisno, 15–19 July 2027, led by Nina Kraviz, Ben Klock and Rødhåd.",
+      "body": [
+        "Terminal V Croatia has named the first wave of artists for its fourth edition. The festival returns to The Garden Resort in Tisno, on Croatia's Dalmatian coast, from Thursday 15 to Monday 19 July 2027. Organisers promise more than 100 artists over five days and nights of techno, trance and plenty in between.",
+        "Nina Kraviz, Ben Klock and Rødhåd lead the announcement. The harder end belongs to I Hate Models, Nico Moreno, Charlie Sparks and Restricted, while VTSS and Skin On Skin move between genres. horsegiirL, DJ HEARTSTRING, BIIANCO and Mischluft bring the trance and rave side. For something deeper and more hypnotic there's Ignez, Philippa Pacho and Yanamaste. Clara Cuvé, Ueberrest, Triptykh and NIKOLINA cover the faster, heavier sound. Spanish artist AEREA plays live.",
+        "The bill also includes Bailey Ibbs, Club Angel, Faster Horses, Ned Bennett, Robbie Doherty, Sam Alfred, STÜM and Paige Tomlinson. Alycia Bezgo, Adrián Mills, Marie Vaunt and Vagabund make their Terminal V Croatia debuts, and more names are still to be confirmed.",
+        "The Croatian event grew out of Terminal V's flagship festival in Edinburgh, which has spent the past decade becoming one of Scotland's bigger techno-leaning events and turns ten in 2027. Where Edinburgh uses warehouses and industrial venues, Tisno has pine forest and clear water, with stages ranging from beachside dancefloors to sessions in the woods.",
+        "The music runs from midday Thursday straight through to sunrise on Tuesday. There are also boat parties on the Adriatic and afterparties at Barbarella's, the open-air club that has become a fixture of Tisno's electronic scene. According to the festival, last year's edition drew fans from more than 50 countries, and plenty of regulars build a longer Croatian summer trip around it.",
+        "Presale opened on Tuesday 8 December. General sale opens today, Wednesday 9 December, at 9am GMT / 10am CET through the festival's official website."
+      ],
+      "source": "EDMTunes",
+      "sourceUrl": "https://www.edmtunes.com/2026/12/08/terminal-v-croatia-2027-reveals-first-lineup-wave/",
+      "image": "https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-12-09/2026-12-09-terminal-v-croatia-books-kraviz-klock-rdhad-photo3.jpg",
+      "hashtags": [
+        "terminalv",
+        "techno",
+        "hardtechno",
+        "tisno",
+        "croatia",
+        "festival"
+      ],
+      "issue": 95,
+      "points": [
+        {
+          "title": "Midday to sunrise",
+          "text": "Programming runs from midday Thursday straight through to sunrise on Tuesday."
+        },
+        {
+          "title": "Edinburgh turns ten",
+          "text": "The Croatian edition is an offshoot of Terminal V's Edinburgh festival, which marks its tenth anniversary in 2027."
+        },
+        {
+          "title": "First-time bookings",
+          "text": "Alycia Bezgo, Adrián Mills, Marie Vaunt and Vagabund make their Terminal V Croatia debuts."
+        }
+      ],
+      "beat": "club",
+      "heat": 6,
+      "quality": {
+        "interest": 6,
+        "accuracy": 10,
+        "hook": 7
+      },
+      "slot": "pt-artists"
+    },
+    "posted": {
+      "id": "25a822745aec",
+      "url": "https://www.edmtunes.com/2026/12/08/terminal-v-croatia-2027-reveals-first-lineup-wave/",
+      "title": "Terminal V Croatia 2027 Reveals First Lineup Wave",
+      "headline": "Terminal V Croatia books Kraviz, Klock, Rødhåd",
+      "source": "EDMTunes",
+      "slug": "2026-12-09-terminal-v-croatia-books-kraviz-klock-rdhad"
+    },
+    "storyAt": "2026-12-08T15:17:30.000Z",
+    "checks": [
+      "caption ok (541 chars, 6 hashtags, 3 mentions)",
+      "5 slide(s) online",
+      "video online",
+      "story online",
+      "website article ok",
+      "Instagram accepted the post (with motion cover)",
+      "Instagram accepted the story"
+    ]
   }
 ]
