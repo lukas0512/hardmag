@@ -1,8 +1,8 @@
 # HARDMAG: fila de posts
 
-Atualizado quarta, 09/12, 01:28 (hora de Lisboa). Cada post é escrito, revisado pelo editor-chefe, renderizado e testado na API do Instagram até 2 dias antes do horário. No horário, só é publicado.
+Atualizado quarta, 09/12, 04:48 (hora de Lisboa). Cada post é escrito, revisado pelo editor-chefe, renderizado e testado na API do Instagram até 2 dias antes do horário. No horário, só é publicado.
 
-**Prontos:** 1 · **Horários ainda sem post (próximas 24 h):** quarta, 09/12, 12:18 Almoço, quarta, 09/12, 15:05 Artistas, quarta, 09/12, 20:00 Cena, quarta, 09/12, 22:20 Noite, quinta, 10/12, 08:47 Notícias PT, quinta, 10/12, 11:56 Almoço, quinta, 10/12, 14:45 Artistas, quinta, 10/12, 19:29 Cena, quinta, 10/12, 22:20 Noite
+**Prontos:** 2 · **Horários ainda sem post (próximas 24 h):** quarta, 09/12, 15:05 Artistas, quarta, 09/12, 20:00 Cena, quarta, 09/12, 22:20 Noite, quinta, 10/12, 08:47 Notícias PT, quinta, 10/12, 11:56 Almoço, quinta, 10/12, 14:45 Artistas, quinta, 10/12, 19:29 Cena, quinta, 10/12, 22:20 Noite
 
 ## Próximos
 ### quarta, 09/12, 09:00 · Notícias PT · ✅ pronto
@@ -28,6 +28,30 @@ Source and photo: Resident Advisor
 </details>
 
 Verificado: caption ok (580 chars, 6 hashtags, 0 mentions) · 3 slide(s) online · video online · story online · website article ok · Instagram accepted the post (with motion cover) · Instagram accepted the story
+
+### quarta, 09/12, 12:18 · Almoço · ✅ pronto
+**Richie Hawtin scored a Winter Olympics opening** (spotlight)
+
+<img src="https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-12-09/2026-12-09-richie-hawtin-scored-a-winter-olympics-opening-1.jpg" width="260"> <img src="https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-12-09/2026-12-09-richie-hawtin-scored-a-winter-olympics-opening-2.jpg" width="130"> <img src="https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-12-09/2026-12-09-richie-hawtin-scored-a-winter-olympics-opening-3.jpg" width="130"> <img src="https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-12-09/2026-12-09-richie-hawtin-scored-a-winter-olympics-opening-4.jpg" width="130"> <img src="https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-12-09/2026-12-09-richie-hawtin-scored-a-winter-olympics-opening-5.jpg" width="130">
+
+<details><summary>Legenda</summary>
+
+```
+The man behind Plastikman wrote music for the Winter Olympics.
+
+In 2006 @richiehawtin and choreographer Enzo Cosimi made "9.20" for the Winter Games opening ceremony. He also scored the 1928 silent film Brumes d'automne.
+
+Our take: Plastikman was always as much composer as DJ; the Olympics just put it on the biggest stage.
+
+Full story → hardmag.pt (link in bio)
+
+📸 Raminta Malinauskaite, CC BY-SA 3.0, via Wikimedia Commons
+
+#richiehawtin #plastikman #minimaltechno #detroittechno #movementdetroit #techno
+```
+</details>
+
+Verificado: caption ok (508 chars, 6 hashtags, 1 mentions) · 5 slide(s) online · video online · story online · website article ok · Instagram accepted the post (with motion cover) · Instagram accepted the story
 
 
 ## Recentes
