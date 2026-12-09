@@ -1,5 +1,49 @@
 [
   {
+    "slug": "2026-12-09-carl-craig-joins-class-action-against-suno",
+    "kicker": "INDUSTRY",
+    "headline": "Carl Craig joins class action against Suno",
+    "highlight": [
+      "Carl Craig"
+    ],
+    "standfirst": "Carl Craig is one of 20 named plaintiffs suing AI music generator Suno in a proposed class action led by Jason Isbell.",
+    "body": [
+      "Detroit techno artist Carl Craig is one of 20 named plaintiffs in a proposed class action against the AI music generator Suno. Jason Isbell leads the case, and Craig's representatives have confirmed he is involved.",
+      "The amended complaint was filed on November 24 in the US District Court for the District of Massachusetts. In a proposed class action, named plaintiffs sue on behalf of a wider group who say they were harmed in the same way. Here, that group is musicians.",
+      "The complaint is about identity. It alleges that Suno commercially used musicians' names, voices, likenesses and artistic identities without their consent.",
+      "Craig's part of the filing is specific. The complaint alleges that Suno generated music when his name was used as a prompt. These are claims in a complaint, not findings of a court.",
+      "For DJs and producers, the case goes beyond one artist. At its centre is a question that matters to anyone whose name stands for a sound: can an AI generator use that name without asking? The Massachusetts court will now hear the musicians' side of that argument."
+    ],
+    "source": "Resident Advisor",
+    "sourceUrl": "https://ra.co/news/86550",
+    "image": "https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-12-09/2026-12-09-carl-craig-joins-class-action-against-suno-photo1.png",
+    "hashtags": [
+      "carlcraig",
+      "detroittechno",
+      "suno",
+      "aimusic",
+      "techno",
+      "musicrights"
+    ],
+    "issue": 93,
+    "points": [
+      {
+        "title": "Confirmed",
+        "text": "Craig's representatives confirmed his involvement in the case."
+      }
+    ],
+    "beat": "club",
+    "heat": 7,
+    "quality": {
+      "interest": 7,
+      "accuracy": 9,
+      "hook": 8
+    },
+    "slot": "pt-news",
+    "date": "2026-12-09T09:01:01.851Z",
+    "igMediaId": "17925005562459501"
+  },
+  {
     "slug": "2026-12-08-magazinos-idea-becomes-rtp-play-docuseries",
     "kicker": "SCENE",
     "headline": "Magazino's idea becomes RTP Play docuseries",
