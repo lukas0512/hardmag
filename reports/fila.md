@@ -1,36 +1,10 @@
 # HARDMAG: fila de posts
 
-Atualizado quarta, 09/12, 17:29 (hora de Lisboa). Cada post é escrito, revisado pelo editor-chefe, renderizado e testado na API do Instagram até 2 dias antes do horário. No horário, só é publicado.
+Atualizado quarta, 09/12, 20:03 (hora de Lisboa). Cada post é escrito, revisado pelo editor-chefe, renderizado e testado na API do Instagram até 2 dias antes do horário. No horário, só é publicado.
 
-**Prontos:** 2 · **Horários ainda sem post (próximas 24 h):** quinta, 10/12, 08:47 Notícias PT, quinta, 10/12, 11:56 Almoço, quinta, 10/12, 14:45 Artistas, quinta, 10/12, 19:29 Cena, quinta, 10/12, 22:20 Noite
+**Prontos:** 1 · **Horários ainda sem post (próximas 24 h):** quinta, 10/12, 08:47 Notícias PT, quinta, 10/12, 11:56 Almoço, quinta, 10/12, 14:45 Artistas, quinta, 10/12, 19:29 Cena, quinta, 10/12, 22:20 Noite
 
 ## Próximos
-### quarta, 09/12, 20:00 · Cena · ✅ pronto
-**Ex-Goldman banker steers Beatport's new PE round** (news)
-
-<img src="https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-12-09/2026-12-09-ex-goldman-banker-steers-beatports-new-pe-round-1.jpg" width="260"> <img src="https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-12-09/2026-12-09-ex-goldman-banker-steers-beatports-new-pe-round-2.jpg" width="130"> <img src="https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-12-09/2026-12-09-ex-goldman-banker-steers-beatports-new-pe-round-3.jpg" width="130"> <img src="https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-12-09/2026-12-09-ex-goldman-banker-steers-beatports-new-pe-round-4.jpg" width="130"> <img src="https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-12-09/2026-12-09-ex-goldman-banker-steers-beatports-new-pe-round-5.jpg" width="130">
-
-<details><summary>Legenda</summary>
-
-```
-The store you buy your tracks from just took more private equity money.
-
-Square Nine Capital is refinancing and recapitalising Beatport, whose incoming CEO Matt Gralen started at Goldman Sachs. 5 Mag says the platform keeps adding new fees on top of its 50% cut of sales.
-
-Our take: If you sell on Beatport from Lisbon or Porto, read every new fee: whoever sets them answers to investors, not the pista.
-
-@boilerroomtv
-
-Full story → hardmag.pt (link in bio)
-
-Source and photo: 5 Mag
-
-#beatport #musicindustry #privateequity #djlife #techno #housemusic
-```
-</details>
-
-Verificado: caption ok (551 chars, 6 hashtags, 1 mentions) · 5 slide(s) online · video online · story online · website article ok · Instagram accepted the post (with motion cover) · Instagram accepted the story
-
 ### quarta, 09/12, 22:20 · Noite · ✅ pronto
 **Buraka's RIOT releases debut album Croma** (news)
 
@@ -57,6 +31,32 @@ Verificado: caption ok (410 chars, 5 hashtags, 0 mentions) · 5 slide(s) online 
 
 
 ## Recentes
+### quarta, 09/12, 20:00 · Cena · 📤 publicado
+**Ex-Goldman banker steers Beatport's new PE round** (news)
+
+<img src="https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-12-09/2026-12-09-ex-goldman-banker-steers-beatports-new-pe-round-1.jpg" width="260"> <img src="https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-12-09/2026-12-09-ex-goldman-banker-steers-beatports-new-pe-round-2.jpg" width="130"> <img src="https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-12-09/2026-12-09-ex-goldman-banker-steers-beatports-new-pe-round-3.jpg" width="130"> <img src="https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-12-09/2026-12-09-ex-goldman-banker-steers-beatports-new-pe-round-4.jpg" width="130"> <img src="https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-12-09/2026-12-09-ex-goldman-banker-steers-beatports-new-pe-round-5.jpg" width="130">
+
+<details><summary>Legenda</summary>
+
+```
+The store you buy your tracks from just took more private equity money.
+
+Square Nine Capital is refinancing and recapitalising Beatport, whose incoming CEO Matt Gralen started at Goldman Sachs. 5 Mag says the platform keeps adding new fees on top of its 50% cut of sales.
+
+Our take: If you sell on Beatport from Lisbon or Porto, read every new fee: whoever sets them answers to investors, not the pista.
+
+@boilerroomtv
+
+Full story → hardmag.pt (link in bio)
+
+Source and photo: 5 Mag
+
+#beatport #musicindustry #privateequity #djlife #techno #housemusic
+```
+</details>
+
+Verificado: caption ok (551 chars, 6 hashtags, 1 mentions) · 5 slide(s) online · video online · story online · website article ok · Instagram accepted the post (with motion cover) · Instagram accepted the story · [ver no Instagram](https://www.instagram.com/hardmag.news/)
+
 ### quarta, 09/12, 15:05 · Artistas · 📤 publicado
 **Branko takes NOS Alive solo after Buraka** (news)
 
@@ -224,28 +224,4 @@ Source and photo: Techno Airlines
 </details>
 
 Verificado: –
-
-### terça, 08/12, 12:11 · Almoço · 📤 publicado
-**Carl Cox played the Millennium twice** (spotlight)
-
-<img src="https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-12-08/2026-12-08-carl-cox-played-the-millennium-twice-1.jpg" width="260"> <img src="https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-12-08/2026-12-08-carl-cox-played-the-millennium-twice-2.jpg" width="130"> <img src="https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-12-08/2026-12-08-carl-cox-played-the-millennium-twice-3.jpg" width="130"> <img src="https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-12-08/2026-12-08-carl-cox-played-the-millennium-twice-4.jpg" width="130"> <img src="https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-12-08/2026-12-08-carl-cox-played-the-millennium-twice-5.jpg" width="130">
-
-<details><summary>Legenda</summary>
-
-```
-@carlcoxofficial saw in the year 2000 twice, behind the decks both times.
-
-On New Year's Eve 1999 he played in Sydney, Australia, then flew back over the International Date Line and played midnight again in Hawaii. Not bad for a man who bought his first DJ equipment with a £1,000 grant from The Prince's Trust.
-
-Our take: Every young DJ in Lisbon or Porto chasing a viral clip should study Cox: the long game and three decks still win.
-
-Full story → hardmag.pt (link in bio)
-
-📸 Sergey Kozak, CC BY 2.0, via Wikimedia Commons
-
-#carlcox #techno #housemusic #ravehistory #spaceibiza #acidhouse
-```
-</details>
-
-Verificado: caption ok (592 chars, 6 hashtags, 1 mentions) · 5 slide(s) online · video online · story online · website article ok · Instagram accepted the post (with motion cover) · Instagram accepted the story · [ver no Instagram](https://www.instagram.com/hardmag.news/)
 
