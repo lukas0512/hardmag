@@ -6615,5 +6615,89 @@
     "previewAt": "2026-12-10T07:23:18.035Z",
     "board": "new",
     "refreshTried": "2026-12-10T10:04:28.355Z"
+  },
+  {
+    "key": "2026-12-10-pt-scene",
+    "day": "2026-12-10",
+    "slot": "pt-scene",
+    "at": "2026-12-10T19:29:00.000Z",
+    "status": "ready",
+    "preparedAt": "2026-12-10T11:49:24.690Z",
+    "headline": "Golden Globe nominee Club Kid opens in Portugal",
+    "kind": "news",
+    "urls": [
+      "https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-12-10/2026-12-10-golden-globe-nominee-club-kid-opens-in-portugal-1.jpg",
+      "https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-12-10/2026-12-10-golden-globe-nominee-club-kid-opens-in-portugal-2.jpg",
+      "https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-12-10/2026-12-10-golden-globe-nominee-club-kid-opens-in-portugal-3.jpg",
+      "https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-12-10/2026-12-10-golden-globe-nominee-club-kid-opens-in-portugal-4.jpg"
+    ],
+    "videoUrl": "https://cdn.jsdelivr.net/gh/lukas0512/hardmag@media/media/2026-12-10/2026-12-10-golden-globe-nominee-club-kid-opens-in-portugal-1.mp4",
+    "storyUrl": "https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-12-10/2026-12-10-golden-globe-nominee-club-kid-opens-in-portugal-story.jpg",
+    "caption": "Club Kid, A24's Golden Globe-nominated New York nightlife film, opens in Portugal today.\n\nJordan Firstman wrote, directed and stars as a party promoter who discovers he has a ten-year-old son; Nitrato Filmes distributes.\n\nOur take: Finally the promoter, not the DJ, is the hero; every Lisbon crew running parties on no sleep will feel seen.\n\nFull story → hardmag.pt (link in bio)\n\nSource and photo: @comunidadeculturaearte\n\n#clubculture #clubkid #a24 #nightlife #newyork #lisboa",
+    "handles": [],
+    "article": {
+      "slug": "2026-12-10-golden-globe-nominee-club-kid-opens-in-portugal",
+      "kicker": "CLUB CULTURE",
+      "headline": "Golden Globe nominee Club Kid opens in Portugal",
+      "highlight": [
+        "Club Kid"
+      ],
+      "standfirst": "A funny, moving film about a New York promoter who finds out he has a ten-year-old son hits Portuguese cinemas today, Thursday 10 December.",
+      "body": [
+        "Club Kid, the first feature from Jordan Firstman, opens in Portuguese cinemas today, Thursday 10 December, distributed by Nitrato Filmes. The release comes three days after the film picked up a Golden Globe nomination for Best Motion Picture – Drama.",
+        "The story is set in New York nightlife. A party promoter's life turns upside down when he finds out he has a ten-year-old son. Firstman wrote the script, directed the film and plays the lead. International critics have embraced it, and it is pitched as irreverent, funny and surprisingly moving.",
+        "The film was one of the breakout titles at this year's Cannes Film Festival. It has since become one of the big American independent films of the year and one of the most celebrated titles of awards season. Before opening in Portugal, it played a series of sold-out preview screenings.",
+        "Club Kid is an A24 film. In just over a decade, the independent studio and distributor has become one of the most influential names in film, with titles like Moonlight, Everything Everywhere All at Once and Past Lives. It is known for bold choices, for pulling in younger audiences and for backing new voices and offbeat stories.",
+        "For a club audience, the hook is simple: the main character is the promoter, the person behind the guest list, not the people on it."
+      ],
+      "source": "Comunidade Cultura e Arte",
+      "sourceUrl": "https://comunidadeculturaearte.com/club-kid-nomeado-para-o-globo-de-ouro-de-melhor-filme-hoje-aos-cinemas/",
+      "image": "https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-12-10/2026-12-10-golden-globe-nominee-club-kid-opens-in-portugal-photo1.jpg",
+      "hashtags": [
+        "clubculture",
+        "clubkid",
+        "a24",
+        "nightlife",
+        "newyork",
+        "lisboa"
+      ],
+      "issue": 101,
+      "points": [
+        {
+          "title": "Cannes breakout",
+          "text": "Club Kid was one of the big discoveries at Cannes this year and came to Portugal after a run of sold-out preview screenings."
+        },
+        {
+          "title": "An A24 film",
+          "text": "It comes from A24, the independent studio behind Moonlight, Everything Everywhere All at Once and Past Lives. Nitrato Filmes distributes it in Portugal."
+        }
+      ],
+      "beat": "pt",
+      "heat": 4,
+      "quality": {
+        "interest": 6,
+        "accuracy": 10,
+        "hook": 7
+      },
+      "slot": "pt-scene"
+    },
+    "posted": {
+      "id": "41c2c4c5a38a",
+      "url": "https://comunidadeculturaearte.com/club-kid-nomeado-para-o-globo-de-ouro-de-melhor-filme-hoje-aos-cinemas/",
+      "title": "“Club Kid”, nomeado para o Globo de Ouro de Melhor Filme, hoje aos cinemas",
+      "headline": "Golden Globe nominee Club Kid opens in Portugal",
+      "source": "Comunidade Cultura e Arte",
+      "slug": "2026-12-10-golden-globe-nominee-club-kid-opens-in-portugal"
+    },
+    "storyAt": "2026-12-10T10:10:18.000Z",
+    "checks": [
+      "caption ok (478 chars, 6 hashtags, 1 mentions)",
+      "4 slide(s) online",
+      "video online",
+      "story online",
+      "website article ok",
+      "Instagram accepted the post (with motion cover)",
+      "Instagram accepted the story"
+    ]
   }
 ]

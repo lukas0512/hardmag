@@ -1,8 +1,8 @@
 # HARDMAG: fila de posts
 
-Atualizado quinta, 10/12, 09:04 (hora de Lisboa). Cada post é escrito, revisado pelo editor-chefe, renderizado e testado na API do Instagram até 2 dias antes do horário. No horário, só é publicado.
+Atualizado quinta, 10/12, 11:50 (hora de Lisboa). Cada post é escrito, revisado pelo editor-chefe, renderizado e testado na API do Instagram até 2 dias antes do horário. No horário, só é publicado.
 
-**Prontos:** 2 · **Horários ainda sem post (próximas 24 h):** quinta, 10/12, 19:29 Cena, quinta, 10/12, 22:20 Noite, sexta, 11/12, 09:06 Notícias PT, sexta, 11/12, 12:03 Almoço, sexta, 11/12, 15:05 Artistas, sexta, 11/12, 20:04 Cena, sexta, 11/12, 22:24 Noite
+**Prontos:** 3 · **Horários ainda sem post (próximas 24 h):** quinta, 10/12, 22:20 Noite, sexta, 11/12, 09:06 Notícias PT, sexta, 11/12, 12:03 Almoço, sexta, 11/12, 15:05 Artistas, sexta, 11/12, 20:04 Cena, sexta, 11/12, 22:24 Noite
 
 ## Próximos
 ### quinta, 10/12, 11:56 · Almoço · ✅ pronto
@@ -52,6 +52,30 @@ Source and photo: Resident Advisor
 </details>
 
 Verificado: caption ok (521 chars, 6 hashtags, 0 mentions) · 2 slide(s) online · video online · story online · website article ok · Instagram accepted the post (with motion cover) · Instagram accepted the story
+
+### quinta, 10/12, 19:29 · Cena · ✅ pronto
+**Golden Globe nominee Club Kid opens in Portugal** (news)
+
+<img src="https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-12-10/2026-12-10-golden-globe-nominee-club-kid-opens-in-portugal-1.jpg" width="260"> <img src="https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-12-10/2026-12-10-golden-globe-nominee-club-kid-opens-in-portugal-2.jpg" width="130"> <img src="https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-12-10/2026-12-10-golden-globe-nominee-club-kid-opens-in-portugal-3.jpg" width="130"> <img src="https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-12-10/2026-12-10-golden-globe-nominee-club-kid-opens-in-portugal-4.jpg" width="130">
+
+<details><summary>Legenda</summary>
+
+```
+Club Kid, A24's Golden Globe-nominated New York nightlife film, opens in Portugal today.
+
+Jordan Firstman wrote, directed and stars as a party promoter who discovers he has a ten-year-old son; Nitrato Filmes distributes.
+
+Our take: Finally the promoter, not the DJ, is the hero; every Lisbon crew running parties on no sleep will feel seen.
+
+Full story → hardmag.pt (link in bio)
+
+Source and photo: @comunidadeculturaearte
+
+#clubculture #clubkid #a24 #nightlife #newyork #lisboa
+```
+</details>
+
+Verificado: caption ok (478 chars, 6 hashtags, 1 mentions) · 4 slide(s) online · video online · story online · website article ok · Instagram accepted the post (with motion cover) · Instagram accepted the story
 
 
 ## Recentes
