@@ -1,7 +1,70 @@
 {
-  "lastRun": "2026-12-10T10:27:14.644Z",
-  "trends": "elma aveiro (100+), euro digital (500+), live nation (100+), michael douglas (200+), pablo rosario (200+), roubo de dados (100+), automobilismo (200+), renda (200+), dean huijsen (500+), tolerancia ponto natal 2026 (500+)",
+  "lastRun": "2026-12-10T14:27:53.209Z",
+  "trends": "haxixe (100+), grand theft auto online (100+), moita (200+), hacker (100+), encenador (2000+), apagão (500+), alec baldwin (200+), amazon pt (500+), psp (1000+), joão félix (5000+)",
   "stories": [
+    {
+      "title": "DJ algarvio TECNICK vai animar a segunda edição da São Silvestre de Mértola",
+      "url": "https://postal.pt/algarve/dj-algarvio-tecnick-vai-animar-segunda-edicao-da-sao-silvestre-de-mertola/",
+      "source": "Postal do Algarve",
+      "published": "2026-12-09T16:31:11.000Z",
+      "summary": "Pedro Anica (TECNICK), a 26-year-old DJ from Luz de Tavira, is the guest artist at the second São Silvestre de Mértola on 30 December, starting at 18:00. He will play a sunset set alongside a 10 km run, a 5 km walk and a children's race. He started DJing in 2014 at 14, released his first track in 2018, played the 10th RFM SOMNII in 2024 and plays techno, house and trance.",
+      "portugal": true,
+      "image": "https://postal.pt/wp-content/uploads/2025/06/TECNICK-3-e1749653912156.jpeg"
+    },
+    {
+      "title": "New German festival Open Channels to take over former nuclear power plant",
+      "url": "https://ra.co/news/86563",
+      "source": "Resident Advisor",
+      "published": "2026-12-10T09:00:00",
+      "summary": "Open Channels is a new 3,500-capacity electronic music festival at Wunderland Kalkar, a former power plant turned amusement park near the German-Dutch border, running 13–15 August 2027. It will have five stages and a continuous 24-hour programme. The first stage partners are DVS1, the collective Brandwerk and the recently closed Munich club BLITZ. It is cofounded by David Cornelissen, whose past work includes Dekmantel, Trouw and Het HEM.",
+      "portugal": false,
+      "image": "https://static.ra.co/images/news/2026/openchannelscropped.png"
+    },
+    {
+      "title": "Ex-Teksupport cofounder Rob Toma launches new nightlife brand and company",
+      "url": "https://ra.co/news/86567",
+      "source": "Resident Advisor",
+      "published": "2026-12-10T12:00:00",
+      "summary": "Rob Toma, cofounder of Teksupport, has launched the nightlife brand NO IDEA through his new company, Workshop Live, cofounded with Uriel Marrache. It debuts on 1 January at Sony Hall in New York with an all-night set from Dixon, and they plan more than 150 shows in 2027. The launch follows the collapse of Teksupport and parent TCE Presents, which liquidated in November after competing lawsuits between the cofounders.",
+      "portugal": false,
+      "image": "https://static.ra.co/images/news/2026/mixcollage-09-dec-2026-06-13-pm-8927.jpg"
+    },
+    {
+      "title": "The Pickle founder Will Renuart steps down amid allegations of inappropriate behaviour",
+      "url": "https://ra.co/news/86565",
+      "source": "Resident Advisor",
+      "published": "2026-12-09T17:15:00",
+      "summary": "Will Renuart has stepped down from active roles at the Miami club The Pickle and at Where Are My Keys after allegations about a party during Art Basel on 6 December. Attendee Yocasta Batiste alleges he touched her without consent, punched people and exposed himself. DJ Dylan Payne, who played the party, backed her account. Renuart apologised on Instagram. Danny Daze takes over operations at The Pickle, and Carlos Llanos will oversee Where Are My Keys.",
+      "portugal": false,
+      "image": "https://static.ra.co/images/news/2026/mixcollage-09-dec-2026-11-42-am-3569.jpg"
+    },
+    {
+      "title": "Daft Punk's Thomas Bangalter to curate Kyoto festival Kyotophonie",
+      "url": "https://ra.co/news/86564",
+      "source": "Resident Advisor",
+      "published": "2026-12-09T15:45:00",
+      "summary": "Thomas Bangalter is the first guest curator of Kyotophonie in Kyoto, which runs 17 April to 16 May 2027. His programme is themed around 'Time' and includes an installation trilogy, a Bon dance opening with Electronicos Fantasticos! and orchestral music. Organisers say phone use will be largely prohibited during his performances and installations.",
+      "portugal": false,
+      "image": "https://static.ra.co/images/news/2026/thombang.png"
+    },
+    {
+      "title": "Spotify cuts 400 jobs in global workforce restructure",
+      "url": "https://ra.co/news/86562",
+      "source": "Resident Advisor",
+      "published": "2026-12-09T14:45:00",
+      "summary": "Spotify is cutting about 400 roles, roughly 5% of its workforce, and has proposed changes that could affect another 250 roles in 2027. The plan closes the Netherlands office and concentrates staff in six hubs. The co-CEOs called this period the music industry's 'biggest shift since the emergence of piracy', even though Q3 2026 revenue grew 16% and the service had 788 million monthly active users.",
+      "portugal": false,
+      "image": "https://static.ra.co/images/news/2026/alexander-shatov-jlo3-oy5zlq-unsplash(1).jpg"
+    },
+    {
+      "title": "Leipzig's Tanklager West site set for transformation into new cultural quarter",
+      "url": "https://ra.co/news/86569",
+      "source": "Resident Advisor",
+      "published": "2026-12-10T10:30:00",
+      "summary": "A former fuel depot at Plautstraße 41 in Leipzig, already home to the club ost:end, is planned to become a roughly 10,000 m² cultural quarter. The EU and Saxony approved €733,000 to clean up contamination, 77% of the €952,000 remediation cost. Mayor Burkhard Jung called it 'an important opportunity to bring new cultural infrastructure to the city.'",
+      "portugal": false,
+      "image": "https://static.ra.co/images/news/2026/tanklager-west-garten.jpg"
+    },
     {
       "title": "DJ algarvio TECNICK vai animar a segunda edição da São Silvestre de Mértola",
       "url": "https://postal.pt/algarve/dj-algarvio-tecnick-vai-animar-segunda-edicao-da-sao-silvestre-de-mertola",
@@ -10,60 +73,6 @@
       "summary": "Pedro Anica, a 26-year-old DJ from Luz de Tavira who performs as TECNICK, will provide the music at the second São Silvestre de Mértola on 30 December. His sunset set follows a 10 km race and a 5 km walk, which start at 18:00. TECNICK has been DJing since 2014, plays techno, house and trance, and played the 10th RFM Somnii in 2024.",
       "portugal": true,
       "image": "https://postal.pt/wp-content/uploads/2025/06/TECNICK-3-e1749653912156.jpeg"
-    },
-    {
-      "title": "The Pickle founder Will Renuart steps down amid allegations of inappropriate behaviour",
-      "url": "https://ra.co/news/86565",
-      "source": "Resident Advisor",
-      "published": "2026-12-09T17:15",
-      "summary": "Will Renuart, founder of Miami club The Pickle and the party Where Are My Keys, has stepped down from active roles at both. Attendee Yocasta Batiste alleged aggressive and violent behaviour, including non-consensual touching, at a Where Are My Keys party during Art Basel on 6 December, and DJ Dylan Payne corroborated her account. Renuart apologised; Danny Daze takes over operations at The Pickle and Carlos Llanos will oversee Where Are My Keys.",
-      "portugal": false,
-      "image": "https://static.ra.co/images/news/2026/mixcollage-09-dec-2026-11-42-am-3569.jpg"
-    },
-    {
-      "title": "New German festival Open Channels to take over former nuclear power plant",
-      "url": "https://ra.co/news/86563",
-      "source": "Resident Advisor",
-      "published": "2026-12-10T09:00",
-      "summary": "Open Channels is a new electronic music festival running 13–15 August 2027 at Wunderland Kalkar, a former nuclear power plant turned amusement park near the German-Dutch border. It holds 3,500 people across five stages with a continuous 24-hour programme. The first stage partners are DVS1, collective Brandwerk and Munich's recently closed BLITZ, and it is co-founded by David Cornelissen, whose past work includes Dekmantel, Trouw and Het HEM.",
-      "portugal": false,
-      "image": "https://static.ra.co/images/news/2026/openchannelscropped.png"
-    },
-    {
-      "title": "Daft Punk's Thomas Bangalter to curate Kyoto festival Kyotophonie",
-      "url": "https://ra.co/news/86564",
-      "source": "Resident Advisor",
-      "published": "2026-12-09T15:45",
-      "summary": "Thomas Bangalter is the first guest curator of Kyotophonie in Kyoto, which runs 17 April to 16 May 2027 under the theme 'Time'. He will present a trilogy of sound installations, performances and orchestral music, plus an opening Bon dance with collective Electronicos Fantasticos!. Mobile phone use will be largely prohibited during his performances and installations.",
-      "portugal": false,
-      "image": "https://static.ra.co/images/news/2026/thombang.png"
-    },
-    {
-      "title": "Spotify cuts 400 jobs in global workforce restructure",
-      "url": "https://ra.co/news/86562",
-      "source": "Resident Advisor",
-      "published": "2026-12-09T14:45",
-      "summary": "Spotify is cutting about 400 jobs, roughly 5% of its workforce, and has proposed changes that could affect 250 more roles in 2027. It is closing its Netherlands office and reducing engineering in Germany. The co-CEOs called the current period the music industry's 'biggest shift since the emergence of piracy', even as Q3 2026 revenue grew 16% year on year.",
-      "portugal": false,
-      "image": "https://static.ra.co/images/news/2026/alexander-shatov-jlo3-oy5zlq-unsplash(1).jpg"
-    },
-    {
-      "title": "Learning disability programme Bubble Club to host East London club night",
-      "url": "https://ra.co/news/86561",
-      "source": "Resident Advisor",
-      "published": "2026-12-09T13:30",
-      "summary": "Bubble Club, a non-profit nightlife programme for people with learning disabilities and autism founded in 2005, holds its last party of 2026 at 93 Feet East in Shoreditch on 14 December. The four-hour Christmas party is headlined by Little Kali, with DJ sets from TCHWA, T-Way, DJ Walker and And1Rod. A second room run by UNFURL will host open-mic performances and offer a more relaxed atmosphere.",
-      "portugal": false,
-      "image": "https://static.ra.co/images/news/2026/bubbleclub.png"
-    },
-    {
-      "title": "Finland's Solstice Festival reveals first names for 2027",
-      "url": "https://ra.co/news/86559",
-      "source": "Resident Advisor",
-      "published": "2026-12-09T11:30",
-      "summary": "Solstice Festival returns to Ruka, Finland, from 24 to 26 June 2027. First names include Helena Hauff, PLO Man, Rhadoo, Richie Hawtin, Decoder, Beatrice M. and Juliana Huxtable, plus Tiga with Zyntherius and Evian Christ with Torus. A Winter Solstice event takes place in Helsinki on 19 December 2026 with Aleksi Perälä and Cassy.",
-      "portugal": false,
-      "image": "https://static.ra.co/images/news/2026/ottolinnanmaki_fri_solstice26-47(1).jpg"
     },
     {
       "title": "Liverpool music hub, Studio Picnic, to close its doors in January",
@@ -82,24 +91,6 @@
       "summary": "Behringer has opened pre-orders for the Mini Pops 7, a recreation of Korg's 1960s analogue rhythm machine. It has 13 analogue voices, six individual outputs, a 16-step sequencer and built-in distortion, priced at £149 / €199 / $229. It is also reissuing the Soviet-era Polivoks paraphonic synth, developed with original designer Vladimir Kuzmin, at £187 / €219.",
       "portugal": false,
       "image": "https://cdn.mos.cms.futurecdn.net/2Gmwf2cKXwhk9Sd2MunjGW-2560-80.png"
-    },
-    {
-      "title": "Porto Art Square abre portas este sábado com festa assinada pelo Elétrico",
-      "url": "https://acabine.pt/2026/12/porto-art-square-abre-portas-este-sabado-com-festa-assinada-pelo-eletrico/",
-      "source": "A Cabine",
-      "published": "2026-12-09T11:23:07.000Z",
-      "summary": "Porto Art Square opens on Saturday, 12 December, with a party from 16:00 to 23:00 at Rua Bela da Fontinha 32. The site used to house Fábrica Social and Fundação José Rodrigues. Elétrico festival curates the music: Klin Klop opens with a live set, then Mvria b2b Veludo and Cuba b2b Klin Klop b2b Miguel Nery, and ISAbella headlines from 21:00. Tickets are on Shotgun, but the article gives no price.",
-      "portugal": true,
-      "image": "https://acabine.pt/wp-content/uploads/2026/12/porto-art-square.jpg"
-    },
-    {
-      "title": "\"Croma\": RIOT lança primeiro álbum",
-      "url": "https://acabine.pt/2026/12/croma-riot-lanca-primeiro-album/",
-      "source": "A Cabine",
-      "published": "2026-12-09T14:25:24.000Z",
-      "summary": "RIOT is Rui Pité, the DJ, producer and drummer best known from Buraka Som Sistema. He has released his first solo album under his own name, 'Croma', on Mar Records: ten tracks across afro house, dubstep and Brazilian funk, with guests Del Groove, Selma Uamusse and Supa Squad. It follows his 2023 EP 'O Toque'. Pité was also in the Lisbon drum & bass crew Cool Train Crew and has released on Skalator, Counterpoint and Metalheadz.",
-      "portugal": true,
-      "image": "https://acabine.pt/wp-content/uploads/2026/12/riot-cred-paulo-segadaes.jpg"
     }
   ]
 }

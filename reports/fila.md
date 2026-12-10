@@ -1,8 +1,8 @@
 # HARDMAG: fila de posts
 
-Atualizado quinta, 10/12, 12:04 (hora de Lisboa). Cada post é escrito, revisado pelo editor-chefe, renderizado e testado na API do Instagram até 2 dias antes do horário. No horário, só é publicado.
+Atualizado quinta, 10/12, 14:36 (hora de Lisboa). Cada post é escrito, revisado pelo editor-chefe, renderizado e testado na API do Instagram até 2 dias antes do horário. No horário, só é publicado.
 
-**Prontos:** 2 · **Horários ainda sem post (próximas 24 h):** quinta, 10/12, 22:20 Noite, sexta, 11/12, 09:06 Notícias PT, sexta, 11/12, 12:03 Almoço, sexta, 11/12, 15:05 Artistas, sexta, 11/12, 20:04 Cena, sexta, 11/12, 22:24 Noite
+**Prontos:** 3 · **Horários ainda sem post (próximas 24 h):** sexta, 11/12, 09:06 Notícias PT, sexta, 11/12, 12:03 Almoço, sexta, 11/12, 15:05 Artistas, sexta, 11/12, 20:04 Cena, sexta, 11/12, 22:24 Noite
 
 ## Próximos
 ### quinta, 10/12, 14:45 · Artistas · ✅ pronto
@@ -52,6 +52,31 @@ Source and photo: @comunidadeculturaearte
 </details>
 
 Verificado: caption ok (478 chars, 6 hashtags, 1 mentions) · 4 slide(s) online · video online · story online · website article ok · Instagram accepted the post (with motion cover) · Instagram accepted the story
+
+### quinta, 10/12, 22:20 · Noite · ✅ pronto
+**Daft Punk's Bangalter to curate Kyoto festival** (news)
+
+<img src="https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-12-10/2026-12-10-daft-punks-bangalter-to-curate-kyoto-festival-1.jpg" width="260"> <img src="https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-12-10/2026-12-10-daft-punks-bangalter-to-curate-kyoto-festival-2.jpg" width="130">
+
+<details><summary>Legenda</summary>
+
+```
+Daft Punk's Thomas Bangalter is curating a festival in Kyoto.
+
+The French artist's 2027 programme will mix live performances, sound installations and more, DJ Mag reports.
+
+Our take: Bangalter as a curator rather than a headliner is the most interesting post-Daft Punk move he could make.
+
+Full story → hardmag.pt (link in bio)
+
+Source: @djmagofficial
+📸 LucaFazPhoto, CC BY-SA 4.0, via Wikimedia Commons
+
+#daftpunk #thomasbangalter #kyoto #electronicmusic #soundinstallation
+```
+</details>
+
+Verificado: caption ok (475 chars, 5 hashtags, 1 mentions) · 2 slide(s) online · story online · website article ok · Instagram accepted the post · Instagram accepted the story
 
 
 ## Recentes
