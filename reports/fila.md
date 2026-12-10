@@ -1,34 +1,10 @@
 # HARDMAG: fila de posts
 
-Atualizado quinta, 10/12, 11:50 (hora de Lisboa). Cada post é escrito, revisado pelo editor-chefe, renderizado e testado na API do Instagram até 2 dias antes do horário. No horário, só é publicado.
+Atualizado quinta, 10/12, 12:04 (hora de Lisboa). Cada post é escrito, revisado pelo editor-chefe, renderizado e testado na API do Instagram até 2 dias antes do horário. No horário, só é publicado.
 
-**Prontos:** 3 · **Horários ainda sem post (próximas 24 h):** quinta, 10/12, 22:20 Noite, sexta, 11/12, 09:06 Notícias PT, sexta, 11/12, 12:03 Almoço, sexta, 11/12, 15:05 Artistas, sexta, 11/12, 20:04 Cena, sexta, 11/12, 22:24 Noite
+**Prontos:** 2 · **Horários ainda sem post (próximas 24 h):** quinta, 10/12, 22:20 Noite, sexta, 11/12, 09:06 Notícias PT, sexta, 11/12, 12:03 Almoço, sexta, 11/12, 15:05 Artistas, sexta, 11/12, 20:04 Cena, sexta, 11/12, 22:24 Noite
 
 ## Próximos
-### quinta, 10/12, 11:56 · Almoço · ✅ pronto
-**Charlotte de Witte started out as Raving George** (spotlight)
-
-<img src="https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-12-10/2026-12-10-charlotte-de-witte-started-out-as-raving-george-1.jpg" width="260"> <img src="https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-12-10/2026-12-10-charlotte-de-witte-started-out-as-raving-george-2.jpg" width="130"> <img src="https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-12-10/2026-12-10-charlotte-de-witte-started-out-as-raving-george-3.jpg" width="130"> <img src="https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-12-10/2026-12-10-charlotte-de-witte-started-out-as-raving-george-4.jpg" width="130"> <img src="https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-12-10/2026-12-10-charlotte-de-witte-started-out-as-raving-george-5.jpg" width="130">
-
-<details><summary>Legenda</summary>
-
-```
-Before @charlottedewittemusic, there was Raving George.
-
-The Belgian DJ played electro under that alias from her 2013 debut EP to get around preconceptions against female DJs, then switched to her real name and to techno in 2015.
-
-Our take: One of techno's biggest names began as a disguise, and that says plenty about the booth she walked into.
-
-Full story → hardmag.pt (link in bio)
-
-📸 Alan Overbeek, CC BY-SA 4.0, via Wikimedia Commons
-
-#charlottedewitte #techno #acidtechno #kntxt #belgiantechno
-```
-</details>
-
-Verificado: caption ok (500 chars, 5 hashtags, 1 mentions) · 5 slide(s) online · video online · story online · website article ok · Instagram accepted the post (with motion cover) · Instagram accepted the story
-
 ### quinta, 10/12, 14:45 · Artistas · ✅ pronto
 **Open Channels takes over a former nuclear plant** (news)
 
@@ -79,6 +55,30 @@ Verificado: caption ok (478 chars, 6 hashtags, 1 mentions) · 4 slide(s) online 
 
 
 ## Recentes
+### quinta, 10/12, 11:56 · Almoço · 📤 publicado
+**Charlotte de Witte started out as Raving George** (spotlight)
+
+<img src="https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-12-10/2026-12-10-charlotte-de-witte-started-out-as-raving-george-1.jpg" width="260"> <img src="https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-12-10/2026-12-10-charlotte-de-witte-started-out-as-raving-george-2.jpg" width="130"> <img src="https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-12-10/2026-12-10-charlotte-de-witte-started-out-as-raving-george-3.jpg" width="130"> <img src="https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-12-10/2026-12-10-charlotte-de-witte-started-out-as-raving-george-4.jpg" width="130"> <img src="https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-12-10/2026-12-10-charlotte-de-witte-started-out-as-raving-george-5.jpg" width="130">
+
+<details><summary>Legenda</summary>
+
+```
+Before @charlottedewittemusic, there was Raving George.
+
+The Belgian DJ played electro under that alias from her 2013 debut EP to get around preconceptions against female DJs, then switched to her real name and to techno in 2015.
+
+Our take: One of techno's biggest names began as a disguise, and that says plenty about the booth she walked into.
+
+Full story → hardmag.pt (link in bio)
+
+📸 Alan Overbeek, CC BY-SA 4.0, via Wikimedia Commons
+
+#charlottedewitte #techno #acidtechno #kntxt #belgiantechno
+```
+</details>
+
+Verificado: caption ok (500 chars, 5 hashtags, 1 mentions) · 5 slide(s) online · video online · story online · website article ok · Instagram accepted the post (with motion cover) · Instagram accepted the story · [ver no Instagram](https://www.instagram.com/hardmag.news/)
+
 ### quinta, 10/12, 08:47 · Notícias PT · 📤 publicado
 **Pioneer Works faces boycott over Palantir party** (news)
 
@@ -249,26 +249,4 @@ Source and photo: C7nema.net
 </details>
 
 Verificado: caption ok (569 chars, 6 hashtags, 2 mentions) · 5 slide(s) online · story online · website article ok · Instagram accepted the post · Instagram accepted the story · [ver no Instagram](https://www.instagram.com/hardmag.news/)
-
-### terça, 08/12, 19:25 · Cena · 📤 publicado
-**The after: house or techno?** (poll)
-
-<img src="https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-12-08/2026-12-08-poll-house-or-techno-for-the-after-1.jpg" width="260">
-
-<details><summary>Legenda</summary>
-
-```
-The club closes, the sun's up and the malta move on to the after. That's where the split starts: bring the groove back, or keep the pressure on.
-
-The case for house: After hours of pressure, warm basslines, vocals and disco loops get tired legs moving again and turn the morning social.
-The case for techno: The after is for the people who didn't want the night to end, so keep the kick driving and the room locked in.
-
-A: House
-B: Techno
-
-#hardmag #afterparty #housemusic #techno #lisboa #porto
-```
-</details>
-
-Verificado: caption ok (495 chars, 6 hashtags, 0 mentions) · 1 slide(s) online · story online · website article ok · Instagram accepted the post · Instagram accepted the story · [ver no Instagram](https://www.instagram.com/hardmag.news/)
 

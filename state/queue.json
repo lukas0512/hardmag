@@ -6450,7 +6450,7 @@
     "day": "2026-12-10",
     "slot": "pt-midday",
     "at": "2026-12-10T11:56:00.000Z",
-    "status": "ready",
+    "status": "posted",
     "preparedAt": "2026-12-10T04:27:50.453Z",
     "headline": "Charlotte de Witte started out as Raving George",
     "kind": "spotlight",
@@ -6536,7 +6536,9 @@
     "previewMsgId": 498,
     "previewFor": "2026-12-10T04:27:50.453Z",
     "previewAt": "2026-12-10T04:29:04.136Z",
-    "board": "new"
+    "board": "new",
+    "igMediaId": "18191131954427369",
+    "publishedAt": "2026-12-10T12:04:50.806Z"
   },
   {
     "key": "2026-12-10-pt-artists",
