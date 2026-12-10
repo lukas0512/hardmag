@@ -1,35 +1,10 @@
 # HARDMAG: fila de posts
 
-Atualizado quinta, 10/12, 07:22 (hora de Lisboa). Cada post é escrito, revisado pelo editor-chefe, renderizado e testado na API do Instagram até 2 dias antes do horário. No horário, só é publicado.
+Atualizado quinta, 10/12, 09:04 (hora de Lisboa). Cada post é escrito, revisado pelo editor-chefe, renderizado e testado na API do Instagram até 2 dias antes do horário. No horário, só é publicado.
 
-**Prontos:** 3 · **Horários ainda sem post (próximas 24 h):** quinta, 10/12, 19:29 Cena, quinta, 10/12, 22:20 Noite, sexta, 11/12, 09:06 Notícias PT, sexta, 11/12, 12:03 Almoço, sexta, 11/12, 15:05 Artistas, sexta, 11/12, 20:04 Cena, sexta, 11/12, 22:24 Noite
+**Prontos:** 2 · **Horários ainda sem post (próximas 24 h):** quinta, 10/12, 19:29 Cena, quinta, 10/12, 22:20 Noite, sexta, 11/12, 09:06 Notícias PT, sexta, 11/12, 12:03 Almoço, sexta, 11/12, 15:05 Artistas, sexta, 11/12, 20:04 Cena, sexta, 11/12, 22:24 Noite
 
 ## Próximos
-### quinta, 10/12, 08:47 · Notícias PT · ✅ pronto
-**Pioneer Works faces boycott over Palantir party** (news)
-
-<img src="https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-12-10/2026-12-10-pioneer-works-faces-boycott-over-palantir-party-1.jpg" width="260"> <img src="https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-12-10/2026-12-10-pioneer-works-faces-boycott-over-palantir-party-2.jpg" width="130">
-
-<details><summary>Legenda</summary>
-
-```
-Artists are boycotting Brooklyn's Pioneer Works after it rented its space out for a Palantir party.
-
-The arts and culture centre is closed until further notice.
-
-Our take: Venue hire is never neutral anymore: Lisbon and Porto spaces renting to corporate clients should expect artists to notice.
-
-Full story → hardmag.pt (link in bio)
-
-Source: @djmagofficial
-📸 Eozsllim, CC BY-SA 3.0, via Wikimedia Commons
-
-#pioneerworks #brooklyn #clubculture #boycott #palantir
-```
-</details>
-
-Verificado: caption ok (463 chars, 5 hashtags, 1 mentions) · 2 slide(s) online · video online · story online · website article ok · Instagram accepted the post (with motion cover) · Instagram accepted the story
-
 ### quinta, 10/12, 11:56 · Almoço · ✅ pronto
 **Charlotte de Witte started out as Raving George** (spotlight)
 
@@ -80,6 +55,31 @@ Verificado: caption ok (521 chars, 6 hashtags, 0 mentions) · 2 slide(s) online 
 
 
 ## Recentes
+### quinta, 10/12, 08:47 · Notícias PT · 📤 publicado
+**Pioneer Works faces boycott over Palantir party** (news)
+
+<img src="https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-12-10/2026-12-10-pioneer-works-faces-boycott-over-palantir-party-1.jpg" width="260"> <img src="https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-12-10/2026-12-10-pioneer-works-faces-boycott-over-palantir-party-2.jpg" width="130">
+
+<details><summary>Legenda</summary>
+
+```
+Artists are boycotting Brooklyn's Pioneer Works after it rented its space out for a Palantir party.
+
+The arts and culture centre is closed until further notice.
+
+Our take: Venue hire is never neutral anymore: Lisbon and Porto spaces renting to corporate clients should expect artists to notice.
+
+Full story → hardmag.pt (link in bio)
+
+Source: @djmagofficial
+📸 Eozsllim, CC BY-SA 3.0, via Wikimedia Commons
+
+#pioneerworks #brooklyn #clubculture #boycott #palantir
+```
+</details>
+
+Verificado: caption ok (463 chars, 5 hashtags, 1 mentions) · 2 slide(s) online · video online · story online · website article ok · Instagram accepted the post (with motion cover) · Instagram accepted the story · [ver no Instagram](https://www.instagram.com/hardmag.news/)
+
 ### quarta, 09/12, 22:20 · Noite · 📤 publicado
 **Buraka's RIOT releases debut album Croma** (news)
 
@@ -247,28 +247,4 @@ B: Techno
 </details>
 
 Verificado: caption ok (495 chars, 6 hashtags, 0 mentions) · 1 slide(s) online · story online · website article ok · Instagram accepted the post · Instagram accepted the story · [ver no Instagram](https://www.instagram.com/hardmag.news/)
-
-### terça, 08/12, 14:45 · Artistas · 📤 publicado
-**Diego Miranda takes Ericeira to Ushuaïa Ibiza** (spotlight)
-
-<img src="https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-12-08/2026-12-08-diego-miranda-takes-ericeira-to-ushuaia-ibiza-1.jpg" width="260"> <img src="https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-12-08/2026-12-08-diego-miranda-takes-ericeira-to-ushuaia-ibiza-2.jpg" width="130"> <img src="https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-12-08/2026-12-08-diego-miranda-takes-ericeira-to-ushuaia-ibiza-3.jpg" width="130"> <img src="https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-12-08/2026-12-08-diego-miranda-takes-ericeira-to-ushuaia-ibiza-4.jpg" width="130">
-
-<details><summary>Legenda</summary>
-
-```
-In 2009 an Ericeira DJ scored a hit called "Ibiza for Dreams". By 2011 he was a regular at Ushuaïa.
-
-@djdiegomiranda went on to play Creamfields, Sensation White and Rock in Rio, and in 2011 MTV nominated him for Best Portuguese Act.
-
-Our take: Naming your breakout single after Ibiza, then landing an Ibiza booth, is a playbook Portuguese DJs could still borrow.
-
-Full story → hardmag.pt (link in bio)
-
-📸 DjDiegoMiranda, CC BY-SA 3.0, via Wikimedia Commons
-
-#diegomiranda #portugueseartists #ibiza #ericeira #housemusic
-```
-</details>
-
-Verificado: caption ok (521 chars, 5 hashtags, 1 mentions) · 4 slide(s) online · video online · story online · website article ok · Instagram accepted the post (with motion cover) · Instagram accepted the story · [ver no Instagram](https://www.instagram.com/hardmag.news/)
 
