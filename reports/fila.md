@@ -1,8 +1,8 @@
 # HARDMAG: fila de posts
 
-Atualizado quinta, 10/12, 01:14 (hora de Lisboa). Cada post é escrito, revisado pelo editor-chefe, renderizado e testado na API do Instagram até 2 dias antes do horário. No horário, só é publicado.
+Atualizado quinta, 10/12, 04:28 (hora de Lisboa). Cada post é escrito, revisado pelo editor-chefe, renderizado e testado na API do Instagram até 2 dias antes do horário. No horário, só é publicado.
 
-**Prontos:** 1 · **Horários ainda sem post (próximas 24 h):** quinta, 10/12, 11:56 Almoço, quinta, 10/12, 14:45 Artistas, quinta, 10/12, 19:29 Cena, quinta, 10/12, 22:20 Noite, sexta, 11/12, 09:06 Notícias PT, sexta, 11/12, 12:03 Almoço, sexta, 11/12, 15:05 Artistas, sexta, 11/12, 20:04 Cena, sexta, 11/12, 22:24 Noite
+**Prontos:** 2 · **Horários ainda sem post (próximas 24 h):** quinta, 10/12, 14:45 Artistas, quinta, 10/12, 19:29 Cena, quinta, 10/12, 22:20 Noite, sexta, 11/12, 09:06 Notícias PT, sexta, 11/12, 12:03 Almoço, sexta, 11/12, 15:05 Artistas, sexta, 11/12, 20:04 Cena, sexta, 11/12, 22:24 Noite
 
 ## Próximos
 ### quinta, 10/12, 08:47 · Notícias PT · ✅ pronto
@@ -29,6 +29,30 @@ Source: @djmagofficial
 </details>
 
 Verificado: caption ok (463 chars, 5 hashtags, 1 mentions) · 2 slide(s) online · video online · story online · website article ok · Instagram accepted the post (with motion cover) · Instagram accepted the story
+
+### quinta, 10/12, 11:56 · Almoço · ✅ pronto
+**Charlotte de Witte started out as Raving George** (spotlight)
+
+<img src="https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-12-10/2026-12-10-charlotte-de-witte-started-out-as-raving-george-1.jpg" width="260"> <img src="https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-12-10/2026-12-10-charlotte-de-witte-started-out-as-raving-george-2.jpg" width="130"> <img src="https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-12-10/2026-12-10-charlotte-de-witte-started-out-as-raving-george-3.jpg" width="130"> <img src="https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-12-10/2026-12-10-charlotte-de-witte-started-out-as-raving-george-4.jpg" width="130"> <img src="https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-12-10/2026-12-10-charlotte-de-witte-started-out-as-raving-george-5.jpg" width="130">
+
+<details><summary>Legenda</summary>
+
+```
+Before @charlottedewittemusic, there was Raving George.
+
+The Belgian DJ played electro under that alias from her 2013 debut EP to get around preconceptions against female DJs, then switched to her real name and to techno in 2015.
+
+Our take: One of techno's biggest names began as a disguise, and that says plenty about the booth she walked into.
+
+Full story → hardmag.pt (link in bio)
+
+📸 Alan Overbeek, CC BY-SA 4.0, via Wikimedia Commons
+
+#charlottedewitte #techno #acidtechno #kntxt #belgiantechno
+```
+</details>
+
+Verificado: caption ok (500 chars, 5 hashtags, 1 mentions) · 5 slide(s) online · video online · story online · website article ok · Instagram accepted the post (with motion cover) · Instagram accepted the story
 
 
 ## Recentes
