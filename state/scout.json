@@ -1,78 +1,42 @@
 {
-  "lastRun": "2026-12-10T14:27:53.209Z",
-  "trends": "haxixe (100+), grand theft auto online (100+), moita (200+), hacker (100+), encenador (2000+), apagão (500+), alec baldwin (200+), amazon pt (500+), psp (1000+), joão félix (5000+)",
+  "lastRun": "2026-12-10T17:39:05.361Z",
+  "trends": "partido social democrata madeira (200+), trovoada (200+), metro porto (200+), brann - braga (2000+), nuno janeiro (200+), chuva (2000+), combustível (5000+), bangladesh vs south africa (200+), leixões sport club (200+), dois às 10 (500+)",
   "stories": [
     {
-      "title": "DJ algarvio TECNICK vai animar a segunda edição da São Silvestre de Mértola",
-      "url": "https://postal.pt/algarve/dj-algarvio-tecnick-vai-animar-segunda-edicao-da-sao-silvestre-de-mertola/",
-      "source": "Postal do Algarve",
-      "published": "2026-12-09T16:31:11.000Z",
-      "summary": "Pedro Anica (TECNICK), a 26-year-old DJ from Luz de Tavira, is the guest artist at the second São Silvestre de Mértola on 30 December, starting at 18:00. He will play a sunset set alongside a 10 km run, a 5 km walk and a children's race. He started DJing in 2014 at 14, released his first track in 2018, played the 10th RFM SOMNII in 2024 and plays techno, house and trance.",
-      "portugal": true,
-      "image": "https://postal.pt/wp-content/uploads/2025/06/TECNICK-3-e1749653912156.jpeg"
-    },
-    {
-      "title": "New German festival Open Channels to take over former nuclear power plant",
-      "url": "https://ra.co/news/86563",
-      "source": "Resident Advisor",
-      "published": "2026-12-10T09:00:00",
-      "summary": "Open Channels is a new 3,500-capacity electronic music festival at Wunderland Kalkar, a former power plant turned amusement park near the German-Dutch border, running 13–15 August 2027. It will have five stages and a continuous 24-hour programme. The first stage partners are DVS1, the collective Brandwerk and the recently closed Munich club BLITZ. It is cofounded by David Cornelissen, whose past work includes Dekmantel, Trouw and Het HEM.",
-      "portugal": false,
-      "image": "https://static.ra.co/images/news/2026/openchannelscropped.png"
-    },
-    {
-      "title": "Ex-Teksupport cofounder Rob Toma launches new nightlife brand and company",
+      "title": "Teksupport cofounder Rob Toma launches new nightlife brand and company",
       "url": "https://ra.co/news/86567",
       "source": "Resident Advisor",
       "published": "2026-12-10T12:00:00",
-      "summary": "Rob Toma, cofounder of Teksupport, has launched the nightlife brand NO IDEA through his new company, Workshop Live, cofounded with Uriel Marrache. It debuts on 1 January at Sony Hall in New York with an all-night set from Dixon, and they plan more than 150 shows in 2027. The launch follows the collapse of Teksupport and parent TCE Presents, which liquidated in November after competing lawsuits between the cofounders.",
+      "summary": "Rob Toma, cofounder of New York's Teksupport, has launched NO IDEA through his new company Workshop Live, with cofounder Uriel Marrache. It debuts on 1 January at Sony Hall with an all-night set from Dixon, and plans more than 150 shows across 2027. It is Toma's first venture since Teksupport stopped operating in November and began liquidation, after he and cofounder Mike Vitacco filed competing lawsuits over control of the company.",
       "portugal": false,
       "image": "https://static.ra.co/images/news/2026/mixcollage-09-dec-2026-06-13-pm-8927.jpg"
-    },
-    {
-      "title": "The Pickle founder Will Renuart steps down amid allegations of inappropriate behaviour",
-      "url": "https://ra.co/news/86565",
-      "source": "Resident Advisor",
-      "published": "2026-12-09T17:15:00",
-      "summary": "Will Renuart has stepped down from active roles at the Miami club The Pickle and at Where Are My Keys after allegations about a party during Art Basel on 6 December. Attendee Yocasta Batiste alleges he touched her without consent, punched people and exposed himself. DJ Dylan Payne, who played the party, backed her account. Renuart apologised on Instagram. Danny Daze takes over operations at The Pickle, and Carlos Llanos will oversee Where Are My Keys.",
-      "portugal": false,
-      "image": "https://static.ra.co/images/news/2026/mixcollage-09-dec-2026-11-42-am-3569.jpg"
-    },
-    {
-      "title": "Daft Punk's Thomas Bangalter to curate Kyoto festival Kyotophonie",
-      "url": "https://ra.co/news/86564",
-      "source": "Resident Advisor",
-      "published": "2026-12-09T15:45:00",
-      "summary": "Thomas Bangalter is the first guest curator of Kyotophonie in Kyoto, which runs 17 April to 16 May 2027. His programme is themed around 'Time' and includes an installation trilogy, a Bon dance opening with Electronicos Fantasticos! and orchestral music. Organisers say phone use will be largely prohibited during his performances and installations.",
-      "portugal": false,
-      "image": "https://static.ra.co/images/news/2026/thombang.png"
-    },
-    {
-      "title": "Spotify cuts 400 jobs in global workforce restructure",
-      "url": "https://ra.co/news/86562",
-      "source": "Resident Advisor",
-      "published": "2026-12-09T14:45:00",
-      "summary": "Spotify is cutting about 400 roles, roughly 5% of its workforce, and has proposed changes that could affect another 250 roles in 2027. The plan closes the Netherlands office and concentrates staff in six hubs. The co-CEOs called this period the music industry's 'biggest shift since the emergence of piracy', even though Q3 2026 revenue grew 16% and the service had 788 million monthly active users.",
-      "portugal": false,
-      "image": "https://static.ra.co/images/news/2026/alexander-shatov-jlo3-oy5zlq-unsplash(1).jpg"
     },
     {
       "title": "Leipzig's Tanklager West site set for transformation into new cultural quarter",
       "url": "https://ra.co/news/86569",
       "source": "Resident Advisor",
       "published": "2026-12-10T10:30:00",
-      "summary": "A former fuel depot at Plautstraße 41 in Leipzig, already home to the club ost:end, is planned to become a roughly 10,000 m² cultural quarter. The EU and Saxony approved €733,000 to clean up contamination, 77% of the €952,000 remediation cost. Mayor Burkhard Jung called it 'an important opportunity to bring new cultural infrastructure to the city.'",
+      "summary": "A former fuel depot at Plautstraße 41 in Leipzig, already home to the club ost:end, will become a cultural and creative quarter of about 10,000 square metres. The EU and the Free State of Saxony approved €733,000 to clean up the site, 77% of the €952,000 in eligible costs. Leipzig mayor Burkhard Jung called the privately driven project an important opportunity for the city's cultural infrastructure.",
       "portugal": false,
       "image": "https://static.ra.co/images/news/2026/tanklager-west-garten.jpg"
     },
     {
-      "title": "DJ algarvio TECNICK vai animar a segunda edição da São Silvestre de Mértola",
-      "url": "https://postal.pt/algarve/dj-algarvio-tecnick-vai-animar-segunda-edicao-da-sao-silvestre-de-mertola",
-      "source": "Postal do Algarve",
-      "published": "2026-12-09T16:31:11.000Z",
-      "summary": "Pedro Anica, a 26-year-old DJ from Luz de Tavira who performs as TECNICK, will provide the music at the second São Silvestre de Mértola on 30 December. His sunset set follows a 10 km race and a 5 km walk, which start at 18:00. TECNICK has been DJing since 2014, plays techno, house and trance, and played the 10th RFM Somnii in 2024.",
-      "portugal": true,
-      "image": "https://postal.pt/wp-content/uploads/2025/06/TECNICK-3-e1749653912156.jpeg"
+      "title": "New German festival Open Channels to take over former nuclear power plant",
+      "url": "https://ra.co/news/86563",
+      "source": "Resident Advisor",
+      "published": "2026-12-10T09:00:00",
+      "summary": "Open Channels is a new festival running 13-15 August 2027 at Wunderland Kalkar, a former power plant turned amusement park on the German-Dutch border, with a capacity of 3,500. It will have five stages, music around the clock and a chill-out space. The first stage partners are DVS1, the German collective Brandwerk and BLITZ, a Munich club that recently closed. Cofounder David Cornelissen has previously worked with Dekmantel, Trouw and Het HEM.",
+      "portugal": false,
+      "image": "https://static.ra.co/images/news/2026/openchannelscropped.png"
+    },
+    {
+      "title": "No Fun Fest to return after 18-year hiatus with Valencia edition",
+      "url": "https://ra.co/news/86570",
+      "source": "Resident Advisor",
+      "published": "2026-12-10T11:30:00",
+      "summary": "No Fun Fest, the New York noise and experimental festival run by Carlos Giffoni, returns after 18 years with an edition in Valencia, Spain, co-run with the Spanish club collective Dialektik. It runs 25-27 February at Rock City and 16 Toneladas. Acts include EYE, Aaron Dilloway, Iggor Calavera of Sepultura, The New Blockaders, Kassel Jaeger & Stephen O'Malley and Hijokaidan.",
+      "portugal": false,
+      "image": "https://static.ra.co/images/news/2026/nofunfest.png"
     },
     {
       "title": "Liverpool music hub, Studio Picnic, to close its doors in January",
@@ -82,15 +46,6 @@
       "summary": "Studio Picnic, a Liverpool studio, online mix platform and grassroots electronic music hub, is closing after deciding not to apply for more funding. Since May 2025 it has produced more than 150 mixes and shows documenting Liverpool's underground scene. It is the latest in a series of closures hitting Liverpool's grassroots scene amid funding problems.",
       "portugal": false,
       "image": "https://static.ra.co/images/news/2026/studiopicnicliv.png"
-    },
-    {
-      "title": "Behringer brings back the vintage drum machine behind Jean-Michel Jarre's Oxygène and Aphex Twin's Minipops 67",
-      "url": "https://www.musicradar.com/music-tech/behringer-brings-back-the-vintage-drum-machine-behind-jean-michel-jarres-oxygene-and-aphex-twins-minipops-67",
-      "source": "MusicRadar",
-      "published": "2026-12-09T15:56:14.000Z",
-      "summary": "Behringer has opened pre-orders for the Mini Pops 7, a recreation of Korg's 1960s analogue rhythm machine. It has 13 analogue voices, six individual outputs, a 16-step sequencer and built-in distortion, priced at £149 / €199 / $229. It is also reissuing the Soviet-era Polivoks paraphonic synth, developed with original designer Vladimir Kuzmin, at £187 / €219.",
-      "portugal": false,
-      "image": "https://cdn.mos.cms.futurecdn.net/2Gmwf2cKXwhk9Sd2MunjGW-2560-80.png"
     }
   ]
 }
