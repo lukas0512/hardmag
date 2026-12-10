@@ -1,8 +1,8 @@
 # HARDMAG: fila de posts
 
-Atualizado quinta, 10/12, 04:28 (hora de Lisboa). Cada post é escrito, revisado pelo editor-chefe, renderizado e testado na API do Instagram até 2 dias antes do horário. No horário, só é publicado.
+Atualizado quinta, 10/12, 07:22 (hora de Lisboa). Cada post é escrito, revisado pelo editor-chefe, renderizado e testado na API do Instagram até 2 dias antes do horário. No horário, só é publicado.
 
-**Prontos:** 2 · **Horários ainda sem post (próximas 24 h):** quinta, 10/12, 14:45 Artistas, quinta, 10/12, 19:29 Cena, quinta, 10/12, 22:20 Noite, sexta, 11/12, 09:06 Notícias PT, sexta, 11/12, 12:03 Almoço, sexta, 11/12, 15:05 Artistas, sexta, 11/12, 20:04 Cena, sexta, 11/12, 22:24 Noite
+**Prontos:** 3 · **Horários ainda sem post (próximas 24 h):** quinta, 10/12, 19:29 Cena, quinta, 10/12, 22:20 Noite, sexta, 11/12, 09:06 Notícias PT, sexta, 11/12, 12:03 Almoço, sexta, 11/12, 15:05 Artistas, sexta, 11/12, 20:04 Cena, sexta, 11/12, 22:24 Noite
 
 ## Próximos
 ### quinta, 10/12, 08:47 · Notícias PT · ✅ pronto
@@ -53,6 +53,30 @@ Full story → hardmag.pt (link in bio)
 </details>
 
 Verificado: caption ok (500 chars, 5 hashtags, 1 mentions) · 5 slide(s) online · video online · story online · website article ok · Instagram accepted the post (with motion cover) · Instagram accepted the story
+
+### quinta, 10/12, 14:45 · Artistas · ✅ pronto
+**Open Channels takes over a former nuclear plant** (news)
+
+<img src="https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-12-10/2026-12-10-open-channels-takes-over-a-former-nuclear-plant-1.jpg" width="260"> <img src="https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-12-10/2026-12-10-open-channels-takes-over-a-former-nuclear-plant-2.jpg" width="130">
+
+<details><summary>Legenda</summary>
+
+```
+A former nuclear power plant on the German-Dutch border is getting a 24-hour festival.
+
+Open Channels runs 13 to 15 August at Wunderland Kalkar: 3,500 capacity, five stages. DVS1, Dutch collective Brandwerk and the recently closed Munich club BLITZ host the first stages.
+
+Our take: A small festival with DVS1, BLITZ and a Dekmantel veteran behind it is worth the flight from Lisbon.
+
+Full story → hardmag.pt (link in bio)
+
+Source and photo: Resident Advisor
+
+#openchannels #techno #dvs1 #blitzmunich #festival #brandwerk
+```
+</details>
+
+Verificado: caption ok (521 chars, 6 hashtags, 0 mentions) · 2 slide(s) online · video online · story online · website article ok · Instagram accepted the post (with motion cover) · Instagram accepted the story
 
 
 ## Recentes

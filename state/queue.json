@@ -6610,5 +6610,78 @@
     "previewFor": "2026-12-10T04:27:50.453Z",
     "previewAt": "2026-12-10T04:29:04.136Z",
     "board": "new"
+  },
+  {
+    "key": "2026-12-10-pt-artists",
+    "day": "2026-12-10",
+    "slot": "pt-artists",
+    "at": "2026-12-10T14:45:00.000Z",
+    "status": "ready",
+    "preparedAt": "2026-12-10T07:22:01.257Z",
+    "headline": "Open Channels takes over a former nuclear plant",
+    "kind": "news",
+    "urls": [
+      "https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-12-10/2026-12-10-open-channels-takes-over-a-former-nuclear-plant-1.jpg",
+      "https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-12-10/2026-12-10-open-channels-takes-over-a-former-nuclear-plant-2.jpg"
+    ],
+    "videoUrl": "https://cdn.jsdelivr.net/gh/lukas0512/hardmag@media/media/2026-12-10/2026-12-10-open-channels-takes-over-a-former-nuclear-plant-1.mp4",
+    "storyUrl": "https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-12-10/2026-12-10-open-channels-takes-over-a-former-nuclear-plant-story.jpg",
+    "caption": "A former nuclear power plant on the German-Dutch border is getting a 24-hour festival.\n\nOpen Channels runs 13 to 15 August at Wunderland Kalkar: 3,500 capacity, five stages. DVS1, Dutch collective Brandwerk and the recently closed Munich club BLITZ host the first stages.\n\nOur take: A small festival with DVS1, BLITZ and a Dekmantel veteran behind it is worth the flight from Lisbon.\n\nFull story → hardmag.pt (link in bio)\n\nSource and photo: Resident Advisor\n\n#openchannels #techno #dvs1 #blitzmunich #festival #brandwerk",
+    "handles": [],
+    "article": {
+      "slug": "2026-12-10-open-channels-takes-over-a-former-nuclear-plant",
+      "kicker": "FESTIVAL",
+      "headline": "Open Channels takes over a former nuclear plant",
+      "highlight": [
+        "Open Channels"
+      ],
+      "standfirst": "New festival Open Channels runs 13 to 15 August at Wunderland Kalkar, a former nuclear plant turned amusement park on the German-Dutch border.",
+      "body": [
+        "A new electronic music festival is moving into a former nuclear power plant. Open Channels runs from 13 to 15 August at Wunderland Kalkar, on the border between Germany and the Netherlands. The plant has since been turned into an amusement park, and that's where the dancefloors go.",
+        "The numbers are compact. Capacity is 3,500, spread across five stages, and the programming runs 24 hours a day.",
+        "Three stage partners have been named so far. DVS1 is on board, alongside Dutch collective Brandwerk and BLITZ, the Munich club that closed recently. So BLITZ gets a festival stage after the club itself has shut its doors.",
+        "Behind the festival is cofounder David Cornelissen, who has worked with Dekmantel, Trouw and Het HEM. If you know those names, you have a rough idea of the circles this one moves in.",
+        "That's what's out for now: the dates, the venue, the capacity, five stages and the first three partners. The organisers call them the first stage partners, so more names may follow. Until then, the hook is simple: 3,500 people, 24 hours a day, in a nuclear plant that became an amusement park."
+      ],
+      "source": "Resident Advisor",
+      "sourceUrl": "https://ra.co/news/86563",
+      "image": "https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-12-10/2026-12-10-open-channels-takes-over-a-former-nuclear-plant-photo1.png",
+      "hashtags": [
+        "openchannels",
+        "techno",
+        "dvs1",
+        "blitzmunich",
+        "festival",
+        "brandwerk"
+      ],
+      "issue": 100,
+      "points": [],
+      "beat": "club",
+      "heat": 4,
+      "quality": {
+        "interest": 7,
+        "accuracy": 10,
+        "hook": 8
+      },
+      "slot": "pt-artists"
+    },
+    "posted": {
+      "id": "762fb16c12f5",
+      "url": "https://ra.co/news/86563",
+      "title": "New German festival Open Channels to take over former nuclear power plant",
+      "headline": "Open Channels takes over a former nuclear plant",
+      "source": "Resident Advisor",
+      "slug": "2026-12-10-open-channels-takes-over-a-former-nuclear-plant"
+    },
+    "storyAt": "2026-12-10T09:00:00.000Z",
+    "checks": [
+      "caption ok (521 chars, 6 hashtags, 0 mentions)",
+      "2 slide(s) online",
+      "video online",
+      "story online",
+      "website article ok",
+      "Instagram accepted the post (with motion cover)",
+      "Instagram accepted the story"
+    ]
   }
 ]

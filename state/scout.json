@@ -1,7 +1,70 @@
 {
-  "lastRun": "2026-12-10T04:05:26.798Z",
-  "trends": "lourenço ortigão (500+), dados (200+), ensino (200+), corrente oceânica (2000+), trabalhador (200+), atacante (200+), defesa civil (500+), banco central europeu (200+), ranking uefa (100+), morango (200+)",
+  "lastRun": "2026-12-10T07:10:10.091Z",
+  "trends": "capas jornais (200+), microsoft (100+), record (100+), seleção portuguesa de futebol (100+), frio (200+), gasolina (500+), manuela moura guedes (200+), kostas katsouranis (100+), lourenço ortigão (1000+), dados (500+)",
   "stories": [
+    {
+      "title": "The Pickle founder Will Renuart steps down amid allegations of inappropriate behaviour",
+      "url": "https://ra.co/news/86565",
+      "source": "Resident Advisor",
+      "published": "2026-12-09T17:15",
+      "summary": "Will Renuart, founder of Miami club The Pickle and the party Where Are My Keys, has stepped down from active roles at both. This follows an Instagram post by attendee Yocasta Batiste alleging he was aggressive and violent and groped her at a Where Are My Keys party during Art Basel on 6 December. DJ Dylan Payne, who played the party, backed up her account. Renuart apologised. Danny Daze takes over operations at The Pickle and Carlos Llanos will run Where Are My Keys.",
+      "portugal": false,
+      "image": "https://static.ra.co/images/news/2026/mixcollage-09-dec-2026-11-42-am-3569.jpg"
+    },
+    {
+      "title": "Daft Punk's Thomas Bangalter to curate Kyoto festival Kyotophonie",
+      "url": "https://ra.co/news/86564",
+      "source": "Resident Advisor",
+      "published": "2026-12-09T15:45",
+      "summary": "Thomas Bangalter is the first guest curator of Kyotophonie in Kyoto, which runs from 17 April to 16 May. His programme is built around the theme 'Time', with a three-part installation series, orchestral music and an opening Bon dance event with Electronicos Fantasticos!. Organisers say phone use will be largely banned during his performances and installations.",
+      "portugal": false,
+      "image": "https://static.ra.co/images/news/2026/thombang.png"
+    },
+    {
+      "title": "New German festival Open Channels to take over former nuclear power plant",
+      "url": "https://ra.co/news/86563",
+      "source": "Resident Advisor",
+      "published": "2026-12-10T09:00",
+      "summary": "Open Channels is a new electronic music festival at Wunderland Kalkar, a former power plant turned amusement park on the German-Dutch border. It runs 13 to 15 August with a capacity of 3,500, five stages and 24-hour programming. The first stage partners are DVS1, Dutch collective Brandwerk and the recently closed Munich club BLITZ. It is cofounded by David Cornelissen, who has worked with Dekmantel, Trouw and Het HEM.",
+      "portugal": false,
+      "image": "https://static.ra.co/images/news/2026/openchannelscropped.png"
+    },
+    {
+      "title": "Spotify cuts 400 jobs in global workforce restructure",
+      "url": "https://ra.co/news/86562",
+      "source": "Resident Advisor",
+      "published": "2026-12-09T14:45",
+      "summary": "Spotify is cutting about 400 jobs, roughly 5% of its workforce, and up to 250 more roles could go in 2027. It is closing its Netherlands office and reducing engineering in Germany. This comes despite 16% year-on-year revenue growth in Q3 2026 and 788 million monthly active users.",
+      "portugal": false,
+      "image": "https://static.ra.co/images/news/2026/alexander-shatov-jlo3-oy5zlq-unsplash(1).jpg"
+    },
+    {
+      "title": "Finland's Solstice Festival reveals first names for 2027",
+      "url": "https://ra.co/news/86559",
+      "source": "Resident Advisor",
+      "published": "2026-12-09T11:30",
+      "summary": "Solstice Festival returns to Ruka, Finland, from 24 to 26 June 2027. First names include Helena Hauff, PLO Man, Rhadoo, Richie Hawtin, Decoder, Beatrice M. and Juliana Huxtable, plus Tiga with Zyntherius and Evian Christ with Torus. A Winter Solstice event takes place in Helsinki on 19 December 2026 with Aleksi Perälä and Cassy.",
+      "portugal": false,
+      "image": "https://static.ra.co/images/news/2026/ottolinnanmaki_fri_solstice26-47(1).jpg"
+    },
+    {
+      "title": "Liverpool music hub, Studio Picnic, to close its doors in January",
+      "url": "https://ra.co/news/86560",
+      "source": "Resident Advisor",
+      "published": "2026-12-10T11:59",
+      "summary": "Studio Picnic, a Liverpool studio, online mix platform and grassroots electronic music hub, is closing after deciding not to apply for more funding. Since May 2025 it has produced more than 150 mixes and shows documenting Liverpool's underground scene. It is the latest in a series of closures hitting Liverpool's grassroots scene amid funding problems.",
+      "portugal": false,
+      "image": "https://static.ra.co/images/news/2026/studiopicnicliv.png"
+    },
+    {
+      "title": "Behringer brings back the vintage drum machine behind Jean-Michel Jarre's Oxygène and Aphex Twin's Minipops 67",
+      "url": "https://www.musicradar.com/music-tech/behringer-brings-back-the-vintage-drum-machine-behind-jean-michel-jarres-oxygene-and-aphex-twins-minipops-67",
+      "source": "MusicRadar",
+      "published": "2026-12-09T15:56:14.000Z",
+      "summary": "Behringer has opened pre-orders for the Mini Pops 7, a recreation of Korg's 1960s analogue rhythm machine. It has 13 analogue voices, six individual outputs, a 16-step sequencer and built-in distortion, priced at £149 / €199 / $229. It is also reissuing the Soviet-era Polivoks paraphonic synth, developed with original designer Vladimir Kuzmin, at £187 / €219.",
+      "portugal": false,
+      "image": "https://cdn.mos.cms.futurecdn.net/2Gmwf2cKXwhk9Sd2MunjGW-2560-80.png"
+    },
     {
       "title": "Depois da festa dos Buraka Som Sistema, Branko regressa ao NOS Alive a solo",
       "url": "https://www.nit.pt/cultura/musica/depois-da-festa-dos-buraka-som-sistema-branko-regressa-ao-nos-alive-a-solo",
@@ -37,15 +100,6 @@
       "summary": "RIOT is Rui Pité, the DJ, producer and drummer best known from Buraka Som Sistema. He has released his first solo album under his own name, 'Croma', on Mar Records: ten tracks across afro house, dubstep and Brazilian funk, with guests Del Groove, Selma Uamusse and Supa Squad. It follows his 2023 EP 'O Toque'. Pité was also in the Lisbon drum & bass crew Cool Train Crew and has released on Skalator, Counterpoint and Metalheadz.",
       "portugal": true,
       "image": "https://acabine.pt/wp-content/uploads/2026/12/riot-cred-paulo-segadaes.jpg"
-    },
-    {
-      "title": "Finland's Solstice Festival reveals first names for 2027",
-      "url": "https://ra.co/news/86559",
-      "source": "Resident Advisor",
-      "published": "2026-12-09T11:30:00",
-      "summary": "Solstice Festival returns to Ruka, Finland, from 24 to 26 June 2027. The first names include Helena Hauff, PLO Man, Rhadoo, Richie Hawtin, Decoder, Beatrice M., Juliana Huxtable and adobeprincess, plus Tiga with Zyntherius and Evian Christ with Torus. Live acts include Aurora Halal. A Winter Solstice event follows on 19 December in Helsinki with Aleksi Perälä and Cassy.",
-      "portugal": false,
-      "image": "https://static.ra.co/images/news/2026/ottolinnanmaki_fri_solstice26-47(1).jpg"
     }
   ]
 }
