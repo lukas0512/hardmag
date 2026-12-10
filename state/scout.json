@@ -1,42 +1,60 @@
 {
-  "lastRun": "2026-12-10T07:10:10.091Z",
-  "trends": "capas jornais (200+), microsoft (100+), record (100+), seleção portuguesa de futebol (100+), frio (200+), gasolina (500+), manuela moura guedes (200+), kostas katsouranis (100+), lourenço ortigão (1000+), dados (500+)",
+  "lastRun": "2026-12-10T10:27:14.644Z",
+  "trends": "elma aveiro (100+), euro digital (500+), live nation (100+), michael douglas (200+), pablo rosario (200+), roubo de dados (100+), automobilismo (200+), renda (200+), dean huijsen (500+), tolerancia ponto natal 2026 (500+)",
   "stories": [
+    {
+      "title": "DJ algarvio TECNICK vai animar a segunda edição da São Silvestre de Mértola",
+      "url": "https://postal.pt/algarve/dj-algarvio-tecnick-vai-animar-segunda-edicao-da-sao-silvestre-de-mertola",
+      "source": "Postal do Algarve",
+      "published": "2026-12-09T16:31:11.000Z",
+      "summary": "Pedro Anica, a 26-year-old DJ from Luz de Tavira who performs as TECNICK, will provide the music at the second São Silvestre de Mértola on 30 December. His sunset set follows a 10 km race and a 5 km walk, which start at 18:00. TECNICK has been DJing since 2014, plays techno, house and trance, and played the 10th RFM Somnii in 2024.",
+      "portugal": true,
+      "image": "https://postal.pt/wp-content/uploads/2025/06/TECNICK-3-e1749653912156.jpeg"
+    },
     {
       "title": "The Pickle founder Will Renuart steps down amid allegations of inappropriate behaviour",
       "url": "https://ra.co/news/86565",
       "source": "Resident Advisor",
       "published": "2026-12-09T17:15",
-      "summary": "Will Renuart, founder of Miami club The Pickle and the party Where Are My Keys, has stepped down from active roles at both. This follows an Instagram post by attendee Yocasta Batiste alleging he was aggressive and violent and groped her at a Where Are My Keys party during Art Basel on 6 December. DJ Dylan Payne, who played the party, backed up her account. Renuart apologised. Danny Daze takes over operations at The Pickle and Carlos Llanos will run Where Are My Keys.",
+      "summary": "Will Renuart, founder of Miami club The Pickle and the party Where Are My Keys, has stepped down from active roles at both. Attendee Yocasta Batiste alleged aggressive and violent behaviour, including non-consensual touching, at a Where Are My Keys party during Art Basel on 6 December, and DJ Dylan Payne corroborated her account. Renuart apologised; Danny Daze takes over operations at The Pickle and Carlos Llanos will oversee Where Are My Keys.",
       "portugal": false,
       "image": "https://static.ra.co/images/news/2026/mixcollage-09-dec-2026-11-42-am-3569.jpg"
-    },
-    {
-      "title": "Daft Punk's Thomas Bangalter to curate Kyoto festival Kyotophonie",
-      "url": "https://ra.co/news/86564",
-      "source": "Resident Advisor",
-      "published": "2026-12-09T15:45",
-      "summary": "Thomas Bangalter is the first guest curator of Kyotophonie in Kyoto, which runs from 17 April to 16 May. His programme is built around the theme 'Time', with a three-part installation series, orchestral music and an opening Bon dance event with Electronicos Fantasticos!. Organisers say phone use will be largely banned during his performances and installations.",
-      "portugal": false,
-      "image": "https://static.ra.co/images/news/2026/thombang.png"
     },
     {
       "title": "New German festival Open Channels to take over former nuclear power plant",
       "url": "https://ra.co/news/86563",
       "source": "Resident Advisor",
       "published": "2026-12-10T09:00",
-      "summary": "Open Channels is a new electronic music festival at Wunderland Kalkar, a former power plant turned amusement park on the German-Dutch border. It runs 13 to 15 August with a capacity of 3,500, five stages and 24-hour programming. The first stage partners are DVS1, Dutch collective Brandwerk and the recently closed Munich club BLITZ. It is cofounded by David Cornelissen, who has worked with Dekmantel, Trouw and Het HEM.",
+      "summary": "Open Channels is a new electronic music festival running 13–15 August 2027 at Wunderland Kalkar, a former nuclear power plant turned amusement park near the German-Dutch border. It holds 3,500 people across five stages with a continuous 24-hour programme. The first stage partners are DVS1, collective Brandwerk and Munich's recently closed BLITZ, and it is co-founded by David Cornelissen, whose past work includes Dekmantel, Trouw and Het HEM.",
       "portugal": false,
       "image": "https://static.ra.co/images/news/2026/openchannelscropped.png"
+    },
+    {
+      "title": "Daft Punk's Thomas Bangalter to curate Kyoto festival Kyotophonie",
+      "url": "https://ra.co/news/86564",
+      "source": "Resident Advisor",
+      "published": "2026-12-09T15:45",
+      "summary": "Thomas Bangalter is the first guest curator of Kyotophonie in Kyoto, which runs 17 April to 16 May 2027 under the theme 'Time'. He will present a trilogy of sound installations, performances and orchestral music, plus an opening Bon dance with collective Electronicos Fantasticos!. Mobile phone use will be largely prohibited during his performances and installations.",
+      "portugal": false,
+      "image": "https://static.ra.co/images/news/2026/thombang.png"
     },
     {
       "title": "Spotify cuts 400 jobs in global workforce restructure",
       "url": "https://ra.co/news/86562",
       "source": "Resident Advisor",
       "published": "2026-12-09T14:45",
-      "summary": "Spotify is cutting about 400 jobs, roughly 5% of its workforce, and up to 250 more roles could go in 2027. It is closing its Netherlands office and reducing engineering in Germany. This comes despite 16% year-on-year revenue growth in Q3 2026 and 788 million monthly active users.",
+      "summary": "Spotify is cutting about 400 jobs, roughly 5% of its workforce, and has proposed changes that could affect 250 more roles in 2027. It is closing its Netherlands office and reducing engineering in Germany. The co-CEOs called the current period the music industry's 'biggest shift since the emergence of piracy', even as Q3 2026 revenue grew 16% year on year.",
       "portugal": false,
       "image": "https://static.ra.co/images/news/2026/alexander-shatov-jlo3-oy5zlq-unsplash(1).jpg"
+    },
+    {
+      "title": "Learning disability programme Bubble Club to host East London club night",
+      "url": "https://ra.co/news/86561",
+      "source": "Resident Advisor",
+      "published": "2026-12-09T13:30",
+      "summary": "Bubble Club, a non-profit nightlife programme for people with learning disabilities and autism founded in 2005, holds its last party of 2026 at 93 Feet East in Shoreditch on 14 December. The four-hour Christmas party is headlined by Little Kali, with DJ sets from TCHWA, T-Way, DJ Walker and And1Rod. A second room run by UNFURL will host open-mic performances and offer a more relaxed atmosphere.",
+      "portugal": false,
+      "image": "https://static.ra.co/images/news/2026/bubbleclub.png"
     },
     {
       "title": "Finland's Solstice Festival reveals first names for 2027",
@@ -66,15 +84,6 @@
       "image": "https://cdn.mos.cms.futurecdn.net/2Gmwf2cKXwhk9Sd2MunjGW-2560-80.png"
     },
     {
-      "title": "Depois da festa dos Buraka Som Sistema, Branko regressa ao NOS Alive a solo",
-      "url": "https://www.nit.pt/cultura/musica/depois-da-festa-dos-buraka-som-sistema-branko-regressa-ao-nos-alive-a-solo",
-      "source": "NiT",
-      "published": "2026-12-09T10:07:49.000Z",
-      "summary": "Branko (João Barbosa) is booked for the Palco Heineken at NOS Alive on 10 July 2027, the festival's last day. The festival announced it on social media on 9 December. He co-founded Buraka Som Sistema and the Enchufada label, and played NOS Alive's main stage with Buraka in July 2026. The festival runs 8–10 July at Passeio Marítimo de Algés in Oeiras. Online tickets cost €89 for a day, €178 for two days and €210 for three.",
-      "portugal": true,
-      "image": "https://www.nit.pt/wp-content/plugins/madmen-opengraph-image-v2/madmen-opengraph-image.php?post_id=1740085&ts=20261209121228"
-    },
-    {
       "title": "Porto Art Square abre portas este sábado com festa assinada pelo Elétrico",
       "url": "https://acabine.pt/2026/12/porto-art-square-abre-portas-este-sabado-com-festa-assinada-pelo-eletrico/",
       "source": "A Cabine",
@@ -82,15 +91,6 @@
       "summary": "Porto Art Square opens on Saturday, 12 December, with a party from 16:00 to 23:00 at Rua Bela da Fontinha 32. The site used to house Fábrica Social and Fundação José Rodrigues. Elétrico festival curates the music: Klin Klop opens with a live set, then Mvria b2b Veludo and Cuba b2b Klin Klop b2b Miguel Nery, and ISAbella headlines from 21:00. Tickets are on Shotgun, but the article gives no price.",
       "portugal": true,
       "image": "https://acabine.pt/wp-content/uploads/2026/12/porto-art-square.jpg"
-    },
-    {
-      "title": "DJ algarvio TECNICK vai animar a segunda edição da São Silvestre de Mértola",
-      "url": "https://postal.pt/algarve/dj-algarvio-tecnick-vai-animar-segunda-edicao-da-sao-silvestre-de-mertola",
-      "source": "Postal do Algarve",
-      "published": "2026-12-09T16:31:11.000Z",
-      "summary": "Pedro Anica, the 26-year-old DJ from Luz de Tavira known as TECNICK, will play a sunset session at the second edition of the São Silvestre de Mértola on 30 December, starting at 18:00. The event has a 10 km race, a 5 km walk and a children's run. TECNICK plays techno, house and trance, started DJing in 2014 at 14, released his first track 'ICELAND' in 2018 and played the 10th RFM SOMNII in 2024.",
-      "portugal": true,
-      "image": "https://postal.pt/wp-content/uploads/2025/06/TECNICK-3-e1749653912156.jpeg"
     },
     {
       "title": "\"Croma\": RIOT lança primeiro álbum",
