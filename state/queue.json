@@ -6471,7 +6471,7 @@
     "day": "2026-12-10",
     "slot": "pt-night",
     "at": "2026-12-10T22:20:00.000Z",
-    "status": "ready",
+    "status": "posted",
     "preparedAt": "2026-12-10T14:35:38.425Z",
     "headline": "Daft Punk's Bangalter to curate Kyoto festival",
     "kind": "news",
@@ -6540,6 +6540,8 @@
     "previewFor": "2026-12-10T14:35:38.425Z",
     "previewAt": "2026-12-10T14:36:22.354Z",
     "board": "new",
-    "refreshTried": "2026-12-10T17:36:00.379Z"
+    "refreshTried": "2026-12-10T17:36:00.379Z",
+    "igMediaId": "18404134261163454",
+    "publishedAt": "2026-12-10T22:27:38.379Z"
   }
 ]

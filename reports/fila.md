@@ -1,11 +1,14 @@
 # HARDMAG: fila de posts
 
-Atualizado quinta, 10/12, 19:48 (hora de Lisboa). Cada post é escrito, revisado pelo editor-chefe, renderizado e testado na API do Instagram até 2 dias antes do horário. No horário, só é publicado.
+Atualizado quinta, 10/12, 22:27 (hora de Lisboa). Cada post é escrito, revisado pelo editor-chefe, renderizado e testado na API do Instagram até 2 dias antes do horário. No horário, só é publicado.
 
-**Prontos:** 1 · **Horários ainda sem post (próximas 24 h):** sexta, 11/12, 09:06 Notícias PT, sexta, 11/12, 12:03 Almoço, sexta, 11/12, 15:05 Artistas, sexta, 11/12, 20:04 Cena, sexta, 11/12, 22:24 Noite
+**Prontos:** 0 · **Horários ainda sem post (próximas 24 h):** sexta, 11/12, 09:06 Notícias PT, sexta, 11/12, 12:03 Almoço, sexta, 11/12, 15:05 Artistas, sexta, 11/12, 20:04 Cena, sexta, 11/12, 22:24 Noite
 
 ## Próximos
-### quinta, 10/12, 22:20 · Noite · ✅ pronto
+_Nada na fila agora._
+
+## Recentes
+### quinta, 10/12, 22:20 · Noite · 📤 publicado
 **Daft Punk's Bangalter to curate Kyoto festival** (news)
 
 <img src="https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-12-10/2026-12-10-daft-punks-bangalter-to-curate-kyoto-festival-1.jpg" width="260"> <img src="https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-12-10/2026-12-10-daft-punks-bangalter-to-curate-kyoto-festival-2.jpg" width="130">
@@ -28,10 +31,8 @@ Source: @djmagofficial
 ```
 </details>
 
-Verificado: caption ok (475 chars, 5 hashtags, 1 mentions) · 2 slide(s) online · story online · website article ok · Instagram accepted the post · Instagram accepted the story
+Verificado: caption ok (475 chars, 5 hashtags, 1 mentions) · 2 slide(s) online · story online · website article ok · Instagram accepted the post · Instagram accepted the story · [ver no Instagram](https://www.instagram.com/hardmag.news/)
 
-
-## Recentes
 ### quinta, 10/12, 19:29 · Cena · 📤 publicado
 **Golden Globe nominee Club Kid opens in Portugal** (news)
 
@@ -202,28 +203,4 @@ Source and photo: NiT
 </details>
 
 Verificado: caption ok (467 chars, 6 hashtags, 1 mentions) · 5 slide(s) online · video online · story online · website article ok · Instagram accepted the post (with motion cover) · Instagram accepted the story · [ver no Instagram](https://www.instagram.com/hardmag.news/)
-
-### quarta, 09/12, 12:18 · Almoço · 📤 publicado
-**Richie Hawtin scored a Winter Olympics opening** (spotlight)
-
-<img src="https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-12-09/2026-12-09-richie-hawtin-scored-a-winter-olympics-opening-1.jpg" width="260"> <img src="https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-12-09/2026-12-09-richie-hawtin-scored-a-winter-olympics-opening-2.jpg" width="130"> <img src="https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-12-09/2026-12-09-richie-hawtin-scored-a-winter-olympics-opening-3.jpg" width="130"> <img src="https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-12-09/2026-12-09-richie-hawtin-scored-a-winter-olympics-opening-4.jpg" width="130"> <img src="https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-12-09/2026-12-09-richie-hawtin-scored-a-winter-olympics-opening-5.jpg" width="130">
-
-<details><summary>Legenda</summary>
-
-```
-The man behind Plastikman wrote music for the Winter Olympics.
-
-In 2006 @richiehawtin and choreographer Enzo Cosimi made "9.20" for the Winter Games opening ceremony. He also scored the 1928 silent film Brumes d'automne.
-
-Our take: Plastikman was always as much composer as DJ; the Olympics just put it on the biggest stage.
-
-Full story → hardmag.pt (link in bio)
-
-📸 Raminta Malinauskaite, CC BY-SA 3.0, via Wikimedia Commons
-
-#richiehawtin #plastikman #minimaltechno #detroittechno #movementdetroit #techno
-```
-</details>
-
-Verificado: caption ok (508 chars, 6 hashtags, 1 mentions) · 5 slide(s) online · video online · story online · website article ok · Instagram accepted the post (with motion cover) · Instagram accepted the story · [ver no Instagram](https://www.instagram.com/hardmag.news/)
 
