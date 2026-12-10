@@ -1,11 +1,35 @@
 # HARDMAG: fila de posts
 
-Atualizado quarta, 09/12, 22:23 (hora de Lisboa). Cada post é escrito, revisado pelo editor-chefe, renderizado e testado na API do Instagram até 2 dias antes do horário. No horário, só é publicado.
+Atualizado quinta, 10/12, 01:14 (hora de Lisboa). Cada post é escrito, revisado pelo editor-chefe, renderizado e testado na API do Instagram até 2 dias antes do horário. No horário, só é publicado.
 
-**Prontos:** 0 · **Horários ainda sem post (próximas 24 h):** quinta, 10/12, 08:47 Notícias PT, quinta, 10/12, 11:56 Almoço, quinta, 10/12, 14:45 Artistas, quinta, 10/12, 19:29 Cena, quinta, 10/12, 22:20 Noite
+**Prontos:** 1 · **Horários ainda sem post (próximas 24 h):** quinta, 10/12, 11:56 Almoço, quinta, 10/12, 14:45 Artistas, quinta, 10/12, 19:29 Cena, quinta, 10/12, 22:20 Noite, sexta, 11/12, 09:06 Notícias PT, sexta, 11/12, 12:03 Almoço, sexta, 11/12, 15:05 Artistas, sexta, 11/12, 20:04 Cena, sexta, 11/12, 22:24 Noite
 
 ## Próximos
-_Nada na fila agora._
+### quinta, 10/12, 08:47 · Notícias PT · ✅ pronto
+**Pioneer Works faces boycott over Palantir party** (news)
+
+<img src="https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-12-10/2026-12-10-pioneer-works-faces-boycott-over-palantir-party-1.jpg" width="260"> <img src="https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-12-10/2026-12-10-pioneer-works-faces-boycott-over-palantir-party-2.jpg" width="130">
+
+<details><summary>Legenda</summary>
+
+```
+Artists are boycotting Brooklyn's Pioneer Works after it rented its space out for a Palantir party.
+
+The arts and culture centre is closed until further notice.
+
+Our take: Venue hire is never neutral anymore: Lisbon and Porto spaces renting to corporate clients should expect artists to notice.
+
+Full story → hardmag.pt (link in bio)
+
+Source: @djmagofficial
+📸 Eozsllim, CC BY-SA 3.0, via Wikimedia Commons
+
+#pioneerworks #brooklyn #clubculture #boycott #palantir
+```
+</details>
+
+Verificado: caption ok (463 chars, 5 hashtags, 1 mentions) · 2 slide(s) online · video online · story online · website article ok · Instagram accepted the post (with motion cover) · Instagram accepted the story
+
 
 ## Recentes
 ### quarta, 09/12, 22:20 · Noite · 📤 publicado
