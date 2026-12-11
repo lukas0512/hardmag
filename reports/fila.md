@@ -1,11 +1,14 @@
 # HARDMAG: fila de posts
 
-Atualizado sexta, 11/12, 09:51 (hora de Lisboa). Cada post é escrito, revisado pelo editor-chefe, renderizado e testado na API do Instagram até 2 dias antes do horário. No horário, só é publicado.
+Atualizado sexta, 11/12, 10:43 (hora de Lisboa). Cada post é escrito, revisado pelo editor-chefe, renderizado e testado na API do Instagram até 2 dias antes do horário. No horário, só é publicado.
 
-**Prontos:** 1 · **Horários ainda sem post (próximas 24 h):** sexta, 11/12, 12:03 Almoço, sexta, 11/12, 15:05 Artistas, sexta, 11/12, 20:04 Cena, sexta, 11/12, 22:24 Noite, sábado, 12/12, 08:44 Notícias PT, sábado, 12/12, 12:10 Almoço, sábado, 12/12, 14:44 Artistas, sábado, 12/12, 19:58 Cena, sábado, 12/12, 22:18 Noite
+**Prontos:** 0 · **Horários ainda sem post (próximas 24 h):** sexta, 11/12, 12:03 Almoço, sexta, 11/12, 15:05 Artistas, sexta, 11/12, 20:04 Cena, sexta, 11/12, 22:24 Noite, sábado, 12/12, 08:44 Notícias PT, sábado, 12/12, 12:10 Almoço, sábado, 12/12, 14:44 Artistas, sábado, 12/12, 19:58 Cena, sábado, 12/12, 22:18 Noite
 
 ## Próximos
-### sexta, 11/12, 09:06 · Notícias PT · ✅ pronto
+_Nada na fila agora._
+
+## Recentes
+### sexta, 11/12, 09:06 · Notícias PT · 📤 publicado
 **DJ Nigga Fox carries Lisbon's batida to Berghain** (spotlight)
 
 <img src="https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-12-11/2026-12-11-dj-nigga-fox-carries-lisbons-batida-to-berghain-1.jpg" width="260"> <img src="https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-12-11/2026-12-11-dj-nigga-fox-carries-lisbons-batida-to-berghain-2.jpg" width="130"> <img src="https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-12-11/2026-12-11-dj-nigga-fox-carries-lisbons-batida-to-berghain-3.jpg" width="130"> <img src="https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-12-11/2026-12-11-dj-nigga-fox-carries-lisbons-batida-to-berghain-4.jpg" width="130"> <img src="https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-12-11/2026-12-11-dj-nigga-fox-carries-lisbons-batida-to-berghain-5.jpg" width="130">
@@ -27,10 +30,8 @@ Full story → hardmag.pt (link in bio)
 ```
 </details>
 
-Verificado: caption ok (526 chars, 6 hashtags, 3 mentions) · 5 slide(s) online · video online · story online · website article ok · Instagram accepted the post (with motion cover) · Instagram accepted the story
+Verificado: caption ok (526 chars, 6 hashtags, 3 mentions) · 5 slide(s) online · video online · story online · website article ok · Instagram accepted the post (with motion cover) · Instagram accepted the story · [ver no Instagram](https://www.instagram.com/hardmag.news/)
 
-
-## Recentes
 ### quinta, 10/12, 22:20 · Noite · 📤 publicado
 **Daft Punk's Bangalter to curate Kyoto festival** (news)
 
@@ -202,28 +203,4 @@ Source and photo: 5 Mag
 </details>
 
 Verificado: caption ok (551 chars, 6 hashtags, 1 mentions) · 5 slide(s) online · video online · story online · website article ok · Instagram accepted the post (with motion cover) · Instagram accepted the story · [ver no Instagram](https://www.instagram.com/hardmag.news/)
-
-### quarta, 09/12, 15:05 · Artistas · 📤 publicado
-**Branko takes NOS Alive solo after Buraka** (news)
-
-<img src="https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-12-09/2026-12-09-branko-takes-nos-alive-solo-after-buraka-1.jpg" width="260"> <img src="https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-12-09/2026-12-09-branko-takes-nos-alive-solo-after-buraka-2.jpg" width="130"> <img src="https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-12-09/2026-12-09-branko-takes-nos-alive-solo-after-buraka-3.jpg" width="130"> <img src="https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-12-09/2026-12-09-branko-takes-nos-alive-solo-after-buraka-4.jpg" width="130"> <img src="https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-12-09/2026-12-09-branko-takes-nos-alive-solo-after-buraka-5.jpg" width="130">
-
-<details><summary>Legenda</summary>
-
-```
-Last July it was the Buraka Som Sistema reunion. Next July it's just his name.
-
-@brankoofficial plays NOS Alive's Heineken stage in Algés on 10 July 2027, the same day as Seu Jorge and James Blake. Day tickets cost €89.
-
-Our take: After the Buraka reunion, a solo Branko set might be the more revealing one: his own sound, not the nostalgia.
-
-Full story → hardmag.pt (link in bio)
-
-Source and photo: NiT
-
-#branko #nosalive #burakasomsistema #enchufada #lisboa #kuduro
-```
-</details>
-
-Verificado: caption ok (467 chars, 6 hashtags, 1 mentions) · 5 slide(s) online · video online · story online · website article ok · Instagram accepted the post (with motion cover) · Instagram accepted the story · [ver no Instagram](https://www.instagram.com/hardmag.news/)
 
