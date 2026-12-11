@@ -6648,5 +6648,65 @@
     "previewFor": "2026-12-11T11:05:53.303Z",
     "previewAt": "2026-12-11T11:06:54.022Z",
     "board": "new"
+  },
+  {
+    "key": "2026-12-11-pt-scene",
+    "day": "2026-12-11",
+    "slot": "pt-scene",
+    "at": "2026-12-11T20:04:00.000Z",
+    "status": "ready",
+    "preparedAt": "2026-12-11T12:34:38.243Z",
+    "headline": "Day party or all-nighter?",
+    "kind": "poll",
+    "urls": [
+      "https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-12-11/2026-12-11-poll-day-party-or-all-nighter-1.jpg"
+    ],
+    "storyUrl": "https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-12-11/2026-12-11-poll-day-party-or-all-nighter-story.jpg",
+    "caption": "December in Lisbon and Porto means indoor nights that run until sunrise. In spring the terraces and Sunday day parties come back. Same music, same pista, opposite clocks.\n\nThe case for day party: Sun, open air, friends who never make it past 3am, and you still sleep and work Monday.\nThe case for all-nighter: The dark and the hours let a DJ build a long set and let the room really let go.\n\nA: Day party\nB: All-nighter\n\n#hardmag #lisbon #porto #clubculture #techno #house",
+    "handles": [],
+    "article": {
+      "slug": "2026-12-11-poll-day-party-or-all-nighter",
+      "kicker": "COMMUNITY POLL",
+      "headline": "Day party or all-nighter?",
+      "highlight": [],
+      "standfirst": "December in Lisbon and Porto means indoor nights that run until sunrise. In spring the terraces and Sunday day parties come back. Same music, same pista, opposite clocks.\n\nThe case for day party: Sun, open air, friends who never make it past 3am, and you still sleep and work Monday.\nThe case for all-nighter: The dark and the hours let a DJ build a long set and let the room really let go.",
+      "body": [
+        "December in Lisbon and Porto means indoor nights that run until sunrise. In spring the terraces and Sunday day parties come back. Same music, same pista, opposite clocks.\n\nThe case for day party: Sun, open air, friends who never make it past 3am, and you still sleep and work Monday.\nThe case for all-nighter: The dark and the hours let a DJ build a long set and let the room really let go.",
+        "A: Day party",
+        "B: All-nighter"
+      ],
+      "source": "HARDMAG",
+      "sourceUrl": "https://www.instagram.com/hardmag.news/",
+      "hashtags": [
+        "#hardmag",
+        "#lisbon",
+        "#porto",
+        "#clubculture",
+        "#techno",
+        "#house",
+        "#dayparty",
+        "#allnighter",
+        "#rave"
+      ],
+      "issue": 106,
+      "beat": "pt",
+      "slot": "poll"
+    },
+    "posted": {
+      "id": "poll-2026-12-11",
+      "url": "https://hardmag.pt/news/2026-12-11-poll-day-party-or-all-nighter/",
+      "title": "Day party or all-nighter?",
+      "headline": "Day party or all-nighter?",
+      "source": "HARDMAG",
+      "slug": "2026-12-11-poll-day-party-or-all-nighter"
+    },
+    "checks": [
+      "caption ok (472 chars, 6 hashtags, 0 mentions)",
+      "1 slide(s) online",
+      "story online",
+      "website article ok",
+      "Instagram accepted the post",
+      "Instagram accepted the story"
+    ]
   }
 ]

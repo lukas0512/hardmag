@@ -1,8 +1,8 @@
 # HARDMAG: fila de posts
 
-Atualizado sexta, 11/12, 12:22 (hora de Lisboa). Cada post é escrito, revisado pelo editor-chefe, renderizado e testado na API do Instagram até 2 dias antes do horário. No horário, só é publicado.
+Atualizado sexta, 11/12, 12:34 (hora de Lisboa). Cada post é escrito, revisado pelo editor-chefe, renderizado e testado na API do Instagram até 2 dias antes do horário. No horário, só é publicado.
 
-**Prontos:** 1 · **Horários ainda sem post (próximas 24 h):** sexta, 11/12, 20:04 Cena, sexta, 11/12, 22:24 Noite, sábado, 12/12, 08:44 Notícias PT, sábado, 12/12, 12:10 Almoço, sábado, 12/12, 14:44 Artistas, sábado, 12/12, 19:58 Cena, sábado, 12/12, 22:18 Noite
+**Prontos:** 2 · **Horários ainda sem post (próximas 24 h):** sexta, 11/12, 22:24 Noite, sábado, 12/12, 08:44 Notícias PT, sábado, 12/12, 12:10 Almoço, sábado, 12/12, 14:44 Artistas, sábado, 12/12, 19:58 Cena, sábado, 12/12, 22:18 Noite
 
 ## Próximos
 ### sexta, 11/12, 15:05 · Artistas · ✅ pronto
@@ -28,6 +28,28 @@ Full story → hardmag.pt (link in bio)
 </details>
 
 Verificado: caption ok (522 chars, 5 hashtags, 1 mentions) · 5 slide(s) online · video online · story online · website article ok · Instagram accepted the post (with motion cover) · Instagram accepted the story
+
+### sexta, 11/12, 20:04 · Cena · ✅ pronto
+**Day party or all-nighter?** (poll)
+
+<img src="https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-12-11/2026-12-11-poll-day-party-or-all-nighter-1.jpg" width="260">
+
+<details><summary>Legenda</summary>
+
+```
+December in Lisbon and Porto means indoor nights that run until sunrise. In spring the terraces and Sunday day parties come back. Same music, same pista, opposite clocks.
+
+The case for day party: Sun, open air, friends who never make it past 3am, and you still sleep and work Monday.
+The case for all-nighter: The dark and the hours let a DJ build a long set and let the room really let go.
+
+A: Day party
+B: All-nighter
+
+#hardmag #lisbon #porto #clubculture #techno #house
+```
+</details>
+
+Verificado: caption ok (472 chars, 6 hashtags, 0 mentions) · 1 slide(s) online · story online · website article ok · Instagram accepted the post · Instagram accepted the story
 
 
 ## Recentes
