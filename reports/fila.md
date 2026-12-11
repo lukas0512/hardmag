@@ -1,11 +1,34 @@
 # HARDMAG: fila de posts
 
-Atualizado quinta, 10/12, 22:27 (hora de Lisboa). Cada post é escrito, revisado pelo editor-chefe, renderizado e testado na API do Instagram até 2 dias antes do horário. No horário, só é publicado.
+Atualizado sexta, 11/12, 09:51 (hora de Lisboa). Cada post é escrito, revisado pelo editor-chefe, renderizado e testado na API do Instagram até 2 dias antes do horário. No horário, só é publicado.
 
-**Prontos:** 0 · **Horários ainda sem post (próximas 24 h):** sexta, 11/12, 09:06 Notícias PT, sexta, 11/12, 12:03 Almoço, sexta, 11/12, 15:05 Artistas, sexta, 11/12, 20:04 Cena, sexta, 11/12, 22:24 Noite
+**Prontos:** 1 · **Horários ainda sem post (próximas 24 h):** sexta, 11/12, 12:03 Almoço, sexta, 11/12, 15:05 Artistas, sexta, 11/12, 20:04 Cena, sexta, 11/12, 22:24 Noite, sábado, 12/12, 08:44 Notícias PT, sábado, 12/12, 12:10 Almoço, sábado, 12/12, 14:44 Artistas, sábado, 12/12, 19:58 Cena, sábado, 12/12, 22:18 Noite
 
 ## Próximos
-_Nada na fila agora._
+### sexta, 11/12, 09:06 · Notícias PT · ✅ pronto
+**DJ Nigga Fox carries Lisbon's batida to Berghain** (spotlight)
+
+<img src="https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-12-11/2026-12-11-dj-nigga-fox-carries-lisbons-batida-to-berghain-1.jpg" width="260"> <img src="https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-12-11/2026-12-11-dj-nigga-fox-carries-lisbons-batida-to-berghain-2.jpg" width="130"> <img src="https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-12-11/2026-12-11-dj-nigga-fox-carries-lisbons-batida-to-berghain-3.jpg" width="130"> <img src="https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-12-11/2026-12-11-dj-nigga-fox-carries-lisbons-batida-to-berghain-4.jpg" width="130"> <img src="https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-12-11/2026-12-11-dj-nigga-fox-carries-lisbons-batida-to-berghain-5.jpg" width="130">
+
+<details><summary>Legenda</summary>
+
+```
+From a bedroom outside Lisbon to Berghain, Sónar and Tokyo's WWW.
+
+Luanda-born, Lisbon-raised Rogério Brandão Luís (@djnigga.fox) was released by Príncipe in 2011, later put out Crânio on Warp Records, and at home has played @luxfragil, @musicboxlisboa and Hard Club in Porto.
+
+Our take: Lisbon's most forward-thinking club music was built in its suburbs, not its centre.
+
+Full story → hardmag.pt (link in bio)
+
+📸 Rogerio18, CC BY-SA 4.0, via Wikimedia Commons
+
+#batida #principediscos #lisbon #kuduro #afrohouse #warprecords
+```
+</details>
+
+Verificado: caption ok (526 chars, 6 hashtags, 3 mentions) · 5 slide(s) online · video online · story online · website article ok · Instagram accepted the post (with motion cover) · Instagram accepted the story
+
 
 ## Recentes
 ### quinta, 10/12, 22:20 · Noite · 📤 publicado

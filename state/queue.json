@@ -132,97 +132,6 @@
     "publishedAt": "2026-11-27T15:23:28.212Z"
   },
   {
-    "key": "2026-11-27-pt-news",
-    "day": "2026-11-27",
-    "slot": "pt-news",
-    "at": "2026-11-27T08:41:00.000Z",
-    "status": "posted",
-    "preparedAt": "2026-11-27T04:37:37.060Z",
-    "headline": "Viseu techno night gives all profits to firefighters",
-    "kind": "news",
-    "urls": [
-      "https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-11-27/2026-11-27-viseu-techno-night-gives-all-profits-to-firefighte-1.jpg",
-      "https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-11-27/2026-11-27-viseu-techno-night-gives-all-profits-to-firefighte-2.jpg",
-      "https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-11-27/2026-11-27-viseu-techno-night-gives-all-profits-to-firefighte-3.jpg",
-      "https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-11-27/2026-11-27-viseu-techno-night-gives-all-profits-to-firefighte-4.jpg",
-      "https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-11-27/2026-11-27-viseu-techno-night-gives-all-profits-to-firefighte-5.jpg"
-    ],
-    "videoUrl": "https://cdn.jsdelivr.net/gh/lukas0512/hardmag@media/media/2026-11-27/2026-11-27-viseu-techno-night-gives-all-profits-to-firefighte-1.mp4",
-    "storyUrl": "https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-11-27/2026-11-27-viseu-techno-night-gives-all-profits-to-firefighte-story.jpg",
-    "caption": "100% of the profits from this Saturday's techno party in Viseu go to the local firefighters.\n\nElectronic Beira Sounds, put on by Dark Waves, brings Cravo b2b Vil, Du/art, Frank Maurel, Valody and Tryängle b2b VASQ to the Pavilhão Multiusos de Viseu. Besides the pista you get a besafe harm-reduction space, a chill out zone and a Creative HUB full of local artists, with flash tattoos thrown in. The Município de Viseu is backing it through its Eixo Cultura programme.\n\nOur take: techno doesn't stop at the A1. When a city hall supports a rave and the bombeiros get the profits, the interior is building its own scene.\n\nWhich city outside Lisbon and Porto has the best techno noite you've been to? 👇\n\nFull story → hardmag.pt/news/2026-11-27-viseu-techno-night-gives-all-profits-to-firefighte/ (link in bio)\n\nSource: Diário de Viseu\n📸 via Diário de Viseu\n\n#techno #viseu #portugaltechno #electronicbeirasounds #harmreduction",
-    "handles": [],
-    "article": {
-      "slug": "2026-11-27-viseu-techno-night-gives-all-profits-to-firefighte",
-      "kicker": "SCENE",
-      "headline": "Viseu techno night gives all profits to firefighters",
-      "highlight": [
-        "Viseu"
-      ],
-      "standfirst": "Electronic Beira Sounds, a techno event organised by Dark Waves, takes over the Pavilhão Multiusos de Viseu this Saturday.",
-      "body": [
-        "Viseu gets a techno night this Saturday, and the whole profit goes to charity. Electronic Beira Sounds, organised by Dark Waves, takes over the Pavilhão Multiusos de Viseu, and every euro of profit goes to the Associação Humanitária de Bombeiros Voluntários de Viseu, the city's volunteer fire brigade.",
-        "The lineup is techno all night: Cravo b2b Vil, Du/art, Frank Maurel, Valody and Tryängle b2b VASQ.",
-        "The organisers have planned more than a stage and a dancefloor. There will be a bar, a food court and a chill out zone. There will also be a besafe space that raises awareness of risky behaviour. Harm reduction like this is still not standard at Portuguese events, and seeing it at a regional party is a good sign.",
-        "There's also a Creative HUB where local artists will give demos and sell their work. Add flash tattoos, a make-up artist, a hairdresser, crafts, custom t-shirts and a graffiti artist painting at the entrance, and it feels closer to a small festival than a normal club night.",
-        "The Município de Viseu supports the event through its Eixo Cultura programme. That matters. Electronic music outside Lisbon and Porto often has to fight for venues and recognition, and here a city hall is backing a techno event in a municipal pavilion.",
-        "For ravers in the Centro region, it's a reason to stay close to home this weekend. Everyone else should take note: the interior is building its own nights, and they come with a conscience."
-      ],
-      "source": "Diário de Viseu",
-      "sourceUrl": "https://diarioviseu.pt/2026/11/26/electronic-beira-sounds-realiza-se-este-sabado-em-viseu",
-      "image": "https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-11-27/2026-11-27-viseu-techno-night-gives-all-profits-to-firefighte.webp",
-      "hashtags": [
-        "techno",
-        "viseu",
-        "portugaltechno",
-        "electronicbeirasounds",
-        "harmreduction"
-      ],
-      "issue": 39,
-      "points": [
-        {
-          "title": "Where the money goes",
-          "text": "100% of the profits go to Viseu's volunteer firefighters, the Associação Humanitária de Bombeiros Voluntários de Viseu."
-        },
-        {
-          "title": "Harm reduction on site",
-          "text": "A besafe space will raise awareness of risky behaviour, next to a chill out zone, a bar and a food court."
-        },
-        {
-          "title": "More than a dancefloor",
-          "text": "The Creative HUB has local artists doing demos and selling their work, plus flash tattoos, a make-up artist, a hairdresser, crafts, custom t-shirts and a graffiti painter at the entrance."
-        }
-      ],
-      "beat": "pt",
-      "heat": 5,
-      "quality": {
-        "interest": 6,
-        "accuracy": 9,
-        "hook": 7
-      },
-      "slot": "pt-news"
-    },
-    "posted": {
-      "id": "de821a615e29",
-      "url": "https://diarioviseu.pt/2026/11/26/electronic-beira-sounds-realiza-se-este-sabado-em-viseu",
-      "title": "\"Electronic Beira Sounds\" realiza-se este sábado em Viseu",
-      "headline": "Viseu techno night gives all profits to firefighters",
-      "source": "Diário de Viseu",
-      "slug": "2026-11-27-viseu-techno-night-gives-all-profits-to-firefighte"
-    },
-    "storyAt": "2026-11-26T19:00:18.000Z",
-    "checks": [
-      "caption ok (925 chars, 5 hashtags, 0 mentions)",
-      "5 slide(s) online",
-      "video online",
-      "story online",
-      "website article ok",
-      "Instagram accepted the post (with motion cover)",
-      "Instagram accepted the story"
-    ],
-    "igMediaId": "17932888368426078",
-    "publishedAt": "2026-11-27T09:45:00.680Z"
-  },
-  {
     "key": "2026-11-27-pt-midday",
     "day": "2026-11-27",
     "slot": "pt-midday",
@@ -6544,5 +6453,98 @@
     "igMediaId": "18404134261163454",
     "publishedAt": "2026-12-10T22:27:38.379Z",
     "permalink": "https://www.instagram.com/p/DgyOb7rjblk/"
+  },
+  {
+    "key": "2026-12-11-pt-news",
+    "day": "2026-12-11",
+    "slot": "pt-news",
+    "at": "2026-12-11T09:06:00.000Z",
+    "status": "ready",
+    "preparedAt": "2026-12-11T09:49:48.740Z",
+    "headline": "DJ Nigga Fox carries Lisbon's batida to Berghain",
+    "kind": "spotlight",
+    "urls": [
+      "https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-12-11/2026-12-11-dj-nigga-fox-carries-lisbons-batida-to-berghain-1.jpg",
+      "https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-12-11/2026-12-11-dj-nigga-fox-carries-lisbons-batida-to-berghain-2.jpg",
+      "https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-12-11/2026-12-11-dj-nigga-fox-carries-lisbons-batida-to-berghain-3.jpg",
+      "https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-12-11/2026-12-11-dj-nigga-fox-carries-lisbons-batida-to-berghain-4.jpg",
+      "https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-12-11/2026-12-11-dj-nigga-fox-carries-lisbons-batida-to-berghain-5.jpg"
+    ],
+    "videoUrl": "https://cdn.jsdelivr.net/gh/lukas0512/hardmag@media/media/2026-12-11/2026-12-11-dj-nigga-fox-carries-lisbons-batida-to-berghain-1.mp4",
+    "storyUrl": "https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-12-11/2026-12-11-dj-nigga-fox-carries-lisbons-batida-to-berghain-story.jpg",
+    "caption": "From a bedroom outside Lisbon to Berghain, Sónar and Tokyo's WWW.\n\nLuanda-born, Lisbon-raised Rogério Brandão Luís (@djnigga.fox) was released by Príncipe in 2011, later put out Crânio on Warp Records, and at home has played @luxfragil, @musicboxlisboa and Hard Club in Porto.\n\nOur take: Lisbon's most forward-thinking club music was built in its suburbs, not its centre.\n\nFull story → hardmag.pt (link in bio)\n\n📸 Rogerio18, CC BY-SA 4.0, via Wikimedia Commons\n\n#batida #principediscos #lisbon #kuduro #afrohouse #warprecords",
+    "handles": [
+      "djnigga.fox",
+      "luxfragil",
+      "musicboxlisboa"
+    ],
+    "article": {
+      "slug": "2026-12-11-dj-nigga-fox-carries-lisbons-batida-to-berghain",
+      "kicker": "ARTIST SPOTLIGHT",
+      "headline": "DJ Nigga Fox carries Lisbon's batida to Berghain",
+      "highlight": [
+        "DJ Nigga Fox"
+      ],
+      "standfirst": "Rogério Brandão Luís pulls kuduro, afro house, tarraxinha and batida into disorienting polyrhythms, a sound he started on his bedroom computer.",
+      "body": [
+        "DJ Nigga Fox is one of the defining producers of Lisbon's batida sound and one of the faces of Príncipe, the label that took the Afro-diasporic club music of Lisbon's suburbs and social housing estates to dancefloors worldwide.",
+        "Rogério Brandão Luís was born in Luanda on 18 August 1990, to a Congolese mother and an Angolan father. He moved to Lisbon with his parents and older brother at four and grew up on the city's outskirts, where he started making beats on the computer in his bedroom. His music draws on kuduro, afro house, tarraxinha and batida, pulled into disorienting polyrhythms.",
+        "Príncipe found him and released his music in 2011, followed by the O Meu Estilo EP in 2013. Warp included his track 'Lumi' on the CARGAA 1 compilation in 2014. On Príncipe came Noite E Dia (2015), 15 Barras (2017) and Cartas Na Manga (2019). In between, Warp released Crânio in 2018.",
+        "The wider world started listening in early 2015, when Radiohead's Thom Yorke listed 'Weed' among the tracks he had been listening to. At that point few people knew Príncipe. In 2016 the documentary Sons do Gueto, by British duo Tim & Barry, featured him as one of the label's faces. In 2020 his music opened Copenhagen's CPH:DOX festival, on the soundtracks of Rita Maia and Vasco Viana's Batida de Lisboa and Pedro Costa's Vitalina Varela.",
+        "He has played Berghain, Sónar, Rex Club, Club to Club in Turin, H0L0 in New York, WWW in Tokyo and Mofo in Tasmania. At home he has played Lux Frágil, Musicbox, Hard Club in Porto and Iminente. Pitchfork, The Wire and Trax have all praised his work."
+      ],
+      "source": "HARDMAG",
+      "sourceUrl": "https://www.instagram.com/djnigga.fox/",
+      "image": "https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-12-11/2026-12-11-dj-nigga-fox-carries-lisbons-batida-to-berghain-wiki.jpg",
+      "hashtags": [
+        "batida",
+        "principediscos",
+        "lisbon",
+        "kuduro",
+        "afrohouse",
+        "warprecords"
+      ],
+      "issue": 103,
+      "points": [
+        {
+          "title": "Crânio, Warp, 2018",
+          "text": "His 2018 release Crânio came out on Warp Records, after his track 'Lumi' appeared on Warp's CARGAA 1 compilation in 2014."
+        },
+        {
+          "title": "CPH:DOX, 2020",
+          "text": "In 2020 his music opened Copenhagen's CPH:DOX documentary festival, through his work on the soundtracks of Rita Maia and Vasco Viana's Batida de Lisboa and Pedro Costa's Vitalina Varela."
+        },
+        {
+          "title": "Sons do Gueto, 2016",
+          "text": "British duo Tim & Barry's 2016 documentary Sons do Gueto, about Príncipe's suburban scene, featured him as one of the label's faces."
+        }
+      ],
+      "beat": "pt",
+      "heat": 7,
+      "quality": {
+        "interest": 8,
+        "accuracy": 8,
+        "hook": 7
+      },
+      "slot": "pt-news"
+    },
+    "posted": {
+      "id": "spot-djnigga.fox-2026-12-11",
+      "url": "https://www.instagram.com/djnigga.fox/",
+      "title": "DJ Nigga Fox takes Lisbon's batida worldwide",
+      "headline": "DJ Nigga Fox carries Lisbon's batida to Berghain",
+      "source": "HARDMAG",
+      "slug": "2026-12-11-dj-nigga-fox-carries-lisbons-batida-to-berghain"
+    },
+    "featured": "DJ Nigga Fox",
+    "checks": [
+      "caption ok (526 chars, 6 hashtags, 3 mentions)",
+      "5 slide(s) online",
+      "video online",
+      "story online",
+      "website article ok",
+      "Instagram accepted the post (with motion cover)",
+      "Instagram accepted the story"
+    ]
   }
 ]
