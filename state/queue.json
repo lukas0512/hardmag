@@ -6552,5 +6552,76 @@
     "board": "new",
     "igMediaId": "17935322814426786",
     "publishedAt": "2026-12-11T10:43:26.379Z"
+  },
+  {
+    "key": "2026-12-11-pt-midday",
+    "day": "2026-12-11",
+    "slot": "pt-midday",
+    "at": "2026-12-11T12:03:00.000Z",
+    "status": "ready",
+    "preparedAt": "2026-12-11T10:48:04.523Z",
+    "headline": "gnration opens 2027 with Nídia & Marga Alfeirão",
+    "kind": "news",
+    "urls": [
+      "https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-12-11/2026-12-11-gnration-opens-2027-with-nidia-marga-alfeirao-1.jpg",
+      "https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-12-11/2026-12-11-gnration-opens-2027-with-nidia-marga-alfeirao-2.jpg"
+    ],
+    "videoUrl": "https://cdn.jsdelivr.net/gh/lukas0512/hardmag@media/media/2026-12-11/2026-12-11-gnration-opens-2027-with-nidia-marga-alfeirao-1.mp4",
+    "storyUrl": "https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-12-11/2026-12-11-gnration-opens-2027-with-nidia-marga-alfeirao-story.jpg",
+    "caption": "Nídia teams up with Marga Alfeirão for gnration's first 2027 announcement in Braga.\n\nThe venue also books Holy Tongue and Horse Lords, and Jonathan Uliel Saldanha opens its new FOCO cycle.\n\nOur take: Putting Nídia next to Holy Tongue and Horse Lords shows gnration treating club music as core programming, not a side room.\n\nFull story → hardmag.pt (link in bio)\n\nSource and photo: @rimasebatidas\n\n#gnration #nidia #holytongue #horselords #braga #clubmusic",
+    "handles": [],
+    "article": {
+      "slug": "2026-12-11-gnration-opens-2027-with-nidia-marga-alfeirao",
+      "kicker": "NEWS",
+      "headline": "gnration opens 2027 with Nídia & Marga Alfeirão",
+      "highlight": [
+        "Nídia",
+        "Marga Alfeirão"
+      ],
+      "standfirst": "Braga's gnration opens its 2027 programme with Holy Tongue, Horse Lords and Nídia with Marga Alfeirão.",
+      "body": [
+        "Braga's gnration opens its 2027 programme with Holy Tongue, Horse Lords and Nídia with Marga Alfeirão.",
+        "Jonathan Uliel Saldanha is the first protagonist of FOCO, a new gnration cycle."
+      ],
+      "source": "Rimas e Batidas",
+      "sourceUrl": "https://www.rimasebatidas.pt/gnration-abre-programacao-para-2027-com-holy-tongue-horse-lords-e-nidia-com-marga-alfeirao/",
+      "image": "https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-12-11/2026-12-11-gnration-opens-2027-with-nidia-marga-alfeirao-photo1.jpg",
+      "hashtags": [
+        "gnration",
+        "nidia",
+        "holytongue",
+        "horselords",
+        "braga",
+        "clubmusic"
+      ],
+      "issue": 104,
+      "points": [],
+      "beat": "pt",
+      "heat": 4,
+      "quality": {
+        "interest": 6,
+        "accuracy": 9,
+        "hook": 7
+      },
+      "slot": "pt-midday"
+    },
+    "posted": {
+      "id": "cd82582ef422",
+      "url": "https://www.rimasebatidas.pt/gnration-abre-programacao-para-2027-com-holy-tongue-horse-lords-e-nidia-com-marga-alfeirao/",
+      "title": "gnration abre programação para 2027 com Holy Tongue, Horse Lords e Nídia com Marga Alfeirão",
+      "headline": "gnration opens 2027 with Nídia & Marga Alfeirão",
+      "source": "Rimas e Batidas",
+      "slug": "2026-12-11-gnration-opens-2027-with-nidia-marga-alfeirao"
+    },
+    "storyAt": "2026-12-10T14:32:10.000Z",
+    "checks": [
+      "caption ok (455 chars, 6 hashtags, 1 mentions)",
+      "2 slide(s) online",
+      "video online",
+      "story online",
+      "website article ok",
+      "Instagram accepted the post (with motion cover)",
+      "Instagram accepted the story"
+    ]
   }
 ]

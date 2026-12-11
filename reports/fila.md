@@ -1,11 +1,34 @@
 # HARDMAG: fila de posts
 
-Atualizado sexta, 11/12, 10:43 (hora de Lisboa). Cada post é escrito, revisado pelo editor-chefe, renderizado e testado na API do Instagram até 2 dias antes do horário. No horário, só é publicado.
+Atualizado sexta, 11/12, 10:49 (hora de Lisboa). Cada post é escrito, revisado pelo editor-chefe, renderizado e testado na API do Instagram até 2 dias antes do horário. No horário, só é publicado.
 
-**Prontos:** 0 · **Horários ainda sem post (próximas 24 h):** sexta, 11/12, 12:03 Almoço, sexta, 11/12, 15:05 Artistas, sexta, 11/12, 20:04 Cena, sexta, 11/12, 22:24 Noite, sábado, 12/12, 08:44 Notícias PT, sábado, 12/12, 12:10 Almoço, sábado, 12/12, 14:44 Artistas, sábado, 12/12, 19:58 Cena, sábado, 12/12, 22:18 Noite
+**Prontos:** 1 · **Horários ainda sem post (próximas 24 h):** sexta, 11/12, 15:05 Artistas, sexta, 11/12, 20:04 Cena, sexta, 11/12, 22:24 Noite, sábado, 12/12, 08:44 Notícias PT, sábado, 12/12, 12:10 Almoço, sábado, 12/12, 14:44 Artistas, sábado, 12/12, 19:58 Cena, sábado, 12/12, 22:18 Noite
 
 ## Próximos
-_Nada na fila agora._
+### sexta, 11/12, 12:03 · Almoço · ✅ pronto
+**gnration opens 2027 with Nídia & Marga Alfeirão** (news)
+
+<img src="https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-12-11/2026-12-11-gnration-opens-2027-with-nidia-marga-alfeirao-1.jpg" width="260"> <img src="https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-12-11/2026-12-11-gnration-opens-2027-with-nidia-marga-alfeirao-2.jpg" width="130">
+
+<details><summary>Legenda</summary>
+
+```
+Nídia teams up with Marga Alfeirão for gnration's first 2027 announcement in Braga.
+
+The venue also books Holy Tongue and Horse Lords, and Jonathan Uliel Saldanha opens its new FOCO cycle.
+
+Our take: Putting Nídia next to Holy Tongue and Horse Lords shows gnration treating club music as core programming, not a side room.
+
+Full story → hardmag.pt (link in bio)
+
+Source and photo: @rimasebatidas
+
+#gnration #nidia #holytongue #horselords #braga #clubmusic
+```
+</details>
+
+Verificado: caption ok (455 chars, 6 hashtags, 1 mentions) · 2 slide(s) online · video online · story online · website article ok · Instagram accepted the post (with motion cover) · Instagram accepted the story
+
 
 ## Recentes
 ### sexta, 11/12, 09:06 · Notícias PT · 📤 publicado
