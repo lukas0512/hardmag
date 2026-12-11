@@ -1,6 +1,6 @@
 # HARDMAG: fila de posts
 
-Atualizado sexta, 11/12, 15:22 (hora de Lisboa). Cada post é escrito, revisado pelo editor-chefe, renderizado e testado na API do Instagram até 2 dias antes do horário. No horário, só é publicado.
+Atualizado sexta, 11/12, 17:49 (hora de Lisboa). Cada post é escrito, revisado pelo editor-chefe, renderizado e testado na API do Instagram até 2 dias antes do horário. No horário, só é publicado.
 
 **Prontos:** 2 · **Horários ainda sem post (próximas 24 h):** sábado, 12/12, 08:44 Notícias PT, sábado, 12/12, 12:10 Almoço, sábado, 12/12, 14:44 Artistas, sábado, 12/12, 19:58 Cena, sábado, 12/12, 22:18 Noite
 
@@ -28,28 +28,31 @@ B: All-nighter
 Verificado: caption ok (472 chars, 6 hashtags, 0 mentions) · 1 slide(s) online · story online · website article ok · Instagram accepted the post · Instagram accepted the story
 
 ### sexta, 11/12, 22:24 · Noite · ✅ pronto
-**Carl Cox hits 49 years, still dancing** (news)
+**L'Impératrice bring a DJ set to Casino Estoril** (news)
 
-<img src="https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-12-11/2026-12-11-carl-cox-hits-49-years-still-dancing-1.jpg" width="260"> <img src="https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-12-11/2026-12-11-carl-cox-hits-49-years-still-dancing-2.jpg" width="130"> <img src="https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-12-11/2026-12-11-carl-cox-hits-49-years-still-dancing-3.jpg" width="130"> <img src="https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-12-11/2026-12-11-carl-cox-hits-49-years-still-dancing-4.jpg" width="130"> <img src="https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-12-11/2026-12-11-carl-cox-hits-49-years-still-dancing-5.jpg" width="130">
+<img src="https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-12-11/2026-12-11-limperatrice-bring-a-dj-set-to-casino-estoril-1.jpg" width="260"> <img src="https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-12-11/2026-12-11-limperatrice-bring-a-dj-set-to-casino-estoril-2.jpg" width="130"> <img src="https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-12-11/2026-12-11-limperatrice-bring-a-dj-set-to-casino-estoril-3.jpg" width="130"> <img src="https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-12-11/2026-12-11-limperatrice-bring-a-dj-set-to-casino-estoril-4.jpg" width="130"> <img src="https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-12-11/2026-12-11-limperatrice-bring-a-dj-set-to-casino-estoril-5.jpg" width="130">
 
 <details><summary>Legenda</summary>
 
 ```
-@carlcoxofficial started as a mobile DJ at 15.
+French band L'Impératrice swap the stage for the decks at Casino Estoril.
 
-Forty-nine years later, his message to fans on Instagram: "Still curious, still creating, still dancing." In November 2026, Prince William gave him an OBE at Windsor Castle.
+They headline Cascais Atlantic Sunsets – Afterglow on 19 December in the Salão Preto e Prata, with DJ Vibe and @moullinex.
 
-Our take: Fifteen years of Space Tuesdays built a legend that no OBE could add to.
+Our take: A Lux legend, a Discotexas co-founder and a French band behind the decks: a smart winter move for Cascais.
+
+@discotexas
 
 Full story → hardmag.pt (link in bio)
 
-Source and photo: We Rave You
+Source: Notícias ao Minuto
+📸 Selbymay, CC BY 4.0, via Wikimedia Commons
 
-#carlcox #techno #housemusic #spaceibiza #ibiza
+#cascais #lisbon #housemusic #djvibe #moullinex #limperatrice
 ```
 </details>
 
-Verificado: caption ok (424 chars, 5 hashtags, 1 mentions) · 5 slide(s) online · video online · story online · website article ok · Instagram accepted the post (with motion cover) · Instagram accepted the story
+Verificado: caption ok (504 chars, 6 hashtags, 2 mentions) · 5 slide(s) online · video online · story online · website article ok · Instagram accepted the post (with motion cover) · Instagram accepted the story
 
 
 ## Recentes
