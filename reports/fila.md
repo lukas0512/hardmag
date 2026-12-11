@@ -1,34 +1,10 @@
 # HARDMAG: fila de posts
 
-Atualizado sexta, 11/12, 11:06 (hora de Lisboa). Cada post é escrito, revisado pelo editor-chefe, renderizado e testado na API do Instagram até 2 dias antes do horário. No horário, só é publicado.
+Atualizado sexta, 11/12, 12:22 (hora de Lisboa). Cada post é escrito, revisado pelo editor-chefe, renderizado e testado na API do Instagram até 2 dias antes do horário. No horário, só é publicado.
 
-**Prontos:** 2 · **Horários ainda sem post (próximas 24 h):** sexta, 11/12, 20:04 Cena, sexta, 11/12, 22:24 Noite, sábado, 12/12, 08:44 Notícias PT, sábado, 12/12, 12:10 Almoço, sábado, 12/12, 14:44 Artistas, sábado, 12/12, 19:58 Cena, sábado, 12/12, 22:18 Noite
+**Prontos:** 1 · **Horários ainda sem post (próximas 24 h):** sexta, 11/12, 20:04 Cena, sexta, 11/12, 22:24 Noite, sábado, 12/12, 08:44 Notícias PT, sábado, 12/12, 12:10 Almoço, sábado, 12/12, 14:44 Artistas, sábado, 12/12, 19:58 Cena, sábado, 12/12, 22:18 Noite
 
 ## Próximos
-### sexta, 11/12, 12:03 · Almoço · ✅ pronto
-**gnration opens 2027 with Nídia & Marga Alfeirão** (news)
-
-<img src="https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-12-11/2026-12-11-gnration-opens-2027-with-nidia-marga-alfeirao-1.jpg" width="260"> <img src="https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-12-11/2026-12-11-gnration-opens-2027-with-nidia-marga-alfeirao-2.jpg" width="130">
-
-<details><summary>Legenda</summary>
-
-```
-Nídia teams up with Marga Alfeirão for gnration's first 2027 announcement in Braga.
-
-The venue also books Holy Tongue and Horse Lords, and Jonathan Uliel Saldanha opens its new FOCO cycle.
-
-Our take: Putting Nídia next to Holy Tongue and Horse Lords shows gnration treating club music as core programming, not a side room.
-
-Full story → hardmag.pt (link in bio)
-
-Source and photo: @rimasebatidas
-
-#gnration #nidia #holytongue #horselords #braga #clubmusic
-```
-</details>
-
-Verificado: caption ok (455 chars, 6 hashtags, 1 mentions) · 2 slide(s) online · video online · story online · website article ok · Instagram accepted the post (with motion cover) · Instagram accepted the story
-
 ### sexta, 11/12, 15:05 · Artistas · ✅ pronto
 **Hannah Laing brings the doof home to Dundee** (spotlight)
 
@@ -55,6 +31,30 @@ Verificado: caption ok (522 chars, 5 hashtags, 1 mentions) · 5 slide(s) online 
 
 
 ## Recentes
+### sexta, 11/12, 12:03 · Almoço · 📤 publicado
+**gnration opens 2027 with Nídia & Marga Alfeirão** (news)
+
+<img src="https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-12-11/2026-12-11-gnration-opens-2027-with-nidia-marga-alfeirao-1.jpg" width="260"> <img src="https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-12-11/2026-12-11-gnration-opens-2027-with-nidia-marga-alfeirao-2.jpg" width="130">
+
+<details><summary>Legenda</summary>
+
+```
+Nídia teams up with Marga Alfeirão for gnration's first 2027 announcement in Braga.
+
+The venue also books Holy Tongue and Horse Lords, and Jonathan Uliel Saldanha opens its new FOCO cycle.
+
+Our take: Putting Nídia next to Holy Tongue and Horse Lords shows gnration treating club music as core programming, not a side room.
+
+Full story → hardmag.pt (link in bio)
+
+Source and photo: @rimasebatidas
+
+#gnration #nidia #holytongue #horselords #braga #clubmusic
+```
+</details>
+
+Verificado: caption ok (455 chars, 6 hashtags, 1 mentions) · 2 slide(s) online · video online · story online · website article ok · Instagram accepted the post (with motion cover) · Instagram accepted the story · [ver no Instagram](https://www.instagram.com/hardmag.news/)
+
 ### sexta, 11/12, 09:06 · Notícias PT · 📤 publicado
 **DJ Nigga Fox carries Lisbon's batida to Berghain** (spotlight)
 
@@ -224,30 +224,4 @@ Source and photo: A Cabine
 </details>
 
 Verificado: caption ok (410 chars, 5 hashtags, 0 mentions) · 5 slide(s) online · video online · story online · website article ok · Instagram accepted the post (with motion cover) · Instagram accepted the story · [ver no Instagram](https://www.instagram.com/hardmag.news/)
-
-### quarta, 09/12, 20:00 · Cena · 📤 publicado
-**Ex-Goldman banker steers Beatport's new PE round** (news)
-
-<img src="https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-12-09/2026-12-09-ex-goldman-banker-steers-beatports-new-pe-round-1.jpg" width="260"> <img src="https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-12-09/2026-12-09-ex-goldman-banker-steers-beatports-new-pe-round-2.jpg" width="130"> <img src="https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-12-09/2026-12-09-ex-goldman-banker-steers-beatports-new-pe-round-3.jpg" width="130"> <img src="https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-12-09/2026-12-09-ex-goldman-banker-steers-beatports-new-pe-round-4.jpg" width="130"> <img src="https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-12-09/2026-12-09-ex-goldman-banker-steers-beatports-new-pe-round-5.jpg" width="130">
-
-<details><summary>Legenda</summary>
-
-```
-The store you buy your tracks from just took more private equity money.
-
-Square Nine Capital is refinancing and recapitalising Beatport, whose incoming CEO Matt Gralen started at Goldman Sachs. 5 Mag says the platform keeps adding new fees on top of its 50% cut of sales.
-
-Our take: If you sell on Beatport from Lisbon or Porto, read every new fee: whoever sets them answers to investors, not the pista.
-
-@boilerroomtv
-
-Full story → hardmag.pt (link in bio)
-
-Source and photo: 5 Mag
-
-#beatport #musicindustry #privateequity #djlife #techno #housemusic
-```
-</details>
-
-Verificado: caption ok (551 chars, 6 hashtags, 1 mentions) · 5 slide(s) online · video online · story online · website article ok · Instagram accepted the post (with motion cover) · Instagram accepted the story · [ver no Instagram](https://www.instagram.com/hardmag.news/)
 
