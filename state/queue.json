@@ -6628,5 +6628,95 @@
     "previewFor": "2026-12-11T10:48:04.523Z",
     "previewAt": "2026-12-11T10:49:41.807Z",
     "board": "new"
+  },
+  {
+    "key": "2026-12-11-pt-artists",
+    "day": "2026-12-11",
+    "slot": "pt-artists",
+    "at": "2026-12-11T15:05:00.000Z",
+    "status": "ready",
+    "preparedAt": "2026-12-11T11:05:53.303Z",
+    "headline": "Hannah Laing brings the doof home to Dundee",
+    "kind": "spotlight",
+    "urls": [
+      "https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-12-11/2026-12-11-hannah-laing-brings-the-doof-home-to-dundee-1.jpg",
+      "https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-12-11/2026-12-11-hannah-laing-brings-the-doof-home-to-dundee-2.jpg",
+      "https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-12-11/2026-12-11-hannah-laing-brings-the-doof-home-to-dundee-3.jpg",
+      "https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-12-11/2026-12-11-hannah-laing-brings-the-doof-home-to-dundee-4.jpg",
+      "https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-12-11/2026-12-11-hannah-laing-brings-the-doof-home-to-dundee-5.jpg"
+    ],
+    "videoUrl": "https://cdn.jsdelivr.net/gh/lukas0512/hardmag@media/media/2026-12-11/2026-12-11-hannah-laing-brings-the-doof-home-to-dundee-1.mp4",
+    "storyUrl": "https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-12-11/2026-12-11-hannah-laing-brings-the-doof-home-to-dundee-story.jpg",
+    "caption": "@hannahlaingdj spent ten years as a dental nurse before a 2022 Creamfields set made her go full-time.\n\nThe Dundee DJ has since scored a Platinum No. 7 with Good Love, and in 2025 her own Doof in the Park festival drew around 15,000 people in her home city.\n\nOur take: Laing proves hard house and trance can pull festival-sized crowds again without apologising for the bounce.\n\nFull story → hardmag.pt (link in bio)\n\n📸 KeyKing666, CC BY-SA 4.0, via Wikimedia Commons\n\n#hannahlaing #hardhouse #trance #doofinthepark #dundee",
+    "handles": [
+      "hannahlaingdj"
+    ],
+    "article": {
+      "slug": "2026-12-11-hannah-laing-brings-the-doof-home-to-dundee",
+      "kicker": "ARTIST SPOTLIGHT",
+      "headline": "Hannah Laing brings the doof home to Dundee",
+      "highlight": [
+        "Hannah Laing"
+      ],
+      "standfirst": "A dental nurse until Creamfields 2022, the Dundee DJ now runs her Doof label and festival, and held a 2025 Hï Ibiza residency.",
+      "body": [
+        "Hannah Laing went from the dental chair to Hï Ibiza. The Dundee DJ and producer, born in 1994, worked as a dental nurse for ten years while touring on weekends. She quit after a well-received Creamfields set in 2022 and called the switch \"terrifying and freeing\".",
+        "She calls her sound doof, after the \"doof doof\" beat: high-energy hard house, trance and techno. Her parents got her into rave music. She played her first gig at 18 in Arbroath and later held a residency in San Antonio.",
+        "Her 2019 remix of Sophie Ellis-Bextor's 'Murder on the Dancefloor' went into DJ sets worldwide. Pete Tong and Danny Howard took notice, and she played BBC Radio 1's Big Weekend in 2022. In 2023 she headlined its dance stage. She has also played a two-hour Essential Mix. In 2023 'Good Love', her single with RoRo, spent 26 weeks in the UK Singles Chart, peaked at No. 7 and went Platinum. The same year she appeared on Tidy Trax's TDV25 - The Remixes, which marked 25 years since the death of hard house pioneer Tony De Vit.",
+        "Doof is also the name of her label. In July 2024 she released the six-track EP Into the Doof, made in a three-day session with other DJs. In July 2025 she launched Doof in the Park at Camperdown Country Park in Dundee. Around 15,000 people came for Armin van Buuren, Judge Jules, Lisa Lashes and Laing herself, one of the largest electronic music gatherings ever held in the city. A 2026 edition was confirmed after the first one.",
+        "2025 also brought a Hï Ibiza residency and a second EP, Into the Bounce. In November she released 'Have You Ever Loved (Ellie)', a tribute to her best friend, who died earlier that year. Radio 1 made it the Hottest Record, after 'Good Love' in 2023 and 'FWTDJ' in 2024."
+      ],
+      "source": "HARDMAG",
+      "sourceUrl": "https://www.instagram.com/hannahlaingdj/",
+      "image": "https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-12-11/2026-12-11-hannah-laing-brings-the-doof-home-to-dundee-wiki.png",
+      "hashtags": [
+        "hannahlaing",
+        "hardhouse",
+        "trance",
+        "doofinthepark",
+        "dundee"
+      ],
+      "issue": 105,
+      "points": [
+        {
+          "title": "Good Love, 2023",
+          "text": "Her single with RoRo spent 26 weeks in the UK Singles Chart, peaked at No. 7 and went Platinum. That year she headlined Radio 1 Big Weekend's dance stage."
+        },
+        {
+          "title": "Doof in the Park",
+          "text": "Her first festival drew around 15,000 people to Camperdown Country Park, Dundee, in July 2025, with Armin van Buuren, Judge Jules and Lisa Lashes. A 2026 edition was confirmed."
+        },
+        {
+          "title": "Ellie, November 2025",
+          "text": "'Have You Ever Loved (Ellie)', her tribute to a best friend who died that year, became Radio 1's Hottest Record on release day. It was her third in three years."
+        }
+      ],
+      "beat": "club",
+      "heat": 7,
+      "quality": {
+        "interest": 7,
+        "accuracy": 10,
+        "hook": 8
+      },
+      "slot": "pt-artists"
+    },
+    "posted": {
+      "id": "spot-hannahlaingdj-2026-12-11",
+      "url": "https://www.instagram.com/hannahlaingdj/",
+      "title": "Hannah Laing brings the doof home to Dundee",
+      "headline": "Hannah Laing brings the doof home to Dundee",
+      "source": "HARDMAG",
+      "slug": "2026-12-11-hannah-laing-brings-the-doof-home-to-dundee"
+    },
+    "featured": "Hannah Laing",
+    "checks": [
+      "caption ok (522 chars, 5 hashtags, 1 mentions)",
+      "5 slide(s) online",
+      "video online",
+      "story online",
+      "website article ok",
+      "Instagram accepted the post (with motion cover)",
+      "Instagram accepted the story"
+    ]
   }
 ]
