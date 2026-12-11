@@ -1,8 +1,8 @@
 # HARDMAG: fila de posts
 
-Atualizado sexta, 11/12, 12:34 (hora de Lisboa). Cada post é escrito, revisado pelo editor-chefe, renderizado e testado na API do Instagram até 2 dias antes do horário. No horário, só é publicado.
+Atualizado sexta, 11/12, 14:52 (hora de Lisboa). Cada post é escrito, revisado pelo editor-chefe, renderizado e testado na API do Instagram até 2 dias antes do horário. No horário, só é publicado.
 
-**Prontos:** 2 · **Horários ainda sem post (próximas 24 h):** sexta, 11/12, 22:24 Noite, sábado, 12/12, 08:44 Notícias PT, sábado, 12/12, 12:10 Almoço, sábado, 12/12, 14:44 Artistas, sábado, 12/12, 19:58 Cena, sábado, 12/12, 22:18 Noite
+**Prontos:** 3 · **Horários ainda sem post (próximas 24 h):** sábado, 12/12, 08:44 Notícias PT, sábado, 12/12, 12:10 Almoço, sábado, 12/12, 14:44 Artistas, sábado, 12/12, 19:58 Cena, sábado, 12/12, 22:18 Noite
 
 ## Próximos
 ### sexta, 11/12, 15:05 · Artistas · ✅ pronto
@@ -50,6 +50,30 @@ B: All-nighter
 </details>
 
 Verificado: caption ok (472 chars, 6 hashtags, 0 mentions) · 1 slide(s) online · story online · website article ok · Instagram accepted the post · Instagram accepted the story
+
+### sexta, 11/12, 22:24 · Noite · ✅ pronto
+**Carl Cox hits 49 years, still dancing** (news)
+
+<img src="https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-12-11/2026-12-11-carl-cox-hits-49-years-still-dancing-1.jpg" width="260"> <img src="https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-12-11/2026-12-11-carl-cox-hits-49-years-still-dancing-2.jpg" width="130"> <img src="https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-12-11/2026-12-11-carl-cox-hits-49-years-still-dancing-3.jpg" width="130"> <img src="https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-12-11/2026-12-11-carl-cox-hits-49-years-still-dancing-4.jpg" width="130"> <img src="https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-12-11/2026-12-11-carl-cox-hits-49-years-still-dancing-5.jpg" width="130">
+
+<details><summary>Legenda</summary>
+
+```
+@carlcoxofficial started as a mobile DJ at 15.
+
+Forty-nine years later, his message to fans on Instagram: "Still curious, still creating, still dancing." In November 2026, Prince William gave him an OBE at Windsor Castle.
+
+Our take: Fifteen years of Space Tuesdays built a legend that no OBE could add to.
+
+Full story → hardmag.pt (link in bio)
+
+Source and photo: We Rave You
+
+#carlcox #techno #housemusic #spaceibiza #ibiza
+```
+</details>
+
+Verificado: caption ok (424 chars, 5 hashtags, 1 mentions) · 5 slide(s) online · video online · story online · website article ok · Instagram accepted the post (with motion cover) · Instagram accepted the story
 
 
 ## Recentes
