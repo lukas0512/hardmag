@@ -1,34 +1,10 @@
 # HARDMAG: fila de posts
 
-Atualizado sexta, 11/12, 14:52 (hora de Lisboa). Cada post é escrito, revisado pelo editor-chefe, renderizado e testado na API do Instagram até 2 dias antes do horário. No horário, só é publicado.
+Atualizado sexta, 11/12, 15:22 (hora de Lisboa). Cada post é escrito, revisado pelo editor-chefe, renderizado e testado na API do Instagram até 2 dias antes do horário. No horário, só é publicado.
 
-**Prontos:** 3 · **Horários ainda sem post (próximas 24 h):** sábado, 12/12, 08:44 Notícias PT, sábado, 12/12, 12:10 Almoço, sábado, 12/12, 14:44 Artistas, sábado, 12/12, 19:58 Cena, sábado, 12/12, 22:18 Noite
+**Prontos:** 2 · **Horários ainda sem post (próximas 24 h):** sábado, 12/12, 08:44 Notícias PT, sábado, 12/12, 12:10 Almoço, sábado, 12/12, 14:44 Artistas, sábado, 12/12, 19:58 Cena, sábado, 12/12, 22:18 Noite
 
 ## Próximos
-### sexta, 11/12, 15:05 · Artistas · ✅ pronto
-**Hannah Laing brings the doof home to Dundee** (spotlight)
-
-<img src="https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-12-11/2026-12-11-hannah-laing-brings-the-doof-home-to-dundee-1.jpg" width="260"> <img src="https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-12-11/2026-12-11-hannah-laing-brings-the-doof-home-to-dundee-2.jpg" width="130"> <img src="https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-12-11/2026-12-11-hannah-laing-brings-the-doof-home-to-dundee-3.jpg" width="130"> <img src="https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-12-11/2026-12-11-hannah-laing-brings-the-doof-home-to-dundee-4.jpg" width="130"> <img src="https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-12-11/2026-12-11-hannah-laing-brings-the-doof-home-to-dundee-5.jpg" width="130">
-
-<details><summary>Legenda</summary>
-
-```
-@hannahlaingdj spent ten years as a dental nurse before a 2022 Creamfields set made her go full-time.
-
-The Dundee DJ has since scored a Platinum No. 7 with Good Love, and in 2025 her own Doof in the Park festival drew around 15,000 people in her home city.
-
-Our take: Laing proves hard house and trance can pull festival-sized crowds again without apologising for the bounce.
-
-Full story → hardmag.pt (link in bio)
-
-📸 KeyKing666, CC BY-SA 4.0, via Wikimedia Commons
-
-#hannahlaing #hardhouse #trance #doofinthepark #dundee
-```
-</details>
-
-Verificado: caption ok (522 chars, 5 hashtags, 1 mentions) · 5 slide(s) online · video online · story online · website article ok · Instagram accepted the post (with motion cover) · Instagram accepted the story
-
 ### sexta, 11/12, 20:04 · Cena · ✅ pronto
 **Day party or all-nighter?** (poll)
 
@@ -77,6 +53,30 @@ Verificado: caption ok (424 chars, 5 hashtags, 1 mentions) · 5 slide(s) online 
 
 
 ## Recentes
+### sexta, 11/12, 15:05 · Artistas · 📤 publicado
+**Hannah Laing brings the doof home to Dundee** (spotlight)
+
+<img src="https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-12-11/2026-12-11-hannah-laing-brings-the-doof-home-to-dundee-1.jpg" width="260"> <img src="https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-12-11/2026-12-11-hannah-laing-brings-the-doof-home-to-dundee-2.jpg" width="130"> <img src="https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-12-11/2026-12-11-hannah-laing-brings-the-doof-home-to-dundee-3.jpg" width="130"> <img src="https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-12-11/2026-12-11-hannah-laing-brings-the-doof-home-to-dundee-4.jpg" width="130"> <img src="https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-12-11/2026-12-11-hannah-laing-brings-the-doof-home-to-dundee-5.jpg" width="130">
+
+<details><summary>Legenda</summary>
+
+```
+@hannahlaingdj spent ten years as a dental nurse before a 2022 Creamfields set made her go full-time.
+
+The Dundee DJ has since scored a Platinum No. 7 with Good Love, and in 2025 her own Doof in the Park festival drew around 15,000 people in her home city.
+
+Our take: Laing proves hard house and trance can pull festival-sized crowds again without apologising for the bounce.
+
+Full story → hardmag.pt (link in bio)
+
+📸 KeyKing666, CC BY-SA 4.0, via Wikimedia Commons
+
+#hannahlaing #hardhouse #trance #doofinthepark #dundee
+```
+</details>
+
+Verificado: caption ok (522 chars, 5 hashtags, 1 mentions) · 5 slide(s) online · video online · story online · website article ok · Instagram accepted the post (with motion cover) · Instagram accepted the story · [ver no Instagram](https://www.instagram.com/hardmag.news/)
+
 ### sexta, 11/12, 12:03 · Almoço · 📤 publicado
 **gnration opens 2027 with Nídia & Marga Alfeirão** (news)
 
@@ -246,28 +246,4 @@ Source: @djmagofficial
 </details>
 
 Verificado: caption ok (463 chars, 5 hashtags, 1 mentions) · 2 slide(s) online · video online · story online · website article ok · Instagram accepted the post (with motion cover) · Instagram accepted the story · [ver no Instagram](https://www.instagram.com/hardmag.news/)
-
-### quarta, 09/12, 22:20 · Noite · 📤 publicado
-**Buraka's RIOT releases debut album Croma** (news)
-
-<img src="https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-12-09/2026-12-09-burakas-riot-releases-debut-album-croma-1.jpg" width="260"> <img src="https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-12-09/2026-12-09-burakas-riot-releases-debut-album-croma-2.jpg" width="130"> <img src="https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-12-09/2026-12-09-burakas-riot-releases-debut-album-croma-3.jpg" width="130"> <img src="https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-12-09/2026-12-09-burakas-riot-releases-debut-album-croma-4.jpg" width="130"> <img src="https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-12-09/2026-12-09-burakas-riot-releases-debut-album-croma-5.jpg" width="130">
-
-<details><summary>Legenda</summary>
-
-```
-Buraka Som Sistema's RIOT drops 'Croma', his first solo album.
-
-Ten tracks of afro house, dubstep and Brazilian funk on Mar Records, with Del Groove, Selma Uamusse and Supa Squad.
-
-Our take: After Buraka, Cool Train Crew and Metalheadz, a full album under Pité's own name feels overdue.
-
-Full story → hardmag.pt (link in bio)
-
-Source and photo: A Cabine
-
-#riot #burakasomsistema #afrohouse #drumandbass #lisbon
-```
-</details>
-
-Verificado: caption ok (410 chars, 5 hashtags, 0 mentions) · 5 slide(s) online · video online · story online · website article ok · Instagram accepted the post (with motion cover) · Instagram accepted the story · [ver no Instagram](https://www.instagram.com/hardmag.news/)
 
