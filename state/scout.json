@@ -1,42 +1,33 @@
 {
-  "lastRun": "2026-12-11T09:44:50.119Z",
-  "trends": "educação (200+), antónio lobo antunes (200+), jogos santa casa (200+), banco nacional da ucrânia (100+), luana lopes lara (200+), vladimir putin (1000+), futsal (5000+), samsung (200+), live nation (1000+), destino maior (200+)",
+  "lastRun": "2026-12-11T13:49:19.712Z",
+  "trends": "dean huijsen (200+), antonio silva (100+), antónio costa (100+), veículo elétrico (1000+), liga jovem da uefa (20000+), a7 (1000+), miguel veloso (200+), neemias queta (100+), fraude bancária (100+), dor (200+)",
   "stories": [
     {
-      "title": "Teksupport cofounder Rob Toma launches new nightlife brand and company",
-      "url": "https://ra.co/news/86567",
-      "source": "Resident Advisor",
-      "published": "2026-12-10T12:00:00",
-      "summary": "Rob Toma, cofounder of New York's Teksupport, has launched NO IDEA through his new company Workshop Live, with cofounder Uriel Marrache. It debuts on 1 January at Sony Hall with an all-night set from Dixon, and plans more than 150 shows across 2027. It is Toma's first venture since Teksupport stopped operating in November and began liquidation, after he and cofounder Mike Vitacco filed competing lawsuits over control of the company.",
+      "title": "Carl Cox celebrates 49 years in music",
+      "url": "https://weraveyou.com/2026/12/carl-cox-49-years-in-music/",
+      "source": "We Rave You",
+      "published": "2026-12-11T12:41:17.000Z",
+      "summary": "Carl Cox marked 49 years in music with an Instagram message to fans: \"Still curious, still creating, still dancing.\" He started as a mobile DJ at 15 in the late 1970s and ran a 15-year Tuesday residency at Space Ibiza. In November 2026 he received an OBE from Prince William at Windsor Castle, and he headlines North Fest 200 in Portrush, Northern Ireland, in May 2027.",
       "portugal": false,
-      "image": "https://static.ra.co/images/news/2026/mixcollage-09-dec-2026-06-13-pm-8927.jpg"
+      "image": "https://weraveyou.com/wp-content/uploads/2026/08/Carl-Cox-Press-2026-scaled.jpg"
     },
     {
-      "title": "Leipzig's Tanklager West site set for transformation into new cultural quarter",
-      "url": "https://ra.co/news/86569",
-      "source": "Resident Advisor",
-      "published": "2026-12-10T10:30:00",
-      "summary": "A former fuel depot at Plautstraße 41 in Leipzig, already home to the club ost:end, will become a cultural and creative quarter of about 10,000 square metres. The EU and the Free State of Saxony approved €733,000 to clean up the site, 77% of the €952,000 in eligible costs. Leipzig mayor Burkhard Jung called the privately driven project an important opportunity for the city's cultural infrastructure.",
+      "title": "LF SYSTEM are out of their record deal and now fully independent",
+      "url": "https://weraveyou.com/2026/12/lf-system-independent-out-of-record-deal/",
+      "source": "We Rave You",
+      "published": "2026-12-11T08:25:55.000Z",
+      "summary": "Scottish duo LF SYSTEM (Conor Larkman and Sean Finnigan) said on Instagram that they are out of their record deal and fully independent. They did not name the label. They said they had lost much of their creative freedom and can now release whatever they want, whenever they want. Their 2022 single 'Afraid To Feel' spent eight weeks at No. 1 in the UK, and Todd Edwards replied asking to finish a collaboration they started three years ago.",
       "portugal": false,
-      "image": "https://static.ra.co/images/news/2026/tanklager-west-garten.jpg"
+      "image": "https://weraveyou.com/wp-content/uploads/2025/02/LF-SYSTEM-Press-2025-scaled.jpg"
     },
     {
-      "title": "No Fun Fest to return after 18-year hiatus with Valencia edition",
-      "url": "https://ra.co/news/86570",
-      "source": "Resident Advisor",
-      "published": "2026-12-10T11:30:00",
-      "summary": "No Fun Fest, the New York noise and experimental festival run by Carlos Giffoni, returns after 18 years with an edition in Valencia, Spain, co-run with the Spanish club collective Dialektik. It runs 25-27 February at Rock City and 16 Toneladas. Acts include EYE, Aaron Dilloway, Iggor Calavera of Sepultura, The New Blockaders, Kassel Jaeger & Stephen O'Malley and Hijokaidan.",
+      "title": "Spotify cuts around 400 jobs in company-wide restructuring",
+      "url": "https://weraveyou.com/2026/12/spotify-cuts-400-jobs-restructuring/",
+      "source": "We Rave You",
+      "published": "2026-12-11T08:45:30.000Z",
+      "summary": "Spotify is cutting about 400 jobs, roughly 5% of its global workforce. The restructuring was announced to staff on 9 December by co-CEOs Alex Norström and Gustav Söderström, and about 250 more roles could go in 2027. The company will close its Netherlands office and reduce engineering in Germany. Talent will be concentrated in Stockholm, London, São Paulo, New York, Singapore and Los Angeles. The co-CEOs said the industry is going through its biggest shift since piracy and the move to mobile.",
       "portugal": false,
-      "image": "https://static.ra.co/images/news/2026/nofunfest.png"
-    },
-    {
-      "title": "Liverpool music hub, Studio Picnic, to close its doors in January",
-      "url": "https://ra.co/news/86560",
-      "source": "Resident Advisor",
-      "published": "2026-12-10T11:59",
-      "summary": "Studio Picnic, a Liverpool studio, online mix platform and grassroots electronic music hub, is closing after deciding not to apply for more funding. Since May 2025 it has produced more than 150 mixes and shows documenting Liverpool's underground scene. It is the latest in a series of closures hitting Liverpool's grassroots scene amid funding problems.",
-      "portugal": false,
-      "image": "https://static.ra.co/images/news/2026/studiopicnicliv.png"
+      "image": "https://weraveyou.com/wp-content/uploads/2020/03/Spotify.jpg"
     }
   ]
 }
