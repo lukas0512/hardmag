@@ -6085,7 +6085,7 @@
     "day": "2026-12-11",
     "slot": "pt-scene",
     "at": "2026-12-11T20:04:00.000Z",
-    "status": "ready",
+    "status": "expired",
     "preparedAt": "2026-12-11T12:34:38.243Z",
     "headline": "Day party or all-nighter?",
     "kind": "poll",
@@ -6142,14 +6142,14 @@
     "previewMsgId": 527,
     "previewFor": "2026-12-11T12:34:38.243Z",
     "previewAt": "2026-12-11T12:44:28.604Z",
-    "board": "new"
+    "board": "expired"
   },
   {
     "key": "2026-12-11-pt-night",
     "day": "2026-12-11",
     "slot": "pt-night",
     "at": "2026-12-11T22:24:00.000Z",
-    "status": "ready",
+    "status": "expired",
     "preparedAt": "2026-12-11T17:48:40.931Z",
     "headline": "L'Impératrice bring a DJ set to Casino Estoril",
     "kind": "news",
@@ -6239,7 +6239,7 @@
     "previewMsgId": 539,
     "previewFor": "2026-12-11T17:48:40.931Z",
     "previewAt": "2026-12-11T17:50:02.664Z",
-    "board": "new"
+    "board": "expired"
   },
   {
     "key": "2026-12-12-pt-news",
@@ -6327,6 +6327,10 @@
       "website article ok",
       "Instagram accepted the post (with motion cover)",
       "Instagram accepted the story"
-    ]
+    ],
+    "previewMsgId": 546,
+    "previewFor": "2026-12-12T03:06:08.250Z",
+    "previewAt": "2026-12-12T03:07:20.872Z",
+    "board": "new"
   }
 ]
