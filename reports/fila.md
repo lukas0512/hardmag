@@ -1,33 +1,61 @@
 # HARDMAG: fila de posts
 
-Atualizado sábado, 12/12, 03:06 (hora de Lisboa). Cada post é escrito, revisado pelo editor-chefe, renderizado e testado na API do Instagram até 2 dias antes do horário. No horário, só é publicado.
+Atualizado sábado, 12/12, 18:07 (hora de Lisboa). Cada post é escrito, revisado pelo editor-chefe, renderizado e testado na API do Instagram até 2 dias antes do horário. No horário, só é publicado.
 
-**Prontos:** 3 · **Horários ainda sem post (próximas 24 h):** sábado, 12/12, 12:10 Almoço, sábado, 12/12, 14:44 Artistas, sábado, 12/12, 19:58 Cena, sábado, 12/12, 22:18 Noite, domingo, 13/12, 09:03 Notícias PT, domingo, 13/12, 12:17 Almoço, domingo, 13/12, 15:04 Artistas, domingo, 13/12, 19:52 Cena, domingo, 13/12, 22:12 Noite
+**Prontos:** 2 · **Horários ainda sem post (próximas 24 h):** sábado, 12/12, 19:58 Cena, sábado, 12/12, 22:18 Noite, domingo, 13/12, 09:03 Notícias PT, domingo, 13/12, 12:17 Almoço, domingo, 13/12, 15:04 Artistas, domingo, 13/12, 19:52 Cena, domingo, 13/12, 22:12 Noite
 
 ## Próximos
-### sexta, 11/12, 20:04 · Cena · ✅ pronto
-**Day party or all-nighter?** (poll)
+### sábado, 12/12, 08:44 · Notícias PT · ✅ pronto
+**Jamie Jones goes solo on Hot Creations return** (news)
 
-<img src="https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-12-11/2026-12-11-poll-day-party-or-all-nighter-1.jpg" width="260">
+<img src="https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-12-12/2026-12-12-jamie-jones-goes-solo-on-hot-creations-return-1.jpg" width="260"> <img src="https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-12-12/2026-12-12-jamie-jones-goes-solo-on-hot-creations-return-2.jpg" width="130"> <img src="https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-12-12/2026-12-12-jamie-jones-goes-solo-on-hot-creations-return-3.jpg" width="130"> <img src="https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-12-12/2026-12-12-jamie-jones-goes-solo-on-hot-creations-return-4.jpg" width="130"> <img src="https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-12-12/2026-12-12-jamie-jones-goes-solo-on-hot-creations-return-5.jpg" width="130">
 
 <details><summary>Legenda</summary>
 
 ```
-December in Lisbon and Porto means indoor nights that run until sunrise. In spring the terraces and Sunday day parties come back. Same music, same pista, opposite clocks.
+Jamie Jones goes back to his own label alone: 'Shapeshifter' is out on Hot Creations.
 
-The case for day party: Sun, open air, friends who never make it past 3am, and you still sleep and work Monday.
-The case for all-nighter: The dark and the hours let a DJ build a long set and let the room really let go.
+Released December 11, it's his first 2026 single on the label he co-founded with Lee Foss in 2010, and it follows records with Emmanuel Jal and Camden Cox. The bass carries it. The vocal is just a few well-timed syllables.
 
-A: Day party
-B: All-nighter
+Our take: After a year of features, Jones sounds sharpest when the vocal shrinks to a few syllables and the bass does the talking.
 
-#hardmag #lisbon #porto #clubculture #techno #house
+Full story → hardmag.pt (link in bio)
+
+Source and photo: Magnetic Magazine
+
+#housemusic #jamiejones #hotcreations #newrelease #newmusic
 ```
 </details>
 
-Verificado: caption ok (472 chars, 6 hashtags, 0 mentions) · 1 slide(s) online · story online · website article ok · Instagram accepted the post · Instagram accepted the story
+Verificado: caption ok (578 chars, 5 hashtags, 0 mentions) · 5 slide(s) online · video online · story online · website article ok · Instagram accepted the post (with motion cover) · Instagram accepted the story
 
-### sexta, 11/12, 22:24 · Noite · ✅ pronto
+### sábado, 12/12, 14:44 · Artistas · ✅ pronto
+**Branko wires Lisbon to Cape Town and São Paulo** (spotlight)
+
+<img src="https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-12-12/2026-12-12-branko-wires-lisbon-to-cape-town-and-sao-paulo-1.jpg" width="260"> <img src="https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-12-12/2026-12-12-branko-wires-lisbon-to-cape-town-and-sao-paulo-2.jpg" width="130"> <img src="https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-12-12/2026-12-12-branko-wires-lisbon-to-cape-town-and-sao-paulo-3.jpg" width="130"> <img src="https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-12-12/2026-12-12-branko-wires-lisbon-to-cape-town-and-sao-paulo-4.jpg" width="130"> <img src="https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-12-12/2026-12-12-branko-wires-lisbon-to-cape-town-and-sao-paulo-5.jpg" width="130">
+
+<details><summary>Legenda</summary>
+
+```
+Buraka Som Sistema, M.I.A.'s AIM, the Eurovision 2018 interval in Lisbon: @brankoofficial did all three.
+
+The Portuguese DJ and producer, born João Barbosa, released his third solo album SOMA in March 2024, trailed by "Slide" with Jay Prince.
+
+Our take: Branko builds from a Lisbon label HQ and pulls global names: a better blueprint for the pista than copying Berlin.
+
+Full story → hardmag.pt (link in bio)
+
+📸 KingMak1, CC BY-SA 4.0, via Wikimedia Commons
+
+#branko #enchufada #burakasomsistema #lisbon #clubmusic #ntsradio
+```
+</details>
+
+Verificado: caption ok (524 chars, 6 hashtags, 1 mentions) · 5 slide(s) online · video online · story online · website article ok · Instagram accepted the post (with motion cover) · Instagram accepted the story
+
+
+## Recentes
+### sexta, 11/12, 22:24 · Noite · ⌛ expirou
 **L'Impératrice bring a DJ set to Casino Estoril** (news)
 
 <img src="https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-12-11/2026-12-11-limperatrice-bring-a-dj-set-to-casino-estoril-1.jpg" width="260"> <img src="https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-12-11/2026-12-11-limperatrice-bring-a-dj-set-to-casino-estoril-2.jpg" width="130"> <img src="https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-12-11/2026-12-11-limperatrice-bring-a-dj-set-to-casino-estoril-3.jpg" width="130"> <img src="https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-12-11/2026-12-11-limperatrice-bring-a-dj-set-to-casino-estoril-4.jpg" width="130"> <img src="https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-12-11/2026-12-11-limperatrice-bring-a-dj-set-to-casino-estoril-5.jpg" width="130">
@@ -54,32 +82,28 @@ Source: Notícias ao Minuto
 
 Verificado: caption ok (504 chars, 6 hashtags, 2 mentions) · 5 slide(s) online · video online · story online · website article ok · Instagram accepted the post (with motion cover) · Instagram accepted the story
 
-### sábado, 12/12, 08:44 · Notícias PT · ✅ pronto
-**Jamie Jones goes solo on Hot Creations return** (news)
+### sexta, 11/12, 20:04 · Cena · ⌛ expirou
+**Day party or all-nighter?** (poll)
 
-<img src="https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-12-12/2026-12-12-jamie-jones-goes-solo-on-hot-creations-return-1.jpg" width="260"> <img src="https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-12-12/2026-12-12-jamie-jones-goes-solo-on-hot-creations-return-2.jpg" width="130"> <img src="https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-12-12/2026-12-12-jamie-jones-goes-solo-on-hot-creations-return-3.jpg" width="130"> <img src="https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-12-12/2026-12-12-jamie-jones-goes-solo-on-hot-creations-return-4.jpg" width="130"> <img src="https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-12-12/2026-12-12-jamie-jones-goes-solo-on-hot-creations-return-5.jpg" width="130">
+<img src="https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-12-11/2026-12-11-poll-day-party-or-all-nighter-1.jpg" width="260">
 
 <details><summary>Legenda</summary>
 
 ```
-Jamie Jones goes back to his own label alone: 'Shapeshifter' is out on Hot Creations.
+December in Lisbon and Porto means indoor nights that run until sunrise. In spring the terraces and Sunday day parties come back. Same music, same pista, opposite clocks.
 
-Released December 11, it's his first 2026 single on the label he co-founded with Lee Foss in 2010, and it follows records with Emmanuel Jal and Camden Cox. The bass carries it. The vocal is just a few well-timed syllables.
+The case for day party: Sun, open air, friends who never make it past 3am, and you still sleep and work Monday.
+The case for all-nighter: The dark and the hours let a DJ build a long set and let the room really let go.
 
-Our take: After a year of features, Jones sounds sharpest when the vocal shrinks to a few syllables and the bass does the talking.
+A: Day party
+B: All-nighter
 
-Full story → hardmag.pt (link in bio)
-
-Source and photo: Magnetic Magazine
-
-#housemusic #jamiejones #hotcreations #newrelease #newmusic
+#hardmag #lisbon #porto #clubculture #techno #house
 ```
 </details>
 
-Verificado: caption ok (578 chars, 5 hashtags, 0 mentions) · 5 slide(s) online · video online · story online · website article ok · Instagram accepted the post (with motion cover) · Instagram accepted the story
+Verificado: caption ok (472 chars, 6 hashtags, 0 mentions) · 1 slide(s) online · story online · website article ok · Instagram accepted the post · Instagram accepted the story
 
-
-## Recentes
 ### sexta, 11/12, 15:05 · Artistas · 📤 publicado
 **Hannah Laing brings the doof home to Dundee** (spotlight)
 
@@ -224,53 +248,4 @@ Source and photo: Resident Advisor
 </details>
 
 Verificado: caption ok (521 chars, 6 hashtags, 0 mentions) · 2 slide(s) online · video online · story online · website article ok · Instagram accepted the post (with motion cover) · Instagram accepted the story · [ver no Instagram](https://www.instagram.com/hardmag.news/)
-
-### quinta, 10/12, 11:56 · Almoço · 📤 publicado
-**Charlotte de Witte started out as Raving George** (spotlight)
-
-<img src="https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-12-10/2026-12-10-charlotte-de-witte-started-out-as-raving-george-1.jpg" width="260"> <img src="https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-12-10/2026-12-10-charlotte-de-witte-started-out-as-raving-george-2.jpg" width="130"> <img src="https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-12-10/2026-12-10-charlotte-de-witte-started-out-as-raving-george-3.jpg" width="130"> <img src="https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-12-10/2026-12-10-charlotte-de-witte-started-out-as-raving-george-4.jpg" width="130"> <img src="https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-12-10/2026-12-10-charlotte-de-witte-started-out-as-raving-george-5.jpg" width="130">
-
-<details><summary>Legenda</summary>
-
-```
-Before @charlottedewittemusic, there was Raving George.
-
-The Belgian DJ played electro under that alias from her 2013 debut EP to get around preconceptions against female DJs, then switched to her real name and to techno in 2015.
-
-Our take: One of techno's biggest names began as a disguise, and that says plenty about the booth she walked into.
-
-Full story → hardmag.pt (link in bio)
-
-📸 Alan Overbeek, CC BY-SA 4.0, via Wikimedia Commons
-
-#charlottedewitte #techno #acidtechno #kntxt #belgiantechno
-```
-</details>
-
-Verificado: caption ok (500 chars, 5 hashtags, 1 mentions) · 5 slide(s) online · video online · story online · website article ok · Instagram accepted the post (with motion cover) · Instagram accepted the story · [ver no Instagram](https://www.instagram.com/hardmag.news/)
-
-### quinta, 10/12, 08:47 · Notícias PT · 📤 publicado
-**Pioneer Works faces boycott over Palantir party** (news)
-
-<img src="https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-12-10/2026-12-10-pioneer-works-faces-boycott-over-palantir-party-1.jpg" width="260"> <img src="https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-12-10/2026-12-10-pioneer-works-faces-boycott-over-palantir-party-2.jpg" width="130">
-
-<details><summary>Legenda</summary>
-
-```
-Artists are boycotting Brooklyn's Pioneer Works after it rented its space out for a Palantir party.
-
-The arts and culture centre is closed until further notice.
-
-Our take: Venue hire is never neutral anymore: Lisbon and Porto spaces renting to corporate clients should expect artists to notice.
-
-Full story → hardmag.pt (link in bio)
-
-Source: @djmagofficial
-📸 Eozsllim, CC BY-SA 3.0, via Wikimedia Commons
-
-#pioneerworks #brooklyn #clubculture #boycott #palantir
-```
-</details>
-
-Verificado: caption ok (463 chars, 5 hashtags, 1 mentions) · 2 slide(s) online · video online · story online · website article ok · Instagram accepted the post (with motion cover) · Instagram accepted the story · [ver no Instagram](https://www.instagram.com/hardmag.news/)
 
