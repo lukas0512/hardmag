@@ -5992,7 +5992,7 @@
     "day": "2026-12-12",
     "slot": "pt-news",
     "at": "2026-12-12T08:44:00.000Z",
-    "status": "ready",
+    "status": "expired",
     "preparedAt": "2026-12-12T03:06:08.250Z",
     "headline": "Jamie Jones goes solo on Hot Creations return",
     "kind": "news",
@@ -6077,7 +6077,7 @@
     "previewMsgId": 546,
     "previewFor": "2026-12-12T03:06:08.250Z",
     "previewAt": "2026-12-12T03:07:20.872Z",
-    "board": "new"
+    "board": "expired"
   },
   {
     "key": "2026-12-12-pt-artists",
@@ -6169,6 +6169,10 @@
       "website article ok",
       "Instagram accepted the post (with motion cover)",
       "Instagram accepted the story"
-    ]
+    ],
+    "previewMsgId": 555,
+    "previewFor": "2026-12-12T18:06:38.903Z",
+    "previewAt": "2026-12-12T18:08:09.905Z",
+    "board": "new"
   }
 ]
