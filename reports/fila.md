@@ -1,8 +1,8 @@
 # HARDMAG: fila de posts
 
-Atualizado sexta, 11/12, 17:49 (hora de Lisboa). Cada post é escrito, revisado pelo editor-chefe, renderizado e testado na API do Instagram até 2 dias antes do horário. No horário, só é publicado.
+Atualizado sábado, 12/12, 03:06 (hora de Lisboa). Cada post é escrito, revisado pelo editor-chefe, renderizado e testado na API do Instagram até 2 dias antes do horário. No horário, só é publicado.
 
-**Prontos:** 2 · **Horários ainda sem post (próximas 24 h):** sábado, 12/12, 08:44 Notícias PT, sábado, 12/12, 12:10 Almoço, sábado, 12/12, 14:44 Artistas, sábado, 12/12, 19:58 Cena, sábado, 12/12, 22:18 Noite
+**Prontos:** 3 · **Horários ainda sem post (próximas 24 h):** sábado, 12/12, 12:10 Almoço, sábado, 12/12, 14:44 Artistas, sábado, 12/12, 19:58 Cena, sábado, 12/12, 22:18 Noite, domingo, 13/12, 09:03 Notícias PT, domingo, 13/12, 12:17 Almoço, domingo, 13/12, 15:04 Artistas, domingo, 13/12, 19:52 Cena, domingo, 13/12, 22:12 Noite
 
 ## Próximos
 ### sexta, 11/12, 20:04 · Cena · ✅ pronto
@@ -53,6 +53,30 @@ Source: Notícias ao Minuto
 </details>
 
 Verificado: caption ok (504 chars, 6 hashtags, 2 mentions) · 5 slide(s) online · video online · story online · website article ok · Instagram accepted the post (with motion cover) · Instagram accepted the story
+
+### sábado, 12/12, 08:44 · Notícias PT · ✅ pronto
+**Jamie Jones goes solo on Hot Creations return** (news)
+
+<img src="https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-12-12/2026-12-12-jamie-jones-goes-solo-on-hot-creations-return-1.jpg" width="260"> <img src="https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-12-12/2026-12-12-jamie-jones-goes-solo-on-hot-creations-return-2.jpg" width="130"> <img src="https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-12-12/2026-12-12-jamie-jones-goes-solo-on-hot-creations-return-3.jpg" width="130"> <img src="https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-12-12/2026-12-12-jamie-jones-goes-solo-on-hot-creations-return-4.jpg" width="130"> <img src="https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-12-12/2026-12-12-jamie-jones-goes-solo-on-hot-creations-return-5.jpg" width="130">
+
+<details><summary>Legenda</summary>
+
+```
+Jamie Jones goes back to his own label alone: 'Shapeshifter' is out on Hot Creations.
+
+Released December 11, it's his first 2026 single on the label he co-founded with Lee Foss in 2010, and it follows records with Emmanuel Jal and Camden Cox. The bass carries it. The vocal is just a few well-timed syllables.
+
+Our take: After a year of features, Jones sounds sharpest when the vocal shrinks to a few syllables and the bass does the talking.
+
+Full story → hardmag.pt (link in bio)
+
+Source and photo: Magnetic Magazine
+
+#housemusic #jamiejones #hotcreations #newrelease #newmusic
+```
+</details>
+
+Verificado: caption ok (578 chars, 5 hashtags, 0 mentions) · 5 slide(s) online · video online · story online · website article ok · Instagram accepted the post (with motion cover) · Instagram accepted the story
 
 
 ## Recentes

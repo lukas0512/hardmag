@@ -1,7 +1,25 @@
 {
-  "lastRun": "2026-12-11T17:44:45.813Z",
-  "trends": "al-ittihad - al-ahli saudi (200+), mauricio pochettino (200+), 1.ª companhia (200+), saúde (200+), fórmula (100+), economia da rússia (200+), inglês (1000+), goleiro (200+), al kholood - al-hilal (500+), manuel antónio correia (5000+)",
+  "lastRun": "2026-12-12T02:57:59.535Z",
+  "trends": "netflix (200+), ufc 335 (100+), deontay wilder (100+), destino maior (500+), celtics - spurs (500+), vacina contra covid-19 (100+), câncer (200+), ethel caterham (500+), bournemouth (100+), tyson fury (2000+)",
   "stories": [
+    {
+      "title": "This week's new music: PAURRO, 1OO1O, xaviersobased",
+      "url": "https://ra.co/news/86577",
+      "source": "Resident Advisor",
+      "published": "2026-12-11T17:30",
+      "summary": "RA's weekly roundup of ten new music announcements, by Benny Sun. It includes Pi Electronics' experimental techno compilation New World, which features a posthumous track by Jamaica Suk, plus DMX Krew's 11-track electro-house collection Memo Time (due January 27, 2027). Also listed are Angelica Bess's house track \"FAR\" with Machinedrum and Daedelus, PAURRO's Baby Star EP with a BADSISTA remix, and Tempa Allstars Vol. 10.",
+      "portugal": false,
+      "image": "https://static.ra.co/images/news/2026/newmusic11dec.png"
+    },
+    {
+      "title": "Sexta-feira escassa: novos trabalhos de Mizzy Miles e Kid Cudi",
+      "url": "https://www.rimasebatidas.pt/sexta-feira-escassa-novos-trabalhos-de-mizzy-miles-e-kid-cudi/",
+      "source": "Rimas e Batidas",
+      "published": "2026-12-11T17:34:11.000Z",
+      "summary": "The Portuguese outlet's Friday release roundup is called \"escassa\" (thin) because the holiday slowdown produced fewer than ten releases. It leads with Portuguese producer Mizzy Miles' 18-track hip hop/R&B project Genesis404 and Kid Cudi's rave-influenced VISIONS IN THE NIGHT as RAGER, co-produced by Diplo, A-Trak and BURNS. It also notes FaltyDL's electronic album VEGA and Justice's GTA VI score.",
+      "portugal": true,
+      "image": "https://www.rimasebatidas.pt/wp-content/uploads/2026/12/mizzy-miles-1.jpeg"
+    },
     {
       "title": "Carl Cox celebrates 49 years in music",
       "url": "https://weraveyou.com/2026/12/carl-cox-49-years-in-music/",
