@@ -1,11 +1,30 @@
 # HARDMAG: fila de posts
 
-Atualizado domingo, 13/12, 18:44 (hora de Lisboa). Cada post é escrito, revisado pelo editor-chefe, renderizado e testado na API do Instagram até 2 dias antes do horário. No horário, só é publicado.
+Atualizado domingo, 13/12, 19:55 (hora de Lisboa). Cada post é escrito, revisado pelo editor-chefe, renderizado e testado na API do Instagram até 2 dias antes do horário. No horário, só é publicado.
 
-**Prontos:** 1 · **Horários ainda sem post (próximas 24 h):** segunda, 14/12, 08:41 Notícias PT, segunda, 14/12, 12:34 Almoço, segunda, 14/12, 15:14 Artistas, segunda, 14/12, 19:46 Cena, segunda, 14/12, 22:47 Noite
+**Prontos:** 0 · **Horários ainda sem post (próximas 24 h):** segunda, 14/12, 08:41 Notícias PT, segunda, 14/12, 12:34 Almoço, segunda, 14/12, 15:14 Artistas, segunda, 14/12, 19:46 Cena, segunda, 14/12, 22:47 Noite
 
 ## Próximos
-### domingo, 13/12, 19:52 · Cena · ✅ pronto
+_Nada na fila agora._
+
+## Recentes
+### domingo, 13/12, 22:12 · Noite · ⏭️ pulado
+**(no post: nothing cleared the bar, and today already has a poll)** (news)
+
+> Erro: nothing cleared the bar, and today already has a poll
+
+
+
+<details><summary>Legenda</summary>
+
+```
+
+```
+</details>
+
+Verificado: –
+
+### domingo, 13/12, 19:52 · Cena · 📤 publicado
 **Earplugs at the club: always or never?** (poll)
 
 <img src="https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-12-13/2026-12-13-poll-earplugs-or-not-1.jpg" width="260">
@@ -26,25 +45,7 @@ C: Never, full pressure
 ```
 </details>
 
-Verificado: caption ok (589 chars, 6 hashtags, 0 mentions) · 1 slide(s) online · story online · website article ok · Instagram accepted the post · Instagram accepted the story
-
-
-## Recentes
-### domingo, 13/12, 22:12 · Noite · ⏭️ pulado
-**(no post: nothing cleared the bar, and today already has a poll)** (news)
-
-> Erro: nothing cleared the bar, and today already has a poll
-
-
-
-<details><summary>Legenda</summary>
-
-```
-
-```
-</details>
-
-Verificado: –
+Verificado: caption ok (589 chars, 6 hashtags, 0 mentions) · 1 slide(s) online · story online · website article ok · Instagram accepted the post · Instagram accepted the story · [ver no Instagram](https://www.instagram.com/hardmag.news/)
 
 ### domingo, 13/12, 15:04 · Artistas · 📤 publicado
 **Jeff Mills leads Bloc's 20-hour London reunion** (news)
@@ -193,26 +194,4 @@ Source: Notícias ao Minuto
 </details>
 
 Verificado: caption ok (504 chars, 6 hashtags, 2 mentions) · 5 slide(s) online · video online · story online · website article ok · Instagram accepted the post (with motion cover) · Instagram accepted the story
-
-### sexta, 11/12, 20:04 · Cena · ⌛ expirou
-**Day party or all-nighter?** (poll)
-
-<img src="https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-12-11/2026-12-11-poll-day-party-or-all-nighter-1.jpg" width="260">
-
-<details><summary>Legenda</summary>
-
-```
-December in Lisbon and Porto means indoor nights that run until sunrise. In spring the terraces and Sunday day parties come back. Same music, same pista, opposite clocks.
-
-The case for day party: Sun, open air, friends who never make it past 3am, and you still sleep and work Monday.
-The case for all-nighter: The dark and the hours let a DJ build a long set and let the room really let go.
-
-A: Day party
-B: All-nighter
-
-#hardmag #lisbon #porto #clubculture #techno #house
-```
-</details>
-
-Verificado: caption ok (472 chars, 6 hashtags, 0 mentions) · 1 slide(s) online · story online · website article ok · Instagram accepted the post · Instagram accepted the story
 
