@@ -1,8 +1,8 @@
 # HARDMAG: fila de posts
 
-Atualizado domingo, 13/12, 18:02 (hora de Lisboa). Cada post é escrito, revisado pelo editor-chefe, renderizado e testado na API do Instagram até 2 dias antes do horário. No horário, só é publicado.
+Atualizado domingo, 13/12, 18:44 (hora de Lisboa). Cada post é escrito, revisado pelo editor-chefe, renderizado e testado na API do Instagram até 2 dias antes do horário. No horário, só é publicado.
 
-**Prontos:** 1 · **Horários ainda sem post (próximas 24 h):** domingo, 13/12, 22:12 Noite, segunda, 14/12, 08:41 Notícias PT, segunda, 14/12, 12:34 Almoço, segunda, 14/12, 15:14 Artistas, segunda, 14/12, 19:46 Cena, segunda, 14/12, 22:47 Noite
+**Prontos:** 1 · **Horários ainda sem post (próximas 24 h):** segunda, 14/12, 08:41 Notícias PT, segunda, 14/12, 12:34 Almoço, segunda, 14/12, 15:14 Artistas, segunda, 14/12, 19:46 Cena, segunda, 14/12, 22:47 Noite
 
 ## Próximos
 ### domingo, 13/12, 19:52 · Cena · ✅ pronto
@@ -30,6 +30,22 @@ Verificado: caption ok (589 chars, 6 hashtags, 0 mentions) · 1 slide(s) online 
 
 
 ## Recentes
+### domingo, 13/12, 22:12 · Noite · ⏭️ pulado
+**(no post: nothing cleared the bar, and today already has a poll)** (news)
+
+> Erro: nothing cleared the bar, and today already has a poll
+
+
+
+<details><summary>Legenda</summary>
+
+```
+
+```
+</details>
+
+Verificado: –
+
 ### domingo, 13/12, 15:04 · Artistas · 📤 publicado
 **Jeff Mills leads Bloc's 20-hour London reunion** (news)
 
@@ -199,28 +215,4 @@ B: All-nighter
 </details>
 
 Verificado: caption ok (472 chars, 6 hashtags, 0 mentions) · 1 slide(s) online · story online · website article ok · Instagram accepted the post · Instagram accepted the story
-
-### sexta, 11/12, 15:05 · Artistas · 📤 publicado
-**Hannah Laing brings the doof home to Dundee** (spotlight)
-
-<img src="https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-12-11/2026-12-11-hannah-laing-brings-the-doof-home-to-dundee-1.jpg" width="260"> <img src="https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-12-11/2026-12-11-hannah-laing-brings-the-doof-home-to-dundee-2.jpg" width="130"> <img src="https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-12-11/2026-12-11-hannah-laing-brings-the-doof-home-to-dundee-3.jpg" width="130"> <img src="https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-12-11/2026-12-11-hannah-laing-brings-the-doof-home-to-dundee-4.jpg" width="130"> <img src="https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-12-11/2026-12-11-hannah-laing-brings-the-doof-home-to-dundee-5.jpg" width="130">
-
-<details><summary>Legenda</summary>
-
-```
-@hannahlaingdj spent ten years as a dental nurse before a 2022 Creamfields set made her go full-time.
-
-The Dundee DJ has since scored a Platinum No. 7 with Good Love, and in 2025 her own Doof in the Park festival drew around 15,000 people in her home city.
-
-Our take: Laing proves hard house and trance can pull festival-sized crowds again without apologising for the bounce.
-
-Full story → hardmag.pt (link in bio)
-
-📸 KeyKing666, CC BY-SA 4.0, via Wikimedia Commons
-
-#hannahlaing #hardhouse #trance #doofinthepark #dundee
-```
-</details>
-
-Verificado: caption ok (522 chars, 5 hashtags, 1 mentions) · 5 slide(s) online · video online · story online · website article ok · Instagram accepted the post (with motion cover) · Instagram accepted the story · [ver no Instagram](https://www.instagram.com/hardmag.news/)
 
