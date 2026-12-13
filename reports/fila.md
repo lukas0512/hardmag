@@ -1,11 +1,34 @@
 # HARDMAG: fila de posts
 
-Atualizado domingo, 13/12, 09:26 (hora de Lisboa). Cada post é escrito, revisado pelo editor-chefe, renderizado e testado na API do Instagram até 2 dias antes do horário. No horário, só é publicado.
+Atualizado domingo, 13/12, 09:35 (hora de Lisboa). Cada post é escrito, revisado pelo editor-chefe, renderizado e testado na API do Instagram até 2 dias antes do horário. No horário, só é publicado.
 
-**Prontos:** 0 · **Horários ainda sem post (próximas 24 h):** domingo, 13/12, 12:17 Almoço, domingo, 13/12, 15:04 Artistas, domingo, 13/12, 19:52 Cena, domingo, 13/12, 22:12 Noite, segunda, 14/12, 08:41 Notícias PT, segunda, 14/12, 12:34 Almoço, segunda, 14/12, 15:14 Artistas, segunda, 14/12, 19:46 Cena, segunda, 14/12, 22:47 Noite
+**Prontos:** 1 · **Horários ainda sem post (próximas 24 h):** domingo, 13/12, 15:04 Artistas, domingo, 13/12, 19:52 Cena, domingo, 13/12, 22:12 Noite, segunda, 14/12, 08:41 Notícias PT, segunda, 14/12, 12:34 Almoço, segunda, 14/12, 15:14 Artistas, segunda, 14/12, 19:46 Cena, segunda, 14/12, 22:47 Noite
 
 ## Próximos
-_Nada na fila agora._
+### domingo, 13/12, 12:17 · Almoço · ✅ pronto
+**Peggy Gou named her record label Shoes** (spotlight)
+
+<img src="https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-12-13/2026-12-13-peggy-gou-named-her-record-label-shoes-1.jpg" width="260"> <img src="https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-12-13/2026-12-13-peggy-gou-named-her-record-label-shoes-2.jpg" width="130"> <img src="https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-12-13/2026-12-13-peggy-gou-named-her-record-label-shoes-3.jpg" width="130"> <img src="https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-12-13/2026-12-13-peggy-gou-named-her-record-label-shoes-4.jpg" width="130"> <img src="https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-12-13/2026-12-13-peggy-gou-named-her-record-label-shoes-5.jpg" width="130">
+
+<details><summary>Legenda</summary>
+
+```
+@peggygou_'s record label is literally called Shoes.
+
+She launched Gudu Records, Korean for "shoes", in March 2019 to give new artists better treatment than she got when she started. A month earlier she launched KIRIN, a fashion label backed by Virgil Abloh. Its name means "giraffe".
+
+Our take: Peggy Gou shows house can be playful and serious at once: fairy tales, fashion and trance samples all land on the same pista.
+
+Full story → hardmag.pt (link in bio)
+
+📸 DAVIDE GUIDONE, Public domain, via Wikimedia Commons
+
+#peggygou #housemusic #gudurecords #xlrecordings #didyouknow
+```
+</details>
+
+Verificado: caption ok (579 chars, 5 hashtags, 1 mentions) · 5 slide(s) online · video online · story online · website article ok · Instagram accepted the post (with motion cover) · Instagram accepted the story
+
 
 ## Recentes
 ### domingo, 13/12, 09:03 · Notícias PT · 📤 publicado

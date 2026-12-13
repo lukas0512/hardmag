@@ -6045,5 +6045,96 @@
     "board": "new",
     "igMediaId": "17914466943595624",
     "publishedAt": "2026-12-13T09:26:45.326Z"
+  },
+  {
+    "key": "2026-12-13-pt-midday",
+    "day": "2026-12-13",
+    "slot": "pt-midday",
+    "at": "2026-12-13T12:17:00.000Z",
+    "status": "ready",
+    "preparedAt": "2026-12-13T09:33:59.162Z",
+    "headline": "Peggy Gou named her record label Shoes",
+    "kind": "spotlight",
+    "urls": [
+      "https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-12-13/2026-12-13-peggy-gou-named-her-record-label-shoes-1.jpg",
+      "https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-12-13/2026-12-13-peggy-gou-named-her-record-label-shoes-2.jpg",
+      "https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-12-13/2026-12-13-peggy-gou-named-her-record-label-shoes-3.jpg",
+      "https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-12-13/2026-12-13-peggy-gou-named-her-record-label-shoes-4.jpg",
+      "https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-12-13/2026-12-13-peggy-gou-named-her-record-label-shoes-5.jpg"
+    ],
+    "videoUrl": "https://cdn.jsdelivr.net/gh/lukas0512/hardmag@media/media/2026-12-13/2026-12-13-peggy-gou-named-her-record-label-shoes-1.mp4",
+    "storyUrl": "https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-12-13/2026-12-13-peggy-gou-named-her-record-label-shoes-story.jpg",
+    "caption": "@peggygou_'s record label is literally called Shoes.\n\nShe launched Gudu Records, Korean for \"shoes\", in March 2019 to give new artists better treatment than she got when she started. A month earlier she launched KIRIN, a fashion label backed by Virgil Abloh. Its name means \"giraffe\".\n\nOur take: Peggy Gou shows house can be playful and serious at once: fairy tales, fashion and trance samples all land on the same pista.\n\nFull story → hardmag.pt (link in bio)\n\n📸 DAVIDE GUIDONE, Public domain, via Wikimedia Commons\n\n#peggygou #housemusic #gudurecords #xlrecordings #didyouknow",
+    "handles": [
+      "peggygou_"
+    ],
+    "article": {
+      "slug": "2026-12-13-peggy-gou-named-her-record-label-shoes",
+      "kicker": "DID YOU KNOW",
+      "headline": "Peggy Gou named her record label Shoes",
+      "highlight": [
+        "Peggy Gou"
+      ],
+      "standfirst": "Peggy Gou is Kim Min-ji, a Berlin-based South Korean DJ and producer born in Incheon in 1991, with a debut album on XL Recordings.",
+      "body": [
+        "Peggy Gou's independent record label, Gudu Records, is named after shoes. Gudu means \"shoes\" in Korean. She launched it in March 2019 and has said she wanted to give new artists better opportunities and treatment than she got at the start of her career.",
+        "That February she also launched KIRIN, Korean for \"giraffe\", a fashion label backed by Virgil Abloh under the New Guards Group. The fashion side goes back a long way. Born Kim Min-ji in Incheon in 1991, she was sent to London at 14 to study English. She later studied at the London College of Fashion, then worked as London correspondent editor for Harper's Bazaar Korea before moving to Berlin.",
+        "A friend from Korea taught her to DJ in 2009. Her first gig was at Cirque Le Soir in Soho, and she went on to play weekly at The Book Club in East London. She learned Ableton Live in 2013. Her first track, \"Hungboo\", is named after the hero of a Korean fairy tale.",
+        "Her recording debut came in January 2016 on Radio Slave's Rekids label. Her 2018 track \"It Makes You Forget (Itgehane)\" won Best Track at the AIM Independent Music Awards and was included on the FIFA 19 tracklist. In 2017 she became the first Korean DJ to play Berghain.",
+        "Her pop crossover started from a trance record. \"(It Goes Like) Nanana\", released through XL Recordings in June 2023, samples André Tanneberger's 1998 song \"9 PM (Till I Come)\". It was the lead single from her debut album I Hear You, released on 7 June 2024, which also includes \"I Believe In Love Again\" with Lenny Kravitz.",
+        "Gou plays more than a hundred gigs a year. Her festival dates include Primavera Sound in Portugal, Dekmantel, Sónar and Glastonbury."
+      ],
+      "source": "HARDMAG",
+      "sourceUrl": "https://www.instagram.com/peggygou_/",
+      "image": "https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-12-13/2026-12-13-peggy-gou-named-her-record-label-shoes-wiki.jpg",
+      "hashtags": [
+        "peggygou",
+        "housemusic",
+        "gudurecords",
+        "xlrecordings",
+        "didyouknow"
+      ],
+      "issue": 107,
+      "points": [
+        {
+          "title": "Harper's Bazaar Korea",
+          "text": "After studying at the London College of Fashion, she worked as London correspondent editor for Harper's Bazaar Korea. Then she moved to Berlin."
+        },
+        {
+          "title": "On FIFA 19",
+          "text": "\"It Makes You Forget (Itgehane)\" won Best Track at the 2018 AIM Independent Music Awards. It also ended up on the FIFA 19 tracklist."
+        },
+        {
+          "title": "A 1998 trance sample",
+          "text": "\"(It Goes Like) Nanana\" samples André Tanneberger's 1998 song \"9 PM (Till I Come)\". It was the lead single from her album I Hear You."
+        }
+      ],
+      "beat": "club",
+      "heat": 7,
+      "quality": {
+        "interest": 6,
+        "accuracy": 8,
+        "hook": 7
+      },
+      "slot": "pt-midday"
+    },
+    "posted": {
+      "id": "dyk-peggygou_-2026-12-13",
+      "url": "https://www.instagram.com/peggygou_/",
+      "title": "Peggy Gou named her record label Shoes",
+      "headline": "Peggy Gou named her record label Shoes",
+      "source": "HARDMAG",
+      "slug": "2026-12-13-peggy-gou-named-her-record-label-shoes"
+    },
+    "featured": "Peggy Gou",
+    "checks": [
+      "caption ok (579 chars, 5 hashtags, 1 mentions)",
+      "5 slide(s) online",
+      "video online",
+      "story online",
+      "website article ok",
+      "Instagram accepted the post (with motion cover)",
+      "Instagram accepted the story"
+    ]
   }
 ]
