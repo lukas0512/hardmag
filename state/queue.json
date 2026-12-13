@@ -6042,9 +6042,10 @@
     "previewMsgId": 562,
     "previewFor": "2026-12-13T07:44:29.638Z",
     "previewAt": "2026-12-13T07:45:43.980Z",
-    "board": "new",
+    "board": "posted link",
     "igMediaId": "17914466943595624",
-    "publishedAt": "2026-12-13T09:26:45.326Z"
+    "publishedAt": "2026-12-13T09:26:45.326Z",
+    "permalink": "https://www.instagram.com/p/Dg4jcq3D6sj/"
   },
   {
     "key": "2026-12-13-pt-midday",
@@ -6135,6 +6136,10 @@
       "website article ok",
       "Instagram accepted the post (with motion cover)",
       "Instagram accepted the story"
-    ]
+    ],
+    "previewMsgId": 569,
+    "previewFor": "2026-12-13T09:33:59.162Z",
+    "previewAt": "2026-12-13T09:35:11.705Z",
+    "board": "new"
   }
 ]
