@@ -5942,7 +5942,7 @@
     "day": "2026-12-12",
     "slot": "pt-artists",
     "at": "2026-12-12T14:44:00.000Z",
-    "status": "ready",
+    "status": "expired",
     "preparedAt": "2026-12-12T18:06:38.903Z",
     "headline": "Branko wires Lisbon to Cape Town and São Paulo",
     "kind": "spotlight",
@@ -6031,7 +6031,7 @@
     "previewMsgId": 555,
     "previewFor": "2026-12-12T18:06:38.903Z",
     "previewAt": "2026-12-12T18:08:09.905Z",
-    "board": "new"
+    "board": "expired"
   },
   {
     "key": "2026-12-13-pt-news",
@@ -6121,6 +6121,10 @@
       "website article ok",
       "Instagram accepted the post (with motion cover)",
       "Instagram accepted the story"
-    ]
+    ],
+    "previewMsgId": 562,
+    "previewFor": "2026-12-13T07:44:29.638Z",
+    "previewAt": "2026-12-13T07:45:43.980Z",
+    "board": "new"
   }
 ]
