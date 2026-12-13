@@ -1,8 +1,8 @@
 # HARDMAG: fila de posts
 
-Atualizado domingo, 13/12, 09:35 (hora de Lisboa). Cada post é escrito, revisado pelo editor-chefe, renderizado e testado na API do Instagram até 2 dias antes do horário. No horário, só é publicado.
+Atualizado domingo, 13/12, 09:59 (hora de Lisboa). Cada post é escrito, revisado pelo editor-chefe, renderizado e testado na API do Instagram até 2 dias antes do horário. No horário, só é publicado.
 
-**Prontos:** 1 · **Horários ainda sem post (próximas 24 h):** domingo, 13/12, 15:04 Artistas, domingo, 13/12, 19:52 Cena, domingo, 13/12, 22:12 Noite, segunda, 14/12, 08:41 Notícias PT, segunda, 14/12, 12:34 Almoço, segunda, 14/12, 15:14 Artistas, segunda, 14/12, 19:46 Cena, segunda, 14/12, 22:47 Noite
+**Prontos:** 2 · **Horários ainda sem post (próximas 24 h):** domingo, 13/12, 19:52 Cena, domingo, 13/12, 22:12 Noite, segunda, 14/12, 08:41 Notícias PT, segunda, 14/12, 12:34 Almoço, segunda, 14/12, 15:14 Artistas, segunda, 14/12, 19:46 Cena, segunda, 14/12, 22:47 Noite
 
 ## Próximos
 ### domingo, 13/12, 12:17 · Almoço · ✅ pronto
@@ -28,6 +28,31 @@ Full story → hardmag.pt (link in bio)
 </details>
 
 Verificado: caption ok (579 chars, 5 hashtags, 1 mentions) · 5 slide(s) online · video online · story online · website article ok · Instagram accepted the post (with motion cover) · Instagram accepted the story
+
+### domingo, 13/12, 15:04 · Artistas · ✅ pronto
+**Jeff Mills leads Bloc's 20-hour London reunion** (news)
+
+<img src="https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-12-13/2026-12-13-jeff-mills-leads-blocs-20-hour-london-reunion-1.jpg" width="260"> <img src="https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-12-13/2026-12-13-jeff-mills-leads-blocs-20-hour-london-reunion-2.jpg" width="130"> <img src="https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-12-13/2026-12-13-jeff-mills-leads-blocs-20-hour-london-reunion-3.jpg" width="130"> <img src="https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-12-13/2026-12-13-jeff-mills-leads-blocs-20-hour-london-reunion-4.jpg" width="130"> <img src="https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-12-13/2026-12-13-jeff-mills-leads-blocs-20-hour-london-reunion-5.jpg" width="130">
+
+<details><summary>Legenda</summary>
+
+```
+Jeff Mills leads Bloc's one-off 20-hour reunion in London.
+
+Surgeon and Regis reunite as British Murder Boys on the bill, with Egyptian Lover and LEFTFIELD, at The Cause in Docklands on 6 March 2027. It marks 20 years since the first Bloc Weekender.
+
+Our take: A 20-hour bill of Detroit, acid and British electro is the kind of all-dayer Lisbon could use more of.
+
+Full story → hardmag.pt (link in bio)
+
+Source: @attackmag
+📸 Basic Sounds, CC BY-SA 2.0, via Wikimedia Commons
+
+#bloc #jeffmills #britishmurderboys #electro #acidhouse #techno
+```
+</details>
+
+Verificado: caption ok (540 chars, 6 hashtags, 1 mentions) · 5 slide(s) online · video online · story online · website article ok · Instagram accepted the post (with motion cover) · Instagram accepted the story
 
 
 ## Recentes

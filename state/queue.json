@@ -6141,5 +6141,94 @@
     "previewFor": "2026-12-13T09:33:59.162Z",
     "previewAt": "2026-12-13T09:35:11.705Z",
     "board": "new"
+  },
+  {
+    "key": "2026-12-13-pt-artists",
+    "day": "2026-12-13",
+    "slot": "pt-artists",
+    "at": "2026-12-13T15:04:00.000Z",
+    "status": "ready",
+    "preparedAt": "2026-12-13T09:58:47.033Z",
+    "headline": "Jeff Mills leads Bloc's 20-hour London reunion",
+    "kind": "news",
+    "urls": [
+      "https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-12-13/2026-12-13-jeff-mills-leads-blocs-20-hour-london-reunion-1.jpg",
+      "https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-12-13/2026-12-13-jeff-mills-leads-blocs-20-hour-london-reunion-2.jpg",
+      "https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-12-13/2026-12-13-jeff-mills-leads-blocs-20-hour-london-reunion-3.jpg",
+      "https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-12-13/2026-12-13-jeff-mills-leads-blocs-20-hour-london-reunion-4.jpg",
+      "https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-12-13/2026-12-13-jeff-mills-leads-blocs-20-hour-london-reunion-5.jpg"
+    ],
+    "videoUrl": "https://cdn.jsdelivr.net/gh/lukas0512/hardmag@media/media/2026-12-13/2026-12-13-jeff-mills-leads-blocs-20-hour-london-reunion-1.mp4",
+    "storyUrl": "https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-12-13/2026-12-13-jeff-mills-leads-blocs-20-hour-london-reunion-story.jpg",
+    "caption": "Jeff Mills leads Bloc's one-off 20-hour reunion in London.\n\nSurgeon and Regis reunite as British Murder Boys on the bill, with Egyptian Lover and LEFTFIELD, at The Cause in Docklands on 6 March 2027. It marks 20 years since the first Bloc Weekender.\n\nOur take: A 20-hour bill of Detroit, acid and British electro is the kind of all-dayer Lisbon could use more of.\n\nFull story → hardmag.pt (link in bio)\n\nSource: @attackmag\n📸 Basic Sounds, CC BY-SA 2.0, via Wikimedia Commons\n\n#bloc #jeffmills #britishmurderboys #electro #acidhouse #techno",
+    "handles": [],
+    "article": {
+      "slug": "2026-12-13-jeff-mills-leads-blocs-20-hour-london-reunion",
+      "kicker": "LINEUP",
+      "headline": "Jeff Mills leads Bloc's 20-hour London reunion",
+      "highlight": [
+        "Jeff Mills"
+      ],
+      "standfirst": "Bloc marks 20 years with a one-off reunion at The Cause in London's Docklands on Saturday 6 March 2027, noon to 8am.",
+      "body": [
+        "Bloc, the UK electro, acid and techno institution, is coming back once more. Its 20th anniversary reunion runs for 20 hours at The Cause in London's Docklands on Saturday 6 March 2027, from 12 pm to 8 am. The lineup is complete except for one special guest still to be announced.",
+        "Jeff Mills leads the bill. He has played more headline sets for Bloc than any other artist. LEFTFIELD make their first Bloc appearance, with Neil Barnes playing a DJ set. Egyptian Lover brings his 808 for a rare live set, Tama Sumo & Lakuti are on, and Surgeon and Regis reunite as British Murder Boys.",
+        "The final additions push the live side further. A Guy Called Gerald plays live, a link to early Manchester acid house. Radioactive Man brings a live A/V show and Anthony Rother a hybrid set, covering UK and German electro. Ceephax Acid Crew plays live and Jane Fitz takes the sunrise slot. Steve Davis returns with long-time collaborator Kavus Torabi, and DJ Storm b2b Tasha, Miss Djax, Blasha & Allatt, Naina and Tia Cousins are confirmed too.",
+        "George Hull and Alex Benson founded Bloc in 2007, with the first Bloc Weekender at Pontins Hemsby in Norfolk, before moving to Butlin's Minehead. The 2012 move to London Pleasure Gardens was shut down on opening night over crowd safety fears. The pair later ran their own Bloc venue on Autumn Street in Hackney Wick for eight years. They call March a single reunion, not a revival of the festival.",
+        "Matt Black of Coldcut and Pirate TV handles visuals, Telepathic Fish hosts a chill-out room and the Bloc Store sells records plus the first official merch in ten years. More than 1,000 people signed up on the afternoon the event went on sale."
+      ],
+      "source": "Attack Magazine",
+      "sourceUrl": "https://www.attackmagazine.com/news/jeff-mills-leftfield-egyptian-lover-lead-blocs-return/",
+      "image": "https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-12-13/2026-12-13-jeff-mills-leads-blocs-20-hour-london-reunion-wiki.jpg",
+      "hashtags": [
+        "bloc",
+        "jeffmills",
+        "britishmurderboys",
+        "electro",
+        "acidhouse",
+        "techno"
+      ],
+      "issue": 108,
+      "points": [
+        {
+          "title": "Since 2007",
+          "text": "George Hull and Alex Benson started Bloc at Pontins Hemsby, then Butlin's Minehead. The 2012 London Pleasure Gardens edition was shut down on opening night over crowd safety."
+        },
+        {
+          "title": "1,000+ in an afternoon",
+          "text": "More than 1,000 people signed up the afternoon the event went on sale. The organisers call it a single reunion, not a festival revival."
+        },
+        {
+          "title": "British Murder Boys return",
+          "text": "Surgeon and Regis reunite as British Murder Boys, and Steve Davis returns alongside long-time collaborator Kavus Torabi."
+        }
+      ],
+      "beat": "tech",
+      "heat": 6,
+      "quality": {
+        "interest": 7,
+        "accuracy": 10,
+        "hook": 7
+      },
+      "slot": "pt-artists"
+    },
+    "posted": {
+      "id": "82417fdf9656",
+      "url": "https://www.attackmagazine.com/news/jeff-mills-leftfield-egyptian-lover-lead-blocs-return/",
+      "title": "Jeff Mills, LEFTFIELD & Egyptian Lover Lead Bloc’s Return",
+      "headline": "Jeff Mills leads Bloc's 20-hour London reunion",
+      "source": "Attack Magazine",
+      "slug": "2026-12-13-jeff-mills-leads-blocs-20-hour-london-reunion"
+    },
+    "storyAt": "2026-12-12T21:25:45.000Z",
+    "checks": [
+      "caption ok (540 chars, 6 hashtags, 1 mentions)",
+      "5 slide(s) online",
+      "video online",
+      "story online",
+      "website article ok",
+      "Instagram accepted the post (with motion cover)",
+      "Instagram accepted the story"
+    ]
   }
 ]
