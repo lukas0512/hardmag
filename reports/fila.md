@@ -1,34 +1,10 @@
 # HARDMAG: fila de posts
 
-Atualizado sábado, 12/12, 18:07 (hora de Lisboa). Cada post é escrito, revisado pelo editor-chefe, renderizado e testado na API do Instagram até 2 dias antes do horário. No horário, só é publicado.
+Atualizado domingo, 13/12, 07:45 (hora de Lisboa). Cada post é escrito, revisado pelo editor-chefe, renderizado e testado na API do Instagram até 2 dias antes do horário. No horário, só é publicado.
 
-**Prontos:** 2 · **Horários ainda sem post (próximas 24 h):** sábado, 12/12, 19:58 Cena, sábado, 12/12, 22:18 Noite, domingo, 13/12, 09:03 Notícias PT, domingo, 13/12, 12:17 Almoço, domingo, 13/12, 15:04 Artistas, domingo, 13/12, 19:52 Cena, domingo, 13/12, 22:12 Noite
+**Prontos:** 2 · **Horários ainda sem post (próximas 24 h):** domingo, 13/12, 12:17 Almoço, domingo, 13/12, 15:04 Artistas, domingo, 13/12, 19:52 Cena, domingo, 13/12, 22:12 Noite, segunda, 14/12, 08:41 Notícias PT, segunda, 14/12, 12:34 Almoço, segunda, 14/12, 15:14 Artistas, segunda, 14/12, 19:46 Cena, segunda, 14/12, 22:47 Noite
 
 ## Próximos
-### sábado, 12/12, 08:44 · Notícias PT · ✅ pronto
-**Jamie Jones goes solo on Hot Creations return** (news)
-
-<img src="https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-12-12/2026-12-12-jamie-jones-goes-solo-on-hot-creations-return-1.jpg" width="260"> <img src="https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-12-12/2026-12-12-jamie-jones-goes-solo-on-hot-creations-return-2.jpg" width="130"> <img src="https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-12-12/2026-12-12-jamie-jones-goes-solo-on-hot-creations-return-3.jpg" width="130"> <img src="https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-12-12/2026-12-12-jamie-jones-goes-solo-on-hot-creations-return-4.jpg" width="130"> <img src="https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-12-12/2026-12-12-jamie-jones-goes-solo-on-hot-creations-return-5.jpg" width="130">
-
-<details><summary>Legenda</summary>
-
-```
-Jamie Jones goes back to his own label alone: 'Shapeshifter' is out on Hot Creations.
-
-Released December 11, it's his first 2026 single on the label he co-founded with Lee Foss in 2010, and it follows records with Emmanuel Jal and Camden Cox. The bass carries it. The vocal is just a few well-timed syllables.
-
-Our take: After a year of features, Jones sounds sharpest when the vocal shrinks to a few syllables and the bass does the talking.
-
-Full story → hardmag.pt (link in bio)
-
-Source and photo: Magnetic Magazine
-
-#housemusic #jamiejones #hotcreations #newrelease #newmusic
-```
-</details>
-
-Verificado: caption ok (578 chars, 5 hashtags, 0 mentions) · 5 slide(s) online · video online · story online · website article ok · Instagram accepted the post (with motion cover) · Instagram accepted the story
-
 ### sábado, 12/12, 14:44 · Artistas · ✅ pronto
 **Branko wires Lisbon to Cape Town and São Paulo** (spotlight)
 
@@ -53,8 +29,56 @@ Full story → hardmag.pt (link in bio)
 
 Verificado: caption ok (524 chars, 6 hashtags, 1 mentions) · 5 slide(s) online · video online · story online · website article ok · Instagram accepted the post (with motion cover) · Instagram accepted the story
 
+### domingo, 13/12, 09:03 · Notícias PT · ✅ pronto
+**Moderat unveil phone-free BLACKBLOCK in Berlin** (news)
+
+<img src="https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-12-13/2026-12-13-moderat-unveil-phone-free-blackblock-in-berlin-1.jpg" width="260"> <img src="https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-12-13/2026-12-13-moderat-unveil-phone-free-blackblock-in-berlin-2.jpg" width="130"> <img src="https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-12-13/2026-12-13-moderat-unveil-phone-free-blackblock-in-berlin-3.jpg" width="130"> <img src="https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-12-13/2026-12-13-moderat-unveil-phone-free-blackblock-in-berlin-4.jpg" width="130"> <img src="https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-12-13/2026-12-13-moderat-unveil-phone-free-blackblock-in-berlin-5.jpg" width="130">
+
+<details><summary>Legenda</summary>
+
+```
+2,000 people a night, one black box, zero phones.
+
+Moderat, the trio of Apparat and Modeselektor, come back together for BLACKBLOCK, the live format that opens their fifth creative chapter. Five Berlin shows on 1, 2, 3, 8 and 9 October 2027, each with a new set written for the room.
+
+Our take: If Moderat can make a phone-free room work at 2,000 a night, Portuguese promoters have run out of excuses.
+
+Full story → hardmag.pt (link in bio)
+
+Source and photo: @electronicgroove
+
+#moderat #modeselektor #apparat #berlin #phonefree #livemusic
+```
+</details>
+
+Verificado: caption ok (540 chars, 6 hashtags, 1 mentions) · 5 slide(s) online · video online · story online · website article ok · Instagram accepted the post (with motion cover) · Instagram accepted the story
+
 
 ## Recentes
+### sábado, 12/12, 08:44 · Notícias PT · ⌛ expirou
+**Jamie Jones goes solo on Hot Creations return** (news)
+
+<img src="https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-12-12/2026-12-12-jamie-jones-goes-solo-on-hot-creations-return-1.jpg" width="260"> <img src="https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-12-12/2026-12-12-jamie-jones-goes-solo-on-hot-creations-return-2.jpg" width="130"> <img src="https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-12-12/2026-12-12-jamie-jones-goes-solo-on-hot-creations-return-3.jpg" width="130"> <img src="https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-12-12/2026-12-12-jamie-jones-goes-solo-on-hot-creations-return-4.jpg" width="130"> <img src="https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-12-12/2026-12-12-jamie-jones-goes-solo-on-hot-creations-return-5.jpg" width="130">
+
+<details><summary>Legenda</summary>
+
+```
+Jamie Jones goes back to his own label alone: 'Shapeshifter' is out on Hot Creations.
+
+Released December 11, it's his first 2026 single on the label he co-founded with Lee Foss in 2010, and it follows records with Emmanuel Jal and Camden Cox. The bass carries it. The vocal is just a few well-timed syllables.
+
+Our take: After a year of features, Jones sounds sharpest when the vocal shrinks to a few syllables and the bass does the talking.
+
+Full story → hardmag.pt (link in bio)
+
+Source and photo: Magnetic Magazine
+
+#housemusic #jamiejones #hotcreations #newrelease #newmusic
+```
+</details>
+
+Verificado: caption ok (578 chars, 5 hashtags, 0 mentions) · 5 slide(s) online · video online · story online · website article ok · Instagram accepted the post (with motion cover) · Instagram accepted the story
+
 ### sexta, 11/12, 22:24 · Noite · ⌛ expirou
 **L'Impératrice bring a DJ set to Casino Estoril** (news)
 
@@ -224,28 +248,4 @@ Source and photo: @comunidadeculturaearte
 </details>
 
 Verificado: caption ok (478 chars, 6 hashtags, 1 mentions) · 4 slide(s) online · video online · story online · website article ok · Instagram accepted the post (with motion cover) · Instagram accepted the story · [ver no Instagram](https://www.instagram.com/hardmag.news/)
-
-### quinta, 10/12, 14:45 · Artistas · 📤 publicado
-**Open Channels takes over a former nuclear plant** (news)
-
-<img src="https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-12-10/2026-12-10-open-channels-takes-over-a-former-nuclear-plant-1.jpg" width="260"> <img src="https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-12-10/2026-12-10-open-channels-takes-over-a-former-nuclear-plant-2.jpg" width="130">
-
-<details><summary>Legenda</summary>
-
-```
-A former nuclear power plant on the German-Dutch border is getting a 24-hour festival.
-
-Open Channels runs 13 to 15 August at Wunderland Kalkar: 3,500 capacity, five stages. DVS1, Dutch collective Brandwerk and the recently closed Munich club BLITZ host the first stages.
-
-Our take: A small festival with DVS1, BLITZ and a Dekmantel veteran behind it is worth the flight from Lisbon.
-
-Full story → hardmag.pt (link in bio)
-
-Source and photo: Resident Advisor
-
-#openchannels #techno #dvs1 #blitzmunich #festival #brandwerk
-```
-</details>
-
-Verificado: caption ok (521 chars, 6 hashtags, 0 mentions) · 2 slide(s) online · video online · story online · website article ok · Instagram accepted the post (with motion cover) · Instagram accepted the story · [ver no Instagram](https://www.instagram.com/hardmag.news/)
 
