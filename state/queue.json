@@ -5938,5 +5938,66 @@
     "board": "new",
     "igMediaId": "18118215218624667",
     "publishedAt": "2026-12-13T17:59:45.521Z"
+  },
+  {
+    "key": "2026-12-13-pt-scene",
+    "day": "2026-12-13",
+    "slot": "pt-scene",
+    "at": "2026-12-13T19:52:00.000Z",
+    "status": "ready",
+    "preparedAt": "2026-12-13T18:02:30.565Z",
+    "headline": "Earplugs at the club: always or never?",
+    "kind": "poll",
+    "urls": [
+      "https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-12-13/2026-12-13-poll-earplugs-or-not-1.jpg"
+    ],
+    "storyUrl": "https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-12-13/2026-12-13-poll-earplugs-or-not-story.jpg",
+    "caption": "The WHO's 2022 safe-listening standard for venues caps sound at 100 dB, averaged over 15 minutes. Standing right next to a club stack can push you well past that.\n\nThe case for earplugs: Tinnitus doesn't go away, and filtered plugs lower the volume without killing the detail, so you still hear every hi-hat.\nThe case for no earplugs: Club sound is built to hit at full pressure, and plugs flatten the room and put a filter between you and the pista.\n\nA: Always, every night\nB: Only by the speakers\nC: Never, full pressure\n\n#hardmag #clubculture #techno #house #earplugs #hearingprotection",
+    "handles": [],
+    "article": {
+      "slug": "2026-12-13-poll-earplugs-or-not",
+      "kicker": "COMMUNITY POLL",
+      "headline": "Earplugs at the club: always or never?",
+      "highlight": [],
+      "standfirst": "The WHO's 2022 safe-listening standard for venues caps sound at 100 dB, averaged over 15 minutes. Standing right next to a club stack can push you well past that.\n\nThe case for earplugs: Tinnitus doesn't go away, and filtered plugs lower the volume without killing the detail, so you still hear every hi-hat.\nThe case for no earplugs: Club sound is built to hit at full pressure, and plugs flatten the room and put a filter between you and the pista.",
+      "body": [
+        "The WHO's 2022 safe-listening standard for venues caps sound at 100 dB, averaged over 15 minutes. Standing right next to a club stack can push you well past that.\n\nThe case for earplugs: Tinnitus doesn't go away, and filtered plugs lower the volume without killing the detail, so you still hear every hi-hat.\nThe case for no earplugs: Club sound is built to hit at full pressure, and plugs flatten the room and put a filter between you and the pista.",
+        "A: Always, every night",
+        "B: Only by the speakers",
+        "C: Never, full pressure"
+      ],
+      "source": "HARDMAG",
+      "sourceUrl": "https://www.instagram.com/hardmag.news/",
+      "hashtags": [
+        "#HARDMAG",
+        "#clubculture",
+        "#techno",
+        "#house",
+        "#earplugs",
+        "#hearingprotection",
+        "#Lisboa",
+        "#Porto",
+        "#ravers"
+      ],
+      "issue": 108,
+      "beat": "pt",
+      "slot": "poll"
+    },
+    "posted": {
+      "id": "poll-2026-12-13",
+      "url": "https://hardmag.pt/news/2026-12-13-poll-earplugs-or-not/",
+      "title": "Earplugs at the club: always or never?",
+      "headline": "Earplugs at the club: always or never?",
+      "source": "HARDMAG",
+      "slug": "2026-12-13-poll-earplugs-or-not"
+    },
+    "checks": [
+      "caption ok (589 chars, 6 hashtags, 0 mentions)",
+      "1 slide(s) online",
+      "story online",
+      "website article ok",
+      "Instagram accepted the post",
+      "Instagram accepted the story"
+    ]
   }
 ]

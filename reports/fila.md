@@ -1,11 +1,33 @@
 # HARDMAG: fila de posts
 
-Atualizado domingo, 13/12, 17:59 (hora de Lisboa). Cada post é escrito, revisado pelo editor-chefe, renderizado e testado na API do Instagram até 2 dias antes do horário. No horário, só é publicado.
+Atualizado domingo, 13/12, 18:02 (hora de Lisboa). Cada post é escrito, revisado pelo editor-chefe, renderizado e testado na API do Instagram até 2 dias antes do horário. No horário, só é publicado.
 
-**Prontos:** 0 · **Horários ainda sem post (próximas 24 h):** domingo, 13/12, 19:52 Cena, domingo, 13/12, 22:12 Noite, segunda, 14/12, 08:41 Notícias PT, segunda, 14/12, 12:34 Almoço, segunda, 14/12, 15:14 Artistas, segunda, 14/12, 19:46 Cena, segunda, 14/12, 22:47 Noite
+**Prontos:** 1 · **Horários ainda sem post (próximas 24 h):** domingo, 13/12, 22:12 Noite, segunda, 14/12, 08:41 Notícias PT, segunda, 14/12, 12:34 Almoço, segunda, 14/12, 15:14 Artistas, segunda, 14/12, 19:46 Cena, segunda, 14/12, 22:47 Noite
 
 ## Próximos
-_Nada na fila agora._
+### domingo, 13/12, 19:52 · Cena · ✅ pronto
+**Earplugs at the club: always or never?** (poll)
+
+<img src="https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-12-13/2026-12-13-poll-earplugs-or-not-1.jpg" width="260">
+
+<details><summary>Legenda</summary>
+
+```
+The WHO's 2022 safe-listening standard for venues caps sound at 100 dB, averaged over 15 minutes. Standing right next to a club stack can push you well past that.
+
+The case for earplugs: Tinnitus doesn't go away, and filtered plugs lower the volume without killing the detail, so you still hear every hi-hat.
+The case for no earplugs: Club sound is built to hit at full pressure, and plugs flatten the room and put a filter between you and the pista.
+
+A: Always, every night
+B: Only by the speakers
+C: Never, full pressure
+
+#hardmag #clubculture #techno #house #earplugs #hearingprotection
+```
+</details>
+
+Verificado: caption ok (589 chars, 6 hashtags, 0 mentions) · 1 slide(s) online · story online · website article ok · Instagram accepted the post · Instagram accepted the story
+
 
 ## Recentes
 ### domingo, 13/12, 15:04 · Artistas · 📤 publicado
