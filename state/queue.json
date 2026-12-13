@@ -5842,7 +5842,7 @@
     "previewMsgId": 569,
     "previewFor": "2026-12-13T09:33:59.162Z",
     "previewAt": "2026-12-13T09:35:11.705Z",
-    "board": "new"
+    "board": "expired"
   },
   {
     "key": "2026-12-13-pt-artists",
@@ -5935,9 +5935,10 @@
     "previewMsgId": 575,
     "previewFor": "2026-12-13T09:58:47.033Z",
     "previewAt": "2026-12-13T10:00:01.693Z",
-    "board": "new",
+    "board": "posted link",
     "igMediaId": "18118215218624667",
-    "publishedAt": "2026-12-13T17:59:45.521Z"
+    "publishedAt": "2026-12-13T17:59:45.521Z",
+    "permalink": "https://www.instagram.com/p/Dg5eJwKAsC2/"
   },
   {
     "key": "2026-12-13-pt-scene",
@@ -5998,6 +5999,10 @@
       "website article ok",
       "Instagram accepted the post",
       "Instagram accepted the story"
-    ]
+    ],
+    "previewMsgId": 578,
+    "previewFor": "2026-12-13T18:02:30.565Z",
+    "previewAt": "2026-12-13T18:02:47.065Z",
+    "board": "new"
   }
 ]
