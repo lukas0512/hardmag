@@ -1,244 +1,5 @@
 [
   {
-    "key": "2026-11-29-pt-midday",
-    "day": "2026-11-29",
-    "slot": "pt-midday",
-    "at": "2026-11-29T12:02:00.000Z",
-    "status": "posted",
-    "preparedAt": "2026-11-29T04:17:51.862Z",
-    "headline": "Joana Vasconcelos used to work the door at Lux",
-    "kind": "news",
-    "urls": [
-      "https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-11-29/2026-11-29-joana-vasconcelos-used-to-work-the-door-at-lux-1.jpg",
-      "https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-11-29/2026-11-29-joana-vasconcelos-used-to-work-the-door-at-lux-2.jpg",
-      "https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-11-29/2026-11-29-joana-vasconcelos-used-to-work-the-door-at-lux-3.jpg",
-      "https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-11-29/2026-11-29-joana-vasconcelos-used-to-work-the-door-at-lux-4.jpg",
-      "https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-11-29/2026-11-29-joana-vasconcelos-used-to-work-the-door-at-lux-5.jpg"
-    ],
-    "videoUrl": "https://cdn.jsdelivr.net/gh/lukas0512/hardmag@media/media/2026-11-29/2026-11-29-joana-vasconcelos-used-to-work-the-door-at-lux-1.mp4",
-    "storyUrl": "https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-11-29/2026-11-29-joana-vasconcelos-used-to-work-the-door-at-lux-story.jpg",
-    "caption": "Before the 45 to 48 exhibitions a year, Joana Vasconcelos worked the door at @luxfragil.\n\nShe took the job to pay the bills and fund her first pieces, and Manuel Reis picked her for her karate. On Alta Definição she recalled one particularly dangerous night around 6am: a very drunk woman, a smashed bottle, and everyone else had already tried to get her out. Vasconcelos talked her down (\"the sun is outside, we all need to go home\"), took her free hand and walked her out.\n\nHARDMAG's take: Reis put a future major artist on his door team, and later brought her back to show her work. At Lux the art and the noite were never far apart.\n\nFull story → hardmag.pt/news/2026-11-29-joana-vasconcelos-used-to-work-the-door-at-lux/ (link in bio)\n\nSource: Dioguinho\n📸 via Dioguinho\n\n#luxfragil #lisboa #clubculture #nightlife #joanavasconcelos",
-    "handles": [
-      "luxfragil"
-    ],
-    "article": {
-      "slug": "2026-11-29-joana-vasconcelos-used-to-work-the-door-at-lux",
-      "kicker": "CLUB CULTURE",
-      "headline": "Joana Vasconcelos used to work the door at Lux",
-      "highlight": [
-        "Joana Vasconcelos"
-      ],
-      "standfirst": "Before she became one of contemporary art's biggest international names, Joana Vasconcelos took on extra work to pay the bills and fund her first pieces. One job was two and a half years on the security team at Lux in Lisbon.",
-      "body": [
-        "Joana Vasconcelos is one of the biggest international names in contemporary art and now does 45 to 48 exhibitions a year. Before that she had to take on extra work to pay the bills and fund her first pieces, and one of those jobs was two and a half years on the security team at Lux in Lisbon.",
-        "She told Daniel Oliveira on Alta Definição on Saturday 28 November that Manuel Reis invited her because of her martial arts background. \"Well, at least she knows how to defend herself,\" she remembered him saying.",
-        "That background ran deep. She started karate at eight with friends from her neighbourhood, trained for 30 years and reached 3rd dan. \"At one point I really thought my life could have been going to Shaolin and being a karate master,\" she said. The demands of her early exhibitions, and later a knee injury, ended her competing. At art fairs, colleagues would say: \"Here comes the Portuguese karate one!\"",
-        "The night job, she said, forced her to \"step down from the pedestal of the art world\" and deal with people she knew in absurd or extreme situations. She learned to balance empathy and authority, and to send drunk clients home with words alone.",
-        "She singled out one particularly dangerous night. Around six in the morning, a very drunk woman refused to leave, smashed a bottle and stood holding the broken glass. Everyone had already tried to get her out, so colleagues called Vasconcelos in. \"I said: look, the sun is outside, we all need to leave, we all need to go home.\" With the bottle still in one of the woman's hands, she took the other and walked her out calmly.",
-        "She later left night work to teach sculpture at Ar.Co. She came back to the venue when Reis invited her, this time as an artist. \"People were a bit muddled. They'd say: but aren't you the Lux security? And I'd answer: I used to be.\""
-      ],
-      "source": "Dioguinho",
-      "sourceUrl": "https://dioguinho.com/joana-vasconcelos-revela-passado-como-seguranca-no-lux-fragil-manuel-reis-disse-que-pelo-menos-eu-sabia-defender-me/",
-      "image": "https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-11-29/2026-11-29-joana-vasconcelos-used-to-work-the-door-at-lux.jpg",
-      "hashtags": [
-        "luxfragil",
-        "lisboa",
-        "clubculture",
-        "nightlife",
-        "joanavasconcelos"
-      ],
-      "issue": 50,
-      "points": [
-        {
-          "title": "Broken bottle at sunrise",
-          "text": "Around 6am, a very drunk woman refused to leave and smashed a bottle, broken glass in hand. Everyone had already tried, so colleagues called Vasconcelos in. She took the woman's free hand and walked her out calmly."
-        },
-        {
-          "title": "Karate first, art second",
-          "text": "She started at eight with neighbourhood friends and once thought of going to Shaolin. Early exhibitions, then a knee injury, ended her competing. At art fairs, colleagues said: \"Here comes the Portuguese karate one!\""
-        },
-        {
-          "title": "Back as the artist",
-          "text": "She left night work to teach sculpture at Ar.Co, then came back to Lux as an artist when Manuel Reis invited her. People were confused: \"Aren't you the Lux security?\" \"I used to be.\""
-        }
-      ],
-      "beat": "pt",
-      "heat": 7,
-      "quality": {
-        "interest": 8,
-        "accuracy": 8,
-        "hook": 7
-      },
-      "slot": "pt-midday"
-    },
-    "posted": {
-      "id": "d0078ef61a88",
-      "url": "https://dioguinho.com/joana-vasconcelos-revela-passado-como-seguranca-no-lux-fragil-manuel-reis-disse-que-pelo-menos-eu-sabia-defender-me/",
-      "title": "Joana Vasconcelos revela passado como segurança no Lux Frágil: \"Manuel Reis disse que pelo menos eu sabia defender-me\"",
-      "headline": "Joana Vasconcelos used to work the door at Lux",
-      "source": "Dioguinho",
-      "slug": "2026-11-29-joana-vasconcelos-used-to-work-the-door-at-lux"
-    },
-    "storyAt": "2026-11-28T15:35:23.000Z",
-    "checks": [
-      "caption ok (924 chars, 5 hashtags, 1 mentions)",
-      "5 slide(s) online",
-      "video online",
-      "story online",
-      "website article ok",
-      "Instagram accepted the post (with motion cover)",
-      "Instagram accepted the story"
-    ],
-    "previewMsgId": 72,
-    "previewFor": "2026-11-29T04:17:51.862Z",
-    "refreshTried": "2026-11-29T07:12:35.481Z",
-    "approval": "approved",
-    "manualSentAt": "2026-11-29T12:13:52.183Z",
-    "issue": 5,
-    "igMediaId": "17899868838682659",
-    "publishedAt": "2026-11-29T14:34:29.087Z",
-    "manualBy": "auto",
-    "board": "posted "
-  },
-  {
-    "key": "2026-11-29-pt-artists",
-    "day": "2026-11-29",
-    "slot": "pt-artists",
-    "at": "2026-11-29T15:13:00.000Z",
-    "status": "failed",
-    "preparedAt": "2026-11-29T07:40:18.387Z",
-    "headline": "Lisbon or Porto for a night out?",
-    "kind": "poll",
-    "urls": [
-      "https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-11-29/2026-11-29-poll-lisbon-or-porto-night-out-1.jpg"
-    ],
-    "storyUrl": "https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-11-29/2026-11-29-poll-lisbon-or-porto-night-out-story.jpg",
-    "caption": "It's about 300 km of motorway, and it's the oldest argument in Portuguese nightlife. Two cities, two crowds, two ideas of what a good noite looks like, and everyone who's taken the train up or down for a party has an opinion. We want yours. Vote, then tell us in the comments what makes your city's pista hit different: the crowd, the rooms, the sound, the queue, the walk home at sunrise. Living in one and travelling for the other? Tell us why that trip is worth it. And tag the friend from the other city who's going to disagree with you.\n\nA: Lisbon\nB: Porto\nC: Both, same weekend\nD: Wherever the lineup is\n\nVote with the letter in the comments 👇\n\n📸 WILL POWER, CC BY 2.0, via Wikimedia Commons\n\n#hardmag #lisboa #porto #lisbonnightlife #portonightlife #clubculture",
-    "handles": [],
-    "article": {
-      "slug": "2026-11-29-poll-lisbon-or-porto-night-out",
-      "kicker": "COMMUNITY POLL",
-      "headline": "Lisbon or Porto for a night out?",
-      "highlight": [],
-      "standfirst": "It's about 300 km of motorway, and it's the oldest argument in Portuguese nightlife. Two cities, two crowds, two ideas of what a good noite looks like, and everyone who's taken the train up or down for a party has an opinion. We want yours. Vote, then tell us in the comments what makes your city's pista hit different: the crowd, the rooms, the sound, the queue, the walk home at sunrise. Living in one and travelling for the other? Tell us why that trip is worth it. And tag the friend from the other city who's going to disagree with you.",
-      "body": [
-        "It's about 300 km of motorway, and it's the oldest argument in Portuguese nightlife. Two cities, two crowds, two ideas of what a good noite looks like, and everyone who's taken the train up or down for a party has an opinion. We want yours. Vote, then tell us in the comments what makes your city's pista hit different: the crowd, the rooms, the sound, the queue, the walk home at sunrise. Living in one and travelling for the other? Tell us why that trip is worth it. And tag the friend from the other city who's going to disagree with you.",
-        "A: Lisbon",
-        "B: Porto",
-        "C: Both, same weekend",
-        "D: Wherever the lineup is"
-      ],
-      "source": "HARDMAG",
-      "sourceUrl": "https://www.instagram.com/hardmag.news/",
-      "hashtags": [
-        "HARDMAG",
-        "Lisboa",
-        "Porto",
-        "LisbonNightlife",
-        "PortoNightlife",
-        "ClubCulture",
-        "Techno",
-        "HardTechno",
-        "FastGroove",
-        "Bouncy",
-        "RavePortugal"
-      ],
-      "issue": 51,
-      "beat": "pt",
-      "slot": "poll"
-    },
-    "posted": {
-      "id": "poll-2026-11-29",
-      "url": "https://hardmag.pt/news/2026-11-29-poll-lisbon-or-porto-night-out/",
-      "title": "Lisbon or Porto for a night out?",
-      "headline": "Lisbon or Porto for a night out?",
-      "source": "HARDMAG",
-      "slug": "2026-11-29-poll-lisbon-or-porto-night-out"
-    },
-    "checks": [
-      "caption ok (770 chars, 6 hashtags, 0 mentions)",
-      "1 slide(s) online",
-      "story online",
-      "website article ok",
-      "Instagram accepted the post",
-      "Instagram accepted the story"
-    ],
-    "previewMsgId": 75,
-    "previewFor": "2026-11-29T07:40:18.387Z",
-    "error": "redone: stock photo and engagement ask (new rules)",
-    "reminded": true,
-    "board": "failed"
-  },
-  {
-    "key": "2026-11-29-pt-artists",
-    "day": "2026-11-29",
-    "slot": "pt-artists",
-    "at": "2026-11-29T15:13:00.000Z",
-    "status": "posted",
-    "preparedAt": "2026-11-29T10:42:45.356Z",
-    "headline": "Phones on the dancefloor: yes or no?",
-    "kind": "poll",
-    "urls": [
-      "https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-11-29/2026-11-29-poll-phones-on-the-dancefloor-1.jpg"
-    ],
-    "storyUrl": "https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-11-29/2026-11-29-poll-phones-on-the-dancefloor-story.jpg",
-    "caption": "In Berlin a sticker over your camera at the door is just part of getting in, and more clubs elsewhere now ask for the same. In Lisbon and Porto it's still mostly up to you, so the pista depends on whoever's standing next to you.\n\nCase for the ban: no screens in your face at the drop, nobody filming you at 5am, and a crowd that actually dances instead of watching the booth.\n\nCase against: those clips are how half of us found our favourite fast groove DJ, how small parties fill up, and how you find your crew at 4am. Plenty of malta just want to choose for themselves.\n\nThere's a middle ground too: one clip and then the phone goes away. Or no filming at all, but messages are fine.\n\nOur take: the sound is getting harder and faster, and there are more phones up in the air. Something has to give.\n\nA: Ban them, sticker lenses\nB: One clip, then pocket\nC: No filming, texting fine\nD: My phone, my business\n\n#hardmag #clubculture #lisbon #porto #techno #hardtechno",
-    "handles": [],
-    "article": {
-      "slug": "2026-11-29-poll-phones-on-the-dancefloor",
-      "kicker": "COMMUNITY POLL",
-      "headline": "Phones on the dancefloor: yes or no?",
-      "highlight": [],
-      "standfirst": "In Berlin a sticker over your camera at the door is just part of getting in, and more clubs elsewhere now ask for the same. In Lisbon and Porto it's still mostly up to you, so the pista depends on whoever's standing next to you.\n\nCase for the ban: no screens in your face at the drop, nobody filming you at 5am, and a crowd that actually dances instead of watching the booth.\n\nCase against: those clips are how half of us found our favourite fast groove DJ, how small parties fill up, and how you find your crew at 4am. Plenty of malta just want to choose for themselves.\n\nThere's a middle ground too: one clip and then the phone goes away. Or no filming at all, but messages are fine.\n\nOur take: the sound is getting harder and faster, and there are more phones up in the air. Something has to give.",
-      "body": [
-        "In Berlin a sticker over your camera at the door is just part of getting in, and more clubs elsewhere now ask for the same. In Lisbon and Porto it's still mostly up to you, so the pista depends on whoever's standing next to you.\n\nCase for the ban: no screens in your face at the drop, nobody filming you at 5am, and a crowd that actually dances instead of watching the booth.\n\nCase against: those clips are how half of us found our favourite fast groove DJ, how small parties fill up, and how you find your crew at 4am. Plenty of malta just want to choose for themselves.\n\nThere's a middle ground too: one clip and then the phone goes away. Or no filming at all, but messages are fine.\n\nOur take: the sound is getting harder and faster, and there are more phones up in the air. Something has to give.",
-        "A: Ban them, sticker lenses",
-        "B: One clip, then pocket",
-        "C: No filming, texting fine",
-        "D: My phone, my business"
-      ],
-      "source": "HARDMAG",
-      "sourceUrl": "https://www.instagram.com/hardmag.news/",
-      "hashtags": [
-        "#hardmag",
-        "#clubculture",
-        "#lisbon",
-        "#porto",
-        "#techno",
-        "#hardtechno",
-        "#fastgroove",
-        "#bouncy",
-        "#phonefree",
-        "#ravept"
-      ],
-      "issue": 51,
-      "beat": "pt",
-      "slot": "poll"
-    },
-    "posted": {
-      "id": "poll-2026-11-29",
-      "url": "https://hardmag.pt/news/2026-11-29-poll-phones-on-the-dancefloor/",
-      "title": "Phones on the dancefloor: yes or no?",
-      "headline": "Phones on the dancefloor: yes or no?",
-      "source": "HARDMAG",
-      "slug": "2026-11-29-poll-phones-on-the-dancefloor"
-    },
-    "checks": [
-      "caption ok (965 chars, 6 hashtags, 0 mentions)",
-      "1 slide(s) online",
-      "story online",
-      "website article ok",
-      "Instagram accepted the post",
-      "Instagram accepted the story"
-    ],
-    "previewMsgId": 79,
-    "previewFor": "2026-11-29T10:42:45.356Z",
-    "approval": "approved",
-    "igMediaId": "18236929720323995",
-    "publishedAt": "2026-11-29T15:13:15.582Z",
-    "board": "posted "
-  },
-  {
     "key": "2026-11-29-pt-scene",
     "day": "2026-11-29",
     "slot": "pt-scene",
@@ -305,65 +66,6 @@
     "reminded": true,
     "igMediaId": "17946614988384801",
     "publishedAt": "2026-11-29T21:34:15.015Z",
-    "board": "posted "
-  },
-  {
-    "key": "2026-11-29-pt-today",
-    "day": "2026-11-29",
-    "slot": "pt-today",
-    "at": "2026-11-29T17:00:00.000Z",
-    "status": "posted",
-    "preparedAt": "2026-11-29T14:16:46.346Z",
-    "headline": "Today in Lisbon & Porto, SUN 29",
-    "kind": "today",
-    "urls": [],
-    "storyVideos": [
-      "https://cdn.jsdelivr.net/gh/lukas0512/hardmag@media/media/2026-11-29/2026-11-29-today-lisbon-porto-story-sun29-lisbon-1.mp4"
-    ],
-    "caption": "LISBON\n★ 16:00–23:00 · Simonee / 𝗥𝗨𝗜 𝗔𝗟𝗩𝗘𝗦 / Slim J @ Carmo rooftop (by Bungee) · techno, acid house, tech house · rooftop · €2.50\n18:00–01:00 · Dave Oak / Dj Karulliny / Moozy Music @ MöTAO Lisboa (by PUSH) · tech house, deep house, progressive house · club · Free\n★ 23:59–06:00 · Larannec / JOHN-E-DJ / Jonh-E @ Harbour Music Shelter · house, acid techno, deep techno · club · €10",
-    "handles": [
-      "bungee.fm",
-      "carmo_rooftop",
-      "push.lisbon",
-      "djdaveoak",
-      "djkarulliny",
-      "harbourlisboa"
-    ],
-    "checks": [
-      "1 stories online"
-    ],
-    "article": {
-      "slug": "2026-11-29-today-lisbon-porto",
-      "kicker": "TODAY",
-      "headline": "Today in Lisbon & Porto, SUN 29",
-      "highlight": [],
-      "standfirst": "Today in Lisbon & Porto, SUN 29",
-      "body": [
-        "LISBON",
-        "★ 16:00–23:00 · Simonee / 𝗥𝗨𝗜 𝗔𝗟𝗩𝗘𝗦 / Slim J @ Carmo rooftop (by Bungee) · techno, acid house, tech house · rooftop · €2.50",
-        "18:00–01:00 · Dave Oak / Dj Karulliny / Moozy Music @ MöTAO Lisboa (by PUSH) · tech house, deep house, progressive house · club · Free",
-        "★ 23:59–06:00 · Larannec / JOHN-E-DJ / Jonh-E @ Harbour Music Shelter · house, acid techno, deep techno · club · €10"
-      ],
-      "source": "HARDMAG",
-      "sourceUrl": "https://hardmag.pt",
-      "hashtags": [],
-      "issue": 49,
-      "beat": "pt",
-      "slot": "today"
-    },
-    "posted": {
-      "id": "today-2026-11-29",
-      "url": "https://hardmag.pt",
-      "title": "Today in Lisbon & Porto, SUN 29",
-      "headline": "Today in Lisbon & Porto, SUN 29",
-      "source": "HARDMAG",
-      "slug": "2026-11-29-today-lisbon-porto"
-    },
-    "previewMsgId": 97,
-    "previewFor": "2026-11-29T14:16:46.346Z",
-    "reminded": true,
-    "igMediaId": "17970793911195686",
-    "publishedAt": "2026-11-29T19:14:12.356Z",
     "board": "posted "
   },
   {
@@ -6052,7 +5754,7 @@
     "day": "2026-12-13",
     "slot": "pt-midday",
     "at": "2026-12-13T12:17:00.000Z",
-    "status": "ready",
+    "status": "expired",
     "preparedAt": "2026-12-13T09:33:59.162Z",
     "headline": "Peggy Gou named her record label Shoes",
     "kind": "spotlight",
@@ -6147,7 +5849,7 @@
     "day": "2026-12-13",
     "slot": "pt-artists",
     "at": "2026-12-13T15:04:00.000Z",
-    "status": "ready",
+    "status": "posted",
     "preparedAt": "2026-12-13T09:58:47.033Z",
     "headline": "Jeff Mills leads Bloc's 20-hour London reunion",
     "kind": "news",
@@ -6233,6 +5935,8 @@
     "previewMsgId": 575,
     "previewFor": "2026-12-13T09:58:47.033Z",
     "previewAt": "2026-12-13T10:00:01.693Z",
-    "board": "new"
+    "board": "new",
+    "igMediaId": "18118215218624667",
+    "publishedAt": "2026-12-13T17:59:45.521Z"
   }
 ]

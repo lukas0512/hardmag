@@ -1,14 +1,5 @@
 {
   "seen": {
-    "372f0b736bd4": "2026-11-22T13:39:17.749Z",
-    "590b80a8f117": "2026-11-22T13:39:17.749Z",
-    "b51c0e85368a": "2026-11-22T13:39:17.749Z",
-    "4121e6fc7795": "2026-11-22T13:39:17.749Z",
-    "baedbaca4612": "2026-11-22T13:39:17.749Z",
-    "da772bc614dd": "2026-11-22T13:39:17.749Z",
-    "e546d78d64d8": "2026-11-22T13:39:17.749Z",
-    "e4d4d605e8f7": "2026-11-22T13:39:17.749Z",
-    "cc0f8ef292d4": "2026-11-22T13:39:17.749Z",
     "b36f7ee1f960": "2026-11-23T09:46:00.075Z",
     "d409a8e2b6eb": "2026-11-23T09:46:00.075Z",
     "63f4a76dac9e": "2026-11-23T09:46:00.075Z",
@@ -2829,6 +2820,16 @@
       "slug": "2026-12-13-moderat-unveil-phone-free-blackblock-in-berlin",
       "at": "2026-12-13T09:26:45.326Z",
       "igMediaId": "17914466943595624"
+    },
+    {
+      "id": "82417fdf9656",
+      "url": "https://www.attackmagazine.com/news/jeff-mills-leftfield-egyptian-lover-lead-blocs-return/",
+      "title": "Jeff Mills, LEFTFIELD & Egyptian Lover Lead Bloc’s Return",
+      "headline": "Jeff Mills leads Bloc's 20-hour London reunion",
+      "source": "Attack Magazine",
+      "slug": "2026-12-13-jeff-mills-leads-blocs-20-hour-london-reunion",
+      "at": "2026-12-13T17:59:45.521Z",
+      "igMediaId": "18118215218624667"
     }
   ]
 }

@@ -1,11 +1,39 @@
 # HARDMAG: fila de posts
 
-Atualizado domingo, 13/12, 09:59 (hora de Lisboa). Cada post é escrito, revisado pelo editor-chefe, renderizado e testado na API do Instagram até 2 dias antes do horário. No horário, só é publicado.
+Atualizado domingo, 13/12, 17:59 (hora de Lisboa). Cada post é escrito, revisado pelo editor-chefe, renderizado e testado na API do Instagram até 2 dias antes do horário. No horário, só é publicado.
 
-**Prontos:** 2 · **Horários ainda sem post (próximas 24 h):** domingo, 13/12, 19:52 Cena, domingo, 13/12, 22:12 Noite, segunda, 14/12, 08:41 Notícias PT, segunda, 14/12, 12:34 Almoço, segunda, 14/12, 15:14 Artistas, segunda, 14/12, 19:46 Cena, segunda, 14/12, 22:47 Noite
+**Prontos:** 0 · **Horários ainda sem post (próximas 24 h):** domingo, 13/12, 19:52 Cena, domingo, 13/12, 22:12 Noite, segunda, 14/12, 08:41 Notícias PT, segunda, 14/12, 12:34 Almoço, segunda, 14/12, 15:14 Artistas, segunda, 14/12, 19:46 Cena, segunda, 14/12, 22:47 Noite
 
 ## Próximos
-### domingo, 13/12, 12:17 · Almoço · ✅ pronto
+_Nada na fila agora._
+
+## Recentes
+### domingo, 13/12, 15:04 · Artistas · 📤 publicado
+**Jeff Mills leads Bloc's 20-hour London reunion** (news)
+
+<img src="https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-12-13/2026-12-13-jeff-mills-leads-blocs-20-hour-london-reunion-1.jpg" width="260"> <img src="https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-12-13/2026-12-13-jeff-mills-leads-blocs-20-hour-london-reunion-2.jpg" width="130"> <img src="https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-12-13/2026-12-13-jeff-mills-leads-blocs-20-hour-london-reunion-3.jpg" width="130"> <img src="https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-12-13/2026-12-13-jeff-mills-leads-blocs-20-hour-london-reunion-4.jpg" width="130"> <img src="https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-12-13/2026-12-13-jeff-mills-leads-blocs-20-hour-london-reunion-5.jpg" width="130">
+
+<details><summary>Legenda</summary>
+
+```
+Jeff Mills leads Bloc's one-off 20-hour reunion in London.
+
+Surgeon and Regis reunite as British Murder Boys on the bill, with Egyptian Lover and LEFTFIELD, at The Cause in Docklands on 6 March 2027. It marks 20 years since the first Bloc Weekender.
+
+Our take: A 20-hour bill of Detroit, acid and British electro is the kind of all-dayer Lisbon could use more of.
+
+Full story → hardmag.pt (link in bio)
+
+Source: @attackmag
+📸 Basic Sounds, CC BY-SA 2.0, via Wikimedia Commons
+
+#bloc #jeffmills #britishmurderboys #electro #acidhouse #techno
+```
+</details>
+
+Verificado: caption ok (540 chars, 6 hashtags, 1 mentions) · 5 slide(s) online · video online · story online · website article ok · Instagram accepted the post (with motion cover) · Instagram accepted the story · [ver no Instagram](https://www.instagram.com/hardmag.news/)
+
+### domingo, 13/12, 12:17 · Almoço · ⌛ expirou
 **Peggy Gou named her record label Shoes** (spotlight)
 
 <img src="https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-12-13/2026-12-13-peggy-gou-named-her-record-label-shoes-1.jpg" width="260"> <img src="https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-12-13/2026-12-13-peggy-gou-named-her-record-label-shoes-2.jpg" width="130"> <img src="https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-12-13/2026-12-13-peggy-gou-named-her-record-label-shoes-3.jpg" width="130"> <img src="https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-12-13/2026-12-13-peggy-gou-named-her-record-label-shoes-4.jpg" width="130"> <img src="https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-12-13/2026-12-13-peggy-gou-named-her-record-label-shoes-5.jpg" width="130">
@@ -29,33 +57,6 @@ Full story → hardmag.pt (link in bio)
 
 Verificado: caption ok (579 chars, 5 hashtags, 1 mentions) · 5 slide(s) online · video online · story online · website article ok · Instagram accepted the post (with motion cover) · Instagram accepted the story
 
-### domingo, 13/12, 15:04 · Artistas · ✅ pronto
-**Jeff Mills leads Bloc's 20-hour London reunion** (news)
-
-<img src="https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-12-13/2026-12-13-jeff-mills-leads-blocs-20-hour-london-reunion-1.jpg" width="260"> <img src="https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-12-13/2026-12-13-jeff-mills-leads-blocs-20-hour-london-reunion-2.jpg" width="130"> <img src="https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-12-13/2026-12-13-jeff-mills-leads-blocs-20-hour-london-reunion-3.jpg" width="130"> <img src="https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-12-13/2026-12-13-jeff-mills-leads-blocs-20-hour-london-reunion-4.jpg" width="130"> <img src="https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-12-13/2026-12-13-jeff-mills-leads-blocs-20-hour-london-reunion-5.jpg" width="130">
-
-<details><summary>Legenda</summary>
-
-```
-Jeff Mills leads Bloc's one-off 20-hour reunion in London.
-
-Surgeon and Regis reunite as British Murder Boys on the bill, with Egyptian Lover and LEFTFIELD, at The Cause in Docklands on 6 March 2027. It marks 20 years since the first Bloc Weekender.
-
-Our take: A 20-hour bill of Detroit, acid and British electro is the kind of all-dayer Lisbon could use more of.
-
-Full story → hardmag.pt (link in bio)
-
-Source: @attackmag
-📸 Basic Sounds, CC BY-SA 2.0, via Wikimedia Commons
-
-#bloc #jeffmills #britishmurderboys #electro #acidhouse #techno
-```
-</details>
-
-Verificado: caption ok (540 chars, 6 hashtags, 1 mentions) · 5 slide(s) online · video online · story online · website article ok · Instagram accepted the post (with motion cover) · Instagram accepted the story
-
-
-## Recentes
 ### domingo, 13/12, 09:03 · Notícias PT · 📤 publicado
 **Moderat unveil phone-free BLACKBLOCK in Berlin** (news)
 
@@ -200,52 +201,4 @@ Full story → hardmag.pt (link in bio)
 </details>
 
 Verificado: caption ok (522 chars, 5 hashtags, 1 mentions) · 5 slide(s) online · video online · story online · website article ok · Instagram accepted the post (with motion cover) · Instagram accepted the story · [ver no Instagram](https://www.instagram.com/hardmag.news/)
-
-### sexta, 11/12, 12:03 · Almoço · 📤 publicado
-**gnration opens 2027 with Nídia & Marga Alfeirão** (news)
-
-<img src="https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-12-11/2026-12-11-gnration-opens-2027-with-nidia-marga-alfeirao-1.jpg" width="260"> <img src="https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-12-11/2026-12-11-gnration-opens-2027-with-nidia-marga-alfeirao-2.jpg" width="130">
-
-<details><summary>Legenda</summary>
-
-```
-Nídia teams up with Marga Alfeirão for gnration's first 2027 announcement in Braga.
-
-The venue also books Holy Tongue and Horse Lords, and Jonathan Uliel Saldanha opens its new FOCO cycle.
-
-Our take: Putting Nídia next to Holy Tongue and Horse Lords shows gnration treating club music as core programming, not a side room.
-
-Full story → hardmag.pt (link in bio)
-
-Source and photo: @rimasebatidas
-
-#gnration #nidia #holytongue #horselords #braga #clubmusic
-```
-</details>
-
-Verificado: caption ok (455 chars, 6 hashtags, 1 mentions) · 2 slide(s) online · video online · story online · website article ok · Instagram accepted the post (with motion cover) · Instagram accepted the story · [ver no Instagram](https://www.instagram.com/hardmag.news/)
-
-### sexta, 11/12, 09:06 · Notícias PT · 📤 publicado
-**DJ Nigga Fox carries Lisbon's batida to Berghain** (spotlight)
-
-<img src="https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-12-11/2026-12-11-dj-nigga-fox-carries-lisbons-batida-to-berghain-1.jpg" width="260"> <img src="https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-12-11/2026-12-11-dj-nigga-fox-carries-lisbons-batida-to-berghain-2.jpg" width="130"> <img src="https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-12-11/2026-12-11-dj-nigga-fox-carries-lisbons-batida-to-berghain-3.jpg" width="130"> <img src="https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-12-11/2026-12-11-dj-nigga-fox-carries-lisbons-batida-to-berghain-4.jpg" width="130"> <img src="https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-12-11/2026-12-11-dj-nigga-fox-carries-lisbons-batida-to-berghain-5.jpg" width="130">
-
-<details><summary>Legenda</summary>
-
-```
-From a bedroom outside Lisbon to Berghain, Sónar and Tokyo's WWW.
-
-Luanda-born, Lisbon-raised Rogério Brandão Luís (@djnigga.fox) was released by Príncipe in 2011, later put out Crânio on Warp Records, and at home has played @luxfragil, @musicboxlisboa and Hard Club in Porto.
-
-Our take: Lisbon's most forward-thinking club music was built in its suburbs, not its centre.
-
-Full story → hardmag.pt (link in bio)
-
-📸 Rogerio18, CC BY-SA 4.0, via Wikimedia Commons
-
-#batida #principediscos #lisbon #kuduro #afrohouse #warprecords
-```
-</details>
-
-Verificado: caption ok (526 chars, 6 hashtags, 3 mentions) · 5 slide(s) online · video online · story online · website article ok · Instagram accepted the post (with motion cover) · Instagram accepted the story · [ver no Instagram](https://www.instagram.com/hardmag.news/)
 
