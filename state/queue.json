@@ -69,81 +69,6 @@
     "board": "posted "
   },
   {
-    "key": "2026-11-30-pt-today",
-    "day": "2026-11-30",
-    "slot": "pt-today",
-    "at": "2026-11-30T17:00:00.000Z",
-    "status": "posted",
-    "preparedAt": "2026-11-30T14:17:32.044Z",
-    "headline": "Today in Lisbon & Porto, MON 30",
-    "kind": "today",
-    "urls": [],
-    "storyVideos": [
-      "https://cdn.jsdelivr.net/gh/lukas0512/hardmag@media/media/2026-11-30/2026-11-30-today-lisbon-porto-story-mon30-lisbon-1.mp4",
-      "https://cdn.jsdelivr.net/gh/lukas0512/hardmag@media/media/2026-11-30/2026-11-30-today-lisbon-porto-story-mon30-lisbon-2.mp4",
-      "https://cdn.jsdelivr.net/gh/lukas0512/hardmag@media/media/2026-11-30/2026-11-30-today-lisbon-porto-story-mon30-porto-1.mp4"
-    ],
-    "caption": "LISBON\n06:00–12:00 · Sandro Martins ®️ / LEEANDRO @ Titanic Sur Mer (by SLAY.LX) · tech house, techno, house · club · €10\n★ 16:00–23:59 · Certain People / Kee_ko / Kaesar @ Carmo Rooftop · house, acid house, dub techno · rooftop · Free\n23:30–06:00 · Heaven @ Zero Lisbon (by Heaven lisboa) · tech house, techno, minimal techno · club · €15\n23:59–06:00 · JÖAH (PT) / SAVO / Mirah (PT) @ Rive Rouge (by Soulset) · tech house, melodic house & techno, house · club · €8\n05:00–11:00 · Billi / YokoO @ Harbour Music Shelter · progressive house, acid house, melodic house & techno · club · €10\n\nPORTO\n23:00–06:00 · Yanamaste / Sepypes @ Gare Porto · deep techno, techno, dub techno · club · Sold out\n★ 23:59–06:06 · Jesus Del Campo / Luis XL Garcia / Nuno Clam / Dj Paul King’s @ Era Uma Vez no Porto... (by Prestige Invictus Music) · techno · club · €30",
-    "handles": [
-      "weborntoslay",
-      "carmo_rooftop",
-      "kaesar___",
-      "gareporto",
-      "yanamaste",
-      "Invictus_music86",
-      "jesusdelcampodj",
-      "luisxlgarcia",
-      "Djpaul_kings_",
-      "soulset.pt",
-      "joah.ofcl",
-      "afonso_saaa",
-      "harbourlisboa",
-      "yokoo_dj"
-    ],
-    "checks": [
-      "3 stories online"
-    ],
-    "article": {
-      "slug": "2026-11-30-today-lisbon-porto",
-      "kicker": "TODAY",
-      "headline": "Today in Lisbon & Porto, MON 30",
-      "highlight": [],
-      "standfirst": "Today in Lisbon & Porto, MON 30",
-      "body": [
-        "LISBON",
-        "06:00–12:00 · Sandro Martins ®️ / LEEANDRO @ Titanic Sur Mer (by SLAY.LX) · tech house, techno, house · club · €10",
-        "★ 16:00–23:59 · Certain People / Kee_ko / Kaesar @ Carmo Rooftop · house, acid house, dub techno · rooftop · Free",
-        "23:30–06:00 · Heaven @ Zero Lisbon (by Heaven lisboa) · tech house, techno, minimal techno · club · €15",
-        "23:59–06:00 · JÖAH (PT) / SAVO / Mirah (PT) @ Rive Rouge (by Soulset) · tech house, melodic house & techno, house · club · €8",
-        "05:00–11:00 · Billi / YokoO @ Harbour Music Shelter · progressive house, acid house, melodic house & techno · club · €10",
-        "",
-        "PORTO",
-        "23:00–06:00 · Yanamaste / Sepypes @ Gare Porto · deep techno, techno, dub techno · club · Sold out",
-        "★ 23:59–06:06 · Jesus Del Campo / Luis XL Garcia / Nuno Clam / Dj Paul King’s @ Era Uma Vez no Porto... (by Prestige Invictus Music) · techno · club · €30"
-      ],
-      "source": "HARDMAG",
-      "sourceUrl": "https://hardmag.pt",
-      "hashtags": [],
-      "issue": 56,
-      "beat": "pt",
-      "slot": "today"
-    },
-    "posted": {
-      "id": "today-2026-11-30",
-      "url": "https://hardmag.pt",
-      "title": "Today in Lisbon & Porto, MON 30",
-      "headline": "Today in Lisbon & Porto, MON 30",
-      "source": "HARDMAG",
-      "slug": "2026-11-30-today-lisbon-porto"
-    },
-    "previewMsgId": 124,
-    "previewFor": "2026-11-30T14:17:32.044Z",
-    "reminded": true,
-    "igMediaId": "18152141929602406",
-    "publishedAt": "2026-11-30T19:17:19.695Z",
-    "board": "posted "
-  },
-  {
     "key": "2026-11-30-pt-night",
     "day": "2026-11-30",
     "slot": "pt-night",
@@ -5820,78 +5745,87 @@
     "slot": "pt-night",
     "at": "2026-12-14T22:47:00.000Z",
     "status": "ready",
-    "preparedAt": "2026-12-14T15:26:30.417Z",
-    "headline": "Carl Cox credits phones for club comeback",
+    "preparedAt": "2026-12-14T17:58:55.109Z",
+    "headline": "Fatboy Slim plays a secret Porto beach",
     "kind": "news",
     "urls": [
-      "https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-12-14/2026-12-14-carl-cox-credits-phones-for-club-comeback-1.jpg",
-      "https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-12-14/2026-12-14-carl-cox-credits-phones-for-club-comeback-2.jpg"
+      "https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-12-14/2026-12-14-fatboy-slim-plays-a-secret-porto-beach-1.jpg",
+      "https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-12-14/2026-12-14-fatboy-slim-plays-a-secret-porto-beach-2.jpg",
+      "https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-12-14/2026-12-14-fatboy-slim-plays-a-secret-porto-beach-3.jpg",
+      "https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-12-14/2026-12-14-fatboy-slim-plays-a-secret-porto-beach-4.jpg",
+      "https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-12-14/2026-12-14-fatboy-slim-plays-a-secret-porto-beach-5.jpg"
     ],
-    "videoUrl": "https://cdn.jsdelivr.net/gh/lukas0512/hardmag@media/media/2026-12-14/2026-12-14-carl-cox-credits-phones-for-club-comeback-1.mp4",
-    "storyUrl": "https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-12-14/2026-12-14-carl-cox-credits-phones-for-club-comeback-story.jpg",
-    "caption": "@carlcoxofficial reckons phones on the dancefloor are filling clubs, not killing them.\n\nThe British DJ argues phones create FOMO that pulls people back out: \"People are going out more now than they were before,\" he said, via @djmagofficial.\n\nOur take: Phone-free floors feel better, but Cox has a point: FOMO sells tickets.\n\nFull story → hardmag.pt (link in bio)\n\nSource: @djmagofficial\n📸 Sergey Kozak, CC BY 2.0, via Wikimedia Commons\n\n#carlcox #clubculture #techno #housemusic #dancefloor #nophones",
-    "handles": [
-      "carlcoxofficial",
-      "djmagofficial"
-    ],
+    "videoUrl": "https://cdn.jsdelivr.net/gh/lukas0512/hardmag@media/media/2026-12-14/2026-12-14-fatboy-slim-plays-a-secret-porto-beach-1.mp4",
+    "storyUrl": "https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-12-14/2026-12-14-fatboy-slim-plays-a-secret-porto-beach-story.jpg",
+    "caption": "Fatboy Slim once drew around 250,000 to Brighton's seafront. Next summer it's a Porto beach.\n\nHe plays Saturday 17 July 2027, his only Portugal date, at a beach Bloom is keeping secret, with an unnamed special guest. The private sale opens 19 December, with limited tickets at up to 50% off.\n\nOur take: Not exactly underground, but a Fatboy Slim beach party in July is hard for even techno purists to resist.\n\nFull story → hardmag.pt (link in bio)\n\nSource and photo: NiT\n\n#fatboyslim #porto #bigbeat #beachparty #portugalnightlife",
+    "handles": [],
     "article": {
-      "slug": "2026-12-14-carl-cox-credits-phones-for-club-comeback",
-      "kicker": "CLUB CULTURE",
-      "headline": "Carl Cox credits phones for club comeback",
+      "slug": "2026-12-14-fatboy-slim-plays-a-secret-porto-beach",
+      "kicker": "NEWS",
+      "headline": "Fatboy Slim plays a secret Porto beach",
       "highlight": [
-        "Carl Cox"
+        "Fatboy Slim"
       ],
-      "standfirst": "Carl Cox says phones on the dancefloor create FOMO that is driving people back to clubs.",
+      "standfirst": "Norman Cook's only Portugal date is Saturday 17 July 2027, on a Porto beach that promoter Bloom is keeping secret.",
       "body": [
-        "Carl Cox thinks the phone on the dancefloor is doing clubs a favour. According to DJ Mag, the British DJ says phones are driving people back to clubs, and he puts it down to FOMO, the fear of missing out.",
-        "\"People are going out more now than they were before, and it's because of the phones,\" Cox said, as reported by DJ Mag.",
-        "His argument goes like this: the phones clubbers love to complain about are also what make the people who stayed home wish they'd gone out.",
-        "That puts him on an unexpected side of one of the scene's longest arguments. Phones on the dancefloor usually come up as a problem. Cox sees them as a reason the dancefloor is busier.",
-        "DJ Mag's short report doesn't say where or when Cox made the comments, or what else he said."
+        "Fatboy Slim will play a beach in Porto on Saturday 17 July 2027. Promoter Bloom announced the show on Monday 14 December and presents it as his only date in Portugal. Both the beach and a special guest are still being kept secret.",
+        "Tickets go on private sale this Saturday, 19 December, via Bloom's priority list. Numbers are limited and discounts go up to 50%.",
+        "Norman Cook spent a lot of 2026 in Portugal. In March he sold out two nights at 8Marvila, the Lisbon warehouse space, on the 12th and 13th. He opened one of them with Queen's \"Don't Stop Me Now\" and played his own classics \"Praise You\" and \"Right Here, Right Now\". Between the two nights he summed up the first one for NiT as \"dirty and beautiful\". On 1 May, Bloom took him to the open-air amphitheatre at Parque do Avioso in Maia, just outside Porto.",
+        "The beach setting has history. In July 2002, the second edition of his Big Beach Boutique party brought around 250,000 people to the seafront in Brighton, on England's south coast.",
+        "His ties to Portugal go back decades. He told NiT he first came here as a child around the time of the 25 de Abril, when his parents took the family on holiday because flights and hotels had become cheaper. \"I fell in love with Portugal then,\" he said. He has come back on holiday many times since, and during Euro 2004 he stayed for three weeks, going between football matches and his own gigs."
       ],
-      "source": "DJ Mag",
-      "sourceUrl": "https://djmag.com/news/carl-cox-says-phones-dancefloor-are-driving-people-back-clubs-through-fomo",
-      "image": "https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-12-14/2026-12-14-carl-cox-credits-phones-for-club-comeback-wiki.jpg",
+      "source": "NiT",
+      "sourceUrl": "https://www.nit.pt/cultura/musica/fatboy-slim-vai-tocar-numa-praia-do-porto-no-proximo-verao",
+      "image": "https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-12-14/2026-12-14-fatboy-slim-plays-a-secret-porto-beach-photo2.jpg",
       "hashtags": [
-        "carlcox",
-        "clubculture",
-        "techno",
-        "housemusic",
-        "dancefloor",
-        "nophones"
+        "fatboyslim",
+        "porto",
+        "bigbeat",
+        "beachparty",
+        "portugalnightlife"
       ],
-      "issue": 112,
-      "points": [],
-      "beat": "club",
-      "heat": 7,
+      "issue": 113,
+      "points": [
+        {
+          "title": "250,000 in Brighton",
+          "text": "In July 2002, the second Big Beach Boutique drew around 250,000 people to the seafront in Brighton, on England's south coast."
+        },
+        {
+          "title": "His 2026 in Portugal",
+          "text": "He sold out two nights at 8Marvila in Lisbon on 12 and 13 March, then played the open-air amphitheatre at Parque do Avioso, Maia, on 1 May."
+        },
+        {
+          "title": "Since the 25 de Abril",
+          "text": "He first came to Portugal as a child around the 1974 revolution. \"I fell in love with Portugal then,\" he told NiT. He spent three weeks here during Euro 2004."
+        }
+      ],
+      "beat": "pt",
+      "heat": 6,
       "quality": {
-        "interest": 6,
-        "accuracy": 9,
-        "hook": 7
+        "interest": 7,
+        "accuracy": 10,
+        "hook": 8
       },
       "slot": "pt-night"
     },
     "posted": {
-      "id": "a070a55b64c9",
-      "url": "https://djmag.com/news/carl-cox-says-phones-dancefloor-are-driving-people-back-clubs-through-fomo",
-      "title": "Carl Cox says phones on the dancefloor are driving people back to clubs through FOMO",
-      "headline": "Carl Cox credits phones for club comeback",
-      "source": "DJ Mag",
-      "slug": "2026-12-14-carl-cox-credits-phones-for-club-comeback"
+      "id": "5810ddf136c5",
+      "url": "https://www.nit.pt/cultura/musica/fatboy-slim-vai-tocar-numa-praia-do-porto-no-proximo-verao",
+      "title": "Fatboy Slim vai tocar numa praia do Porto no próximo verão",
+      "headline": "Fatboy Slim plays a secret Porto beach",
+      "source": "NiT",
+      "slug": "2026-12-14-fatboy-slim-plays-a-secret-porto-beach"
     },
-    "storyAt": "2026-12-14T13:32:58.000Z",
+    "storyAt": "2026-12-14T15:41:53.000Z",
     "checks": [
-      "caption ok (501 chars, 6 hashtags, 3 mentions)",
-      "2 slide(s) online",
+      "caption ok (530 chars, 5 hashtags, 0 mentions)",
+      "5 slide(s) online",
       "video online",
       "story online",
       "website article ok",
       "Instagram accepted the post (with motion cover)",
       "Instagram accepted the story"
     ],
-    "previewMsgId": 593,
-    "previewFor": "2026-12-14T15:26:30.417Z",
-    "previewAt": "2026-12-14T15:27:45.453Z",
-    "board": "new"
+    "replaces": 593
   }
 ]

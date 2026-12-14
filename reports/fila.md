@@ -1,6 +1,6 @@
 # HARDMAG: fila de posts
 
-Atualizado segunda, 14/12, 15:27 (hora de Lisboa). Cada post é escrito, revisado pelo editor-chefe, renderizado e testado na API do Instagram até 2 dias antes do horário. No horário, só é publicado.
+Atualizado segunda, 14/12, 18:01 (hora de Lisboa). Cada post é escrito, revisado pelo editor-chefe, renderizado e testado na API do Instagram até 2 dias antes do horário. No horário, só é publicado.
 
 **Prontos:** 2 · **Horários ainda sem post (próximas 24 h):** terça, 15/12, 09:00 Notícias PT, terça, 15/12, 12:00 Almoço, terça, 15/12, 14:53 Artistas, terça, 15/12, 19:50 Cena, terça, 15/12, 22:10 Noite
 
@@ -30,29 +30,28 @@ Source and photo: @mixmag
 Verificado: caption ok (405 chars, 5 hashtags, 1 mentions) · 2 slide(s) online · video online · story online · website article ok · Instagram accepted the post (with motion cover) · Instagram accepted the story
 
 ### segunda, 14/12, 22:47 · Noite · ✅ pronto
-**Carl Cox credits phones for club comeback** (news)
+**Fatboy Slim plays a secret Porto beach** (news)
 
-<img src="https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-12-14/2026-12-14-carl-cox-credits-phones-for-club-comeback-1.jpg" width="260"> <img src="https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-12-14/2026-12-14-carl-cox-credits-phones-for-club-comeback-2.jpg" width="130">
+<img src="https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-12-14/2026-12-14-fatboy-slim-plays-a-secret-porto-beach-1.jpg" width="260"> <img src="https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-12-14/2026-12-14-fatboy-slim-plays-a-secret-porto-beach-2.jpg" width="130"> <img src="https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-12-14/2026-12-14-fatboy-slim-plays-a-secret-porto-beach-3.jpg" width="130"> <img src="https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-12-14/2026-12-14-fatboy-slim-plays-a-secret-porto-beach-4.jpg" width="130"> <img src="https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-12-14/2026-12-14-fatboy-slim-plays-a-secret-porto-beach-5.jpg" width="130">
 
 <details><summary>Legenda</summary>
 
 ```
-@carlcoxofficial reckons phones on the dancefloor are filling clubs, not killing them.
+Fatboy Slim once drew around 250,000 to Brighton's seafront. Next summer it's a Porto beach.
 
-The British DJ argues phones create FOMO that pulls people back out: "People are going out more now than they were before," he said, via @djmagofficial.
+He plays Saturday 17 July 2027, his only Portugal date, at a beach Bloom is keeping secret, with an unnamed special guest. The private sale opens 19 December, with limited tickets at up to 50% off.
 
-Our take: Phone-free floors feel better, but Cox has a point: FOMO sells tickets.
+Our take: Not exactly underground, but a Fatboy Slim beach party in July is hard for even techno purists to resist.
 
 Full story → hardmag.pt (link in bio)
 
-Source: @djmagofficial
-📸 Sergey Kozak, CC BY 2.0, via Wikimedia Commons
+Source and photo: NiT
 
-#carlcox #clubculture #techno #housemusic #dancefloor #nophones
+#fatboyslim #porto #bigbeat #beachparty #portugalnightlife
 ```
 </details>
 
-Verificado: caption ok (501 chars, 6 hashtags, 3 mentions) · 2 slide(s) online · video online · story online · website article ok · Instagram accepted the post (with motion cover) · Instagram accepted the story
+Verificado: caption ok (530 chars, 5 hashtags, 0 mentions) · 5 slide(s) online · video online · story online · website article ok · Instagram accepted the post (with motion cover) · Instagram accepted the story
 
 
 ## Recentes
