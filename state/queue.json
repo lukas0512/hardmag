@@ -6031,5 +6031,75 @@
       "source": "HARDMAG",
       "slug": "2026-12-14-pt-artists"
     }
+  },
+  {
+    "key": "2026-12-14-pt-scene",
+    "day": "2026-12-14",
+    "slot": "pt-scene",
+    "at": "2026-12-14T19:46:00.000Z",
+    "status": "ready",
+    "preparedAt": "2026-12-14T12:03:45.912Z",
+    "headline": "Broadwick Live ends music at London's Drumsheds",
+    "kind": "news",
+    "urls": [
+      "https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-12-14/2026-12-14-broadwick-live-ends-music-at-londons-drumsheds-1.jpg",
+      "https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-12-14/2026-12-14-broadwick-live-ends-music-at-londons-drumsheds-2.jpg"
+    ],
+    "videoUrl": "https://cdn.jsdelivr.net/gh/lukas0512/hardmag@media/media/2026-12-14/2026-12-14-broadwick-live-ends-music-at-londons-drumsheds-1.mp4",
+    "storyUrl": "https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-12-14/2026-12-14-broadwick-live-ends-music-at-londons-drumsheds-story.jpg",
+    "caption": "Broadwick Live is done with Drumsheds.\n\nThe events giant confirmed this season is its last at the London venue, with one final event in January.\n\nOur take: When an events giant like Broadwick steps back from a London room, even big-scale programming starts to look fragile.\n\nFull story → hardmag.pt (link in bio)\n\nSource and photo: @mixmag\n\n#drumsheds #broadwicklive #londonnightlife #clubculture #ukclubs",
+    "handles": [],
+    "article": {
+      "slug": "2026-12-14-broadwick-live-ends-music-at-londons-drumsheds",
+      "kicker": "CLUB CULTURE",
+      "headline": "Broadwick Live ends music at London's Drumsheds",
+      "highlight": [
+        "Drumsheds"
+      ],
+      "standfirst": "Broadwick Live confirmed this Drumsheds season is its last, with one final event in January before music programming ends in 2027.",
+      "body": [
+        "Broadwick Live will stop its music programming at Drumsheds in London in 2027.",
+        "The events giant has confirmed that the current season will be its last at the venue, with one final event in January.",
+        "Mixmag first reported the news. The source does not say what happens to Drumsheds after Broadwick Live steps back."
+      ],
+      "source": "Mixmag",
+      "sourceUrl": "https://mixmag.net/read/broadwick-live-music-programming-end-london-drumsheds-2027-news",
+      "image": "https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-12-14/2026-12-14-broadwick-live-ends-music-at-londons-drumsheds-photo1.jpg",
+      "hashtags": [
+        "drumsheds",
+        "broadwicklive",
+        "londonnightlife",
+        "clubculture",
+        "ukclubs"
+      ],
+      "issue": 111,
+      "points": [],
+      "beat": "club",
+      "heat": 6,
+      "quality": {
+        "interest": 6,
+        "accuracy": 9,
+        "hook": 7
+      },
+      "slot": "pt-scene"
+    },
+    "posted": {
+      "id": "bd76ecb0e2b1",
+      "url": "https://mixmag.net/read/broadwick-live-music-programming-end-london-drumsheds-2027-news",
+      "title": "Broadwick Live to cease music programming at London’s DRUMSHEDS in 2027",
+      "headline": "Broadwick Live ends music at London's Drumsheds",
+      "source": "Mixmag",
+      "slug": "2026-12-14-broadwick-live-ends-music-at-londons-drumsheds"
+    },
+    "storyAt": "2026-12-14T11:29:00.000Z",
+    "checks": [
+      "caption ok (405 chars, 5 hashtags, 1 mentions)",
+      "2 slide(s) online",
+      "video online",
+      "story online",
+      "website article ok",
+      "Instagram accepted the post (with motion cover)",
+      "Instagram accepted the story"
+    ]
   }
 ]

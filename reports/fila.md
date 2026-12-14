@@ -1,8 +1,8 @@
 # HARDMAG: fila de posts
 
-Atualizado segunda, 14/12, 11:12 (hora de Lisboa). Cada post é escrito, revisado pelo editor-chefe, renderizado e testado na API do Instagram até 2 dias antes do horário. No horário, só é publicado.
+Atualizado segunda, 14/12, 12:04 (hora de Lisboa). Cada post é escrito, revisado pelo editor-chefe, renderizado e testado na API do Instagram até 2 dias antes do horário. No horário, só é publicado.
 
-**Prontos:** 1 · **Horários ainda sem post (próximas 24 h):** segunda, 14/12, 19:46 Cena, segunda, 14/12, 22:47 Noite, terça, 15/12, 09:00 Notícias PT, terça, 15/12, 12:00 Almoço, terça, 15/12, 14:53 Artistas, terça, 15/12, 19:50 Cena, terça, 15/12, 22:10 Noite
+**Prontos:** 2 · **Horários ainda sem post (próximas 24 h):** segunda, 14/12, 22:47 Noite, terça, 15/12, 09:00 Notícias PT, terça, 15/12, 12:00 Almoço, terça, 15/12, 14:53 Artistas, terça, 15/12, 19:50 Cena, terça, 15/12, 22:10 Noite
 
 ## Próximos
 ### segunda, 14/12, 12:34 · Almoço · ✅ pronto
@@ -27,6 +27,30 @@ C: Crew in, solo out
 </details>
 
 Verificado: caption ok (529 chars, 6 hashtags, 0 mentions) · 1 slide(s) online · story online · website article ok · Instagram accepted the post · Instagram accepted the story
+
+### segunda, 14/12, 19:46 · Cena · ✅ pronto
+**Broadwick Live ends music at London's Drumsheds** (news)
+
+<img src="https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-12-14/2026-12-14-broadwick-live-ends-music-at-londons-drumsheds-1.jpg" width="260"> <img src="https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-12-14/2026-12-14-broadwick-live-ends-music-at-londons-drumsheds-2.jpg" width="130">
+
+<details><summary>Legenda</summary>
+
+```
+Broadwick Live is done with Drumsheds.
+
+The events giant confirmed this season is its last at the London venue, with one final event in January.
+
+Our take: When an events giant like Broadwick steps back from a London room, even big-scale programming starts to look fragile.
+
+Full story → hardmag.pt (link in bio)
+
+Source and photo: @mixmag
+
+#drumsheds #broadwicklive #londonnightlife #clubculture #ukclubs
+```
+</details>
+
+Verificado: caption ok (405 chars, 5 hashtags, 1 mentions) · 2 slide(s) online · video online · story online · website article ok · Instagram accepted the post (with motion cover) · Instagram accepted the story
 
 
 ## Recentes
