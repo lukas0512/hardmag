@@ -5927,9 +5927,10 @@
     "previewMsgId": 585,
     "previewFor": "2026-12-14T10:40:31.726Z",
     "previewAt": "2026-12-14T10:41:44.069Z",
-    "board": "new",
+    "board": "posted link",
     "igMediaId": "18420891787085174",
-    "publishedAt": "2026-12-14T11:02:58.358Z"
+    "publishedAt": "2026-12-14T11:02:58.358Z",
+    "permalink": "https://www.instagram.com/p/Dg7TQgKD6De/"
   },
   {
     "key": "2026-12-14-pt-midday",
@@ -5996,5 +5997,39 @@
     "previewFor": "2026-12-14T11:00:40.569Z",
     "previewAt": "2026-12-14T11:01:30.976Z",
     "board": "new"
+  },
+  {
+    "key": "2026-12-14-pt-artists",
+    "day": "2026-12-14",
+    "slot": "pt-artists",
+    "at": "2026-12-14T15:14:00.000Z",
+    "status": "skipped",
+    "preparedAt": "2026-12-14T11:12:04.433Z",
+    "headline": "(no post: nothing cleared the bar, and today already has a poll)",
+    "kind": "news",
+    "urls": [],
+    "caption": "",
+    "handles": [],
+    "checks": [],
+    "error": "nothing cleared the bar, and today already has a poll",
+    "article": {
+      "slug": "2026-12-14-pt-artists",
+      "kicker": "",
+      "headline": "",
+      "highlight": [],
+      "standfirst": "",
+      "body": [],
+      "source": "HARDMAG",
+      "sourceUrl": "",
+      "hashtags": []
+    },
+    "posted": {
+      "id": "empty-2026-12-14-pt-artists",
+      "url": "",
+      "title": "",
+      "headline": "",
+      "source": "HARDMAG",
+      "slug": "2026-12-14-pt-artists"
+    }
   }
 ]

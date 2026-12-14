@@ -1,8 +1,8 @@
 # HARDMAG: fila de posts
 
-Atualizado segunda, 14/12, 11:03 (hora de Lisboa). Cada post é escrito, revisado pelo editor-chefe, renderizado e testado na API do Instagram até 2 dias antes do horário. No horário, só é publicado.
+Atualizado segunda, 14/12, 11:12 (hora de Lisboa). Cada post é escrito, revisado pelo editor-chefe, renderizado e testado na API do Instagram até 2 dias antes do horário. No horário, só é publicado.
 
-**Prontos:** 1 · **Horários ainda sem post (próximas 24 h):** segunda, 14/12, 15:14 Artistas, segunda, 14/12, 19:46 Cena, segunda, 14/12, 22:47 Noite, terça, 15/12, 09:00 Notícias PT, terça, 15/12, 12:00 Almoço, terça, 15/12, 14:53 Artistas, terça, 15/12, 19:50 Cena, terça, 15/12, 22:10 Noite
+**Prontos:** 1 · **Horários ainda sem post (próximas 24 h):** segunda, 14/12, 19:46 Cena, segunda, 14/12, 22:47 Noite, terça, 15/12, 09:00 Notícias PT, terça, 15/12, 12:00 Almoço, terça, 15/12, 14:53 Artistas, terça, 15/12, 19:50 Cena, terça, 15/12, 22:10 Noite
 
 ## Próximos
 ### segunda, 14/12, 12:34 · Almoço · ✅ pronto
@@ -30,6 +30,22 @@ Verificado: caption ok (529 chars, 6 hashtags, 0 mentions) · 1 slide(s) online 
 
 
 ## Recentes
+### segunda, 14/12, 15:14 · Artistas · ⏭️ pulado
+**(no post: nothing cleared the bar, and today already has a poll)** (news)
+
+> Erro: nothing cleared the bar, and today already has a poll
+
+
+
+<details><summary>Legenda</summary>
+
+```
+
+```
+</details>
+
+Verificado: –
+
 ### segunda, 14/12, 08:41 · Notícias PT · 📤 publicado
 **Pete Tha Zouk carries Olhão to No. 37** (spotlight)
 
@@ -189,28 +205,4 @@ Full story → hardmag.pt (link in bio)
 </details>
 
 Verificado: caption ok (524 chars, 6 hashtags, 1 mentions) · 5 slide(s) online · video online · story online · website article ok · Instagram accepted the post (with motion cover) · Instagram accepted the story
-
-### sábado, 12/12, 08:44 · Notícias PT · ⌛ expirou
-**Jamie Jones goes solo on Hot Creations return** (news)
-
-<img src="https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-12-12/2026-12-12-jamie-jones-goes-solo-on-hot-creations-return-1.jpg" width="260"> <img src="https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-12-12/2026-12-12-jamie-jones-goes-solo-on-hot-creations-return-2.jpg" width="130"> <img src="https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-12-12/2026-12-12-jamie-jones-goes-solo-on-hot-creations-return-3.jpg" width="130"> <img src="https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-12-12/2026-12-12-jamie-jones-goes-solo-on-hot-creations-return-4.jpg" width="130"> <img src="https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-12-12/2026-12-12-jamie-jones-goes-solo-on-hot-creations-return-5.jpg" width="130">
-
-<details><summary>Legenda</summary>
-
-```
-Jamie Jones goes back to his own label alone: 'Shapeshifter' is out on Hot Creations.
-
-Released December 11, it's his first 2026 single on the label he co-founded with Lee Foss in 2010, and it follows records with Emmanuel Jal and Camden Cox. The bass carries it. The vocal is just a few well-timed syllables.
-
-Our take: After a year of features, Jones sounds sharpest when the vocal shrinks to a few syllables and the bass does the talking.
-
-Full story → hardmag.pt (link in bio)
-
-Source and photo: Magnetic Magazine
-
-#housemusic #jamiejones #hotcreations #newrelease #newmusic
-```
-</details>
-
-Verificado: caption ok (578 chars, 5 hashtags, 0 mentions) · 5 slide(s) online · video online · story online · website article ok · Instagram accepted the post (with motion cover) · Instagram accepted the story
 
