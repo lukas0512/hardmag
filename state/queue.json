@@ -5928,5 +5928,67 @@
     "previewFor": "2026-12-14T10:40:31.726Z",
     "previewAt": "2026-12-14T10:41:44.069Z",
     "board": "new"
+  },
+  {
+    "key": "2026-12-14-pt-midday",
+    "day": "2026-12-14",
+    "slot": "pt-midday",
+    "at": "2026-12-14T12:34:00.000Z",
+    "status": "ready",
+    "preparedAt": "2026-12-14T11:00:40.569Z",
+    "headline": "Raving alone or with your crew?",
+    "kind": "poll",
+    "urls": [
+      "https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-12-14/2026-12-14-poll-alone-or-with-your-crew-1.jpg"
+    ],
+    "storyUrl": "https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-12-14/2026-12-14-poll-alone-or-with-your-crew-story.jpg",
+    "caption": "Going out solo used to need explaining. Now plenty of ravers swear by it, while others say a night only counts with your people around you.\n\nThe case for solo: No waiting for anyone, no group chat logistics: you follow the music, stay for the set you came for, and meet strangers.\nThe case for with the crew: The best moments are shared ones: someone to watch your drink, find you at 6am, and remember that closing track with you.\n\nA: Solo\nB: With my crew\nC: Crew in, solo out\n\n#hardmag #clubculture #techno #house #lisboa #porto",
+    "handles": [],
+    "article": {
+      "slug": "2026-12-14-poll-alone-or-with-your-crew",
+      "kicker": "COMMUNITY POLL",
+      "headline": "Raving alone or with your crew?",
+      "highlight": [],
+      "standfirst": "Going out solo used to need explaining. Now plenty of ravers swear by it, while others say a night only counts with your people around you.\n\nThe case for solo: No waiting for anyone, no group chat logistics: you follow the music, stay for the set you came for, and meet strangers.\nThe case for with the crew: The best moments are shared ones: someone to watch your drink, find you at 6am, and remember that closing track with you.",
+      "body": [
+        "Going out solo used to need explaining. Now plenty of ravers swear by it, while others say a night only counts with your people around you.\n\nThe case for solo: No waiting for anyone, no group chat logistics: you follow the music, stay for the set you came for, and meet strangers.\nThe case for with the crew: The best moments are shared ones: someone to watch your drink, find you at 6am, and remember that closing track with you.",
+        "A: Solo",
+        "B: With my crew",
+        "C: Crew in, solo out"
+      ],
+      "source": "HARDMAG",
+      "sourceUrl": "https://www.instagram.com/hardmag.news/",
+      "hashtags": [
+        "#hardmag",
+        "#clubculture",
+        "#techno",
+        "#house",
+        "#lisboa",
+        "#porto",
+        "#rave",
+        "#dancefloor",
+        "#nightlife",
+        "#portugal"
+      ],
+      "issue": 110,
+      "beat": "pt",
+      "slot": "poll"
+    },
+    "posted": {
+      "id": "poll-2026-12-14",
+      "url": "https://hardmag.pt/news/2026-12-14-poll-alone-or-with-your-crew/",
+      "title": "Raving alone or with your crew?",
+      "headline": "Raving alone or with your crew?",
+      "source": "HARDMAG",
+      "slug": "2026-12-14-poll-alone-or-with-your-crew"
+    },
+    "checks": [
+      "caption ok (529 chars, 6 hashtags, 0 mentions)",
+      "1 slide(s) online",
+      "story online",
+      "website article ok",
+      "Instagram accepted the post",
+      "Instagram accepted the story"
+    ]
   }
 ]
