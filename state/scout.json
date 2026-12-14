@@ -1,5 +1,15 @@
 {
-  "lastRun": "2026-12-14T13:56:33.441Z",
-  "trends": "nos alive (500+), páginas da vida (500+), g20 (2000+), guitarrista the killers (100+), gianluca prestianni (5000+), embarcação (500+), ferrari (200+), 17 de dezembro (500+), inflação (500+), guilherme pinto basto (200+)",
-  "stories": []
+  "lastRun": "2026-12-14T17:37:03.506Z",
+  "trends": "nuno rogeiro (100+), creatina (100+), benfica b - vizela (500+), marco horácio (500+), estados unidos (200+), benfica braga (2000+), assembleia da república (200+), arquiteto paisagista (200+), edo bosch (2000+), anticiclone (1000+)",
+  "stories": [
+    {
+      "title": "Bristol festival Saccade unveils first names for 2027",
+      "url": "https://ra.co/news/86575",
+      "source": "Resident Advisor",
+      "published": "2026-12-14T09:00:00",
+      "summary": "Saccade has named its first 2027 acts. The Bristol festival is backed by local label and party series Accidental Meetings. It runs 2 to 4 April across Trinity Centre, Strange Brew, The Island, Rough Trade Bristol and Mickey Zoggs. DjRUM, Batu, Klein, Seefeel, Still House Plants and African Head Charge are among the first names. 2027 is the festival's third edition, and the full programme is still to come.",
+      "portugal": false,
+      "image": "https://static.ra.co/images/news/2026/mixcollage-10-dec-2026-04-12-pm-9687.jpg"
+    }
+  ]
 }
