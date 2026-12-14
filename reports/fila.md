@@ -1,34 +1,10 @@
 # HARDMAG: fila de posts
 
-Atualizado segunda, 14/12, 11:00 (hora de Lisboa). Cada post é escrito, revisado pelo editor-chefe, renderizado e testado na API do Instagram até 2 dias antes do horário. No horário, só é publicado.
+Atualizado segunda, 14/12, 11:03 (hora de Lisboa). Cada post é escrito, revisado pelo editor-chefe, renderizado e testado na API do Instagram até 2 dias antes do horário. No horário, só é publicado.
 
-**Prontos:** 2 · **Horários ainda sem post (próximas 24 h):** segunda, 14/12, 15:14 Artistas, segunda, 14/12, 19:46 Cena, segunda, 14/12, 22:47 Noite, terça, 15/12, 09:00 Notícias PT, terça, 15/12, 12:00 Almoço, terça, 15/12, 14:53 Artistas, terça, 15/12, 19:50 Cena, terça, 15/12, 22:10 Noite
+**Prontos:** 1 · **Horários ainda sem post (próximas 24 h):** segunda, 14/12, 15:14 Artistas, segunda, 14/12, 19:46 Cena, segunda, 14/12, 22:47 Noite, terça, 15/12, 09:00 Notícias PT, terça, 15/12, 12:00 Almoço, terça, 15/12, 14:53 Artistas, terça, 15/12, 19:50 Cena, terça, 15/12, 22:10 Noite
 
 ## Próximos
-### segunda, 14/12, 08:41 · Notícias PT · ✅ pronto
-**Pete Tha Zouk carries Olhão to No. 37** (spotlight)
-
-<img src="https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-12-14/2026-12-14-pete-tha-zouk-carries-olhao-to-no-37-1.jpg" width="260"> <img src="https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-12-14/2026-12-14-pete-tha-zouk-carries-olhao-to-no-37-2.jpg" width="130"> <img src="https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-12-14/2026-12-14-pete-tha-zouk-carries-olhao-to-no-37-3.jpg" width="130"> <img src="https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-12-14/2026-12-14-pete-tha-zouk-carries-olhao-to-no-37-4.jpg" width="130"> <img src="https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-12-14/2026-12-14-pete-tha-zouk-carries-olhao-to-no-37-5.jpg" width="130">
-
-<details><summary>Legenda</summary>
-
-```
-An Olhão kid became Portugal's highest-ranked DJ Mag act.
-
-@petethazouk (António Pedro, b. 1978) jumped 44 places to No. 37 in DJ Mag's Top 100 on 20 October 2011, the highest a Portuguese DJ had ever placed.
-
-Our take: Locomia's summers did more for Portuguese DJing than any academy, and the Algarve could use a room like that again.
-
-Full story → hardmag.pt (link in bio)
-
-📸 Pete Tha Zouk, CC BY-SA 3.0, via Wikimedia Commons
-
-#petethazouk #portuguesedj #algarve #olhao #djmagtop100
-```
-</details>
-
-Verificado: caption ok (486 chars, 5 hashtags, 1 mentions) · 5 slide(s) online · video online · story online · website article ok · Instagram accepted the post (with motion cover) · Instagram accepted the story
-
 ### segunda, 14/12, 12:34 · Almoço · ✅ pronto
 **Raving alone or with your crew?** (poll)
 
@@ -54,6 +30,30 @@ Verificado: caption ok (529 chars, 6 hashtags, 0 mentions) · 1 slide(s) online 
 
 
 ## Recentes
+### segunda, 14/12, 08:41 · Notícias PT · 📤 publicado
+**Pete Tha Zouk carries Olhão to No. 37** (spotlight)
+
+<img src="https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-12-14/2026-12-14-pete-tha-zouk-carries-olhao-to-no-37-1.jpg" width="260"> <img src="https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-12-14/2026-12-14-pete-tha-zouk-carries-olhao-to-no-37-2.jpg" width="130"> <img src="https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-12-14/2026-12-14-pete-tha-zouk-carries-olhao-to-no-37-3.jpg" width="130"> <img src="https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-12-14/2026-12-14-pete-tha-zouk-carries-olhao-to-no-37-4.jpg" width="130"> <img src="https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-12-14/2026-12-14-pete-tha-zouk-carries-olhao-to-no-37-5.jpg" width="130">
+
+<details><summary>Legenda</summary>
+
+```
+An Olhão kid became Portugal's highest-ranked DJ Mag act.
+
+@petethazouk (António Pedro, b. 1978) jumped 44 places to No. 37 in DJ Mag's Top 100 on 20 October 2011, the highest a Portuguese DJ had ever placed.
+
+Our take: Locomia's summers did more for Portuguese DJing than any academy, and the Algarve could use a room like that again.
+
+Full story → hardmag.pt (link in bio)
+
+📸 Pete Tha Zouk, CC BY-SA 3.0, via Wikimedia Commons
+
+#petethazouk #portuguesedj #algarve #olhao #djmagtop100
+```
+</details>
+
+Verificado: caption ok (486 chars, 5 hashtags, 1 mentions) · 5 slide(s) online · video online · story online · website article ok · Instagram accepted the post (with motion cover) · Instagram accepted the story · [ver no Instagram](https://www.instagram.com/hardmag.news/)
+
 ### domingo, 13/12, 22:12 · Noite · ⏭️ pulado
 **(no post: nothing cleared the bar, and today already has a poll)** (news)
 
@@ -213,31 +213,4 @@ Source and photo: Magnetic Magazine
 </details>
 
 Verificado: caption ok (578 chars, 5 hashtags, 0 mentions) · 5 slide(s) online · video online · story online · website article ok · Instagram accepted the post (with motion cover) · Instagram accepted the story
-
-### sexta, 11/12, 22:24 · Noite · ⌛ expirou
-**L'Impératrice bring a DJ set to Casino Estoril** (news)
-
-<img src="https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-12-11/2026-12-11-limperatrice-bring-a-dj-set-to-casino-estoril-1.jpg" width="260"> <img src="https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-12-11/2026-12-11-limperatrice-bring-a-dj-set-to-casino-estoril-2.jpg" width="130"> <img src="https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-12-11/2026-12-11-limperatrice-bring-a-dj-set-to-casino-estoril-3.jpg" width="130"> <img src="https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-12-11/2026-12-11-limperatrice-bring-a-dj-set-to-casino-estoril-4.jpg" width="130"> <img src="https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-12-11/2026-12-11-limperatrice-bring-a-dj-set-to-casino-estoril-5.jpg" width="130">
-
-<details><summary>Legenda</summary>
-
-```
-French band L'Impératrice swap the stage for the decks at Casino Estoril.
-
-They headline Cascais Atlantic Sunsets – Afterglow on 19 December in the Salão Preto e Prata, with DJ Vibe and @moullinex.
-
-Our take: A Lux legend, a Discotexas co-founder and a French band behind the decks: a smart winter move for Cascais.
-
-@discotexas
-
-Full story → hardmag.pt (link in bio)
-
-Source: Notícias ao Minuto
-📸 Selbymay, CC BY 4.0, via Wikimedia Commons
-
-#cascais #lisbon #housemusic #djvibe #moullinex #limperatrice
-```
-</details>
-
-Verificado: caption ok (504 chars, 6 hashtags, 2 mentions) · 5 slide(s) online · video online · story online · website article ok · Instagram accepted the post (with motion cover) · Instagram accepted the story
 

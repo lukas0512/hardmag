@@ -5840,7 +5840,7 @@
     "day": "2026-12-14",
     "slot": "pt-news",
     "at": "2026-12-14T08:41:00.000Z",
-    "status": "ready",
+    "status": "posted",
     "preparedAt": "2026-12-14T10:40:31.726Z",
     "headline": "Pete Tha Zouk carries Olhão to No. 37",
     "kind": "spotlight",
@@ -5927,7 +5927,9 @@
     "previewMsgId": 585,
     "previewFor": "2026-12-14T10:40:31.726Z",
     "previewAt": "2026-12-14T10:41:44.069Z",
-    "board": "new"
+    "board": "new",
+    "igMediaId": "18420891787085174",
+    "publishedAt": "2026-12-14T11:02:58.358Z"
   },
   {
     "key": "2026-12-14-pt-midday",
