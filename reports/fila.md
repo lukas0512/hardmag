@@ -1,33 +1,10 @@
 # HARDMAG: fila de posts
 
-Atualizado segunda, 14/12, 12:04 (hora de Lisboa). Cada post é escrito, revisado pelo editor-chefe, renderizado e testado na API do Instagram até 2 dias antes do horário. No horário, só é publicado.
+Atualizado segunda, 14/12, 12:34 (hora de Lisboa). Cada post é escrito, revisado pelo editor-chefe, renderizado e testado na API do Instagram até 2 dias antes do horário. No horário, só é publicado.
 
-**Prontos:** 2 · **Horários ainda sem post (próximas 24 h):** segunda, 14/12, 22:47 Noite, terça, 15/12, 09:00 Notícias PT, terça, 15/12, 12:00 Almoço, terça, 15/12, 14:53 Artistas, terça, 15/12, 19:50 Cena, terça, 15/12, 22:10 Noite
+**Prontos:** 1 · **Horários ainda sem post (próximas 24 h):** segunda, 14/12, 22:47 Noite, terça, 15/12, 09:00 Notícias PT, terça, 15/12, 12:00 Almoço, terça, 15/12, 14:53 Artistas, terça, 15/12, 19:50 Cena, terça, 15/12, 22:10 Noite
 
 ## Próximos
-### segunda, 14/12, 12:34 · Almoço · ✅ pronto
-**Raving alone or with your crew?** (poll)
-
-<img src="https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-12-14/2026-12-14-poll-alone-or-with-your-crew-1.jpg" width="260">
-
-<details><summary>Legenda</summary>
-
-```
-Going out solo used to need explaining. Now plenty of ravers swear by it, while others say a night only counts with your people around you.
-
-The case for solo: No waiting for anyone, no group chat logistics: you follow the music, stay for the set you came for, and meet strangers.
-The case for with the crew: The best moments are shared ones: someone to watch your drink, find you at 6am, and remember that closing track with you.
-
-A: Solo
-B: With my crew
-C: Crew in, solo out
-
-#hardmag #clubculture #techno #house #lisboa #porto
-```
-</details>
-
-Verificado: caption ok (529 chars, 6 hashtags, 0 mentions) · 1 slide(s) online · story online · website article ok · Instagram accepted the post · Instagram accepted the story
-
 ### segunda, 14/12, 19:46 · Cena · ✅ pronto
 **Broadwick Live ends music at London's Drumsheds** (news)
 
@@ -69,6 +46,29 @@ Verificado: caption ok (405 chars, 5 hashtags, 1 mentions) · 2 slide(s) online 
 </details>
 
 Verificado: –
+
+### segunda, 14/12, 12:34 · Almoço · 📤 publicado
+**Raving alone or with your crew?** (poll)
+
+<img src="https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-12-14/2026-12-14-poll-alone-or-with-your-crew-1.jpg" width="260">
+
+<details><summary>Legenda</summary>
+
+```
+Going out solo used to need explaining. Now plenty of ravers swear by it, while others say a night only counts with your people around you.
+
+The case for solo: No waiting for anyone, no group chat logistics: you follow the music, stay for the set you came for, and meet strangers.
+The case for with the crew: The best moments are shared ones: someone to watch your drink, find you at 6am, and remember that closing track with you.
+
+A: Solo
+B: With my crew
+C: Crew in, solo out
+
+#hardmag #clubculture #techno #house #lisboa #porto
+```
+</details>
+
+Verificado: caption ok (529 chars, 6 hashtags, 0 mentions) · 1 slide(s) online · story online · website article ok · Instagram accepted the post · Instagram accepted the story · [ver no Instagram](https://www.instagram.com/hardmag.news/)
 
 ### segunda, 14/12, 08:41 · Notícias PT · 📤 publicado
 **Pete Tha Zouk carries Olhão to No. 37** (spotlight)
@@ -205,28 +205,4 @@ Source and photo: @electronicgroove
 </details>
 
 Verificado: caption ok (540 chars, 6 hashtags, 1 mentions) · 5 slide(s) online · video online · story online · website article ok · Instagram accepted the post (with motion cover) · Instagram accepted the story · [ver no Instagram](https://www.instagram.com/hardmag.news/)
-
-### sábado, 12/12, 14:44 · Artistas · ⌛ expirou
-**Branko wires Lisbon to Cape Town and São Paulo** (spotlight)
-
-<img src="https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-12-12/2026-12-12-branko-wires-lisbon-to-cape-town-and-sao-paulo-1.jpg" width="260"> <img src="https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-12-12/2026-12-12-branko-wires-lisbon-to-cape-town-and-sao-paulo-2.jpg" width="130"> <img src="https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-12-12/2026-12-12-branko-wires-lisbon-to-cape-town-and-sao-paulo-3.jpg" width="130"> <img src="https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-12-12/2026-12-12-branko-wires-lisbon-to-cape-town-and-sao-paulo-4.jpg" width="130"> <img src="https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-12-12/2026-12-12-branko-wires-lisbon-to-cape-town-and-sao-paulo-5.jpg" width="130">
-
-<details><summary>Legenda</summary>
-
-```
-Buraka Som Sistema, M.I.A.'s AIM, the Eurovision 2018 interval in Lisbon: @brankoofficial did all three.
-
-The Portuguese DJ and producer, born João Barbosa, released his third solo album SOMA in March 2024, trailed by "Slide" with Jay Prince.
-
-Our take: Branko builds from a Lisbon label HQ and pulls global names: a better blueprint for the pista than copying Berlin.
-
-Full story → hardmag.pt (link in bio)
-
-📸 KingMak1, CC BY-SA 4.0, via Wikimedia Commons
-
-#branko #enchufada #burakasomsistema #lisbon #clubmusic #ntsradio
-```
-</details>
-
-Verificado: caption ok (524 chars, 6 hashtags, 1 mentions) · 5 slide(s) online · video online · story online · website article ok · Instagram accepted the post (with motion cover) · Instagram accepted the story
 
