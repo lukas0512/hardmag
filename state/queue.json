@@ -5813,5 +5813,81 @@
     "previewAt": "2026-12-14T12:05:03.114Z",
     "board": "new",
     "refreshTried": "2026-12-14T14:54:57.280Z"
+  },
+  {
+    "key": "2026-12-14-pt-night",
+    "day": "2026-12-14",
+    "slot": "pt-night",
+    "at": "2026-12-14T22:47:00.000Z",
+    "status": "ready",
+    "preparedAt": "2026-12-14T15:26:30.417Z",
+    "headline": "Carl Cox credits phones for club comeback",
+    "kind": "news",
+    "urls": [
+      "https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-12-14/2026-12-14-carl-cox-credits-phones-for-club-comeback-1.jpg",
+      "https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-12-14/2026-12-14-carl-cox-credits-phones-for-club-comeback-2.jpg"
+    ],
+    "videoUrl": "https://cdn.jsdelivr.net/gh/lukas0512/hardmag@media/media/2026-12-14/2026-12-14-carl-cox-credits-phones-for-club-comeback-1.mp4",
+    "storyUrl": "https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-12-14/2026-12-14-carl-cox-credits-phones-for-club-comeback-story.jpg",
+    "caption": "@carlcoxofficial reckons phones on the dancefloor are filling clubs, not killing them.\n\nThe British DJ argues phones create FOMO that pulls people back out: \"People are going out more now than they were before,\" he said, via @djmagofficial.\n\nOur take: Phone-free floors feel better, but Cox has a point: FOMO sells tickets.\n\nFull story → hardmag.pt (link in bio)\n\nSource: @djmagofficial\n📸 Sergey Kozak, CC BY 2.0, via Wikimedia Commons\n\n#carlcox #clubculture #techno #housemusic #dancefloor #nophones",
+    "handles": [
+      "carlcoxofficial",
+      "djmagofficial"
+    ],
+    "article": {
+      "slug": "2026-12-14-carl-cox-credits-phones-for-club-comeback",
+      "kicker": "CLUB CULTURE",
+      "headline": "Carl Cox credits phones for club comeback",
+      "highlight": [
+        "Carl Cox"
+      ],
+      "standfirst": "Carl Cox says phones on the dancefloor create FOMO that is driving people back to clubs.",
+      "body": [
+        "Carl Cox thinks the phone on the dancefloor is doing clubs a favour. According to DJ Mag, the British DJ says phones are driving people back to clubs, and he puts it down to FOMO, the fear of missing out.",
+        "\"People are going out more now than they were before, and it's because of the phones,\" Cox said, as reported by DJ Mag.",
+        "His argument goes like this: the phones clubbers love to complain about are also what make the people who stayed home wish they'd gone out.",
+        "That puts him on an unexpected side of one of the scene's longest arguments. Phones on the dancefloor usually come up as a problem. Cox sees them as a reason the dancefloor is busier.",
+        "DJ Mag's short report doesn't say where or when Cox made the comments, or what else he said."
+      ],
+      "source": "DJ Mag",
+      "sourceUrl": "https://djmag.com/news/carl-cox-says-phones-dancefloor-are-driving-people-back-clubs-through-fomo",
+      "image": "https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-12-14/2026-12-14-carl-cox-credits-phones-for-club-comeback-wiki.jpg",
+      "hashtags": [
+        "carlcox",
+        "clubculture",
+        "techno",
+        "housemusic",
+        "dancefloor",
+        "nophones"
+      ],
+      "issue": 112,
+      "points": [],
+      "beat": "club",
+      "heat": 7,
+      "quality": {
+        "interest": 6,
+        "accuracy": 9,
+        "hook": 7
+      },
+      "slot": "pt-night"
+    },
+    "posted": {
+      "id": "a070a55b64c9",
+      "url": "https://djmag.com/news/carl-cox-says-phones-dancefloor-are-driving-people-back-clubs-through-fomo",
+      "title": "Carl Cox says phones on the dancefloor are driving people back to clubs through FOMO",
+      "headline": "Carl Cox credits phones for club comeback",
+      "source": "DJ Mag",
+      "slug": "2026-12-14-carl-cox-credits-phones-for-club-comeback"
+    },
+    "storyAt": "2026-12-14T13:32:58.000Z",
+    "checks": [
+      "caption ok (501 chars, 6 hashtags, 3 mentions)",
+      "2 slide(s) online",
+      "video online",
+      "story online",
+      "website article ok",
+      "Instagram accepted the post (with motion cover)",
+      "Instagram accepted the story"
+    ]
   }
 ]
