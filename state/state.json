@@ -1,11 +1,5 @@
 {
   "seen": {
-    "23c0d175e955": "2026-11-23T18:19:09.504Z",
-    "f46f0a273f6a": "2026-11-23T18:19:09.504Z",
-    "0870cc7e1756": "2026-11-23T18:19:09.504Z",
-    "7a98ecd0c5ef": "2026-11-23T18:19:09.504Z",
-    "e61063bb169d": "2026-11-23T18:19:09.504Z",
-    "544057ea197e": "2026-11-23T18:19:09.504Z",
     "41447f51c857": "2026-11-23T20:53:31.288Z",
     "97deb0538126": "2026-11-23T20:53:31.288Z",
     "bc6bd9857d83": "2026-11-23T20:53:31.288Z",
@@ -2857,6 +2851,16 @@
       "slug": "2026-12-14-poll-alone-or-with-your-crew",
       "at": "2026-12-14T12:34:19.452Z",
       "igMediaId": "18049534178834064"
+    },
+    {
+      "id": "bd76ecb0e2b1",
+      "url": "https://mixmag.net/read/broadwick-live-music-programming-end-london-drumsheds-2027-news",
+      "title": "Broadwick Live to cease music programming at London’s DRUMSHEDS in 2027",
+      "headline": "Broadwick Live ends music at London's Drumsheds",
+      "source": "Mixmag",
+      "slug": "2026-12-14-broadwick-live-ends-music-at-londons-drumsheds",
+      "at": "2026-12-14T20:05:56.511Z",
+      "igMediaId": "18125018522062487"
     }
   ]
 }
