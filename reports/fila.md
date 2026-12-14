@@ -1,11 +1,34 @@
 # HARDMAG: fila de posts
 
-Atualizado domingo, 13/12, 19:55 (hora de Lisboa). Cada post é escrito, revisado pelo editor-chefe, renderizado e testado na API do Instagram até 2 dias antes do horário. No horário, só é publicado.
+Atualizado segunda, 14/12, 10:41 (hora de Lisboa). Cada post é escrito, revisado pelo editor-chefe, renderizado e testado na API do Instagram até 2 dias antes do horário. No horário, só é publicado.
 
-**Prontos:** 0 · **Horários ainda sem post (próximas 24 h):** segunda, 14/12, 08:41 Notícias PT, segunda, 14/12, 12:34 Almoço, segunda, 14/12, 15:14 Artistas, segunda, 14/12, 19:46 Cena, segunda, 14/12, 22:47 Noite
+**Prontos:** 1 · **Horários ainda sem post (próximas 24 h):** segunda, 14/12, 12:34 Almoço, segunda, 14/12, 15:14 Artistas, segunda, 14/12, 19:46 Cena, segunda, 14/12, 22:47 Noite, terça, 15/12, 09:00 Notícias PT, terça, 15/12, 12:00 Almoço, terça, 15/12, 14:53 Artistas, terça, 15/12, 19:50 Cena, terça, 15/12, 22:10 Noite
 
 ## Próximos
-_Nada na fila agora._
+### segunda, 14/12, 08:41 · Notícias PT · ✅ pronto
+**Pete Tha Zouk carries Olhão to No. 37** (spotlight)
+
+<img src="https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-12-14/2026-12-14-pete-tha-zouk-carries-olhao-to-no-37-1.jpg" width="260"> <img src="https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-12-14/2026-12-14-pete-tha-zouk-carries-olhao-to-no-37-2.jpg" width="130"> <img src="https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-12-14/2026-12-14-pete-tha-zouk-carries-olhao-to-no-37-3.jpg" width="130"> <img src="https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-12-14/2026-12-14-pete-tha-zouk-carries-olhao-to-no-37-4.jpg" width="130"> <img src="https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-12-14/2026-12-14-pete-tha-zouk-carries-olhao-to-no-37-5.jpg" width="130">
+
+<details><summary>Legenda</summary>
+
+```
+An Olhão kid became Portugal's highest-ranked DJ Mag act.
+
+@petethazouk (António Pedro, b. 1978) jumped 44 places to No. 37 in DJ Mag's Top 100 on 20 October 2011, the highest a Portuguese DJ had ever placed.
+
+Our take: Locomia's summers did more for Portuguese DJing than any academy, and the Algarve could use a room like that again.
+
+Full story → hardmag.pt (link in bio)
+
+📸 Pete Tha Zouk, CC BY-SA 3.0, via Wikimedia Commons
+
+#petethazouk #portuguesedj #algarve #olhao #djmagtop100
+```
+</details>
+
+Verificado: caption ok (486 chars, 5 hashtags, 1 mentions) · 5 slide(s) online · video online · story online · website article ok · Instagram accepted the post (with motion cover) · Instagram accepted the story
+
 
 ## Recentes
 ### domingo, 13/12, 22:12 · Noite · ⏭️ pulado

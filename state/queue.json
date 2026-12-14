@@ -1,75 +1,5 @@
 [
   {
-    "key": "2026-11-29-pt-night",
-    "day": "2026-11-29",
-    "slot": "pt-night",
-    "at": "2026-11-29T22:27:00.000Z",
-    "status": "posted",
-    "preparedAt": "2026-11-29T14:39:00.738Z",
-    "headline": "Raving solo or with your crew?",
-    "kind": "poll",
-    "urls": [
-      "https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-11-29/2026-11-29-poll-alone-or-with-your-crew-1.jpg"
-    ],
-    "storyUrl": "https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-11-29/2026-11-29-poll-alone-or-with-your-crew-story.jpg",
-    "caption": "Ask anyone who has been at the front at 6am and half of them showed up alone.\n\nThe case for solo: nobody wants to leave at 3am, nobody's stuck in the cloakroom queue, and you follow the set instead of the group chat. You dance however you want and nobody sees you.\n\nThe case for the crew: the noite starts at the pre-drinks and ends at the bakery. Someone watches your drink, someone gets you home, and the drop where everyone loses it at once only feels that good because they're next to you.\n\nThen there's the middle option: you all walk in together, the crew splits up by the second hour, and you find each other again at the closing track.\n\nOur take: the best pistas run on both. The solo regulars keep the energy steady, the crews make the noise.\n\nA: Solo, always\nB: Crew or nothing\nC: Arrive together, end solo\nD: Depends on the lineup\n\n#hardmag #clubculture #lisboa #porto #techno #hardtechno",
-    "handles": [],
-    "article": {
-      "slug": "2026-11-29-poll-alone-or-with-your-crew",
-      "kicker": "COMMUNITY POLL",
-      "headline": "Raving solo or with your crew?",
-      "highlight": [],
-      "standfirst": "Ask anyone who has been at the front at 6am and half of them showed up alone.\n\nThe case for solo: nobody wants to leave at 3am, nobody's stuck in the cloakroom queue, and you follow the set instead of the group chat. You dance however you want and nobody sees you.\n\nThe case for the crew: the noite starts at the pre-drinks and ends at the bakery. Someone watches your drink, someone gets you home, and the drop where everyone loses it at once only feels that good because they're next to you.\n\nThen there's the middle option: you all walk in together, the crew splits up by the second hour, and you find each other again at the closing track.\n\nOur take: the best pistas run on both. The solo regulars keep the energy steady, the crews make the noise.",
-      "body": [
-        "Ask anyone who has been at the front at 6am and half of them showed up alone.\n\nThe case for solo: nobody wants to leave at 3am, nobody's stuck in the cloakroom queue, and you follow the set instead of the group chat. You dance however you want and nobody sees you.\n\nThe case for the crew: the noite starts at the pre-drinks and ends at the bakery. Someone watches your drink, someone gets you home, and the drop where everyone loses it at once only feels that good because they're next to you.\n\nThen there's the middle option: you all walk in together, the crew splits up by the second hour, and you find each other again at the closing track.\n\nOur take: the best pistas run on both. The solo regulars keep the energy steady, the crews make the noise.",
-        "A: Solo, always",
-        "B: Crew or nothing",
-        "C: Arrive together, end solo",
-        "D: Depends on the lineup"
-      ],
-      "source": "HARDMAG",
-      "sourceUrl": "https://www.instagram.com/hardmag.news/",
-      "hashtags": [
-        "hardmag",
-        "clubculture",
-        "lisboa",
-        "porto",
-        "techno",
-        "hardtechno",
-        "fastgroove",
-        "bouncy",
-        "rave",
-        "nightlife"
-      ],
-      "issue": 54,
-      "beat": "pt",
-      "slot": "poll"
-    },
-    "posted": {
-      "id": "poll-2026-11-29",
-      "url": "https://hardmag.pt/news/2026-11-29-poll-alone-or-with-your-crew/",
-      "title": "Raving solo or with your crew?",
-      "headline": "Raving solo or with your crew?",
-      "source": "HARDMAG",
-      "slug": "2026-11-29-poll-alone-or-with-your-crew"
-    },
-    "checks": [
-      "caption ok (899 chars, 6 hashtags, 0 mentions)",
-      "1 slide(s) online",
-      "story online",
-      "website article ok",
-      "Instagram accepted the post",
-      "Instagram accepted the story"
-    ],
-    "previewMsgId": 100,
-    "previewFor": "2026-11-29T14:39:00.738Z",
-    "refreshTried": "2026-11-29T17:33:56.423Z",
-    "reminded": true,
-    "igMediaId": "18094465916507909",
-    "publishedAt": "2026-11-30T00:34:26.409Z",
-    "board": "posted "
-  },
-  {
     "key": "2026-11-30-pt-midday",
     "day": "2026-11-30",
     "slot": "pt-midday",
@@ -226,74 +156,6 @@
     },
     "checks": [],
     "error": "caption too long (2490/2200)"
-  },
-  {
-    "key": "2026-11-30-pt-news",
-    "day": "2026-11-30",
-    "slot": "pt-news",
-    "at": "2026-11-30T08:56:00.000Z",
-    "status": "posted",
-    "preparedAt": "2026-11-30T01:40:16.265Z",
-    "headline": "What time should the club close?",
-    "kind": "poll",
-    "urls": [
-      "https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-11-30/2026-11-30-poll-ideal-closing-time-1.jpg"
-    ],
-    "storyUrl": "https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-11-30/2026-11-30-poll-ideal-closing-time-story.jpg",
-    "caption": "Every noite ends with the same fight: one half of your crew is ready for a bifana and bed, the other half is still waiting for the closing track.\n\nThe case for an earlier close: the peak-time hours are the hours that count. Short nights keep the energy dense, the crowd sharp and the Monday survivable. Nobody's best memory happens at 9am in a half-empty room.\n\nThe case for a late close: the best sets often start once the tourists leave. Long nights give a DJ room to build, and the people still on the floor after sunrise are the ones who really came to dance.\n\nOur take: you only find out which side you're on once the lights come up and you either feel relief or betrayal.\n\nA: 4am, then bed\nB: 6am, lights on\nC: 8am, sunglasses out\nD: Whenever the pista empties\n\n#hardmag #lisbonnightlife #clubculture #techno #hardtechno #fastgroove",
-    "handles": [],
-    "article": {
-      "slug": "2026-11-30-poll-ideal-closing-time",
-      "kicker": "COMMUNITY POLL",
-      "headline": "What time should the club close?",
-      "highlight": [],
-      "standfirst": "Every noite ends with the same fight: one half of your crew is ready for a bifana and bed, the other half is still waiting for the closing track.\n\nThe case for an earlier close: the peak-time hours are the hours that count. Short nights keep the energy dense, the crowd sharp and the Monday survivable. Nobody's best memory happens at 9am in a half-empty room.\n\nThe case for a late close: the best sets often start once the tourists leave. Long nights give a DJ room to build, and the people still on the floor after sunrise are the ones who really came to dance.\n\nOur take: you only find out which side you're on once the lights come up and you either feel relief or betrayal.",
-      "body": [
-        "Every noite ends with the same fight: one half of your crew is ready for a bifana and bed, the other half is still waiting for the closing track.\n\nThe case for an earlier close: the peak-time hours are the hours that count. Short nights keep the energy dense, the crowd sharp and the Monday survivable. Nobody's best memory happens at 9am in a half-empty room.\n\nThe case for a late close: the best sets often start once the tourists leave. Long nights give a DJ room to build, and the people still on the floor after sunrise are the ones who really came to dance.\n\nOur take: you only find out which side you're on once the lights come up and you either feel relief or betrayal.",
-        "A: 4am, then bed",
-        "B: 6am, lights on",
-        "C: 8am, sunglasses out",
-        "D: Whenever the pista empties"
-      ],
-      "source": "HARDMAG",
-      "sourceUrl": "https://www.instagram.com/hardmag.news/",
-      "hashtags": [
-        "hardmag",
-        "lisbonnightlife",
-        "clubculture",
-        "techno",
-        "hardtechno",
-        "fastgroove",
-        "bouncy",
-        "portugal",
-        "rave"
-      ],
-      "issue": 55,
-      "beat": "pt",
-      "slot": "poll"
-    },
-    "posted": {
-      "id": "poll-2026-11-30",
-      "url": "https://hardmag.pt/news/2026-11-30-poll-ideal-closing-time/",
-      "title": "What time should the club close?",
-      "headline": "What time should the club close?",
-      "source": "HARDMAG",
-      "slug": "2026-11-30-poll-ideal-closing-time"
-    },
-    "checks": [
-      "caption ok (838 chars, 6 hashtags, 0 mentions)",
-      "1 slide(s) online",
-      "story online",
-      "website article ok",
-      "Instagram accepted the post",
-      "Instagram accepted the story"
-    ],
-    "previewMsgId": 107,
-    "previewFor": "2026-11-30T01:40:16.265Z",
-    "reminded": true,
-    "igMediaId": "18130235812882091",
-    "publishedAt": "2026-11-30T11:14:21.875Z",
-    "board": "posted "
   },
   {
     "key": "2026-11-30-pt-midday",
@@ -5972,5 +5834,95 @@
       "source": "HARDMAG",
       "slug": "2026-12-13-pt-night"
     }
+  },
+  {
+    "key": "2026-12-14-pt-news",
+    "day": "2026-12-14",
+    "slot": "pt-news",
+    "at": "2026-12-14T08:41:00.000Z",
+    "status": "ready",
+    "preparedAt": "2026-12-14T10:40:31.726Z",
+    "headline": "Pete Tha Zouk carries Olhão to No. 37",
+    "kind": "spotlight",
+    "urls": [
+      "https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-12-14/2026-12-14-pete-tha-zouk-carries-olhao-to-no-37-1.jpg",
+      "https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-12-14/2026-12-14-pete-tha-zouk-carries-olhao-to-no-37-2.jpg",
+      "https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-12-14/2026-12-14-pete-tha-zouk-carries-olhao-to-no-37-3.jpg",
+      "https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-12-14/2026-12-14-pete-tha-zouk-carries-olhao-to-no-37-4.jpg",
+      "https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-12-14/2026-12-14-pete-tha-zouk-carries-olhao-to-no-37-5.jpg"
+    ],
+    "videoUrl": "https://cdn.jsdelivr.net/gh/lukas0512/hardmag@media/media/2026-12-14/2026-12-14-pete-tha-zouk-carries-olhao-to-no-37-1.mp4",
+    "storyUrl": "https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-12-14/2026-12-14-pete-tha-zouk-carries-olhao-to-no-37-story.jpg",
+    "caption": "An Olhão kid became Portugal's highest-ranked DJ Mag act.\n\n@petethazouk (António Pedro, b. 1978) jumped 44 places to No. 37 in DJ Mag's Top 100 on 20 October 2011, the highest a Portuguese DJ had ever placed.\n\nOur take: Locomia's summers did more for Portuguese DJing than any academy, and the Algarve could use a room like that again.\n\nFull story → hardmag.pt (link in bio)\n\n📸 Pete Tha Zouk, CC BY-SA 3.0, via Wikimedia Commons\n\n#petethazouk #portuguesedj #algarve #olhao #djmagtop100",
+    "handles": [
+      "petethazouk"
+    ],
+    "article": {
+      "slug": "2026-12-14-pete-tha-zouk-carries-olhao-to-no-37",
+      "kicker": "ARTIST SPOTLIGHT",
+      "headline": "Pete Tha Zouk carries Olhão to No. 37",
+      "highlight": [
+        "Pete Tha Zouk"
+      ],
+      "standfirst": "Olhão-born António Pedro climbed 44 places to No. 37 in DJ Mag's Top 100 in October 2011, a Portuguese record.",
+      "body": [
+        "On 20 October 2011, Pete Tha Zouk climbed 44 places to No. 37 in DJ Mag's Top 100, the highest any Portuguese DJ had ever placed in the poll. Born António Pedro in 1978, he grew up in Olhão, the Algarve town of seafood and summer holidays.",
+        "He started as a resident in two rooms. Mitto was a bar that changed how the south began its nights. Locomia was a club facing the ocean on Santa Eulália beach, where the world's best-known DJs played every summer. He got to study them up close.",
+        "In the early 2000s his first tracks, \"First Tribal Feeling\" with Bruno Marciano and \"Kashmira\", were big on the dancefloors. The first caught DJ Chus's ear, and Pete went to Madrid to master it at Chus & Ceballos' studio. In 2003 he made \"Solid Textures\" with DJ Vibe for Low Pressings. It topped the charts, and in 2004 Dance Club magazine named it Best Single and him Best Producer, two years after naming him its breakthrough DJ.",
+        "Prémios Noite.pt named him Best Portuguese DJ in 2005, 2006, 2008, 2009 and 2010, and Rádio Nova Era gave him the same title three years running, up to 2012. In 2006 he joined the agency WDB and became Portugal's most in-demand DJ, the name promoters booked to fill a room. WDB took him to Brazil, Switzerland and Angola. Brazil voted him \"DJ Revelação\" in summer 2009, and he played New Year's Eve 2010/11 there.",
+        "In 2010 came \"I'm Back Again\" with Mastercris and Abigail Bailey, \"Check This Out\" on Erick Morillo's label Sondos, and a DJ Mag debut at No. 81. More vocal collaborations followed: \"Learn To Love\" with Rae, \"We Are Tomorrow\" with Deepblue and Yasmeen, filmed at his SWTMN debut in 2012, and \"Been Too Long\" with Kellie Allen in 2013."
+      ],
+      "source": "HARDMAG",
+      "sourceUrl": "https://www.instagram.com/petethazouk/",
+      "image": "https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-12-14/2026-12-14-pete-tha-zouk-carries-olhao-to-no-37-wiki.jpg",
+      "hashtags": [
+        "petethazouk",
+        "portuguesedj",
+        "algarve",
+        "olhao",
+        "djmagtop100"
+      ],
+      "issue": 109,
+      "points": [
+        {
+          "title": "Mitto and Locomia",
+          "text": "He started as a resident at Mitto, a bar, and Locomia, an ocean-facing club on Santa Eulália beach where the world's big DJs played every summer."
+        },
+        {
+          "title": "\"Solid Textures\", 2003",
+          "text": "His track with DJ Vibe came out on Low Pressings and topped the charts. In 2004, Dance Club named it Best Single and named him Best Producer."
+        },
+        {
+          "title": "2010",
+          "text": "2010 ended with a DJ Mag Top 100 entry at No. 81 and \"Check This Out\" on Erick Morillo's label Sondos."
+        }
+      ],
+      "beat": "pt",
+      "heat": 7,
+      "quality": {
+        "interest": 7,
+        "accuracy": 9,
+        "hook": 7
+      },
+      "slot": "pt-news"
+    },
+    "posted": {
+      "id": "spot-petethazouk-2026-12-14",
+      "url": "https://www.instagram.com/petethazouk/",
+      "title": "Pete Tha Zouk carries Olhão to No. 37",
+      "headline": "Pete Tha Zouk carries Olhão to No. 37",
+      "source": "HARDMAG",
+      "slug": "2026-12-14-pete-tha-zouk-carries-olhao-to-no-37"
+    },
+    "featured": "Pete Tha Zouk",
+    "checks": [
+      "caption ok (486 chars, 5 hashtags, 1 mentions)",
+      "5 slide(s) online",
+      "video online",
+      "story online",
+      "website article ok",
+      "Instagram accepted the post (with motion cover)",
+      "Instagram accepted the story"
+    ]
   }
 ]
