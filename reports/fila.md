@@ -1,34 +1,10 @@
 # HARDMAG: fila de posts
 
-Atualizado terça, 15/12, 11:58 (hora de Lisboa). Cada post é escrito, revisado pelo editor-chefe, renderizado e testado na API do Instagram até 2 dias antes do horário. No horário, só é publicado.
+Atualizado terça, 15/12, 12:18 (hora de Lisboa). Cada post é escrito, revisado pelo editor-chefe, renderizado e testado na API do Instagram até 2 dias antes do horário. No horário, só é publicado.
 
-**Prontos:** 3 · **Horários ainda sem post (próximas 24 h):** terça, 15/12, 22:10 Noite, quarta, 16/12, 08:38 Notícias PT, quarta, 16/12, 12:07 Almoço, quarta, 16/12, 15:13 Artistas, quarta, 16/12, 19:44 Cena, quarta, 16/12, 22:45 Noite
+**Prontos:** 2 · **Horários ainda sem post (próximas 24 h):** terça, 15/12, 22:10 Noite, quarta, 16/12, 08:38 Notícias PT, quarta, 16/12, 12:07 Almoço, quarta, 16/12, 15:13 Artistas, quarta, 16/12, 19:44 Cena, quarta, 16/12, 22:45 Noite
 
 ## Próximos
-### terça, 15/12, 12:00 · Almoço · ✅ pronto
-**Nina Kraviz once fixed cosmonauts' teeth** (spotlight)
-
-<img src="https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-12-15/2026-12-15-nina-kraviz-once-fixed-cosmonauts-teeth-1.jpg" width="260"> <img src="https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-12-15/2026-12-15-nina-kraviz-once-fixed-cosmonauts-teeth-2.jpg" width="130"> <img src="https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-12-15/2026-12-15-nina-kraviz-once-fixed-cosmonauts-teeth-3.jpg" width="130"> <img src="https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-12-15/2026-12-15-nina-kraviz-once-fixed-cosmonauts-teeth-4.jpg" width="130"> <img src="https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-12-15/2026-12-15-nina-kraviz-once-fixed-cosmonauts-teeth-5.jpg" width="130">
-
-<details><summary>Legenda</summary>
-
-```
-Before the decks, @ninakraviz was fixing cosmonauts' teeth.
-
-The Irkutsk-born DJ trained as a dentist in Moscow. At the same time she hosted radio, wrote for a fanzine and held a Friday club residency.
-
-Our take: Few techno CVs open with a stranger line than dental work for cosmonauts.
-
-Full story → hardmag.pt (link in bio)
-
-📸 Alec Luhn at flickr, CC BY 2.0, via Wikimedia Commons
-
-#ninakraviz #techno #didyouknow #rekids #djkicks
-```
-</details>
-
-Verificado: caption ok (433 chars, 5 hashtags, 1 mentions) · 5 slide(s) online · video online · story online · website article ok · Instagram accepted the post (with motion cover) · Instagram accepted the story
-
 ### terça, 15/12, 14:53 · Artistas · ✅ pronto
 **Pepper spray cuts Peggy Gou's Zurich set short** (news)
 
@@ -81,6 +57,30 @@ Verificado: caption ok (576 chars, 6 hashtags, 0 mentions) · 1 slide(s) online 
 
 
 ## Recentes
+### terça, 15/12, 12:00 · Almoço · 📤 publicado
+**Nina Kraviz once fixed cosmonauts' teeth** (spotlight)
+
+<img src="https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-12-15/2026-12-15-nina-kraviz-once-fixed-cosmonauts-teeth-1.jpg" width="260"> <img src="https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-12-15/2026-12-15-nina-kraviz-once-fixed-cosmonauts-teeth-2.jpg" width="130"> <img src="https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-12-15/2026-12-15-nina-kraviz-once-fixed-cosmonauts-teeth-3.jpg" width="130"> <img src="https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-12-15/2026-12-15-nina-kraviz-once-fixed-cosmonauts-teeth-4.jpg" width="130"> <img src="https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-12-15/2026-12-15-nina-kraviz-once-fixed-cosmonauts-teeth-5.jpg" width="130">
+
+<details><summary>Legenda</summary>
+
+```
+Before the decks, @ninakraviz was fixing cosmonauts' teeth.
+
+The Irkutsk-born DJ trained as a dentist in Moscow. At the same time she hosted radio, wrote for a fanzine and held a Friday club residency.
+
+Our take: Few techno CVs open with a stranger line than dental work for cosmonauts.
+
+Full story → hardmag.pt (link in bio)
+
+📸 Alec Luhn at flickr, CC BY 2.0, via Wikimedia Commons
+
+#ninakraviz #techno #didyouknow #rekids #djkicks
+```
+</details>
+
+Verificado: caption ok (433 chars, 5 hashtags, 1 mentions) · 5 slide(s) online · video online · story online · website article ok · Instagram accepted the post (with motion cover) · Instagram accepted the story · [ver no Instagram](https://www.instagram.com/hardmag.news/)
+
 ### terça, 15/12, 09:00 · Notícias PT · 📤 publicado
 **CP drivers strike 8pm–6am on New Year's Eve** (news)
 
@@ -231,27 +231,4 @@ Verificado: caption ok (486 chars, 5 hashtags, 1 mentions) · 5 slide(s) online 
 </details>
 
 Verificado: –
-
-### domingo, 13/12, 19:52 · Cena · 📤 publicado
-**Earplugs at the club: always or never?** (poll)
-
-<img src="https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-12-13/2026-12-13-poll-earplugs-or-not-1.jpg" width="260">
-
-<details><summary>Legenda</summary>
-
-```
-The WHO's 2022 safe-listening standard for venues caps sound at 100 dB, averaged over 15 minutes. Standing right next to a club stack can push you well past that.
-
-The case for earplugs: Tinnitus doesn't go away, and filtered plugs lower the volume without killing the detail, so you still hear every hi-hat.
-The case for no earplugs: Club sound is built to hit at full pressure, and plugs flatten the room and put a filter between you and the pista.
-
-A: Always, every night
-B: Only by the speakers
-C: Never, full pressure
-
-#hardmag #clubculture #techno #house #earplugs #hearingprotection
-```
-</details>
-
-Verificado: caption ok (589 chars, 6 hashtags, 0 mentions) · 1 slide(s) online · story online · website article ok · Instagram accepted the post · Instagram accepted the story · [ver no Instagram](https://www.instagram.com/hardmag.news/)
 
