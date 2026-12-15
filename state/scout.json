@@ -1,42 +1,24 @@
 {
-  "lastRun": "2026-12-15T13:41:00.917Z",
-  "trends": "sábado (100+), viatura (2000+), herbert diess (500+), grand theft auto vi (1000+), maria cerqueira gomes (200+), meo arena (100+), orçamento de estado (200+), claudio echeverri (1000+), stop (200+), iogurte (5000+)",
+  "lastRun": "2026-12-15T17:21:57.953Z",
+  "trends": "condenado (200+), amaral (200+), woolworths (500+), rui pinto (500+), criminoso (500+), polícia (5000+), charles iii (500+), samuel umtiti (100+), pedro henriques (500+), sábado (200+)",
   "stories": [
     {
-      "title": "Fatboy Slim vai tocar numa praia do Porto no próximo verão",
-      "url": "https://www.nit.pt/cultura/musica/fatboy-slim-vai-tocar-numa-praia-do-porto-no-proximo-verao",
-      "source": "NiT",
-      "published": "2026-12-14T15:41:53.000Z",
-      "summary": "Promoter Bloom announced on Monday 14 December that Fatboy Slim (Norman Cook) will play a beach in Porto on Saturday 17 July 2027. The beach and a special guest have not been revealed yet. It is billed as his only Portugal date in 2027. A private presale with discounts of up to 50% opens on 19 December for people on Bloom's priority list. Arte Sonora reports 2,500 tickets in this first phase. Earlier in 2026 he played two sold-out nights at 8Marvila in Lisbon (12–13 March) and Parque do Avioso in Maia (1 May).",
-      "portugal": true,
-      "image": "https://www.nit.pt/wp-content/plugins/madmen-opengraph-image-v2/madmen-opengraph-image.php?post_id=1742917&ts=20261214151253"
+      "title": "Craig Smith, Scottish house DJ and one half of 6th Borough Project, dies",
+      "url": "https://ra.co/news/86588",
+      "source": "Resident Advisor",
+      "published": "2026-12-15T09:30:00",
+      "summary": "Veteran Edinburgh house DJ and producer Craig Smith has died; fellow Scottish artist Jon Mancini announced the news on Facebook on 14 December, and no cause has been given. Smith started DJing in Edinburgh in the late '80s at The Hooch, ran Audio Deluxe parties, held a ten-year residency at The Honeycomb, and was best known as one half of 6th Borough Project with Graeme Clark (The Revenge), whose debut album One Night In The Borough came out in 2011. He also recorded as Soul Renegades and Sound Signals and ran the Fifty Fathoms Deep label. The duo's latest release, The Deal EP, came out in February, and Smith was booked for People's Leisure Club in Edinburgh and 3Deep Alicante in 2027.",
+      "portugal": false,
+      "image": "https://static.ra.co/images/news/2026/craigsmith.png"
     },
     {
       "title": "Sickonce: “Queria uma estética híbrida entre músicos e produção e percebi que era o Juntar As Peças das várias maneiras que tinha trabalhado até aqui”",
       "url": "https://www.rimasebatidas.pt/sickonce-queria-uma-estetica-hibrida-entre-musicos-e-producao-e-percebi-que-era-o-juntar-as-pecas-das-varias-maneiras-que-tinha-trabalhado-ate-aqui/",
       "source": "Rimas e Batidas",
       "published": "2026-12-15T09:25:42.000Z",
-      "summary": "Interview with Sickonce (Rafael Correia), a producer from Portimão who also DJs as DJ Gijoe, about his third album, Juntar As Peças. His roots are hip hop and sampling, and the album mixes in synths, machines and live musicians. Guests include Emmy Curl, Edgar Valente and Perigo Público. The album comes out digitally on Friday 18 December, after a listening session at TEMPO in Portimão on 16 December, released by Kimahera and the Granular studio.",
+      "summary": "Portimão producer Rafael Correia, aka Sickonce (who also DJs as DJ Gijoe), talks about his third album Juntar As Peças, a hybrid of hip hop, jazz and electronic music where synths and machines replace sampling as the base. It is released by Kimahera and his Granular studio, with vinyl through Now Jazz Agora, and features guests including Perigo Público, Emmy Curl, João Tamura and the late Dezman. There is a listening session at TEMPO in Portimão on 16 December followed by a DJ set at MODO, and the digital release is on 18 December.",
       "portugal": true,
       "image": "https://www.rimasebatidas.pt/wp-content/uploads/2026/12/Sickonce.jpg"
-    },
-    {
-      "title": "Germany's Bundestag passes building-law reform recognising clubs",
-      "url": "https://ra.co/news/86584",
-      "source": "Resident Advisor",
-      "published": "2026-12-14T15:30",
-      "summary": "Germany's Bundestag passed a building-law reform that gives music clubs their own planning category for the first time. Until now, planning law grouped them with arcades, betting shops and brothels as 'entertainment venues'. Clubs will generally be allowed in mixed, urban, core and commercial zones. The reform still needs Bundesrat approval, expected that week, and could take effect on 1 January.",
-      "portugal": false,
-      "image": "https://static.ra.co/images/news/2026/reichstag.jpg"
-    },
-    {
-      "title": "Peggy Gou's Zurich Set Cut Short by Pepper Spray as Warehouse Bans Gold Chains",
-      "url": "https://www.technoairlines.com/blog/peggy-gou-warehouse-zurich-pepper-spray-set-cut-short",
-      "source": "Techno Airlines",
-      "published": "2026-12-14T15:53:09.000Z",
-      "summary": "On 12 December, Peggy Gou's headline set at Warehouse, a pop-up venue for about 5,000 people in Zurich-Altstetten, ended after about 80 minutes when pepper spray was released on the dancefloor. Guests said gold chains were torn from their necks. It was the fourth publicly reported pepper-spray attack at the venue since mid-November, after earlier incidents at nights with HUGEL and Charlotte de Witte. The organisers filed a criminal complaint and banned gold chains for the 19 December closing party. Zurich police said nobody reported the incident to them that night.",
-      "portugal": false,
-      "image": "https://www.technoairlines.com/wp-content/uploads/2026/12/peggy-gou-crowd-dj-set-primavera-sound-cover.jpg"
     },
     {
       "title": "Finland's Solstice Festival finalises 2027 lineup",
@@ -55,15 +37,6 @@
       "summary": "DJ Bone has released 19 live sets from his FURTHER x Homeless Homies charity party, held at RADION during the 30th ADE in October. The sets are exclusive to Apple Music and include Alan Fitzpatrick, Dubfire, DJ Godfather, Ludmila Di Pasquale and DJ Bone himself. All ticket profits went to Homeless Homies, the homelessness charity DJ Bone and Ahnne Araza founded in 2002.",
       "portugal": false,
       "image": "https://static.ra.co/images/news/2026/mixcollage-14-dec-2026-01-08-pm-725.jpg"
-    },
-    {
-      "title": "Carl Cox Says Phones on Dancefloors Are Drawing More People to Clubs",
-      "url": "https://wisevoter.com/world/uk/2026/12/14/carl-cox-phones-dancefloors-clubbing",
-      "source": "Wisevoter (citing The Guardian and DJ Mag)",
-      "published": "2026-12-14T15:18:55.000Z",
-      "summary": "In a written Q&A with The Guardian, Carl Cox said phones on dancefloors are pulling people back to clubs through FOMO: 'People are going out more now than they were before, and it's because of the phones.' The article mentions Eventbrite's reported 567% rise in ticket sales for phone-free events between 2024 and 2025. It also notes that Cox received an OBE in November 2026 and will play the Drumsheds season closing in London this weekend with Jyoty and DJ Stingray 313 b2b Helena Hauff.",
-      "portugal": false,
-      "image": "https://images.highwise.com/stories/567429-1797261693227.jpg"
     }
   ]
 }
