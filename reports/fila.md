@@ -1,8 +1,8 @@
 # HARDMAG: fila de posts
 
-Atualizado terça, 15/12, 08:22 (hora de Lisboa). Cada post é escrito, revisado pelo editor-chefe, renderizado e testado na API do Instagram até 2 dias antes do horário. No horário, só é publicado.
+Atualizado terça, 15/12, 08:42 (hora de Lisboa). Cada post é escrito, revisado pelo editor-chefe, renderizado e testado na API do Instagram até 2 dias antes do horário. No horário, só é publicado.
 
-**Prontos:** 2 · **Horários ainda sem post (próximas 24 h):** terça, 15/12, 14:53 Artistas, terça, 15/12, 19:50 Cena, terça, 15/12, 22:10 Noite, quarta, 16/12, 08:38 Notícias PT, quarta, 16/12, 12:07 Almoço, quarta, 16/12, 15:13 Artistas, quarta, 16/12, 19:44 Cena, quarta, 16/12, 22:45 Noite
+**Prontos:** 3 · **Horários ainda sem post (próximas 24 h):** terça, 15/12, 19:50 Cena, terça, 15/12, 22:10 Noite, quarta, 16/12, 08:38 Notícias PT, quarta, 16/12, 12:07 Almoço, quarta, 16/12, 15:13 Artistas, quarta, 16/12, 19:44 Cena, quarta, 16/12, 22:45 Noite
 
 ## Próximos
 ### terça, 15/12, 09:00 · Notícias PT · ✅ pronto
@@ -52,6 +52,33 @@ Full story → hardmag.pt (link in bio)
 </details>
 
 Verificado: caption ok (433 chars, 5 hashtags, 1 mentions) · 5 slide(s) online · video online · story online · website article ok · Instagram accepted the post (with motion cover) · Instagram accepted the story
+
+### terça, 15/12, 14:53 · Artistas · ✅ pronto
+**Pepper spray cuts Peggy Gou's Zurich set short** (news)
+
+<img src="https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-12-15/2026-12-15-pepper-spray-cuts-peggy-gous-zurich-set-short-1.jpg" width="260"> <img src="https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-12-15/2026-12-15-pepper-spray-cuts-peggy-gous-zurich-set-short-2.jpg" width="130"> <img src="https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-12-15/2026-12-15-pepper-spray-cuts-peggy-gous-zurich-set-short-3.jpg" width="130"> <img src="https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-12-15/2026-12-15-pepper-spray-cuts-peggy-gous-zurich-set-short-4.jpg" width="130">
+
+<details><summary>Legenda</summary>
+
+```
+Gold chains are now banned at a 5,000-capacity club night in Zurich.
+
+@peggygou_'s set at Warehouse in Zurich-Altstetten ended after about 80 minutes on 12 December when pepper spray was released on the dancefloor, and guests say chains were torn from their necks. It's the venue's fourth reported pepper-spray attack since mid-November.
+
+Our take: Big rooms need security that stops this kind of thing, because banning what people wear just pushes the risk onto the crowd.
+
+@charlottedewittemusic
+
+Full story → hardmag.pt (link in bio)
+
+Source: Techno Airlines
+📸 DAVIDE GUIDONE, Public domain, via Wikimedia Commons
+
+#peggygou #zurich #clubsafety #nightlife #ravers
+```
+</details>
+
+Verificado: caption ok (667 chars, 5 hashtags, 2 mentions) · 4 slide(s) online · video online · story online · website article ok · Instagram accepted the post (with motion cover) · Instagram accepted the story
 
 
 ## Recentes

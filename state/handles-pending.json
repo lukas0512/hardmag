@@ -1,15 +1,5 @@
 [
   {
-    "name": "CircoLoco",
-    "guess": "circolocoibiza",
-    "at": "2026-11-20T14:35:35.162Z"
-  },
-  {
-    "name": "Depeche Mode",
-    "guess": "depechemode",
-    "at": "2026-11-21T15:53:17.942Z"
-  },
-  {
     "name": "Daniel Avery",
     "at": "2026-11-21T15:53:17.942Z"
   },
@@ -1228,5 +1218,14 @@
   {
     "name": "DJ-Kicks",
     "at": "2026-12-15T08:21:36.985Z"
+  },
+  {
+    "name": "Warehouse",
+    "at": "2026-12-15T08:41:48.730Z"
+  },
+  {
+    "name": "HUGEL",
+    "guess": "hugelmusic",
+    "at": "2026-12-15T08:41:48.731Z"
   }
 ]

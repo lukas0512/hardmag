@@ -1,105 +1,5 @@
 [
   {
-    "key": "2026-12-01-pt-news",
-    "day": "2026-12-01",
-    "slot": "pt-news",
-    "at": "2026-12-01T08:31:00.000Z",
-    "status": "posted",
-    "preparedAt": "2026-12-01T00:52:38.231Z",
-    "headline": "Steve Duda put Serum on a £50 Chinese synth",
-    "kind": "news",
-    "urls": [
-      "https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-12-01/2026-12-01-steve-duda-put-serum-on-a-50-chinese-synth-1.jpg",
-      "https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-12-01/2026-12-01-steve-duda-put-serum-on-a-50-chinese-synth-2.jpg",
-      "https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-12-01/2026-12-01-steve-duda-put-serum-on-a-50-chinese-synth-3.jpg",
-      "https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-12-01/2026-12-01-steve-duda-put-serum-on-a-50-chinese-synth-4.jpg",
-      "https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-12-01/2026-12-01-steve-duda-put-serum-on-a-50-chinese-synth-5.jpg"
-    ],
-    "videoUrl": "https://cdn.jsdelivr.net/gh/lukas0512/hardmag@media/media/2026-12-01/2026-12-01-steve-duda-put-serum-on-a-50-chinese-synth-1.mp4",
-    "storyUrl": "https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-12-01/2026-12-01-steve-duda-put-serum-on-a-50-chinese-synth-story.jpg",
-    "caption": "Serum costs $249 and never goes on sale. A stripped-down beta now runs on the £50 'Temu DX7'.\n\nSteve Duda of Xfer Records has ported it to M-VAVE's FM-1 as Shrub. On Reddit, he asked for testers \"that aren't afraid to brick. In return I offer you nothing at all besides the thrill of the brick.\" Hackers had already turned the cheap FM box into a playground. Baud Girl's FM-1+VA came first. Hügelton Instruments' open-source Felucca let others build on it, and 3dSam's Sloop turned it into a groovebox. There were 203 community firmwares at the time of writing. You don't even need the hardware: Shrub runs in a browser editor, in a full browser emulation, and in fm1-emu, which also works as a plugin.\n\nHARDMAG's take: skip the thrill of the brick and start in the browser.\n\nFull story → hardmag.pt/news/2026-12-01-steve-duda-put-serum-on-a-50-chinese-synth/ (link in bio)\n\nSource: @attackmag\n📸 via @attackmag\n\n#serum #synthesizer #musicproduction #opensource #fmsynthesis #synthgear",
-    "handles": [],
-    "article": {
-      "slug": "2026-12-01-steve-duda-put-serum-on-a-50-chinese-synth",
-      "kicker": "GEAR",
-      "headline": "Steve Duda put Serum on a £50 Chinese synth",
-      "highlight": [
-        "Serum"
-      ],
-      "standfirst": "Xfer Records' Steve Duda has ported a stripped-down beta of Serum to M-VAVE's FM-1. The FM-1 is a tiny six-operator FM synth that came out in June for around £50. Duda calls the port Shrub.",
-      "body": [
-        "Xfer Records' Serum sells for $249 and never goes on sale. Its creator, Steve Duda, has now ported a stripped-down beta of it to M-VAVE's FM-1, a tiny Chinese FM synth that costs about £50. The firmware is called Shrub, and you can try it for free without owning the hardware.",
-        "M-VAVE is a Chinese company that makes effects pedals. It released the FM-1, its first instrument, in June. As shipped, it is basically a MIDI controller with a colour screen, built around a JieLi chip running Dexed, the freeware DX7 emulation. The candy colours looked good on social media and the price made people buy on impulse, which earned it the nickname 'Temu DX7'. Then people got into the chip's second core and started writing their own firmware.",
-        "Baud Girl's FM-1+VA came first. It added virtual analog and chiptune engines and a 64-step lane-based sequencer. It was free but not open source. Hügelton Instruments' Felucca was the first fully open-source firmware, so others could build on it. Felucca started with five engines and grew to 13, including algorithms from Mutable Instruments' Plaits and Rings. 3dSam then used Felucca code to build Sloop, a four-track groovebox with three synth layers, a drum machine, nine engines and sample import.",
-        "Duda announced Shrub on the r/MVaveFM1 Reddit board. \"My name is Steve and I'm a synth addict,\" he wrote. \"I could use a few experienced testers that aren't afraid to brick. In return I offer you nothing at all besides the thrill of the brick.\" Shrub is new code rather than a fork of existing firmware. It still has wavetables, multiple filter models, modulation and effects, though the screen shows one parameter at a time. You can install it over MIDI from a browser, use it as a browser editor, or play an emulated FM-1 with Shrub already loaded. Duda has also written a user manual.",
-        "Many owners buy several FM-1s, either to run different firmwares or because they keep bricking them. M-VAVE has embraced the hacking. It made the FM-1's operating system officially open source and released a developer SDK.",
-        "If you don't want to buy the hardware, fm1-emu runs in a browser or as a plugin. At the time of writing, it could play all 203 community firmwares, Shrub included."
-      ],
-      "source": "Attack Magazine",
-      "sourceUrl": "https://www.attackmagazine.com/features/long-read/not-afraid-to-brick-how-serum-ended-up-running-on-a-cheap-chinese-synth/",
-      "image": "https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-12-01/2026-12-01-steve-duda-put-serum-on-a-50-chinese-synth.png",
-      "hashtags": [
-        "serum",
-        "synthesizer",
-        "musicproduction",
-        "opensource",
-        "fmsynthesis",
-        "synthgear"
-      ],
-      "issue": 60,
-      "points": [
-        {
-          "title": "Why a cheap toy?",
-          "text": "Out of the box, the FM-1 was a MIDI controller built around a JieLi chip running Dexed, a free DX7 emulation. Candy colours and a £50 price drove impulse buys on social media. People called it the 'Temu DX7'."
-        },
-        {
-          "title": "From FM-1+VA to Sloop",
-          "text": "Baud Girl's free FM-1+VA added VA, chiptune and a 64-step sequencer, but it wasn't open source. Hügelton's open-source Felucca grew to 13 engines, including Plaits and Rings. 3dSam built the Sloop groovebox on Felucca's code. At the time of writing there were 203 firmwares."
-        },
-        {
-          "title": "M-VAVE leaned in",
-          "text": "People buy several FM-1s to run different firmwares, or because they keep bricking them. M-VAVE didn't fight the hacking. It made the operating system officially open source and released a developer SDK."
-        }
-      ],
-      "beat": "tech",
-      "heat": 6,
-      "quality": {
-        "interest": 8,
-        "accuracy": 9,
-        "hook": 8
-      },
-      "slot": "pt-news"
-    },
-    "posted": {
-      "id": "5590372c84ec",
-      "url": "https://www.attackmagazine.com/features/long-read/not-afraid-to-brick-how-serum-ended-up-running-on-a-cheap-chinese-synth/",
-      "title": "Not Afraid To Brick: How Serum Ended Up Running On A Cheap Chinese Synth",
-      "headline": "Steve Duda put Serum on a £50 Chinese synth",
-      "source": "Attack Magazine",
-      "slug": "2026-12-01-steve-duda-put-serum-on-a-50-chinese-synth"
-    },
-    "storyAt": "2026-11-30T21:29:01.000Z",
-    "checks": [
-      "caption ok (985 chars, 6 hashtags, 2 mentions)",
-      "5 slide(s) online",
-      "video online",
-      "story online",
-      "website article ok",
-      "Instagram accepted the post (with motion cover)",
-      "Instagram accepted the story"
-    ],
-    "previewMsgId": 149,
-    "previewFor": "2026-12-01T00:52:38.231Z",
-    "refreshTried": "2026-12-01T03:37:04.263Z",
-    "reminded": true,
-    "manualSentAt": "2026-12-01T12:24:08.626Z",
-    "issue": 7,
-    "igMediaId": "18115668391879889",
-    "publishedAt": "2026-12-01T15:43:01.376Z",
-    "manualBy": "auto",
-    "board": "posted "
-  },
-  {
     "key": "2026-12-01-pt-midday",
     "day": "2026-12-01",
     "slot": "pt-midday",
@@ -5851,5 +5751,91 @@
     "previewFor": "2026-12-15T08:21:56.397Z",
     "previewAt": "2026-12-15T08:23:05.750Z",
     "board": "new"
+  },
+  {
+    "key": "2026-12-15-pt-artists",
+    "day": "2026-12-15",
+    "slot": "pt-artists",
+    "at": "2026-12-15T14:53:00.000Z",
+    "status": "ready",
+    "preparedAt": "2026-12-15T08:42:03.678Z",
+    "headline": "Pepper spray cuts Peggy Gou's Zurich set short",
+    "kind": "news",
+    "urls": [
+      "https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-12-15/2026-12-15-pepper-spray-cuts-peggy-gous-zurich-set-short-1.jpg",
+      "https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-12-15/2026-12-15-pepper-spray-cuts-peggy-gous-zurich-set-short-2.jpg",
+      "https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-12-15/2026-12-15-pepper-spray-cuts-peggy-gous-zurich-set-short-3.jpg",
+      "https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-12-15/2026-12-15-pepper-spray-cuts-peggy-gous-zurich-set-short-4.jpg"
+    ],
+    "videoUrl": "https://cdn.jsdelivr.net/gh/lukas0512/hardmag@media/media/2026-12-15/2026-12-15-pepper-spray-cuts-peggy-gous-zurich-set-short-1.mp4",
+    "storyUrl": "https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-12-15/2026-12-15-pepper-spray-cuts-peggy-gous-zurich-set-short-story.jpg",
+    "caption": "Gold chains are now banned at a 5,000-capacity club night in Zurich.\n\n@peggygou_'s set at Warehouse in Zurich-Altstetten ended after about 80 minutes on 12 December when pepper spray was released on the dancefloor, and guests say chains were torn from their necks. It's the venue's fourth reported pepper-spray attack since mid-November.\n\nOur take: Big rooms need security that stops this kind of thing, because banning what people wear just pushes the risk onto the crowd.\n\n@charlottedewittemusic\n\nFull story → hardmag.pt (link in bio)\n\nSource: Techno Airlines\n📸 DAVIDE GUIDONE, Public domain, via Wikimedia Commons\n\n#peggygou #zurich #clubsafety #nightlife #ravers",
+    "handles": [
+      "peggygou_",
+      "charlottedewittemusic"
+    ],
+    "article": {
+      "slug": "2026-12-15-pepper-spray-cuts-peggy-gous-zurich-set-short",
+      "kicker": "NEWS",
+      "headline": "Pepper spray cuts Peggy Gou's Zurich set short",
+      "highlight": [
+        "Peggy Gou's"
+      ],
+      "standfirst": "Peggy Gou's 12 December headline set at Zurich's Warehouse ended after about 80 minutes when pepper spray was released on the dancefloor.",
+      "body": [
+        "Peggy Gou's headline set at Warehouse in Zurich ended early on 12 December. About 80 minutes in, pepper spray was released on the dancefloor, and guests said gold chains were torn from their necks.",
+        "Warehouse is a pop-up venue in Zurich-Altstetten that holds about 5,000 people. The Peggy Gou night was the fourth publicly reported pepper-spray attack there since mid-November. Earlier incidents happened at nights with HUGEL and Charlotte de Witte.",
+        "The organisers have filed a criminal complaint. They have also banned gold chains for the venue's closing party on 19 December, so anyone heading to the last night should leave the jewellery at home.",
+        "Zurich police said nobody reported the incident to them that night. That stands out: a headline set was stopped in front of a room that size, guests described chains being torn from their necks, and still nobody went to the police on the night.",
+        "Four reported attacks at one venue in about a month is the number to remember. So far the response has two parts: a criminal complaint from the organisers, and a rule telling the crowd what not to wear. The second part moves some of the burden from the door to the dancefloor."
+      ],
+      "source": "Techno Airlines",
+      "sourceUrl": "https://www.technoairlines.com/blog/peggy-gou-warehouse-zurich-pepper-spray-set-cut-short",
+      "image": "https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-12-15/2026-12-15-pepper-spray-cuts-peggy-gous-zurich-set-short-wiki.jpg",
+      "hashtags": [
+        "peggygou",
+        "zurich",
+        "clubsafety",
+        "nightlife",
+        "ravers"
+      ],
+      "issue": 114,
+      "points": [
+        {
+          "title": "Earlier targets",
+          "text": "Earlier attacks hit nights with HUGEL and Charlotte de Witte at the Zurich-Altstetten venue."
+        },
+        {
+          "title": "Police account",
+          "text": "Zurich police say nobody reported the incident to them that night."
+        }
+      ],
+      "beat": "club",
+      "heat": 7,
+      "quality": {
+        "interest": 7,
+        "accuracy": 9,
+        "hook": 7
+      },
+      "slot": "pt-artists"
+    },
+    "posted": {
+      "id": "856f631b0253",
+      "url": "https://www.technoairlines.com/blog/peggy-gou-warehouse-zurich-pepper-spray-set-cut-short",
+      "title": "Peggy Gou's Zurich Set Cut Short by Pepper Spray as Warehouse Bans Gold Chains",
+      "headline": "Pepper spray cuts Peggy Gou's Zurich set short",
+      "source": "Techno Airlines",
+      "slug": "2026-12-15-pepper-spray-cuts-peggy-gous-zurich-set-short"
+    },
+    "storyAt": "2026-12-14T15:53:09.000Z",
+    "checks": [
+      "caption ok (667 chars, 5 hashtags, 2 mentions)",
+      "4 slide(s) online",
+      "video online",
+      "story online",
+      "website article ok",
+      "Instagram accepted the post (with motion cover)",
+      "Instagram accepted the story"
+    ]
   }
 ]
