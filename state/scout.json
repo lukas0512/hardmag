@@ -1,7 +1,34 @@
 {
-  "lastRun": "2026-12-15T17:21:57.953Z",
-  "trends": "condenado (200+), amaral (200+), woolworths (500+), rui pinto (500+), criminoso (500+), polícia (5000+), charles iii (500+), samuel umtiti (100+), pedro henriques (500+), sábado (200+)",
+  "lastRun": "2026-12-15T21:23:00.799Z",
+  "trends": "antequera - villarreal (100+), wetter morgen (100+), lei caça (500+), fraude fiscal (100+), tiempo mañana (200+), real saragosse – barcelone (100+), zeinal bava (100+), météo demain (1000+), погода завтра (500+), reality show (200+)",
   "stories": [
+    {
+      "title": "Ácida traz Buttechno para a passagem de ano no Porto",
+      "url": "https://acabine.pt/2026/12/acida-traz-buttechno-para-a-passagem-de-ano-no-porto/",
+      "source": "A Cabine",
+      "published": "2026-12-15T11:30:03.000Z",
+      "summary": "Porto collective Ácida throws a New Year's Eve party from 23:30 to 06:00 at a location in Águas Santas, revealed only to ticket holders. Russian producer Buttechno (Pavel Milyakov) headlines, with Tendency, Lisbon-based bass DJ Rita Maomenos and CVLT (formerly of NO IDOLS), plus visuals by Francisco Pedro Oliveira and Lyra Boto. Tickets are sold on Resident Advisor and cost about €22 at the time of publication.",
+      "portugal": true,
+      "image": "https://acabine.pt/wp-content/uploads/2023/12/buttechno-cred-Oleksandra-Trishyna.jpg"
+    },
+    {
+      "title": "Perímetro percorre dezenas de espaços do Porto este sábado",
+      "url": "https://acabine.pt/2026/12/perimetro-percorre-dezenas-de-espacos-do-porto-este-sabado/",
+      "source": "A Cabine",
+      "published": "2026-12-15T16:06:08.000Z",
+      "summary": "Perímetro, a free fair for self-publishing and experimental music organised by Lovers & Lollypops with support from Ágora, runs on Saturday 19 December from 14:00 to 21:00. It takes over dozens of spaces between Bonfim and Campanhã, including Branda, GRAU, Hotelier, RAMPA and Sismógrafo. The programme includes concerts, exhibitions and DJ sets from Charco, Reina del Mar and Caan Dun, among others.",
+      "portugal": true,
+      "image": "https://acabine.pt/wp-content/uploads/2026/12/caan-dun-cred-click-art-pt.jpg"
+    },
+    {
+      "title": "Iconic north London music venue Drumsheds to end music programme",
+      "url": "https://uk.news.yahoo.com/iconic-north-london-music-venue-101618088.html",
+      "source": "Yahoo News UK (Evening Standard)",
+      "published": "2026-12-15T10:16:00Z",
+      "summary": "Broadwick Live will end the music programme at Drumsheds, the 15,000-capacity venue it opened in 2023 in a former Ikea warehouse in Edmonton, after this autumn-winter season. Carl Cox headlines the final club show on 20 December and Kaytranada plays the last gig on 2 January. The venue hosted about 1,000 artists across 100 shows. Night Time Industries Association CEO Michael Kill called the news 'hugely disappointing', while Enfield Council said no licensing restrictions require the programme to end.",
+      "portugal": false,
+      "image": "https://s.yimg.com/lo/mysterio/api/0f923c2c6ff91320f56f039fa4db66b88d6ea3430b662b861c5185ddcbf19177/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_jpg/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fevening_standard_239%2F5e112719fb2773bc4432fd09c26e7bdf.jpg"
+    },
     {
       "title": "Craig Smith, Scottish house DJ and one half of 6th Borough Project, dies",
       "url": "https://ra.co/news/86588",
@@ -19,24 +46,6 @@
       "summary": "Portimão producer Rafael Correia, aka Sickonce (who also DJs as DJ Gijoe), talks about his third album Juntar As Peças, a hybrid of hip hop, jazz and electronic music where synths and machines replace sampling as the base. It is released by Kimahera and his Granular studio, with vinyl through Now Jazz Agora, and features guests including Perigo Público, Emmy Curl, João Tamura and the late Dezman. There is a listening session at TEMPO in Portimão on 16 December followed by a DJ set at MODO, and the digital release is on 18 December.",
       "portugal": true,
       "image": "https://www.rimasebatidas.pt/wp-content/uploads/2026/12/Sickonce.jpg"
-    },
-    {
-      "title": "Finland's Solstice Festival finalises 2027 lineup",
-      "url": "https://ra.co/news/86586",
-      "source": "Resident Advisor",
-      "published": "2026-12-14T18:00",
-      "summary": "Solstice Festival returns to Ruka, Finland, on 24–26 June 2027 and has completed its lineup. The final additions include Regis, Introspekt, Luke Eargoggle, Aurora Halal & Sepehr and DJ MARIA. They join previously announced Helena Hauff, PLO Man, Rhadoo, Richie Hawtin and Moopie, plus live acts from Aleksi Perälä, Heta Bilaletdin and Monokromatiko.",
-      "portugal": false,
-      "image": "https://static.ra.co/images/news/2026/ottolinnanmaki_sat_solstice26-31.jpg"
-    },
-    {
-      "title": "Listen to 19 recordings from DJ Bone's Homeless Homies ADE event",
-      "url": "https://ra.co/news/86587",
-      "source": "Resident Advisor",
-      "published": "2026-12-14T18:30",
-      "summary": "DJ Bone has released 19 live sets from his FURTHER x Homeless Homies charity party, held at RADION during the 30th ADE in October. The sets are exclusive to Apple Music and include Alan Fitzpatrick, Dubfire, DJ Godfather, Ludmila Di Pasquale and DJ Bone himself. All ticket profits went to Homeless Homies, the homelessness charity DJ Bone and Ahnne Araza founded in 2002.",
-      "portugal": false,
-      "image": "https://static.ra.co/images/news/2026/mixcollage-14-dec-2026-01-08-pm-725.jpg"
     }
   ]
 }
