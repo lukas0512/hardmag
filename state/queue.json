@@ -5845,5 +5845,67 @@
     "previewAt": "2026-12-15T08:43:18.186Z",
     "board": "new",
     "refreshTried": "2026-12-15T09:57:58.085Z"
+  },
+  {
+    "key": "2026-12-15-pt-scene",
+    "day": "2026-12-15",
+    "slot": "pt-scene",
+    "at": "2026-12-15T19:50:00.000Z",
+    "status": "ready",
+    "preparedAt": "2026-12-15T11:58:28.611Z",
+    "headline": "Dark room or big lights?",
+    "kind": "poll",
+    "urls": [
+      "https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-12-15/2026-12-15-poll-dark-room-or-big-lights-1.jpg"
+    ],
+    "storyUrl": "https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-12-15/2026-12-15-poll-dark-room-or-big-lights-story.jpg",
+    "caption": "Clubs and festivals light the same music in opposite ways. Some rooms go nearly black with smoke and a single strobe. Big stages build the whole show around lasers and LED walls.\n\nThe case for dark room: In the dark nobody watches anyone, the booth stops being a stage, and the music gets your full attention.\nThe case for big lights: Good light design is part of the show: it marks every drop, gives the room energy and turns a set into an event.\n\nA: Pitch black, one strobe\nB: Lasers and LED walls\nC: Depends on the sound\n\n#hardmag #clubculture #techno #house #lisboa #porto",
+    "handles": [],
+    "article": {
+      "slug": "2026-12-15-poll-dark-room-or-big-lights",
+      "kicker": "COMMUNITY POLL",
+      "headline": "Dark room or big lights?",
+      "highlight": [],
+      "standfirst": "Clubs and festivals light the same music in opposite ways. Some rooms go nearly black with smoke and a single strobe. Big stages build the whole show around lasers and LED walls.\n\nThe case for dark room: In the dark nobody watches anyone, the booth stops being a stage, and the music gets your full attention.\nThe case for big lights: Good light design is part of the show: it marks every drop, gives the room energy and turns a set into an event.",
+      "body": [
+        "Clubs and festivals light the same music in opposite ways. Some rooms go nearly black with smoke and a single strobe. Big stages build the whole show around lasers and LED walls.\n\nThe case for dark room: In the dark nobody watches anyone, the booth stops being a stage, and the music gets your full attention.\nThe case for big lights: Good light design is part of the show: it marks every drop, gives the room energy and turns a set into an event.",
+        "A: Pitch black, one strobe",
+        "B: Lasers and LED walls",
+        "C: Depends on the sound"
+      ],
+      "source": "HARDMAG",
+      "sourceUrl": "https://www.instagram.com/hardmag.news/",
+      "hashtags": [
+        "#hardmag",
+        "#clubculture",
+        "#techno",
+        "#house",
+        "#lisboa",
+        "#porto",
+        "#ravept",
+        "#dancefloor",
+        "#lightshow",
+        "#nightlife"
+      ],
+      "issue": 115,
+      "beat": "pt",
+      "slot": "poll"
+    },
+    "posted": {
+      "id": "poll-2026-12-15",
+      "url": "https://hardmag.pt/news/2026-12-15-poll-dark-room-or-big-lights/",
+      "title": "Dark room or big lights?",
+      "headline": "Dark room or big lights?",
+      "source": "HARDMAG",
+      "slug": "2026-12-15-poll-dark-room-or-big-lights"
+    },
+    "checks": [
+      "caption ok (576 chars, 6 hashtags, 0 mentions)",
+      "1 slide(s) online",
+      "story online",
+      "website article ok",
+      "Instagram accepted the post",
+      "Instagram accepted the story"
+    ]
   }
 ]

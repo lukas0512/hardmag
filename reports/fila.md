@@ -1,8 +1,8 @@
 # HARDMAG: fila de posts
 
-Atualizado terça, 15/12, 09:17 (hora de Lisboa). Cada post é escrito, revisado pelo editor-chefe, renderizado e testado na API do Instagram até 2 dias antes do horário. No horário, só é publicado.
+Atualizado terça, 15/12, 11:58 (hora de Lisboa). Cada post é escrito, revisado pelo editor-chefe, renderizado e testado na API do Instagram até 2 dias antes do horário. No horário, só é publicado.
 
-**Prontos:** 2 · **Horários ainda sem post (próximas 24 h):** terça, 15/12, 19:50 Cena, terça, 15/12, 22:10 Noite, quarta, 16/12, 08:38 Notícias PT, quarta, 16/12, 12:07 Almoço, quarta, 16/12, 15:13 Artistas, quarta, 16/12, 19:44 Cena, quarta, 16/12, 22:45 Noite
+**Prontos:** 3 · **Horários ainda sem post (próximas 24 h):** terça, 15/12, 22:10 Noite, quarta, 16/12, 08:38 Notícias PT, quarta, 16/12, 12:07 Almoço, quarta, 16/12, 15:13 Artistas, quarta, 16/12, 19:44 Cena, quarta, 16/12, 22:45 Noite
 
 ## Próximos
 ### terça, 15/12, 12:00 · Almoço · ✅ pronto
@@ -55,6 +55,29 @@ Source: Techno Airlines
 </details>
 
 Verificado: caption ok (667 chars, 5 hashtags, 2 mentions) · 4 slide(s) online · video online · story online · website article ok · Instagram accepted the post (with motion cover) · Instagram accepted the story
+
+### terça, 15/12, 19:50 · Cena · ✅ pronto
+**Dark room or big lights?** (poll)
+
+<img src="https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-12-15/2026-12-15-poll-dark-room-or-big-lights-1.jpg" width="260">
+
+<details><summary>Legenda</summary>
+
+```
+Clubs and festivals light the same music in opposite ways. Some rooms go nearly black with smoke and a single strobe. Big stages build the whole show around lasers and LED walls.
+
+The case for dark room: In the dark nobody watches anyone, the booth stops being a stage, and the music gets your full attention.
+The case for big lights: Good light design is part of the show: it marks every drop, gives the room energy and turns a set into an event.
+
+A: Pitch black, one strobe
+B: Lasers and LED walls
+C: Depends on the sound
+
+#hardmag #clubculture #techno #house #lisboa #porto
+```
+</details>
+
+Verificado: caption ok (576 chars, 6 hashtags, 0 mentions) · 1 slide(s) online · story online · website article ok · Instagram accepted the post · Instagram accepted the story
 
 
 ## Recentes
