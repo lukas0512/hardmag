@@ -5673,76 +5673,88 @@
     "slot": "pt-news",
     "at": "2026-12-15T09:00:00.000Z",
     "status": "ready",
-    "preparedAt": "2026-12-15T03:29:13.748Z",
-    "headline": "Carl Cox credits phones for busier clubs",
+    "preparedAt": "2026-12-15T08:03:24.593Z",
+    "headline": "CP drivers strike 8pm–6am on New Year's Eve",
     "kind": "news",
     "urls": [
-      "https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-12-15/2026-12-15-carl-cox-credits-phones-for-busier-clubs-1.jpg",
-      "https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-12-15/2026-12-15-carl-cox-credits-phones-for-busier-clubs-2.jpg"
+      "https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-12-15/2026-12-15-cp-drivers-strike-8pm6am-on-new-years-eve-1.jpg",
+      "https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-12-15/2026-12-15-cp-drivers-strike-8pm6am-on-new-years-eve-2.jpg",
+      "https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-12-15/2026-12-15-cp-drivers-strike-8pm6am-on-new-years-eve-3.jpg",
+      "https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-12-15/2026-12-15-cp-drivers-strike-8pm6am-on-new-years-eve-4.jpg",
+      "https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-12-15/2026-12-15-cp-drivers-strike-8pm6am-on-new-years-eve-5.jpg"
     ],
-    "videoUrl": "https://cdn.jsdelivr.net/gh/lukas0512/hardmag@media/media/2026-12-15/2026-12-15-carl-cox-credits-phones-for-busier-clubs-1.mp4",
-    "storyUrl": "https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-12-15/2026-12-15-carl-cox-credits-phones-for-busier-clubs-story.jpg",
-    "caption": "“People are going out more now than they were before, and it’s because of the phones.”\n\nIn comments reported by DJ Mag, @carlcoxofficial says phones on the dancefloor are pulling people back to clubs through FOMO.\n\nOur take: A big name defending the phone makes a sharper point than the usual no-phones sermon, and Lisbon's clubs should hear it.\n\nFull story → hardmag.pt (link in bio)\n\nSource: @djmagofficial\n📸 Sergey Kozak, CC BY 2.0, via Wikimedia Commons\n\n#carlcox #clubculture #dancefloor #nightlife #techno",
-    "handles": [
-      "carlcoxofficial"
-    ],
+    "videoUrl": "https://cdn.jsdelivr.net/gh/lukas0512/hardmag@media/media/2026-12-15/2026-12-15-cp-drivers-strike-8pm6am-on-new-years-eve-1.mp4",
+    "storyUrl": "https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-12-15/2026-12-15-cp-drivers-strike-8pm6am-on-new-years-eve-story.jpg",
+    "caption": "CP train drivers strike from 8pm on 31 December to 6am on 1 January.\n\nSMAQ, the drivers' union, starts sooner: a full strike on 18 December, with some services stopping from the 17th. Lisbon urban trains face disruption 18–23 December, Porto and Coimbra until the 31st. Ticket holders can get a full refund or a free swap.\n\nOur take: Sort out your ride home from New Year's Eve before the first drink, not after the last track.\n\nFull story → hardmag.pt (link in bio)\n\nSource and photo: NiT\n\n#lisbon #porto #nightlife #newyearseve #portugal",
+    "handles": [],
     "article": {
-      "slug": "2026-12-15-carl-cox-credits-phones-for-busier-clubs",
-      "kicker": "CLUB CULTURE",
-      "headline": "Carl Cox credits phones for busier clubs",
+      "slug": "2026-12-15-cp-drivers-strike-8pm6am-on-new-years-eve",
+      "kicker": "NEWS",
+      "headline": "CP drivers strike 8pm–6am on New Year's Eve",
       "highlight": [
-        "Carl Cox"
+        "CP"
       ],
-      "standfirst": "Carl Cox says phones on the dancefloor create FOMO that is driving people back to clubs.",
+      "standfirst": "SMAQ train drivers call a full CP strike from 8pm on 31 December to 6am on 1 January.",
       "body": [
-        "Carl Cox has taken an unexpected side in the argument over phones on the dancefloor. In comments reported by DJ Mag, the British DJ says phones are driving people back to clubs, and the reason is FOMO.",
-        "His claim goes against the usual story: more people are going out now, not fewer. “People are going out more now than they were before, and it’s because of the phones,” Cox said.",
-        "Phones are usually cast as the villain of the night: screens in the air, crowds filming instead of dancing, and calls for phone-free floors that never quite go away. Cox gives them a different role. In his version, the phone is less the thing that ruins the night and more the thing that makes people afraid of missing it.",
-        "Coming from one of the best-known names in dance music, the claim will carry weight in a debate the scene keeps coming back to. It also gives the pro-phone side an argument it rarely hears from a DJ of his standing.",
-        "DJ Mag's report carries only a short summary of his comments and this one quote. Cox's full reasoning, and any numbers behind “going out more”, are not in the material we have."
+        "If you're planning to take the train home from a party on New Year's Eve, you'll need a backup plan. SMAQ, the union for Portugal's train drivers, has called a full strike at CP from 8pm on 31 December until 6am on 1 January.",
+        "The disruption starts well before then. SMAQ has called a full strike for Friday 18 December, and some services will already stop on Thursday 17. Lisbon's urban trains face a partial strike from 19 to 23 December, but CP warns that problems on that network could start on the 18th. On the Porto and Coimbra urban lines, the effects could last from 18 to 31 December.",
+        "On long-distance routes, CP expects Alfa Pendular and Intercidades to be hit hardest on 17, 18, 19 and 31 December and on 1 January. For Regional and InterRegional trains, the key days are 18, 19 and 31 December. The company says it will update its notice if minimum services are set.",
+        "Anyone with a ticket for an Alfa Pendular, Intercidades, Internacional, InterRegional or Regional train can get a full refund or switch to another train in the same category and class at no cost.",
+        "The union is asking for better pay and working conditions, changes to schedules and rest periods, and safety guarantees on the railway.",
+        "For clubbers, the overnight window is what matters. The strike covers the hours when many people would be heading out or coming home. If you live outside the city centre in Lisbon or Porto, plan your way back before the night starts."
       ],
-      "source": "DJ Mag",
-      "sourceUrl": "https://djmag.com/news/carl-cox-says-phones-dancefloor-are-driving-people-back-clubs-through-fomo",
-      "image": "https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-12-15/2026-12-15-carl-cox-credits-phones-for-busier-clubs-wiki.jpg",
+      "source": "NiT",
+      "sourceUrl": "https://www.nit.pt/fora-de-casa/na-cidade/atencao-greve-da-cp-comeca-ja-esta-semana-e-vai-afetar-a-noite-de-passagem-de-ano",
+      "image": "https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-12-15/2026-12-15-cp-drivers-strike-8pm6am-on-new-years-eve-photo3.jpg",
       "hashtags": [
-        "carlcox",
-        "clubculture",
-        "dancefloor",
+        "lisbon",
+        "porto",
         "nightlife",
-        "techno"
+        "newyearseve",
+        "portugal"
       ],
       "issue": 113,
-      "points": [],
-      "beat": "club",
-      "heat": 7,
+      "points": [
+        {
+          "title": "Long-distance days",
+          "text": "Alfa Pendular and Intercidades: 17, 18, 19, 31 December and 1 January. Regionais and InterRegionais: 18, 19 and 31 December. CP will update its notice if minimum services are set."
+        },
+        {
+          "title": "Refunds",
+          "text": "Already have a ticket? CP offers a full refund or a free swap to another train in the same category and class."
+        },
+        {
+          "title": "Why they strike",
+          "text": "SMAQ wants better pay and working conditions, changes to schedules and rest periods, and safety guarantees on the railway."
+        }
+      ],
+      "beat": "pt",
+      "heat": 4,
       "quality": {
-        "interest": 6,
+        "interest": 7,
         "accuracy": 9,
         "hook": 7
       },
       "slot": "pt-news"
     },
     "posted": {
-      "id": "a070a55b64c9",
-      "url": "https://djmag.com/news/carl-cox-says-phones-dancefloor-are-driving-people-back-clubs-through-fomo",
-      "title": "Carl Cox says phones on the dancefloor are driving people back to clubs through FOMO",
-      "headline": "Carl Cox credits phones for busier clubs",
-      "source": "DJ Mag",
-      "slug": "2026-12-15-carl-cox-credits-phones-for-busier-clubs"
+      "id": "be2fced3a6b3",
+      "url": "https://www.nit.pt/fora-de-casa/na-cidade/atencao-greve-da-cp-comeca-ja-esta-semana-e-vai-afetar-a-noite-de-passagem-de-ano",
+      "title": "Atenção: greve da CP começa já esta semana e vai afetar a noite de Passagem de Ano",
+      "headline": "CP drivers strike 8pm–6am on New Year's Eve",
+      "source": "NiT",
+      "slug": "2026-12-15-cp-drivers-strike-8pm6am-on-new-years-eve"
     },
-    "storyAt": "2026-12-14T13:32:58.000Z",
+    "storyAt": "2026-12-14T20:40:53.000Z",
     "checks": [
-      "caption ok (512 chars, 5 hashtags, 2 mentions)",
-      "2 slide(s) online",
+      "caption ok (539 chars, 5 hashtags, 0 mentions)",
+      "5 slide(s) online",
       "video online",
       "story online",
       "website article ok",
       "Instagram accepted the post (with motion cover)",
       "Instagram accepted the story"
     ],
-    "previewMsgId": 603,
-    "previewFor": "2026-12-15T03:29:13.748Z",
-    "previewAt": "2026-12-15T03:31:25.201Z",
-    "board": "new"
+    "replaces": 603
   }
 ]

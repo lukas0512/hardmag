@@ -1,11 +1,37 @@
 # HARDMAG: fila de posts
 
-Atualizado terça, 15/12, 03:30 (hora de Lisboa). Cada post é escrito, revisado pelo editor-chefe, renderizado e testado na API do Instagram até 2 dias antes do horário. No horário, só é publicado.
+Atualizado terça, 15/12, 08:04 (hora de Lisboa). Cada post é escrito, revisado pelo editor-chefe, renderizado e testado na API do Instagram até 2 dias antes do horário. No horário, só é publicado.
 
-**Prontos:** 2 · **Horários ainda sem post (próximas 24 h):** terça, 15/12, 12:00 Almoço, terça, 15/12, 14:53 Artistas, terça, 15/12, 19:50 Cena, terça, 15/12, 22:10 Noite, quarta, 16/12, 08:38 Notícias PT, quarta, 16/12, 12:07 Almoço, quarta, 16/12, 15:13 Artistas, quarta, 16/12, 19:44 Cena, quarta, 16/12, 22:45 Noite
+**Prontos:** 1 · **Horários ainda sem post (próximas 24 h):** terça, 15/12, 12:00 Almoço, terça, 15/12, 14:53 Artistas, terça, 15/12, 19:50 Cena, terça, 15/12, 22:10 Noite, quarta, 16/12, 08:38 Notícias PT, quarta, 16/12, 12:07 Almoço, quarta, 16/12, 15:13 Artistas, quarta, 16/12, 19:44 Cena, quarta, 16/12, 22:45 Noite
 
 ## Próximos
-### segunda, 14/12, 22:47 · Noite · ✅ pronto
+### terça, 15/12, 09:00 · Notícias PT · ✅ pronto
+**CP drivers strike 8pm–6am on New Year's Eve** (news)
+
+<img src="https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-12-15/2026-12-15-cp-drivers-strike-8pm6am-on-new-years-eve-1.jpg" width="260"> <img src="https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-12-15/2026-12-15-cp-drivers-strike-8pm6am-on-new-years-eve-2.jpg" width="130"> <img src="https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-12-15/2026-12-15-cp-drivers-strike-8pm6am-on-new-years-eve-3.jpg" width="130"> <img src="https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-12-15/2026-12-15-cp-drivers-strike-8pm6am-on-new-years-eve-4.jpg" width="130"> <img src="https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-12-15/2026-12-15-cp-drivers-strike-8pm6am-on-new-years-eve-5.jpg" width="130">
+
+<details><summary>Legenda</summary>
+
+```
+CP train drivers strike from 8pm on 31 December to 6am on 1 January.
+
+SMAQ, the drivers' union, starts sooner: a full strike on 18 December, with some services stopping from the 17th. Lisbon urban trains face disruption 18–23 December, Porto and Coimbra until the 31st. Ticket holders can get a full refund or a free swap.
+
+Our take: Sort out your ride home from New Year's Eve before the first drink, not after the last track.
+
+Full story → hardmag.pt (link in bio)
+
+Source and photo: NiT
+
+#lisbon #porto #nightlife #newyearseve #portugal
+```
+</details>
+
+Verificado: caption ok (539 chars, 5 hashtags, 0 mentions) · 5 slide(s) online · video online · story online · website article ok · Instagram accepted the post (with motion cover) · Instagram accepted the story
+
+
+## Recentes
+### segunda, 14/12, 22:47 · Noite · ⌛ expirou
 **Fatboy Slim plays a secret Porto beach** (news)
 
 <img src="https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-12-14/2026-12-14-fatboy-slim-plays-a-secret-porto-beach-1.jpg" width="260"> <img src="https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-12-14/2026-12-14-fatboy-slim-plays-a-secret-porto-beach-2.jpg" width="130"> <img src="https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-12-14/2026-12-14-fatboy-slim-plays-a-secret-porto-beach-3.jpg" width="130"> <img src="https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-12-14/2026-12-14-fatboy-slim-plays-a-secret-porto-beach-4.jpg" width="130"> <img src="https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-12-14/2026-12-14-fatboy-slim-plays-a-secret-porto-beach-5.jpg" width="130">
@@ -29,33 +55,6 @@ Source and photo: NiT
 
 Verificado: caption ok (530 chars, 5 hashtags, 0 mentions) · 5 slide(s) online · video online · story online · website article ok · Instagram accepted the post (with motion cover) · Instagram accepted the story
 
-### terça, 15/12, 09:00 · Notícias PT · ✅ pronto
-**Carl Cox credits phones for busier clubs** (news)
-
-<img src="https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-12-15/2026-12-15-carl-cox-credits-phones-for-busier-clubs-1.jpg" width="260"> <img src="https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-12-15/2026-12-15-carl-cox-credits-phones-for-busier-clubs-2.jpg" width="130">
-
-<details><summary>Legenda</summary>
-
-```
-“People are going out more now than they were before, and it’s because of the phones.”
-
-In comments reported by DJ Mag, @carlcoxofficial says phones on the dancefloor are pulling people back to clubs through FOMO.
-
-Our take: A big name defending the phone makes a sharper point than the usual no-phones sermon, and Lisbon's clubs should hear it.
-
-Full story → hardmag.pt (link in bio)
-
-Source: @djmagofficial
-📸 Sergey Kozak, CC BY 2.0, via Wikimedia Commons
-
-#carlcox #clubculture #dancefloor #nightlife #techno
-```
-</details>
-
-Verificado: caption ok (512 chars, 5 hashtags, 2 mentions) · 2 slide(s) online · video online · story online · website article ok · Instagram accepted the post (with motion cover) · Instagram accepted the story
-
-
-## Recentes
 ### segunda, 14/12, 19:46 · Cena · 📤 publicado
 **Broadwick Live ends music at London's Drumsheds** (news)
 
@@ -206,28 +205,4 @@ Source: @attackmag
 </details>
 
 Verificado: caption ok (540 chars, 6 hashtags, 1 mentions) · 5 slide(s) online · video online · story online · website article ok · Instagram accepted the post (with motion cover) · Instagram accepted the story · [ver no Instagram](https://www.instagram.com/hardmag.news/)
-
-### domingo, 13/12, 12:17 · Almoço · ⌛ expirou
-**Peggy Gou named her record label Shoes** (spotlight)
-
-<img src="https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-12-13/2026-12-13-peggy-gou-named-her-record-label-shoes-1.jpg" width="260"> <img src="https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-12-13/2026-12-13-peggy-gou-named-her-record-label-shoes-2.jpg" width="130"> <img src="https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-12-13/2026-12-13-peggy-gou-named-her-record-label-shoes-3.jpg" width="130"> <img src="https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-12-13/2026-12-13-peggy-gou-named-her-record-label-shoes-4.jpg" width="130"> <img src="https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-12-13/2026-12-13-peggy-gou-named-her-record-label-shoes-5.jpg" width="130">
-
-<details><summary>Legenda</summary>
-
-```
-@peggygou_'s record label is literally called Shoes.
-
-She launched Gudu Records, Korean for "shoes", in March 2019 to give new artists better treatment than she got when she started. A month earlier she launched KIRIN, a fashion label backed by Virgil Abloh. Its name means "giraffe".
-
-Our take: Peggy Gou shows house can be playful and serious at once: fairy tales, fashion and trance samples all land on the same pista.
-
-Full story → hardmag.pt (link in bio)
-
-📸 DAVIDE GUIDONE, Public domain, via Wikimedia Commons
-
-#peggygou #housemusic #gudurecords #xlrecordings #didyouknow
-```
-</details>
-
-Verificado: caption ok (579 chars, 5 hashtags, 1 mentions) · 5 slide(s) online · video online · story online · website article ok · Instagram accepted the post (with motion cover) · Instagram accepted the story
 
