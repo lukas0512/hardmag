@@ -1,8 +1,8 @@
 # HARDMAG: fila de posts
 
-Atualizado segunda, 14/12, 20:06 (hora de Lisboa). Cada post é escrito, revisado pelo editor-chefe, renderizado e testado na API do Instagram até 2 dias antes do horário. No horário, só é publicado.
+Atualizado terça, 15/12, 03:30 (hora de Lisboa). Cada post é escrito, revisado pelo editor-chefe, renderizado e testado na API do Instagram até 2 dias antes do horário. No horário, só é publicado.
 
-**Prontos:** 1 · **Horários ainda sem post (próximas 24 h):** terça, 15/12, 09:00 Notícias PT, terça, 15/12, 12:00 Almoço, terça, 15/12, 14:53 Artistas, terça, 15/12, 19:50 Cena, terça, 15/12, 22:10 Noite
+**Prontos:** 2 · **Horários ainda sem post (próximas 24 h):** terça, 15/12, 12:00 Almoço, terça, 15/12, 14:53 Artistas, terça, 15/12, 19:50 Cena, terça, 15/12, 22:10 Noite, quarta, 16/12, 08:38 Notícias PT, quarta, 16/12, 12:07 Almoço, quarta, 16/12, 15:13 Artistas, quarta, 16/12, 19:44 Cena, quarta, 16/12, 22:45 Noite
 
 ## Próximos
 ### segunda, 14/12, 22:47 · Noite · ✅ pronto
@@ -28,6 +28,31 @@ Source and photo: NiT
 </details>
 
 Verificado: caption ok (530 chars, 5 hashtags, 0 mentions) · 5 slide(s) online · video online · story online · website article ok · Instagram accepted the post (with motion cover) · Instagram accepted the story
+
+### terça, 15/12, 09:00 · Notícias PT · ✅ pronto
+**Carl Cox credits phones for busier clubs** (news)
+
+<img src="https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-12-15/2026-12-15-carl-cox-credits-phones-for-busier-clubs-1.jpg" width="260"> <img src="https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-12-15/2026-12-15-carl-cox-credits-phones-for-busier-clubs-2.jpg" width="130">
+
+<details><summary>Legenda</summary>
+
+```
+“People are going out more now than they were before, and it’s because of the phones.”
+
+In comments reported by DJ Mag, @carlcoxofficial says phones on the dancefloor are pulling people back to clubs through FOMO.
+
+Our take: A big name defending the phone makes a sharper point than the usual no-phones sermon, and Lisbon's clubs should hear it.
+
+Full story → hardmag.pt (link in bio)
+
+Source: @djmagofficial
+📸 Sergey Kozak, CC BY 2.0, via Wikimedia Commons
+
+#carlcox #clubculture #dancefloor #nightlife #techno
+```
+</details>
+
+Verificado: caption ok (512 chars, 5 hashtags, 2 mentions) · 2 slide(s) online · video online · story online · website article ok · Instagram accepted the post (with motion cover) · Instagram accepted the story
 
 
 ## Recentes
