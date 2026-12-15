@@ -1,12 +1,5 @@
 {
   "seen": {
-    "9b9949331247": "2026-11-24T19:34:47.701Z",
-    "66750a5ab260": "2026-11-24T19:34:47.701Z",
-    "aad0c7b5f799": "2026-11-24T19:34:47.701Z",
-    "d09673d06479": "2026-11-24T19:34:47.701Z",
-    "bcb013c04ef0": "2026-11-24T19:34:47.701Z",
-    "cab0c9551104": "2026-11-24T19:34:47.701Z",
-    "1520d2b77cb5": "2026-11-24T19:34:47.701Z",
     "3d6f5f414a5d": "2026-11-24T21:12:20.665Z",
     "983e7b9bc964": "2026-11-24T21:12:20.666Z",
     "e2e11d3a2bcb": "2026-11-24T21:12:20.666Z",
@@ -2903,6 +2896,16 @@
       "slug": "2026-12-15-pepper-spray-cuts-peggy-gous-zurich-set-short",
       "at": "2026-12-15T14:58:48.858Z",
       "igMediaId": "18589364266072231"
+    },
+    {
+      "id": "poll-2026-12-15",
+      "url": "https://hardmag.pt/news/2026-12-15-poll-dark-room-or-big-lights/",
+      "title": "Dark room or big lights?",
+      "headline": "Dark room or big lights?",
+      "source": "HARDMAG",
+      "slug": "2026-12-15-poll-dark-room-or-big-lights",
+      "at": "2026-12-15T19:59:01.243Z",
+      "igMediaId": "17909627424354063"
     }
   ]
 }

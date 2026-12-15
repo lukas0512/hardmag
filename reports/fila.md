@@ -1,11 +1,30 @@
 # HARDMAG: fila de posts
 
-Atualizado terça, 15/12, 14:58 (hora de Lisboa). Cada post é escrito, revisado pelo editor-chefe, renderizado e testado na API do Instagram até 2 dias antes do horário. No horário, só é publicado.
+Atualizado terça, 15/12, 19:59 (hora de Lisboa). Cada post é escrito, revisado pelo editor-chefe, renderizado e testado na API do Instagram até 2 dias antes do horário. No horário, só é publicado.
 
-**Prontos:** 1 · **Horários ainda sem post (próximas 24 h):** quarta, 16/12, 08:38 Notícias PT, quarta, 16/12, 12:07 Almoço, quarta, 16/12, 15:13 Artistas, quarta, 16/12, 19:44 Cena, quarta, 16/12, 22:45 Noite
+**Prontos:** 0 · **Horários ainda sem post (próximas 24 h):** quarta, 16/12, 08:38 Notícias PT, quarta, 16/12, 12:07 Almoço, quarta, 16/12, 15:13 Artistas, quarta, 16/12, 19:44 Cena, quarta, 16/12, 22:45 Noite
 
 ## Próximos
-### terça, 15/12, 19:50 · Cena · ✅ pronto
+_Nada na fila agora._
+
+## Recentes
+### terça, 15/12, 22:10 · Noite · ⏭️ pulado
+**(no post: nothing cleared the bar, and today already has a poll)** (news)
+
+> Erro: nothing cleared the bar, and today already has a poll
+
+
+
+<details><summary>Legenda</summary>
+
+```
+
+```
+</details>
+
+Verificado: –
+
+### terça, 15/12, 19:50 · Cena · 📤 publicado
 **Dark room or big lights?** (poll)
 
 <img src="https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-12-15/2026-12-15-poll-dark-room-or-big-lights-1.jpg" width="260">
@@ -26,25 +45,7 @@ C: Depends on the sound
 ```
 </details>
 
-Verificado: caption ok (576 chars, 6 hashtags, 0 mentions) · 1 slide(s) online · story online · website article ok · Instagram accepted the post · Instagram accepted the story
-
-
-## Recentes
-### terça, 15/12, 22:10 · Noite · ⏭️ pulado
-**(no post: nothing cleared the bar, and today already has a poll)** (news)
-
-> Erro: nothing cleared the bar, and today already has a poll
-
-
-
-<details><summary>Legenda</summary>
-
-```
-
-```
-</details>
-
-Verificado: –
+Verificado: caption ok (576 chars, 6 hashtags, 0 mentions) · 1 slide(s) online · story online · website article ok · Instagram accepted the post · Instagram accepted the story · [ver no Instagram](https://www.instagram.com/hardmag.news/)
 
 ### terça, 15/12, 14:53 · Artistas · 📤 publicado
 **Pepper spray cuts Peggy Gou's Zurich set short** (news)
@@ -184,27 +185,4 @@ Verificado: caption ok (405 chars, 5 hashtags, 1 mentions) · 2 slide(s) online 
 </details>
 
 Verificado: –
-
-### segunda, 14/12, 12:34 · Almoço · 📤 publicado
-**Raving alone or with your crew?** (poll)
-
-<img src="https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-12-14/2026-12-14-poll-alone-or-with-your-crew-1.jpg" width="260">
-
-<details><summary>Legenda</summary>
-
-```
-Going out solo used to need explaining. Now plenty of ravers swear by it, while others say a night only counts with your people around you.
-
-The case for solo: No waiting for anyone, no group chat logistics: you follow the music, stay for the set you came for, and meet strangers.
-The case for with the crew: The best moments are shared ones: someone to watch your drink, find you at 6am, and remember that closing track with you.
-
-A: Solo
-B: With my crew
-C: Crew in, solo out
-
-#hardmag #clubculture #techno #house #lisboa #porto
-```
-</details>
-
-Verificado: caption ok (529 chars, 6 hashtags, 0 mentions) · 1 slide(s) online · story online · website article ok · Instagram accepted the post · Instagram accepted the story · [ver no Instagram](https://www.instagram.com/hardmag.news/)
 
