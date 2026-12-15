@@ -5580,7 +5580,7 @@
     "day": "2026-12-14",
     "slot": "pt-night",
     "at": "2026-12-14T22:47:00.000Z",
-    "status": "ready",
+    "status": "expired",
     "preparedAt": "2026-12-14T17:58:55.109Z",
     "headline": "Fatboy Slim plays a secret Porto beach",
     "kind": "news",
@@ -5665,7 +5665,7 @@
     "previewMsgId": 599,
     "previewFor": "2026-12-14T17:58:55.109Z",
     "previewAt": "2026-12-14T18:02:03.078Z",
-    "board": "new"
+    "board": "expired"
   },
   {
     "key": "2026-12-15-pt-news",
@@ -5739,6 +5739,10 @@
       "website article ok",
       "Instagram accepted the post (with motion cover)",
       "Instagram accepted the story"
-    ]
+    ],
+    "previewMsgId": 603,
+    "previewFor": "2026-12-15T03:29:13.748Z",
+    "previewAt": "2026-12-15T03:31:25.201Z",
+    "board": "new"
   }
 ]
