@@ -1,8 +1,8 @@
 # HARDMAG: fila de posts
 
-Atualizado terça, 15/12, 12:18 (hora de Lisboa). Cada post é escrito, revisado pelo editor-chefe, renderizado e testado na API do Instagram até 2 dias antes do horário. No horário, só é publicado.
+Atualizado terça, 15/12, 14:27 (hora de Lisboa). Cada post é escrito, revisado pelo editor-chefe, renderizado e testado na API do Instagram até 2 dias antes do horário. No horário, só é publicado.
 
-**Prontos:** 2 · **Horários ainda sem post (próximas 24 h):** terça, 15/12, 22:10 Noite, quarta, 16/12, 08:38 Notícias PT, quarta, 16/12, 12:07 Almoço, quarta, 16/12, 15:13 Artistas, quarta, 16/12, 19:44 Cena, quarta, 16/12, 22:45 Noite
+**Prontos:** 2 · **Horários ainda sem post (próximas 24 h):** quarta, 16/12, 08:38 Notícias PT, quarta, 16/12, 12:07 Almoço, quarta, 16/12, 15:13 Artistas, quarta, 16/12, 19:44 Cena, quarta, 16/12, 22:45 Noite
 
 ## Próximos
 ### terça, 15/12, 14:53 · Artistas · ✅ pronto
@@ -57,6 +57,22 @@ Verificado: caption ok (576 chars, 6 hashtags, 0 mentions) · 1 slide(s) online 
 
 
 ## Recentes
+### terça, 15/12, 22:10 · Noite · ⏭️ pulado
+**(no post: nothing cleared the bar, and today already has a poll)** (news)
+
+> Erro: nothing cleared the bar, and today already has a poll
+
+
+
+<details><summary>Legenda</summary>
+
+```
+
+```
+</details>
+
+Verificado: –
+
 ### terça, 15/12, 12:00 · Almoço · 📤 publicado
 **Nina Kraviz once fixed cosmonauts' teeth** (spotlight)
 
@@ -215,20 +231,4 @@ Full story → hardmag.pt (link in bio)
 </details>
 
 Verificado: caption ok (486 chars, 5 hashtags, 1 mentions) · 5 slide(s) online · video online · story online · website article ok · Instagram accepted the post (with motion cover) · Instagram accepted the story · [ver no Instagram](https://www.instagram.com/hardmag.news/)
-
-### domingo, 13/12, 22:12 · Noite · ⏭️ pulado
-**(no post: nothing cleared the bar, and today already has a poll)** (news)
-
-> Erro: nothing cleared the bar, and today already has a poll
-
-
-
-<details><summary>Legenda</summary>
-
-```
-
-```
-</details>
-
-Verificado: –
 
