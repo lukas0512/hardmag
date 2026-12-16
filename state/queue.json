@@ -5615,7 +5615,7 @@
     "day": "2026-12-16",
     "slot": "pt-midday",
     "at": "2026-12-16T12:07:00.000Z",
-    "status": "ready",
+    "status": "posted",
     "preparedAt": "2026-12-16T04:25:34.353Z",
     "headline": "Die Antwoord bring ZAMA ZAMA to Lisbon",
     "kind": "news",
@@ -5702,7 +5702,9 @@
     "previewFor": "2026-12-16T04:25:34.353Z",
     "previewAt": "2026-12-16T04:26:49.638Z",
     "board": "new",
-    "refreshTried": "2026-12-16T09:28:53.903Z"
+    "refreshTried": "2026-12-16T09:28:53.903Z",
+    "igMediaId": "17973773088206448",
+    "publishedAt": "2026-12-16T12:27:36.183Z"
   },
   {
     "key": "2026-12-16-pt-artists",
