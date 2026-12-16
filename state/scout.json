@@ -1,40 +1,40 @@
 {
-  "lastRun": "2026-12-16T09:31:56.798Z",
-  "trends": "habitação (200+), chave euromilhões terça-feira hoje (200+), india vs sri lanka (500+), multa (200+), canadá (1000+), nuno santos (100+), leonardo jardim (100+), anthropic (100+), mário ferreira (500+), sismo (200+)",
+  "lastRun": "2026-12-16T13:49:37.573Z",
+  "trends": "howard webb (100+), nos cinemas (200+), steven spielberg (100+), túnel (100+), nuno borges (200+), vítor bruno (500+), maisfutebol (1000+), justin timberlake (200+), dashcam (500+), lennart karl (500+)",
   "stories": [
+    {
+      "title": "Passagem de Ano grátis em Lisboa vai ter 300 drones e concerto de Mizzy Miles",
+      "url": "https://www.nit.pt/cultura/musica/passagem-de-ano-gratis-em-lisboa-vai-ter-300-drones-e-concerto-de-mizzy-miles",
+      "source": "NiT",
+      "published": "2026-12-15T15:42:24.000Z",
+      "summary": "Lisboa Cultura announced the lineup on 15 December for Lisbon's free New Year's Eve party at Terreiro do Paço. It starts at 21:30 on Thursday 31 December with DJs Francisco Gil and Driss Gabriel, followed by a pop singalong hosted by Paulo Fernandes, a 300-drone countdown and ten minutes of fireworks over the Tagus. Portuguese DJ and producer Mizzy Miles plays after midnight, and entry is free.",
+      "portugal": true,
+      "image": "https://www.nit.pt/wp-content/plugins/madmen-opengraph-image-v2/madmen-opengraph-image.php?post_id=1743751&ts=20261216121228"
+    },
     {
       "title": "Legendary Hamburg club PAL to reopen after three-year hiatus",
       "url": "https://ra.co/news/86593",
       "source": "Resident Advisor",
-      "published": "2026-12-16T09:00",
-      "summary": "Hamburg club PAL, opened in 2014 and based for nine years in the Sternschanze district until January 2024, is returning after almost three years closed. A planned move to Congressplatz fell through; the new venue is on Hammerbrookstraße and opens December 26, with two '[PAL] First Encounters' events on December 26 and 27.",
+      "published": "2026-12-16T09:00:00",
+      "summary": "Hamburg club PAL reopens in a new space on Hammerbrookstraße on 26 December, with '[PAL] First Encounters' listed for 26 and 27 December. The club opened in 2014, spent nine years in Sternschanze and left that space in January 2024, and a planned move to Congressplatz fell through. Announcing the return, the club said 'times are tough for club culture'.",
       "portugal": false,
       "image": "https://static.ra.co/images/news/2026/palham.png"
     },
     {
-      "title": "Belgian festival HORST Arts & Music announces 2027 lineup",
-      "url": "https://ra.co/news/86592",
+      "title": "Berlin launches index to assess security of the city's cultural spaces",
+      "url": "https://ra.co/news/86600",
       "source": "Resident Advisor",
-      "published": "2026-12-15T11:15",
-      "summary": "HORST returns May 6–8, 2027 at ASIAT Park near Brussels, with nearly 100 acts and a new stage over the river adding 40,000 square metres. Six Belgian artists close stages b2b with chosen partners (2ManyDJs with Tiga, Fais Le Beau with Shanti Celeste, Kuba'97 with Vlada, among others); Alchemical Sisters (Eris Drew & Octo Octa) play live, and Overmono, Ogazón, Fabio & Grooverider, BASHKKA, Job Jobse and Avalon Emerson are booked. The full programme is still to come.",
+      "published": "2026-12-16T09:30:00",
+      "summary": "Berlin has launched the Kulturort-Index, which scores clubs, galleries, theatres and rehearsal spaces from 0 to 100 on their long-term security. Built by Kulturraum Berlin and the University of Bonn and funded by the Berlin Senate, it is meant as an early warning for rising rents, displacement and funding cuts. The venue survey is open until 23 December, and scores are only published with a venue's consent.",
       "portugal": false,
-      "image": "https://static.ra.co/images/news/2026/14)horstfestival2026[creditwillemmevis].jpg"
-    },
-    {
-      "title": "Barcelona's SOUNDIT Festival reveals first names for 2027",
-      "url": "https://ra.co/news/86591",
-      "source": "Resident Advisor",
-      "published": "2026-12-15T11:00",
-      "summary": "The third SOUNDIT takes place July 16–17, 2027 at Parc Nou in El Prat de Llobregat near Barcelona, across five stages. First names include Robert Hood, Overmono, Rhadoo, Coco María and Alchemical Sisters (Spanish live debut), plus The Blessed Madonna b2b Mike Servito for the first time in a decade. WSNWG hosts a five-hour improvised live session with Rødhåd, Kangding Ray, JakoJako and Polygonia.",
-      "portugal": false,
-      "image": "https://static.ra.co/images/news/2026/copiademala_eco_2071_-1231(1).jpg"
+      "image": "https://static.ra.co/images/news/2026/florian-wehde-1uwanmgkd5g-unsplash.jpg"
     },
     {
       "title": "San Francisco festival Parameter unveils 2027 lineup",
       "url": "https://ra.co/news/86590",
       "source": "Resident Advisor",
-      "published": "2026-12-15T16:00",
-      "summary": "Parameter runs May 19–23, 2027 across multiple San Francisco venues. Live sets at Gray Area include Loidis, Alva Noto, Jlin, Emptyset and Forest Swords; DVS1, James Shinra and Vlada play a venue to be announced, and Sunday closes with DJ Nobu, Felix K, DB1 and Richard Akingbehin. Passes are currently for community members only, with single-day passes on public sale later.",
+      "published": "2026-12-15T16:00:00",
+      "summary": "Parameter runs from 19 to 23 May 2027 across several San Francisco venues. The lineup includes DVS1, DJ Nobu, Planetary Assault Systems, Barker, Felix K, Jlin, Alva Noto, Loidis and Batu. Festival passes are currently only available to community members, and single-day passes go on public sale later.",
       "portugal": false,
       "image": "https://static.ra.co/images/news/2026/mixcollage-14-dec-2026-06-20-pm-6768.jpg"
     },
@@ -42,10 +42,19 @@
       "title": "New York's public records announces 2027 residents",
       "url": "https://ra.co/news/86597",
       "source": "Resident Advisor",
-      "published": "2026-12-15T21:30",
-      "summary": "Brooklyn hi-fi club public records named its 2027 residents: newcomers include Barker, Scott Grooves, Tauceti, AZA, MATISA and james K, while DJ Sprinkles, Frank & Tony, Love Injection, Grace Sands and GE-OLOGY return. The 19 residents will play across the club's three spaces: UPSTAIRS, The Sound Room and The Atrium.",
+      "published": "2026-12-15T21:30:00",
+      "summary": "Brooklyn hi-fi club public records has named its 19 residents for 2027 across three rooms: UPSTAIRS, The Sound Room and The Atrium. New names include Barker, Scott Grooves, Tauceti, AZA, jay york, MATISA, Mesmé and james K. They join returning residents DJ Sprinkles, Frank & Tony, Love Injection, Grace Sands and GE-OLOGY.",
       "portugal": false,
       "image": "https://static.ra.co/images/news/2026/mixcollage-15-dec-2026-04-10-pm-9683.jpg"
+    },
+    {
+      "title": "Föllakzoid's Domingæ alleges transphobic assault at French hotel",
+      "url": "https://ra.co/news/86601",
+      "source": "Resident Advisor",
+      "published": "2026-12-16T11:00:00",
+      "summary": "Domingæ of the Chilean group Föllakzoid alleges that a hotel employee assaulted and mocked her before the band's Grenoble show on a ten-date European tour. She also says the hotel gave the promoter a 'completely distorted account'. In 2024 she reported an earlier alleged transphobic attack at the Berlin venue Sameheads.",
+      "portugal": false,
+      "image": "https://static.ra.co/images/news/2026/follakzoid.jpg"
     },
     {
       "title": "'Tragic' or 'a big positive'? Londoners split as largest nightclub ends live music shows",
@@ -75,15 +84,6 @@
       "image": "https://anoticia.pt/wp-content/uploads/2026/12/passagem-de-ano-lisboa-fogo-artificio.jpg"
     },
     {
-      "title": "Ácida traz Buttechno para a passagem de ano no Porto",
-      "url": "https://acabine.pt/2026/12/acida-traz-buttechno-para-a-passagem-de-ano-no-porto/",
-      "source": "A Cabine",
-      "published": "2026-12-15T11:30:03.000Z",
-      "summary": "Porto collective Ácida throws a New Year's Eve party from 23:30 to 06:00 at a location in Águas Santas, revealed only to ticket holders. Russian producer Buttechno (Pavel Milyakov) headlines, with Tendency, Lisbon-based bass DJ Rita Maomenos and CVLT (formerly of NO IDOLS), plus visuals by Francisco Pedro Oliveira and Lyra Boto. Tickets are sold on Resident Advisor and cost about €22 at the time of publication.",
-      "portugal": true,
-      "image": "https://acabine.pt/wp-content/uploads/2023/12/buttechno-cred-Oleksandra-Trishyna.jpg"
-    },
-    {
       "title": "Perímetro percorre dezenas de espaços do Porto este sábado",
       "url": "https://acabine.pt/2026/12/perimetro-percorre-dezenas-de-espacos-do-porto-este-sabado/",
       "source": "A Cabine",
@@ -91,24 +91,6 @@
       "summary": "Perímetro, a free fair for self-publishing and experimental music organised by Lovers & Lollypops with support from Ágora, runs on Saturday 19 December from 14:00 to 21:00. It takes over dozens of spaces between Bonfim and Campanhã, including Branda, GRAU, Hotelier, RAMPA and Sismógrafo. The programme includes concerts, exhibitions and DJ sets from Charco, Reina del Mar and Caan Dun, among others.",
       "portugal": true,
       "image": "https://acabine.pt/wp-content/uploads/2026/12/caan-dun-cred-click-art-pt.jpg"
-    },
-    {
-      "title": "Iconic north London music venue Drumsheds to end music programme",
-      "url": "https://uk.news.yahoo.com/iconic-north-london-music-venue-101618088.html",
-      "source": "Yahoo News UK (Evening Standard)",
-      "published": "2026-12-15T10:16:00Z",
-      "summary": "Broadwick Live will end the music programme at Drumsheds, the 15,000-capacity venue it opened in 2023 in a former Ikea warehouse in Edmonton, after this autumn-winter season. Carl Cox headlines the final club show on 20 December and Kaytranada plays the last gig on 2 January. The venue hosted about 1,000 artists across 100 shows. Night Time Industries Association CEO Michael Kill called the news 'hugely disappointing', while Enfield Council said no licensing restrictions require the programme to end.",
-      "portugal": false,
-      "image": "https://s.yimg.com/lo/mysterio/api/0f923c2c6ff91320f56f039fa4db66b88d6ea3430b662b861c5185ddcbf19177/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_jpg/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fevening_standard_239%2F5e112719fb2773bc4432fd09c26e7bdf.jpg"
-    },
-    {
-      "title": "Craig Smith, Scottish house DJ and one half of 6th Borough Project, dies",
-      "url": "https://ra.co/news/86588",
-      "source": "Resident Advisor",
-      "published": "2026-12-15T09:30:00",
-      "summary": "Veteran Edinburgh house DJ and producer Craig Smith has died; fellow Scottish artist Jon Mancini announced the news on Facebook on 14 December, and no cause has been given. Smith started DJing in Edinburgh in the late '80s at The Hooch, ran Audio Deluxe parties, held a ten-year residency at The Honeycomb, and was best known as one half of 6th Borough Project with Graeme Clark (The Revenge), whose debut album One Night In The Borough came out in 2011. He also recorded as Soul Renegades and Sound Signals and ran the Fifty Fathoms Deep label. The duo's latest release, The Deal EP, came out in February, and Smith was booked for People's Leisure Club in Edinburgh and 3Deep Alicante in 2027.",
-      "portugal": false,
-      "image": "https://static.ra.co/images/news/2026/craigsmith.png"
     }
   ]
 }
