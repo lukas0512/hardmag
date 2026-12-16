@@ -1,11 +1,14 @@
 # HARDMAG: fila de posts
 
-Atualizado quarta, 16/12, 19:49 (hora de Lisboa). Cada post é escrito, revisado pelo editor-chefe, renderizado e testado na API do Instagram até 2 dias antes do horário. No horário, só é publicado.
+Atualizado quarta, 16/12, 22:49 (hora de Lisboa). Cada post é escrito, revisado pelo editor-chefe, renderizado e testado na API do Instagram até 2 dias antes do horário. No horário, só é publicado.
 
-**Prontos:** 1 · **Horários ainda sem post (próximas 24 h):** quinta, 17/12, 08:57 Notícias PT, quinta, 17/12, 12:14 Almoço, quinta, 17/12, 14:52 Artistas, quinta, 17/12, 19:38 Cena, quinta, 17/12, 22:39 Noite
+**Prontos:** 0 · **Horários ainda sem post (próximas 24 h):** quinta, 17/12, 08:57 Notícias PT, quinta, 17/12, 12:14 Almoço, quinta, 17/12, 14:52 Artistas, quinta, 17/12, 19:38 Cena, quinta, 17/12, 22:39 Noite
 
 ## Próximos
-### quarta, 16/12, 22:45 · Noite · ✅ pronto
+_Nada na fila agora._
+
+## Recentes
+### quarta, 16/12, 22:45 · Noite · 📤 publicado
 **Hamburg's PAL reopens after three dark years** (news)
 
 <img src="https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-12-16/2026-12-16-hamburgs-pal-reopens-after-three-dark-years-1.jpg" width="260"> <img src="https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-12-16/2026-12-16-hamburgs-pal-reopens-after-three-dark-years-2.jpg" width="130">
@@ -27,10 +30,8 @@ Source and photo: Resident Advisor
 ```
 </details>
 
-Verificado: caption ok (451 chars, 5 hashtags, 0 mentions) · 2 slide(s) online · video online · story online · website article ok · Instagram accepted the post (with motion cover) · Instagram accepted the story
+Verificado: caption ok (451 chars, 5 hashtags, 0 mentions) · 2 slide(s) online · video online · story online · website article ok · Instagram accepted the post (with motion cover) · Instagram accepted the story · [ver no Instagram](https://www.instagram.com/hardmag.news/)
 
-
-## Recentes
 ### quarta, 16/12, 19:44 · Cena · 📤 publicado
 **Station teaches DJs, keeps address off tickets** (news)
 
@@ -192,28 +193,4 @@ Source: Techno Airlines
 </details>
 
 Verificado: caption ok (667 chars, 5 hashtags, 2 mentions) · 4 slide(s) online · video online · story online · website article ok · Instagram accepted the post (with motion cover) · Instagram accepted the story · [ver no Instagram](https://www.instagram.com/hardmag.news/)
-
-### terça, 15/12, 12:00 · Almoço · 📤 publicado
-**Nina Kraviz once fixed cosmonauts' teeth** (spotlight)
-
-<img src="https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-12-15/2026-12-15-nina-kraviz-once-fixed-cosmonauts-teeth-1.jpg" width="260"> <img src="https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-12-15/2026-12-15-nina-kraviz-once-fixed-cosmonauts-teeth-2.jpg" width="130"> <img src="https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-12-15/2026-12-15-nina-kraviz-once-fixed-cosmonauts-teeth-3.jpg" width="130"> <img src="https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-12-15/2026-12-15-nina-kraviz-once-fixed-cosmonauts-teeth-4.jpg" width="130"> <img src="https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-12-15/2026-12-15-nina-kraviz-once-fixed-cosmonauts-teeth-5.jpg" width="130">
-
-<details><summary>Legenda</summary>
-
-```
-Before the decks, @ninakraviz was fixing cosmonauts' teeth.
-
-The Irkutsk-born DJ trained as a dentist in Moscow. At the same time she hosted radio, wrote for a fanzine and held a Friday club residency.
-
-Our take: Few techno CVs open with a stranger line than dental work for cosmonauts.
-
-Full story → hardmag.pt (link in bio)
-
-📸 Alec Luhn at flickr, CC BY 2.0, via Wikimedia Commons
-
-#ninakraviz #techno #didyouknow #rekids #djkicks
-```
-</details>
-
-Verificado: caption ok (433 chars, 5 hashtags, 1 mentions) · 5 slide(s) online · video online · story online · website article ok · Instagram accepted the post (with motion cover) · Instagram accepted the story · [ver no Instagram](https://www.instagram.com/hardmag.news/)
 
