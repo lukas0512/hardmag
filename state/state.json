@@ -1,8 +1,5 @@
 {
   "seen": {
-    "58bd87522569": "2026-11-25T06:53:17.237Z",
-    "e042118329d5": "2026-11-25T06:53:17.237Z",
-    "ca0903bfb5b8": "2026-11-25T06:53:17.237Z",
     "71598369b03e": "2026-11-25T09:55:34.419Z",
     "876b3bfd2c4e": "2026-11-25T09:55:34.419Z",
     "5bea89bf8a68": "2026-11-25T09:55:34.419Z",
@@ -2916,6 +2913,16 @@
       "slug": "2026-12-15-poll-dark-room-or-big-lights",
       "at": "2026-12-15T19:59:01.243Z",
       "igMediaId": "17909627424354063"
+    },
+    {
+      "id": "c47860410020",
+      "url": "https://electronicgroove.com/emanuel-satie-makes-nu-moda-debut-with-double-sided-single/",
+      "title": "Emanuel Satie makes Nu Moda debut with double-sided single",
+      "headline": "Emanuel Satie lands on Max Styler's Nu Moda",
+      "source": "Electronic Groove",
+      "slug": "2026-12-16-emanuel-satie-lands-on-max-stylers-nu-moda",
+      "at": "2026-12-16T09:27:54.658Z",
+      "igMediaId": "18137399575745889"
     }
   ]
 }

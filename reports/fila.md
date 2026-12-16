@@ -1,34 +1,10 @@
 # HARDMAG: fila de posts
 
-Atualizado quarta, 16/12, 04:26 (hora de Lisboa). Cada post é escrito, revisado pelo editor-chefe, renderizado e testado na API do Instagram até 2 dias antes do horário. No horário, só é publicado.
+Atualizado quarta, 16/12, 09:28 (hora de Lisboa). Cada post é escrito, revisado pelo editor-chefe, renderizado e testado na API do Instagram até 2 dias antes do horário. No horário, só é publicado.
 
-**Prontos:** 2 · **Horários ainda sem post (próximas 24 h):** quarta, 16/12, 15:13 Artistas, quarta, 16/12, 19:44 Cena, quarta, 16/12, 22:45 Noite, quinta, 17/12, 08:57 Notícias PT, quinta, 17/12, 12:14 Almoço, quinta, 17/12, 14:52 Artistas, quinta, 17/12, 19:38 Cena, quinta, 17/12, 22:39 Noite
+**Prontos:** 1 · **Horários ainda sem post (próximas 24 h):** quarta, 16/12, 15:13 Artistas, quarta, 16/12, 19:44 Cena, quarta, 16/12, 22:45 Noite, quinta, 17/12, 08:57 Notícias PT, quinta, 17/12, 12:14 Almoço, quinta, 17/12, 14:52 Artistas, quinta, 17/12, 19:38 Cena, quinta, 17/12, 22:39 Noite
 
 ## Próximos
-### quarta, 16/12, 08:38 · Notícias PT · ✅ pronto
-**Emanuel Satie lands on Max Styler's Nu Moda** (news)
-
-<img src="https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-12-16/2026-12-16-emanuel-satie-lands-on-max-stylers-nu-moda-1.jpg" width="260"> <img src="https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-12-16/2026-12-16-emanuel-satie-lands-on-max-stylers-nu-moda-2.jpg" width="130">
-
-<details><summary>Legenda</summary>
-
-```
-One side for the club, one side for the soul.
-
-Lisbon-based producer Emanuel Satie debuts on Max Styler's label Nu Moda with 'The Bassline / Lost n Found'. The flip, 'Lost n Found', features vocals from Irish singer-songwriter Stee Downes.
-
-Our take: A Lisbon-based producer on an international house label should be on local booths' playlists before anyone else's.
-
-Full story → hardmag.pt (link in bio)
-
-Source and photo: @electronicgroove
-
-#housemusic #lisbon #numoda #emanuelsatie #newmusic
-```
-</details>
-
-Verificado: caption ok (494 chars, 5 hashtags, 1 mentions) · 2 slide(s) online · video online · story online · website article ok · Instagram accepted the post (with motion cover) · Instagram accepted the story
-
 ### quarta, 16/12, 12:07 · Almoço · ✅ pronto
 **Die Antwoord bring ZAMA ZAMA to Lisbon** (news)
 
@@ -55,6 +31,30 @@ Verificado: caption ok (489 chars, 5 hashtags, 0 mentions) · 5 slide(s) online 
 
 
 ## Recentes
+### quarta, 16/12, 08:38 · Notícias PT · 📤 publicado
+**Emanuel Satie lands on Max Styler's Nu Moda** (news)
+
+<img src="https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-12-16/2026-12-16-emanuel-satie-lands-on-max-stylers-nu-moda-1.jpg" width="260"> <img src="https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-12-16/2026-12-16-emanuel-satie-lands-on-max-stylers-nu-moda-2.jpg" width="130">
+
+<details><summary>Legenda</summary>
+
+```
+One side for the club, one side for the soul.
+
+Lisbon-based producer Emanuel Satie debuts on Max Styler's label Nu Moda with 'The Bassline / Lost n Found'. The flip, 'Lost n Found', features vocals from Irish singer-songwriter Stee Downes.
+
+Our take: A Lisbon-based producer on an international house label should be on local booths' playlists before anyone else's.
+
+Full story → hardmag.pt (link in bio)
+
+Source and photo: @electronicgroove
+
+#housemusic #lisbon #numoda #emanuelsatie #newmusic
+```
+</details>
+
+Verificado: caption ok (494 chars, 5 hashtags, 1 mentions) · 2 slide(s) online · video online · story online · website article ok · Instagram accepted the post (with motion cover) · Instagram accepted the story · [ver no Instagram](https://www.instagram.com/hardmag.news/)
+
 ### terça, 15/12, 22:10 · Noite · ⏭️ pulado
 **(no post: nothing cleared the bar, and today already has a poll)** (news)
 
@@ -216,20 +216,4 @@ Source and photo: @mixmag
 </details>
 
 Verificado: caption ok (405 chars, 5 hashtags, 1 mentions) · 2 slide(s) online · video online · story online · website article ok · Instagram accepted the post (with motion cover) · Instagram accepted the story · [ver no Instagram](https://www.instagram.com/hardmag.news/)
-
-### segunda, 14/12, 15:14 · Artistas · ⏭️ pulado
-**(no post: nothing cleared the bar, and today already has a poll)** (news)
-
-> Erro: nothing cleared the bar, and today already has a poll
-
-
-
-<details><summary>Legenda</summary>
-
-```
-
-```
-</details>
-
-Verificado: –
 
