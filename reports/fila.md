@@ -1,8 +1,8 @@
 # HARDMAG: fila de posts
 
-Atualizado quarta, 16/12, 12:27 (hora de Lisboa). Cada post é escrito, revisado pelo editor-chefe, renderizado e testado na API do Instagram até 2 dias antes do horário. No horário, só é publicado.
+Atualizado quarta, 16/12, 15:17 (hora de Lisboa). Cada post é escrito, revisado pelo editor-chefe, renderizado e testado na API do Instagram até 2 dias antes do horário. No horário, só é publicado.
 
-**Prontos:** 2 · **Horários ainda sem post (próximas 24 h):** quarta, 16/12, 22:45 Noite, quinta, 17/12, 08:57 Notícias PT, quinta, 17/12, 12:14 Almoço, quinta, 17/12, 14:52 Artistas, quinta, 17/12, 19:38 Cena, quinta, 17/12, 22:39 Noite
+**Prontos:** 3 · **Horários ainda sem post (próximas 24 h):** quinta, 17/12, 08:57 Notícias PT, quinta, 17/12, 12:14 Almoço, quinta, 17/12, 14:52 Artistas, quinta, 17/12, 19:38 Cena, quinta, 17/12, 22:39 Noite
 
 ## Próximos
 ### quarta, 16/12, 15:13 · Artistas · ✅ pronto
@@ -52,6 +52,30 @@ Source and photo: NiT
 </details>
 
 Verificado: caption ok (548 chars, 6 hashtags, 0 mentions) · 5 slide(s) online · video online · story online · website article ok · Instagram accepted the post (with motion cover) · Instagram accepted the story
+
+### quarta, 16/12, 22:45 · Noite · ✅ pronto
+**Hamburg's PAL reopens after three dark years** (news)
+
+<img src="https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-12-16/2026-12-16-hamburgs-pal-reopens-after-three-dark-years-1.jpg" width="260"> <img src="https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-12-16/2026-12-16-hamburgs-pal-reopens-after-three-dark-years-2.jpg" width="130">
+
+<details><summary>Legenda</summary>
+
+```
+Nine years in Sternschanze, a move that collapsed, then nearly three years dark.
+
+Hamburg club PAL reopens in a new space on Hammerbrookstraße with [PAL] First Encounters on 26 and 27 December.
+
+Our take: PAL left its room, saw a planned move collapse, and still came back: rooms are worth fighting for, in Hamburg or Lisbon.
+
+Full story → hardmag.pt (link in bio)
+
+Source and photo: Resident Advisor
+
+#pal #hamburg #clubculture #techno #clubreopening
+```
+</details>
+
+Verificado: caption ok (451 chars, 5 hashtags, 0 mentions) · 2 slide(s) online · video online · story online · website article ok · Instagram accepted the post (with motion cover) · Instagram accepted the story
 
 
 ## Recentes
