@@ -1,15 +1,23 @@
 {
-  "lastRun": "2026-12-16T13:49:37.573Z",
-  "trends": "howard webb (100+), nos cinemas (200+), steven spielberg (100+), túnel (100+), nuno borges (200+), vítor bruno (500+), maisfutebol (1000+), justin timberlake (200+), dashcam (500+), lennart karl (500+)",
+  "lastRun": "2026-12-16T17:49:42.767Z",
+  "trends": "basquete (200+), zendaya (200+), jared kushner (100+), al feiha x al-nassr (100+), al feiha – al-nassr fc (100+), psg fc (200+), harry potter (100+), prestação social (5000+), superlua (100+), vianense (1000+)",
   "stories": [
     {
-      "title": "Passagem de Ano grátis em Lisboa vai ter 300 drones e concerto de Mizzy Miles",
-      "url": "https://www.nit.pt/cultura/musica/passagem-de-ano-gratis-em-lisboa-vai-ter-300-drones-e-concerto-de-mizzy-miles",
-      "source": "NiT",
-      "published": "2026-12-15T15:42:24.000Z",
-      "summary": "Lisboa Cultura announced the lineup on 15 December for Lisbon's free New Year's Eve party at Terreiro do Paço. It starts at 21:30 on Thursday 31 December with DJs Francisco Gil and Driss Gabriel, followed by a pop singalong hosted by Paulo Fernandes, a 300-drone countdown and ten minutes of fireworks over the Tagus. Portuguese DJ and producer Mizzy Miles plays after midnight, and entry is free.",
+      "title": "Desligar para conectar: há um novo conceito de música eletrónica e estreia este sábado em Lisboa",
+      "url": "https://vousair.pt/desligar-para-conectar-ha-um-novo-conceito-de-musica-eletronica-e-estreia-este-sabado-em-lisboa/",
+      "source": "Vou Sair",
+      "published": "2026-12-16T15:07:28.000Z",
+      "summary": "Electronic music promoter Sodade launches its first 'please do not disturb' night on Saturday 19 December 2026 at Fábrica XL, LX Factory, Lisbon. The concept is 'disconnect to connect': drop everyday distractions and focus on the music. Each edition adapts its music, lights and visuals to the venue. Running order: JÖAH (PT) 22:00–23:00, Max Arthur (FR) 23:00–00:30, Mayze x Faria (PT duo) 00:30–02:00, and French headliner RIVO 02:00–04:00. Ticket holders get 20% off Bolt rides to and from LX Factory with code SODADEBOLT (up to €5 per ride, two rides per user). The article doesn't give a ticket price.",
+      "portugal": true
+    },
+    {
+      "title": "Faixa-a-faixa: Drama, de Girls 96, explicado pelos próprios",
+      "url": "https://www.rimasebatidas.pt/faixa-a-faixa-drama-de-girls-96-explicado-pelos-proprios/",
+      "source": "Rimas e Batidas",
+      "published": "2026-12-16T10:59:45.000Z",
+      "summary": "Girls 96, a Lisbon/London duo of Paloma Moniz and Ricardo Gonçalves, explain their debut album Drama track by track. The article describes it as cheeky, ironic dancefloor electronic pop, closer to electroclash than to any local tradition. The 11-track album came out in early December on Maternidade, with support from Fundação GDA, and was made mostly remotely during 2026. Their EP 1996 came out in 2024. The duo name Crystal Castles and Water From Your Eyes among their influences.",
       "portugal": true,
-      "image": "https://www.nit.pt/wp-content/plugins/madmen-opengraph-image-v2/madmen-opengraph-image.php?post_id=1743751&ts=20261216121228"
+      "image": "https://www.rimasebatidas.pt/wp-content/uploads/2026/12/girls-96.jpg"
     },
     {
       "title": "Legendary Hamburg club PAL to reopen after three-year hiatus",
@@ -30,15 +38,6 @@
       "image": "https://static.ra.co/images/news/2026/florian-wehde-1uwanmgkd5g-unsplash.jpg"
     },
     {
-      "title": "San Francisco festival Parameter unveils 2027 lineup",
-      "url": "https://ra.co/news/86590",
-      "source": "Resident Advisor",
-      "published": "2026-12-15T16:00:00",
-      "summary": "Parameter runs from 19 to 23 May 2027 across several San Francisco venues. The lineup includes DVS1, DJ Nobu, Planetary Assault Systems, Barker, Felix K, Jlin, Alva Noto, Loidis and Batu. Festival passes are currently only available to community members, and single-day passes go on public sale later.",
-      "portugal": false,
-      "image": "https://static.ra.co/images/news/2026/mixcollage-14-dec-2026-06-20-pm-6768.jpg"
-    },
-    {
       "title": "New York's public records announces 2027 residents",
       "url": "https://ra.co/news/86597",
       "source": "Resident Advisor",
@@ -57,24 +56,6 @@
       "image": "https://static.ra.co/images/news/2026/follakzoid.jpg"
     },
     {
-      "title": "'Tragic' or 'a big positive'? Londoners split as largest nightclub ends live music shows",
-      "url": "https://uk.news.yahoo.com/tragic-big-positive-londoners-split-151920060.html",
-      "source": "Yahoo News UK (via MyLondon)",
-      "published": "2026-12-15T15:19:00Z",
-      "summary": "Drumsheds is ending its live music programme after three years. Run by Broadwick Live, it holds 15,000 people on the former IKEA site in Edmonton, north London, and is the UK's largest indoor venue of its kind. Carl Cox headlines the final club show on 20 December and Katrynada closes the programme on 2 January. Some Londoners called the decision tragic, while others said superclubs had pushed smaller venues to close. Broadwick Live hasn't said what comes next.",
-      "portugal": false,
-      "image": "https://s.yimg.com/lo/mysterio/api/8b8ade5192e21345904af21f975bfa5afa83b8996f9db2156b697ee48b68cfb7/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_jpg/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fmy_london_632%2Fe73d868c2133c25f8e89e1b4d8a694c9.jpg_up.jpg"
-    },
-    {
-      "title": "Die Antwoord e Hermanos Gutiérrez regressam a Portugal",
-      "url": "https://echoboomer.pt/hermanos-gutierrez-die-antwoord-regressam-portugal/",
-      "source": "Echo Boomer",
-      "published": "2026-12-15T14:50:54.000Z",
-      "summary": "Promoter House of Fun has booked Die Antwoord for Sagres Campo Pequeno, Lisbon, on 30 June 2027. It is part of the ZAMA ZAMA World Tour and their first show in Portugal under their own name. Tickets go on sale 17 December. Hermanos Gutiérrez play Coliseu Porto Ageas on 3 July 2027 and Campo Pequeno on 4 July, with tickets on sale 18 December. No prices given.",
-      "portugal": true,
-      "image": "https://echoboomer.pt/wp-content/uploads/2026/02/hermanos-gutierrez.webp"
-    },
-    {
       "title": "Passagem de Ano em Lisboa vai dos clássicos da pop a Mizzy Miles com 300 drones a anunciar 2027",
       "url": "https://anoticia.pt/2026/12/15/passagem-de-ano-lisboa-2027/",
       "source": "Anotícia",
@@ -82,15 +63,6 @@
       "summary": "Lisbon's free New Year's Eve party at Terreiro do Paço opens at 21:30 with Festa m80. DJs Francisco Gil and Driss Gabriel play decades of pop until midnight. A 300-drone light show leads into the countdown, followed by ten minutes of fireworks over the Tejo. After the fireworks, Lisbon DJ and producer Mizzy Miles plays a hip-hop set. He won Best Album at the PLAY awards for 'Fim do Nada'.",
       "portugal": true,
       "image": "https://anoticia.pt/wp-content/uploads/2026/12/passagem-de-ano-lisboa-fogo-artificio.jpg"
-    },
-    {
-      "title": "Perímetro percorre dezenas de espaços do Porto este sábado",
-      "url": "https://acabine.pt/2026/12/perimetro-percorre-dezenas-de-espacos-do-porto-este-sabado/",
-      "source": "A Cabine",
-      "published": "2026-12-15T16:06:08.000Z",
-      "summary": "Perímetro, a free fair for self-publishing and experimental music organised by Lovers & Lollypops with support from Ágora, runs on Saturday 19 December from 14:00 to 21:00. It takes over dozens of spaces between Bonfim and Campanhã, including Branda, GRAU, Hotelier, RAMPA and Sismógrafo. The programme includes concerts, exhibitions and DJ sets from Charco, Reina del Mar and Caan Dun, among others.",
-      "portugal": true,
-      "image": "https://acabine.pt/wp-content/uploads/2026/12/caan-dun-cred-click-art-pt.jpg"
     }
   ]
 }
