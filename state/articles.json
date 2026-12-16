@@ -1,5 +1,57 @@
 [
   {
+    "slug": "2026-12-16-station-teaches-djs-keeps-address-off-tickets",
+    "kicker": "CLUB CULTURE",
+    "headline": "Station teaches DJs, keeps address off tickets",
+    "highlight": [
+      "Station"
+    ],
+    "standfirst": "Station, the Sexto project's new space between Bairro Alto and Chiado, opened in December with DJ courses where students can play an end-of-course party.",
+    "body": [
+      "Station, home of the Sexto project, opened this December between Bairro Alto and Chiado in Lisbon. It teaches DJing, and students who build a set can play it at an end-of-course party in the same room where they learned.",
+      "There are three courses. Digital Base costs €600 for eight lessons and three hours of studio practice. Vinyl Base costs €720 for 12 lessons and six hours of practice, starting with mixing basics on digital players before moving to turntables. Grandmaster costs €1,600 and combines both formats in 16 lessons with eight hours of studio time. Lessons are one-to-one, last 90 minutes and can be booked any day from 10:00 to 23:00, depending on teacher and studio availability. Teachers include DJ and vinyl collector B.Hetman and Oli Liu, a Kyiv-born DJ and producer who moved to Lisbon early in 2026. Sign-up is on Station's website.",
+      "The private space also hosts electronic music parties, records sets and can be rented for exhibitions, workshops, photo shoots and filming. Parties list the area, but the exact address stays off public ticket pages. Recorded sets go up on YouTube and SoundCloud, including King Kami, GPU Panic, Switchdance, and Jorge Caiado with Sasha Pervukhin sharing the booth for almost two hours.",
+      "This Saturday, 19 December, Timelapse brings Millhoff live on modular synths, Adam Purnell b2b Lica, plus Analøg by Kate Zubok, and Joey. It runs from 19:00 to 02:00. On Shotgun, entry costs €10 before 22:00 and €15 after.",
+      "On Sunday, 20 December, Bloom Xmas starts at 16:00 with workshops for decorating candles, gingerbread biscuits and Christmas ornaments, then a sushi dinner and a gospel concert. After that, Jamaimoi and Oli Liu play with live bass, keys and saxophone while 'Home Alone' screens upstairs. Tickets cost €15 to €88, depending on the activities included."
+    ],
+    "source": "NiT",
+    "sourceUrl": "https://www.nit.pt/cultura/musica/station-o-novo-spot-em-lisboa-com-aulas-de-dj-e-festas-de-morada-secreta",
+    "image": "https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-12-16/2026-12-16-station-teaches-djs-keeps-address-off-tickets-photo2.jpg",
+    "hashtags": [
+      "lisbon",
+      "djschool",
+      "lisbonnightlife",
+      "vinyl",
+      "electronicmusic",
+      "clubculture"
+    ],
+    "issue": 119,
+    "points": [
+      {
+        "title": "Saturday 19 December",
+        "text": "Timelapse brings Millhoff on modular synths, Adam Purnell b2b Lica, plus Analøg (Kate Zubok) and Joey. 19:00 to 02:00, €10 before 22:00, €15 after."
+      },
+      {
+        "title": "Sunday 20 December",
+        "text": "Bloom Xmas from 16:00: workshops, sushi dinner, gospel, then Jamaimoi and Oli Liu with live bass, keys and sax; Home Alone upstairs. €15–€88."
+      },
+      {
+        "title": "The archive",
+        "text": "Sets recorded in the room go up on YouTube and SoundCloud: King Kami, GPU Panic, Switchdance, and Jorge Caiado with Sasha Pervukhin for nearly two hours."
+      }
+    ],
+    "beat": "pt",
+    "heat": 6,
+    "quality": {
+      "interest": 7,
+      "accuracy": 8,
+      "hook": 7
+    },
+    "slot": "pt-scene",
+    "date": "2026-12-16T19:48:55.299Z",
+    "igMediaId": "18079467497746396"
+  },
+  {
     "slug": "2026-12-16-dj-marfox-built-lisbons-ghetto-sound",
     "kicker": "ARTIST SPOTLIGHT",
     "headline": "DJ Marfox built Lisbon's ghetto sound",

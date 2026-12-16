@@ -1,34 +1,10 @@
 # HARDMAG: fila de posts
 
-Atualizado quarta, 16/12, 15:20 (hora de Lisboa). Cada post é escrito, revisado pelo editor-chefe, renderizado e testado na API do Instagram até 2 dias antes do horário. No horário, só é publicado.
+Atualizado quarta, 16/12, 19:49 (hora de Lisboa). Cada post é escrito, revisado pelo editor-chefe, renderizado e testado na API do Instagram até 2 dias antes do horário. No horário, só é publicado.
 
-**Prontos:** 2 · **Horários ainda sem post (próximas 24 h):** quinta, 17/12, 08:57 Notícias PT, quinta, 17/12, 12:14 Almoço, quinta, 17/12, 14:52 Artistas, quinta, 17/12, 19:38 Cena, quinta, 17/12, 22:39 Noite
+**Prontos:** 1 · **Horários ainda sem post (próximas 24 h):** quinta, 17/12, 08:57 Notícias PT, quinta, 17/12, 12:14 Almoço, quinta, 17/12, 14:52 Artistas, quinta, 17/12, 19:38 Cena, quinta, 17/12, 22:39 Noite
 
 ## Próximos
-### quarta, 16/12, 19:44 · Cena · ✅ pronto
-**Station teaches DJs, keeps address off tickets** (news)
-
-<img src="https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-12-16/2026-12-16-station-teaches-djs-keeps-address-off-tickets-1.jpg" width="260"> <img src="https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-12-16/2026-12-16-station-teaches-djs-keeps-address-off-tickets-2.jpg" width="130"> <img src="https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-12-16/2026-12-16-station-teaches-djs-keeps-address-off-tickets-3.jpg" width="130"> <img src="https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-12-16/2026-12-16-station-teaches-djs-keeps-address-off-tickets-4.jpg" width="130"> <img src="https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-12-16/2026-12-16-station-teaches-djs-keeps-address-off-tickets-5.jpg" width="130">
-
-<details><summary>Legenda</summary>
-
-```
-From €600, a DJ course that can end in a real booth.
-
-Station, the Sexto project's new space between Bairro Alto and Chiado in Lisbon, runs DJ courses where students can play their own set at an end-of-course party. It also throws parties without publishing the address; next up is Timelapse on Saturday 19 December.
-
-Our take: Lisbon needed a room that trains DJs and then actually puts them in front of a crowd.
-
-Full story → hardmag.pt (link in bio)
-
-Source and photo: NiT
-
-#lisbon #djschool #lisbonnightlife #vinyl #electronicmusic #clubculture
-```
-</details>
-
-Verificado: caption ok (548 chars, 6 hashtags, 0 mentions) · 5 slide(s) online · video online · story online · website article ok · Instagram accepted the post (with motion cover) · Instagram accepted the story
-
 ### quarta, 16/12, 22:45 · Noite · ✅ pronto
 **Hamburg's PAL reopens after three dark years** (news)
 
@@ -55,6 +31,30 @@ Verificado: caption ok (451 chars, 5 hashtags, 0 mentions) · 2 slide(s) online 
 
 
 ## Recentes
+### quarta, 16/12, 19:44 · Cena · 📤 publicado
+**Station teaches DJs, keeps address off tickets** (news)
+
+<img src="https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-12-16/2026-12-16-station-teaches-djs-keeps-address-off-tickets-1.jpg" width="260"> <img src="https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-12-16/2026-12-16-station-teaches-djs-keeps-address-off-tickets-2.jpg" width="130"> <img src="https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-12-16/2026-12-16-station-teaches-djs-keeps-address-off-tickets-3.jpg" width="130"> <img src="https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-12-16/2026-12-16-station-teaches-djs-keeps-address-off-tickets-4.jpg" width="130"> <img src="https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-12-16/2026-12-16-station-teaches-djs-keeps-address-off-tickets-5.jpg" width="130">
+
+<details><summary>Legenda</summary>
+
+```
+From €600, a DJ course that can end in a real booth.
+
+Station, the Sexto project's new space between Bairro Alto and Chiado in Lisbon, runs DJ courses where students can play their own set at an end-of-course party. It also throws parties without publishing the address; next up is Timelapse on Saturday 19 December.
+
+Our take: Lisbon needed a room that trains DJs and then actually puts them in front of a crowd.
+
+Full story → hardmag.pt (link in bio)
+
+Source and photo: NiT
+
+#lisbon #djschool #lisbonnightlife #vinyl #electronicmusic #clubculture
+```
+</details>
+
+Verificado: caption ok (548 chars, 6 hashtags, 0 mentions) · 5 slide(s) online · video online · story online · website article ok · Instagram accepted the post (with motion cover) · Instagram accepted the story · [ver no Instagram](https://www.instagram.com/hardmag.news/)
+
 ### quarta, 16/12, 15:13 · Artistas · 📤 publicado
 **DJ Marfox built Lisbon's ghetto sound** (spotlight)
 
@@ -216,28 +216,4 @@ Full story → hardmag.pt (link in bio)
 </details>
 
 Verificado: caption ok (433 chars, 5 hashtags, 1 mentions) · 5 slide(s) online · video online · story online · website article ok · Instagram accepted the post (with motion cover) · Instagram accepted the story · [ver no Instagram](https://www.instagram.com/hardmag.news/)
-
-### terça, 15/12, 09:00 · Notícias PT · 📤 publicado
-**CP drivers strike 8pm–6am on New Year's Eve** (news)
-
-<img src="https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-12-15/2026-12-15-cp-drivers-strike-8pm6am-on-new-years-eve-1.jpg" width="260"> <img src="https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-12-15/2026-12-15-cp-drivers-strike-8pm6am-on-new-years-eve-2.jpg" width="130"> <img src="https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-12-15/2026-12-15-cp-drivers-strike-8pm6am-on-new-years-eve-3.jpg" width="130"> <img src="https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-12-15/2026-12-15-cp-drivers-strike-8pm6am-on-new-years-eve-4.jpg" width="130"> <img src="https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-12-15/2026-12-15-cp-drivers-strike-8pm6am-on-new-years-eve-5.jpg" width="130">
-
-<details><summary>Legenda</summary>
-
-```
-CP train drivers strike from 8pm on 31 December to 6am on 1 January.
-
-SMAQ, the drivers' union, starts sooner: a full strike on 18 December, with some services stopping from the 17th. Lisbon urban trains face disruption 18–23 December, Porto and Coimbra until the 31st. Ticket holders can get a full refund or a free swap.
-
-Our take: Sort out your ride home from New Year's Eve before the first drink, not after the last track.
-
-Full story → hardmag.pt (link in bio)
-
-Source and photo: NiT
-
-#lisbon #porto #nightlife #newyearseve #portugal
-```
-</details>
-
-Verificado: caption ok (539 chars, 5 hashtags, 0 mentions) · 5 slide(s) online · video online · story online · website article ok · Instagram accepted the post (with motion cover) · Instagram accepted the story · [ver no Instagram](https://www.instagram.com/hardmag.news/)
 

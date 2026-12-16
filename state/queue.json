@@ -5613,7 +5613,7 @@
     "day": "2026-12-16",
     "slot": "pt-scene",
     "at": "2026-12-16T19:44:00.000Z",
-    "status": "ready",
+    "status": "posted",
     "preparedAt": "2026-12-16T11:53:26.543Z",
     "headline": "Station teaches DJs, keeps address off tickets",
     "kind": "news",
@@ -5700,7 +5700,9 @@
     "previewFor": "2026-12-16T11:53:26.543Z",
     "previewAt": "2026-12-16T11:55:25.939Z",
     "board": "new",
-    "refreshTried": "2026-12-16T14:47:13.661Z"
+    "refreshTried": "2026-12-16T14:47:13.661Z",
+    "igMediaId": "18079467497746396",
+    "publishedAt": "2026-12-16T19:48:55.299Z"
   },
   {
     "key": "2026-12-16-pt-night",
