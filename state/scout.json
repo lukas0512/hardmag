@@ -1,7 +1,16 @@
 {
-  "lastRun": "2026-12-16T17:49:42.767Z",
-  "trends": "basquete (200+), zendaya (200+), jared kushner (100+), al feiha x al-nassr (100+), al feiha – al-nassr fc (100+), psg fc (200+), harry potter (100+), prestação social (5000+), superlua (100+), vianense (1000+)",
+  "lastRun": "2026-12-16T21:10:00.429Z",
+  "trends": "clima para amanhã (1000+), rtp direto (200+), météo demain (200+), rtp1 (200+), rtp play (1000+), tdt (500+), luiz inácio lula da silva (200+), napoli - fiorentina (200+), condenado (200+), sporting - atlético (20000+)",
   "stories": [
+    {
+      "title": "Station: o novo spot em Lisboa com aulas de DJ e festas de morada secreta",
+      "url": "https://www.nit.pt/cultura/musica/station-o-novo-spot-em-lisboa-com-aulas-de-dj-e-festas-de-morada-secreta",
+      "source": "NiT",
+      "published": "2026-12-16T11:44:51.000Z",
+      "summary": "NiT reports that Station, a private Lisbon space run by the Sexto project, opened in December 2026. It offers one-to-one DJ courses taught by B.Hetman and Oli Liu: Digital Base (€600, 8 classes), Vinyl Base (€720, 12 classes) and Grandmaster (€1,600, 16 classes). It also hosts parties at a secret address, starting with Timelapse on Saturday 19 December (Millhoff on modular synths, Adam Purnell b2b Lica, Analøg; 19:00–02:00; €10 before 22:00, €15 after) and Oli Liu's Bloom Xmas on Sunday 20 December from 16:00 (€15–€88).",
+      "portugal": true,
+      "image": "https://www.nit.pt/wp-content/plugins/madmen-opengraph-image-v2/madmen-opengraph-image.php?post_id=1744105&ts=20261216121253"
+    },
     {
       "title": "Desligar para conectar: há um novo conceito de música eletrónica e estreia este sábado em Lisboa",
       "url": "https://vousair.pt/desligar-para-conectar-ha-um-novo-conceito-de-musica-eletronica-e-estreia-este-sabado-em-lisboa/",
@@ -54,15 +63,6 @@
       "summary": "Domingæ of the Chilean group Föllakzoid alleges that a hotel employee assaulted and mocked her before the band's Grenoble show on a ten-date European tour. She also says the hotel gave the promoter a 'completely distorted account'. In 2024 she reported an earlier alleged transphobic attack at the Berlin venue Sameheads.",
       "portugal": false,
       "image": "https://static.ra.co/images/news/2026/follakzoid.jpg"
-    },
-    {
-      "title": "Passagem de Ano em Lisboa vai dos clássicos da pop a Mizzy Miles com 300 drones a anunciar 2027",
-      "url": "https://anoticia.pt/2026/12/15/passagem-de-ano-lisboa-2027/",
-      "source": "Anotícia",
-      "published": "2026-12-15T20:20:52.000Z",
-      "summary": "Lisbon's free New Year's Eve party at Terreiro do Paço opens at 21:30 with Festa m80. DJs Francisco Gil and Driss Gabriel play decades of pop until midnight. A 300-drone light show leads into the countdown, followed by ten minutes of fireworks over the Tejo. After the fireworks, Lisbon DJ and producer Mizzy Miles plays a hip-hop set. He won Best Album at the PLAY awards for 'Fim do Nada'.",
-      "portugal": true,
-      "image": "https://anoticia.pt/wp-content/uploads/2026/12/passagem-de-ano-lisboa-fogo-artificio.jpg"
     }
   ]
 }
