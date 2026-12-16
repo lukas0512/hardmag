@@ -1,8 +1,8 @@
 # HARDMAG: fila de posts
 
-Atualizado quarta, 16/12, 09:28 (hora de Lisboa). Cada post é escrito, revisado pelo editor-chefe, renderizado e testado na API do Instagram até 2 dias antes do horário. No horário, só é publicado.
+Atualizado quarta, 16/12, 09:52 (hora de Lisboa). Cada post é escrito, revisado pelo editor-chefe, renderizado e testado na API do Instagram até 2 dias antes do horário. No horário, só é publicado.
 
-**Prontos:** 1 · **Horários ainda sem post (próximas 24 h):** quarta, 16/12, 15:13 Artistas, quarta, 16/12, 19:44 Cena, quarta, 16/12, 22:45 Noite, quinta, 17/12, 08:57 Notícias PT, quinta, 17/12, 12:14 Almoço, quinta, 17/12, 14:52 Artistas, quinta, 17/12, 19:38 Cena, quinta, 17/12, 22:39 Noite
+**Prontos:** 2 · **Horários ainda sem post (próximas 24 h):** quarta, 16/12, 19:44 Cena, quarta, 16/12, 22:45 Noite, quinta, 17/12, 08:57 Notícias PT, quinta, 17/12, 12:14 Almoço, quinta, 17/12, 14:52 Artistas, quinta, 17/12, 19:38 Cena, quinta, 17/12, 22:39 Noite
 
 ## Próximos
 ### quarta, 16/12, 12:07 · Almoço · ✅ pronto
@@ -28,6 +28,30 @@ Source and photo: Echo Boomer
 </details>
 
 Verificado: caption ok (489 chars, 5 hashtags, 0 mentions) · 5 slide(s) online · video online · story online · website article ok · Instagram accepted the post (with motion cover) · Instagram accepted the story
+
+### quarta, 16/12, 15:13 · Artistas · ✅ pronto
+**DJ Marfox built Lisbon's ghetto sound** (spotlight)
+
+<img src="https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-12-16/2026-12-16-dj-marfox-built-lisbons-ghetto-sound-1.jpg" width="260"> <img src="https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-12-16/2026-12-16-dj-marfox-built-lisbons-ghetto-sound-2.jpg" width="130"> <img src="https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-12-16/2026-12-16-dj-marfox-built-lisbons-ghetto-sound-3.jpg" width="130"> <img src="https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-12-16/2026-12-16-dj-marfox-built-lisbons-ghetto-sound-4.jpg" width="130"> <img src="https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-12-16/2026-12-16-dj-marfox-built-lisbons-ghetto-sound-5.jpg" width="130">
+
+<details><summary>Legenda</summary>
+
+```
+Lisbon's ghetto sound has a founding document: 37 tracks shared on eMule in 2006.
+
+That was DJs do Guetto Vol. I, from the crew @djmarfox co-founded. By 2014 he had the Lucky Punch EP on Lit City Trax, a MoMA PS1 Warm Up slot and a place on Rolling Stone's "10 New Artists You Need to Know".
+
+Our take: Every Lisbon night where kuduro meets techno owes something to Marfox's bedroom; the pista should know that history.
+
+Full story → hardmag.pt (link in bio)
+
+📸 DJ Marfox, CC BY-SA 4.0, via Wikimedia Commons
+
+#djmarfox #batida #principediscos #kuduro #lisbon
+```
+</details>
+
+Verificado: caption ok (560 chars, 5 hashtags, 1 mentions) · 5 slide(s) online · video online · story online · website article ok · Instagram accepted the post (with motion cover) · Instagram accepted the story
 
 
 ## Recentes

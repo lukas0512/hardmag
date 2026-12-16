@@ -5703,5 +5703,95 @@
     "previewAt": "2026-12-16T04:26:49.638Z",
     "board": "new",
     "refreshTried": "2026-12-16T09:28:53.903Z"
+  },
+  {
+    "key": "2026-12-16-pt-artists",
+    "day": "2026-12-16",
+    "slot": "pt-artists",
+    "at": "2026-12-16T15:13:00.000Z",
+    "status": "ready",
+    "preparedAt": "2026-12-16T09:51:38.919Z",
+    "headline": "DJ Marfox built Lisbon's ghetto sound",
+    "kind": "spotlight",
+    "urls": [
+      "https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-12-16/2026-12-16-dj-marfox-built-lisbons-ghetto-sound-1.jpg",
+      "https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-12-16/2026-12-16-dj-marfox-built-lisbons-ghetto-sound-2.jpg",
+      "https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-12-16/2026-12-16-dj-marfox-built-lisbons-ghetto-sound-3.jpg",
+      "https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-12-16/2026-12-16-dj-marfox-built-lisbons-ghetto-sound-4.jpg",
+      "https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-12-16/2026-12-16-dj-marfox-built-lisbons-ghetto-sound-5.jpg"
+    ],
+    "videoUrl": "https://cdn.jsdelivr.net/gh/lukas0512/hardmag@media/media/2026-12-16/2026-12-16-dj-marfox-built-lisbons-ghetto-sound-1.mp4",
+    "storyUrl": "https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-12-16/2026-12-16-dj-marfox-built-lisbons-ghetto-sound-story.jpg",
+    "caption": "Lisbon's ghetto sound has a founding document: 37 tracks shared on eMule in 2006.\n\nThat was DJs do Guetto Vol. I, from the crew @djmarfox co-founded. By 2014 he had the Lucky Punch EP on Lit City Trax, a MoMA PS1 Warm Up slot and a place on Rolling Stone's \"10 New Artists You Need to Know\".\n\nOur take: Every Lisbon night where kuduro meets techno owes something to Marfox's bedroom; the pista should know that history.\n\nFull story → hardmag.pt (link in bio)\n\n📸 DJ Marfox, CC BY-SA 4.0, via Wikimedia Commons\n\n#djmarfox #batida #principediscos #kuduro #lisbon",
+    "handles": [
+      "djmarfox"
+    ],
+    "article": {
+      "slug": "2026-12-16-dj-marfox-built-lisbons-ghetto-sound",
+      "kicker": "ARTIST SPOTLIGHT",
+      "headline": "DJ Marfox built Lisbon's ghetto sound",
+      "highlight": [
+        "DJ Marfox"
+      ],
+      "standfirst": "DJ Marfox, born Marlon Silva to São Toméan parents, pioneered batida: kuduro, kizomba, funaná and tarraxinha welded to house and techno.",
+      "body": [
+        "DJ Marfox, born Marlon Silva in Lisbon in June 1988 to parents from São Tomé e Príncipe, pioneered batida, the \"ghetto sound of Lisbon\" that came out of the city's housing estates. It runs African-rooted dance music such as kuduro, kizomba, funaná and tarraxinha through house and techno.",
+        "He started DJing as DJ Marfox in 2002. The name blends \"Marl\" from Marlon with Star Fox, the Nintendo character he played as a teenager. In 2005 he founded DJs do Guetto with DJ Pausas and DJ Fofuxo. A year later the crew shared DJs do Guetto Vol. I, a 37-track digital compilation, on eMule. Príncipe Discos later reissued it as a free download, and it is viewed as the foundational release of the scene.",
+        "His first solo album, Eu Sei Quem Eu Sou (I Know Who I Am), came out on Príncipe in early 2011. Philip Sherburne described it as \"an atomic field of taut drums, hiccupping yelps, zapping synths and pinprick details.\" Artist Unknown followed on Pollinaire in 2012, then Subliminar on Enchufada in 2013.",
+        "2014 is when the rest of the world caught up. His Lucky Punch EP on Lit City Trax made Dazed's top ten albums for August. He played Red Bull Music Academy in New York and, on 30 August, MoMA PS1's Warm Up series, which Cedar Pasori said \"reinforced the accelerating spread of Afro-Portuguese dance music around the world.\" Rolling Stone named him one of its \"10 New Artists You Need to Know\".",
+        "In March 2015, Revolução 2005–2008 gathered songs he made in his bedroom in those years, as a CD and a free download. On 7 April, Warp released Cargaa 1, an EP with Marfox as the central figure among the \"cream-of-the-crop purveyors\" of Lisbon's scene. The Chapa Quente EP, with \"Tarraxo Everyday\", followed in April 2016."
+      ],
+      "source": "HARDMAG",
+      "sourceUrl": "https://www.instagram.com/djmarfox/",
+      "image": "https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-12-16/2026-12-16-dj-marfox-built-lisbons-ghetto-sound-wiki.jpg",
+      "hashtags": [
+        "djmarfox",
+        "batida",
+        "principediscos",
+        "kuduro",
+        "lisbon"
+      ],
+      "issue": 118,
+      "points": [
+        {
+          "title": "Rolling Stone, 2014",
+          "text": "Rolling Stone named him one of its \"10 New Artists You Need to Know\"."
+        },
+        {
+          "title": "MoMA PS1, 30 August 2014",
+          "text": "He played MoMA PS1's Warm Up series in New York, a show said to have reinforced the spread of Afro-Portuguese dance music."
+        },
+        {
+          "title": "Warp, 7 April 2015",
+          "text": "Warp's Cargaa 1 EP made him the central figure among Lisbon's \"cream-of-the-crop\" producers."
+        }
+      ],
+      "beat": "pt",
+      "heat": 7,
+      "quality": {
+        "interest": 8,
+        "accuracy": 9,
+        "hook": 8
+      },
+      "slot": "pt-artists"
+    },
+    "posted": {
+      "id": "spot-djmarfox-2026-12-16",
+      "url": "https://www.instagram.com/djmarfox/",
+      "title": "DJ Marfox built Lisbon's ghetto sound",
+      "headline": "DJ Marfox built Lisbon's ghetto sound",
+      "source": "HARDMAG",
+      "slug": "2026-12-16-dj-marfox-built-lisbons-ghetto-sound"
+    },
+    "featured": "DJ Marfox",
+    "checks": [
+      "caption ok (560 chars, 5 hashtags, 1 mentions)",
+      "5 slide(s) online",
+      "video online",
+      "story online",
+      "website article ok",
+      "Instagram accepted the post (with motion cover)",
+      "Instagram accepted the story"
+    ]
   }
 ]
