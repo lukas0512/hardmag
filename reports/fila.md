@@ -1,11 +1,34 @@
 # HARDMAG: fila de posts
 
-Atualizado terça, 15/12, 19:59 (hora de Lisboa). Cada post é escrito, revisado pelo editor-chefe, renderizado e testado na API do Instagram até 2 dias antes do horário. No horário, só é publicado.
+Atualizado quarta, 16/12, 02:13 (hora de Lisboa). Cada post é escrito, revisado pelo editor-chefe, renderizado e testado na API do Instagram até 2 dias antes do horário. No horário, só é publicado.
 
-**Prontos:** 0 · **Horários ainda sem post (próximas 24 h):** quarta, 16/12, 08:38 Notícias PT, quarta, 16/12, 12:07 Almoço, quarta, 16/12, 15:13 Artistas, quarta, 16/12, 19:44 Cena, quarta, 16/12, 22:45 Noite
+**Prontos:** 1 · **Horários ainda sem post (próximas 24 h):** quarta, 16/12, 12:07 Almoço, quarta, 16/12, 15:13 Artistas, quarta, 16/12, 19:44 Cena, quarta, 16/12, 22:45 Noite, quinta, 17/12, 08:57 Notícias PT, quinta, 17/12, 12:14 Almoço, quinta, 17/12, 14:52 Artistas, quinta, 17/12, 19:38 Cena, quinta, 17/12, 22:39 Noite
 
 ## Próximos
-_Nada na fila agora._
+### quarta, 16/12, 08:38 · Notícias PT · ✅ pronto
+**Emanuel Satie lands on Max Styler's Nu Moda** (news)
+
+<img src="https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-12-16/2026-12-16-emanuel-satie-lands-on-max-stylers-nu-moda-1.jpg" width="260"> <img src="https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-12-16/2026-12-16-emanuel-satie-lands-on-max-stylers-nu-moda-2.jpg" width="130">
+
+<details><summary>Legenda</summary>
+
+```
+One side for the club, one side for the soul.
+
+Lisbon-based producer Emanuel Satie debuts on Max Styler's label Nu Moda with 'The Bassline / Lost n Found'. The flip, 'Lost n Found', features vocals from Irish singer-songwriter Stee Downes.
+
+Our take: A Lisbon-based producer on an international house label should be on local booths' playlists before anyone else's.
+
+Full story → hardmag.pt (link in bio)
+
+Source and photo: @electronicgroove
+
+#housemusic #lisbon #numoda #emanuelsatie #newmusic
+```
+</details>
+
+Verificado: caption ok (494 chars, 5 hashtags, 1 mentions) · 2 slide(s) online · video online · story online · website article ok · Instagram accepted the post (with motion cover) · Instagram accepted the story
+
 
 ## Recentes
 ### terça, 15/12, 22:10 · Noite · ⏭️ pulado

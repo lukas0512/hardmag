@@ -1,81 +1,5 @@
 [
   {
-    "key": "2026-12-01-pt-night",
-    "day": "2026-12-01",
-    "slot": "pt-night",
-    "at": "2026-12-01T22:48:00.000Z",
-    "status": "expired",
-    "preparedAt": "2026-12-01T16:12:52.862Z",
-    "headline": "Jeff Mills: 200 records, two sets nightly, Liquid Room",
-    "kind": "news",
-    "urls": [
-      "https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-12-01/2026-12-01-jeff-mills-200-records-two-sets-nightly-liquid-roo-1.jpg",
-      "https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-12-01/2026-12-01-jeff-mills-200-records-two-sets-nightly-liquid-roo-2.jpg"
-    ],
-    "videoUrl": "https://cdn.jsdelivr.net/gh/lukas0512/hardmag@media/media/2026-12-01/2026-12-01-jeff-mills-200-records-two-sets-nightly-liquid-roo-1.mp4",
-    "storyUrl": "https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-12-01/2026-12-01-jeff-mills-200-records-two-sets-nightly-liquid-roo-story.jpg",
-    "caption": "Test pressings in the crate, on a tour celebrating a set from 1995.\n\nJeff Mills has written a letter on Instagram about the 'Live At Liquid Room' anniversary run, which wrapped at Komplexo Tempo in São Paulo on 21 November. He writes: '30 years on, the thrill and passion is still infectious.'\n\nHARDMAG's take: test pressings in the bag and local DJs on every bill is the opposite of a greatest-hits lap.\n\nFull story → hardmag.pt/news/2026-12-01-jeff-mills-200-records-two-sets-nightly-liquid-roo/ (link in bio)\n\nSource: We Rave You\n📸 via We Rave You\n\n#jeffmills #techno #liveatliquidroom #vinyl #saopaulo",
-    "handles": [],
-    "article": {
-      "slug": "2026-12-01-jeff-mills-200-records-two-sets-nightly-liquid-roo",
-      "kicker": "NEWS",
-      "headline": "Jeff Mills: 200 records, two sets nightly, Liquid Room",
-      "highlight": [
-        "200 records"
-      ],
-      "standfirst": "Jeff Mills has posted a letter on Instagram looking back on the 30th anniversary tour of 'Live At Liquid Room', the mix recorded at his 1995 set in Tokyo.",
-      "body": [
-        "Jeff Mills has shared a letter on Instagram looking back on the 30th anniversary tour of 'Live At Liquid Room', the mix recorded at his 1995 set in Tokyo. The tour ended at Komplexo Tempo in São Paulo on 21 November.",
-        "The format asked a lot of him. At each stop Mills played two sets in a single night, and he travelled with about 200 records, test pressings among them.",
-        "He also gave the cities on the route a place on the bill. Local DJs were invited to play in every city the tour visited, so each date shared the night with that city's own selectors.",
-        "In the letter he writes: '30 years on, the thrill and passion is still infectious.'",
-        "Put together, those choices are what set the run apart. The tour marked a recording made in Tokyo three decades ago, yet it carried test pressings in the crates, put local DJs on every lineup and had Mills playing twice a night, all the way to the final date in São Paulo. That is a very different thing from simply replaying an old set for an anniversary."
-      ],
-      "source": "We Rave You",
-      "sourceUrl": "https://weraveyou.com/2026/11/jeff-mills-live-at-liquid-room-30th-anniversary-tour-letter/",
-      "image": "https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-12-01/2026-12-01-jeff-mills-200-records-two-sets-nightly-liquid-roo.jpg",
-      "hashtags": [
-        "jeffmills",
-        "techno",
-        "liveatliquidroom",
-        "vinyl",
-        "saopaulo"
-      ],
-      "issue": 65,
-      "points": [],
-      "beat": "club",
-      "heat": 6,
-      "quality": {
-        "interest": 6,
-        "accuracy": 9,
-        "hook": 6
-      },
-      "slot": "pt-night"
-    },
-    "posted": {
-      "id": "46c690cb49ad",
-      "url": "https://weraveyou.com/2026/11/jeff-mills-live-at-liquid-room-30th-anniversary-tour-letter/",
-      "title": "Jeff Mills reflects on 'Live At Liquid Room' 30th anniversary tour in heartfelt letter",
-      "headline": "Jeff Mills: 200 records, two sets nightly, Liquid Room",
-      "source": "We Rave You",
-      "slug": "2026-12-01-jeff-mills-200-records-two-sets-nightly-liquid-roo"
-    },
-    "storyAt": "2026-12-01T09:28:58.000Z",
-    "checks": [
-      "caption ok (606 chars, 5 hashtags, 0 mentions)",
-      "2 slide(s) online",
-      "video online",
-      "story online",
-      "website article ok",
-      "Instagram accepted the post (with motion cover)",
-      "Instagram accepted the story"
-    ],
-    "previewMsgId": 177,
-    "previewFor": "2026-12-01T16:12:52.862Z",
-    "refreshTried": "2026-12-01T18:02:51.183Z",
-    "board": "expired"
-  },
-  {
     "key": "2026-12-02-pt-news",
     "day": "2026-12-02",
     "slot": "pt-news",
@@ -5702,5 +5626,77 @@
       "source": "HARDMAG",
       "slug": "2026-12-15-pt-night"
     }
+  },
+  {
+    "key": "2026-12-16-pt-news",
+    "day": "2026-12-16",
+    "slot": "pt-news",
+    "at": "2026-12-16T08:38:00.000Z",
+    "status": "ready",
+    "preparedAt": "2026-12-16T02:13:04.457Z",
+    "headline": "Emanuel Satie lands on Max Styler's Nu Moda",
+    "kind": "news",
+    "urls": [
+      "https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-12-16/2026-12-16-emanuel-satie-lands-on-max-stylers-nu-moda-1.jpg",
+      "https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-12-16/2026-12-16-emanuel-satie-lands-on-max-stylers-nu-moda-2.jpg"
+    ],
+    "videoUrl": "https://cdn.jsdelivr.net/gh/lukas0512/hardmag@media/media/2026-12-16/2026-12-16-emanuel-satie-lands-on-max-stylers-nu-moda-1.mp4",
+    "storyUrl": "https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-12-16/2026-12-16-emanuel-satie-lands-on-max-stylers-nu-moda-story.jpg",
+    "caption": "One side for the club, one side for the soul.\n\nLisbon-based producer Emanuel Satie debuts on Max Styler's label Nu Moda with 'The Bassline / Lost n Found'. The flip, 'Lost n Found', features vocals from Irish singer-songwriter Stee Downes.\n\nOur take: A Lisbon-based producer on an international house label should be on local booths' playlists before anyone else's.\n\nFull story → hardmag.pt (link in bio)\n\nSource and photo: @electronicgroove\n\n#housemusic #lisbon #numoda #emanuelsatie #newmusic",
+    "handles": [],
+    "article": {
+      "slug": "2026-12-16-emanuel-satie-lands-on-max-stylers-nu-moda",
+      "kicker": "RELEASE",
+      "headline": "Emanuel Satie lands on Max Styler's Nu Moda",
+      "highlight": [
+        "Emanuel Satie"
+      ],
+      "standfirst": "The Lisbon-based German producer makes his Nu Moda debut with 'The Bassline / Lost n Found', a two-track house single.",
+      "body": [
+        "Emanuel Satie, a German-born producer based in Lisbon, has made his debut on Nu Moda, the label run by Max Styler. The release is a double-sided single, 'The Bassline / Lost n Found'.",
+        "The two tracks show two different sides of how Satie approaches house music. 'The Bassline' leads the release and is the one built for the floor: driving rhythms and raw grooves made for club play.",
+        "The flip side, 'Lost n Found', goes softer. Irish singer-songwriter and multi-instrumentalist Stee Downes sings on it, with soulful vocals over piano stabs, melodic synth lines and FM bass textures. This one is for the moment the room breathes out, not the peak.",
+        "Satie and Downes have worked together before. Earlier this year they released 'Lifted' with Maga and Tim Engelhardt on Factory 93 Records, so this is a partnership that keeps coming back.",
+        "For Lisbon, it's one more name from the city's own producer community landing on an international house imprint. 'The Bassline / Lost n Found' is out now on Nu Moda."
+      ],
+      "source": "Electronic Groove",
+      "sourceUrl": "https://electronicgroove.com/emanuel-satie-makes-nu-moda-debut-with-double-sided-single/",
+      "image": "https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-12-16/2026-12-16-emanuel-satie-lands-on-max-stylers-nu-moda-photo1.jpg",
+      "hashtags": [
+        "housemusic",
+        "lisbon",
+        "numoda",
+        "emanuelsatie",
+        "newmusic"
+      ],
+      "issue": 116,
+      "points": [],
+      "beat": "club",
+      "heat": 4,
+      "quality": {
+        "interest": 6,
+        "accuracy": 10,
+        "hook": 7
+      },
+      "slot": "pt-news"
+    },
+    "posted": {
+      "id": "c47860410020",
+      "url": "https://electronicgroove.com/emanuel-satie-makes-nu-moda-debut-with-double-sided-single/",
+      "title": "Emanuel Satie makes Nu Moda debut with double-sided single",
+      "headline": "Emanuel Satie lands on Max Styler's Nu Moda",
+      "source": "Electronic Groove",
+      "slug": "2026-12-16-emanuel-satie-lands-on-max-stylers-nu-moda"
+    },
+    "storyAt": "2026-12-15T20:00:42.000Z",
+    "checks": [
+      "caption ok (494 chars, 5 hashtags, 1 mentions)",
+      "2 slide(s) online",
+      "video online",
+      "story online",
+      "website article ok",
+      "Instagram accepted the post (with motion cover)",
+      "Instagram accepted the story"
+    ]
   }
 ]

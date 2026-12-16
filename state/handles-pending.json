@@ -1,31 +1,5 @@
 [
   {
-    "name": "Daniel Avery",
-    "at": "2026-11-21T15:53:17.942Z"
-  },
-  {
-    "name": "Boris Brejcha",
-    "guess": "borisbrejcha",
-    "at": "2026-11-21T15:53:17.942Z"
-  },
-  {
-    "name": "Arca",
-    "at": "2026-11-21T16:09:19.933Z"
-  },
-  {
-    "name": "Fcukers",
-    "at": "2026-11-21T16:09:19.933Z"
-  },
-  {
-    "name": "Tresor",
-    "guess": "tresorberlin",
-    "at": "2026-11-21T16:49:20.931Z"
-  },
-  {
-    "name": "Kraftwerk Berlin",
-    "at": "2026-11-21T16:49:20.931Z"
-  },
-  {
     "name": "Kenny 'Jammin' Jason",
     "at": "2026-11-21T18:00:33.256Z"
   },
@@ -1227,5 +1201,29 @@
     "name": "HUGEL",
     "guess": "hugelmusic",
     "at": "2026-12-15T08:41:48.731Z"
+  },
+  {
+    "name": "Emanuel Satie",
+    "at": "2026-12-16T02:12:54.045Z"
+  },
+  {
+    "name": "Nu Moda",
+    "at": "2026-12-16T02:12:54.046Z"
+  },
+  {
+    "name": "Max Styler",
+    "at": "2026-12-16T02:12:54.046Z"
+  },
+  {
+    "name": "Stee Downes",
+    "at": "2026-12-16T02:12:54.047Z"
+  },
+  {
+    "name": "Factory 93 Records",
+    "at": "2026-12-16T02:12:54.047Z"
+  },
+  {
+    "name": "Tim Engelhardt",
+    "at": "2026-12-16T02:12:54.047Z"
   }
 ]

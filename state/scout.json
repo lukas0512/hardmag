@@ -1,7 +1,34 @@
 {
-  "lastRun": "2026-12-15T21:23:00.799Z",
-  "trends": "antequera - villarreal (100+), wetter morgen (100+), lei caça (500+), fraude fiscal (100+), tiempo mañana (200+), real saragosse – barcelone (100+), zeinal bava (100+), météo demain (1000+), погода завтра (500+), reality show (200+)",
+  "lastRun": "2026-12-16T02:06:39.756Z",
+  "trends": "1.ª companhia (100+), dune 3 (100+), campeonato saudita de futebol (500+), joão cancelo (100+), maxi araújo (1000+), governo (200+), colisão (500+), avengers doomsday (1000+), sergei lavrov (100+), dune (100+)",
   "stories": [
+    {
+      "title": "'Tragic' or 'a big positive'? Londoners split as largest nightclub ends live music shows",
+      "url": "https://uk.news.yahoo.com/tragic-big-positive-londoners-split-151920060.html",
+      "source": "Yahoo News UK (via MyLondon)",
+      "published": "2026-12-15T15:19:00Z",
+      "summary": "Drumsheds is ending its live music programme after three years. Run by Broadwick Live, it holds 15,000 people on the former IKEA site in Edmonton, north London, and is the UK's largest indoor venue of its kind. Carl Cox headlines the final club show on 20 December and Katrynada closes the programme on 2 January. Some Londoners called the decision tragic, while others said superclubs had pushed smaller venues to close. Broadwick Live hasn't said what comes next.",
+      "portugal": false,
+      "image": "https://s.yimg.com/lo/mysterio/api/8b8ade5192e21345904af21f975bfa5afa83b8996f9db2156b697ee48b68cfb7/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_jpg/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fmy_london_632%2Fe73d868c2133c25f8e89e1b4d8a694c9.jpg_up.jpg"
+    },
+    {
+      "title": "Die Antwoord e Hermanos Gutiérrez regressam a Portugal",
+      "url": "https://echoboomer.pt/hermanos-gutierrez-die-antwoord-regressam-portugal/",
+      "source": "Echo Boomer",
+      "published": "2026-12-15T14:50:54.000Z",
+      "summary": "Promoter House of Fun has booked Die Antwoord for Sagres Campo Pequeno, Lisbon, on 30 June 2027. It is part of the ZAMA ZAMA World Tour and their first show in Portugal under their own name. Tickets go on sale 17 December. Hermanos Gutiérrez play Coliseu Porto Ageas on 3 July 2027 and Campo Pequeno on 4 July, with tickets on sale 18 December. No prices given.",
+      "portugal": true,
+      "image": "https://echoboomer.pt/wp-content/uploads/2026/02/hermanos-gutierrez.webp"
+    },
+    {
+      "title": "Passagem de Ano em Lisboa vai dos clássicos da pop a Mizzy Miles com 300 drones a anunciar 2027",
+      "url": "https://anoticia.pt/2026/12/15/passagem-de-ano-lisboa-2027/",
+      "source": "Anotícia",
+      "published": "2026-12-15T20:20:52.000Z",
+      "summary": "Lisbon's free New Year's Eve party at Terreiro do Paço opens at 21:30 with Festa m80. DJs Francisco Gil and Driss Gabriel play decades of pop until midnight. A 300-drone light show leads into the countdown, followed by ten minutes of fireworks over the Tejo. After the fireworks, Lisbon DJ and producer Mizzy Miles plays a hip-hop set. He won Best Album at the PLAY awards for 'Fim do Nada'.",
+      "portugal": true,
+      "image": "https://anoticia.pt/wp-content/uploads/2026/12/passagem-de-ano-lisboa-fogo-artificio.jpg"
+    },
     {
       "title": "Ácida traz Buttechno para a passagem de ano no Porto",
       "url": "https://acabine.pt/2026/12/acida-traz-buttechno-para-a-passagem-de-ano-no-porto/",
