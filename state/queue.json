@@ -5703,5 +5703,94 @@
     "previewAt": "2026-12-16T02:14:10.727Z",
     "board": "new",
     "refreshTried": "2026-12-16T03:58:33.631Z"
+  },
+  {
+    "key": "2026-12-16-pt-midday",
+    "day": "2026-12-16",
+    "slot": "pt-midday",
+    "at": "2026-12-16T12:07:00.000Z",
+    "status": "ready",
+    "preparedAt": "2026-12-16T04:25:34.353Z",
+    "headline": "Die Antwoord bring ZAMA ZAMA to Lisbon",
+    "kind": "news",
+    "urls": [
+      "https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-12-16/2026-12-16-die-antwoord-bring-zama-zama-to-lisbon-1.jpg",
+      "https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-12-16/2026-12-16-die-antwoord-bring-zama-zama-to-lisbon-2.jpg",
+      "https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-12-16/2026-12-16-die-antwoord-bring-zama-zama-to-lisbon-3.jpg",
+      "https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-12-16/2026-12-16-die-antwoord-bring-zama-zama-to-lisbon-4.jpg",
+      "https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-12-16/2026-12-16-die-antwoord-bring-zama-zama-to-lisbon-5.jpg"
+    ],
+    "videoUrl": "https://cdn.jsdelivr.net/gh/lukas0512/hardmag@media/media/2026-12-16/2026-12-16-die-antwoord-bring-zama-zama-to-lisbon-1.mp4",
+    "storyUrl": "https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-12-16/2026-12-16-die-antwoord-bring-zama-zama-to-lisbon-story.jpg",
+    "caption": "Die Antwoord have never headlined their own show in Portugal. That changes in 2027.\n\nDie Antwoord return to Portugal to play Sagres Campo Pequeno, Lisbon, on 30 June 2027 on the ZAMA ZAMA World Tour, brought by House of Fun. Tickets go on sale 17 December.\n\nOur take: Campo Pequeno isn't a club, but Die Antwoord's rap-rave chaos speaks straight to the dancefloor.\n\nFull story → hardmag.pt (link in bio)\n\nSource and photo: Echo Boomer\n\n#dieantwoord #lisboa #campopequeno #raprave #zamazama",
+    "handles": [],
+    "article": {
+      "slug": "2026-12-16-die-antwoord-bring-zama-zama-to-lisbon",
+      "kicker": "NEWS",
+      "headline": "Die Antwoord bring ZAMA ZAMA to Lisbon",
+      "highlight": [
+        "Die Antwoord"
+      ],
+      "standfirst": "The South African rap-rave trio plays its first headline show in Portugal at Sagres Campo Pequeno on 30 June 2027.",
+      "body": [
+        "Die Antwoord return to Portugal on 30 June 2027 for their first headline show in the country, at Sagres Campo Pequeno in Lisbon. Promoter House of Fun announced the date, which is part of the ZAMA ZAMA World Tour. Tickets go on sale on 17 December.",
+        "The South African group mixes rap, electronic music and rave sounds with an irreverent, provocative look. That visual style turned the project into a global phenomenon and one of the most singular acts in international rap-rave.",
+        "The tour is built around ZAMA ZAMA, released this June. It is their first album since House of Zef in 2020. The ten tracks go back to the group's South African roots and to the rap, electronics and rave mix that defined them in the first place.",
+        "The record also goes beyond the music. The trio made a 16-episode audiovisual series, available on their official website, inspired by the zama zamas: informal miners who search for gold in abandoned mines in South Africa.",
+        "On stage in Lisbon, Ninja, ¥O-LANDI VI$$ER and DJ Hi-Tek will play the new material alongside older hits such as \"I Fink U Freeky\", \"Baby's on Fire\" and \"Pitbull Terrier\".",
+        "House of Fun also announced a return for Hermanos Gutiérrez, the Swiss-Ecuadorian brothers Alejandro and Estevan Gutiérrez. They play Coliseu Porto Ageas on 3 July and Sagres Campo Pequeno on 4 July 2027, touring Los Ojos Del Cóndor. The album was produced by The Black Keys' Dan Auerbach and released on 25 September. The duo played Portugal three times this year, all in August: Vodafone Paredes de Coura, then headline shows at Teatro Sá da Bandeira in Porto and Coliseu de Lisboa. Tickets for the 2027 dates go on sale on 18 December."
+      ],
+      "source": "Echo Boomer",
+      "sourceUrl": "https://echoboomer.pt/hermanos-gutierrez-die-antwoord-regressam-portugal/",
+      "image": "https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-12-16/2026-12-16-die-antwoord-bring-zama-zama-to-lisbon-photo1.webp",
+      "hashtags": [
+        "dieantwoord",
+        "lisboa",
+        "campopequeno",
+        "raprave",
+        "zamazama"
+      ],
+      "issue": 117,
+      "points": [
+        {
+          "title": "ZAMA ZAMA",
+          "text": "Ten tracks, out this June, their first album since House of Zef in 2020. It goes back to their South African roots and the rap-rave mix."
+        },
+        {
+          "title": "16 episodes",
+          "text": "The album comes with a 16-episode audiovisual series on their site, inspired by the zama zamas, informal miners hunting gold in abandoned South African mines."
+        },
+        {
+          "title": "Same promoter, July",
+          "text": "House of Fun also brings Hermanos Gutiérrez to Coliseu Porto Ageas on 3 July and Campo Pequeno on 4 July 2027. Tickets on sale 18 December."
+        }
+      ],
+      "beat": "pt",
+      "heat": 5,
+      "quality": {
+        "interest": 6,
+        "accuracy": 10,
+        "hook": 7
+      },
+      "slot": "pt-midday"
+    },
+    "posted": {
+      "id": "fcea9ce1928a",
+      "url": "https://echoboomer.pt/hermanos-gutierrez-die-antwoord-regressam-portugal/",
+      "title": "Die Antwoord e Hermanos Gutiérrez regressam a Portugal",
+      "headline": "Die Antwoord bring ZAMA ZAMA to Lisbon",
+      "source": "Echo Boomer",
+      "slug": "2026-12-16-die-antwoord-bring-zama-zama-to-lisbon"
+    },
+    "storyAt": "2026-12-15T14:50:54.000Z",
+    "checks": [
+      "caption ok (489 chars, 5 hashtags, 0 mentions)",
+      "5 slide(s) online",
+      "video online",
+      "story online",
+      "website article ok",
+      "Instagram accepted the post (with motion cover)",
+      "Instagram accepted the story"
+    ]
   }
 ]

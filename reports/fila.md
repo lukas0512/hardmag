@@ -1,8 +1,8 @@
 # HARDMAG: fila de posts
 
-Atualizado quarta, 16/12, 02:13 (hora de Lisboa). Cada post é escrito, revisado pelo editor-chefe, renderizado e testado na API do Instagram até 2 dias antes do horário. No horário, só é publicado.
+Atualizado quarta, 16/12, 04:26 (hora de Lisboa). Cada post é escrito, revisado pelo editor-chefe, renderizado e testado na API do Instagram até 2 dias antes do horário. No horário, só é publicado.
 
-**Prontos:** 1 · **Horários ainda sem post (próximas 24 h):** quarta, 16/12, 12:07 Almoço, quarta, 16/12, 15:13 Artistas, quarta, 16/12, 19:44 Cena, quarta, 16/12, 22:45 Noite, quinta, 17/12, 08:57 Notícias PT, quinta, 17/12, 12:14 Almoço, quinta, 17/12, 14:52 Artistas, quinta, 17/12, 19:38 Cena, quinta, 17/12, 22:39 Noite
+**Prontos:** 2 · **Horários ainda sem post (próximas 24 h):** quarta, 16/12, 15:13 Artistas, quarta, 16/12, 19:44 Cena, quarta, 16/12, 22:45 Noite, quinta, 17/12, 08:57 Notícias PT, quinta, 17/12, 12:14 Almoço, quinta, 17/12, 14:52 Artistas, quinta, 17/12, 19:38 Cena, quinta, 17/12, 22:39 Noite
 
 ## Próximos
 ### quarta, 16/12, 08:38 · Notícias PT · ✅ pronto
@@ -28,6 +28,30 @@ Source and photo: @electronicgroove
 </details>
 
 Verificado: caption ok (494 chars, 5 hashtags, 1 mentions) · 2 slide(s) online · video online · story online · website article ok · Instagram accepted the post (with motion cover) · Instagram accepted the story
+
+### quarta, 16/12, 12:07 · Almoço · ✅ pronto
+**Die Antwoord bring ZAMA ZAMA to Lisbon** (news)
+
+<img src="https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-12-16/2026-12-16-die-antwoord-bring-zama-zama-to-lisbon-1.jpg" width="260"> <img src="https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-12-16/2026-12-16-die-antwoord-bring-zama-zama-to-lisbon-2.jpg" width="130"> <img src="https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-12-16/2026-12-16-die-antwoord-bring-zama-zama-to-lisbon-3.jpg" width="130"> <img src="https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-12-16/2026-12-16-die-antwoord-bring-zama-zama-to-lisbon-4.jpg" width="130"> <img src="https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-12-16/2026-12-16-die-antwoord-bring-zama-zama-to-lisbon-5.jpg" width="130">
+
+<details><summary>Legenda</summary>
+
+```
+Die Antwoord have never headlined their own show in Portugal. That changes in 2027.
+
+Die Antwoord return to Portugal to play Sagres Campo Pequeno, Lisbon, on 30 June 2027 on the ZAMA ZAMA World Tour, brought by House of Fun. Tickets go on sale 17 December.
+
+Our take: Campo Pequeno isn't a club, but Die Antwoord's rap-rave chaos speaks straight to the dancefloor.
+
+Full story → hardmag.pt (link in bio)
+
+Source and photo: Echo Boomer
+
+#dieantwoord #lisboa #campopequeno #raprave #zamazama
+```
+</details>
+
+Verificado: caption ok (489 chars, 5 hashtags, 0 mentions) · 5 slide(s) online · video online · story online · website article ok · Instagram accepted the post (with motion cover) · Instagram accepted the story
 
 
 ## Recentes
