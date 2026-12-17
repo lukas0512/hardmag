@@ -5613,5 +5613,96 @@
     "board": "new",
     "igMediaId": "17906146188679342",
     "publishedAt": "2026-12-17T09:40:53.101Z"
+  },
+  {
+    "key": "2026-12-17-pt-midday",
+    "day": "2026-12-17",
+    "slot": "pt-midday",
+    "at": "2026-12-17T12:14:00.000Z",
+    "status": "ready",
+    "preparedAt": "2026-12-17T09:51:52.380Z",
+    "headline": "Seth Troxler booked Magda at fifteen",
+    "kind": "spotlight",
+    "urls": [
+      "https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-12-17/2026-12-17-seth-troxler-booked-magda-at-fifteen-1.jpg",
+      "https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-12-17/2026-12-17-seth-troxler-booked-magda-at-fifteen-2.jpg",
+      "https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-12-17/2026-12-17-seth-troxler-booked-magda-at-fifteen-3.jpg",
+      "https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-12-17/2026-12-17-seth-troxler-booked-magda-at-fifteen-4.jpg",
+      "https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-12-17/2026-12-17-seth-troxler-booked-magda-at-fifteen-5.jpg"
+    ],
+    "videoUrl": "https://cdn.jsdelivr.net/gh/lukas0512/hardmag@media/media/2026-12-17/2026-12-17-seth-troxler-booked-magda-at-fifteen-1.mp4",
+    "storyUrl": "https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-12-17/2026-12-17-seth-troxler-booked-magda-at-fifteen-story.jpg",
+    "caption": "At fifteen, most of us were sneaking into parties. @stroxler was throwing them.\n\nThe Michigan DJ booked Magda to play one of his underground parties near Detroit. By 2012 he had topped Resident Advisor's Top 100 DJs poll.\n\nOur take: Proof that a scene's future headliners are often the teenagers already booking DJs they love.\n\nFull story → hardmag.pt (link in bio)\n\n📸 Ben Price, CC BY-SA 3.0, via Wikimedia Commons\n\n#sethtroxler #magda #detroittechno #visionquest #housemusic #clubculture",
+    "handles": [
+      "stroxler"
+    ],
+    "article": {
+      "slug": "2026-12-17-seth-troxler-booked-magda-at-fifteen",
+      "kicker": "DID YOU KNOW",
+      "headline": "Seth Troxler booked Magda at fifteen",
+      "highlight": [
+        "Seth Troxler"
+      ],
+      "standfirst": "At fifteen, Seth Troxler was throwing underground parties on the outskirts of Detroit and booked Magda to play one.",
+      "body": [
+        "Seth Troxler was fifteen when he booked Magda to play one of his own underground parties. Back then he was a teenager on the outskirts of Detroit. He had moved there with his family at fourteen and spent the 90s at the city's underground techno raves before throwing his own.",
+        "The music started earlier. Troxler was born on September 29, 1985, in Kalamazoo, Michigan. His step-father hosted a local radio show, and as a boy Troxler hung around the studio listening to early house music and hip hop. Later he spent countless hours trainspotting underground techno legend Drew Maddox at parties.",
+        "His school was a record shop. He landed a job as techno buyer at Melodies & Memories in Eastpointe, Michigan, working alongside Reggie Harrell and Terrence Parker. Through that shop he met Ryan Crosson, Lee Curtiss and Shaun Reeves, his future partners in the Visionquest collective and label.",
+        "The jump to Europe came fast. A week after graduating from high school, he was invited on a small European tour for Omar-S' FXHE label, with dates at Panorama Bar and Robert Johnson. Once he finished his degree in America, he moved to Berlin.",
+        "The rest is on the record. He played 158 gigs in 2012 and was voted number three, two, then one in the Resident Advisor Top 100 DJs poll between 2009 and 2012. In 2014 he stepped back from Visionquest and launched three labels: Tuskegee with The Martinez Brothers, the indie label Soft Touch, and Play It, Say It."
+      ],
+      "source": "HARDMAG",
+      "sourceUrl": "https://www.instagram.com/stroxler/",
+      "image": "https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-12-17/2026-12-17-seth-troxler-booked-magda-at-fifteen-wiki.jpg",
+      "hashtags": [
+        "sethtroxler",
+        "magda",
+        "detroittechno",
+        "visionquest",
+        "housemusic",
+        "clubculture"
+      ],
+      "issue": 122,
+      "points": [
+        {
+          "title": "Trainspotting Drew Maddox",
+          "text": "His sound was shaped by underground techno legend Drew Maddox. Troxler spent countless hours watching him play at underground techno parties."
+        },
+        {
+          "title": "Panorama Bar, post-graduation",
+          "text": "A week after graduating from high school, he was on a small European tour for Omar-S' FXHE label, playing Panorama Bar and Robert Johnson."
+        },
+        {
+          "title": "Record shop with Terrence Parker",
+          "text": "He worked as techno buyer at Melodies & Memories in Eastpointe, Michigan, alongside Reggie Harrell and Terrence Parker. He met his future Visionquest crew there."
+        }
+      ],
+      "beat": "club",
+      "heat": 7,
+      "quality": {
+        "interest": 7,
+        "accuracy": 8,
+        "hook": 7
+      },
+      "slot": "pt-midday"
+    },
+    "posted": {
+      "id": "dyk-stroxler-2026-12-17",
+      "url": "https://www.instagram.com/stroxler/",
+      "title": "Seth Troxler booked Magda at fifteen",
+      "headline": "Seth Troxler booked Magda at fifteen",
+      "source": "HARDMAG",
+      "slug": "2026-12-17-seth-troxler-booked-magda-at-fifteen"
+    },
+    "featured": "Seth Troxler",
+    "checks": [
+      "caption ok (490 chars, 6 hashtags, 1 mentions)",
+      "5 slide(s) online",
+      "video online",
+      "story online",
+      "website article ok",
+      "Instagram accepted the post (with motion cover)",
+      "Instagram accepted the story"
+    ]
   }
 ]

@@ -1,11 +1,34 @@
 # HARDMAG: fila de posts
 
-Atualizado quinta, 17/12, 09:41 (hora de Lisboa). Cada post é escrito, revisado pelo editor-chefe, renderizado e testado na API do Instagram até 2 dias antes do horário. No horário, só é publicado.
+Atualizado quinta, 17/12, 09:52 (hora de Lisboa). Cada post é escrito, revisado pelo editor-chefe, renderizado e testado na API do Instagram até 2 dias antes do horário. No horário, só é publicado.
 
-**Prontos:** 0 · **Horários ainda sem post (próximas 24 h):** quinta, 17/12, 12:14 Almoço, quinta, 17/12, 14:52 Artistas, quinta, 17/12, 19:38 Cena, quinta, 17/12, 22:39 Noite, sexta, 18/12, 08:35 Notícias PT, sexta, 18/12, 12:31 Almoço, sexta, 18/12, 15:02 Artistas, sexta, 18/12, 19:32 Cena, sexta, 18/12, 22:33 Noite
+**Prontos:** 1 · **Horários ainda sem post (próximas 24 h):** quinta, 17/12, 14:52 Artistas, quinta, 17/12, 19:38 Cena, quinta, 17/12, 22:39 Noite, sexta, 18/12, 08:35 Notícias PT, sexta, 18/12, 12:31 Almoço, sexta, 18/12, 15:02 Artistas, sexta, 18/12, 19:32 Cena, sexta, 18/12, 22:33 Noite
 
 ## Próximos
-_Nada na fila agora._
+### quinta, 17/12, 12:14 · Almoço · ✅ pronto
+**Seth Troxler booked Magda at fifteen** (spotlight)
+
+<img src="https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-12-17/2026-12-17-seth-troxler-booked-magda-at-fifteen-1.jpg" width="260"> <img src="https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-12-17/2026-12-17-seth-troxler-booked-magda-at-fifteen-2.jpg" width="130"> <img src="https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-12-17/2026-12-17-seth-troxler-booked-magda-at-fifteen-3.jpg" width="130"> <img src="https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-12-17/2026-12-17-seth-troxler-booked-magda-at-fifteen-4.jpg" width="130"> <img src="https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-12-17/2026-12-17-seth-troxler-booked-magda-at-fifteen-5.jpg" width="130">
+
+<details><summary>Legenda</summary>
+
+```
+At fifteen, most of us were sneaking into parties. @stroxler was throwing them.
+
+The Michigan DJ booked Magda to play one of his underground parties near Detroit. By 2012 he had topped Resident Advisor's Top 100 DJs poll.
+
+Our take: Proof that a scene's future headliners are often the teenagers already booking DJs they love.
+
+Full story → hardmag.pt (link in bio)
+
+📸 Ben Price, CC BY-SA 3.0, via Wikimedia Commons
+
+#sethtroxler #magda #detroittechno #visionquest #housemusic #clubculture
+```
+</details>
+
+Verificado: caption ok (490 chars, 6 hashtags, 1 mentions) · 5 slide(s) online · video online · story online · website article ok · Instagram accepted the post (with motion cover) · Instagram accepted the story
+
 
 ## Recentes
 ### quinta, 17/12, 08:57 · Notícias PT · 📤 publicado

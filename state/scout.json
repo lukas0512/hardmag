@@ -1,7 +1,34 @@
 {
-  "lastRun": "2026-12-17T02:56:44.537Z",
-  "trends": "avengers secret wars (100+), celtics - wizards (200+), idealista (500+), inglaterra (100+), gelo (500+), chuva congelante portugal (50000+), cp horários (200+), cristina rodrigues (1000+), cp comboios (1000+), arábia saudita (1000+)",
+  "lastRun": "2026-12-17T09:44:52.818Z",
+  "trends": "javier tebas (100+), diário de notícias (100+), shiloh jolie (100+), neemias queta (200+), greve cp (500+), timberwolves - lakers (100+), погода (200+), reclusão (1000+), météo (200+), harry e meghan (100+)",
   "stories": [
+    {
+      "title": "Comboios de longo curso da CP podem ser afetados já hoje pela greve dos maquinistas",
+      "url": "https://jornaleconomico.sapo.pt/noticias/comboios-de-longo-curso-da-cp-podem-ser-afetados-ja-hoje-pela-greve-dos-maquinistas/",
+      "source": "Jornal Económico (com Lusa)",
+      "published": "2026-12-17T08:41:29.000Z",
+      "summary": "The train drivers' union SMAQ has called a run of CP strikes that lasts until 1 January. Long-distance trains may be hit from this afternoon (17 December). Friday 18 December is a total strike, with 25% minimum services only on Lisbon and Porto urban lines. Partial strikes hit Lisbon urban trains from 19 to 23 December. A total stoppage runs from 20:00 on 31 December to 06:00 on 1 January. SMAQ also plans similar action at Metro Transportes do Sul and ViaPorto (Metro do Porto).",
+      "portugal": true,
+      "image": "https://jornaleconomico.sapo.pt/wp-content/uploads/2022/10/Alfa_Pendular_cp_comboios_transportes_publicos.jpg"
+    },
+    {
+      "title": "Faixa-a-faixa: Drama, de Girls 96, explicado pelos próprios",
+      "url": "https://www.rimasebatidas.pt/faixa-a-faixa-drama-de-girls-96-explicado-pelos-proprios/",
+      "source": "Rimas e Batidas",
+      "published": "2026-12-16T10:59:45.000Z",
+      "summary": "Girls 96 are Paloma Moniz and Ricardo Gonçalves, a Portuguese duo who split their time between Lisbon and London. The article calls their sound dance-floor electronic pop, closer to electroclash than to local tradition. Their first album, 'Drama', is out on Maternidade with support from Fundação GDA. It has 11 tracks, mostly made remotely during 2026, and the duo explain each one.",
+      "portugal": true,
+      "image": "https://www.rimasebatidas.pt/wp-content/uploads/2026/12/girls-96.jpg"
+    },
+    {
+      "title": "Manchester club The White Hotel to stay open until end of February",
+      "url": "https://ra.co/news/86606",
+      "source": "Resident Advisor",
+      "published": "2026-12-16T17:45:00",
+      "summary": "The White Hotel, the Manchester club on Dickinson Street, will stay open two extra months, until the end of February. It had planned to close in early January and said on Instagram it had been 'granted a late check-out'. The cofounders, Austin Collings and Ben Ward, gave ongoing flooding and redevelopment pressure as the reasons for closing. Early 2027 bookings include Vladimir Ivkovic, Il Bosco, Daniel Avery and Loraine James.",
+      "portugal": false,
+      "image": "https://static.ra.co/images/news/2026/whitehotelbby.jpg"
+    },
     {
       "title": "Station: o novo spot em Lisboa com aulas de DJ e festas de morada secreta",
       "url": "https://www.nit.pt/cultura/musica/station-o-novo-spot-em-lisboa-com-aulas-de-dj-e-festas-de-morada-secreta",
@@ -27,33 +54,6 @@
       "published": "2026-12-16T15:07:28.000Z",
       "summary": "Electronic music promoter Sodade launches its first 'please do not disturb' night on Saturday 19 December 2026 at Fábrica XL, LX Factory, Lisbon. The concept is 'disconnect to connect': drop everyday distractions and focus on the music. Each edition adapts its music, lights and visuals to the venue. Running order: JÖAH (PT) 22:00–23:00, Max Arthur (FR) 23:00–00:30, Mayze x Faria (PT duo) 00:30–02:00, and French headliner RIVO 02:00–04:00. Ticket holders get 20% off Bolt rides to and from LX Factory with code SODADEBOLT (up to €5 per ride, two rides per user). The article doesn't give a ticket price.",
       "portugal": true
-    },
-    {
-      "title": "Faixa-a-faixa: Drama, de Girls 96, explicado pelos próprios",
-      "url": "https://www.rimasebatidas.pt/faixa-a-faixa-drama-de-girls-96-explicado-pelos-proprios/",
-      "source": "Rimas e Batidas",
-      "published": "2026-12-16T10:59:45.000Z",
-      "summary": "Girls 96, a Lisbon/London duo of Paloma Moniz and Ricardo Gonçalves, explain their debut album Drama track by track. The article describes it as cheeky, ironic dancefloor electronic pop, closer to electroclash than to any local tradition. The 11-track album came out in early December on Maternidade, with support from Fundação GDA, and was made mostly remotely during 2026. Their EP 1996 came out in 2024. The duo name Crystal Castles and Water From Your Eyes among their influences.",
-      "portugal": true,
-      "image": "https://www.rimasebatidas.pt/wp-content/uploads/2026/12/girls-96.jpg"
-    },
-    {
-      "title": "Legendary Hamburg club PAL to reopen after three-year hiatus",
-      "url": "https://ra.co/news/86593",
-      "source": "Resident Advisor",
-      "published": "2026-12-16T09:00:00",
-      "summary": "Hamburg club PAL reopens in a new space on Hammerbrookstraße on 26 December, with '[PAL] First Encounters' listed for 26 and 27 December. The club opened in 2014, spent nine years in Sternschanze and left that space in January 2024, and a planned move to Congressplatz fell through. Announcing the return, the club said 'times are tough for club culture'.",
-      "portugal": false,
-      "image": "https://static.ra.co/images/news/2026/palham.png"
-    },
-    {
-      "title": "Berlin launches index to assess security of the city's cultural spaces",
-      "url": "https://ra.co/news/86600",
-      "source": "Resident Advisor",
-      "published": "2026-12-16T09:30:00",
-      "summary": "Berlin has launched the Kulturort-Index, which scores clubs, galleries, theatres and rehearsal spaces from 0 to 100 on their long-term security. Built by Kulturraum Berlin and the University of Bonn and funded by the Berlin Senate, it is meant as an early warning for rising rents, displacement and funding cuts. The venue survey is open until 23 December, and scores are only published with a venue's consent.",
-      "portugal": false,
-      "image": "https://static.ra.co/images/news/2026/florian-wehde-1uwanmgkd5g-unsplash.jpg"
     },
     {
       "title": "Föllakzoid's Domingæ alleges transphobic assault at French hotel",
