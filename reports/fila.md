@@ -1,11 +1,34 @@
 # HARDMAG: fila de posts
 
-Atualizado quinta, 17/12, 12:46 (hora de Lisboa). Cada post é escrito, revisado pelo editor-chefe, renderizado e testado na API do Instagram até 2 dias antes do horário. No horário, só é publicado.
+Atualizado quinta, 17/12, 12:58 (hora de Lisboa). Cada post é escrito, revisado pelo editor-chefe, renderizado e testado na API do Instagram até 2 dias antes do horário. No horário, só é publicado.
 
-**Prontos:** 0 · **Horários ainda sem post (próximas 24 h):** quinta, 17/12, 14:52 Artistas, quinta, 17/12, 19:38 Cena, quinta, 17/12, 22:39 Noite, sexta, 18/12, 08:35 Notícias PT, sexta, 18/12, 12:31 Almoço, sexta, 18/12, 15:02 Artistas, sexta, 18/12, 19:32 Cena, sexta, 18/12, 22:33 Noite
+**Prontos:** 1 · **Horários ainda sem post (próximas 24 h):** quinta, 17/12, 19:38 Cena, quinta, 17/12, 22:39 Noite, sexta, 18/12, 08:35 Notícias PT, sexta, 18/12, 12:31 Almoço, sexta, 18/12, 15:02 Artistas, sexta, 18/12, 19:32 Cena, sexta, 18/12, 22:33 Noite
 
 ## Próximos
-_Nada na fila agora._
+### quinta, 17/12, 14:52 · Artistas · ✅ pronto
+**Train drivers halt CP on New Year's Eve** (news)
+
+<img src="https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-12-17/2026-12-17-train-drivers-halt-cp-on-new-years-eve-1.jpg" width="260"> <img src="https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-12-17/2026-12-17-train-drivers-halt-cp-on-new-years-eve-2.jpg" width="130"> <img src="https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-12-17/2026-12-17-train-drivers-halt-cp-on-new-years-eve-3.jpg" width="130"> <img src="https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-12-17/2026-12-17-train-drivers-halt-cp-on-new-years-eve-4.jpg" width="130"> <img src="https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-12-17/2026-12-17-train-drivers-halt-cp-on-new-years-eve-5.jpg" width="130">
+
+<details><summary>Legenda</summary>
+
+```
+CP train drivers stop from 20:00 on 31 December to 06:00 on 1 January: the whole party night.
+
+SMAQ's strike run starts today with Alfa Pendular and Intercidades disruption and a full stoppage on Friday 18. The CES has set minimum services only for Friday, so none for NYE so far.
+
+Our take: If your NYE ends with a CP train home, change the plan: stay near the club or sort a lift.
+
+Full story → hardmag.pt (link in bio)
+
+Source and photo: Jornal Económico (com Lusa)
+
+#lisbon #porto #newyearseve #nightlife #portugal
+```
+</details>
+
+Verificado: caption ok (518 chars, 5 hashtags, 0 mentions) · 5 slide(s) online · video online · story online · website article ok · Instagram accepted the post (with motion cover) · Instagram accepted the story
+
 
 ## Recentes
 ### quinta, 17/12, 12:14 · Almoço · 📤 publicado

@@ -1,7 +1,34 @@
 {
-  "lastRun": "2026-12-17T09:44:52.818Z",
-  "trends": "javier tebas (100+), diário de notícias (100+), shiloh jolie (100+), neemias queta (200+), greve cp (500+), timberwolves - lakers (100+), погода (200+), reclusão (1000+), météo (200+), harry e meghan (100+)",
+  "lastRun": "2026-12-17T12:50:21.750Z",
+  "trends": "roubo a banco (200+), nvidia (500+), assalto novo banco (2000+), cnn (200+), sic noticias (200+), cmtv (500+), bruce willis (200+), estabelecimento prisional de vale de judeus (5000+), fernanda antunes (1000+), criptomoeda (500+)",
   "stories": [
+    {
+      "title": "Kraftwerk vs. Moses Pelham: Bundesverfassungsgericht trifft letzte Entscheidung",
+      "url": "https://www.hessenschau.de/kultur/kraftwerk-vs-moses-pelham-bundesverfassungsgericht-trifft-letzte-entscheidung-v1,pelham-kraftwerk-urteil-bundesverfassungsgericht-100.html",
+      "source": "hessenschau.de (Hessischer Rundfunk)",
+      "published": "2026-12-16T14:22:00.000Z",
+      "summary": "Germany's Federal Constitutional Court rejected Moses Pelham's constitutional complaint as inadmissible because it did not meet the required standard of reasoning. The case is about a two-second beat from Kraftwerk's 1977 track 'Metall auf Metall' that Pelham slowed down and looped for Sabrina Setlur's 'Nur mir'. Pelham wins for the periods up to 22 December 2002 and from 7 June 2021. The sampling was not allowed in between, so Kraftwerk co-founder Ralf Hütter can claim damages for that period. With no further lawsuits known, the dispute running since 1999 is likely over.",
+      "portugal": false,
+      "image": "https://www.hessenschau.de/kultur/huetter-pelham-100~_t-1788421390102_v-16to9__retina.jpg"
+    },
+    {
+      "title": "openDJ 0.9.8 imports Serato and exports to rekordbox and USB",
+      "url": "https://technobeatscloud.com/en/magazine/opendj-0-9-8-importa-serato-exporta-rekordbox-usb",
+      "source": "TechnoBeatsCloud",
+      "published": "2026-12-17T07:41:48.014Z",
+      "summary": "openDJ 0.9.8, a free GPL test release for macOS, Windows and Linux developed by DJ Nahuel, reads crates, hot cues, loops and beatgrids from Serato DJ Pro/Lite v4 and v5 libraries without changing them. It exports rekordbox XML, turning cue points beyond the eight hot-cue slots into memory cues. It also has an experimental USB export for Pioneer DJ/AlphaTheta and Engine DJ players. The author advises testing a known crate on your target hardware before using it for a main set.",
+      "portugal": false,
+      "image": "https://technobeatscloud.com/media-render/1200x675c/magazine/posts/8fdfeda6-eb4d-4e9b-96aa-0adf17254f37/cover01.webp"
+    },
+    {
+      "title": "Wildeburg 2027 redesigns its stages for its 10th edition",
+      "url": "https://technobeatscloud.com/en/magazine/wildeburg-2027-redisena-escenarios-zonas-decima-edicion",
+      "source": "TechnoBeatsCloud",
+      "published": "2026-12-17T07:35:48.014Z",
+      "summary": "Dutch festival Wildeburg runs its 10th edition on 8–11 July 2027 at the Netl nature park in Kraggenburg. Its six areas are reorganised, with dedicated spaces for minimal and house, leftfield house and techno, and italo, disco and house, and flush toilets and hot showers are being added. No lineup has been announced. The €345 weekend pass includes camping, went on sale on 14 December, and can be paid in two instalments.",
+      "portugal": false,
+      "image": "https://technobeatscloud.com/media-render/1200x675c/magazine/posts/e72f62bb-2a16-498a-89ee-7eb37765cfd9/cover01.webp"
+    },
     {
       "title": "Comboios de longo curso da CP podem ser afetados já hoje pela greve dos maquinistas",
       "url": "https://jornaleconomico.sapo.pt/noticias/comboios-de-longo-curso-da-cp-podem-ser-afetados-ja-hoje-pela-greve-dos-maquinistas/",
@@ -12,15 +39,6 @@
       "image": "https://jornaleconomico.sapo.pt/wp-content/uploads/2022/10/Alfa_Pendular_cp_comboios_transportes_publicos.jpg"
     },
     {
-      "title": "Faixa-a-faixa: Drama, de Girls 96, explicado pelos próprios",
-      "url": "https://www.rimasebatidas.pt/faixa-a-faixa-drama-de-girls-96-explicado-pelos-proprios/",
-      "source": "Rimas e Batidas",
-      "published": "2026-12-16T10:59:45.000Z",
-      "summary": "Girls 96 are Paloma Moniz and Ricardo Gonçalves, a Portuguese duo who split their time between Lisbon and London. The article calls their sound dance-floor electronic pop, closer to electroclash than to local tradition. Their first album, 'Drama', is out on Maternidade with support from Fundação GDA. It has 11 tracks, mostly made remotely during 2026, and the duo explain each one.",
-      "portugal": true,
-      "image": "https://www.rimasebatidas.pt/wp-content/uploads/2026/12/girls-96.jpg"
-    },
-    {
       "title": "Manchester club The White Hotel to stay open until end of February",
       "url": "https://ra.co/news/86606",
       "source": "Resident Advisor",
@@ -28,15 +46,6 @@
       "summary": "The White Hotel, the Manchester club on Dickinson Street, will stay open two extra months, until the end of February. It had planned to close in early January and said on Instagram it had been 'granted a late check-out'. The cofounders, Austin Collings and Ben Ward, gave ongoing flooding and redevelopment pressure as the reasons for closing. Early 2027 bookings include Vladimir Ivkovic, Il Bosco, Daniel Avery and Loraine James.",
       "portugal": false,
       "image": "https://static.ra.co/images/news/2026/whitehotelbby.jpg"
-    },
-    {
-      "title": "Station: o novo spot em Lisboa com aulas de DJ e festas de morada secreta",
-      "url": "https://www.nit.pt/cultura/musica/station-o-novo-spot-em-lisboa-com-aulas-de-dj-e-festas-de-morada-secreta",
-      "source": "NiT",
-      "published": "2026-12-16T11:44:51.000Z",
-      "summary": "Station is a private space between Bairro Alto and Chiado, run by the Sexto project, which opened in December 2026. It hosts electronic music parties whose addresses are not published on ticket pages and posts recorded sets on YouTube and SoundCloud. It also runs individual DJ courses taught by B.Hetman and Oli Liu: Digital Base €600, Vinyl Base €720, Grandmaster €1,600. This weekend: Timelapse presents Millhoff (modular synths) plus Adam Purnell b2b Lica and Analøg on Saturday 19 December, 19:00–02:00, €10 before 22:00 and €15 after. Bloom Xmas, with Jamaimoi and Oli Liu playing alongside live musicians, is on Sunday 20 December, €15–€88.",
-      "portugal": true,
-      "image": "https://www.nit.pt/wp-content/plugins/madmen-opengraph-image-v2/madmen-opengraph-image.php?post_id=1744105&ts=20261216121253"
     },
     {
       "title": "Lembra-se do Natal no Jezebel? A grande festa está de volta a Cascais",
@@ -54,15 +63,6 @@
       "published": "2026-12-16T15:07:28.000Z",
       "summary": "Electronic music promoter Sodade launches its first 'please do not disturb' night on Saturday 19 December 2026 at Fábrica XL, LX Factory, Lisbon. The concept is 'disconnect to connect': drop everyday distractions and focus on the music. Each edition adapts its music, lights and visuals to the venue. Running order: JÖAH (PT) 22:00–23:00, Max Arthur (FR) 23:00–00:30, Mayze x Faria (PT duo) 00:30–02:00, and French headliner RIVO 02:00–04:00. Ticket holders get 20% off Bolt rides to and from LX Factory with code SODADEBOLT (up to €5 per ride, two rides per user). The article doesn't give a ticket price.",
       "portugal": true
-    },
-    {
-      "title": "Föllakzoid's Domingæ alleges transphobic assault at French hotel",
-      "url": "https://ra.co/news/86601",
-      "source": "Resident Advisor",
-      "published": "2026-12-16T11:00:00",
-      "summary": "Domingæ of the Chilean group Föllakzoid alleges that a hotel employee assaulted and mocked her before the band's Grenoble show on a ten-date European tour. She also says the hotel gave the promoter a 'completely distorted account'. In 2024 she reported an earlier alleged transphobic attack at the Berlin venue Sameheads.",
-      "portugal": false,
-      "image": "https://static.ra.co/images/news/2026/follakzoid.jpg"
     }
   ]
 }

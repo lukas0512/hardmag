@@ -5615,5 +5615,93 @@
     "board": "new",
     "igMediaId": "17983030587132149",
     "publishedAt": "2026-12-17T12:46:05.483Z"
+  },
+  {
+    "key": "2026-12-17-pt-artists",
+    "day": "2026-12-17",
+    "slot": "pt-artists",
+    "at": "2026-12-17T14:52:00.000Z",
+    "status": "ready",
+    "preparedAt": "2026-12-17T12:57:42.219Z",
+    "headline": "Train drivers halt CP on New Year's Eve",
+    "kind": "news",
+    "urls": [
+      "https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-12-17/2026-12-17-train-drivers-halt-cp-on-new-years-eve-1.jpg",
+      "https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-12-17/2026-12-17-train-drivers-halt-cp-on-new-years-eve-2.jpg",
+      "https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-12-17/2026-12-17-train-drivers-halt-cp-on-new-years-eve-3.jpg",
+      "https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-12-17/2026-12-17-train-drivers-halt-cp-on-new-years-eve-4.jpg",
+      "https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-12-17/2026-12-17-train-drivers-halt-cp-on-new-years-eve-5.jpg"
+    ],
+    "videoUrl": "https://cdn.jsdelivr.net/gh/lukas0512/hardmag@media/media/2026-12-17/2026-12-17-train-drivers-halt-cp-on-new-years-eve-1.mp4",
+    "storyUrl": "https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-12-17/2026-12-17-train-drivers-halt-cp-on-new-years-eve-story.jpg",
+    "caption": "CP train drivers stop from 20:00 on 31 December to 06:00 on 1 January: the whole party night.\n\nSMAQ's strike run starts today with Alfa Pendular and Intercidades disruption and a full stoppage on Friday 18. The CES has set minimum services only for Friday, so none for NYE so far.\n\nOur take: If your NYE ends with a CP train home, change the plan: stay near the club or sort a lift.\n\nFull story → hardmag.pt (link in bio)\n\nSource and photo: Jornal Económico (com Lusa)\n\n#lisbon #porto #newyearseve #nightlife #portugal",
+    "handles": [],
+    "article": {
+      "slug": "2026-12-17-train-drivers-halt-cp-on-new-years-eve",
+      "kicker": "NEWS",
+      "headline": "Train drivers halt CP on New Year's Eve",
+      "highlight": [
+        "New Year's Eve"
+      ],
+      "standfirst": "CP train drivers stop completely from 20:00 on 31 December to 06:00 on 1 January, closing a run of strikes.",
+      "body": [
+        "Portugal's CP train drivers will stop work completely from 20:00 on 31 December until 06:00 on 1 January, which covers the whole New Year's party night. That walkout closes a series of strikes called by SMAQ, the national train drivers' union, which runs from today until New Year's Day.",
+        "The first effects land this afternoon, Thursday 17 December. A strike on what the union calls \"specific services\" starts today, and SMAQ president António Domingues says long-distance trains, Alfa Pendular and Intercidades, will feel it from this afternoon. Friday 18 December is a full stoppage. Partial strikes on Lisbon's urban lines follow from 19 to 23 December.",
+        "The Economic and Social Council (CES) has set minimum services of 25%, concentrated at rush hour, for Friday's full strike only. They cover just the Lisbon and Porto urban trains. So far, no minimum services have been set for New Year's Eve. CP itself warns of disruption from today until 1 January, especially on Friday and over New Year's Eve.",
+        "The union's demands are better pay and career recognition, better working conditions, changes to how work and rest time is organised, and proper rail safety conditions. SMAQ says it is striking because it has had no satisfactory answer to those demands and must defend the rights of the workers it represents.",
+        "This is not the first round. SMAQ struck in November, and Domingues warned then that more would follow if CP and the government stayed silent. The union says it has similar action planned at Metro Transportes do Sul and at ViaPorto, which runs Metro do Porto. The companies are different, it says, but the same problems run through all of them."
+      ],
+      "source": "Jornal Económico (com Lusa)",
+      "sourceUrl": "https://jornaleconomico.sapo.pt/noticias/comboios-de-longo-curso-da-cp-podem-ser-afetados-ja-hoje-pela-greve-dos-maquinistas/",
+      "image": "https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-12-17/2026-12-17-train-drivers-halt-cp-on-new-years-eve-photo1.jpg",
+      "hashtags": [
+        "lisbon",
+        "porto",
+        "newyearseve",
+        "nightlife",
+        "portugal"
+      ],
+      "issue": 123,
+      "points": [
+        {
+          "title": "Metro next",
+          "text": "The SMAQ union says it has similar action planned at Metro Transportes do Sul and at ViaPorto, the operator of Metro do Porto."
+        },
+        {
+          "title": "What drivers want",
+          "text": "Better pay and career recognition, better working conditions, how work and rest time is organised, and proper rail safety conditions."
+        },
+        {
+          "title": "Second round",
+          "text": "SMAQ already struck in November. Its president, António Domingues, warned then of more strikes if CP and the government kept ignoring the demands."
+        }
+      ],
+      "beat": "pt",
+      "heat": 4,
+      "quality": {
+        "interest": 7,
+        "accuracy": 9,
+        "hook": 8
+      },
+      "slot": "pt-artists"
+    },
+    "posted": {
+      "id": "92528cf97d7e",
+      "url": "https://jornaleconomico.sapo.pt/noticias/comboios-de-longo-curso-da-cp-podem-ser-afetados-ja-hoje-pela-greve-dos-maquinistas/",
+      "title": "Comboios de longo curso da CP podem ser afetados já hoje pela greve dos maquinistas",
+      "headline": "Train drivers halt CP on New Year's Eve",
+      "source": "Jornal Económico (com Lusa)",
+      "slug": "2026-12-17-train-drivers-halt-cp-on-new-years-eve"
+    },
+    "storyAt": "2026-12-17T08:41:29.000Z",
+    "checks": [
+      "caption ok (518 chars, 5 hashtags, 0 mentions)",
+      "5 slide(s) online",
+      "video online",
+      "story online",
+      "website article ok",
+      "Instagram accepted the post (with motion cover)",
+      "Instagram accepted the story"
+    ]
   }
 ]
