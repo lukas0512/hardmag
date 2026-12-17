@@ -1,11 +1,14 @@
 # HARDMAG: fila de posts
 
-Atualizado quinta, 17/12, 19:47 (hora de Lisboa). Cada post é escrito, revisado pelo editor-chefe, renderizado e testado na API do Instagram até 2 dias antes do horário. No horário, só é publicado.
+Atualizado quinta, 17/12, 22:46 (hora de Lisboa). Cada post é escrito, revisado pelo editor-chefe, renderizado e testado na API do Instagram até 2 dias antes do horário. No horário, só é publicado.
 
-**Prontos:** 1 · **Horários ainda sem post (próximas 24 h):** sexta, 18/12, 08:35 Notícias PT, sexta, 18/12, 12:31 Almoço, sexta, 18/12, 15:02 Artistas, sexta, 18/12, 19:32 Cena, sexta, 18/12, 22:33 Noite
+**Prontos:** 0 · **Horários ainda sem post (próximas 24 h):** sexta, 18/12, 08:35 Notícias PT, sexta, 18/12, 12:31 Almoço, sexta, 18/12, 15:02 Artistas, sexta, 18/12, 19:32 Cena, sexta, 18/12, 22:33 Noite
 
 ## Próximos
-### quinta, 17/12, 22:39 · Noite · ✅ pronto
+_Nada na fila agora._
+
+## Recentes
+### quinta, 17/12, 22:39 · Noite · 📤 publicado
 **Tonight in Lisbon & Porto, Thu 17** (agenda)
 
 <img src="https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-12-17/2026-12-17-tonight-lisbon-porto-1.jpg" width="260"> <img src="https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-12-17/2026-12-17-tonight-lisbon-porto-2.jpg" width="130">
@@ -27,10 +30,8 @@ Tickets on Shotgun.
 ```
 </details>
 
-Verificado: caption ok (436 chars, 6 hashtags, 1 mentions) · 2 slide(s) online · story online · website article ok · Instagram accepted the post · Instagram accepted the story
+Verificado: caption ok (436 chars, 6 hashtags, 1 mentions) · 2 slide(s) online · story online · website article ok · Instagram accepted the post · Instagram accepted the story · [ver no Instagram](https://www.instagram.com/hardmag.news/)
 
-
-## Recentes
 ### quinta, 17/12, 19:38 · Cena · 📤 publicado
 **Aphex Twin gets his first authorised biography** (news)
 
@@ -198,28 +199,4 @@ Full story → hardmag.pt (link in bio)
 </details>
 
 Verificado: caption ok (560 chars, 5 hashtags, 1 mentions) · 5 slide(s) online · video online · story online · website article ok · Instagram accepted the post (with motion cover) · Instagram accepted the story · [ver no Instagram](https://www.instagram.com/hardmag.news/)
-
-### quarta, 16/12, 12:07 · Almoço · 📤 publicado
-**Die Antwoord bring ZAMA ZAMA to Lisbon** (news)
-
-<img src="https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-12-16/2026-12-16-die-antwoord-bring-zama-zama-to-lisbon-1.jpg" width="260"> <img src="https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-12-16/2026-12-16-die-antwoord-bring-zama-zama-to-lisbon-2.jpg" width="130"> <img src="https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-12-16/2026-12-16-die-antwoord-bring-zama-zama-to-lisbon-3.jpg" width="130"> <img src="https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-12-16/2026-12-16-die-antwoord-bring-zama-zama-to-lisbon-4.jpg" width="130"> <img src="https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-12-16/2026-12-16-die-antwoord-bring-zama-zama-to-lisbon-5.jpg" width="130">
-
-<details><summary>Legenda</summary>
-
-```
-Die Antwoord have never headlined their own show in Portugal. That changes in 2027.
-
-Die Antwoord return to Portugal to play Sagres Campo Pequeno, Lisbon, on 30 June 2027 on the ZAMA ZAMA World Tour, brought by House of Fun. Tickets go on sale 17 December.
-
-Our take: Campo Pequeno isn't a club, but Die Antwoord's rap-rave chaos speaks straight to the dancefloor.
-
-Full story → hardmag.pt (link in bio)
-
-Source and photo: Echo Boomer
-
-#dieantwoord #lisboa #campopequeno #raprave #zamazama
-```
-</details>
-
-Verificado: caption ok (489 chars, 5 hashtags, 0 mentions) · 5 slide(s) online · video online · story online · website article ok · Instagram accepted the post (with motion cover) · Instagram accepted the story · [ver no Instagram](https://www.instagram.com/hardmag.news/)
 
