@@ -1,16 +1,7 @@
 {
-  "lastRun": "2026-12-17T12:50:21.750Z",
-  "trends": "roubo a banco (200+), nvidia (500+), assalto novo banco (2000+), cnn (200+), sic noticias (200+), cmtv (500+), bruce willis (200+), estabelecimento prisional de vale de judeus (5000+), fernanda antunes (1000+), criptomoeda (500+)",
+  "lastRun": "2026-12-17T16:27:57.348Z",
+  "trends": "alessandro del piero (100+), correio da manha (200+), al-riyadh - al-ittihad (100+), rtp (2000+), inês aguiar (200+), josé castelo branco (1000+), sic (200+), naci yilmaz (200+), josé sócrates (500+), judite sousa (200000+)",
   "stories": [
-    {
-      "title": "Kraftwerk vs. Moses Pelham: Bundesverfassungsgericht trifft letzte Entscheidung",
-      "url": "https://www.hessenschau.de/kultur/kraftwerk-vs-moses-pelham-bundesverfassungsgericht-trifft-letzte-entscheidung-v1,pelham-kraftwerk-urteil-bundesverfassungsgericht-100.html",
-      "source": "hessenschau.de (Hessischer Rundfunk)",
-      "published": "2026-12-16T14:22:00.000Z",
-      "summary": "Germany's Federal Constitutional Court rejected Moses Pelham's constitutional complaint as inadmissible because it did not meet the required standard of reasoning. The case is about a two-second beat from Kraftwerk's 1977 track 'Metall auf Metall' that Pelham slowed down and looped for Sabrina Setlur's 'Nur mir'. Pelham wins for the periods up to 22 December 2002 and from 7 June 2021. The sampling was not allowed in between, so Kraftwerk co-founder Ralf Hütter can claim damages for that period. With no further lawsuits known, the dispute running since 1999 is likely over.",
-      "portugal": false,
-      "image": "https://www.hessenschau.de/kultur/huetter-pelham-100~_t-1788421390102_v-16to9__retina.jpg"
-    },
     {
       "title": "openDJ 0.9.8 imports Serato and exports to rekordbox and USB",
       "url": "https://technobeatscloud.com/en/magazine/opendj-0-9-8-importa-serato-exporta-rekordbox-usb",
@@ -46,23 +37,6 @@
       "summary": "The White Hotel, the Manchester club on Dickinson Street, will stay open two extra months, until the end of February. It had planned to close in early January and said on Instagram it had been 'granted a late check-out'. The cofounders, Austin Collings and Ben Ward, gave ongoing flooding and redevelopment pressure as the reasons for closing. Early 2027 bookings include Vladimir Ivkovic, Il Bosco, Daniel Avery and Loraine James.",
       "portugal": false,
       "image": "https://static.ra.co/images/news/2026/whitehotelbby.jpg"
-    },
-    {
-      "title": "Lembra-se do Natal no Jezebel? A grande festa está de volta a Cascais",
-      "url": "https://www.nit.pt/cultura/musica/lembra-se-do-natal-no-jezebel-a-grande-festa-esta-de-volta-a-cascais",
-      "source": "NiT",
-      "published": "2026-12-16T16:01:40.000Z",
-      "summary": "Imperial Social Club is reviving the Jezebel-era Christmas party as Natal Imperial (first edition) at Marina Lounge, Marina de Cascais, on Friday 25 December, 23:00 to 06:00. The DJs are Rui Remix, Mr. Folgers, Nuno Costa Santos and ZEF, opening with 80s classics and disco. Tickets are €20 for early entry (arrive by 01:00), €25 general, or €100 for five; 18+ only.",
-      "portugal": true,
-      "image": "https://www.nit.pt/wp-content/plugins/madmen-opengraph-image-v2/madmen-opengraph-image.php?post_id=1744540&ts=20261216161210"
-    },
-    {
-      "title": "Desligar para conectar: há um novo conceito de música eletrónica e estreia este sábado em Lisboa",
-      "url": "https://vousair.pt/desligar-para-conectar-ha-um-novo-conceito-de-musica-eletronica-e-estreia-este-sabado-em-lisboa/",
-      "source": "Vou Sair",
-      "published": "2026-12-16T15:07:28.000Z",
-      "summary": "Electronic music promoter Sodade launches its first 'please do not disturb' night on Saturday 19 December 2026 at Fábrica XL, LX Factory, Lisbon. The concept is 'disconnect to connect': drop everyday distractions and focus on the music. Each edition adapts its music, lights and visuals to the venue. Running order: JÖAH (PT) 22:00–23:00, Max Arthur (FR) 23:00–00:30, Mayze x Faria (PT duo) 00:30–02:00, and French headliner RIVO 02:00–04:00. Ticket holders get 20% off Bolt rides to and from LX Factory with code SODADEBOLT (up to €5 per ride, two rides per user). The article doesn't give a ticket price.",
-      "portugal": true
     }
   ]
 }
