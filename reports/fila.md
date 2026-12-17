@@ -1,8 +1,8 @@
 # HARDMAG: fila de posts
 
-Atualizado quinta, 17/12, 15:06 (hora de Lisboa). Cada post é escrito, revisado pelo editor-chefe, renderizado e testado na API do Instagram até 2 dias antes do horário. No horário, só é publicado.
+Atualizado quinta, 17/12, 15:12 (hora de Lisboa). Cada post é escrito, revisado pelo editor-chefe, renderizado e testado na API do Instagram até 2 dias antes do horário. No horário, só é publicado.
 
-**Prontos:** 1 · **Horários ainda sem post (próximas 24 h):** quinta, 17/12, 22:39 Noite, sexta, 18/12, 08:35 Notícias PT, sexta, 18/12, 12:31 Almoço, sexta, 18/12, 15:02 Artistas, sexta, 18/12, 19:32 Cena, sexta, 18/12, 22:33 Noite
+**Prontos:** 2 · **Horários ainda sem post (próximas 24 h):** sexta, 18/12, 08:35 Notícias PT, sexta, 18/12, 12:31 Almoço, sexta, 18/12, 15:02 Artistas, sexta, 18/12, 19:32 Cena, sexta, 18/12, 22:33 Noite
 
 ## Próximos
 ### quinta, 17/12, 19:38 · Cena · ✅ pronto
@@ -28,6 +28,30 @@ Source and photo: @crackmagazine
 </details>
 
 Verificado: caption ok (465 chars, 5 hashtags, 1 mentions) · 2 slide(s) online · video online · story online · website article ok · Instagram accepted the post (with motion cover) · Instagram accepted the story
+
+### quinta, 17/12, 22:39 · Noite · ✅ pronto
+**Tonight in Lisbon & Porto, Thu 17** (agenda)
+
+<img src="https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-12-17/2026-12-17-tonight-lisbon-porto-1.jpg" width="260"> <img src="https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-12-17/2026-12-17-tonight-lisbon-porto-2.jpg" width="130">
+
+<details><summary>Legenda</summary>
+
+```
+Thursday, one address, two rooms. At Lux Frágil, Afonso Peixoto b2b Man of Many open the Bar at midnight, and BIIA takes the Disco at 01:00. Start with the b2b, then go downstairs once the main room opens. Friday can wait.
+
+LISBON
+THU 17 00:00 · Afonso Peixoto b2b Man of Many @ Lux Frágil (Bar)
+THU 17 01:00 · BIIA @ Lux Frágil (Disco)
+
+Tickets on Shotgun.
+
+@luxfragil
+
+#hardmag #lisboa #lisbon #luxfragil #lisbonnightlife #clubculture
+```
+</details>
+
+Verificado: caption ok (436 chars, 6 hashtags, 1 mentions) · 2 slide(s) online · story online · website article ok · Instagram accepted the post · Instagram accepted the story
 
 
 ## Recentes
