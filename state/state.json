@@ -1,14 +1,5 @@
 {
   "seen": {
-    "a169bde3c03c": "2026-11-26T10:39:19.568Z",
-    "37a64ad4a33a": "2026-11-26T10:39:19.568Z",
-    "e21dd26456cd": "2026-11-26T10:39:19.568Z",
-    "388f5418b6f8": "2026-11-26T10:39:19.568Z",
-    "4a41120b2c66": "2026-11-26T10:39:19.568Z",
-    "6c6fe9ad2d7f": "2026-11-26T10:39:19.568Z",
-    "7f07b449223f": "2026-11-26T10:39:19.568Z",
-    "ee7757898ff4": "2026-11-26T10:39:19.568Z",
-    "7517c75e8d9f": "2026-11-26T10:39:19.568Z",
     "f0ba8c2ecbec": "2026-11-26T13:24:48.560Z",
     "8adb2c591da8": "2026-11-26T13:24:48.560Z",
     "d757667de7ba": "2026-11-26T13:24:48.560Z",
@@ -2956,6 +2947,16 @@
       "slug": "2026-12-17-rivo-headlines-please-do-not-disturb-debut",
       "at": "2026-12-17T09:40:53.101Z",
       "igMediaId": "17906146188679342"
+    },
+    {
+      "id": "dyk-stroxler-2026-12-17",
+      "url": "https://www.instagram.com/stroxler/",
+      "title": "Seth Troxler booked Magda at fifteen",
+      "headline": "Seth Troxler booked Magda at fifteen",
+      "source": "HARDMAG",
+      "slug": "2026-12-17-seth-troxler-booked-magda-at-fifteen",
+      "at": "2026-12-17T12:46:05.483Z",
+      "igMediaId": "17983030587132149"
     }
   ]
 }
