@@ -5708,5 +5708,77 @@
     "previewFor": "2026-12-17T12:57:42.219Z",
     "previewAt": "2026-12-17T12:58:51.365Z",
     "board": "new"
+  },
+  {
+    "key": "2026-12-17-pt-scene",
+    "day": "2026-12-17",
+    "slot": "pt-scene",
+    "at": "2026-12-17T19:38:00.000Z",
+    "status": "ready",
+    "preparedAt": "2026-12-17T13:16:04.575Z",
+    "headline": "Aphex Twin gets his first authorised biography",
+    "kind": "news",
+    "urls": [
+      "https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-12-17/2026-12-17-aphex-twin-gets-his-first-authorised-biography-1.jpg",
+      "https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-12-17/2026-12-17-aphex-twin-gets-his-first-authorised-biography-2.jpg"
+    ],
+    "videoUrl": "https://cdn.jsdelivr.net/gh/lukas0512/hardmag@media/media/2026-12-17/2026-12-17-aphex-twin-gets-his-first-authorised-biography-1.mp4",
+    "storyUrl": "https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-12-17/2026-12-17-aphex-twin-gets-his-first-authorised-biography-story.jpg",
+    "caption": "Richard D. James has signed off on his first biography.\n\nAstra House publishes John Doran's Selected Ambient Words · Aphex Twin and the Portal to Acid Cornwall in autumn 2027.\n\nOur take: An authorised book on electronic music's most elusive figure is rare, and every Portuguese producer raised on his records should read it.\n\nFull story → hardmag.pt (link in bio)\n\nSource and photo: @crackmagazine\n\n#aphextwin #richarddjames #astrahouse #electronicmusic #musicbooks",
+    "handles": [],
+    "article": {
+      "slug": "2026-12-17-aphex-twin-gets-his-first-authorised-biography",
+      "kicker": "NEWS",
+      "headline": "Aphex Twin gets his first authorised biography",
+      "highlight": [
+        "Aphex Twin"
+      ],
+      "standfirst": "Music journalist John Doran wrote Selected Ambient Words · Aphex Twin and the Portal to Acid Cornwall, out on Astra House in autumn 2027.",
+      "body": [
+        "Richard D. James, better known as Aphex Twin, is getting his first authorised biography. Publisher Astra House will release it in autumn 2027.",
+        "Music journalist John Doran wrote the book. Its title is Selected Ambient Words · Aphex Twin and the Portal to Acid Cornwall.",
+        "It is the first biography of James to come out with his authorisation.",
+        "The news follows another Aphex Twin release. In October, Drukqs was reissued on vinyl, CD and cassette.",
+        "No further details about the book have been announced yet."
+      ],
+      "source": "Crack Magazine",
+      "sourceUrl": "https://crackmagazine.net/2026/12/the-first-authorised-aphex-twin-biography-2027/?utm_source=rss&utm_medium=rss&utm_campaign=the-first-authorised-aphex-twin-biography-2027",
+      "image": "https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-12-17/2026-12-17-aphex-twin-gets-his-first-authorised-biography-photo1.jpg",
+      "hashtags": [
+        "aphextwin",
+        "richarddjames",
+        "astrahouse",
+        "electronicmusic",
+        "musicbooks"
+      ],
+      "issue": 124,
+      "points": [],
+      "beat": "club",
+      "heat": 6,
+      "quality": {
+        "interest": 7,
+        "accuracy": 8,
+        "hook": 6
+      },
+      "slot": "pt-scene"
+    },
+    "posted": {
+      "id": "61f194cd976f",
+      "url": "https://crackmagazine.net/2026/12/the-first-authorised-aphex-twin-biography-2027/?utm_source=rss&utm_medium=rss&utm_campaign=the-first-authorised-aphex-twin-biography-2027",
+      "title": "The first authorised Aphex Twin biography is on its way",
+      "headline": "Aphex Twin gets his first authorised biography",
+      "source": "Crack Magazine",
+      "slug": "2026-12-17-aphex-twin-gets-his-first-authorised-biography"
+    },
+    "storyAt": "2026-12-17T11:00:25.000Z",
+    "checks": [
+      "caption ok (465 chars, 5 hashtags, 1 mentions)",
+      "2 slide(s) online",
+      "video online",
+      "story online",
+      "website article ok",
+      "Instagram accepted the post (with motion cover)",
+      "Instagram accepted the story"
+    ]
   }
 ]
