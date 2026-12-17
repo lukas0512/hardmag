@@ -1,7 +1,16 @@
 {
-  "lastRun": "2026-12-17T16:27:57.348Z",
-  "trends": "alessandro del piero (100+), correio da manha (200+), al-riyadh - al-ittihad (100+), rtp (2000+), inês aguiar (200+), josé castelo branco (1000+), sic (200+), naci yilmaz (200+), josé sócrates (500+), judite sousa (200000+)",
+  "lastRun": "2026-12-17T21:08:57.914Z",
+  "trends": "andré villas-boas (1000+), clima para amanhã (1000+), árbitro (200+), desporto (200+), погода завтра (200+), braga (200+), jogo benfica hoje (500+), braga fc (1000+), rtp1 (500+), porto hoje (1000+)",
   "stories": [
+    {
+      "title": "Rotten \\ Fresh e Russian Library juntam-se no Desterro para o Rotten Library Fest",
+      "url": "https://www.rimasebatidas.pt/rotten-fresh-e-russian-library-juntam-se-no-desterro-para-o-rotten-library-fest/",
+      "source": "Rimas e Batidas",
+      "published": "2026-12-17T16:40:14.000Z",
+      "summary": "Rotten \\ Fresh and Russian Library Records, two independent Lisbon labels, are co-hosting the Rotten Library Fest at Desterro in Lisbon on Friday 18 and Saturday 19 December. There are 14 acts across the two nights, running 22:00 to 05:00, with entry at €5. Friday is built for the dancefloor and closes with Gabberolas; Saturday is more of a listening night and closes with DJ 420@ôa, covering a range the article sums up as 'from gabber to hauntology'.",
+      "portugal": true,
+      "image": "https://www.rimasebatidas.pt/wp-content/uploads/2026/12/dj-privilegio.jpeg"
+    },
     {
       "title": "openDJ 0.9.8 imports Serato and exports to rekordbox and USB",
       "url": "https://technobeatscloud.com/en/magazine/opendj-0-9-8-importa-serato-exporta-rekordbox-usb",
@@ -28,15 +37,6 @@
       "summary": "The train drivers' union SMAQ has called a run of CP strikes that lasts until 1 January. Long-distance trains may be hit from this afternoon (17 December). Friday 18 December is a total strike, with 25% minimum services only on Lisbon and Porto urban lines. Partial strikes hit Lisbon urban trains from 19 to 23 December. A total stoppage runs from 20:00 on 31 December to 06:00 on 1 January. SMAQ also plans similar action at Metro Transportes do Sul and ViaPorto (Metro do Porto).",
       "portugal": true,
       "image": "https://jornaleconomico.sapo.pt/wp-content/uploads/2022/10/Alfa_Pendular_cp_comboios_transportes_publicos.jpg"
-    },
-    {
-      "title": "Manchester club The White Hotel to stay open until end of February",
-      "url": "https://ra.co/news/86606",
-      "source": "Resident Advisor",
-      "published": "2026-12-16T17:45:00",
-      "summary": "The White Hotel, the Manchester club on Dickinson Street, will stay open two extra months, until the end of February. It had planned to close in early January and said on Instagram it had been 'granted a late check-out'. The cofounders, Austin Collings and Ben Ward, gave ongoing flooding and redevelopment pressure as the reasons for closing. Early 2027 bookings include Vladimir Ivkovic, Il Bosco, Daniel Avery and Loraine James.",
-      "portugal": false,
-      "image": "https://static.ra.co/images/news/2026/whitehotelbby.jpg"
     }
   ]
 }
