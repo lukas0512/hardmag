@@ -1,5 +1,57 @@
 [
   {
+    "slug": "2026-12-17-rivo-headlines-please-do-not-disturb-debut",
+    "kicker": "LINEUP",
+    "headline": "RIVO headlines please do not disturb debut",
+    "highlight": [
+      "RIVO"
+    ],
+    "standfirst": "Sodade's new party series starts this Saturday, 19 December, at Fábrica XL in LX Factory, with French producer RIVO closing from 02h to 04h.",
+    "body": [
+      "Lisbon promoter Sodade launches a new event series, please do not disturb, this Saturday, 19 December, at Fábrica XL inside LX Factory. French DJ and producer RIVO headlines the first edition.",
+      "JÖAH opens from 22h to 23h. Max Arthur plays from 23h to 00h30, then Mayze x Faria until 02h. RIVO closes from 02h to 04h.",
+      "RIVO has more than 700 million streams. He made his name with his remix of Disclosure's 'You & Me', 'In & Out of Love' with Armin van Buuren, 'Last Night' and 'Like A Dream' with Adriatique. He has played Tomorrowland, Drumsheds London, Lollapalooza Paris, Ultra Miami and Nómadas in Portugal. Max Arthur mixes house, indie dance and melodic house and has played Ibiza, Mykonos, Paris, Brussels and Geneva.",
+      "On the Portuguese side, Mayze x Faria are Jonh Mayze and Miguel Faria. They formed in 2004, have won an award from the Portuguese platform 100% DJ and have played in Portugal, Spain, Luxembourg, Colombia, Angola, Brazil and Mexico. JÖAH is the founder and a resident of the Soulset project and plays across house, tech-house and afro-house.",
+      "The series runs on the motto 'disconnect to connect. please do not disturb'. Sodade wants the crowd to put everyday distractions aside and focus on the music, the artist and the moment. Each edition is planned as a standalone experience, with music, lighting, production and visuals designed together and fitted to the architecture of each venue.",
+      "Getting there: Sodade has a deal with Bolt. Ticket holders get 20% off rides to or from LX Factory, up to €5 per ride, for two rides each. Use the code SODADEBOLT between 00h00 on 19 December and 23h59 on 20 December."
+    ],
+    "source": "Vou Sair",
+    "sourceUrl": "https://vousair.pt/desligar-para-conectar-ha-um-novo-conceito-de-musica-eletronica-e-estreia-este-sabado-em-lisboa/",
+    "image": "https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-12-17/2026-12-17-rivo-headlines-please-do-not-disturb-debut-photo2.jpg",
+    "hashtags": [
+      "lisbon",
+      "lxfactory",
+      "melodichouse",
+      "housemusic",
+      "lisbonnightlife"
+    ],
+    "issue": 121,
+    "points": [
+      {
+        "title": "700 million streams",
+        "text": "RIVO rose on a remix of Disclosure's 'You & Me', 'In & Out of Love' with Armin van Buuren and 'Like A Dream' with Adriatique. He's played Tomorrowland and Nómadas."
+      },
+      {
+        "title": "JÖAH opens, 22h",
+        "text": "The Soulset founder and resident warms up with house, tech-house and afro-house. Max Arthur follows at 23h, Mayze x Faria at 00h30."
+      },
+      {
+        "title": "Code SODADEBOLT",
+        "text": "Ticket holders get 20% off Bolt rides to or from LX Factory, capped at €5 per ride, two rides each, valid 19–20 December."
+      }
+    ],
+    "beat": "pt",
+    "heat": 5,
+    "quality": {
+      "interest": 6,
+      "accuracy": 10,
+      "hook": 6
+    },
+    "slot": "pt-news",
+    "date": "2026-12-17T09:40:53.101Z",
+    "igMediaId": "17906146188679342"
+  },
+  {
     "slug": "2026-12-16-hamburgs-pal-reopens-after-three-dark-years",
     "kicker": "CLUB CULTURE",
     "headline": "Hamburg's PAL reopens after three dark years",
