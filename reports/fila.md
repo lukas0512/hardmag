@@ -1,11 +1,34 @@
 # HARDMAG: fila de posts
 
-Atualizado quarta, 16/12, 22:49 (hora de Lisboa). Cada post é escrito, revisado pelo editor-chefe, renderizado e testado na API do Instagram até 2 dias antes do horário. No horário, só é publicado.
+Atualizado quinta, 17/12, 03:04 (hora de Lisboa). Cada post é escrito, revisado pelo editor-chefe, renderizado e testado na API do Instagram até 2 dias antes do horário. No horário, só é publicado.
 
-**Prontos:** 0 · **Horários ainda sem post (próximas 24 h):** quinta, 17/12, 08:57 Notícias PT, quinta, 17/12, 12:14 Almoço, quinta, 17/12, 14:52 Artistas, quinta, 17/12, 19:38 Cena, quinta, 17/12, 22:39 Noite
+**Prontos:** 1 · **Horários ainda sem post (próximas 24 h):** quinta, 17/12, 12:14 Almoço, quinta, 17/12, 14:52 Artistas, quinta, 17/12, 19:38 Cena, quinta, 17/12, 22:39 Noite, sexta, 18/12, 08:35 Notícias PT, sexta, 18/12, 12:31 Almoço, sexta, 18/12, 15:02 Artistas, sexta, 18/12, 19:32 Cena, sexta, 18/12, 22:33 Noite
 
 ## Próximos
-_Nada na fila agora._
+### quinta, 17/12, 08:57 · Notícias PT · ✅ pronto
+**RIVO headlines please do not disturb debut** (news)
+
+<img src="https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-12-17/2026-12-17-rivo-headlines-please-do-not-disturb-debut-1.jpg" width="260"> <img src="https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-12-17/2026-12-17-rivo-headlines-please-do-not-disturb-debut-2.jpg" width="130"> <img src="https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-12-17/2026-12-17-rivo-headlines-please-do-not-disturb-debut-3.jpg" width="130"> <img src="https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-12-17/2026-12-17-rivo-headlines-please-do-not-disturb-debut-4.jpg" width="130"> <img src="https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-12-17/2026-12-17-rivo-headlines-please-do-not-disturb-debut-5.jpg" width="130">
+
+<details><summary>Legenda</summary>
+
+```
+A new Lisbon night that wants you to switch off everything except the music.
+
+Sodade's please do not disturb debuts this Saturday, 19 December, at Fábrica XL in LX Factory. French producer RIVO, with more than 700 million streams, closes from 02h to 04h after JÖAH, Max Arthur and Mayze x Faria.
+
+Our take: Calling a night a concept is easy; whether Fábrica XL really disconnects will be decided on the dancefloor at 4am.
+
+Full story → hardmag.pt (link in bio)
+
+Source and photo: Vou Sair
+
+#lisbon #lxfactory #melodichouse #housemusic #lisbonnightlife
+```
+</details>
+
+Verificado: caption ok (551 chars, 5 hashtags, 0 mentions) · 5 slide(s) online · video online · story online · website article ok · Instagram accepted the post (with motion cover) · Instagram accepted the story
+
 
 ## Recentes
 ### quarta, 16/12, 22:45 · Noite · 📤 publicado

@@ -1,15 +1,24 @@
 {
-  "lastRun": "2026-12-16T21:10:00.429Z",
-  "trends": "clima para amanhã (1000+), rtp direto (200+), météo demain (200+), rtp1 (200+), rtp play (1000+), tdt (500+), luiz inácio lula da silva (200+), napoli - fiorentina (200+), condenado (200+), sporting - atlético (20000+)",
+  "lastRun": "2026-12-17T02:56:44.537Z",
+  "trends": "avengers secret wars (100+), celtics - wizards (200+), idealista (500+), inglaterra (100+), gelo (500+), chuva congelante portugal (50000+), cp horários (200+), cristina rodrigues (1000+), cp comboios (1000+), arábia saudita (1000+)",
   "stories": [
     {
       "title": "Station: o novo spot em Lisboa com aulas de DJ e festas de morada secreta",
       "url": "https://www.nit.pt/cultura/musica/station-o-novo-spot-em-lisboa-com-aulas-de-dj-e-festas-de-morada-secreta",
       "source": "NiT",
       "published": "2026-12-16T11:44:51.000Z",
-      "summary": "NiT reports that Station, a private Lisbon space run by the Sexto project, opened in December 2026. It offers one-to-one DJ courses taught by B.Hetman and Oli Liu: Digital Base (€600, 8 classes), Vinyl Base (€720, 12 classes) and Grandmaster (€1,600, 16 classes). It also hosts parties at a secret address, starting with Timelapse on Saturday 19 December (Millhoff on modular synths, Adam Purnell b2b Lica, Analøg; 19:00–02:00; €10 before 22:00, €15 after) and Oli Liu's Bloom Xmas on Sunday 20 December from 16:00 (€15–€88).",
+      "summary": "Station is a private space between Bairro Alto and Chiado, run by the Sexto project, which opened in December 2026. It hosts electronic music parties whose addresses are not published on ticket pages and posts recorded sets on YouTube and SoundCloud. It also runs individual DJ courses taught by B.Hetman and Oli Liu: Digital Base €600, Vinyl Base €720, Grandmaster €1,600. This weekend: Timelapse presents Millhoff (modular synths) plus Adam Purnell b2b Lica and Analøg on Saturday 19 December, 19:00–02:00, €10 before 22:00 and €15 after. Bloom Xmas, with Jamaimoi and Oli Liu playing alongside live musicians, is on Sunday 20 December, €15–€88.",
       "portugal": true,
       "image": "https://www.nit.pt/wp-content/plugins/madmen-opengraph-image-v2/madmen-opengraph-image.php?post_id=1744105&ts=20261216121253"
+    },
+    {
+      "title": "Lembra-se do Natal no Jezebel? A grande festa está de volta a Cascais",
+      "url": "https://www.nit.pt/cultura/musica/lembra-se-do-natal-no-jezebel-a-grande-festa-esta-de-volta-a-cascais",
+      "source": "NiT",
+      "published": "2026-12-16T16:01:40.000Z",
+      "summary": "Imperial Social Club is reviving the Jezebel-era Christmas party as Natal Imperial (first edition) at Marina Lounge, Marina de Cascais, on Friday 25 December, 23:00 to 06:00. The DJs are Rui Remix, Mr. Folgers, Nuno Costa Santos and ZEF, opening with 80s classics and disco. Tickets are €20 for early entry (arrive by 01:00), €25 general, or €100 for five; 18+ only.",
+      "portugal": true,
+      "image": "https://www.nit.pt/wp-content/plugins/madmen-opengraph-image-v2/madmen-opengraph-image.php?post_id=1744540&ts=20261216161210"
     },
     {
       "title": "Desligar para conectar: há um novo conceito de música eletrónica e estreia este sábado em Lisboa",
@@ -45,15 +54,6 @@
       "summary": "Berlin has launched the Kulturort-Index, which scores clubs, galleries, theatres and rehearsal spaces from 0 to 100 on their long-term security. Built by Kulturraum Berlin and the University of Bonn and funded by the Berlin Senate, it is meant as an early warning for rising rents, displacement and funding cuts. The venue survey is open until 23 December, and scores are only published with a venue's consent.",
       "portugal": false,
       "image": "https://static.ra.co/images/news/2026/florian-wehde-1uwanmgkd5g-unsplash.jpg"
-    },
-    {
-      "title": "New York's public records announces 2027 residents",
-      "url": "https://ra.co/news/86597",
-      "source": "Resident Advisor",
-      "published": "2026-12-15T21:30:00",
-      "summary": "Brooklyn hi-fi club public records has named its 19 residents for 2027 across three rooms: UPSTAIRS, The Sound Room and The Atrium. New names include Barker, Scott Grooves, Tauceti, AZA, jay york, MATISA, Mesmé and james K. They join returning residents DJ Sprinkles, Frank & Tony, Love Injection, Grace Sands and GE-OLOGY.",
-      "portugal": false,
-      "image": "https://static.ra.co/images/news/2026/mixcollage-15-dec-2026-04-10-pm-9683.jpg"
     },
     {
       "title": "Föllakzoid's Domingæ alleges transphobic assault at French hotel",
