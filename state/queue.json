@@ -5612,9 +5612,10 @@
     "previewMsgId": 661,
     "previewFor": "2026-12-17T09:51:52.380Z",
     "previewAt": "2026-12-17T09:52:40.798Z",
-    "board": "new",
+    "board": "posted link",
     "igMediaId": "17983030587132149",
-    "publishedAt": "2026-12-17T12:46:05.483Z"
+    "publishedAt": "2026-12-17T12:46:05.483Z",
+    "permalink": "https://www.instagram.com/p/DhDNcK2iXNs/"
   },
   {
     "key": "2026-12-17-pt-artists",
@@ -5702,6 +5703,10 @@
       "website article ok",
       "Instagram accepted the post (with motion cover)",
       "Instagram accepted the story"
-    ]
+    ],
+    "previewMsgId": 668,
+    "previewFor": "2026-12-17T12:57:42.219Z",
+    "previewAt": "2026-12-17T12:58:51.365Z",
+    "board": "new"
   }
 ]
