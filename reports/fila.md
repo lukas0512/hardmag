@@ -1,8 +1,8 @@
 # HARDMAG: fila de posts
 
-Atualizado sexta, 18/12, 12:48 (hora de Lisboa). Cada post é escrito, revisado pelo editor-chefe, renderizado e testado na API do Instagram até 2 dias antes do horário. No horário, só é publicado.
+Atualizado sexta, 18/12, 14:53 (hora de Lisboa). Cada post é escrito, revisado pelo editor-chefe, renderizado e testado na API do Instagram até 2 dias antes do horário. No horário, só é publicado.
 
-**Prontos:** 2 · **Horários ainda sem post (próximas 24 h):** sexta, 18/12, 22:33 Noite, sábado, 19/12, 08:54 Notícias PT, sábado, 19/12, 11:57 Almoço, sábado, 19/12, 14:41 Artistas, sábado, 19/12, 19:36 Cena, sábado, 19/12, 22:37 Noite
+**Prontos:** 3 · **Horários ainda sem post (próximas 24 h):** sábado, 19/12, 08:54 Notícias PT, sábado, 19/12, 11:57 Almoço, sábado, 19/12, 14:41 Artistas, sábado, 19/12, 19:36 Cena, sábado, 19/12, 22:37 Noite
 
 ## Próximos
 ### sexta, 18/12, 15:02 · Artistas · ✅ pronto
@@ -51,6 +51,30 @@ C: Half and half
 </details>
 
 Verificado: caption ok (565 chars, 6 hashtags, 0 mentions) · 1 slide(s) online · story online · website article ok · Instagram accepted the post · Instagram accepted the story
+
+### sexta, 18/12, 22:33 · Noite · ✅ pronto
+**Fylhas do Dragão take NYE to Passos Manuel** (news)
+
+<img src="https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-12-18/2026-12-18-fylhas-do-dragao-take-nye-to-passos-manuel-1.jpg" width="260"> <img src="https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-12-18/2026-12-18-fylhas-do-dragao-take-nye-to-passos-manuel-2.jpg" width="130">
+
+<details><summary>Legenda</summary>
+
+```
+Fylhas do Dragão are throwing New Year's Eve at Passos Manuel in Porto.
+
+DJ Lynce, Briana The Gemini and Rabiosa are among the names playing one of the city's first dancefloors of 2027.
+
+Our take: A Fylhas do Dragão party at Passos Manuel is a sharper way into 2027 than any big countdown.
+
+Full story → hardmag.pt (link in bio)
+
+Source and photo: @rimasebatidas
+
+#porto #passosmanuel #newyearseve #clubculture #portugalnightlife
+```
+</details>
+
+Verificado: caption ok (429 chars, 5 hashtags, 1 mentions) · 2 slide(s) online · video online · story online · website article ok · Instagram refused the video: images only, accepted · Instagram accepted the story
 
 
 ## Recentes
