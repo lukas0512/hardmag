@@ -1,34 +1,10 @@
 # HARDMAG: fila de posts
 
-Atualizado sexta, 18/12, 07:19 (hora de Lisboa). Cada post é escrito, revisado pelo editor-chefe, renderizado e testado na API do Instagram até 2 dias antes do horário. No horário, só é publicado.
+Atualizado sexta, 18/12, 08:47 (hora de Lisboa). Cada post é escrito, revisado pelo editor-chefe, renderizado e testado na API do Instagram até 2 dias antes do horário. No horário, só é publicado.
 
-**Prontos:** 3 · **Horários ainda sem post (próximas 24 h):** sexta, 18/12, 19:32 Cena, sexta, 18/12, 22:33 Noite, sábado, 19/12, 08:54 Notícias PT, sábado, 19/12, 11:57 Almoço, sábado, 19/12, 14:41 Artistas, sábado, 19/12, 19:36 Cena, sábado, 19/12, 22:37 Noite
+**Prontos:** 2 · **Horários ainda sem post (próximas 24 h):** sexta, 18/12, 19:32 Cena, sexta, 18/12, 22:33 Noite, sábado, 19/12, 08:54 Notícias PT, sábado, 19/12, 11:57 Almoço, sábado, 19/12, 14:41 Artistas, sábado, 19/12, 19:36 Cena, sábado, 19/12, 22:37 Noite
 
 ## Próximos
-### sexta, 18/12, 08:35 · Notícias PT · ✅ pronto
-**Gabber meets hauntology at Rotten Library Fest** (news)
-
-<img src="https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-12-18/2026-12-18-gabber-meets-hauntology-at-rotten-library-fest-1.jpg" width="260"> <img src="https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-12-18/2026-12-18-gabber-meets-hauntology-at-rotten-library-fest-2.jpg" width="130">
-
-<details><summary>Legenda</summary>
-
-```
-From gabber to hauntology, under one roof.
-
-Rotten \ Fresh and Russian Library join forces for Rotten Library Fest at Desterro.
-
-Our take: Putting gabber and hauntology on one bill is the kind of risk Portuguese clubbing should take more often.
-
-Full story → hardmag.pt (link in bio)
-
-Source and photo: @rimasebatidas
-
-#gabber #hauntology #desterro #rottenlibraryfest #clubculture
-```
-</details>
-
-Verificado: caption ok (380 chars, 5 hashtags, 1 mentions) · 2 slide(s) online · video online · story online · website article ok · Instagram accepted the post (with motion cover) · Instagram accepted the story
-
 ### sexta, 18/12, 12:31 · Almoço · ✅ pronto
 **Klubnacht ID logs 4,885 Berghain tracks** (news)
 
@@ -80,6 +56,30 @@ Verificado: caption ok (554 chars, 6 hashtags, 0 mentions) · 3 slide(s) online 
 
 
 ## Recentes
+### sexta, 18/12, 08:35 · Notícias PT · 📤 publicado
+**Gabber meets hauntology at Rotten Library Fest** (news)
+
+<img src="https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-12-18/2026-12-18-gabber-meets-hauntology-at-rotten-library-fest-1.jpg" width="260"> <img src="https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-12-18/2026-12-18-gabber-meets-hauntology-at-rotten-library-fest-2.jpg" width="130">
+
+<details><summary>Legenda</summary>
+
+```
+From gabber to hauntology, under one roof.
+
+Rotten \ Fresh and Russian Library join forces for Rotten Library Fest at Desterro.
+
+Our take: Putting gabber and hauntology on one bill is the kind of risk Portuguese clubbing should take more often.
+
+Full story → hardmag.pt (link in bio)
+
+Source and photo: @rimasebatidas
+
+#gabber #hauntology #desterro #rottenlibraryfest #clubculture
+```
+</details>
+
+Verificado: caption ok (380 chars, 5 hashtags, 1 mentions) · 2 slide(s) online · video online · story online · website article ok · Instagram accepted the post (with motion cover) · Instagram accepted the story · [ver no Instagram](https://www.instagram.com/hardmag.news/)
+
 ### quinta, 17/12, 22:39 · Noite · 📤 publicado
 **Tonight in Lisbon & Porto, Thu 17** (agenda)
 
@@ -247,28 +247,4 @@ Source and photo: NiT
 </details>
 
 Verificado: caption ok (548 chars, 6 hashtags, 0 mentions) · 5 slide(s) online · video online · story online · website article ok · Instagram accepted the post (with motion cover) · Instagram accepted the story · [ver no Instagram](https://www.instagram.com/hardmag.news/)
-
-### quarta, 16/12, 15:13 · Artistas · 📤 publicado
-**DJ Marfox built Lisbon's ghetto sound** (spotlight)
-
-<img src="https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-12-16/2026-12-16-dj-marfox-built-lisbons-ghetto-sound-1.jpg" width="260"> <img src="https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-12-16/2026-12-16-dj-marfox-built-lisbons-ghetto-sound-2.jpg" width="130"> <img src="https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-12-16/2026-12-16-dj-marfox-built-lisbons-ghetto-sound-3.jpg" width="130"> <img src="https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-12-16/2026-12-16-dj-marfox-built-lisbons-ghetto-sound-4.jpg" width="130"> <img src="https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-12-16/2026-12-16-dj-marfox-built-lisbons-ghetto-sound-5.jpg" width="130">
-
-<details><summary>Legenda</summary>
-
-```
-Lisbon's ghetto sound has a founding document: 37 tracks shared on eMule in 2006.
-
-That was DJs do Guetto Vol. I, from the crew @djmarfox co-founded. By 2014 he had the Lucky Punch EP on Lit City Trax, a MoMA PS1 Warm Up slot and a place on Rolling Stone's "10 New Artists You Need to Know".
-
-Our take: Every Lisbon night where kuduro meets techno owes something to Marfox's bedroom; the pista should know that history.
-
-Full story → hardmag.pt (link in bio)
-
-📸 DJ Marfox, CC BY-SA 4.0, via Wikimedia Commons
-
-#djmarfox #batida #principediscos #kuduro #lisbon
-```
-</details>
-
-Verificado: caption ok (560 chars, 5 hashtags, 1 mentions) · 5 slide(s) online · video online · story online · website article ok · Instagram accepted the post (with motion cover) · Instagram accepted the story · [ver no Instagram](https://www.instagram.com/hardmag.news/)
 
