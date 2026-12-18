@@ -1,6 +1,6 @@
 {
-  "lastRun": "2026-12-18T04:48:49.208Z",
-  "trends": "dune 3 (100+), sorteio taça de portugal (100+), wsl (100+), boeing kc-46 (200+), porto b (200+), benfica jogos (100+), club atlético de madrid (1000+), conference league (100+), ajax (100+), diogo medeiros no name boys (5000+)",
+  "lastRun": "2026-12-18T10:08:46.873Z",
+  "trends": "promoção (100+), enfermeiro (100+), gripe (100+), cgd (1000+), iptv (2000+), metro lisboa (2000+), greve cp (1000+), rede expressos (100+), doutoramento (200+), william, príncipe de gales (200+)",
   "stories": [
     {
       "title": "Movement Detroit 2027 Lineup: Amelie Lens, Richie Hawtin and Adam Beyer",
@@ -82,42 +82,6 @@
       "summary": "Amber's is a 900-capacity club on Manchester's Oxford Road. It has announced its seventh season for January–April 2027, with Dillinja, Roman Flügel, DJ MELL G, Kahn & Neek, Main Phase, DJ BORING and more. Listed events include Dillinja with Kahn & Neek on 29 January and a PICNIC 15 Years showcase on 12 February.",
       "portugal": false,
       "image": "https://static.ra.co/images/news/2026/ambers_03.png"
-    },
-    {
-      "title": "Stockholm club Spice 99 opens new venue in Slussen",
-      "url": "https://ra.co/news/86604",
-      "source": "Resident Advisor",
-      "published": "2026-12-17T09:00",
-      "summary": "Spice 99 has moved into a permanent 600-capacity, two-storey venue in Slussen, its fourth home since it launched in 2025. It has three rooms: Klubben for techno and live, Salongen for house and electro, and Freak Room. The team will curate the whole schedule itself. The opening parties on 11–12 December had Peder Mannerfelt, Jesper Dahlbäck, Skudge and Alexi Delano.",
-      "portugal": false,
-      "image": "https://static.ra.co/images/news/2026/spice999.jpg"
-    },
-    {
-      "title": "openDJ 0.9.8 imports Serato and exports to rekordbox and USB",
-      "url": "https://technobeatscloud.com/en/magazine/opendj-0-9-8-importa-serato-exporta-rekordbox-usb",
-      "source": "TechnoBeatsCloud",
-      "published": "2026-12-17T07:41:48.014Z",
-      "summary": "openDJ 0.9.8, a free GPL test release for macOS, Windows and Linux developed by DJ Nahuel, reads crates, hot cues, loops and beatgrids from Serato DJ Pro/Lite v4 and v5 libraries without changing them. It exports rekordbox XML, turning cue points beyond the eight hot-cue slots into memory cues. It also has an experimental USB export for Pioneer DJ/AlphaTheta and Engine DJ players. The author advises testing a known crate on your target hardware before using it for a main set.",
-      "portugal": false,
-      "image": "https://technobeatscloud.com/media-render/1200x675c/magazine/posts/8fdfeda6-eb4d-4e9b-96aa-0adf17254f37/cover01.webp"
-    },
-    {
-      "title": "Wildeburg 2027 redesigns its stages for its 10th edition",
-      "url": "https://technobeatscloud.com/en/magazine/wildeburg-2027-redisena-escenarios-zonas-decima-edicion",
-      "source": "TechnoBeatsCloud",
-      "published": "2026-12-17T07:35:48.014Z",
-      "summary": "Dutch festival Wildeburg runs its 10th edition on 8–11 July 2027 at the Netl nature park in Kraggenburg. Its six areas are reorganised, with dedicated spaces for minimal and house, leftfield house and techno, and italo, disco and house, and flush toilets and hot showers are being added. No lineup has been announced. The €345 weekend pass includes camping, went on sale on 14 December, and can be paid in two instalments.",
-      "portugal": false,
-      "image": "https://technobeatscloud.com/media-render/1200x675c/magazine/posts/e72f62bb-2a16-498a-89ee-7eb37765cfd9/cover01.webp"
-    },
-    {
-      "title": "Comboios de longo curso da CP podem ser afetados já hoje pela greve dos maquinistas",
-      "url": "https://jornaleconomico.sapo.pt/noticias/comboios-de-longo-curso-da-cp-podem-ser-afetados-ja-hoje-pela-greve-dos-maquinistas/",
-      "source": "Jornal Económico (com Lusa)",
-      "published": "2026-12-17T08:41:29.000Z",
-      "summary": "The train drivers' union SMAQ has called a run of CP strikes that lasts until 1 January. Long-distance trains may be hit from this afternoon (17 December). Friday 18 December is a total strike, with 25% minimum services only on Lisbon and Porto urban lines. Partial strikes hit Lisbon urban trains from 19 to 23 December. A total stoppage runs from 20:00 on 31 December to 06:00 on 1 January. SMAQ also plans similar action at Metro Transportes do Sul and ViaPorto (Metro do Porto).",
-      "portugal": true,
-      "image": "https://jornaleconomico.sapo.pt/wp-content/uploads/2022/10/Alfa_Pendular_cp_comboios_transportes_publicos.jpg"
     }
   ]
 }
