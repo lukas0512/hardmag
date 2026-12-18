@@ -5768,5 +5768,83 @@
     "previewFor": "2026-12-18T04:54:32.167Z",
     "previewAt": "2026-12-18T04:55:49.584Z",
     "board": "new"
+  },
+  {
+    "key": "2026-12-18-pt-artists",
+    "day": "2026-12-18",
+    "slot": "pt-artists",
+    "at": "2026-12-18T15:02:00.000Z",
+    "status": "ready",
+    "preparedAt": "2026-12-18T07:18:11.438Z",
+    "headline": "Marco Carola plays Leipzig's 91-metre monument",
+    "kind": "news",
+    "urls": [
+      "https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-12-18/2026-12-18-marco-carola-plays-leipzigs-91-metre-monument-1.jpg",
+      "https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-12-18/2026-12-18-marco-carola-plays-leipzigs-91-metre-monument-2.jpg",
+      "https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-12-18/2026-12-18-marco-carola-plays-leipzigs-91-metre-monument-3.jpg"
+    ],
+    "videoUrl": "https://cdn.jsdelivr.net/gh/lukas0512/hardmag@media/media/2026-12-18/2026-12-18-marco-carola-plays-leipzigs-91-metre-monument-1.mp4",
+    "storyUrl": "https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-12-18/2026-12-18-marco-carola-plays-leipzigs-91-metre-monument-story.jpg",
+    "caption": "91 metres of stone, one Music On boss behind the decks.\n\nMarco Carola plays an open-air show at Leipzig's Völkerschlachtdenkmal, Germany's tallest monument, on 6 May 2027. It's the latest one-day event from ORA Curated, whose long-set format has already hosted Black Coffee, Solomun and Paul Kalkbrenner.\n\nOur take: Taking house and techno out of the club and onto a landmark like this beats another hangar rave every time.\n\nFull story → hardmag.pt (link in bio)\n\nSource and photo: Rave Jungle\n\n#marcocarola #musicon #techno #housemusic #leipzig #openair",
+    "handles": [],
+    "article": {
+      "slug": "2026-12-18-marco-carola-plays-leipzigs-91-metre-monument",
+      "kicker": "NEWS",
+      "headline": "Marco Carola plays Leipzig's 91-metre monument",
+      "highlight": [
+        "Marco Carola"
+      ],
+      "standfirst": "On 6 May 2027, Carola plays an open-air show at Leipzig's Völkerschlachtdenkmal for ORA Curated.",
+      "body": [
+        "Marco Carola is heading to Germany's tallest monument. The Music On boss plays an open-air show at Leipzig's Völkerschlachtdenkmal on 6 May 2027.",
+        "The monument stands 91 metres over Leipzig and dominates the city's skyline. It was built to commemorate the Battle of the Nations. For one day in May, it becomes the backdrop to a very different kind of gathering.",
+        "The show is the latest in ORA Curated's series of one-day festivals, which put big names in electronic music in some of Germany's most unusual and significant locations. Black Coffee, Solomun and Paul Kalkbrenner have played earlier editions. The organisers build each event around the relationship between the music and the setting, with the stated aim of taking electronic music beyond conventional club spaces.",
+        "The performance sits at the centre of the concept. Instead of the shorter sets common at big festivals, ORA Curated gives artists the time and space to build broader, more expansive musical narratives. For Carola, who runs the influential Music On label and party brand and plays the world's best-known clubs, the organisers say the format lets him dig deeper than ever and tap into the energy of the setting."
+      ],
+      "source": "Rave Jungle",
+      "sourceUrl": "https://www.ravejungle.com/2026/12/18/marco-carola-leipzig-volkerschlachtdenkmal-ora-curated/",
+      "image": "https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-12-18/2026-12-18-marco-carola-plays-leipzigs-91-metre-monument-photo1.jpg",
+      "hashtags": [
+        "marcocarola",
+        "musicon",
+        "techno",
+        "housemusic",
+        "leipzig",
+        "openair"
+      ],
+      "issue": 128,
+      "points": [
+        {
+          "title": "Germany's tallest monument",
+          "text": "The Völkerschlachtdenkmal was built to commemorate the Battle of the Nations and dominates Leipzig's skyline."
+        }
+      ],
+      "beat": "club",
+      "heat": 5,
+      "quality": {
+        "interest": 6,
+        "accuracy": 9,
+        "hook": 8
+      },
+      "slot": "pt-artists"
+    },
+    "posted": {
+      "id": "85799815dea0",
+      "url": "https://www.ravejungle.com/2026/12/18/marco-carola-leipzig-volkerschlachtdenkmal-ora-curated/",
+      "title": "Marco Carola Announces Monumental Leipzig Show",
+      "headline": "Marco Carola plays Leipzig's 91-metre monument",
+      "source": "Rave Jungle",
+      "slug": "2026-12-18-marco-carola-plays-leipzigs-91-metre-monument"
+    },
+    "storyAt": "2026-12-17T23:05:19.000Z",
+    "checks": [
+      "caption ok (554 chars, 6 hashtags, 0 mentions)",
+      "3 slide(s) online",
+      "video online",
+      "story online",
+      "website article ok",
+      "Instagram accepted the post (with motion cover)",
+      "Instagram accepted the story"
+    ]
   }
 ]
