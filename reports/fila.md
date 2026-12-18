@@ -1,35 +1,10 @@
 # HARDMAG: fila de posts
 
-Atualizado sexta, 18/12, 12:06 (hora de Lisboa). Cada post é escrito, revisado pelo editor-chefe, renderizado e testado na API do Instagram até 2 dias antes do horário. No horário, só é publicado.
+Atualizado sexta, 18/12, 12:48 (hora de Lisboa). Cada post é escrito, revisado pelo editor-chefe, renderizado e testado na API do Instagram até 2 dias antes do horário. No horário, só é publicado.
 
-**Prontos:** 3 · **Horários ainda sem post (próximas 24 h):** sexta, 18/12, 22:33 Noite, sábado, 19/12, 08:54 Notícias PT, sábado, 19/12, 11:57 Almoço, sábado, 19/12, 14:41 Artistas, sábado, 19/12, 19:36 Cena, sábado, 19/12, 22:37 Noite
+**Prontos:** 2 · **Horários ainda sem post (próximas 24 h):** sexta, 18/12, 22:33 Noite, sábado, 19/12, 08:54 Notícias PT, sábado, 19/12, 11:57 Almoço, sábado, 19/12, 14:41 Artistas, sábado, 19/12, 19:36 Cena, sábado, 19/12, 22:37 Noite
 
 ## Próximos
-### sexta, 18/12, 12:31 · Almoço · ✅ pronto
-**Klubnacht ID logs 4,885 Berghain tracks** (news)
-
-<img src="https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-12-18/2026-12-18-klubnacht-id-logs-4885-berghain-tracks-1.jpg" width="260"> <img src="https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-12-18/2026-12-18-klubnacht-id-logs-4885-berghain-tracks-2.jpg" width="130">
-
-<details><summary>Legenda</summary>
-
-```
-The typical logged track on Berghain's main floor is two years old. At Panorama Bar, sixteen.
-
-Klubnacht ID, an independent fan site, has logged 4,885 tracks from 220 Klubnacht nights since August 2022. 89% surfaced only once.
-
-Our take: A fan-built ID archive is a gift to every digger, and Lisbon's and Porto's clubs deserve one of their own.
-
-Full story → hardmag.pt (link in bio)
-
-Source: Resident Advisor
-📸 Arne Müseler, CC BY-SA 3.0 de, via Wikimedia Commons
-
-#berghain #panoramabar #klubnachtid #trackid #techno #lenfaki
-```
-</details>
-
-Verificado: caption ok (528 chars, 6 hashtags, 0 mentions) · 2 slide(s) online · video online · story online · website article ok · Instagram accepted the post (with motion cover) · Instagram accepted the story
-
 ### sexta, 18/12, 15:02 · Artistas · ✅ pronto
 **Marco Carola plays Leipzig's 91-metre monument** (news)
 
@@ -79,6 +54,31 @@ Verificado: caption ok (565 chars, 6 hashtags, 0 mentions) · 1 slide(s) online 
 
 
 ## Recentes
+### sexta, 18/12, 12:31 · Almoço · 📤 publicado
+**Klubnacht ID logs 4,885 Berghain tracks** (news)
+
+<img src="https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-12-18/2026-12-18-klubnacht-id-logs-4885-berghain-tracks-1.jpg" width="260"> <img src="https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-12-18/2026-12-18-klubnacht-id-logs-4885-berghain-tracks-2.jpg" width="130">
+
+<details><summary>Legenda</summary>
+
+```
+The typical logged track on Berghain's main floor is two years old. At Panorama Bar, sixteen.
+
+Klubnacht ID, an independent fan site, has logged 4,885 tracks from 220 Klubnacht nights since August 2022. 89% surfaced only once.
+
+Our take: A fan-built ID archive is a gift to every digger, and Lisbon's and Porto's clubs deserve one of their own.
+
+Full story → hardmag.pt (link in bio)
+
+Source: Resident Advisor
+📸 Arne Müseler, CC BY-SA 3.0 de, via Wikimedia Commons
+
+#berghain #panoramabar #klubnachtid #trackid #techno #lenfaki
+```
+</details>
+
+Verificado: caption ok (528 chars, 6 hashtags, 0 mentions) · 2 slide(s) online · video online · story online · website article ok · Instagram accepted the post (with motion cover) · Instagram accepted the story · [ver no Instagram](https://www.instagram.com/hardmag.news/)
+
 ### sexta, 18/12, 08:35 · Notícias PT · 📤 publicado
 **Gabber meets hauntology at Rotten Library Fest** (news)
 
@@ -246,28 +246,4 @@ Source and photo: Resident Advisor
 </details>
 
 Verificado: caption ok (451 chars, 5 hashtags, 0 mentions) · 2 slide(s) online · video online · story online · website article ok · Instagram accepted the post (with motion cover) · Instagram accepted the story · [ver no Instagram](https://www.instagram.com/hardmag.news/)
-
-### quarta, 16/12, 19:44 · Cena · 📤 publicado
-**Station teaches DJs, keeps address off tickets** (news)
-
-<img src="https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-12-16/2026-12-16-station-teaches-djs-keeps-address-off-tickets-1.jpg" width="260"> <img src="https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-12-16/2026-12-16-station-teaches-djs-keeps-address-off-tickets-2.jpg" width="130"> <img src="https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-12-16/2026-12-16-station-teaches-djs-keeps-address-off-tickets-3.jpg" width="130"> <img src="https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-12-16/2026-12-16-station-teaches-djs-keeps-address-off-tickets-4.jpg" width="130"> <img src="https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-12-16/2026-12-16-station-teaches-djs-keeps-address-off-tickets-5.jpg" width="130">
-
-<details><summary>Legenda</summary>
-
-```
-From €600, a DJ course that can end in a real booth.
-
-Station, the Sexto project's new space between Bairro Alto and Chiado in Lisbon, runs DJ courses where students can play their own set at an end-of-course party. It also throws parties without publishing the address; next up is Timelapse on Saturday 19 December.
-
-Our take: Lisbon needed a room that trains DJs and then actually puts them in front of a crowd.
-
-Full story → hardmag.pt (link in bio)
-
-Source and photo: NiT
-
-#lisbon #djschool #lisbonnightlife #vinyl #electronicmusic #clubculture
-```
-</details>
-
-Verificado: caption ok (548 chars, 6 hashtags, 0 mentions) · 5 slide(s) online · video online · story online · website article ok · Instagram accepted the post (with motion cover) · Instagram accepted the story · [ver no Instagram](https://www.instagram.com/hardmag.news/)
 
