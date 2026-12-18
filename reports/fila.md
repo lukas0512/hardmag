@@ -1,33 +1,10 @@
 # HARDMAG: fila de posts
 
-Atualizado sexta, 18/12, 15:08 (hora de Lisboa). Cada post é escrito, revisado pelo editor-chefe, renderizado e testado na API do Instagram até 2 dias antes do horário. No horário, só é publicado.
+Atualizado sexta, 18/12, 19:48 (hora de Lisboa). Cada post é escrito, revisado pelo editor-chefe, renderizado e testado na API do Instagram até 2 dias antes do horário. No horário, só é publicado.
 
-**Prontos:** 2 · **Horários ainda sem post (próximas 24 h):** sábado, 19/12, 08:54 Notícias PT, sábado, 19/12, 11:57 Almoço, sábado, 19/12, 14:41 Artistas, sábado, 19/12, 19:36 Cena, sábado, 19/12, 22:37 Noite
+**Prontos:** 1 · **Horários ainda sem post (próximas 24 h):** sábado, 19/12, 08:54 Notícias PT, sábado, 19/12, 11:57 Almoço, sábado, 19/12, 14:41 Artistas, sábado, 19/12, 19:36 Cena, sábado, 19/12, 22:37 Noite
 
 ## Próximos
-### sexta, 18/12, 19:32 · Cena · ✅ pronto
-**House sets: classic records or new ones?** (poll)
-
-<img src="https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-12-18/2026-12-18-poll-classic-house-vs-new-records-1.jpg" width="260">
-
-<details><summary>Legenda</summary>
-
-```
-Chicago house records from the late '80s still fill floors almost 40 years later. Digital stores add thousands of new house tracks every week. A DJ gets maybe two hours.
-
-The case for classics: These records have already been tested on thousands of floors. When a classic drops, strangers sing the same line together.
-The case for new records: The scene only moves forward when DJs play tomorrow's records, not the ones everyone already owns.
-
-A: Classics all night
-B: New records only
-C: Half and half
-
-#house #housemusic #classichouse #chicagohouse #lisboa #porto
-```
-</details>
-
-Verificado: caption ok (565 chars, 6 hashtags, 0 mentions) · 1 slide(s) online · story online · website article ok · Instagram accepted the post · Instagram accepted the story
-
 ### sexta, 18/12, 22:33 · Noite · ✅ pronto
 **Fylhas do Dragão take NYE to Passos Manuel** (news)
 
@@ -54,6 +31,29 @@ Verificado: caption ok (429 chars, 5 hashtags, 1 mentions) · 2 slide(s) online 
 
 
 ## Recentes
+### sexta, 18/12, 19:32 · Cena · 📤 publicado
+**House sets: classic records or new ones?** (poll)
+
+<img src="https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-12-18/2026-12-18-poll-classic-house-vs-new-records-1.jpg" width="260">
+
+<details><summary>Legenda</summary>
+
+```
+Chicago house records from the late '80s still fill floors almost 40 years later. Digital stores add thousands of new house tracks every week. A DJ gets maybe two hours.
+
+The case for classics: These records have already been tested on thousands of floors. When a classic drops, strangers sing the same line together.
+The case for new records: The scene only moves forward when DJs play tomorrow's records, not the ones everyone already owns.
+
+A: Classics all night
+B: New records only
+C: Half and half
+
+#house #housemusic #classichouse #chicagohouse #lisboa #porto
+```
+</details>
+
+Verificado: caption ok (565 chars, 6 hashtags, 0 mentions) · 1 slide(s) online · story online · website article ok · Instagram accepted the post · Instagram accepted the story · [ver no Instagram](https://www.instagram.com/hardmag.news/)
+
 ### sexta, 18/12, 15:02 · Artistas · 📤 publicado
 **Marco Carola plays Leipzig's 91-metre monument** (news)
 
@@ -222,28 +222,4 @@ Full story → hardmag.pt (link in bio)
 </details>
 
 Verificado: caption ok (490 chars, 6 hashtags, 1 mentions) · 5 slide(s) online · video online · story online · website article ok · Instagram accepted the post (with motion cover) · Instagram accepted the story · [ver no Instagram](https://www.instagram.com/hardmag.news/)
-
-### quinta, 17/12, 08:57 · Notícias PT · 📤 publicado
-**RIVO headlines please do not disturb debut** (news)
-
-<img src="https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-12-17/2026-12-17-rivo-headlines-please-do-not-disturb-debut-1.jpg" width="260"> <img src="https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-12-17/2026-12-17-rivo-headlines-please-do-not-disturb-debut-2.jpg" width="130"> <img src="https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-12-17/2026-12-17-rivo-headlines-please-do-not-disturb-debut-3.jpg" width="130"> <img src="https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-12-17/2026-12-17-rivo-headlines-please-do-not-disturb-debut-4.jpg" width="130"> <img src="https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-12-17/2026-12-17-rivo-headlines-please-do-not-disturb-debut-5.jpg" width="130">
-
-<details><summary>Legenda</summary>
-
-```
-A new Lisbon night that wants you to switch off everything except the music.
-
-Sodade's please do not disturb debuts this Saturday, 19 December, at Fábrica XL in LX Factory. French producer RIVO, with more than 700 million streams, closes from 02h to 04h after JÖAH, Max Arthur and Mayze x Faria.
-
-Our take: Calling a night a concept is easy; whether Fábrica XL really disconnects will be decided on the dancefloor at 4am.
-
-Full story → hardmag.pt (link in bio)
-
-Source and photo: Vou Sair
-
-#lisbon #lxfactory #melodichouse #housemusic #lisbonnightlife
-```
-</details>
-
-Verificado: caption ok (551 chars, 5 hashtags, 0 mentions) · 5 slide(s) online · video online · story online · website article ok · Instagram accepted the post (with motion cover) · Instagram accepted the story · [ver no Instagram](https://www.instagram.com/hardmag.news/)
 
