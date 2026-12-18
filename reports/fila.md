@@ -1,8 +1,8 @@
 # HARDMAG: fila de posts
 
-Atualizado sexta, 18/12, 08:47 (hora de Lisboa). Cada post é escrito, revisado pelo editor-chefe, renderizado e testado na API do Instagram até 2 dias antes do horário. No horário, só é publicado.
+Atualizado sexta, 18/12, 12:06 (hora de Lisboa). Cada post é escrito, revisado pelo editor-chefe, renderizado e testado na API do Instagram até 2 dias antes do horário. No horário, só é publicado.
 
-**Prontos:** 2 · **Horários ainda sem post (próximas 24 h):** sexta, 18/12, 19:32 Cena, sexta, 18/12, 22:33 Noite, sábado, 19/12, 08:54 Notícias PT, sábado, 19/12, 11:57 Almoço, sábado, 19/12, 14:41 Artistas, sábado, 19/12, 19:36 Cena, sábado, 19/12, 22:37 Noite
+**Prontos:** 3 · **Horários ainda sem post (próximas 24 h):** sexta, 18/12, 22:33 Noite, sábado, 19/12, 08:54 Notícias PT, sábado, 19/12, 11:57 Almoço, sábado, 19/12, 14:41 Artistas, sábado, 19/12, 19:36 Cena, sábado, 19/12, 22:37 Noite
 
 ## Próximos
 ### sexta, 18/12, 12:31 · Almoço · ✅ pronto
@@ -53,6 +53,29 @@ Source and photo: Rave Jungle
 </details>
 
 Verificado: caption ok (554 chars, 6 hashtags, 0 mentions) · 3 slide(s) online · video online · story online · website article ok · Instagram accepted the post (with motion cover) · Instagram accepted the story
+
+### sexta, 18/12, 19:32 · Cena · ✅ pronto
+**House sets: classic records or new ones?** (poll)
+
+<img src="https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-12-18/2026-12-18-poll-classic-house-vs-new-records-1.jpg" width="260">
+
+<details><summary>Legenda</summary>
+
+```
+Chicago house records from the late '80s still fill floors almost 40 years later. Digital stores add thousands of new house tracks every week. A DJ gets maybe two hours.
+
+The case for classics: These records have already been tested on thousands of floors. When a classic drops, strangers sing the same line together.
+The case for new records: The scene only moves forward when DJs play tomorrow's records, not the ones everyone already owns.
+
+A: Classics all night
+B: New records only
+C: Half and half
+
+#house #housemusic #classichouse #chicagohouse #lisboa #porto
+```
+</details>
+
+Verificado: caption ok (565 chars, 6 hashtags, 0 mentions) · 1 slide(s) online · story online · website article ok · Instagram accepted the post · Instagram accepted the story
 
 
 ## Recentes
