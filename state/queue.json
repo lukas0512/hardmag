@@ -5614,5 +5614,77 @@
     "igMediaId": "18090178751523344",
     "publishedAt": "2026-12-17T22:46:30.372Z",
     "permalink": "https://www.instagram.com/p/DhESKA3GAEh/"
+  },
+  {
+    "key": "2026-12-18-pt-news",
+    "day": "2026-12-18",
+    "slot": "pt-news",
+    "at": "2026-12-18T08:35:00.000Z",
+    "status": "ready",
+    "preparedAt": "2026-12-18T00:55:23.752Z",
+    "headline": "Gabber meets hauntology at Rotten Library Fest",
+    "kind": "news",
+    "urls": [
+      "https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-12-18/2026-12-18-gabber-meets-hauntology-at-rotten-library-fest-1.jpg",
+      "https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-12-18/2026-12-18-gabber-meets-hauntology-at-rotten-library-fest-2.jpg"
+    ],
+    "videoUrl": "https://cdn.jsdelivr.net/gh/lukas0512/hardmag@media/media/2026-12-18/2026-12-18-gabber-meets-hauntology-at-rotten-library-fest-1.mp4",
+    "storyUrl": "https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-12-18/2026-12-18-gabber-meets-hauntology-at-rotten-library-fest-story.jpg",
+    "caption": "From gabber to hauntology, under one roof.\n\nRotten \\ Fresh and Russian Library join forces for Rotten Library Fest at Desterro.\n\nOur take: Putting gabber and hauntology on one bill is the kind of risk Portuguese clubbing should take more often.\n\nFull story → hardmag.pt (link in bio)\n\nSource and photo: @rimasebatidas\n\n#gabber #hauntology #desterro #rottenlibraryfest #clubculture",
+    "handles": [],
+    "article": {
+      "slug": "2026-12-18-gabber-meets-hauntology-at-rotten-library-fest",
+      "kicker": "FESTIVAL",
+      "headline": "Gabber meets hauntology at Rotten Library Fest",
+      "highlight": [
+        "Rotten Library Fest"
+      ],
+      "standfirst": "Rotten \\ Fresh and Russian Library team up for Rotten Library Fest at Desterro.",
+      "body": [
+        "Rotten \\ Fresh and Russian Library are joining forces for Rotten Library Fest, a festival at Desterro, Portuguese music outlet Rimas e Batidas reports.",
+        "The outlet sums up the musical range in four words: from gabber to hauntology. That is about as wide as a single bill can stretch. Gabber is one of the fastest, hardest sounds club music has ever produced, built on distorted kicks and pure velocity. Hauntology sits at the other end, working with memory, decay and half-remembered sounds.",
+        "Putting both under one roof makes Rotten Library Fest more than a standard club night. Two names that each bring their own corner of the underground are sharing one venue, and the spread of the bill reflects that.",
+        "If your nights usually stay in one lane, this is a festival that asks you to cross a few. The contrast is the whole point, and it is rarer than it should be on Portuguese lineups.",
+        "The report is short, and we're sticking to what it says: no date, lineup or ticket details have been published yet. When more comes out, you'll find it here."
+      ],
+      "source": "Rimas e Batidas",
+      "sourceUrl": "https://www.rimasebatidas.pt/rotten-fresh-e-russian-library-juntam-se-no-desterro-para-o-rotten-library-fest/",
+      "image": "https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-12-18/2026-12-18-gabber-meets-hauntology-at-rotten-library-fest-photo1.jpg",
+      "hashtags": [
+        "gabber",
+        "hauntology",
+        "desterro",
+        "rottenlibraryfest",
+        "clubculture"
+      ],
+      "issue": 126,
+      "points": [],
+      "beat": "pt",
+      "heat": 4,
+      "quality": {
+        "interest": 6,
+        "accuracy": 9,
+        "hook": 7
+      },
+      "slot": "pt-news"
+    },
+    "posted": {
+      "id": "6ad206ef8b28",
+      "url": "https://www.rimasebatidas.pt/rotten-fresh-e-russian-library-juntam-se-no-desterro-para-o-rotten-library-fest/",
+      "title": "Rotten \\ Fresh e Russian Library juntam-se no Desterro para o Rotten Library Fest",
+      "headline": "Gabber meets hauntology at Rotten Library Fest",
+      "source": "Rimas e Batidas",
+      "slug": "2026-12-18-gabber-meets-hauntology-at-rotten-library-fest"
+    },
+    "storyAt": "2026-12-17T16:40:14.000Z",
+    "checks": [
+      "caption ok (380 chars, 5 hashtags, 1 mentions)",
+      "2 slide(s) online",
+      "video online",
+      "story online",
+      "website article ok",
+      "Instagram accepted the post (with motion cover)",
+      "Instagram accepted the story"
+    ]
   }
 ]

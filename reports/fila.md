@@ -1,11 +1,34 @@
 # HARDMAG: fila de posts
 
-Atualizado quinta, 17/12, 22:46 (hora de Lisboa). Cada post é escrito, revisado pelo editor-chefe, renderizado e testado na API do Instagram até 2 dias antes do horário. No horário, só é publicado.
+Atualizado sexta, 18/12, 00:56 (hora de Lisboa). Cada post é escrito, revisado pelo editor-chefe, renderizado e testado na API do Instagram até 2 dias antes do horário. No horário, só é publicado.
 
-**Prontos:** 0 · **Horários ainda sem post (próximas 24 h):** sexta, 18/12, 08:35 Notícias PT, sexta, 18/12, 12:31 Almoço, sexta, 18/12, 15:02 Artistas, sexta, 18/12, 19:32 Cena, sexta, 18/12, 22:33 Noite
+**Prontos:** 1 · **Horários ainda sem post (próximas 24 h):** sexta, 18/12, 12:31 Almoço, sexta, 18/12, 15:02 Artistas, sexta, 18/12, 19:32 Cena, sexta, 18/12, 22:33 Noite, sábado, 19/12, 08:54 Notícias PT, sábado, 19/12, 11:57 Almoço, sábado, 19/12, 14:41 Artistas, sábado, 19/12, 19:36 Cena, sábado, 19/12, 22:37 Noite
 
 ## Próximos
-_Nada na fila agora._
+### sexta, 18/12, 08:35 · Notícias PT · ✅ pronto
+**Gabber meets hauntology at Rotten Library Fest** (news)
+
+<img src="https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-12-18/2026-12-18-gabber-meets-hauntology-at-rotten-library-fest-1.jpg" width="260"> <img src="https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-12-18/2026-12-18-gabber-meets-hauntology-at-rotten-library-fest-2.jpg" width="130">
+
+<details><summary>Legenda</summary>
+
+```
+From gabber to hauntology, under one roof.
+
+Rotten \ Fresh and Russian Library join forces for Rotten Library Fest at Desterro.
+
+Our take: Putting gabber and hauntology on one bill is the kind of risk Portuguese clubbing should take more often.
+
+Full story → hardmag.pt (link in bio)
+
+Source and photo: @rimasebatidas
+
+#gabber #hauntology #desterro #rottenlibraryfest #clubculture
+```
+</details>
+
+Verificado: caption ok (380 chars, 5 hashtags, 1 mentions) · 2 slide(s) online · video online · story online · website article ok · Instagram accepted the post (with motion cover) · Instagram accepted the story
+
 
 ## Recentes
 ### quinta, 17/12, 22:39 · Noite · 📤 publicado

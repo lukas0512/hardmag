@@ -1,15 +1,78 @@
 {
-  "lastRun": "2026-12-17T21:08:57.914Z",
-  "trends": "andré villas-boas (1000+), clima para amanhã (1000+), árbitro (200+), desporto (200+), погода завтра (200+), braga (200+), jogo benfica hoje (500+), braga fc (1000+), rtp1 (500+), porto hoje (1000+)",
+  "lastRun": "2026-12-18T00:50:34.839Z",
+  "trends": "sorteio taça de portugal (100+), wsl (100+), boeing kc-46 (200+), porto b (200+), club atlético de madrid (500+), pavlidis (200+), conference league (100+), ajax (100+), diogo medeiros no name boys (2000+), liga conference (200+)",
   "stories": [
     {
       "title": "Rotten \\ Fresh e Russian Library juntam-se no Desterro para o Rotten Library Fest",
       "url": "https://www.rimasebatidas.pt/rotten-fresh-e-russian-library-juntam-se-no-desterro-para-o-rotten-library-fest/",
       "source": "Rimas e Batidas",
       "published": "2026-12-17T16:40:14.000Z",
-      "summary": "Rotten \\ Fresh and Russian Library Records, two independent Lisbon labels, are co-hosting the Rotten Library Fest at Desterro in Lisbon on Friday 18 and Saturday 19 December. There are 14 acts across the two nights, running 22:00 to 05:00, with entry at €5. Friday is built for the dancefloor and closes with Gabberolas; Saturday is more of a listening night and closes with DJ 420@ôa, covering a range the article sums up as 'from gabber to hauntology'.",
+      "summary": "Lisbon labels Rotten \\ Fresh and Russian Library Records run Rotten Library Fest at Desterro, Lisbon, on Friday 18 and Saturday 19 December, 22:00–05:00 each night, with €5 entry. The article bills it as running 'from gabber to hauntology': 14 performances in all. Friday is the dance night, from DJ Privilégio to a 04:00 Gabberolas close, with mísera, Aural Design, Proxyfae, Vitorfame and Ozen. Saturday is more for listening, with Superstudio, PMDS, Folclore Impressionista and a closing set from DJ 420@ôa.",
       "portugal": true,
       "image": "https://www.rimasebatidas.pt/wp-content/uploads/2026/12/dj-privilegio.jpeg"
+    },
+    {
+      "title": "New website archives thousands of Berghain track IDs",
+      "url": "https://ra.co/news/86610",
+      "source": "Resident Advisor",
+      "published": "2026-12-17T14:30",
+      "summary": "Klubnacht ID is an independent site with no link to Berghain. It has logged 4,885 tracks from 220 Klubnacht nights since August 2022, using track-ID threads on the r/Berghain_Community subreddit. Len Faki's 'BX 3' turns up most often, on eight nights. 89% of tracks were identified on only one night. On the main floor the typical track is two years old, against 16 years at Panorama Bar.",
+      "portugal": false,
+      "image": "https://static.ra.co/images/news/2026/berghainberly.png"
+    },
+    {
+      "title": "Tresor Academy to host first-ever UK sessions in Manchester",
+      "url": "https://ra.co/news/86615",
+      "source": "Resident Advisor",
+      "published": "2026-12-17T15:15",
+      "summary": "Tresor Foundation Berlin's Academy of Subcultural Understanding holds its first UK sessions in Manchester on 18–20 February 2027, at Hidden, Stage & Radio and renae. The programme has talks and workshops on running independent clubs and labels, plus a mentorship strand for cultural managers aged 18–35. Tresor residents Kerrie and Mareena lead the DJ and live workshops.",
+      "portugal": false,
+      "image": "https://static.ra.co/images/news/2026/stageradio.jpg"
+    },
+    {
+      "title": "Scotland's PLTFRM Forest Festival unveils 2027 lineup",
+      "url": "https://ra.co/news/86611",
+      "source": "Resident Advisor",
+      "published": "2026-12-17T11:00",
+      "summary": "Scottish techno promoter PLTFRM has announced the 2027 PLTFRM Forest Festival. It's a two-day open-air weekender on 26–27 June at a location still to be announced. DJs include DVS1, Steffi, Cinthie, Chris Liebing and STERAC. DAX J, Octave One and Vince Watson play live, and CJ Bolland and The Advent appear together as RAVESIGNAL.",
+      "portugal": false,
+      "image": "https://static.ra.co/images/news/2026/richieforest.png"
+    },
+    {
+      "title": "Temporary Geneva club Grand Central unveils 2027 programme",
+      "url": "https://ra.co/news/86609",
+      "source": "Resident Advisor",
+      "published": "2026-12-17T16:00",
+      "summary": "Grand Central is a temporary warehouse club in Geneva, run by Festival Antigel and Motel Campo. It opens on 30 January with Helena Hauff and FJAAK. February brings Jeff Mills, Ben Klock and Ellen Allien. It closes on 5–6 March with Rødhåd, Rene Wise and John Talabot b2b Roza Terenzi.",
+      "portugal": false,
+      "image": "https://static.ra.co/images/news/2026/mixcollage-16-dec-2026-02-17-pm-8136.jpg"
+    },
+    {
+      "title": "An authorised biography of Aphex Twin is on the way",
+      "url": "https://ra.co/news/86614",
+      "source": "Resident Advisor",
+      "published": "2026-12-17T14:45",
+      "summary": "John Doran, co-founder of The Quietus, wrote the first authorised biography of Aphex Twin with the approval of Richard D. James and Warp. It's titled 'Selected Ambient Words: Aphex Twin and the Portal to Acid Cornwall' and comes out next September via Astra House. The book looks at how cheap synths, Chicago house and Detroit techno shaped a generation of British kids.",
+      "portugal": false,
+      "image": "https://static.ra.co/images/news/2026/mixcollage-17-dec-2026-09-38-am-8981.jpg"
+    },
+    {
+      "title": "Manchester club Amber's unveils programme for new season",
+      "url": "https://ra.co/news/86608",
+      "source": "Resident Advisor",
+      "published": "2026-12-17T10:45",
+      "summary": "Amber's is a 900-capacity club on Manchester's Oxford Road. It has announced its seventh season for January–April 2027, with Dillinja, Roman Flügel, DJ MELL G, Kahn & Neek, Main Phase, DJ BORING and more. Listed events include Dillinja with Kahn & Neek on 29 January and a PICNIC 15 Years showcase on 12 February.",
+      "portugal": false,
+      "image": "https://static.ra.co/images/news/2026/ambers_03.png"
+    },
+    {
+      "title": "Stockholm club Spice 99 opens new venue in Slussen",
+      "url": "https://ra.co/news/86604",
+      "source": "Resident Advisor",
+      "published": "2026-12-17T09:00",
+      "summary": "Spice 99 has moved into a permanent 600-capacity, two-storey venue in Slussen, its fourth home since it launched in 2025. It has three rooms: Klubben for techno and live, Salongen for house and electro, and Freak Room. The team will curate the whole schedule itself. The opening parties on 11–12 December had Peder Mannerfelt, Jesper Dahlbäck, Skudge and Alexi Delano.",
+      "portugal": false,
+      "image": "https://static.ra.co/images/news/2026/spice999.jpg"
     },
     {
       "title": "openDJ 0.9.8 imports Serato and exports to rekordbox and USB",
