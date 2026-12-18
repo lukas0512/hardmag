@@ -1,34 +1,10 @@
 # HARDMAG: fila de posts
 
-Atualizado sexta, 18/12, 14:53 (hora de Lisboa). Cada post é escrito, revisado pelo editor-chefe, renderizado e testado na API do Instagram até 2 dias antes do horário. No horário, só é publicado.
+Atualizado sexta, 18/12, 15:08 (hora de Lisboa). Cada post é escrito, revisado pelo editor-chefe, renderizado e testado na API do Instagram até 2 dias antes do horário. No horário, só é publicado.
 
-**Prontos:** 3 · **Horários ainda sem post (próximas 24 h):** sábado, 19/12, 08:54 Notícias PT, sábado, 19/12, 11:57 Almoço, sábado, 19/12, 14:41 Artistas, sábado, 19/12, 19:36 Cena, sábado, 19/12, 22:37 Noite
+**Prontos:** 2 · **Horários ainda sem post (próximas 24 h):** sábado, 19/12, 08:54 Notícias PT, sábado, 19/12, 11:57 Almoço, sábado, 19/12, 14:41 Artistas, sábado, 19/12, 19:36 Cena, sábado, 19/12, 22:37 Noite
 
 ## Próximos
-### sexta, 18/12, 15:02 · Artistas · ✅ pronto
-**Marco Carola plays Leipzig's 91-metre monument** (news)
-
-<img src="https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-12-18/2026-12-18-marco-carola-plays-leipzigs-91-metre-monument-1.jpg" width="260"> <img src="https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-12-18/2026-12-18-marco-carola-plays-leipzigs-91-metre-monument-2.jpg" width="130"> <img src="https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-12-18/2026-12-18-marco-carola-plays-leipzigs-91-metre-monument-3.jpg" width="130">
-
-<details><summary>Legenda</summary>
-
-```
-91 metres of stone, one Music On boss behind the decks.
-
-Marco Carola plays an open-air show at Leipzig's Völkerschlachtdenkmal, Germany's tallest monument, on 6 May 2027. It's the latest one-day event from ORA Curated, whose long-set format has already hosted Black Coffee, Solomun and Paul Kalkbrenner.
-
-Our take: Taking house and techno out of the club and onto a landmark like this beats another hangar rave every time.
-
-Full story → hardmag.pt (link in bio)
-
-Source and photo: Rave Jungle
-
-#marcocarola #musicon #techno #housemusic #leipzig #openair
-```
-</details>
-
-Verificado: caption ok (554 chars, 6 hashtags, 0 mentions) · 3 slide(s) online · video online · story online · website article ok · Instagram accepted the post (with motion cover) · Instagram accepted the story
-
 ### sexta, 18/12, 19:32 · Cena · ✅ pronto
 **House sets: classic records or new ones?** (poll)
 
@@ -78,6 +54,30 @@ Verificado: caption ok (429 chars, 5 hashtags, 1 mentions) · 2 slide(s) online 
 
 
 ## Recentes
+### sexta, 18/12, 15:02 · Artistas · 📤 publicado
+**Marco Carola plays Leipzig's 91-metre monument** (news)
+
+<img src="https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-12-18/2026-12-18-marco-carola-plays-leipzigs-91-metre-monument-1.jpg" width="260"> <img src="https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-12-18/2026-12-18-marco-carola-plays-leipzigs-91-metre-monument-2.jpg" width="130"> <img src="https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-12-18/2026-12-18-marco-carola-plays-leipzigs-91-metre-monument-3.jpg" width="130">
+
+<details><summary>Legenda</summary>
+
+```
+91 metres of stone, one Music On boss behind the decks.
+
+Marco Carola plays an open-air show at Leipzig's Völkerschlachtdenkmal, Germany's tallest monument, on 6 May 2027. It's the latest one-day event from ORA Curated, whose long-set format has already hosted Black Coffee, Solomun and Paul Kalkbrenner.
+
+Our take: Taking house and techno out of the club and onto a landmark like this beats another hangar rave every time.
+
+Full story → hardmag.pt (link in bio)
+
+Source and photo: Rave Jungle
+
+#marcocarola #musicon #techno #housemusic #leipzig #openair
+```
+</details>
+
+Verificado: caption ok (554 chars, 6 hashtags, 0 mentions) · 3 slide(s) online · video online · story online · website article ok · Instagram accepted the post (with motion cover) · Instagram accepted the story · [ver no Instagram](https://www.instagram.com/hardmag.news/)
+
 ### sexta, 18/12, 12:31 · Almoço · 📤 publicado
 **Klubnacht ID logs 4,885 Berghain tracks** (news)
 
@@ -246,28 +246,4 @@ Source and photo: Vou Sair
 </details>
 
 Verificado: caption ok (551 chars, 5 hashtags, 0 mentions) · 5 slide(s) online · video online · story online · website article ok · Instagram accepted the post (with motion cover) · Instagram accepted the story · [ver no Instagram](https://www.instagram.com/hardmag.news/)
-
-### quarta, 16/12, 22:45 · Noite · 📤 publicado
-**Hamburg's PAL reopens after three dark years** (news)
-
-<img src="https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-12-16/2026-12-16-hamburgs-pal-reopens-after-three-dark-years-1.jpg" width="260"> <img src="https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-12-16/2026-12-16-hamburgs-pal-reopens-after-three-dark-years-2.jpg" width="130">
-
-<details><summary>Legenda</summary>
-
-```
-Nine years in Sternschanze, a move that collapsed, then nearly three years dark.
-
-Hamburg club PAL reopens in a new space on Hammerbrookstraße with [PAL] First Encounters on 26 and 27 December.
-
-Our take: PAL left its room, saw a planned move collapse, and still came back: rooms are worth fighting for, in Hamburg or Lisbon.
-
-Full story → hardmag.pt (link in bio)
-
-Source and photo: Resident Advisor
-
-#pal #hamburg #clubculture #techno #clubreopening
-```
-</details>
-
-Verificado: caption ok (451 chars, 5 hashtags, 0 mentions) · 2 slide(s) online · video online · story online · website article ok · Instagram accepted the post (with motion cover) · Instagram accepted the story · [ver no Instagram](https://www.instagram.com/hardmag.news/)
 
