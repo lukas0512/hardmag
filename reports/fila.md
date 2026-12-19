@@ -1,34 +1,10 @@
 # HARDMAG: fila de posts
 
-Atualizado sábado, 19/12, 11:59 (hora de Lisboa). Cada post é escrito, revisado pelo editor-chefe, renderizado e testado na API do Instagram até 2 dias antes do horário. No horário, só é publicado.
+Atualizado sábado, 19/12, 12:14 (hora de Lisboa). Cada post é escrito, revisado pelo editor-chefe, renderizado e testado na API do Instagram até 2 dias antes do horário. No horário, só é publicado.
 
-**Prontos:** 3 · **Horários ainda sem post (próximas 24 h):** sábado, 19/12, 22:37 Noite, domingo, 20/12, 08:41 Notícias PT, domingo, 20/12, 12:06 Almoço, domingo, 20/12, 15:02 Artistas, domingo, 20/12, 19:36 Cena, domingo, 20/12, 22:37 Noite
+**Prontos:** 2 · **Horários ainda sem post (próximas 24 h):** sábado, 19/12, 22:37 Noite, domingo, 20/12, 08:41 Notícias PT, domingo, 20/12, 12:06 Almoço, domingo, 20/12, 15:02 Artistas, domingo, 20/12, 19:36 Cena, domingo, 20/12, 22:37 Noite
 
 ## Próximos
-### sábado, 19/12, 11:57 · Almoço · ✅ pronto
-**Cocoon debuts at HEMKADE with Mochakk, Väth** (news)
-
-<img src="https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-12-19/2026-12-19-cocoon-debuts-at-hemkade-with-mochakk-vath-1.jpg" width="260"> <img src="https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-12-19/2026-12-19-cocoon-debuts-at-hemkade-with-mochakk-vath-2.jpg" width="130"> <img src="https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-12-19/2026-12-19-cocoon-debuts-at-hemkade-with-mochakk-vath-3.jpg" width="130"> <img src="https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-12-19/2026-12-19-cocoon-debuts-at-hemkade-with-mochakk-vath-4.jpg" width="130"> <img src="https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-12-19/2026-12-19-cocoon-debuts-at-hemkade-with-mochakk-vath-5.jpg" width="130">
-
-<details><summary>Legenda</summary>
-
-```
-Sven Väth founded Cocoon; Mochakk has never played one, until now.
-
-Cocoon makes its HEMKADE debut in Zaandam, just outside Amsterdam, on March 6, 2027: a full daytime edition headlined by Mochakk and Sven Väth, with Benny Rodrigues and Dana Ruh also on the bill.
-
-Our take: Putting Cocoon's founder next to tech house's breakout star on one daytime bill is a pairing Lisbon promoters should copy.
-
-Full story → hardmag.pt (link in bio)
-
-Source and photo: EDMTunes
-
-#cocoon #svenvath #mochakk #hemkade #techhouse #techno
-```
-</details>
-
-Verificado: caption ok (520 chars, 6 hashtags, 0 mentions) · 5 slide(s) online · video online · story online · website article ok · Instagram accepted the post (with motion cover) · Instagram accepted the story
-
 ### sábado, 19/12, 14:41 · Artistas · ✅ pronto
 **Stone Techno books Hauff, Stingray and 51 debuts** (news)
 
@@ -81,6 +57,30 @@ Verificado: caption ok (560 chars, 6 hashtags, 1 mentions) · 4 slide(s) online 
 
 
 ## Recentes
+### sábado, 19/12, 11:57 · Almoço · 📤 publicado
+**Cocoon debuts at HEMKADE with Mochakk, Väth** (news)
+
+<img src="https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-12-19/2026-12-19-cocoon-debuts-at-hemkade-with-mochakk-vath-1.jpg" width="260"> <img src="https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-12-19/2026-12-19-cocoon-debuts-at-hemkade-with-mochakk-vath-2.jpg" width="130"> <img src="https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-12-19/2026-12-19-cocoon-debuts-at-hemkade-with-mochakk-vath-3.jpg" width="130"> <img src="https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-12-19/2026-12-19-cocoon-debuts-at-hemkade-with-mochakk-vath-4.jpg" width="130"> <img src="https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-12-19/2026-12-19-cocoon-debuts-at-hemkade-with-mochakk-vath-5.jpg" width="130">
+
+<details><summary>Legenda</summary>
+
+```
+Sven Väth founded Cocoon; Mochakk has never played one, until now.
+
+Cocoon makes its HEMKADE debut in Zaandam, just outside Amsterdam, on March 6, 2027: a full daytime edition headlined by Mochakk and Sven Väth, with Benny Rodrigues and Dana Ruh also on the bill.
+
+Our take: Putting Cocoon's founder next to tech house's breakout star on one daytime bill is a pairing Lisbon promoters should copy.
+
+Full story → hardmag.pt (link in bio)
+
+Source and photo: EDMTunes
+
+#cocoon #svenvath #mochakk #hemkade #techhouse #techno
+```
+</details>
+
+Verificado: caption ok (520 chars, 6 hashtags, 0 mentions) · 5 slide(s) online · video online · story online · website article ok · Instagram accepted the post (with motion cover) · Instagram accepted the story · [ver no Instagram](https://www.instagram.com/hardmag.news/)
+
 ### sábado, 19/12, 08:54 · Notícias PT · 📤 publicado
 **Warehouse Project turns 20 with free Cox stream** (news)
 
@@ -248,28 +248,4 @@ Tickets on Shotgun.
 </details>
 
 Verificado: caption ok (436 chars, 6 hashtags, 1 mentions) · 2 slide(s) online · story online · website article ok · Instagram accepted the post · Instagram accepted the story · [ver no Instagram](https://www.instagram.com/hardmag.news/)
-
-### quinta, 17/12, 19:38 · Cena · 📤 publicado
-**Aphex Twin gets his first authorised biography** (news)
-
-<img src="https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-12-17/2026-12-17-aphex-twin-gets-his-first-authorised-biography-1.jpg" width="260"> <img src="https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-12-17/2026-12-17-aphex-twin-gets-his-first-authorised-biography-2.jpg" width="130">
-
-<details><summary>Legenda</summary>
-
-```
-Richard D. James has signed off on his first biography.
-
-Astra House publishes John Doran's Selected Ambient Words · Aphex Twin and the Portal to Acid Cornwall in autumn 2027.
-
-Our take: An authorised book on electronic music's most elusive figure is rare, and every Portuguese producer raised on his records should read it.
-
-Full story → hardmag.pt (link in bio)
-
-Source and photo: @crackmagazine
-
-#aphextwin #richarddjames #astrahouse #electronicmusic #musicbooks
-```
-</details>
-
-Verificado: caption ok (465 chars, 5 hashtags, 1 mentions) · 2 slide(s) online · video online · story online · website article ok · Instagram accepted the post (with motion cover) · Instagram accepted the story · [ver no Instagram](https://www.instagram.com/hardmag.news/)
 
