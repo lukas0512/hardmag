@@ -1,8 +1,8 @@
 # HARDMAG: fila de posts
 
-Atualizado sábado, 19/12, 09:14 (hora de Lisboa). Cada post é escrito, revisado pelo editor-chefe, renderizado e testado na API do Instagram até 2 dias antes do horário. No horário, só é publicado.
+Atualizado sábado, 19/12, 11:59 (hora de Lisboa). Cada post é escrito, revisado pelo editor-chefe, renderizado e testado na API do Instagram até 2 dias antes do horário. No horário, só é publicado.
 
-**Prontos:** 2 · **Horários ainda sem post (próximas 24 h):** sábado, 19/12, 19:36 Cena, sábado, 19/12, 22:37 Noite, domingo, 20/12, 08:41 Notícias PT, domingo, 20/12, 12:06 Almoço, domingo, 20/12, 15:02 Artistas, domingo, 20/12, 19:36 Cena, domingo, 20/12, 22:37 Noite
+**Prontos:** 3 · **Horários ainda sem post (próximas 24 h):** sábado, 19/12, 22:37 Noite, domingo, 20/12, 08:41 Notícias PT, domingo, 20/12, 12:06 Almoço, domingo, 20/12, 15:02 Artistas, domingo, 20/12, 19:36 Cena, domingo, 20/12, 22:37 Noite
 
 ## Próximos
 ### sábado, 19/12, 11:57 · Almoço · ✅ pronto
@@ -54,6 +54,30 @@ Source and photo: GROOVE
 </details>
 
 Verificado: caption ok (517 chars, 5 hashtags, 1 mentions) · 5 slide(s) online · video online · story online · website article ok · Instagram accepted the post (with motion cover) · Instagram accepted the story
+
+### sábado, 19/12, 19:36 · Cena · ✅ pronto
+**Diego Miranda takes Ericeira to Ibiza's Ushuaia** (spotlight)
+
+<img src="https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-12-19/2026-12-19-diego-miranda-takes-ericeira-to-ibizas-ushuaia-1.jpg" width="260"> <img src="https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-12-19/2026-12-19-diego-miranda-takes-ericeira-to-ibizas-ushuaia-2.jpg" width="130"> <img src="https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-12-19/2026-12-19-diego-miranda-takes-ericeira-to-ibizas-ushuaia-3.jpg" width="130"> <img src="https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-12-19/2026-12-19-diego-miranda-takes-ericeira-to-ibizas-ushuaia-4.jpg" width="130">
+
+<details><summary>Legenda</summary>
+
+```
+By summer 2011, a DJ from Ericeira was a regular in the Ushuaia booth in Ibiza.
+
+@djdiegomiranda broke out internationally with "Ibiza for Dreams" in 2009 and has played Creamfields, Sensation White, Rock in Rio and MTV Shakedown. In 2011, MTV nominated him for Best Portuguese Act.
+
+Our take: Love the sound or not, Miranda proved an Ericeira DJ could hold an Ibiza booth and big festival stages.
+
+Full story → hardmag.pt (link in bio)
+
+📸 DjDiegoMiranda, CC BY-SA 3.0, via Wikimedia Commons
+
+#diegomiranda #portuguesedj #ericeira #ibiza #ushuaia #creamfields
+```
+</details>
+
+Verificado: caption ok (560 chars, 6 hashtags, 1 mentions) · 4 slide(s) online · video online · story online · website article ok · Instagram accepted the post (with motion cover) · Instagram accepted the story
 
 
 ## Recentes
