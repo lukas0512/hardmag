@@ -1,36 +1,10 @@
 # HARDMAG: fila de posts
 
-Atualizado sábado, 19/12, 12:14 (hora de Lisboa). Cada post é escrito, revisado pelo editor-chefe, renderizado e testado na API do Instagram até 2 dias antes do horário. No horário, só é publicado.
+Atualizado sábado, 19/12, 14:54 (hora de Lisboa). Cada post é escrito, revisado pelo editor-chefe, renderizado e testado na API do Instagram até 2 dias antes do horário. No horário, só é publicado.
 
-**Prontos:** 2 · **Horários ainda sem post (próximas 24 h):** sábado, 19/12, 22:37 Noite, domingo, 20/12, 08:41 Notícias PT, domingo, 20/12, 12:06 Almoço, domingo, 20/12, 15:02 Artistas, domingo, 20/12, 19:36 Cena, domingo, 20/12, 22:37 Noite
+**Prontos:** 1 · **Horários ainda sem post (próximas 24 h):** sábado, 19/12, 22:37 Noite, domingo, 20/12, 08:41 Notícias PT, domingo, 20/12, 12:06 Almoço, domingo, 20/12, 15:02 Artistas, domingo, 20/12, 19:36 Cena, domingo, 20/12, 22:37 Noite
 
 ## Próximos
-### sábado, 19/12, 14:41 · Artistas · ✅ pronto
-**Stone Techno books Hauff, Stingray and 51 debuts** (news)
-
-<img src="https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-12-19/2026-12-19-stone-techno-books-hauff-stingray-and-51-debuts-1.jpg" width="260"> <img src="https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-12-19/2026-12-19-stone-techno-books-hauff-stingray-and-51-debuts-2.jpg" width="130"> <img src="https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-12-19/2026-12-19-stone-techno-books-hauff-stingray-and-51-debuts-3.jpg" width="130"> <img src="https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-12-19/2026-12-19-stone-techno-books-hauff-stingray-and-51-debuts-4.jpg" width="130"> <img src="https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-12-19/2026-12-19-stone-techno-books-hauff-stingray-and-51-debuts-5.jpg" width="130">
-
-<details><summary>Legenda</summary>
-
-```
-Stone Techno names its 2027 lineup: around 100 acts, 51 of them festival debuts.
-
-The festival returns to Zollverein in Essen from 9 to 11 July with Helena Hauff, DJ Stingray 313 and Luke Slater, plus Ben Klock among six floor curators. Daily capacity is capped for more room to dance.
-
-Our take: Selling fewer tickets to give dancers more room is the move Portuguese festivals should copy.
-
-@renewise
-
-Full story → hardmag.pt (link in bio)
-
-Source and photo: GROOVE
-
-#techno #stonetechno #zollverein #essen #benklock
-```
-</details>
-
-Verificado: caption ok (517 chars, 5 hashtags, 1 mentions) · 5 slide(s) online · video online · story online · website article ok · Instagram accepted the post (with motion cover) · Instagram accepted the story
-
 ### sábado, 19/12, 19:36 · Cena · ✅ pronto
 **Diego Miranda takes Ericeira to Ibiza's Ushuaia** (spotlight)
 
@@ -57,6 +31,32 @@ Verificado: caption ok (560 chars, 6 hashtags, 1 mentions) · 4 slide(s) online 
 
 
 ## Recentes
+### sábado, 19/12, 14:41 · Artistas · 📤 publicado
+**Stone Techno books Hauff, Stingray and 51 debuts** (news)
+
+<img src="https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-12-19/2026-12-19-stone-techno-books-hauff-stingray-and-51-debuts-1.jpg" width="260"> <img src="https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-12-19/2026-12-19-stone-techno-books-hauff-stingray-and-51-debuts-2.jpg" width="130"> <img src="https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-12-19/2026-12-19-stone-techno-books-hauff-stingray-and-51-debuts-3.jpg" width="130"> <img src="https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-12-19/2026-12-19-stone-techno-books-hauff-stingray-and-51-debuts-4.jpg" width="130"> <img src="https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-12-19/2026-12-19-stone-techno-books-hauff-stingray-and-51-debuts-5.jpg" width="130">
+
+<details><summary>Legenda</summary>
+
+```
+Stone Techno names its 2027 lineup: around 100 acts, 51 of them festival debuts.
+
+The festival returns to Zollverein in Essen from 9 to 11 July with Helena Hauff, DJ Stingray 313 and Luke Slater, plus Ben Klock among six floor curators. Daily capacity is capped for more room to dance.
+
+Our take: Selling fewer tickets to give dancers more room is the move Portuguese festivals should copy.
+
+@renewise
+
+Full story → hardmag.pt (link in bio)
+
+Source and photo: GROOVE
+
+#techno #stonetechno #zollverein #essen #benklock
+```
+</details>
+
+Verificado: caption ok (517 chars, 5 hashtags, 1 mentions) · 5 slide(s) online · video online · story online · website article ok · Instagram accepted the post (with motion cover) · Instagram accepted the story · [ver no Instagram](https://www.instagram.com/hardmag.news/)
+
 ### sábado, 19/12, 11:57 · Almoço · 📤 publicado
 **Cocoon debuts at HEMKADE with Mochakk, Väth** (news)
 
@@ -224,28 +224,4 @@ Source and photo: @rimasebatidas
 </details>
 
 Verificado: caption ok (380 chars, 5 hashtags, 1 mentions) · 2 slide(s) online · video online · story online · website article ok · Instagram accepted the post (with motion cover) · Instagram accepted the story · [ver no Instagram](https://www.instagram.com/hardmag.news/)
-
-### quinta, 17/12, 22:39 · Noite · 📤 publicado
-**Tonight in Lisbon & Porto, Thu 17** (agenda)
-
-<img src="https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-12-17/2026-12-17-tonight-lisbon-porto-1.jpg" width="260"> <img src="https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-12-17/2026-12-17-tonight-lisbon-porto-2.jpg" width="130">
-
-<details><summary>Legenda</summary>
-
-```
-Thursday, one address, two rooms. At Lux Frágil, Afonso Peixoto b2b Man of Many open the Bar at midnight, and BIIA takes the Disco at 01:00. Start with the b2b, then go downstairs once the main room opens. Friday can wait.
-
-LISBON
-THU 17 00:00 · Afonso Peixoto b2b Man of Many @ Lux Frágil (Bar)
-THU 17 01:00 · BIIA @ Lux Frágil (Disco)
-
-Tickets on Shotgun.
-
-@luxfragil
-
-#hardmag #lisboa #lisbon #luxfragil #lisbonnightlife #clubculture
-```
-</details>
-
-Verificado: caption ok (436 chars, 6 hashtags, 1 mentions) · 2 slide(s) online · story online · website article ok · Instagram accepted the post · Instagram accepted the story · [ver no Instagram](https://www.instagram.com/hardmag.news/)
 

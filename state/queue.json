@@ -5730,7 +5730,7 @@
     "day": "2026-12-19",
     "slot": "pt-artists",
     "at": "2026-12-19T14:41:00.000Z",
-    "status": "ready",
+    "status": "posted",
     "preparedAt": "2026-12-19T07:07:24.887Z",
     "headline": "Stone Techno books Hauff, Stingray and 51 debuts",
     "kind": "news",
@@ -5818,7 +5818,9 @@
     "previewFor": "2026-12-19T07:07:24.887Z",
     "previewAt": "2026-12-19T07:08:42.695Z",
     "board": "new",
-    "refreshTried": "2026-12-19T09:53:29.337Z"
+    "refreshTried": "2026-12-19T09:53:29.337Z",
+    "igMediaId": "18111836138564921",
+    "publishedAt": "2026-12-19T14:54:02.454Z"
   },
   {
     "key": "2026-12-19-pt-scene",
