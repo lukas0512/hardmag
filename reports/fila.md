@@ -1,34 +1,10 @@
 # HARDMAG: fila de posts
 
-Atualizado sábado, 19/12, 07:08 (hora de Lisboa). Cada post é escrito, revisado pelo editor-chefe, renderizado e testado na API do Instagram até 2 dias antes do horário. No horário, só é publicado.
+Atualizado sábado, 19/12, 09:14 (hora de Lisboa). Cada post é escrito, revisado pelo editor-chefe, renderizado e testado na API do Instagram até 2 dias antes do horário. No horário, só é publicado.
 
-**Prontos:** 3 · **Horários ainda sem post (próximas 24 h):** sábado, 19/12, 19:36 Cena, sábado, 19/12, 22:37 Noite, domingo, 20/12, 08:41 Notícias PT, domingo, 20/12, 12:06 Almoço, domingo, 20/12, 15:02 Artistas, domingo, 20/12, 19:36 Cena, domingo, 20/12, 22:37 Noite
+**Prontos:** 2 · **Horários ainda sem post (próximas 24 h):** sábado, 19/12, 19:36 Cena, sábado, 19/12, 22:37 Noite, domingo, 20/12, 08:41 Notícias PT, domingo, 20/12, 12:06 Almoço, domingo, 20/12, 15:02 Artistas, domingo, 20/12, 19:36 Cena, domingo, 20/12, 22:37 Noite
 
 ## Próximos
-### sábado, 19/12, 08:54 · Notícias PT · ✅ pronto
-**Warehouse Project turns 20 with free Cox stream** (news)
-
-<img src="https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-12-19/2026-12-19-warehouse-project-turns-20-with-free-cox-stream-1.jpg" width="260"> <img src="https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-12-19/2026-12-19-warehouse-project-turns-20-with-free-cox-stream-2.jpg" width="130"> <img src="https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-12-19/2026-12-19-warehouse-project-turns-20-with-free-cox-stream-3.jpg" width="130"> <img src="https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-12-19/2026-12-19-warehouse-project-turns-20-with-free-cox-stream-4.jpg" width="130"> <img src="https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-12-19/2026-12-19-warehouse-project-turns-20-with-free-cox-stream-5.jpg" width="130">
-
-<details><summary>Legenda</summary>
-
-```
-@carlcoxofficial, @stroxler and 2manydjs, live and free from Manchester tonight.
-
-Apple Music Club Radio streams The Warehouse Project's 20th-anniversary night on 19 December from 19:00 GMT, which is Lisbon time, with no subscription needed.
-
-Our take: Cox at 01:30 is a better reason to stay in than most Saturday lineups give for going out.
-
-Full story → hardmag.pt (link in bio)
-
-Source and photo: EDMTunes
-
-#carlcox #warehouseproject #sethtroxler #2manydjs #housemusic #techno
-```
-</details>
-
-Verificado: caption ok (480 chars, 6 hashtags, 2 mentions) · 5 slide(s) online · video online · story online · website article ok · Instagram accepted the post (with motion cover) · Instagram accepted the story
-
 ### sábado, 19/12, 11:57 · Almoço · ✅ pronto
 **Cocoon debuts at HEMKADE with Mochakk, Väth** (news)
 
@@ -81,6 +57,30 @@ Verificado: caption ok (517 chars, 5 hashtags, 1 mentions) · 5 slide(s) online 
 
 
 ## Recentes
+### sábado, 19/12, 08:54 · Notícias PT · 📤 publicado
+**Warehouse Project turns 20 with free Cox stream** (news)
+
+<img src="https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-12-19/2026-12-19-warehouse-project-turns-20-with-free-cox-stream-1.jpg" width="260"> <img src="https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-12-19/2026-12-19-warehouse-project-turns-20-with-free-cox-stream-2.jpg" width="130"> <img src="https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-12-19/2026-12-19-warehouse-project-turns-20-with-free-cox-stream-3.jpg" width="130"> <img src="https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-12-19/2026-12-19-warehouse-project-turns-20-with-free-cox-stream-4.jpg" width="130"> <img src="https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-12-19/2026-12-19-warehouse-project-turns-20-with-free-cox-stream-5.jpg" width="130">
+
+<details><summary>Legenda</summary>
+
+```
+@carlcoxofficial, @stroxler and 2manydjs, live and free from Manchester tonight.
+
+Apple Music Club Radio streams The Warehouse Project's 20th-anniversary night on 19 December from 19:00 GMT, which is Lisbon time, with no subscription needed.
+
+Our take: Cox at 01:30 is a better reason to stay in than most Saturday lineups give for going out.
+
+Full story → hardmag.pt (link in bio)
+
+Source and photo: EDMTunes
+
+#carlcox #warehouseproject #sethtroxler #2manydjs #housemusic #techno
+```
+</details>
+
+Verificado: caption ok (480 chars, 6 hashtags, 2 mentions) · 5 slide(s) online · video online · story online · website article ok · Instagram accepted the post (with motion cover) · Instagram accepted the story · [ver no Instagram](https://www.instagram.com/hardmag.news/)
+
 ### sexta, 18/12, 22:33 · Noite · 📤 publicado
 **Fylhas do Dragão take NYE to Passos Manuel** (news)
 
@@ -248,28 +248,4 @@ Source and photo: @crackmagazine
 </details>
 
 Verificado: caption ok (465 chars, 5 hashtags, 1 mentions) · 2 slide(s) online · video online · story online · website article ok · Instagram accepted the post (with motion cover) · Instagram accepted the story · [ver no Instagram](https://www.instagram.com/hardmag.news/)
-
-### quinta, 17/12, 14:52 · Artistas · 📤 publicado
-**Train drivers halt CP on New Year's Eve** (news)
-
-<img src="https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-12-17/2026-12-17-train-drivers-halt-cp-on-new-years-eve-1.jpg" width="260"> <img src="https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-12-17/2026-12-17-train-drivers-halt-cp-on-new-years-eve-2.jpg" width="130"> <img src="https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-12-17/2026-12-17-train-drivers-halt-cp-on-new-years-eve-3.jpg" width="130"> <img src="https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-12-17/2026-12-17-train-drivers-halt-cp-on-new-years-eve-4.jpg" width="130"> <img src="https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-12-17/2026-12-17-train-drivers-halt-cp-on-new-years-eve-5.jpg" width="130">
-
-<details><summary>Legenda</summary>
-
-```
-CP train drivers stop from 20:00 on 31 December to 06:00 on 1 January: the whole party night.
-
-SMAQ's strike run starts today with Alfa Pendular and Intercidades disruption and a full stoppage on Friday 18. The CES has set minimum services only for Friday, so none for NYE so far.
-
-Our take: If your NYE ends with a CP train home, change the plan: stay near the club or sort a lift.
-
-Full story → hardmag.pt (link in bio)
-
-Source and photo: Jornal Económico (com Lusa)
-
-#lisbon #porto #newyearseve #nightlife #portugal
-```
-</details>
-
-Verificado: caption ok (518 chars, 5 hashtags, 0 mentions) · 5 slide(s) online · video online · story online · website article ok · Instagram accepted the post (with motion cover) · Instagram accepted the story · [ver no Instagram](https://www.instagram.com/hardmag.news/)
 
