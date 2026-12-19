@@ -1,7 +1,16 @@
 {
-  "lastRun": "2026-12-19T04:36:12.850Z",
-  "trends": "celtics - jazz (200+), openai (100+), polo aquático feminino (500+), pobreza (200+), maria botelho moniz (1000+), chave euromilhões (1000+), luigi mangione (100+), 2030 (1000+), sergio ramos (500+), mpox (500+)",
+  "lastRun": "2026-12-19T09:56:09.724Z",
+  "trends": "portugueses (100+), automóvel (1000+), sri lanka vs india (200+), almada (100+), militar (100+), sindicato nacional da polícia (100+), catarina furtado (500+), google deepmind (200+), marco silva (500+), luís montenegro (200+)",
   "stories": [
+    {
+      "title": "Sexta-feira farta: Real GUNS, Sickonce, The Underachievers e EMMVR",
+      "url": "https://www.rimasebatidas.pt/sexta-feira-farta-real-guns-sickonce-the-underachievers-e-emmvr/",
+      "source": "Rimas e Batidas",
+      "published": "2026-12-18T15:22:34.000Z",
+      "summary": "Rimas e Batidas' Friday release roundup highlights Juntar as Peças by Portuguese producer Sickonce (Rafael Correia, also DJ Gijoe), which compiles more than 25 years of work with about twenty guests. It comes as a triple edition: two vinyl records plus a digital version with seven extra instrumentals, with hip hop that 'talks with electronics and jazz'. The roundup also covers new releases from Real GUNS, The Underachievers and EMMVR.",
+      "portugal": true,
+      "image": "https://www.rimasebatidas.pt/wp-content/uploads/2026/12/real-guns.jpeg"
+    },
     {
       "title": "Stone Techno 2027: Line-up bekanntgegeben",
       "url": "https://groove.de/2026/12/18/stone-techno-2027-line-up-gedroppt/",
@@ -30,15 +39,6 @@
       "image": "https://groove.de/wp-content/uploads/2026/12/martin-768x404-1.webp"
     },
     {
-      "title": "Junior Sanchez shares cancer diagnosis",
-      "url": "https://ra.co/news/86621",
-      "source": "Resident Advisor",
-      "published": "2026-12-18T09:30:00",
-      "summary": "Junior Sanchez, a house DJ and producer from New Jersey, said in a 17 December Instagram post that he has been diagnosed with vocal cord cancer. He is stepping away from music to focus on treatment, healing and his family, and hopes to return to creative work when his health allows. He called the diagnosis \"a chapter in my story, not the definition of it.\"",
-      "portugal": false,
-      "image": "https://static.ra.co/images/news/2026/juniorsanchez.png"
-    },
-    {
       "title": "Dek bass mini-documentary to premiere at Sundance Film Festival",
       "url": "https://ra.co/news/86618",
       "source": "Resident Advisor",
@@ -46,15 +46,6 @@
       "summary": "LOUD, a short documentary about dek bass and West Bengal's sound-clash culture by Swedish filmmakers Balder Ljunggren and Joel Viksten Abrahamsson, premieres at Sundance on 22 January, with online access. Its European debut is at the Gothenburg Film Festival on 31 January. RA ranked dek bass as its top sound of 2026.",
       "portugal": false,
       "image": "https://static.ra.co/images/news/2026/mixcollage-17-dec-2026-02-43-pm-55.jpg"
-    },
-    {
-      "title": "Listen to Kaytranada's remix of Madonna's 'School'",
-      "url": "https://ra.co/news/86622",
-      "source": "Resident Advisor",
-      "published": "2026-12-18T09:15:00",
-      "summary": "Warner Records released Kaytranada's remix of Madonna's 'School' on 18 December, after a few days of teasers on social media. The original is from Confessions II, Madonna's follow-up to Confessions On A Dance Floor, which has five Grammy nominations. Kaytranada recently released his fifth album, Ain't No Damn Way!.",
-      "portugal": false,
-      "image": "https://static.ra.co/images/news/2026/madkaytr.png"
     },
     {
       "title": "Mochakk, Sven Väth to Headline Cocoon's HEMKADE Debut",
@@ -93,15 +84,6 @@
       "image": "https://www.edmtunes.com/wp-content/uploads/2026/12/paavo.jpg"
     },
     {
-      "title": "Sexta-feira farta: Real GUNS, Sickonce, The Underachievers e EMMVR",
-      "url": "https://www.rimasebatidas.pt/sexta-feira-farta-real-guns-sickonce-the-underachievers-e-emmvr/",
-      "source": "Rimas e Batidas",
-      "published": "2026-12-18T15:22:34.000Z",
-      "summary": "Portuguese producer Sickonce (Rafael Correia, also known as DJ Gijoe) has released 'Juntar as Peças', an album drawing on more than 25 years of work that mixes hip hop, electronic music and jazz, with about twenty guests. It comes as a triple edition with two vinyl records, each with its own Emmy Curl cover and an exclusive instrumental, and the digital version adds seven more instrumentals. The same roundup covers new releases from Real GUNS, The Underachievers and EMMVR.",
-      "portugal": true,
-      "image": "https://www.rimasebatidas.pt/wp-content/uploads/2026/12/real-guns.jpeg"
-    },
-    {
       "title": "Fylhas do Dragão organizam passagem de ano no Passos Manuel com DJ Lynce, Briana The Gemini ou Rabiosa",
       "url": "https://www.rimasebatidas.pt/fylhas-do-dragao-organizam-passagem-de-ano-no-passos-manuel-com-dj-lynce-briana-the-gemini-ou-rabiosa/",
       "source": "Rimas e Batidas",
@@ -109,15 +91,6 @@
       "summary": "Fylhas do Dragão is a queer party collective from Porto that started in 2023 and mixes techno with guaracha, baile funk, dembow and brega. It runs the New Year's night at Passos Manuel in Porto, starting after midnight on 1 January 2027. Residents Kenai, Onio, DJ Giovanna and Caliente Isa play with guests DJ Lynce (Porto, who released a live cassette on Príncipe in 2024), Briana The Gemini (Lisbon-born, Barcelona-based, founder of the Ninfekta label) and lian:e & LADRA of Lisbon's Rabiosa. There are only 100 tickets, at €15 on Shotgun.",
       "portugal": true,
       "image": "https://www.rimasebatidas.pt/wp-content/uploads/2026/12/WhatsApp-Image-2026-12-15-at-12.12.28.jpeg"
-    },
-    {
-      "title": "The first authorised Aphex Twin biography arrives in 2027",
-      "url": "https://weraveyou.com/2026/12/aphex-twin-authorised-biography-john-doran-2027/",
-      "source": "We Rave You",
-      "published": "2026-12-18T07:09:41.000Z",
-      "summary": "John Doran, co-founder of The Quietus, wrote 'Selected Ambient Words: Aphex Twin and the Portal to Acid Cornwall', the first biography of Richard D. James approved by James and Warp Records. Astra House publishes it in September 2027, and Waterstones lists a 352-page paperback for 9 September 2027. The book covers the influence of Detroit techno, Chicago house and cheap gear on British bedroom producers, along with Cornish folklore and 101 West Country locations tied to his music.",
-      "portugal": false,
-      "image": "https://weraveyou.com/wp-content/uploads/2026/07/Aphex-Twin.jpg"
     },
     {
       "title": "Madonna takes KAYTRANADA to 'School' on new remix: Listen",
