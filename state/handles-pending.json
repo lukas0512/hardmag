@@ -1,24 +1,5 @@
 [
   {
-    "name": "Sonus Festival",
-    "at": "2026-11-22T13:41:56.879Z"
-  },
-  {
-    "name": "Ushuaïa Ibiza",
-    "guess": "ushuaiaibiza",
-    "at": "2026-11-22T13:41:56.879Z"
-  },
-  {
-    "name": "Armada Music",
-    "guess": "armadamusic",
-    "at": "2026-11-22T13:41:56.879Z"
-  },
-  {
-    "name": "Armin van Buuren",
-    "guess": "arminvanbuuren",
-    "at": "2026-11-22T13:41:56.879Z"
-  },
-  {
     "name": "UNUM Festival",
     "at": "2026-11-23T09:53:27.119Z"
   },
@@ -1225,5 +1206,23 @@
   {
     "name": "Rabiosa",
     "at": "2026-12-18T14:52:26.827Z"
+  },
+  {
+    "name": "The Warehouse Project",
+    "guess": "whp_mcr",
+    "at": "2026-12-19T01:26:30.412Z"
+  },
+  {
+    "name": "2manydjs",
+    "at": "2026-12-19T01:26:30.412Z"
+  },
+  {
+    "name": "Chloe Caillet",
+    "at": "2026-12-19T01:26:30.413Z"
+  },
+  {
+    "name": "Apple Music",
+    "guess": "applemusic",
+    "at": "2026-12-19T01:26:30.413Z"
   }
 ]

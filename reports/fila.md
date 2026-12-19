@@ -1,11 +1,34 @@
 # HARDMAG: fila de posts
 
-Atualizado sexta, 18/12, 22:51 (hora de Lisboa). Cada post é escrito, revisado pelo editor-chefe, renderizado e testado na API do Instagram até 2 dias antes do horário. No horário, só é publicado.
+Atualizado sábado, 19/12, 01:27 (hora de Lisboa). Cada post é escrito, revisado pelo editor-chefe, renderizado e testado na API do Instagram até 2 dias antes do horário. No horário, só é publicado.
 
-**Prontos:** 0 · **Horários ainda sem post (próximas 24 h):** sábado, 19/12, 08:54 Notícias PT, sábado, 19/12, 11:57 Almoço, sábado, 19/12, 14:41 Artistas, sábado, 19/12, 19:36 Cena, sábado, 19/12, 22:37 Noite
+**Prontos:** 1 · **Horários ainda sem post (próximas 24 h):** sábado, 19/12, 11:57 Almoço, sábado, 19/12, 14:41 Artistas, sábado, 19/12, 19:36 Cena, sábado, 19/12, 22:37 Noite, domingo, 20/12, 08:41 Notícias PT, domingo, 20/12, 12:06 Almoço, domingo, 20/12, 15:02 Artistas, domingo, 20/12, 19:36 Cena, domingo, 20/12, 22:37 Noite
 
 ## Próximos
-_Nada na fila agora._
+### sábado, 19/12, 08:54 · Notícias PT · ✅ pronto
+**Warehouse Project turns 20 with free Cox stream** (news)
+
+<img src="https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-12-19/2026-12-19-warehouse-project-turns-20-with-free-cox-stream-1.jpg" width="260"> <img src="https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-12-19/2026-12-19-warehouse-project-turns-20-with-free-cox-stream-2.jpg" width="130"> <img src="https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-12-19/2026-12-19-warehouse-project-turns-20-with-free-cox-stream-3.jpg" width="130"> <img src="https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-12-19/2026-12-19-warehouse-project-turns-20-with-free-cox-stream-4.jpg" width="130"> <img src="https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-12-19/2026-12-19-warehouse-project-turns-20-with-free-cox-stream-5.jpg" width="130">
+
+<details><summary>Legenda</summary>
+
+```
+@carlcoxofficial, @stroxler and 2manydjs, live and free from Manchester tonight.
+
+Apple Music Club Radio streams The Warehouse Project's 20th-anniversary night on 19 December from 19:00 GMT, which is Lisbon time, with no subscription needed.
+
+Our take: Cox at 01:30 is a better reason to stay in than most Saturday lineups give for going out.
+
+Full story → hardmag.pt (link in bio)
+
+Source and photo: EDMTunes
+
+#carlcox #warehouseproject #sethtroxler #2manydjs #housemusic #techno
+```
+</details>
+
+Verificado: caption ok (480 chars, 6 hashtags, 2 mentions) · 5 slide(s) online · video online · story online · website article ok · Instagram accepted the post (with motion cover) · Instagram accepted the story
+
 
 ## Recentes
 ### sexta, 18/12, 22:33 · Noite · 📤 publicado
