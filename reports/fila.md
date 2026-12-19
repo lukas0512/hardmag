@@ -1,11 +1,14 @@
 # HARDMAG: fila de posts
 
-Atualizado sábado, 19/12, 19:48 (hora de Lisboa). Cada post é escrito, revisado pelo editor-chefe, renderizado e testado na API do Instagram até 2 dias antes do horário. No horário, só é publicado.
+Atualizado sábado, 19/12, 22:54 (hora de Lisboa). Cada post é escrito, revisado pelo editor-chefe, renderizado e testado na API do Instagram até 2 dias antes do horário. No horário, só é publicado.
 
-**Prontos:** 1 · **Horários ainda sem post (próximas 24 h):** domingo, 20/12, 08:41 Notícias PT, domingo, 20/12, 12:06 Almoço, domingo, 20/12, 15:02 Artistas, domingo, 20/12, 19:36 Cena, domingo, 20/12, 22:37 Noite
+**Prontos:** 0 · **Horários ainda sem post (próximas 24 h):** domingo, 20/12, 08:41 Notícias PT, domingo, 20/12, 12:06 Almoço, domingo, 20/12, 15:02 Artistas, domingo, 20/12, 19:36 Cena, domingo, 20/12, 22:37 Noite
 
 ## Próximos
-### sábado, 19/12, 22:37 · Noite · ✅ pronto
+_Nada na fila agora._
+
+## Recentes
+### sábado, 19/12, 22:37 · Noite · 📤 publicado
 **What time should the club close?** (poll)
 
 <img src="https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-12-19/2026-12-19-poll-ideal-closing-time-1.jpg" width="260">
@@ -27,10 +30,8 @@ D: When the DJ stops
 ```
 </details>
 
-Verificado: caption ok (541 chars, 6 hashtags, 0 mentions) · 1 slide(s) online · story online · website article ok · Instagram accepted the post · Instagram accepted the story
+Verificado: caption ok (541 chars, 6 hashtags, 0 mentions) · 1 slide(s) online · story online · website article ok · Instagram accepted the post · Instagram accepted the story · [ver no Instagram](https://www.instagram.com/hardmag.news/)
 
-
-## Recentes
 ### sábado, 19/12, 19:36 · Cena · 📤 publicado
 **Diego Miranda takes Ericeira to Ibiza's Ushuaia** (spotlight)
 
@@ -199,29 +200,4 @@ Source and photo: Rave Jungle
 </details>
 
 Verificado: caption ok (554 chars, 6 hashtags, 0 mentions) · 3 slide(s) online · video online · story online · website article ok · Instagram accepted the post (with motion cover) · Instagram accepted the story · [ver no Instagram](https://www.instagram.com/hardmag.news/)
-
-### sexta, 18/12, 12:31 · Almoço · 📤 publicado
-**Klubnacht ID logs 4,885 Berghain tracks** (news)
-
-<img src="https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-12-18/2026-12-18-klubnacht-id-logs-4885-berghain-tracks-1.jpg" width="260"> <img src="https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-12-18/2026-12-18-klubnacht-id-logs-4885-berghain-tracks-2.jpg" width="130">
-
-<details><summary>Legenda</summary>
-
-```
-The typical logged track on Berghain's main floor is two years old. At Panorama Bar, sixteen.
-
-Klubnacht ID, an independent fan site, has logged 4,885 tracks from 220 Klubnacht nights since August 2022. 89% surfaced only once.
-
-Our take: A fan-built ID archive is a gift to every digger, and Lisbon's and Porto's clubs deserve one of their own.
-
-Full story → hardmag.pt (link in bio)
-
-Source: Resident Advisor
-📸 Arne Müseler, CC BY-SA 3.0 de, via Wikimedia Commons
-
-#berghain #panoramabar #klubnachtid #trackid #techno #lenfaki
-```
-</details>
-
-Verificado: caption ok (528 chars, 6 hashtags, 0 mentions) · 2 slide(s) online · video online · story online · website article ok · Instagram accepted the post (with motion cover) · Instagram accepted the story · [ver no Instagram](https://www.instagram.com/hardmag.news/)
 
