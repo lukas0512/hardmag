@@ -1,8 +1,8 @@
 # HARDMAG: fila de posts
 
-Atualizado sábado, 19/12, 14:54 (hora de Lisboa). Cada post é escrito, revisado pelo editor-chefe, renderizado e testado na API do Instagram até 2 dias antes do horário. No horário, só é publicado.
+Atualizado sábado, 19/12, 15:04 (hora de Lisboa). Cada post é escrito, revisado pelo editor-chefe, renderizado e testado na API do Instagram até 2 dias antes do horário. No horário, só é publicado.
 
-**Prontos:** 1 · **Horários ainda sem post (próximas 24 h):** sábado, 19/12, 22:37 Noite, domingo, 20/12, 08:41 Notícias PT, domingo, 20/12, 12:06 Almoço, domingo, 20/12, 15:02 Artistas, domingo, 20/12, 19:36 Cena, domingo, 20/12, 22:37 Noite
+**Prontos:** 2 · **Horários ainda sem post (próximas 24 h):** domingo, 20/12, 08:41 Notícias PT, domingo, 20/12, 12:06 Almoço, domingo, 20/12, 15:02 Artistas, domingo, 20/12, 19:36 Cena, domingo, 20/12, 22:37 Noite
 
 ## Próximos
 ### sábado, 19/12, 19:36 · Cena · ✅ pronto
@@ -28,6 +28,30 @@ Full story → hardmag.pt (link in bio)
 </details>
 
 Verificado: caption ok (560 chars, 6 hashtags, 1 mentions) · 4 slide(s) online · video online · story online · website article ok · Instagram accepted the post (with motion cover) · Instagram accepted the story
+
+### sábado, 19/12, 22:37 · Noite · ✅ pronto
+**What time should the club close?** (poll)
+
+<img src="https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-12-19/2026-12-19-poll-ideal-closing-time-1.jpg" width="260">
+
+<details><summary>Legenda</summary>
+
+```
+It's almost the winter solstice, and sunrise in Lisbon is close to 8am. Close at 6 and you walk out into the dark. Stay past 8 and you leave in daylight.
+
+The case for close early: A shorter night keeps the room packed and the energy peaking, and you're home before your whole Sunday is gone.
+The case for go past sunrise: The deepest hours come after 6am, when the room thins out and only the people who really came to dance are left.
+
+A: 4am
+B: 6am
+C: After sunrise
+D: When the DJ stops
+
+#hardmag #lisbon #porto #clubculture #techno #house
+```
+</details>
+
+Verificado: caption ok (541 chars, 6 hashtags, 0 mentions) · 1 slide(s) online · story online · website article ok · Instagram accepted the post · Instagram accepted the story
 
 
 ## Recentes
