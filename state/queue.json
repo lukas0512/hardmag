@@ -5696,5 +5696,94 @@
     "previewAt": "2026-12-19T01:28:22.252Z",
     "board": "new",
     "refreshTried": "2026-12-19T04:12:33.036Z"
+  },
+  {
+    "key": "2026-12-19-pt-midday",
+    "day": "2026-12-19",
+    "slot": "pt-midday",
+    "at": "2026-12-19T11:57:00.000Z",
+    "status": "ready",
+    "preparedAt": "2026-12-19T04:44:31.248Z",
+    "headline": "Cocoon debuts at HEMKADE with Mochakk, Väth",
+    "kind": "news",
+    "urls": [
+      "https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-12-19/2026-12-19-cocoon-debuts-at-hemkade-with-mochakk-vath-1.jpg",
+      "https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-12-19/2026-12-19-cocoon-debuts-at-hemkade-with-mochakk-vath-2.jpg",
+      "https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-12-19/2026-12-19-cocoon-debuts-at-hemkade-with-mochakk-vath-3.jpg",
+      "https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-12-19/2026-12-19-cocoon-debuts-at-hemkade-with-mochakk-vath-4.jpg",
+      "https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-12-19/2026-12-19-cocoon-debuts-at-hemkade-with-mochakk-vath-5.jpg"
+    ],
+    "videoUrl": "https://cdn.jsdelivr.net/gh/lukas0512/hardmag@media/media/2026-12-19/2026-12-19-cocoon-debuts-at-hemkade-with-mochakk-vath-1.mp4",
+    "storyUrl": "https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-12-19/2026-12-19-cocoon-debuts-at-hemkade-with-mochakk-vath-story.jpg",
+    "caption": "Sven Väth founded Cocoon; Mochakk has never played one, until now.\n\nCocoon makes its HEMKADE debut in Zaandam, just outside Amsterdam, on March 6, 2027: a full daytime edition headlined by Mochakk and Sven Väth, with Benny Rodrigues and Dana Ruh also on the bill.\n\nOur take: Putting Cocoon's founder next to tech house's breakout star on one daytime bill is a pairing Lisbon promoters should copy.\n\nFull story → hardmag.pt (link in bio)\n\nSource and photo: EDMTunes\n\n#cocoon #svenvath #mochakk #hemkade #techhouse #techno",
+    "handles": [],
+    "article": {
+      "slug": "2026-12-19-cocoon-debuts-at-hemkade-with-mochakk-vath",
+      "kicker": "LINEUP",
+      "headline": "Cocoon debuts at HEMKADE with Mochakk, Väth",
+      "highlight": [
+        "Cocoon"
+      ],
+      "standfirst": "Mochakk and Sven Väth headline Cocoon's first HEMKADE date, a full daytime edition near Amsterdam on March 6, 2027.",
+      "body": [
+        "Cocoon is heading to HEMKADE for the first time, with a lineup that pairs two eras of dance music. Sven Väth, who founded the brand, headlines a full daytime edition at the venue in Zaandam, just outside Amsterdam, on March 6, 2027, alongside Brazilian DJ and producer Mochakk. Benny Rodrigues and Dana Ruh complete the lineup.",
+        "For Mochakk, it's a double first: his first Cocoon event and his first time playing HEMKADE. Over the past few years he has built a big following with house and tech house sets, and that has put him on festival and club bills around the world. Now he shares one with a figure who helped define the sound he plays.",
+        "Across the day, the four artists will move between house, tech house and techno, so the event won't stick to a single style. Cocoon's history runs alongside the growth of club culture itself, from its long Ibiza residency to parties around the world, and Zaandam now joins the list of places it has visited.",
+        "The party is part of HEMKADE Presents, the venue's in-house series. Through it, HEMKADE is starting to book its own programme instead of only hosting outside promoters. The family-run venue has been operating since 1994. A major renovation in 2023 expanded it to more than 5,000 square metres, with four indoor spaces and outdoor areas along the water.",
+        "Past events there include Boiler Room, Music On, ANTS and Intercell, plus sets from Marco Carola, KI/KI, ANOTR, Job Jobse and Sara Landry. Cocoon gives the in-house series an established partner as HEMKADE plans its 2027 calendar, and it gives Cocoon a new venue outside the cities it usually visits."
+      ],
+      "source": "EDMTunes",
+      "sourceUrl": "https://www.edmtunes.com/2026/12/18/mochakk-sven-vath-to-headline-cocoon-s-hemkade-debut/",
+      "image": "https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-12-19/2026-12-19-cocoon-debuts-at-hemkade-with-mochakk-vath-photo1.jpg",
+      "hashtags": [
+        "cocoon",
+        "svenvath",
+        "mochakk",
+        "hemkade",
+        "techhouse",
+        "techno"
+      ],
+      "issue": 132,
+      "points": [
+        {
+          "title": "HEMKADE Presents",
+          "text": "The date is part of the venue's in-house series. HEMKADE wants to book its own nights, not just host outside promoters."
+        },
+        {
+          "title": "5,000+ square metres",
+          "text": "Family-run and operating since 1994, the Zaandam venue grew to over 5,000 m² in a 2023 renovation: four indoor rooms plus waterside outdoor areas."
+        },
+        {
+          "title": "Track record",
+          "text": "Boiler Room, Music On and ANTS have all held events there, plus sets from Marco Carola, ANOTR and Sara Landry."
+        }
+      ],
+      "beat": "club",
+      "heat": 5,
+      "quality": {
+        "interest": 6,
+        "accuracy": 9,
+        "hook": 7
+      },
+      "slot": "pt-midday"
+    },
+    "posted": {
+      "id": "4fc629ba3f0a",
+      "url": "https://www.edmtunes.com/2026/12/18/mochakk-sven-vath-to-headline-cocoon-s-hemkade-debut/",
+      "title": "Mochakk, Sven Väth to Headline Cocoon's HEMKADE Debut",
+      "headline": "Cocoon debuts at HEMKADE with Mochakk, Väth",
+      "source": "EDMTunes",
+      "slug": "2026-12-19-cocoon-debuts-at-hemkade-with-mochakk-vath"
+    },
+    "storyAt": "2026-12-18T14:59:19.000Z",
+    "checks": [
+      "caption ok (520 chars, 6 hashtags, 0 mentions)",
+      "5 slide(s) online",
+      "video online",
+      "story online",
+      "website article ok",
+      "Instagram accepted the post (with motion cover)",
+      "Instagram accepted the story"
+    ]
   }
 ]

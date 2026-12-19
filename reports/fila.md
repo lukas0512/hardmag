@@ -1,8 +1,8 @@
 # HARDMAG: fila de posts
 
-Atualizado sábado, 19/12, 01:27 (hora de Lisboa). Cada post é escrito, revisado pelo editor-chefe, renderizado e testado na API do Instagram até 2 dias antes do horário. No horário, só é publicado.
+Atualizado sábado, 19/12, 04:45 (hora de Lisboa). Cada post é escrito, revisado pelo editor-chefe, renderizado e testado na API do Instagram até 2 dias antes do horário. No horário, só é publicado.
 
-**Prontos:** 1 · **Horários ainda sem post (próximas 24 h):** sábado, 19/12, 11:57 Almoço, sábado, 19/12, 14:41 Artistas, sábado, 19/12, 19:36 Cena, sábado, 19/12, 22:37 Noite, domingo, 20/12, 08:41 Notícias PT, domingo, 20/12, 12:06 Almoço, domingo, 20/12, 15:02 Artistas, domingo, 20/12, 19:36 Cena, domingo, 20/12, 22:37 Noite
+**Prontos:** 2 · **Horários ainda sem post (próximas 24 h):** sábado, 19/12, 14:41 Artistas, sábado, 19/12, 19:36 Cena, sábado, 19/12, 22:37 Noite, domingo, 20/12, 08:41 Notícias PT, domingo, 20/12, 12:06 Almoço, domingo, 20/12, 15:02 Artistas, domingo, 20/12, 19:36 Cena, domingo, 20/12, 22:37 Noite
 
 ## Próximos
 ### sábado, 19/12, 08:54 · Notícias PT · ✅ pronto
@@ -28,6 +28,30 @@ Source and photo: EDMTunes
 </details>
 
 Verificado: caption ok (480 chars, 6 hashtags, 2 mentions) · 5 slide(s) online · video online · story online · website article ok · Instagram accepted the post (with motion cover) · Instagram accepted the story
+
+### sábado, 19/12, 11:57 · Almoço · ✅ pronto
+**Cocoon debuts at HEMKADE with Mochakk, Väth** (news)
+
+<img src="https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-12-19/2026-12-19-cocoon-debuts-at-hemkade-with-mochakk-vath-1.jpg" width="260"> <img src="https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-12-19/2026-12-19-cocoon-debuts-at-hemkade-with-mochakk-vath-2.jpg" width="130"> <img src="https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-12-19/2026-12-19-cocoon-debuts-at-hemkade-with-mochakk-vath-3.jpg" width="130"> <img src="https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-12-19/2026-12-19-cocoon-debuts-at-hemkade-with-mochakk-vath-4.jpg" width="130"> <img src="https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-12-19/2026-12-19-cocoon-debuts-at-hemkade-with-mochakk-vath-5.jpg" width="130">
+
+<details><summary>Legenda</summary>
+
+```
+Sven Väth founded Cocoon; Mochakk has never played one, until now.
+
+Cocoon makes its HEMKADE debut in Zaandam, just outside Amsterdam, on March 6, 2027: a full daytime edition headlined by Mochakk and Sven Väth, with Benny Rodrigues and Dana Ruh also on the bill.
+
+Our take: Putting Cocoon's founder next to tech house's breakout star on one daytime bill is a pairing Lisbon promoters should copy.
+
+Full story → hardmag.pt (link in bio)
+
+Source and photo: EDMTunes
+
+#cocoon #svenvath #mochakk #hemkade #techhouse #techno
+```
+</details>
+
+Verificado: caption ok (520 chars, 6 hashtags, 0 mentions) · 5 slide(s) online · video online · story online · website article ok · Instagram accepted the post (with motion cover) · Instagram accepted the story
 
 
 ## Recentes
