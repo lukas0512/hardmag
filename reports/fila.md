@@ -1,34 +1,10 @@
 # HARDMAG: fila de posts
 
-Atualizado sábado, 19/12, 15:04 (hora de Lisboa). Cada post é escrito, revisado pelo editor-chefe, renderizado e testado na API do Instagram até 2 dias antes do horário. No horário, só é publicado.
+Atualizado sábado, 19/12, 19:48 (hora de Lisboa). Cada post é escrito, revisado pelo editor-chefe, renderizado e testado na API do Instagram até 2 dias antes do horário. No horário, só é publicado.
 
-**Prontos:** 2 · **Horários ainda sem post (próximas 24 h):** domingo, 20/12, 08:41 Notícias PT, domingo, 20/12, 12:06 Almoço, domingo, 20/12, 15:02 Artistas, domingo, 20/12, 19:36 Cena, domingo, 20/12, 22:37 Noite
+**Prontos:** 1 · **Horários ainda sem post (próximas 24 h):** domingo, 20/12, 08:41 Notícias PT, domingo, 20/12, 12:06 Almoço, domingo, 20/12, 15:02 Artistas, domingo, 20/12, 19:36 Cena, domingo, 20/12, 22:37 Noite
 
 ## Próximos
-### sábado, 19/12, 19:36 · Cena · ✅ pronto
-**Diego Miranda takes Ericeira to Ibiza's Ushuaia** (spotlight)
-
-<img src="https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-12-19/2026-12-19-diego-miranda-takes-ericeira-to-ibizas-ushuaia-1.jpg" width="260"> <img src="https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-12-19/2026-12-19-diego-miranda-takes-ericeira-to-ibizas-ushuaia-2.jpg" width="130"> <img src="https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-12-19/2026-12-19-diego-miranda-takes-ericeira-to-ibizas-ushuaia-3.jpg" width="130"> <img src="https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-12-19/2026-12-19-diego-miranda-takes-ericeira-to-ibizas-ushuaia-4.jpg" width="130">
-
-<details><summary>Legenda</summary>
-
-```
-By summer 2011, a DJ from Ericeira was a regular in the Ushuaia booth in Ibiza.
-
-@djdiegomiranda broke out internationally with "Ibiza for Dreams" in 2009 and has played Creamfields, Sensation White, Rock in Rio and MTV Shakedown. In 2011, MTV nominated him for Best Portuguese Act.
-
-Our take: Love the sound or not, Miranda proved an Ericeira DJ could hold an Ibiza booth and big festival stages.
-
-Full story → hardmag.pt (link in bio)
-
-📸 DjDiegoMiranda, CC BY-SA 3.0, via Wikimedia Commons
-
-#diegomiranda #portuguesedj #ericeira #ibiza #ushuaia #creamfields
-```
-</details>
-
-Verificado: caption ok (560 chars, 6 hashtags, 1 mentions) · 4 slide(s) online · video online · story online · website article ok · Instagram accepted the post (with motion cover) · Instagram accepted the story
-
 ### sábado, 19/12, 22:37 · Noite · ✅ pronto
 **What time should the club close?** (poll)
 
@@ -55,6 +31,30 @@ Verificado: caption ok (541 chars, 6 hashtags, 0 mentions) · 1 slide(s) online 
 
 
 ## Recentes
+### sábado, 19/12, 19:36 · Cena · 📤 publicado
+**Diego Miranda takes Ericeira to Ibiza's Ushuaia** (spotlight)
+
+<img src="https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-12-19/2026-12-19-diego-miranda-takes-ericeira-to-ibizas-ushuaia-1.jpg" width="260"> <img src="https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-12-19/2026-12-19-diego-miranda-takes-ericeira-to-ibizas-ushuaia-2.jpg" width="130"> <img src="https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-12-19/2026-12-19-diego-miranda-takes-ericeira-to-ibizas-ushuaia-3.jpg" width="130"> <img src="https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-12-19/2026-12-19-diego-miranda-takes-ericeira-to-ibizas-ushuaia-4.jpg" width="130">
+
+<details><summary>Legenda</summary>
+
+```
+By summer 2011, a DJ from Ericeira was a regular in the Ushuaia booth in Ibiza.
+
+@djdiegomiranda broke out internationally with "Ibiza for Dreams" in 2009 and has played Creamfields, Sensation White, Rock in Rio and MTV Shakedown. In 2011, MTV nominated him for Best Portuguese Act.
+
+Our take: Love the sound or not, Miranda proved an Ericeira DJ could hold an Ibiza booth and big festival stages.
+
+Full story → hardmag.pt (link in bio)
+
+📸 DjDiegoMiranda, CC BY-SA 3.0, via Wikimedia Commons
+
+#diegomiranda #portuguesedj #ericeira #ibiza #ushuaia #creamfields
+```
+</details>
+
+Verificado: caption ok (560 chars, 6 hashtags, 1 mentions) · 4 slide(s) online · video online · story online · website article ok · Instagram accepted the post (with motion cover) · Instagram accepted the story · [ver no Instagram](https://www.instagram.com/hardmag.news/)
+
 ### sábado, 19/12, 14:41 · Artistas · 📤 publicado
 **Stone Techno books Hauff, Stingray and 51 debuts** (news)
 
@@ -224,28 +224,4 @@ Source: Resident Advisor
 </details>
 
 Verificado: caption ok (528 chars, 6 hashtags, 0 mentions) · 2 slide(s) online · video online · story online · website article ok · Instagram accepted the post (with motion cover) · Instagram accepted the story · [ver no Instagram](https://www.instagram.com/hardmag.news/)
-
-### sexta, 18/12, 08:35 · Notícias PT · 📤 publicado
-**Gabber meets hauntology at Rotten Library Fest** (news)
-
-<img src="https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-12-18/2026-12-18-gabber-meets-hauntology-at-rotten-library-fest-1.jpg" width="260"> <img src="https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-12-18/2026-12-18-gabber-meets-hauntology-at-rotten-library-fest-2.jpg" width="130">
-
-<details><summary>Legenda</summary>
-
-```
-From gabber to hauntology, under one roof.
-
-Rotten \ Fresh and Russian Library join forces for Rotten Library Fest at Desterro.
-
-Our take: Putting gabber and hauntology on one bill is the kind of risk Portuguese clubbing should take more often.
-
-Full story → hardmag.pt (link in bio)
-
-Source and photo: @rimasebatidas
-
-#gabber #hauntology #desterro #rottenlibraryfest #clubculture
-```
-</details>
-
-Verificado: caption ok (380 chars, 5 hashtags, 1 mentions) · 2 slide(s) online · video online · story online · website article ok · Instagram accepted the post (with motion cover) · Instagram accepted the story · [ver no Instagram](https://www.instagram.com/hardmag.news/)
 
