@@ -1,8 +1,8 @@
 # HARDMAG: fila de posts
 
-Atualizado sábado, 19/12, 04:45 (hora de Lisboa). Cada post é escrito, revisado pelo editor-chefe, renderizado e testado na API do Instagram até 2 dias antes do horário. No horário, só é publicado.
+Atualizado sábado, 19/12, 07:08 (hora de Lisboa). Cada post é escrito, revisado pelo editor-chefe, renderizado e testado na API do Instagram até 2 dias antes do horário. No horário, só é publicado.
 
-**Prontos:** 2 · **Horários ainda sem post (próximas 24 h):** sábado, 19/12, 14:41 Artistas, sábado, 19/12, 19:36 Cena, sábado, 19/12, 22:37 Noite, domingo, 20/12, 08:41 Notícias PT, domingo, 20/12, 12:06 Almoço, domingo, 20/12, 15:02 Artistas, domingo, 20/12, 19:36 Cena, domingo, 20/12, 22:37 Noite
+**Prontos:** 3 · **Horários ainda sem post (próximas 24 h):** sábado, 19/12, 19:36 Cena, sábado, 19/12, 22:37 Noite, domingo, 20/12, 08:41 Notícias PT, domingo, 20/12, 12:06 Almoço, domingo, 20/12, 15:02 Artistas, domingo, 20/12, 19:36 Cena, domingo, 20/12, 22:37 Noite
 
 ## Próximos
 ### sábado, 19/12, 08:54 · Notícias PT · ✅ pronto
@@ -52,6 +52,32 @@ Source and photo: EDMTunes
 </details>
 
 Verificado: caption ok (520 chars, 6 hashtags, 0 mentions) · 5 slide(s) online · video online · story online · website article ok · Instagram accepted the post (with motion cover) · Instagram accepted the story
+
+### sábado, 19/12, 14:41 · Artistas · ✅ pronto
+**Stone Techno books Hauff, Stingray and 51 debuts** (news)
+
+<img src="https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-12-19/2026-12-19-stone-techno-books-hauff-stingray-and-51-debuts-1.jpg" width="260"> <img src="https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-12-19/2026-12-19-stone-techno-books-hauff-stingray-and-51-debuts-2.jpg" width="130"> <img src="https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-12-19/2026-12-19-stone-techno-books-hauff-stingray-and-51-debuts-3.jpg" width="130"> <img src="https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-12-19/2026-12-19-stone-techno-books-hauff-stingray-and-51-debuts-4.jpg" width="130"> <img src="https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-12-19/2026-12-19-stone-techno-books-hauff-stingray-and-51-debuts-5.jpg" width="130">
+
+<details><summary>Legenda</summary>
+
+```
+Stone Techno names its 2027 lineup: around 100 acts, 51 of them festival debuts.
+
+The festival returns to Zollverein in Essen from 9 to 11 July with Helena Hauff, DJ Stingray 313 and Luke Slater, plus Ben Klock among six floor curators. Daily capacity is capped for more room to dance.
+
+Our take: Selling fewer tickets to give dancers more room is the move Portuguese festivals should copy.
+
+@renewise
+
+Full story → hardmag.pt (link in bio)
+
+Source and photo: GROOVE
+
+#techno #stonetechno #zollverein #essen #benklock
+```
+</details>
+
+Verificado: caption ok (517 chars, 5 hashtags, 1 mentions) · 5 slide(s) online · video online · story online · website article ok · Instagram accepted the post (with motion cover) · Instagram accepted the story
 
 
 ## Recentes
