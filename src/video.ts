@@ -108,5 +108,8 @@ export function renderAnimation(slide: Slide, outDir: string, track?: Track, bea
 // The bitrate is capped: moving grain is expensive to encode and would triple the file for nothing the eye sees.
 export function renderReel(slide: Slide, outDir: string, secs: number, stillAt: number, wav?: string): Promise<{ video?: string; still: string }> {
   const audio = wav ? { input: ["-i", wav], output: ["-map", "1:a", "-c:a", "aac", "-b:a", "256k"] } : { input: [], output: ["-an"] };
-  return encodeAnimation(slide, outDir, secs, stillAt, audio, ["-maxrate", "9M", "-bufsize", "18M"]);
+  // And to a size: the file is hosted on GitHub behind jsDelivr, which serves nothing over 20 MB, and
+  // Instagram re-encodes every reel to about 3 Mbit/s anyway. 12 MB for a daily reel, 18 MB for the round-up.
+  const kbps = Math.min(9000, Math.floor(((secs <= 36 ? 12 : 18) * 8000) / secs) - 256);
+  return encodeAnimation(slide, outDir, secs, stillAt, audio, ["-maxrate", `${kbps}k`, "-bufsize", `${2 * kbps}k`]);
 }

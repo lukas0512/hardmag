@@ -6,13 +6,21 @@ import path from "node:path";
 import { ROOT } from "./config.ts";
 import type { Article } from "./articles.ts";
 import type { PostedEntry } from "./state.ts";
-import { buildContainer, buildStory } from "./publish.ts";
+import { buildContainer, buildStory, buildReel } from "./publish.ts";
 
 // Slot times in UTC (= Lisbon in winter). Each day gets its own random offset so posts don't land
 // at the exact same minute every day.
 // 5 posts a day (UTC = Lisbon winter time), plus the breaking-news radar.
-export const SLOT_TIMES: Record<string, string> = { "pt-news": "08:50", "pt-midday": "12:15", "pt-artists": "15:00", "pt-scene": "19:45", "pt-night": "22:30" };
+// Plus two reels (reel-slot.ts): pt-reel every day at the end of the afternoon (the day's strongest story,
+// narrated), and pt-week on Sunday morning (the week in club culture). 6 posts a day, 7 on Sundays.
+export const SLOT_TIMES: Record<string, string> = { "pt-news": "08:50", "pt-week": "10:40", "pt-midday": "12:15", "pt-artists": "15:00", "pt-reel": "17:40", "pt-scene": "19:45", "pt-night": "22:30" };
 export const SLOT_ORDER = Object.keys(SLOT_TIMES);
+// Slots that only exist on some weekdays (0 = Sunday).
+export const SLOT_DAYS: Record<string, number[]> = { "pt-week": [0] };
+export const REEL_SLOTS = ["pt-reel", "pt-week"];
+// A reel retells posts that are already out, so it is made late: 3 h before its time, the day's posts are known.
+export const REEL_AHEAD_H = 3;
+const onDay = (slot: string, day: string) => !SLOT_DAYS[slot] || SLOT_DAYS[slot].includes(new Date(`${day}T12:00:00Z`).getUTCDay());
 const OFFSET_MIN = 20; // ± minutes
 // How far ahead a slot is prepared. Short on purpose: we're a news channel and news must be under
 // 24 h old when it posts, so a slot prepared 1-2 days ahead could only ever get a poll. 8 h still
@@ -39,7 +47,7 @@ export type QueueItem = {
   status: "ready" | "manual" | "posted" | "failed" | "expired" | "skipped"; // manual: sent to the phone to post with Instagram music
   preparedAt: string;
   headline: string;
-  kind: "news" | "spotlight" | "agenda" | "poll" | "tip" | "today"; // today: stories only (today.ts), no feed post
+  kind: "news" | "spotlight" | "agenda" | "poll" | "tip" | "today" | "reel"; // today: stories only (today.ts), no feed post. reel: a narrated vertical video (reel-slot.ts); urls[0] is its cover
   urls: string[]; // hosted slides
   videoUrl?: string;
   storyUrl?: string; // 9:16 story shared right after the feed post
@@ -68,6 +76,9 @@ export type QueueItem = {
   board?: string; // the status last shown under the preview (approvals.ts keeps it in step with the queue)
   permalink?: string; // the post on Instagram
   reminded?: boolean;
+  photoOf?: string; // who or what the cover photo shows, and why we trust that (cover.ts)
+  release?: { artist: string; title: string }; // the record this post is about, when it is about one: the music it should go out with
+  spoken?: string[]; // reels: what the voice says, line by line
 };
 
 const FILE = path.join(ROOT, "state", "queue.json");
@@ -105,7 +116,7 @@ export function upcoming(now = new Date(), days = 2): { day: string; slot: strin
   const out: { day: string; slot: string; at: Date }[] = [];
   for (let d = 0; d <= days; d++) {
     const day = new Date(now.getTime() + d * 864e5).toISOString().slice(0, 10);
-    for (const slot of SLOT_ORDER) {
+    for (const slot of SLOT_ORDER.filter((s) => onDay(s, day))) {
       const at = slotTime(day, slot);
       if (at.getTime() + PUBLISH_WINDOW_H * 36e5 > now.getTime()) out.push({ day, slot, at });
     }
@@ -122,7 +133,7 @@ export function plan(now = new Date(), pauseUntil = "") {
     .sort((a, b) => Date.parse(a.at) - Date.parse(b.at))[0];
   const paused = pauseUntil && today < pauseUntil;
   const next = upcoming(now).find(
-    (u) => (!pauseUntil || u.day >= pauseUntil) && u.at.getTime() - now.getTime() <= PREPARE_AHEAD_H * 36e5 && !q.some((i) => i.key === `${u.day}-${u.slot}` && i.status !== "failed"),
+    (u) => (!pauseUntil || u.day >= pauseUntil) && u.at.getTime() - now.getTime() <= (REEL_SLOTS.includes(u.slot) ? REEL_AHEAD_H : PREPARE_AHEAD_H) * 36e5 && !q.some((i) => i.key === `${u.day}-${u.slot}` && i.status !== "failed"),
   );
   const stale = q
     .filter((i) => i.status === "ready" && refreshable(i) && !i.refreshTried && Date.parse(i.at) > now.getTime() && Date.parse(i.at) - now.getTime() <= REFRESH_AHEAD_H * 36e5 && Date.parse(i.at) - Date.parse(i.preparedAt) > REFRESH_AHEAD_H * 36e5)
@@ -165,6 +176,22 @@ export async function validate(item: QueueItem, withInstagram: boolean): Promise
     if (withInstagram) {
       await buildStory(ok[0]);
       checks.push("Instagram accepted the story");
+    }
+    return checks;
+  }
+  if (item.kind === "reel") {
+    if (!item.caption.trim() || item.caption.length > 2200) fail(`caption empty or too long (${item.caption.length}/2200)`);
+    if (/undefined|null|\[object/i.test(item.caption)) fail("caption contains a template error");
+    const cover = await head(item.urls[0] ?? "").catch(() => ({ ok: false, type: "", size: 0 }));
+    if (!cover.ok || cover.size < 30_000) fail("reel cover not online");
+    const video = await head(item.videoUrl ?? "").catch(() => ({ ok: false, type: "", size: 0 }));
+    if (!video.ok || video.size < 300_000 || video.size > 95_000_000) fail(`reel video not usable (${video.size} bytes)`);
+    checks.push(`reel online (${(video.size / 1e6).toFixed(1)} MB), cover online, caption ok (${item.caption.length} chars)`);
+    if (!item.spoken?.length) fail("reel has no narration");
+    checks.push(`narration: ${item.spoken!.length} lines`);
+    if (withInstagram) {
+      await buildReel(item.videoUrl!, item.caption, item.handles, item.urls[0]);
+      checks.push("Instagram accepted the reel");
     }
     return checks;
   }

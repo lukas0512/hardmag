@@ -26,15 +26,20 @@ async function commons(file: string): Promise<{ url: string; credit: string } | 
 }
 
 // The lead image of the artist's own Wikipedia article (the same page the spotlight's facts come from).
-export async function wikiPhoto(title: string, lang = "en", slug: string): Promise<RealPhoto | undefined> {
+// strict: the name came from a news story, not from our own list of artists, so the page must also say it
+// is about music or nightlife. "Maxim", "Bloc" or "Station" have Wikipedia pages about other things.
+const SCENE = /\b(dj|disc jockey|music|musician|producer|band|duo|trio|group|singer|rapper|composer|songwriter|record label|label|nightclub|club|festival|venue|concert|rave|músic|produtor|banda|cantor|discoteca|editora|festa)/i;
+export async function wikiPhoto(title: string, lang = "en", slug: string, strict = false): Promise<RealPhoto | undefined> {
   try {
-    const u = `https://${lang}.wikipedia.org/w/api.php?action=query&format=json&prop=pageimages&piprop=name&redirects=1&titles=${encodeURIComponent(title)}`;
+    const u = `https://${lang}.wikipedia.org/w/api.php?action=query&format=json&prop=pageimages|description|pageprops&piprop=name&redirects=1&titles=${encodeURIComponent(title)}`;
     const r = await fetch(u, { headers: UA, signal: AbortSignal.timeout(20000) });
     const page = Object.values((await r.json())?.query?.pages ?? {})[0] as any;
     const norm = (t = "") => t.replace(/\s*\(.*\)$/, "").normalize("NFKD").replace(/[^a-z0-9]/gi, "").toLowerCase();
     // A redirect to another page (e.g. an artist to their label) would give someone else's photo.
     if (!page?.pageimage || norm(page.title) !== norm(title)) return;
+    if (strict && (page.pageprops?.disambiguation !== undefined || !SCENE.test(page.description ?? ""))) return;
     const name = page.pageimage;
+    if (strict && /logo|wordmark|\.svg$/i.test(name)) return; // a label's or club's logo is not a photo
     const c = await commons(name); // a file only on Wikipedia (not Commons) is usually non-free: skip it
     if (!c) return;
     const file = (await downloadImage(c.url, `${slug}-wiki`)) ?? (await new Promise((r) => setTimeout(r, 6000)), await downloadImage(c.url, `${slug}-wiki`));

@@ -48,7 +48,7 @@ export async function gatherMaterial(a: Artist, stories: Story[]): Promise<{ tex
   for (const s of hits) {
     const art = await fetchArticle(s.url);
     parts.push(`[${s.source}] ${s.title}\n${(art.text || s.summary).slice(0, 2500)}`);
-    image ??= art.ogImage || s.feedImage;
+    image ??= art.ogImage || s.feedImage; // only used when its file name says it is this artist (cover.ts, strict)
   }
   // Background from Wikipedia (public API), so a spotlight has verifiable facts even when no
   // outlet wrote about the artist this week.

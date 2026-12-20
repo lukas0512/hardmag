@@ -104,18 +104,39 @@ const PickSchema = z.object({
 });
 export type Pick = { id: string; heat: number };
 
+// How many different outlets are running the same story right now: the plainest sign that the scene is
+// talking about it, and that it is true. Two titles are the same story when they share most of their
+// telling words (names, numbers), whatever the language.
+const STOP = new Set("the a an of in on at to for and or with from by is are as its his her their new news after over into this that announces announce announced reveals reveal revealed shares share de do da dos das em no na nos nas para por com um uma os as que se ao e o novo nova vai".split(" "));
+const tokens = (t: string) => new Set(t.normalize("NFKD").replace(/[\u0300-\u036f]/g, "").toLowerCase().split(/[^a-z0-9]+/).filter((w) => w.length > 2 && !STOP.has(w)));
+export function outletCount(cands: Story[]): Map<string, number> {
+  const toks = cands.map((s) => tokens(s.title));
+  const out = new Map<string, number>();
+  cands.forEach((s, i) => {
+    const outlets = new Set([s.source]);
+    cands.forEach((o, j) => {
+      if (i === j || o.source === s.source) return;
+      const shared = [...toks[i]].filter((w) => toks[j].has(w)).length;
+      if (shared >= 3 && shared / Math.min(toks[i].size, toks[j].size) >= 0.5) outlets.add(o.source);
+    });
+    out.set(s.id, outlets.size);
+  });
+  return out;
+}
+
 export async function pickStories(cands: Story[], recentHeadlines: string[], n: number, focus = "", learnings = ""): Promise<Pick[]> {
   if (!hasClaude) {
     // Heuristic: source weight first, then freshness.
     return [...cands].sort((a, b) => Number(!!b.feedImage) - Number(!!a.feedImage) || b.weight - a.weight || +b.published - +a.published).slice(0, n).map((s) => ({ id: s.id, heat: 5 }));
   }
+  const outlets = outletCount(cands);
   const list = cands
     .map(
       (s) =>
-        `id=${s.id} | ${s.source} [${s.beat ?? "club"}] | ${s.published.toISOString().slice(0, 16)} | ${s.feedImage ? "has photo" : "photo unknown"}\n  ${s.title}\n  ${s.summary.slice(0, 280)}`,
+        `id=${s.id} | ${s.source} [${s.beat ?? "club"}] | ${s.published.toISOString().slice(0, 16)} | ${s.feedImage ? "has photo" : "photo unknown"}${(outlets.get(s.id) ?? 1) > 1 ? ` | ON ${outlets.get(s.id)} OUTLETS` : ""}\n  ${s.title}\n  ${s.summary.slice(0, 280)}`,
     )
     .join("\n");
-  const out = await askClaude(PickSchema, VOICE, `Candidate stories:\n${list}\n\nAlready posted recently (do not repeat these stories, even from another outlet):\n${recentHeadlines.join("\n") || "(none)"}\n\n${focus ? `This slot's theme: ${focus}\nStrongly prefer stories that fit this theme; only fall back to the best story overall if nothing on-theme is worth posting.\n\n` : ""}${learnings ? `What has worked on our account so far (use it to choose angles and stories):\n${learnings}\n\n` : ""}Pick the ${n} best stories to post next, best first, and rate each one's heat. Prefer what will get people talking and sharing: Lisbon and Porto first (including big nights and lineups coming up), then the strongest house and techno stories (big names, landmark labels and clubs, records people will play), fast groove, bouncy and hard techno, controversies, stories several outlets are covering at once. Keep the sound varied: don't pick only techno or only house. Rate crossovers high: club music landing in mainstream culture (video games like GTA, film and TV, fashion, sport, huge brands) travels far beyond the scene, as long as our artists, labels or clubs are at the centre of it. Mix the beats: when there are worthy candidates, include Lisbon/Portugal, house and techno, not only one lane. Rate low (heat 1-3): plugin freebies and product deals, generic crime or court news that only happens to involve a club door, press-release festival recaps with no news in them, and stories older than a day that everyone already covered. If the same story appears from several outlets, pick it once (prefer the outlet with the most detail). Skip anything off-topic for our audience. Return fewer than ${n} if fewer are worth posting.`, "low");
+  const out = await askClaude(PickSchema, VOICE, `Candidate stories:\n${list}\n\nAlready posted recently (do not repeat these stories, even from another outlet):\n${recentHeadlines.join("\n") || "(none)"}\n\n${focus ? `This slot's theme: ${focus}\nStrongly prefer stories that fit this theme; only fall back to the best story overall if nothing on-theme is worth posting.\n\n` : ""}${learnings ? `What has worked on our account so far (use it to choose angles and stories):\n${learnings}\n\n` : ""}Pick the ${n} best stories to post next, best first, and rate each one's heat. We are a news channel: a story earns its place by being true, new and something people will pass on. Ask of each one "would a raver send this to a friend tonight?" and "is this a fact that happened, not a rumour or a promo?". A story marked ON 2+ OUTLETS is confirmed and travelling: rate it at least 2 points higher than you would alone. A rumour, a teaser with no confirmed fact, an "is X about to...?" piece or a sponsored announcement is heat 1-3 however big the name. Prefer what will get people talking and sharing: Lisbon and Porto first (including big nights and lineups coming up), then the strongest house and techno stories (big names, landmark labels and clubs, records people will play), fast groove, bouncy and hard techno, controversies, stories several outlets are covering at once. Keep the sound varied: don't pick only techno or only house. Rate crossovers high: club music landing in mainstream culture (video games like GTA, film and TV, fashion, sport, huge brands) travels far beyond the scene, as long as our artists, labels or clubs are at the centre of it. Mix the beats: when there are worthy candidates, include Lisbon/Portugal, house and techno, not only one lane. Rate low (heat 1-3): plugin freebies and product deals, generic crime or court news that only happens to involve a club door, press-release festival recaps with no news in them, and stories older than a day that everyone already covered. If the same story appears from several outlets, pick it once (prefer the outlet with the most detail). Skip anything off-topic for our audience. Return fewer than ${n} if fewer are worth posting.`, "low");
   return out ? out.picks.map((p) => ({ id: p.id, heat: p.heat })) : [];
 }
 
@@ -133,6 +154,7 @@ const PostSchema = z.object({
   caption: z.string().describe("Instagram caption, 60 words at most: a hook line (max 100 characters), a blank line, then 1-2 sentences that say what happened, naming who and what (the artist, club, label, record, date or place), plus the one detail that matters most. It is read without the slides, so someone who only reads the caption must know the news. Concrete, never a riddle or a teaser. No take here (it has its own field), no question, no call to action, no hashtags, no source line. Spell the main artist, label, club or festival exactly as in people (we turn those names into @tags)."),
   take: z.string().describe("HARDMAG's take: ONE sentence, max 22 words, plain opinion on what this means for the dancefloor in Portugal, no new facts, no label in front (we add 'Our take:'). An empty string only when an opinion would be out of place (a death, an accident, a court case)."),
   hashtags: z.array(z.string()).describe("4-6 specific lowercase hashtags without #, e.g. techno, berghain, housemusic"),
+  release: z.object({ artist: z.string(), title: z.string() }).optional().describe("ONLY when the story is about one specific record that is out or announced (a single, EP, album, remix): the artist and the title exactly as they appear on streaming services, e.g. { artist: 'Solomun', title: 'Somebody Told Me (Solomun Remix)' }. Leave it out for every other story (line-ups, clubs, politics, a label signing with no named record)."),
 });
 export type WrittenPost = z.infer<typeof PostSchema>;
 
@@ -188,6 +210,31 @@ export function buildCaption(p: WrittenPost, s: Story, articleUrl?: string, tags
   return `${text}${take}${feat}${read}${credits ? `\n\n${credits}` : ""}\n\n${hashtags.map((t) => `#${t}`).join(" ")}`;
 }
 
+// Facts checked by the code, not by a second opinion: every figure of three digits or more (years,
+// prices, capacities, counts) and every name we are about to tag must be in the source material.
+// A wrong year or an invented name is the fastest way for a news channel to lose its readers.
+const digits = (t: string) => t.replace(/(\d)[.,\u00a0 ](?=\d{3}\b)/g, "$1");
+const plain = (t: string) => t.replace(/[øØ]/g, "o").normalize("NFKD").replace(/[\u0300-\u036f]/g, "").toLowerCase().replace(/[^a-z0-9]+/g, " ");
+export function factProblems(p: WrittenPost, material: string): string[] {
+  if (material.length < 200) return []; // nothing to check against (a brief from a headline is judged by the editor)
+  const out: string[] = [];
+  const src = digits(material), srcPlain = ` ${plain(material)} `;
+  const text = [p.headline, ...p.body, ...(p.points ?? []).flatMap((x) => [x.title, x.text]), p.caption].join(" \n ");
+  const year = new Date().getUTCFullYear();
+  for (const n of new Set(digits(text).match(/\d{3,}/g) ?? [])) {
+    if (src.includes(n) || [year, year + 1].includes(Number(n))) continue;
+    out.push(`the figure ${n} is not in the source: use the source's own figure or leave it out`);
+  }
+  for (const who of p.people) {
+    const name = plain(who.name).trim();
+    if (name.length < 3 || srcPlain.includes(` ${name} `) || plain(text).includes(name) === false) continue;
+    const last = name.split(" ").filter((w) => w.length > 3).pop();
+    if (last && srcPlain.includes(` ${last} `)) continue;
+    out.push(`"${who.name}" is not named in the source: remove it or use the name exactly as the source writes it`);
+  }
+  return out;
+}
+
 // House lengths, checked by the code (the writer's own counting can't be trusted). A little slack over
 // the lengths asked for in the schema, so only real overruns send a draft back for a rewrite.
 const words = (t: string) => t.trim().split(/\s+/).filter(Boolean).length;
@@ -238,7 +285,7 @@ const ReviewSchema = z.object({
 });
 export type Review = z.infer<typeof ReviewSchema>;
 
-const CRITIC = `You are the strict chief editor of ${BRAND.name}, an Instagram magazine for techno, house and club culture, focused on Portugal. You review drafts before they are published. You care about two things: it must be genuinely interesting to people in the scene, and every fact must be true to the source. Be demanding: most drafts should need at least one improvement, and boring stories should be rejected. Penalise thin, vague or generic writing: a draft must use the concrete specifics available in the source (names, dates, places, numbers, titles) and explain why it matters; ask for the missing specifics in your fixes. Penalise engagement bait (asking people to comment, tag, save, share or vote, closing questions, 👇): remove it in your fixes. Judge interest by the story, not by length: when the source is only a headline and summary, a short brief is right, as long as every claim is in the source (penalise invented context, not brevity). An Artist Spotlight is evergreen by design: it needs specifics from the material (releases, labels, clubs, moments), not a news peg.
+const CRITIC = `You are the strict chief editor of ${BRAND.name}, an Instagram magazine for techno, house and club culture, focused on Portugal. You review drafts before they are published. You care about two things: it must be genuinely interesting to people in the scene, and every fact must be true to the source. Be demanding: most drafts should need at least one improvement, and boring stories should be rejected. We publish news, so truth comes first: a claim the source only reports as a rumour, a plan or somebody's opinion must be written as that ("says", "plans to", "according to"), never as a done fact; a headline may not promise more than the source confirms; a story that is only speculation is a reject. The headline, the body, the caption and every point must tell ONE consistent story: the same names, dates, places and numbers everywhere, and the headline's subject must be the subject of the caption too. Any contradiction between them is an accuracy fault. Penalise thin, vague or generic writing: a draft must use the concrete specifics available in the source (names, dates, places, numbers, titles) and explain why it matters; ask for the missing specifics in your fixes. Penalise engagement bait (asking people to comment, tag, save, share or vote, closing questions, 👇): remove it in your fixes. Judge interest by the story, not by length: when the source is only a headline and summary, a short brief is right, as long as every claim is in the source (penalise invented context, not brevity). An Artist Spotlight is evergreen by design: it needs specifics from the material (releases, labels, clubs, moments), not a news peg.
 House format, the same on every post. Send a draft back (verdict "rewrite") when it breaks it: headline max 8 words with an active verb; body[0] is the whole news in one sentence (max 24 words) and the body is 70 words at most; each point is one fact that is not in the headline or body (max 30 words); the caption is a hook line plus 1-2 sentences (60 words at most); the take is a separate single sentence of opinion (max 22 words) with no new facts. The caption is read alone, so it MUST name who and what happened: sharing that core fact with the slides is right, a vague or teasing caption that names nobody is a fault. What to cut: a detail told at length twice, the same number three times, a point that repeats the body, sentences that carry no fact, two sentences where one does. Your fixes make the draft shorter or sharper, never vaguer: never ask to remove the name or the main fact from the caption.
 Scoring: interest is about the story itself, hook about the headline and the caption's first line, accuracy about the facts. Format faults (length, repetition) go in problems and fixes and make the verdict "rewrite", but they never lower interest or accuracy. When a draft is accurate, on format and as sharp as the material allows, say "publish": don't invent a rewrite.`;
 
@@ -256,35 +303,91 @@ export async function rewritePost(p: WrittenPost, material: string, origin: stri
 /* ---------- Reel script ---------- */
 // A reel is read at a glance, one idea per screen, so it gets its own words instead of the article's sentences.
 const ReelSchema = z.object({
+  angle: z.string().describe("before you write anything else: the one thing in this post that would make someone who has never heard of the artist stop scrolling. The surprise, the stake, the contrast or the number, in one sentence. The whole script is built to deliver it"),
   hook: z.array(z.string()).min(2).max(4).describe("the headline cut into 2-4 stacked lines of one to three words (14 characters at most a line): the same words in the same order, the artist's, club's or label's name on a line of its own when it fits"),
   facts: z.array(z.object({
     key: z.string().describe("the fact as one stamp, 10 characters at most: a year, a number, a sum of money, a place or a name from the post (1999, £1,000, 3 DECKS, HAWAII). Never a sentence, never a generic word like NEWS or FACT"),
     line: z.string().describe("ONE plain sentence, 11 words at most, that makes the stamp make sense to someone who has not read the post"),
-  })).min(2).max(3).describe("the 3 strongest facts of the post, in the order of the story; the first one pays off the headline"),
+    tag: z.string().describe("what kind of fact this is, as a label in capitals, 12 characters at most: WHO, WHERE, WHEN, HOW MUCH, THE RECORD, THE LINE-UP, THE NUMBER, WHY NOW, WHAT'S NEXT. A different one on each screen. An empty string when none fits"),
+    quote: z.string().describe("ONLY when the post itself quotes somebody on this fact: their words copied exactly as the post has them between double quotation marks, 4 to 16 words (a whole sentence or clause, never reworded, never trimmed in the middle). Otherwise an empty string. Never our own words, never a paraphrase, never a song or record title"),
+    by: z.string().describe("who said the quote, exactly as the post names them, 22 characters at most. An empty string when there is no quote"),
+  })).min(2).max(3).describe("the 3 facts that tell the story best, in story order: the set-up, the turn, the pay-off (what it led to, or what happens next)"),
   take: z.string().describe("our take in 10 words at most: a statement, no question. An empty string when the post has no take"),
+  say: z.object({
+    hook: z.string().describe("the opening, 16 words at most, one sentence or two short ones. It starts in the middle of the story, on the most striking true thing (the angle): something that happened, a contrast, a number. The name is in the first breath. Never the headline read aloud, never background first, never a question, never 'breaking' or 'big news'"),
+    facts: z.array(z.string()).describe("one spoken line per fact screen, in the same order, 16 words at most each (one sentence, or a short one and its punch). Told to a friend at the bar: the first sets it up, the second turns it (but, until, then, instead, meanwhile), the last pays it off or says what happens next. Each adds something new, with its name, number or date, and makes the next one wanted. None repeats the hook"),
+    take: z.string().describe("our take as the closing punchline, 12 words at most: a point of view someone could disagree with, said plainly. An empty string when there is no take"),
+  }).describe("the narration: what the presenter says while each screen is up. Written for the ear: short everyday words, contractions, active verbs, numbers the way people say them (twenty hours, nineteen ninety-nine, a thousand pounds), no symbols, no brackets, no abbreviations a listener would not know. Rhythm: long and short lines mixed, with at least one line of six words or fewer. It has to sound like somebody telling a friend the best story they heard all week: talking to you, setting the scene in a breath, holding the surprise for a beat (a full stop, a dash) and then landing it, reacting where a person would react (in fresh words, never a stock phrase like 'you won't believe'). One exclamation mark at most, where a person really would raise their voice; one short question at most, in the middle, when the story itself raises it. The feeling comes from the facts, never from empty hype words (epic, insane, legendary, iconic). Only facts from the post"),
 });
 type ReelWords = z.infer<typeof ReelSchema>;
 
-const reelProblems = (r: ReelWords, headline: string): string[] => {
+// A figure on a stamp must be the post's own: as digits, or as the word the post uses for it ("fourth" -> 4).
+// "Nobody reported it" is not "0 REPORTS".
+const NUMBER_WORDS: Record<string, string[]> = { "0": ["zero"], "1": ["one", "first", "once"], "2": ["two", "second", "twice", "double"], "3": ["three", "third", "triple"], "4": ["four", "fourth"], "5": ["five", "fifth"], "6": ["six", "sixth"], "7": ["seven", "seventh"], "8": ["eight", "eighth"], "9": ["nine", "ninth"], "10": ["ten", "tenth"], "11": ["eleven"], "12": ["twelve", "dozen"], "20": ["twenty"], "30": ["thirty"], "40": ["forty"], "50": ["fifty"], "100": ["hundred"], "1000": ["thousand"] };
+function inventedFigure(key: string, postText: string): string | undefined {
+  const text = postText.toLowerCase().replace(/(\d)[,.](?=\d{3}\b)/g, "$1");
+  for (const m of key.replace(/(\d)[,.](?=\d{3}\b)/g, "$1").matchAll(/\d+(?:[.,]\d+)?/g)) {
+    const n = m[0].replace(",", ".");
+    const asDigits = new RegExp(`(^|[^\\d.])${n.replace(".", "[.,]")}(?![\\d])`).test(text);
+    const asWord = (NUMBER_WORDS[n] ?? []).some((w) => new RegExp(`\\b${w}\\b`).test(text));
+    if (!asDigits && !asWord) return m[0];
+  }
+}
+
+const reelProblems = (r: ReelWords, headline: string, postText = ""): string[] => {
   const flat = (t: string) => t.toLowerCase().replace(/[^\p{L}\p{N}]+/gu, " ").trim();
   const out: string[] = [];
   if (flat(r.hook.join(" ")) !== flat(headline)) out.push("hook: must be the headline's own words in the same order, only cut into lines");
   for (const l of r.hook) if (l.length > 16) out.push(`hook line "${l}" is longer than 14 characters`);
   for (const f of r.facts) {
     if (f.key.length > 12) out.push(`key "${f.key}" is longer than 10 characters`);
+    const made = postText ? inventedFigure(f.key, postText) : undefined;
+    if (made) out.push(`key "${f.key}": the post never gives the figure ${made}; use a figure, name or place the post states`);
     if (words(f.line) > 13) out.push(`line "${f.line}" is longer than 11 words`);
   }
   if (words(r.take) > 12) out.push("take is longer than 10 words");
+  if (words(r.say.hook) > 18) out.push("say.hook is longer than 16 words");
+  if (/\?/.test(r.say.hook)) out.push("say.hook must not be a question");
+  if (r.say.facts.length !== r.facts.length) out.push(`say.facts must have one sentence per fact screen (${r.facts.length})`);
+  r.say.facts.forEach((f, i) => { if (words(f) > 18) out.push(`say.facts[${i}] is longer than 16 words`); });
+  const told = [r.say.hook, ...r.say.facts, r.say.take].join(" ");
+  const hype = told.match(/\b(epic|insane|legendary|iconic|unbelievable|mind-?blowing|game-?chang\w+|you won'?t believe)\b/i);
+  if (hype) out.push(`the narration uses "${hype[0]}": no empty hype words, let the facts carry the feeling`);
+  if ((told.match(/!/g) ?? []).length > 1) out.push("the narration has more than one exclamation mark: keep the one that is earned");
+  if ((told.match(/\?/g) ?? []).length > 1) out.push("the narration has more than one question: keep one at most, in the middle");
+  if (words(r.say.take) > 14) out.push("say.take is longer than 12 words");
+  if (/[#@€£$%&/()\[\]]|https?:/.test([r.say.hook, ...r.say.facts, r.say.take].join(" "))) out.push("the narration has symbols a voice can't say: write them as words");
   return out;
 };
+// The same words at the end of every reel.
+export const REEL_SIGN_OFF = "Full story on hardmag dot P T.";
 
-export async function writeReel(p: { kicker: string; headline: string; body: string[]; points?: { title: string; text: string }[]; take?: string }): Promise<{ hook: string[]; facts: { key: string; line: string }[]; take?: string } | null> {
+// Somebody's words go on screen only as the post has them: inside double quotation marks, word for word,
+// said by someone the post names. Anything else is dropped (the fact keeps its stamp and its sentence).
+function quoteOf(f: { quote: string; by: string }, postText: string): { text: string; by: string } | undefined {
+  const flat = (t: string) => t.toLowerCase().replace(/[^\p{L}\p{N}]+/gu, " ").trim();
+  const q = flat(f.quote), by = f.by.trim();
+  if (!q || !by || by.length > 26 || words(f.quote) < 4 || words(f.quote) > 18) return;
+  const said = [...postText.matchAll(/["\u201C]([^"\u201C\u201D]{8,400})["\u201D]/g)].map((m) => flat(m[1]));
+  if (!said.some((s) => ` ${s} `.includes(` ${q} `)) || !flat(postText).includes(flat(by))) return;
+  return { text: f.quote.trim().replace(/^["\u201C]|["\u201D]$/g, ""), by };
+}
+
+export async function writeReel(p: { kicker: string; headline: string; body: string[]; points?: { title: string; text: string }[]; take?: string }): Promise<{ hook: string[]; facts: { key: string; line: string; tag?: string; quote?: { text: string; by: string } }[]; take?: string; say: { hook: string; facts: string[]; take?: string; end: string } } | null> {
   if (!hasClaude) return null;
-  const prompt = `Cut this HARDMAG post into the script of a 17-second Reel. It is read on a phone, one idea per screen, each screen up for two and a half seconds: every word has to earn its place.
+  const prompt = `Cut this HARDMAG post into the script of a narrated Reel of about 30 seconds. Think of the best half-minute of music radio: a presenter who loves this scene telling one story so well that a stranger stays to the end. It is told, not read out. A voice tells the story while the screens show it, one idea per screen.
+
+How a story holds people:
+- It opens in the middle of the action, on the most striking true thing, and makes them want the rest.
+- Every line gives something new and concrete (a name, a number, a place, a date) and leans into the next one.
+- It turns once: a but, an until, a meanwhile. A flat list of facts loses people by the second screen.
+- It lands: what this led to or what happens next, and then our take as the punchline.
+Find the angle first (the field "angle"), then write everything to deliver it.
 
 - hook: the headline, cut into stacked lines.
-- facts: three screens. Each is a stamp (a year, a number, a sum, a place, a name) and one short sentence that explains it. Tell them in the order of the story, so the three screens read as one.
+- facts: three screens, each a scene of its own. Each has a label that says what kind of fact it is (WHO, WHERE, HOW MUCH), a stamp (a year, a number, a sum, a place, a name) and one short sentence that explains it. Tell them in the order of the story, so the three screens read as one. When the post quotes somebody, one screen (one at most) may carry their exact words: then its spoken sentence says who said it and what it means, in our words.
 - take: our take from the post, tightened.
+- say: the narration. The storyteller is leaning in: someone who was at the party, heard the best story of the week and is telling you first. Keen and warm, talking to one person, never reading out, never shouting. The opening hooks with the angle. Then one line per fact screen, each adding something, flowing into the next (and, but, so, which means), with the surprise held back a beat before it lands. Then our take as the last word. Read it aloud in your head: if a line trips, sounds written rather than said, or could be cut without anyone noticing, rewrite it.
 
 Only what is in the post, with its exact names, numbers and dates. No new claims, no questions, no calls to action, no emojis, no hashtags.
 
@@ -294,14 +397,62 @@ Headline: ${p.headline}
 Story: ${p.body.join(" ")}
 ${(p.points ?? []).map((x) => `Fact: ${x.title}. ${x.text}`).join("\n")}
 Our take: ${p.take || "(none)"}`;
-  let r = await askClaude(ReelSchema, VOICE, prompt, "low");
-  let problems = r ? reelProblems(r, p.headline) : [];
+  const postText = [p.headline, ...p.body, ...(p.points ?? []).map((x) => `${x.title}. ${x.text}`), p.take ?? ""].join(" ");
+  let r = await askClaude(ReelSchema, VOICE, prompt, "medium");
+  let problems = r ? reelProblems(r, p.headline, postText) : [];
   if (r && problems.length) {
     r = await askClaude(ReelSchema, VOICE, `${prompt}\n\nYour last script broke these limits, fix them and change nothing else:\n- ${problems.join("\n- ")}\n\nLAST SCRIPT\n${JSON.stringify(r)}`, "low");
-    problems = r ? reelProblems(r, p.headline) : [];
+    problems = r ? reelProblems(r, p.headline, postText) : [];
   }
   if (!r || problems.length) return null;
-  return { hook: r.hook.map((l) => l.trim()), facts: r.facts.map((f) => ({ key: f.key.trim(), line: f.line.trim() })), take: r.take.trim() || undefined };
+  let quoted = false;
+  const facts = r.facts.map((f) => {
+    const quote = quoted ? undefined : quoteOf(f, postText);
+    quoted ||= Boolean(quote);
+    const tag = f.tag.trim().toUpperCase();
+    return { key: f.key.trim(), line: f.line.trim(), ...(tag && tag.length <= 14 ? { tag } : {}), ...(quote ? { quote } : {}) };
+  });
+  return { hook: r.hook.map((l) => l.trim()), facts, take: r.take.trim() || undefined, say: { hook: r.say.hook.trim(), facts: r.say.facts.map((f) => f.trim()), take: r.take.trim() ? r.say.take.trim() || r.take.trim() : undefined, end: REEL_SIGN_OFF } };
+}
+
+/* ---------- The week in a minute: the round-up reel ---------- */
+const RoundupSchema = z.object({
+  order: z.array(z.number().int()).describe("the numbers of the stories you chose, in the order they are told: the one everyone talked about first, Portugal high, no two in a row about the same thing"),
+  stories: z.array(z.object({
+    n: z.number().int().describe("the story's number in the list"),
+    key: z.string().describe("the story as one stamp, 10 characters at most: its name, place or number (SOLOMUN, PORTO, 20 HOURS)"),
+    line: z.string().describe("the news in one plain sentence, 11 words at most"),
+    say: z.string().describe("the same news as one spoken line, 15 words at most, for the ear: who, what, and the one detail that made people talk. One breath: no lists, no second clause that starts another story. Numbers as people say them, no symbols, no empty hype words (epic, insane, legendary, iconic), one exclamation mark at most in the whole bulletin. Told, not read: the way you would pass it on to a friend. No two stories open the same way: one starts on the place, one on the number, one on what happened, one on the name"),
+  })).min(3).max(5),
+  open: z.string().describe("the first line, 12 words at most: says this is the week in club culture and teases the most striking thing that happened in it, by name. Different every week"),
+});
+export type Roundup = z.infer<typeof RoundupSchema>;
+
+export async function writeRoundup(stories: { headline: string; standfirst: string; beat?: string; heat?: number; reach?: number }[], week: string): Promise<Roundup | null> {
+  if (!hasClaude) return null;
+  const list = stories.map((s, i) => `${i + 1}. [${s.beat === "pt" ? "Portugal" : "abroad"}, heat ${s.heat ?? "?"}${s.reach ? `, reached ${s.reach} people` : ""}] ${s.headline}\n   ${s.standfirst}`).join("\n");
+  const prompt = `Write this week's HARDMAG round-up Reel: "the week in club culture", 40 to 45 seconds, narrated, fast: a headline bulletin, not five little articles. Every line must stand on its own and sound told, not read: a keen, warm storyteller passing on the five things you have to know, the detail that made people talk up front. These are the stories we published in the week of ${week}. Choose the 5 that mattered most (fewer only if the week was thin): what people talked about and passed on, what changes something for the dancefloor in Portugal. Never two versions of the same story. Use only what each story says here: its names, numbers and dates, nothing added.
+
+${list}`;
+  const check = (r: Roundup) => {
+    const out: string[] = [];
+    for (const s of r.stories) {
+      if (s.n < 1 || s.n > stories.length) out.push(`story number ${s.n} is not in the list`);
+      if (s.key.length > 12) out.push(`key "${s.key}" is longer than 10 characters`);
+      if (words(s.line) > 13) out.push(`line "${s.line}" is longer than 11 words`);
+      if (words(s.say) > 17) out.push(`say "${s.say}" is longer than 15 words`);
+    }
+    if (new Set(r.stories.map((s) => s.n)).size !== r.stories.length) out.push("a story is used twice");
+    if (words(r.open) > 15) out.push("open is longer than 12 words");
+    return out;
+  };
+  let r = await askClaude(RoundupSchema, VOICE, prompt, "medium");
+  let problems = r ? check(r) : [];
+  if (r && problems.length) {
+    r = await askClaude(RoundupSchema, VOICE, `${prompt}\n\nYour last script broke these limits, fix them and change nothing else:\n- ${problems.join("\n- ")}\n\nLAST SCRIPT\n${JSON.stringify(r)}`, "low");
+    problems = r ? check(r) : [];
+  }
+  return r && !problems.length ? r : null;
 }
 
 /** Structured Claude call with the HARDMAG editor voice, for special formats (agenda, polls). */

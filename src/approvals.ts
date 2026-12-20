@@ -38,7 +38,7 @@ const TZ = "Europe/Lisbon";
 const lisbon = (iso: string | number) => new Date(iso).toLocaleString("pt-PT", { timeZone: TZ, weekday: "short", day: "2-digit", month: "2-digit", hour: "2-digit", minute: "2-digit" });
 const hhmm = (iso: string | number) => new Date(iso).toLocaleTimeString("pt-PT", { timeZone: TZ, hour: "2-digit", minute: "2-digit" });
 const dayOf = (iso: string | number) => new Date(iso).toLocaleDateString("en-CA", { timeZone: TZ });
-const KIND: Record<string, string> = { news: "Notícia", spotlight: "Artista", agenda: "Guia", poll: "Debate", tip: "Dica", today: "Stories de hoje" };
+const KIND: Record<string, string> = { news: "Notícia", spotlight: "Artista", agenda: "Guia", poll: "Debate", tip: "Dica", today: "Stories de hoje", reel: "Reel" };
 const label = (i: QueueItem) => `${KIND[i.kind] ?? i.kind}: ${i.headline}`;
 const send = (text: string, extra: Record<string, unknown> = {}) => telegram("sendMessage", { chat_id: CHAT(), text: text.slice(0, 4096), disable_web_page_preview: true, ...extra });
 const CANCELLED = "cancelled on Telegram";
@@ -116,7 +116,11 @@ function previewText(i: QueueItem, note = "") {
   const tags = [...new Set([...(i.slideHandles?.flat() ?? []), ...i.handles])];
   const baked = /🎵 (.+)/.exec(i.caption)?.[1]; // a permitted track is in the video (credited in the caption)
   const late = Date.parse(i.at) < Date.now();
-  const head = `${note ? note + "\n\n" : ""}📝 ${KIND[i.kind] ?? i.kind} · ${late ? "sai na próxima passagem" : `sai ${lisbon(i.at)}`}\n${baked ? `🎵 Música no vídeo: ${baked}\n` : ""}${tags.length ? `🏷️ ${tags.length} marcações: ${tags.slice(0, 12).map((h) => "@" + h).join(" ")}${tags.length > 12 ? " …" : ""}\n` : ""}\n`;
+  // A post about a record should go out with that record. The API can't add Instagram's music, so the editor is told which one to pick.
+  const record = i.release && !baked && i.kind !== "reel" ? `🎵 É um lançamento: ${i.release.artist} – ${i.release.title}. Para sair com esta música, toca em 📲 Publico eu.\n` : "";
+  const voice = i.kind === "reel" ? `🎙️ Reel com narração (${i.spoken?.length ?? 0} falas) e batida própria\n` : "";
+  const photo = i.photoOf ? `📸 Foto: ${i.photoOf}\n` : "";
+  const head = `${note ? note + "\n\n" : ""}📝 ${KIND[i.kind] ?? i.kind} · ${late ? "sai na próxima passagem" : `sai ${lisbon(i.at)}`}\n${baked ? `🎵 Música no vídeo: ${baked}\n` : ""}${record}${voice}${photo}${tags.length ? `🏷️ ${tags.length} marcações: ${tags.slice(0, 12).map((h) => "@" + h).join(" ")}${tags.length > 12 ? " …" : ""}\n` : ""}\n`;
   const foot = i.kind === "today"
     ? "\n\nSó stories, sem legenda: o texto acima é o resumo. Se não fizeres nada, saem à hora marcada."
     : `\n\nSe não fizeres nada, sai ${APPROVAL_HOLD_H > 0 ? `até ${APPROVAL_HOLD_H} h depois da hora marcada` : "à hora marcada"}. Para mudar a legenda, responde a esta mensagem.`;
@@ -129,7 +133,7 @@ function ensureClaude() {
 
 async function sendPreview(i: QueueItem, q: QueueItem[], note = "") {
   if (!note) {
-    const items = [...(i.videoUrl ? [{ type: "video" as const, url: i.videoUrl }] : []), ...i.urls.slice(i.videoUrl ? 1 : 0).map((url) => ({ type: "photo" as const, url }))];
+    const items = i.kind === "reel" ? [{ type: "video" as const, url: i.videoUrl! }] : [...(i.videoUrl ? [{ type: "video" as const, url: i.videoUrl }] : []), ...i.urls.slice(i.videoUrl ? 1 : 0).map((url) => ({ type: "photo" as const, url }))];
     try {
       if (items.length) await sendAlbum(items, label(i));
       // Stories are shown only when they are content of their own (guides, "today"): the story of a

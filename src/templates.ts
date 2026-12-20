@@ -584,16 +584,28 @@ export function storyDay(slug: string, title: string, day: string, city: string,
 }
 
 /* ---------- Reel (1080x1920, animated): a post told as a vertical video ---------- */
-// Cut like a flyer in motion. The photo never leaves the screen and the camera cuts in on it with every
-// scene; the type is as wide as the frame; every change lands on a beat of the loop (beat.ts).
-//   hook   8 beats   the headline, stacked line by line on the beat, the camera a step closer each time
-//   facts  18 beats  one white stamp each (a year, a sum, a place) and the sentence that explains it
-//   take   6 beats   our opinion, word by word, in the break of the loop
-//   end    8 beats   the drop: the HARDMAG stamp and where to read on
+// Cut like a short news film, not a slide with a caption. Every fact is a scene of its own:
+//   hook     the headline, stacked line by line on the beat, the camera a step closer each time
+//   facts    one scene each, in one of four layouts (reelLayouts):
+//              collage  the story's photos as prints thrown on the table (more photos of the same story when
+//                       we have them, otherwise the photo, a cutting of the headline and a close-up)
+//              split    two bands of photo sliding against each other
+//              number   the figure counts up over the photo, a ruler running under it
+//              quote    somebody's own words, word by word, next to their picture
+//            each with its label (WHO / WHERE / HOW MUCH), its stamp and the sentence that explains it,
+//            whose words land while the voice says them
+//   take     our opinion, word by word, in the break of the loop
+//   end      the drop: the HARDMAG stamp and where to read on
+// Between scenes: a wipe, a glitch, a shutter, a flash (never the same cut twice in a row).
 // Everything stays between y 250 and 1480 and clear of the right edge: Instagram draws its header,
 // caption and buttons over the rest. window.draw(t) sets the frame at t seconds.
-export type ReelScript = { hook: string[]; facts: { key: string; line: string }[]; take?: string };
+// say: what the voice reads, written for the ear (one sentence per scene). timing: beats per scene, set
+// once the narration is recorded so every scene lasts as long as its sentence. voice: when the voice
+// starts in each scene and for how long it speaks (the words on screen follow it).
+export type ReelFact = { key: string; line: string; tag?: string; quote?: { text: string; by: string } };
+export type ReelScript = { hook: string[]; facts: ReelFact[]; take?: string; say?: { hook: string; facts: string[]; take?: string; end: string }; timing?: number[]; voice?: { at: number; secs: number }[] };
 export type ReelScene = { kind: "hook" | "fact" | "take" | "end"; beats: number };
+type ReelShot = { file: string; back: string; height: number; fx: number; fy: number; maxZoom: number }; // photo.ts prepareReelPhoto
 export type ReelContent = {
   slug: string;
   kicker: string;
@@ -601,19 +613,45 @@ export type ReelContent = {
   issue?: number;
   date: Date;
   script: ReelScript;
-  photo?: { file: string; back: string; height: number; fx: number; fy: number; maxZoom: number }; // photo.ts prepareReelPhoto
+  photo?: ReelShot;
+  // More photos of the same story (cover.ts storyExtras): they only ever appear in the fact scenes' collages.
+  extras?: ReelShot[];
+  // A round-up: one photo per fact, each shown only while its own story is on screen (all cut to the same
+  // window height). The first one also carries the hook and the end card.
+  photos?: ReelShot[];
+  label?: string; // the stamp's section, when it isn't News / Feature (e.g. "Weekly")
+  // Press cuttings for the collages: the story's own headline (a round-up: one per fact), set like a clipping
+  // next to its photo, so a story with a single photo is not the same face twice.
+  clips?: string[];
+  source?: string; // the outlet the story came from, credited on the cutting
   grain?: string; // data URI of a noise tile; it jumps every frame, which is what makes a still read as film
   bpm: number;
 };
 
+export const REEL_MAX_FACTS = 5;
 export function reelScenes(s: ReelScript): ReelScene[] {
-  const n = Math.max(1, Math.min(3, s.facts.length));
-  return [
+  const n = Math.max(1, Math.min(REEL_MAX_FACTS, s.facts.length));
+  const scenes: ReelScene[] = [
     { kind: "hook", beats: 8 },
-    ...s.facts.slice(0, n).map(() => ({ kind: "fact" as const, beats: [18, 9, 6][n - 1] })),
+    ...s.facts.slice(0, n).map(() => ({ kind: "fact" as const, beats: [18, 9, 6, 6, 6][n - 1] })),
     ...(s.take ? [{ kind: "take" as const, beats: 6 }] : []),
     { kind: "end", beats: 8 },
   ];
+  return s.timing?.length === scenes.length ? scenes.map((x, i) => ({ ...x, beats: s.timing![i] })) : scenes;
+}
+
+// How each fact is staged. A quote is always a quote scene; the first figure gets the counting number;
+// everything else alternates between the collage and the split, so no two scenes in a row look alike.
+export type ReelLayout = "collage" | "split" | "number" | "quote";
+export function reelLayouts(facts: ReelFact[]): ReelLayout[] {
+  const out: ReelLayout[] = [];
+  for (const f of facts) {
+    const figure = /^[€£$]?\s?\d/.test(f.key.trim()) && !/^(19|20)\d\d$/.test(f.key.trim());
+    if (f.quote) out.push("quote");
+    else if (figure && !out.includes("number")) out.push("number");
+    else out.push(out.filter((x) => x === "collage").length <= out.filter((x) => x === "split").length ? "collage" : "split");
+  }
+  return out;
 }
 
 // A headline cut into stacked lines of one or two words (what writeReel does with more care).
@@ -640,41 +678,101 @@ export function reel(p: ReelContent): Slide {
   const norm = (w: string) => w.toUpperCase().replace(/[^\p{L}\p{N}]/gu, "");
   const marks = new Set(p.highlight.flatMap((h) => h.split(/\s+/)).map(norm));
   const paint = (line: string) => line.split(/\s+/).map((w) => (marks.has(norm(w)) ? `<span class="hl">${esc(w)}</span>` : esc(w))).join(" ").replace(/<\/span> <span class="hl">/g, " ");
-  const wordsOf = (text: string) => text.trim().split(/\s+/).map((w) => `<span class="w">${esc(w)}</span>`).join(" ");
+  // Words that carry the fact (a name from the headline, a figure) get underlined as they are said.
+  const wordsOf = (text: string, mark = false) => text.trim().split(/\s+/).map((w) => `<span class="w${mark && (marks.has(norm(w)) || /\d/.test(w)) ? " hi" : ""}">${esc(w)}</span>`).join(" ");
   const scenes = reelScenes(p.script);
-  const facts = p.script.facts.slice(0, 3);
+  const facts = p.script.facts.slice(0, REEL_MAX_FACTS);
+  const layouts = reelLayouts(facts);
+  const roundup = Boolean(p.photos?.length);
+  const shots: ReelShot[] = roundup ? p.photos! : [p.photo, ...(p.extras ?? [])].filter((x): x is ReelShot => Boolean(x));
+  const section = p.label ?? sectionOf(p.kicker);
+  const CUTS = ["wipe", "glitch", "shutter"];
   let at = 0, fact = 0;
-  const timed = scenes.map((s) => ({ k: s.kind, a: +(at * beat).toFixed(4), b: +((at += s.beats) * beat).toFixed(4), n: s.kind === "fact" ? fact++ : 0 }));
+  const staged: Record<string, number> = {};
+  const timed = scenes.map((s, i) => {
+    const n = s.kind === "fact" ? fact++ : 0;
+    const again = s.kind === "fact" ? (staged[layouts[n]] = (staged[layouts[n]] ?? 0) + 1) - 1 : 0; // the second collage mirrors the first
+    const v = p.script.voice?.length === scenes.length ? p.script.voice[i] : undefined;
+    return {
+      k: s.kind, a: +(at * beat).toFixed(4), b: +((at += s.beats) * beat).toFixed(4), n,
+      l: s.kind === "fact" ? layouts[n] : "", f: again % 2,
+      x: i === 0 ? "" : s.kind === "take" ? "soft" : s.kind === "end" ? "drop" : CUTS[n % CUTS.length],
+      v: v ? [+v.at.toFixed(3), +v.secs.toFixed(3)] : null,
+    };
+  });
   const total = at * beat;
-  const PH = p.photo?.height ?? 1920; // the photo's window: the top of the frame, or all of it
+  const PH = shots[0]?.height ?? 1920; // the photo's window: the top of the frame, or all of it
+
+  // The pictures of a fact scene. A round-up shows that story's own photo and nothing else; a single story
+  // goes through its photos in turn. With one photo the collage is cut from it: wide, close, closer.
+  const pct = (x: number) => Math.min(90, Math.max(10, x * 100)).toFixed(1);
+  type Fig = { s: ReelShot; z: number; dx?: number; dy?: number; bw?: boolean; clip?: string };
+  let cuttings = 0;
+  const figs = (n: number, l: string): Fig[] => {
+    if (!shots.length) return [];
+    const pool = roundup ? [shots[Math.min(n, shots.length - 1)]] : shots.map((_, i) => shots[(i + n) % shots.length]);
+    const close: Fig = { s: pool[0], z: 1.5, dx: 0.12, dy: 0.06, bw: true };
+    if (l === "split") return [{ s: pool[0], z: 1 }, pool.length > 1 ? { s: pool[1], z: 1 } : { s: pool[0], z: 1.25, dy: 0.26, bw: true }]; // one photo: the band below the first one
+    if (pool.length > 1) return [{ s: pool[0], z: 1 }, { s: pool[1], z: 1 }, pool.length > 2 ? { s: pool[2], z: 1 } : close];
+    const clip = p.clips?.length ? (roundup ? p.clips[n] : p.clips[cuttings++ % p.clips.length]) : undefined;
+    return [{ s: pool[0], z: 1 }, clip ? { s: pool[0], z: 1, clip } : { s: pool[0], z: 1.7, bw: true }, close];
+  };
+  const img = (f: Fig) => {
+    const pos = `${pct(f.s.fx / 1080 + (f.dx ?? 0))}% ${pct(f.s.fy / f.s.height + (f.dy ?? 0))}%`;
+    return `<img src="${pathToFileURL(f.s.file).href}" data-z="${f.z}"${f.bw ? ' class="bw"' : ""} style="object-position:${pos};transform-origin:${pos}">`;
+  };
+  const cutting = (text: string) => `<figure class="card clip"><div class="mono ch"><span>${esc(p.kicker.split("·")[0].trim())}</span><span>${dotDate(p.date)}</span></div><p class="head ct">${esc(text)}</p><div class="mono cf">${esc(p.source && p.source !== BRAND.name ? `Source · ${p.source}` : `${BRAND.name} · ${catalog(p.issue)}`)}</div></figure>`;
+  const cap = (j: number) => `<figcaption class="mono">Fig. ${String(j + 1).padStart(2, "0")}</figcaption>`;
+  const viz = scenes.map((s, i) => {
+    if (s.kind !== "fact") return "";
+    const l = timed[i].l, f = figs(timed[i].n, l);
+    if (l === "number") return `<div class="viz" data-i="${i}"><div class="ruler"></div></div>`;
+    if (!f.length) return "";
+    if (l === "collage") return `<div class="viz" data-i="${i}">${f.map((x, j) => (x.clip ? cutting(x.clip) : `<figure class="card"><div class="im">${img(x)}</div>${cap(j)}</figure>`)).join("")}</div>`;
+    if (l === "split") return `<div class="viz" data-i="${i}">${f.slice(0, 2).map((x, j) => `<figure class="strip"><div class="im">${img(x)}</div>${cap(j)}</figure>`).join("")}</div>`;
+    return `<div class="viz" data-i="${i}"><div class="head qm">&ldquo;</div><figure class="card"><div class="im">${img(f[0])}</div></figure></div>`;
+  });
+
   const html = scenes.map((s, i) => {
     if (s.kind === "hook")
       return `<section class="sc hook"><div class="mono kick">${esc(p.kicker)}</div><h1 class="head stack">${p.script.hook.map((l) => `<span class="ln"><span class="in">${paint(l)}</span></span>`).join("")}</h1></section>`;
     if (s.kind === "fact") {
       const f = facts[timed[i].n];
-      return `<section class="sc fact"><div class="mono cnt"><span>${String(timed[i].n + 1).padStart(2, "0")}</span><i></i><span>${String(facts.length).padStart(2, "0")}</span></div><div class="head key"><span class="slab">${esc(f.key)}</span></div><p class="line" data-fit data-max="236" data-min="40">${wordsOf(f.line)}</p></section>`;
+      const head = `<div class="mono cnt">${f.tag ? `<span class="chip">${esc(f.tag)}</span>` : ""}<span>${String(timed[i].n + 1).padStart(2, "0")}</span><i></i><span>${String(facts.length).padStart(2, "0")}</span></div>`;
+      if (timed[i].l === "quote" && f.quote)
+        return `<section class="sc fact">${head}<p class="said" data-fit data-max="430" data-min="44">${wordsOf(`\u201C${f.quote.text.replace(/^["\u201C]|["\u201D]$/g, "")}\u201D`)}</p><div class="head by"><span class="slab">${esc(f.quote.by)}</span></div></section>`;
+      return `<section class="sc fact">${head}<div class="head key"><span class="slab">${esc(f.key)}</span></div><p class="line" data-fit data-max="236" data-min="40">${wordsOf(f.line, true)}</p></section>`;
     }
     if (s.kind === "take")
       return `<section class="sc take"><div class="mono kick">Our take</div><p class="quote" data-fit data-max="660" data-min="64">${wordsOf(p.script.take ?? "")}</p></section>`;
-    return `<section class="sc end"><div class="big">${stamp(p.issue, sectionOf(p.kicker))}</div><div class="head go"><span class="ln"><span class="in"><span class="hl">Full story</span></span></span><span class="ln"><span class="in">${esc(site())}</span></span></div><div class="mono fl">Follow ${esc(BRAND.handle)} · the scene, daily</div></section>`;
+    return `<section class="sc end"><div class="big">${stamp(p.issue, section)}</div><div class="head go"><span class="ln"><span class="in"><span class="hl">Full story</span></span></span><span class="ln"><span class="in">${esc(site())}</span></span></div><div class="mono fl">Follow ${esc(BRAND.handle)} · the scene, daily</div></section>`;
   });
   const ticker = [BRAND.name, p.kicker, catalog(p.issue), `Full story on ${site()}`].map((x) => `<b>${esc(x)}</b>`).join("<u></u>") + "<u></u>";
   const body = `
-  <div id="bk"></div><div id="cam">${p.photo ? `<img id="ph" src="${pathToFileURL(p.photo.file).href}">` : ""}</div>
-  <div id="shade"></div><div id="under"></div><div id="grain"></div><div id="flash"></div>${crop}
+  <div id="stage">
+  ${shots.map((x) => `<div class="bk" style="background-image:url(${pathToFileURL(x.back).href})"></div>`).join("")}<div id="cam">${shots.map((x) => `<img class="ph" src="${pathToFileURL(x.file).href}">`).join("")}</div>
+  <div id="shade"></div><div id="under"></div>
+  ${viz.filter(Boolean).join("\n  ")}
+  <div id="grain"></div><div id="flash"></div>${crop}
   <div class="seg">${scenes.map((s) => `<i style="flex:${s.beats}"><b></b></i>`).join("")}</div>
-  <div class="top-left" id="tl">${stamp(p.issue, sectionOf(p.kicker))}</div>
+  <div class="top-left" id="tl">${stamp(p.issue, section)}</div>
   <div class="top-right mono plate"><span class="meter">${Array.from({ length: 12 }, () => "<b></b>").join("")}</span><span>${dotDate(p.date)}</span></div>
   ${html.join("\n  ")}
   <div class="mono tick"><div id="tk">${Array.from({ length: 6 }, () => `<span>${ticker}</span>`).join("")}</div></div>
+  <div id="wipe"></div><div class="shut" id="shT"></div><div class="shut" id="shB"></div>
+  </div>
   <script>
-  var B = ${beat.toFixed(5)}, TOTAL = ${total.toFixed(4)}, SC = ${JSON.stringify(timed)};
-  var FX = ${p.photo?.fx ?? 540}, FY = ${p.photo?.fy ?? 400}, MZ = ${(p.photo?.maxZoom ?? 1.3).toFixed(3)}, PH = ${PH};
+  var B = ${beat.toFixed(5)}, TOTAL = ${total.toFixed(4)}, SC = ${JSON.stringify(timed)}, RU = ${roundup ? 1 : 0};
+  var SH = ${JSON.stringify(shots.map((x) => ({ fx: x.fx, fy: x.fy, mz: +x.maxZoom.toFixed(3) })))}, PH = ${PH};
+  var FX = SH[0] ? SH[0].fx : 540, FY = SH[0] ? SH[0].fy : 400, MZ = SH[0] ? SH[0].mz : 1.3;
   var cl = function (x) { return Math.min(1, Math.max(0, x)); };
   var o3 = function (k) { return 1 - Math.pow(1 - cl(k), 3); }, o5 = function (k) { return 1 - Math.pow(1 - cl(k), 5); };
+  var bo = function (k) { k = cl(k) - 1; return 1 + 1.9 * k * k * k + 0.9 * k * k; }; // lands a touch past the mark, then settles
   var $ = function (q, el) { return [].slice.call((el || document).querySelectorAll(q)); };
-  var ph = document.getElementById('ph'), bk = document.getElementById('bk'), under = document.getElementById('under'), flash = document.getElementById('flash'), grain = document.getElementById('grain'), tk = document.getElementById('tk'), tl = document.getElementById('tl');
-  var secs = $('.sc'), segs = $('.seg b'), cells = $('.meter b'), tickW = 600;
+  var stage = document.getElementById('stage'), cam = document.getElementById('cam'), wipe = document.getElementById('wipe'), shT = document.getElementById('shT'), shB = document.getElementById('shB');
+  var phs = $('.ph'), bks = $('.bk'), ph = phs[0], bk = bks[0], under = document.getElementById('under'), flash = document.getElementById('flash'), grain = document.getElementById('grain'), tk = document.getElementById('tk'), tl = document.getElementById('tl');
+  var secs = $('.sc'), segs = $('.seg b'), cells = $('.meter b'), tickW = 600, laid = false;
+  var viz = SC.map(function (s, i) { return document.querySelector('.viz[data-i="' + i + '"]'); });
   var hookIn = $('.hook .in'), endIn = $('.end .in'), big = document.querySelector('.end .big'), fl = document.querySelector('.end .fl');
   var STEP = hookIn.length > 1 ? (Math.min(MZ, 1.5) - 1) / (hookIn.length - 1) : 0;
   // Type as wide as the frame: every line is sized to the column, the stack then capped in height.
@@ -693,16 +791,62 @@ export function reel(p: ReelContent): Slide {
       hookIn.forEach(function (el) { fitW(el, col, cap, 60); });
       if (stack.getBoundingClientRect().height <= 700) break;
     }
-    $('.slab').forEach(function (el) { fitW(el, col, 360, 110); });
+    $('.key .slab').forEach(function (el) { fitW(el, col, 230, 110); });
+    $('.by .slab').forEach(function (el) { fitW(el, col * 0.62, 110, 54); });
     fitW(endIn[1], col, 240, 80); fitW(endIn[0], col * 0.8, 200, 70);
     fitW(document.querySelector('.end .stamp .w'), col - 84, 260, 90);
     tickW = tk.firstElementChild.getBoundingClientRect().width;
-    window.draw(0);
   });
+  // Where the pictures of each fact scene go: the room between the top bar and that scene's own text.
+  // Runs on the first frame, once every text has its final size.
+  function lay() {
+    laid = true;
+    SC.forEach(function (s, i) {
+      var v = viz[i], el = secs[i];
+      if (s.k === 'fact' && s.l === 'number') {
+        // A figure counts up to itself from the lowest number with as many digits (so its width holds).
+        var sl = el.querySelector('.slab'), m = sl.textContent.match(/^(.*?)(\\d[\\d.,]*\\d|\\d)(.*)$/);
+        if (m) {
+          var raw = m[2], group = /^\\d{1,3}(,\\d{3})+$/.test(raw), to = parseFloat(group ? raw.replace(/,/g, '') : raw.replace(',', '.')), dec = group ? 0 : (raw.split(/[.,]/)[1] || '').length;
+          if (to >= 10) sl._num = { pre: m[1], post: m[3], to: to, from: Math.pow(10, String(Math.floor(to)).length - 1), dec: dec, group: group, comma: !group && raw.indexOf(',') > 0 };
+        }
+      }
+      if (!v) return;
+      var top = el.getBoundingClientRect().top, y0 = 326, H = Math.max(280, top - 40 - y0), flip = s.f === 1;
+      var put = function (c, x, y, w, h, rot, dir) {
+        c.style.left = (flip ? 1080 - x - w : x) + 'px'; c.style.top = (y0 + y) + 'px'; c.style.width = w + 'px'; c.style.height = h + 'px';
+        c._r = flip ? -rot : rot; c._d = flip ? -dir : dir;
+        var im = c.querySelector('img'), ct = c.querySelector('.ct');
+        c._z = im ? +im.dataset.z : 1;
+        if (ct) { var size = 70; ct.style.fontSize = size + 'px'; while (c.scrollHeight > c.clientHeight + 1 && size > 22) { size -= 2; ct.style.fontSize = size + 'px'; } } // the cutting's headline, as big as its card allows
+      };
+      if (s.l === 'collage') {
+        var cs = $('.card', v);
+        put(cs[0], 36, 0, 620, Math.min(H * 0.86, 800), -3.2, -1);
+        put(cs[1], 516, H * 0.24, 528, Math.min(H * 0.74, 660), 2.8, 1);
+        if (H < 440) cs[2].style.display = 'none'; else put(cs[2], 120, H * 0.64, 340, H * 0.36, -6.5, -1);
+      } else if (s.l === 'split') {
+        var h1 = Math.round(H * 0.56);
+        $('.strip', v).forEach(function (c, j) { c.style.top = (y0 - 14 + (j ? h1 + 12 : 0)) + 'px'; c.style.height = (j ? H - h1 + 2 : h1) + 'px'; c._z = +c.querySelector('img').dataset.z; c._d = (j ? 1 : -1) * (flip ? -1 : 1); });
+      } else if (s.l === 'quote') {
+        put(v.querySelector('.card'), 668, 6, 300, Math.min(H * 0.8, 380), 4, 1);
+        v.querySelector('.qm').style.top = (y0 - 60) + 'px';
+      } else if (s.l === 'number') v.querySelector('.ruler').style.top = (top - 58) + 'px';
+    });
+  }
   window.draw = function (t) {
+    if (!laid) lay();
     t = Math.min(t, TOTAL - 0.0001);
     var i = 0; while (i < SC.length - 1 && t >= SC[i].b - 0.0005) i++;
-    var s = SC[i], u = t - s.a, d = s.b - s.a, r = u / d;
+    var s = SC[i], u = t - s.a, d = s.b - s.a, r = u / d, nx = SC[i + 1];
+    var pre = nx ? cl((u - (d - 0.14)) / 0.14) : 0, out = pre * pre; // the last frames before a cut: pictures whip out, the next cut winds up
+    var v = viz[i], free = s.k === 'fact' && v && (s.l === 'collage' || s.l === 'split'); // the photo is on the table, not behind the text
+    // Which photo: a round-up shows each story's own photo while that story is told, and only then.
+    var pi = RU && s.k === 'fact' ? Math.min(s.n, SH.length - 1) : 0;
+    if (SH.length) { ph = phs[pi]; bk = bks[pi]; FX = SH[pi].fx; FY = SH[pi].fy; MZ = SH[pi].mz; }
+    phs.forEach(function (el, j) { el.style.visibility = j === pi ? 'visible' : 'hidden'; });
+    bks.forEach(function (el, j) { el.style.visibility = j === pi ? 'visible' : 'hidden'; });
+    cam.style.opacity = free ? 0 : 1;
     var beatAt = t / B, sinceKick = (beatAt - Math.floor(beatAt + 0.0005)) * B;
     var kick = s.k === 'take' ? 0 : Math.exp(-Math.max(0, sinceKick) / 0.09);
     var hit = i > 0 ? Math.exp(-u / 0.07) : 0;
@@ -711,12 +855,14 @@ export function reel(p: ReelContent): Slide {
     if (s.k === 'hook') {
       var st = 0; for (var j = 1; j < hookIn.length; j++) st += o5((t - j * B) / 0.16);
       z = 1 + STEP * st + 0.008 * u / B; gx = 540; gy = PH * 0.5; look = 'brightness(' + (1 + 0.07 * kick).toFixed(3) + ')';
+    } else if (s.k === 'fact' && s.l === 'quote') {
+      z = 1 + 0.4 * (MZ - 1) + 0.05 * r; gx = 540; gy = PH * 0.5; dim = 0.3; look = 'grayscale(1) brightness(.5) blur(7px)';
     } else if (s.k === 'fact') {
-      var v = s.n % 3;
-      if (v === 0) { z = 1 + 0.55 * (MZ - 1) - 0.04 * r; gx = 540; gy = PH * 0.6; }
-      else if (v === 1) { z = 1.12 + 0.04 * r; gx = 470 + 60 * r; gy = PH * 0.5; }
+      var c = RU ? 0 : s.n % 3; // a round-up opens every story on the same steady move
+      if (c === 0) { z = 1 + 0.55 * (MZ - 1) - 0.04 * r; gx = 540; gy = PH * 0.6; }
+      else if (c === 1) { z = 1.12 + 0.04 * r; gx = 470 + 60 * r; gy = PH * 0.5; }
       else { z = 1 + 0.8 * (MZ - 1) + 0.04 * r; gx = 560; gy = PH * 0.62; }
-      mono = 1; look = 'grayscale(1) brightness(' + (1.16 + 0.1 * kick).toFixed(3) + ') contrast(1.05)';
+      mono = free ? 0 : 1; dim = free ? 0.24 : 0.36; look = 'grayscale(1) brightness(' + (1.16 + 0.1 * kick).toFixed(3) + ') contrast(1.05)';
     } else if (s.k === 'take') {
       z = 1 + 0.35 * (MZ - 1) + 0.05 * r; gx = 540; gy = PH * 0.5; dim = 0.3; look = 'brightness(.62) blur(9px)';
     } else {
@@ -731,11 +877,24 @@ export function reel(p: ReelContent): Slide {
       bk.style.filter = 'blur(34px) saturate(1.25) grayscale(' + mono + ') brightness(' + (dim + 0.05 * kick).toFixed(3) + ')';
     }
     under.style.transform = 'translateY(' + (s.k === 'fact' ? 150 : 0) + 'px)'; // the scrim starts where the text does
-    // A flash on every cut: soft at the start and into the break, hard on the drop.
-    flash.style.opacity = ((i === 0 ? 0.25 : s.k === 'take' ? 0.3 : s.k === 'end' ? 0.8 : 0.55) * (1 - o3(u / 0.22))).toFixed(3);
+    // The cut into this scene, and the wind-up of the next one.
+    var fla = 0, wp = -1, sh = 0, jx = 0, inv = 0;
+    if (i === 0) fla = 0.25 * (1 - o3(u / 0.22));
+    else if (s.x === 'soft') fla = 0.3 * (1 - o3(u / 0.22));
+    else if (s.x === 'drop') fla = 0.8 * (1 - o3(u / 0.22));
+    else if (s.x === 'wipe') { if (u < 0.24) wp = 0.5 + 0.5 * o3(u / 0.24); }
+    else if (s.x === 'shutter') sh = 1 - o3(u / 0.2);
+    else if (s.x === 'glitch') { var g = Math.floor(u * 30 + 0.01); if (g < 5) { jx = [28, -20, 13, -7, 3][g]; inv = g === 0 ? 1 : 0; } fla = 0.3 * (1 - o3(u / 0.14)); }
+    if (nx && pre > 0) { if (nx.x === 'wipe') wp = 0.5 * out; else if (nx.x === 'shutter') sh = out; }
+    flash.style.opacity = fla.toFixed(3);
+    wipe.style.transform = 'translateX(' + (wp < 0 ? -2400 : -2000 + 4000 * wp).toFixed(1) + 'px) skewX(-14deg)';
+    shT.style.transform = shB.style.transform = 'scaleY(' + sh.toFixed(4) + ')';
+    stage.style.transform = jx ? 'translateX(' + jx + 'px)' : 'none';
+    stage.style.filter = inv ? 'invert(1)' : 'none';
     var f = Math.round(t * 30);
     grain.style.transform = 'translate(' + ((f * 97) % 256) + 'px,' + ((f * 57) % 256) + 'px)';
     secs.forEach(function (el, j) { el.style.visibility = j === i ? 'visible' : 'hidden'; });
+    viz.forEach(function (el, j) { if (el) el.style.visibility = j === i ? 'visible' : 'hidden'; });
     segs.forEach(function (el, j) { el.style.transform = 'scaleX(' + cl((t - SC[j].a) / (SC[j].b - SC[j].a)).toFixed(4) + ')'; });
     var on = s.k === 'take' ? 2 + Math.round(2 * Math.exp(-((beatAt * 2) % 1) * B / 2 / 0.05)) : Math.round(3 + 9 * Math.exp(-Math.max(0, sinceKick) / 0.16));
     cells.forEach(function (c, j) { c.className = j < on ? 'on' : ''; });
@@ -744,13 +903,47 @@ export function reel(p: ReelContent): Slide {
     var el = secs[i];
     if (s.k === 'hook') hookIn.forEach(function (ln, j) { ln.style.transform = 'translateY(' + (j === 0 ? 0 : 112 * (1 - o5((t - j * B) / 0.22))).toFixed(2) + '%)'; });
     if (s.k === 'fact') {
-      el.querySelector('.slab').style.clipPath = 'inset(0 ' + (100 * (1 - o5(u / 0.2))).toFixed(2) + '% 0 0)';
-      $('.w', el).forEach(function (w, j) { var k = o3((u - 0.5 * B - j * 0.045) / 0.22); w.style.opacity = k.toFixed(3); w.style.transform = 'translateY(' + (22 * (1 - k)).toFixed(2) + 'px)'; });
+      // The words land while the voice says them (s.v: when it starts, how long it speaks).
+      var ws = $('.w', el), w0 = s.v ? s.v[0] + 0.04 : 0.5 * B, stepW = s.v ? Math.min(0.2, 0.8 * s.v[1] / ws.length) : 0.045;
+      var slab = el.querySelector('.slab'), chip = el.querySelector('.chip');
+      slab.style.clipPath = 'inset(0 ' + (100 * (1 - o5((u - (s.l === 'quote' ? w0 + ws.length * stepW : 0)) / 0.2))).toFixed(2) + '% 0 0)';
+      if (chip) chip.style.clipPath = 'inset(0 ' + (100 * (1 - o5((u - 0.06) / 0.24))).toFixed(2) + '% 0 0)';
+      if (slab._num) {
+        var q = slab._num, val = q.from + (q.to - q.from) * o3(u / Math.min(0.9, d * 0.4)), txt = val.toFixed(q.dec);
+        if (q.group) txt = txt.replace(/\\B(?=(\\d{3})+$)/g, ','); else if (q.comma) txt = txt.replace('.', ',');
+        slab.textContent = q.pre + txt + q.post;
+      }
+      ws.forEach(function (w, j) {
+        var k = o3((u - w0 - j * stepW) / 0.2); w.style.opacity = k.toFixed(3); w.style.transform = 'translateY(' + (22 * (1 - k)).toFixed(2) + 'px)';
+        if (w.className.indexOf('hi') > 0) w.style.setProperty('--k', o3((u - w0 - j * stepW - 0.1) / 0.3).toFixed(3));
+      });
       el.querySelector('.cnt i').style.transform = 'scaleX(' + cl(r).toFixed(4) + ')';
+      if (v && s.l === 'collage') $('.card', v).forEach(function (c, j) {
+        var k = cl((u - 0.02 - j * 0.1) / 0.5), e = bo(k), dir = c._d || 1;
+        var x = dir * (1 - e) * 1250, y = (1 - e) * 140 - (5 + 4 * j) * u - out * 1700;
+        var rot = (c._r || 0) + dir * (1 - e) * 16 + 0.3 * u * (j % 2 ? -1 : 1), sc = 1 + 0.1 * (1 - o3(k)) + 0.006 * kick;
+        c.style.opacity = k > 0 ? 1 : 0;
+        c.style.transform = 'translate(' + x.toFixed(1) + 'px,' + y.toFixed(1) + 'px) rotate(' + rot.toFixed(3) + 'deg) scale(' + sc.toFixed(4) + ')';
+        c.style.filter = out > 0.02 ? 'blur(' + (10 * out).toFixed(1) + 'px)' : 'none';
+        var im = c.querySelector('img'); if (im) im.style.transform = 'scale(' + ((c._z || 1) * (1 + 0.06 * r)).toFixed(4) + ')';
+      });
+      if (v && s.l === 'split') $('.strip', v).forEach(function (c, j) {
+        var e = o5((u - j * 0.08) / 0.4), dir = c._d || 1;
+        c.style.transform = 'translateX(' + (dir * ((1 - e) * 1100 + out * 1300)).toFixed(1) + 'px)';
+        c.querySelector('img').style.transform = 'translateX(' + (dir * (34 - 68 * r)).toFixed(1) + 'px) scale(' + ((c._z || 1) * 1.14 + 0.004 * kick).toFixed(4) + ')';
+      });
+      if (v && s.l === 'quote') {
+        var qm = v.querySelector('.qm'), pc = v.querySelector('.card'), kq = o3(u / 0.3), e2 = bo(cl((u - 0.08) / 0.5));
+        qm.style.opacity = (0.95 * kq * (1 - out)).toFixed(3); qm.style.transform = 'scale(' + (1.25 - 0.25 * kq).toFixed(4) + ')';
+        pc.style.opacity = u > 0.08 ? 1 : 0;
+        pc.style.transform = 'translate(' + ((1 - e2) * 600).toFixed(1) + 'px,' + (-out * 1500 - 4 * u).toFixed(1) + 'px) rotate(' + ((pc._r || 0) + (1 - e2) * 14).toFixed(3) + 'deg)';
+        pc.querySelector('img').style.transform = 'scale(' + (1.08 + 0.06 * r).toFixed(4) + ')';
+      }
+      if (v && s.l === 'number') { var ru = v.querySelector('.ruler'); ru.style.transform = 'translateX(' + (-((u * 150) % 40)).toFixed(2) + 'px)'; ru.style.opacity = (0.75 * o3(u / 0.3)).toFixed(3); }
     }
     if (s.k === 'take') {
-      var ws = $('.w', el), step = Math.min(B / 2, (d - 1.3 * B) / ws.length);
-      ws.forEach(function (w, j) { var k = o3((u - 0.08 - j * step) / 0.16); w.style.opacity = k.toFixed(3); w.style.transform = 'translateY(' + (18 * (1 - k)).toFixed(2) + 'px)'; });
+      var ws2 = $('.w', el), step = Math.min(B / 2, (d - 1.3 * B) / ws2.length);
+      ws2.forEach(function (w, j) { var k = o3((u - 0.08 - j * step) / 0.16); w.style.opacity = k.toFixed(3); w.style.transform = 'translateY(' + (18 * (1 - k)).toFixed(2) + 'px)'; });
     }
     if (s.k === 'end') {
       var k0 = o5(u / 0.22);
@@ -761,15 +954,32 @@ export function reel(p: ReelContent): Slide {
   };
   </script>`;
   const extra = `${frameCss}
-  html,body{width:1080px}
-  body{background-color:#0b0b0c;background-image:linear-gradient(rgba(244,244,242,.05) 1px,transparent 1px),linear-gradient(90deg,rgba(244,244,242,.05) 1px,transparent 1px);background-size:90px 90px}
-  #bk{position:absolute;inset:-70px;${p.photo ? `background:url(${pathToFileURL(p.photo.back).href}) center/cover` : "display:none"}}
+  html,body{width:1080px;background-color:#0b0b0c}
+  #stage{position:absolute;left:0;top:0;width:1080px;height:1920px;overflow:hidden;background-color:#0b0b0c;background-image:linear-gradient(rgba(244,244,242,.05) 1px,transparent 1px),linear-gradient(90deg,rgba(244,244,242,.05) 1px,transparent 1px);background-size:90px 90px}
+  .bk{position:absolute;inset:-70px;background-position:center;background-size:cover}
   #cam{position:absolute;left:0;top:0;width:1080px;height:${PH}px;overflow:hidden${PH < 1920 ? ";-webkit-mask-image:linear-gradient(180deg,#000 0,#000 calc(100% - 300px),transparent 100%);mask-image:linear-gradient(180deg,#000 0,#000 calc(100% - 300px),transparent 100%)" : ""}}
-  #ph{position:absolute;left:0;top:0;width:1080px;height:${PH}px;will-change:transform,filter}
+  .ph{position:absolute;left:0;top:0;width:1080px;height:${PH}px;will-change:transform,filter}
   #shade{position:absolute;inset:0;background:linear-gradient(180deg,rgba(11,11,12,.42) 0,rgba(11,11,12,.12) 260px,rgba(11,11,12,0) 400px)}
   #under{position:absolute;left:0;right:0;top:-200px;height:2320px;background:linear-gradient(180deg,rgba(11,11,12,0) 760px,rgba(11,11,12,.5) 960px,rgba(11,11,12,.8) 1160px,rgba(11,11,12,.8) ${Math.max(1160, PH + 200)}px,rgba(11,11,12,${PH < 1920 ? ".45" : ".92"}) 2120px)}
+  .viz{position:absolute;inset:0;visibility:hidden}
+  .card{position:absolute;margin:0;padding:12px;background:#f4f4f2;box-shadow:0 34px 90px rgba(0,0,0,.6),0 4px 14px rgba(0,0,0,.45);opacity:0;will-change:transform}
+  .im{width:100%;height:100%;overflow:hidden;background:#0b0b0c}
+  .im img{display:block;width:100%;height:100%;object-fit:cover;will-change:transform}
+  .viz figcaption{position:absolute;right:12px;bottom:12px;background:#f4f4f2;color:#0b0b0c;font-size:16px;line-height:1;padding:8px 10px 5px;text-shadow:none}
+  .strip{position:absolute;left:0;width:1080px;margin:0;overflow:hidden;border-top:3px solid #f4f4f2;border-bottom:3px solid #f4f4f2;will-change:transform}
+  img.bw{filter:grayscale(1) contrast(1.08)}
+  .clip{display:flex;flex-direction:column;padding:26px 28px 22px;color:#0b0b0c;overflow:hidden}
+  .clip .ch,.clip .cf{display:flex;justify-content:space-between;font-size:17px;line-height:1;color:#0b0b0c;text-shadow:none}
+  .clip .ch{border-bottom:3px solid #0b0b0c;padding-bottom:12px}.clip .cf{border-top:2px solid rgba(11,11,12,.5);padding-top:12px}
+  .clip .ct{flex:1;display:flex;align-items:center;margin:14px 0;font-size:70px;line-height:.94;letter-spacing:-.03em;color:#0b0b0c;text-shadow:none}
+  .strip figcaption{right:auto;left:72px;bottom:16px}
+  .qm{position:absolute;left:56px;font-size:560px;line-height:.9;transform-origin:20% 30%;text-shadow:0 4px 40px rgba(0,0,0,.5)}
+  .ruler{position:absolute;left:-80px;width:1300px;height:26px;background:repeating-linear-gradient(90deg,#f4f4f2 0,#f4f4f2 3px,transparent 3px,transparent 40px)}
   #grain{position:absolute;inset:-256px;${p.grain ? `background-image:url(${p.grain});` : ""}background-size:256px 256px;mix-blend-mode:overlay;opacity:.38}
   #flash{position:absolute;inset:0;background:#f4f4f2;opacity:0}
+  #wipe{position:absolute;left:-360px;top:-240px;width:1800px;height:2400px;background:#f4f4f2;transform:translateX(-2400px) skewX(-14deg);will-change:transform}
+  .shut{position:absolute;left:0;width:1080px;height:962px;background:#0b0b0c;transform:scaleY(0)}
+  #shT{top:0;transform-origin:50% 0}#shB{bottom:0;transform-origin:50% 100%}
   .crop i:nth-child(1),.crop i:nth-child(2){top:190px}.crop i:nth-child(3),.crop i:nth-child(4){bottom:380px}
   .seg{position:absolute;left:72px;right:72px;top:250px;display:flex;gap:8px}
   .seg i{height:5px;background:rgba(244,244,242,.32);position:relative;overflow:hidden;box-shadow:0 0 12px rgba(11,11,12,.45)}
@@ -783,10 +993,15 @@ export function reel(p: ReelContent): Slide {
   .in{display:inline-block;white-space:nowrap;will-change:transform}
   .cnt{display:flex;align-items:center;gap:16px;font-size:25px;margin-bottom:24px;text-shadow:0 1px 3px rgba(0,0,0,.7)}
   .cnt i{flex:1;height:3px;background:#f4f4f2;transform-origin:0 50%}
+  .chip{background:#f4f4f2;color:#0b0b0c;padding:8px 12px 5px;text-shadow:none;white-space:nowrap;line-height:1}
   .key{line-height:.86}
-  .slab{display:inline-block;white-space:nowrap;background:#f4f4f2;color:#0b0b0c;padding:.1em .1em .04em}
+  .slab{display:inline-block;white-space:nowrap;background:#f4f4f2;color:#0b0b0c;padding:.1em .1em .04em;font-variant-numeric:tabular-nums}
   .line{font-size:62px;font-weight:600;line-height:1.12;letter-spacing:-.025em;margin-top:34px;text-shadow:0 2px 20px rgba(0,0,0,.55)}
   .w{display:inline-block;will-change:transform,opacity}
+  .w.hi{position:relative}
+  .w.hi::after{content:"";position:absolute;left:0;right:0;bottom:.01em;height:.085em;background:#f4f4f2;transform-origin:0 50%;transform:scaleX(var(--k,0))}
+  .said{font-size:84px;font-style:italic;font-weight:300;line-height:1.05;letter-spacing:-.035em;text-shadow:0 2px 20px rgba(0,0,0,.55)}
+  .by{line-height:.86;margin-top:30px}
   .quote{font-size:176px;font-style:italic;font-weight:300;line-height:.98;letter-spacing:-.04em}
   .end .big{transform-origin:50% 60%;margin-bottom:46px}
   .end .stamp{display:flex;padding:36px 42px 28px;gap:14px}.end .stamp .w{align-self:flex-start;white-space:nowrap}.end .stamp .n{font-size:27px;border-top-width:3px;padding-top:14px}

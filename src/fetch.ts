@@ -111,7 +111,35 @@ export async function fetchStories(firstSeen: Record<string, string> = {}): Prom
 
 /* ---------- Article page: text + og:image ---------- */
 
-export type Article = { text: string; ogImage?: string; images?: string[] };
+// alt: the alt text and caption the publisher gave the photo. linked: it sits inside a link to another page
+// (a related story's thumbnail, a promo), so it is not a photo of this story. pos: where it sits in the article, 0-1.
+export type ArticleImage = { url: string; alt: string; linked: boolean; pos: number };
+// declared: the image the source names as this article's own, most trustworthy first (JSON-LD primary
+// image, then og:image / twitter:image). ogImage is the first of them, kept for older callers.
+export type Article = { text: string; ogImage?: string; declared?: string[]; images?: ArticleImage[] };
+
+// The article's own image from the page's JSON-LD: the WebPage's primaryImageOfPage, else the image of
+// the NewsArticle / Article node. Never an author's avatar or the publisher's logo.
+function ldImages(html: string): string[] {
+  const out: string[] = [];
+  const urlOf = (v: any, byId: Map<string, any>): string | undefined => {
+    if (!v) return;
+    if (typeof v === "string") return /^https?:\/\//.test(v) ? v : undefined;
+    if (Array.isArray(v)) return urlOf(v[0], byId);
+    return v.url || v.contentUrl || urlOf(byId.get(v["@id"]), new Map());
+  };
+  for (const m of html.matchAll(/<script[^>]+application\/ld\+json[^>]*>([\s\S]*?)<\/script>/gi)) {
+    try {
+      const j = JSON.parse(m[1]);
+      const nodes: any[] = Array.isArray(j) ? j : j["@graph"] ?? [j];
+      const byId = new Map(nodes.filter((n) => n?.["@id"]).map((n) => [n["@id"], n]));
+      const is = (n: any, re: RegExp) => [n?.["@type"]].flat().some((t) => re.test(String(t)));
+      for (const n of nodes.filter((n) => is(n, /WebPage/))) { const u = urlOf(n.primaryImageOfPage, byId); if (u) out.push(u); }
+      for (const n of nodes.filter((n) => is(n, /Article|BlogPosting|Report/))) { const u = urlOf(n.image, byId) ?? urlOf(n.thumbnailUrl, byId); if (u) out.push(u); }
+    } catch {}
+  }
+  return out;
+}
 
 export async function fetchArticle(url: string): Promise<Article> {
   try {
@@ -130,14 +158,23 @@ export async function fetchArticle(url: string): Promise<Article> {
       .filter((t) => t.length > 60);
     // Photos inside the article body: often the clean, full-size original of a branded og:image social card.
     const inArticle = body !== html; // whole-page images are mostly ads and related-story thumbnails
-    const images = !inArticle ? [] : [...body.matchAll(/<img\b[^>]*>/gi)].map((m) => {
-      const tag = m[0];
+    const images: ArticleImage[] = !inArticle ? [] : [...body.matchAll(/<img\b[^>]*>/gi)].map((m) => {
+      const tag = m[0], at = m.index ?? 0;
       const attr = (n: string) => tag.match(new RegExp(`\\s${n}=["']([^"']+)`, "i"))?.[1];
       const set = attr("srcset") || attr("data-srcset");
       const best = set?.split(",").map((x) => x.trim().split(/\s+/)).sort((a, b) => parseInt(b[1] ?? "0") - parseInt(a[1] ?? "0"))[0]?.[0];
-      return decodeEntities(best || attr("data-src") || attr("src") || "");
-    }).filter((u) => /^https?:\/\//.test(u) && !/logo|avatar|icon|sprite|placeholder|gravatar|\.svg|\.gif/i.test(u));
-    return { text: paras.join("\n").slice(0, 7000), ogImage: decodeEntities(meta("og:image") || meta("twitter:image") || "") || undefined, images: [...new Set(images)].slice(0, 4) };
+      // Inside a link? A link to the image file itself (a lightbox) is the story's own photo; a link to
+      // another page is a related story or a promo, and its thumbnail shows somebody else's news.
+      const before = body.slice(0, at);
+      const open = before.lastIndexOf("<a "), close = before.lastIndexOf("</a>");
+      const href = open > close ? before.slice(open).match(/\shref=["']([^"']+)/i)?.[1] ?? "" : "";
+      const linked = open > close && !/\.(jpe?g|png|webp|avif)(\?|$)/i.test(href) && href.replace(/[#?].*$/, "").replace(/\/$/, "") !== url.replace(/[#?].*$/, "").replace(/\/$/, "");
+      const caption = body.slice(at, at + 900).match(/^[\s\S]{0,400}?<figcaption[^>]*>([\s\S]*?)<\/figcaption>/i)?.[1] ?? "";
+      return { url: decodeEntities(best || attr("data-src") || attr("src") || ""), alt: `${decodeEntities(attr("alt") ?? "")} ${strip(caption)}`.trim().slice(0, 200), linked, pos: at / Math.max(1, body.length) };
+    }).filter((i) => /^https?:\/\//.test(i.url) && !/logo|avatar|icon|sprite|placeholder|gravatar|sidebar|banner|\.svg|\.gif/i.test(i.url));
+    const seen = new Set<string>();
+    const declared = [...ldImages(html), meta("og:image"), meta("twitter:image")].filter((u): u is string => Boolean(u)).map((u) => decodeEntities(u)).filter((u) => !/gravatar|logo|avatar/i.test(u));
+    return { text: paras.join("\n").slice(0, 7000), ogImage: declared[0], declared: [...new Set(declared)], images: images.filter((i) => !seen.has(i.url) && seen.add(i.url)).slice(0, 12) };
   } catch (e) {
     console.warn(`  [article] fetch failed: ${(e as Error).message}`);
     return { text: "" };
@@ -172,7 +209,7 @@ export async function downloadImage(url: string, name: string): Promise<string |
   }
 }
 
-/* ---------- Best photo: biggest clean version among the candidates ---------- */
+/* ---------- Full-size variants of a photo URL (which photo to use is decided in cover.ts) ---------- */
 
 // Full-size variants of a resized image URL (WordPress "-1200x630" suffixes, wp.com/Jetpack resize params).
 export function upgradeUrl(url: string): string[] {
@@ -187,30 +224,4 @@ export function upgradeUrl(url: string): string[] {
     }
   } catch {}
   return [...out, url];
-}
-
-// Downloads up to `max` candidates (full-size variants first) and keeps the one with the most pixels.
-// A branded social card (logo baked in, 1200x630) usually loses to the original photo in the article.
-export async function downloadBest(urls: (string | undefined)[], name: string, max = 4): Promise<string | undefined> {
-  const tried = new Set<string>();
-  let best: { file: string; px: number } | undefined;
-  let n = 0;
-  for (const raw of urls) {
-    if (!raw || n >= max) continue;
-    for (const url of upgradeUrl(raw.replace(/&amp;/g, "&"))) {
-      if (tried.has(url)) continue;
-      tried.add(url);
-      // "-photoN", never "-N": the slides are <slug>-N.jpg, and on the media host a photo with a slide's
-      // name took that slide's place (the upload of an existing name is kept as it is).
-      const file = await downloadImage(url, `${name}-photo${tried.size}`);
-      if (!file) continue;
-      n++;
-      const { width = 0, height = 0 } = imageSize(fs.readFileSync(file));
-      if (width / height > 2.2 || height / width > 2) break; // banners and strips
-      // The first candidate (og:image) wins unless another is clearly bigger.
-      if (!best || width * height > best.px * 1.5) best = { file, px: width * height };
-      break; // got this candidate's biggest variant
-    }
-  }
-  return best?.file;
 }

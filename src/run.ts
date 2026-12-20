@@ -4,7 +4,9 @@ import fs from "node:fs";
 import { spawnSync } from "node:child_process";
 import path from "node:path";
 import { CONFIG, PATHS, BRAND, ROOT } from "./config.ts";
-import { fetchStories, fetchArticle, downloadImage, downloadBest, type Story } from "./fetch.ts";
+import { fetchStories, fetchArticle, downloadImage, type Story, type Article as SourceArticle } from "./fetch.ts";
+import { pickCover, coverSubjects } from "./cover.ts";
+import { factProblems } from "./write.ts";
 import { pickStories, writePost, reviewPost, rewritePost, writeSpotlight, writeCuriosity, buildCaption, lengthProblems, hasClaude, type WrittenPost } from "./write.ts";
 import { postSlides, agendaCover, agendaList, pollCover, storyFrame, weekBoard, weekGenres, weekDay, weekSave, type PostContent, type Slide, type WeekItem } from "./templates.ts";
 import { writeAgenda, agendaSlidesData, writePoll, writeWeek, dayLabel, GENRES, shotgunDetails, shotgunPortrait } from "./formats.ts";
@@ -37,7 +39,7 @@ const RADAR_PT_MIN_HEAT = Number(process.env.RADAR_PT_MIN_HEAT ?? 8);
 const RADAR_GLOBAL_MIN_HEAT = Number(process.env.RADAR_GLOBAL_MIN_HEAT ?? 10);
 // Portugal first in everything: a story from abroad only goes out when it's this hot (1-10).
 const GLOBAL_MIN_HEAT = Number(process.env.GLOBAL_MIN_HEAT ?? 8);
-const RADAR_DAILY_MAX = Number(process.env.RADAR_DAILY_MAX ?? 7); // 5 scheduled + up to 2 breaking
+const RADAR_DAILY_MAX = Number(process.env.RADAR_DAILY_MAX ?? 8); // 6 scheduled (5 posts and the day's reel) + up to 2 breaking
 const RADAR_GAP_MIN = Number(process.env.RADAR_GAP_MIN ?? 75);
 // --slot NAME: daily themed slot (one theme per post, so the feed covers every niche).
 const SLOTS: Record<string, string> = {
@@ -84,6 +86,12 @@ const sleep = (ms: number) => new Promise((r) => setTimeout(r, ms));
 const prepArg = args.indexOf("--prepare");
 const prepareDay = prepArg >= 0 ? args[prepArg + 1] : "";
 const prepare = Boolean(prepareDay) && !dry;
+// The reel slots have their own desk (reel-slot.ts): they retell posts that are already written and checked.
+// In a process of its own, which ends by itself: the speech engine does not survive a process.exit().
+if (slotArg >= 0 && ["pt-reel", "pt-week"].includes(args[slotArg + 1])) {
+  const r = spawnSync(process.execPath, [path.join(ROOT, "src", "reel-slot.ts"), prepareDay || new Date().toISOString().slice(0, 10), args[slotArg + 1], ...(prepare ? [] : ["--dry"])], { stdio: "inherit" });
+  process.exit(r.status ?? 1);
+}
 
 // In CI: commit the article right after each post and redeploy the site, so the
 // "full story" link works while the remaining launch posts are still queued.
@@ -110,7 +118,7 @@ function syncQueue(label: string) {
 
 // Prepare mode: host the rendered files, validate everything (incl. a real Instagram container that is
 // never published) and add the post to the queue.
-async function enqueue(p: { kind: QueueItem["kind"]; files: string[]; video?: string; stories?: string[]; slideHandles?: string[][]; caption: string; handles: string[]; article: QueueItem["article"]; posted: QueueItem["posted"]; featured?: string; storyAt?: string }) {
+async function enqueue(p: { kind: QueueItem["kind"]; files: string[]; video?: string; stories?: string[]; slideHandles?: string[][]; caption: string; handles: string[]; article: QueueItem["article"]; posted: QueueItem["posted"]; featured?: string; storyAt?: string; photoOf?: string; release?: QueueItem["release"] }) {
   const urls: string[] = [];
   for (const f of p.files) urls.push(await hostImage(f));
   const videoUrl = p.video ? await hostImage(p.video).catch(() => undefined) : undefined;
@@ -131,7 +139,7 @@ async function enqueue(p: { kind: QueueItem["kind"]; files: string[]; video?: st
   }
   const item: QueueItem = {
     key: `${prepareDay}-${slot}`, day: prepareDay, slot, at: at.toISOString(), status: "ready", preparedAt: new Date().toISOString(),
-    headline: p.article.headline, kind: p.kind, urls, videoUrl, storyUrl, storyVideos: storyVideos.length ? storyVideos : undefined, caption: p.caption, handles: p.handles, slideHandles: p.slideHandles, article: p.article, posted: p.posted, featured: p.featured, storyAt: p.storyAt, checks: [],
+    headline: p.article.headline, kind: p.kind, urls, videoUrl, storyUrl, storyVideos: storyVideos.length ? storyVideos : undefined, caption: p.caption, handles: p.handles, slideHandles: p.slideHandles, article: p.article, posted: p.posted, featured: p.featured, storyAt: p.storyAt, photoOf: p.photoOf, release: p.release, checks: [],
   };
   try {
     item.checks = await validate(item, Boolean(CONFIG.igUserId && CONFIG.igToken));
@@ -586,7 +594,7 @@ const queue = chosen.map((p) => byId.get(p.id)).filter((s): s is Story => Boolea
 let done = 0;
 // Runner-up: the best reviewed draft that cleared a lower bar (accurate, decent interest). If the whole
 // queue is dropped, the slot publishes it instead of staying empty. Accuracy is never lowered.
-type Draft = { article: { text: string; ogImage?: string }; written: WrittenPost; quality: { interest: number; accuracy: number; hook: number } };
+type Draft = { article: SourceArticle; written: WrittenPost; quality: { interest: number; accuracy: number; hook: number } };
 let fallback: (Draft & { s: Story; score: number }) | null = null;
 const reuse = new Map<string, Draft>();
 const fallbackIfLast = (s: Story) => {
@@ -601,7 +609,7 @@ for (const s of queue) {
   console.log(`\n→ ${s.source}: ${s.title}`);
   const re = reuse.get(s.id);
   const pre = preset.get(s.id);
-  const article = re ? re.article : pre ? { text: "", ogImage: pre.image } : tip && s.id === tipStory?.id ? { text: tip.text, ogImage: tip.image } : await fetchArticle(s.url);
+  const article: SourceArticle = re ? re.article : pre ? { text: "", declared: pre.image ? [pre.image] : [] } : tip && s.id === tipStory?.id ? { text: tip.text, declared: tip.image ? [tip.image] : [] } : await fetchArticle(s.url);
   let written: WrittenPost | null = re ? re.written : pre ? pre.written : tip?.written && s.id === tipStory?.id ? tip.written : await writePost(s, article.text);
   if (!written || written.skip) {
     console.log("  skipped by editor");
@@ -632,7 +640,19 @@ for (const s of queue) {
     // once more. On the last round a good draft still goes out (the slides shrink text to fit).
     const long = lengthProblems(written);
     if (long.length) console.log(`  too long: ${long.join("; ")}`);
-    if (good && ((r.verdict === "publish" && !long.length) || round === ROUNDS - 1)) break; // never ship an unreviewed rewrite
+    // Figures and names the source doesn't have: a draft that still carries one after the last rewrite is
+    // dropped, however well it reads. Accuracy is the one bar that never comes down.
+    const wrong = factProblems(written, material);
+    if (wrong.length) {
+      console.log(`  not in the source: ${wrong.join("; ")}`);
+      if (round === ROUNDS - 1) {
+        written = null;
+        break;
+      }
+      r.problems.push(...wrong);
+      r.fixes = `${r.fixes}\nFacts (checked against the source, not negotiable): ${wrong.join("; ")}.`.trim();
+    }
+    if (!wrong.length && good && ((r.verdict === "publish" && !long.length) || round === ROUNDS - 1)) break; // never ship an unreviewed rewrite
     if (long.length) {
       r.problems.push(...long);
       r.fixes = `${r.fixes}\nLengths (counted, not negotiable): ${long.join("; ")}. Cut the weakest sentence first; never drop a name, date or number to save words.`.trim();
@@ -653,10 +673,20 @@ for (const s of queue) {
   }
 
   const slug = `${prepareDay || new Date().toISOString().slice(0, 10)}-${slugify(written.headline)}`;
-  // og:image is usually the biggest version; feed thumbnails are often ~600px.
+  // The cover shows who the headline is about, or no photo at all (cover.ts). photoOf: what we know the
+  // photo shows and why we trust it; it goes to the editor's preview on Telegram.
   let imagePath: string | undefined;
   let photoCredit: string | undefined; // set when the photo isn't the source's own press photo
-  imagePath = await downloadBest([article.ogImage, ...((article as { images?: string[] }).images ?? []), s.feedImage], slug);
+  let photoOf = "";
+  const names = written.people.map((x) => x.name);
+  const subjects = pre ? [pre.artist.name] : coverSubjects(written.headline, written.highlight, written.people);
+  // A hand-picked tip's photo was chosen by the editor: it is the story's photo as given.
+  const cover = await pickCover({ slug, subjects, others: tip && s.id === tipStory?.id ? [] : names, declared: [...(article.declared ?? []), s.feedImage], images: article.images, strict: Boolean(pre) });
+  if (cover) {
+    imagePath = cover.file;
+    photoOf = cover.shows ? `${cover.shows} (${cover.why})` : cover.why;
+    console.log(`  cover photo: ${photoOf}`);
+  }
   // No press photo: the artist's own Wikipedia photo (spotlights), else a scene photo from our library.
   // A real photo always beats a type-only cover.
   // A spotlight shows the artist or doesn't go out: never a stand-in photo.
@@ -673,26 +703,25 @@ for (const s of queue) {
     }
     imagePath = real.file;
     photoCredit = real.credit;
+    photoOf = `${pre.artist.name} (their own photo: ${given ? "given to us" : "their Wikipedia page"})`;
     console.log(`  artist photo: ${real.credit}`);
   }
-  // No press photo: the Wikipedia photo of who the story is about (free licence only).
-  for (const who of imagePath ? [] : written.people.slice(0, 3)) {
-    const wp = await wikiPhoto(who.name, "en", slug).catch(() => undefined);
+  // No press photo: the Wikipedia photo of who the HEADLINE is about (free licence only). Never somebody
+  // who is only mentioned in the story: that put one artist's face on another artist's news.
+  for (const who of imagePath ? [] : subjects.slice(0, 2)) {
+    const wp = await wikiPhoto(who, "en", slug, true).catch(() => undefined);
     if (wp) {
       imagePath = wp.file;
       photoCredit = wp.credit;
-      console.log(`  photo of ${who.name}: ${wp.credit}`);
+      photoOf = `${who} (their Wikipedia page)`;
+      console.log(`  photo of ${who}: ${wp.credit}`);
       break;
     }
   }
-  // Then a real photo clubs and photographers gave us (never generic stock), else a type-only cover.
+  // Nobody to show: a type-only cover. A scene photo from our library would say nothing about this story.
   if (!imagePath) {
-    const real = await libraryPhoto(slug, ["crowd", "club"]);
-    if (real) {
-      imagePath = real.file;
-      photoCredit = real.credit;
-      console.log(`  photo from our library: ${real.credit}`);
-    } else console.warn("  [img] no photo found: typographic cover");
+    photoOf = "no photo: type-only cover";
+    console.warn(`  [cover] no photo that shows ${subjects.join(" / ") || "this story"}: typographic cover`);
   }
 
   const photo = imagePath ? await preparePhoto(imagePath) : undefined;
@@ -741,6 +770,8 @@ for (const s of queue) {
       posted: { id: s.id, url: s.url, title: s.title, headline: written.headline, source: s.source, slug },
       featured: pre?.artist.name,
       storyAt: pre || tip ? undefined : s.published.toISOString(),
+      photoOf,
+      release: written.release?.artist && written.release.title ? written.release : undefined,
     });
     if (ok && pre) markFeatured(pre.artist);
     syncQueue(slug);

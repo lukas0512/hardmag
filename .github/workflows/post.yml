@@ -9,7 +9,9 @@ name: HARDMAG — post
 #      spotlight) gets one re-check for something fresher.
 #   4. when there's nothing to prepare: the hourly breaking-news radar (08:00-24:00), which posts
 #      at once only a story under 6 h old that the editor rates 9/10 or more.
-# Slots (UTC = Lisbon winter time, ±20 min per day): pt-news 08:50, pt-midday 12:15, pt-artists 15:00, pt-scene 19:45, pt-night 22:30.
+# Slots (UTC = Lisbon winter time, ±20 min per day): pt-news 08:50, pt-midday 12:15, pt-artists 15:00, pt-reel 17:40, pt-scene 19:45, pt-night 22:30,
+# and pt-week on Sundays at 10:40. pt-reel and pt-week are narrated reels (src/reel-slot.ts): the day's strongest
+# story and the week's five, retold with the photos their own posts went out with.
 # GitHub's cron is best effort (it can skip hours), so the backup trigger also calls this with auto=true.
 
 on:
@@ -26,7 +28,7 @@ on:
         type: boolean
         default: false
       slot:
-        description: "Direct mode: post this slot now (pt-news, pt-midday, pt-artists, pt-scene, pt-night)"
+        description: "Direct mode: post this slot now (pt-news, pt-midday, pt-artists, pt-scene, pt-night; pt-reel and pt-week only render)"
         default: ""
       count:
         description: "Direct mode: posts in this run"
@@ -93,6 +95,20 @@ jobs:
           npm install -g @anthropic-ai/claude-code
           npx playwright install --with-deps --only-shell chromium
           sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg
+      # The reel slots need the voices (src/voice.ts), kept between runs and installed only for them:
+      # the storyteller (a Python environment and its models, about 5 GB) and the plain voice it falls back to (400 MB).
+      - name: Voices for the reels (cached)
+        if: steps.plan.outputs.prepare_slot == 'pt-reel' || steps.plan.outputs.prepare_slot == 'pt-week' || inputs.slot == 'pt-reel' || inputs.slot == 'pt-week'
+        uses: actions/cache@v4
+        with:
+          path: |
+            ~/.cache/hardmag-tts
+            ~/.cache/hardmag-voice2
+            ~/.cache/huggingface
+          key: hardmag-voices-kokoro-1.2.1-chatterbox-0.1.7
+      - name: uv (sets up the storyteller's Python)
+        if: steps.plan.outputs.prepare_slot == 'pt-reel' || steps.plan.outputs.prepare_slot == 'pt-week' || inputs.slot == 'pt-reel' || inputs.slot == 'pt-week'
+        run: pipx install uv || pip install --user uv
       - name: Prepare the next slot
         if: steps.plan.outputs.prepare_slot != ''
         run: node src/run.ts --slot ${{ steps.plan.outputs.prepare_slot }} --prepare ${{ steps.plan.outputs.prepare_day }} ${{ steps.plan.outputs.prepare_extra }}

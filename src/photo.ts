@@ -179,7 +179,8 @@ const RW = 1080, RH = 1920;
 
 // A wide or square photo keeps most of its width: a 9:16 cut of a landscape shot is one face, badly cropped.
 // It starts as wide as it can and the camera does the cutting in. Only a tall photo fills the whole frame.
-export async function prepareReelPhoto(src: string): Promise<ReelPhoto | undefined> {
+// window: force the window's height (a round-up cuts every story's photo to the same window).
+export async function prepareReelPhoto(src: string, window?: number): Promise<ReelPhoto | undefined> {
   try {
     const toned = await (await tone(src)).toBuffer();
     const meta = await sharp(toned).metadata();
@@ -187,9 +188,9 @@ export async function prepareReelPhoto(src: string): Promise<ReelPhoto | undefin
     if (!w || !h) return;
     const f = await focalPoint(toned, w, h);
     const px = (0.75 * f.x + 0.125) * w, py = f.y * h; // pulled a little to the centre: the estimate is rough
-    const tall = w / h <= 0.65;
+    const tall = !window && w / h <= 0.65;
     // Window height: the photo's own shape, between a floor (less for a small photo, which must not be blown up) and a ceiling.
-    const height = tall ? RH : Math.round(Math.min(1250, Math.max((RW * h) / w, Math.min(1150, Math.max(720, 1.25 * h)))));
+    const height = window ?? (tall ? RH : Math.round(Math.min(1250, Math.max((RW * h) / w, Math.min(1150, Math.max(720, 1.25 * h))))));
     const scale = Math.max(RW / w, height / h); // frame px per photo px
     const cw = Math.min(w, RW / scale), ch = Math.min(h, height / scale);
     const left = Math.round(Math.max(0, Math.min(w - cw, px - cw / 2)));

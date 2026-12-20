@@ -82,7 +82,7 @@ async function ig(pathPart: string, params: Record<string, string>, method: "GET
 }
 
 async function waitReady(containerId: string) {
-  for (let i = 0; i < 60; i++) {
+  for (let i = 0; i < 100; i++) {
     const s = await ig(containerId, { fields: "status_code,status" }, "GET");
     if (s.status_code === "FINISHED") return;
     if (s.status_code === "ERROR" || s.status_code === "EXPIRED") throw new Error(`container ${containerId}: ${s.status}`);
@@ -178,6 +178,20 @@ export async function publishToInstagram(imageUrls: string[], caption: string, t
   const creationId = await buildContainer(imageUrls, caption, tagHandles, videoUrl, slideHandles);
   const pub = await ig(`${CONFIG.igUserId}/media_publish`, { creation_id: creationId });
   return pub.id;
+}
+
+// Reel: one vertical video, shown in the Reels tab and on the profile grid, with our own frame as its cover.
+// The API takes no music from Instagram's library: the sound is whatever is in the file (our narration and loop).
+export async function buildReel(videoUrl: string, caption: string, tagHandles: string[] = [], coverUrl?: string): Promise<string> {
+  if (!CONFIG.igUserId || !CONFIG.igToken) throw new Error("IG_USER_ID and IG_ACCESS_TOKEN are required");
+  const params: Record<string, string> = { media_type: "REELS", video_url: videoUrl, caption, share_to_feed: "true", ...(coverUrl ? { cover_url: coverUrl } : {}) };
+  const id = await parentContainer(params, tagHandles);
+  await waitReady(id);
+  return id;
+}
+export async function publishReel(videoUrl: string, caption: string, tagHandles: string[] = [], coverUrl?: string): Promise<string> {
+  const id = await buildReel(videoUrl, caption, tagHandles, coverUrl);
+  return (await ig(`${CONFIG.igUserId}/media_publish`, { creation_id: id })).id;
 }
 
 export async function refreshIgToken(): Promise<{ token: string; expiresInDays: number }> {

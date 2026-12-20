@@ -9,7 +9,7 @@ import { loadQueue, saveQueue, expireOld, PUBLISH_WINDOW_H, tooOld, type QueueIt
 import { awaitingApproval } from "./approvals.ts";
 import { findManualPost, manualDeadline } from "./handoff.ts";
 import { writeQueueReport } from "./queue-status.ts";
-import { publishToInstagram, publishStory } from "./publish.ts";
+import { publishToInstagram, publishStory, publishReel } from "./publish.ts";
 import { saveArticle } from "./articles.ts";
 import { loadState, saveState } from "./state.ts";
 
@@ -49,7 +49,7 @@ function markPosted(i: QueueItem, id: string | undefined) {
   if (id) i.igMediaId = id;
   i.publishedAt = new Date().toISOString();
   const at = i.publishedAt;
-  if (i.kind !== "today") saveArticle({ ...i.article, date: at, ...(id ? { igMediaId: id } : {}) }); // stories only: no article
+  if (i.kind !== "today" && i.kind !== "reel") saveArticle({ ...i.article, date: at, ...(id ? { igMediaId: id } : {}) }); // stories only: no article
   const state = loadState();
   state.posted.push({ ...i.posted, at, ...(id ? { igMediaId: id } : {}) });
   saveState(state);
@@ -61,6 +61,13 @@ async function publishNow(i: QueueItem) {
     const ids = await publishStories(i);
     if (!ids.length) throw new Error("no story published");
     markPosted(i, ids[0]);
+    return;
+  }
+  if (i.kind === "reel") {
+    // The reel retells a post that already has its article on the site: only the reel itself is new.
+    const id = await publishReel(i.videoUrl!, i.caption, i.handles, i.urls[0]);
+    markPosted(i, id);
+    console.log(`  ✓ reel published on Instagram: ${id}`);
     return;
   }
   let id: string;
@@ -142,7 +149,7 @@ if (changed && !dry) {
     if (spawnSync("git", ["diff", "--cached", "--quiet"]).status !== 0) {
       sh("git", ["commit", "-q", "-m", `publish: ${due?.key ?? handled?.key ?? "queue"}`]);
       for (let i = 0; i < 3; i++) if ((sh("git", ["pull", "-q", "--rebase", "--autostash", "-X", "theirs"]) || (sh("git", ["rebase", "--abort"]), false)) && sh("git", ["push", "-q"])) break;
-      if ((due?.status === "posted" && due.kind !== "today") || handled?.status === "posted") sh("gh", ["workflow", "run", "site.yml"]);
+      if ((due?.status === "posted" && due.kind !== "today" && due.kind !== "reel") || handled?.status === "posted") sh("gh", ["workflow", "run", "site.yml"]);
     }
   }
 }

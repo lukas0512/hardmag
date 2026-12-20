@@ -38,7 +38,10 @@ Accounts in it: ${people || "-"}
 Caption opening: ${i.caption.slice(0, 600)}`,
     true,
   ).catch(() => null);
-  return out?.tracks.slice(0, 3) ?? [];
+  const tracks = out?.tracks.slice(0, 3) ?? [];
+  // The post is about a record: that record comes first, whatever else fits.
+  if (i.release) return [{ artist: i.release.artist, title: i.release.title, why: "é o lançamento da notícia" }, ...tracks.filter((t) => t.title.toLowerCase() !== i.release!.title.toLowerCase())].slice(0, 3);
+  return tracks;
 }
 
 /* ---------- delivery ---------- */
@@ -57,6 +60,19 @@ export async function telegram(method: string, payload: Record<string, unknown>)
 export async function sendAlbum(items: { type: "video" | "photo"; url: string }[], caption?: string) {
   const form = new FormData();
   form.set("chat_id", String(process.env.TELEGRAM_CHAT_ID));
+  if (items.length === 1) {
+    // An album needs two files or more: one file (a reel, a single-image post) goes as itself.
+    const [it] = items;
+    const r = await fetch(it.url);
+    if (!r.ok) throw new Error(`download ${it.url}: ${r.status}`);
+    form.set(it.type, new Blob([await r.arrayBuffer()], { type: it.type === "video" ? "video/mp4" : "image/jpeg" }), it.type === "video" ? "f0.mp4" : "f0.jpg");
+    if (caption) form.set("caption", caption.slice(0, 1024));
+    if (it.type === "video") form.set("supports_streaming", "true");
+    const res = await fetch(`https://api.telegram.org/bot${process.env.TELEGRAM_BOT_TOKEN}/${it.type === "video" ? "sendVideo" : "sendPhoto"}`, { method: "POST", body: form });
+    const j = (await res.json()) as { ok: boolean; description?: string };
+    if (!j.ok) throw new Error(`telegram send ${it.type}: ${j.description}`);
+    return;
+  }
   const media = [];
   for (const [n, it] of items.slice(0, 10).entries()) {
     const r = await fetch(it.url);
