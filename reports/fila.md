@@ -1,11 +1,30 @@
 # HARDMAG: fila de posts
 
-Atualizado domingo, 20/12, 19:18 (hora de Lisboa). Cada post é escrito, revisado pelo editor-chefe, renderizado e testado na API do Instagram até 2 dias antes do horário. No horário, só é publicado.
+Atualizado domingo, 20/12, 19:36 (hora de Lisboa). Cada post é escrito, revisado pelo editor-chefe, renderizado e testado na API do Instagram até 2 dias antes do horário. No horário, só é publicado.
 
-**Prontos:** 1 · **Horários ainda sem post (próximas 24 h):** segunda, 21/12, 09:00 Notícias PT, segunda, 21/12, 12:23 Almoço, segunda, 21/12, 14:41 Artistas, segunda, 21/12, 17:39 undefined, segunda, 21/12, 19:30 Cena, segunda, 21/12, 22:31 Noite
+**Prontos:** 0 · **Horários ainda sem post (próximas 24 h):** segunda, 21/12, 09:00 Notícias PT, segunda, 21/12, 12:23 Almoço, segunda, 21/12, 14:41 Artistas, segunda, 21/12, 17:39 undefined, segunda, 21/12, 19:30 Cena, segunda, 21/12, 22:31 Noite
 
 ## Próximos
-### domingo, 20/12, 19:36 · Cena · ✅ pronto
+_Nada na fila agora._
+
+## Recentes
+### domingo, 20/12, 22:37 · Noite · ⏭️ pulado
+**(no post: nothing cleared the bar, and today already has a poll)** (news)
+
+> Erro: nothing cleared the bar, and today already has a poll
+
+
+
+<details><summary>Legenda</summary>
+
+```
+
+```
+</details>
+
+Verificado: –
+
+### domingo, 20/12, 19:36 · Cena · 📤 publicado
 **Disco edits at peak time: yes or no?** (poll)
 
 <img src="https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-12-20/2026-12-20-poll-disco-edits-at-peak-time-1.jpg" width="260">
@@ -27,25 +46,7 @@ D: Not in my set
 ```
 </details>
 
-Verificado: caption ok (591 chars, 6 hashtags, 0 mentions) · 1 slide(s) online · story online · website article ok · Instagram accepted the post · Instagram accepted the story
-
-
-## Recentes
-### domingo, 20/12, 22:37 · Noite · ⏭️ pulado
-**(no post: nothing cleared the bar, and today already has a poll)** (news)
-
-> Erro: nothing cleared the bar, and today already has a poll
-
-
-
-<details><summary>Legenda</summary>
-
-```
-
-```
-</details>
-
-Verificado: –
+Verificado: caption ok (591 chars, 6 hashtags, 0 mentions) · 1 slide(s) online · story online · website article ok · Instagram accepted the post · Instagram accepted the story · [ver no Instagram](https://www.instagram.com/hardmag.news/)
 
 ### domingo, 20/12, 17:20 · pt-reel · 📤 publicado
 **Diego Miranda takes Ericeira to Ibiza's Ushuaia** (reel)
@@ -192,30 +193,4 @@ Full story → hardmag.pt (link in bio)
 </details>
 
 Verificado: caption ok (560 chars, 6 hashtags, 1 mentions) · 4 slide(s) online · video online · story online · website article ok · Instagram accepted the post (with motion cover) · Instagram accepted the story · [ver no Instagram](https://www.instagram.com/hardmag.news/)
-
-### sábado, 19/12, 14:41 · Artistas · 📤 publicado
-**Stone Techno books Hauff, Stingray and 51 debuts** (news)
-
-<img src="https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-12-19/2026-12-19-stone-techno-books-hauff-stingray-and-51-debuts-1.jpg" width="260"> <img src="https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-12-19/2026-12-19-stone-techno-books-hauff-stingray-and-51-debuts-2.jpg" width="130"> <img src="https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-12-19/2026-12-19-stone-techno-books-hauff-stingray-and-51-debuts-3.jpg" width="130"> <img src="https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-12-19/2026-12-19-stone-techno-books-hauff-stingray-and-51-debuts-4.jpg" width="130"> <img src="https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-12-19/2026-12-19-stone-techno-books-hauff-stingray-and-51-debuts-5.jpg" width="130">
-
-<details><summary>Legenda</summary>
-
-```
-Stone Techno names its 2027 lineup: around 100 acts, 51 of them festival debuts.
-
-The festival returns to Zollverein in Essen from 9 to 11 July with Helena Hauff, DJ Stingray 313 and Luke Slater, plus Ben Klock among six floor curators. Daily capacity is capped for more room to dance.
-
-Our take: Selling fewer tickets to give dancers more room is the move Portuguese festivals should copy.
-
-@renewise
-
-Full story → hardmag.pt (link in bio)
-
-Source and photo: GROOVE
-
-#techno #stonetechno #zollverein #essen #benklock
-```
-</details>
-
-Verificado: caption ok (517 chars, 5 hashtags, 1 mentions) · 5 slide(s) online · video online · story online · website article ok · Instagram accepted the post (with motion cover) · Instagram accepted the story · [ver no Instagram](https://www.instagram.com/hardmag.news/)
 

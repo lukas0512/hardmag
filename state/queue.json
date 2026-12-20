@@ -5738,7 +5738,7 @@
     "day": "2026-12-20",
     "slot": "pt-scene",
     "at": "2026-12-20T19:36:00.000Z",
-    "status": "ready",
+    "status": "posted",
     "preparedAt": "2026-12-20T11:56:04.178Z",
     "headline": "Disco edits at peak time: yes or no?",
     "kind": "poll",
@@ -5798,7 +5798,9 @@
     "previewMsgId": 733,
     "previewFor": "2026-12-20T11:56:04.178Z",
     "previewAt": "2026-12-20T11:56:52.151Z",
-    "board": "new"
+    "board": "new",
+    "igMediaId": "17910012684353530",
+    "publishedAt": "2026-12-20T19:36:37.716Z"
   },
   {
     "key": "2026-12-20-pt-night",
