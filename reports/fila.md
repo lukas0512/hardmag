@@ -1,10 +1,36 @@
 # HARDMAG: fila de posts
 
-Atualizado domingo, 20/12, 15:17 (hora de Lisboa). Cada post é escrito, revisado pelo editor-chefe, renderizado e testado na API do Instagram até 2 dias antes do horário. No horário, só é publicado.
+Atualizado domingo, 20/12, 18:43 (hora de Lisboa). Cada post é escrito, revisado pelo editor-chefe, renderizado e testado na API do Instagram até 2 dias antes do horário. No horário, só é publicado.
 
-**Prontos:** 1 · **Horários ainda sem post (próximas 24 h):** segunda, 21/12, 09:00 Notícias PT, segunda, 21/12, 12:23 Almoço, segunda, 21/12, 14:41 Artistas, segunda, 21/12, 19:30 Cena, segunda, 21/12, 22:31 Noite
+**Prontos:** 2 · **Horários ainda sem post (próximas 24 h):** segunda, 21/12, 09:00 Notícias PT, segunda, 21/12, 12:23 Almoço, segunda, 21/12, 14:41 Artistas, segunda, 21/12, 17:39 undefined, segunda, 21/12, 19:30 Cena, segunda, 21/12, 22:31 Noite
 
 ## Próximos
+### domingo, 20/12, 17:20 · pt-reel · ✅ pronto
+**Diego Miranda takes Ericeira to Ibiza's Ushuaia** (reel)
+
+<img src="https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-12-20/2026-12-19-diego-miranda-takes-ericeira-to-ibizas-ushuaia-reel.jpg" width="260">
+
+<details><summary>Legenda</summary>
+
+```
+The story in 30 seconds, sound on.
+
+By summer 2011, a DJ from Ericeira was a regular in the Ushuaia booth in Ibiza.
+
+@djdiegomiranda broke out internationally with "Ibiza for Dreams" in 2009 and has played Creamfields, Sensation White, Rock in Rio and MTV Shakedown. In 2011, MTV nominated him for Best Portuguese Act.
+
+Our take: Love the sound or not, Miranda proved an Ericeira DJ could hold an Ibiza booth and big festival stages.
+
+Full story → hardmag.pt (link in bio)
+
+📸 DjDiegoMiranda, CC BY-SA 3.0, via Wikimedia Commons
+
+#diegomiranda #portuguesedj #ericeira #ibiza #ushuaia #creamfields
+```
+</details>
+
+Verificado: reel online (10.2 MB), cover online, caption ok (596 chars) · narration: 6 lines · Instagram accepted the reel
+
 ### domingo, 20/12, 19:36 · Cena · ✅ pronto
 **Disco edits at peak time: yes or no?** (poll)
 
