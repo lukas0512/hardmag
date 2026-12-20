@@ -1,34 +1,10 @@
 # HARDMAG: fila de posts
 
-Atualizado domingo, 20/12, 14:55 (hora de Lisboa). Cada post é escrito, revisado pelo editor-chefe, renderizado e testado na API do Instagram até 2 dias antes do horário. No horário, só é publicado.
+Atualizado domingo, 20/12, 15:17 (hora de Lisboa). Cada post é escrito, revisado pelo editor-chefe, renderizado e testado na API do Instagram até 2 dias antes do horário. No horário, só é publicado.
 
-**Prontos:** 2 · **Horários ainda sem post (próximas 24 h):** segunda, 21/12, 09:00 Notícias PT, segunda, 21/12, 12:23 Almoço, segunda, 21/12, 14:41 Artistas, segunda, 21/12, 19:30 Cena, segunda, 21/12, 22:31 Noite
+**Prontos:** 1 · **Horários ainda sem post (próximas 24 h):** segunda, 21/12, 09:00 Notícias PT, segunda, 21/12, 12:23 Almoço, segunda, 21/12, 14:41 Artistas, segunda, 21/12, 19:30 Cena, segunda, 21/12, 22:31 Noite
 
 ## Próximos
-### domingo, 20/12, 15:02 · Artistas · ✅ pronto
-**Solomun remixes The Killers' 'Somebody Told Me'** (news)
-
-<img src="https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-12-20/2026-12-20-solomun-remixes-the-killers-somebody-told-me-1.jpg" width="260"> <img src="https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-12-20/2026-12-20-solomun-remixes-the-killers-somebody-told-me-2.jpg" width="130"> <img src="https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-12-20/2026-12-20-solomun-remixes-the-killers-somebody-told-me-3.jpg" width="130"> <img src="https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-12-20/2026-12-20-solomun-remixes-the-killers-somebody-told-me-4.jpg" width="130">
-
-<details><summary>Legenda</summary>
-
-```
-A Killers chorus closed Solomun's sets from Turin's Kappa FuturFestival to the Pyramids of Giza.
-
-Solomun's remix of The Killers' 'Somebody Told Me' is out now on Island Records. A strummed bassline keeps the original's live-band attitude, built around Brandon Flowers' chorus.
-
-Our take: An indie-rock chorus as Solomun's closing weapon shows he cares more about the moment than about genre purity.
-
-Full story → hardmag.pt (link in bio)
-
-Source and photo: Rave Jungle
-
-#solomun #thekillers #housemusic #remix #melodichouse
-```
-</details>
-
-Verificado: caption ok (524 chars, 5 hashtags, 0 mentions) · 4 slide(s) online · video online · story online · website article ok · Instagram accepted the post (with motion cover) · Instagram accepted the story
-
 ### domingo, 20/12, 19:36 · Cena · ✅ pronto
 **Disco edits at peak time: yes or no?** (poll)
 
@@ -70,6 +46,30 @@ Verificado: caption ok (591 chars, 6 hashtags, 0 mentions) · 1 slide(s) online 
 </details>
 
 Verificado: –
+
+### domingo, 20/12, 15:02 · Artistas · 📤 publicado
+**Solomun remixes The Killers' 'Somebody Told Me'** (news)
+
+<img src="https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-12-20/2026-12-20-solomun-remixes-the-killers-somebody-told-me-1.jpg" width="260"> <img src="https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-12-20/2026-12-20-solomun-remixes-the-killers-somebody-told-me-2.jpg" width="130"> <img src="https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-12-20/2026-12-20-solomun-remixes-the-killers-somebody-told-me-3.jpg" width="130"> <img src="https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-12-20/2026-12-20-solomun-remixes-the-killers-somebody-told-me-4.jpg" width="130">
+
+<details><summary>Legenda</summary>
+
+```
+A Killers chorus closed Solomun's sets from Turin's Kappa FuturFestival to the Pyramids of Giza.
+
+Solomun's remix of The Killers' 'Somebody Told Me' is out now on Island Records. A strummed bassline keeps the original's live-band attitude, built around Brandon Flowers' chorus.
+
+Our take: An indie-rock chorus as Solomun's closing weapon shows he cares more about the moment than about genre purity.
+
+Full story → hardmag.pt (link in bio)
+
+Source and photo: Rave Jungle
+
+#solomun #thekillers #housemusic #remix #melodichouse
+```
+</details>
+
+Verificado: caption ok (524 chars, 5 hashtags, 0 mentions) · 4 slide(s) online · video online · story online · website article ok · Instagram accepted the post (with motion cover) · Instagram accepted the story · [ver no Instagram](https://www.instagram.com/hardmag.news/)
 
 ### domingo, 20/12, 12:06 · Almoço · 📤 publicado
 **I Hate Models' name targets genres, not Vogue** (spotlight)
@@ -216,28 +216,4 @@ Source and photo: EDMTunes
 </details>
 
 Verificado: caption ok (520 chars, 6 hashtags, 0 mentions) · 5 slide(s) online · video online · story online · website article ok · Instagram accepted the post (with motion cover) · Instagram accepted the story · [ver no Instagram](https://www.instagram.com/hardmag.news/)
-
-### sábado, 19/12, 08:54 · Notícias PT · 📤 publicado
-**Warehouse Project turns 20 with free Cox stream** (news)
-
-<img src="https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-12-19/2026-12-19-warehouse-project-turns-20-with-free-cox-stream-1.jpg" width="260"> <img src="https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-12-19/2026-12-19-warehouse-project-turns-20-with-free-cox-stream-2.jpg" width="130"> <img src="https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-12-19/2026-12-19-warehouse-project-turns-20-with-free-cox-stream-3.jpg" width="130"> <img src="https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-12-19/2026-12-19-warehouse-project-turns-20-with-free-cox-stream-4.jpg" width="130"> <img src="https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-12-19/2026-12-19-warehouse-project-turns-20-with-free-cox-stream-5.jpg" width="130">
-
-<details><summary>Legenda</summary>
-
-```
-@carlcoxofficial, @stroxler and 2manydjs, live and free from Manchester tonight.
-
-Apple Music Club Radio streams The Warehouse Project's 20th-anniversary night on 19 December from 19:00 GMT, which is Lisbon time, with no subscription needed.
-
-Our take: Cox at 01:30 is a better reason to stay in than most Saturday lineups give for going out.
-
-Full story → hardmag.pt (link in bio)
-
-Source and photo: EDMTunes
-
-#carlcox #warehouseproject #sethtroxler #2manydjs #housemusic #techno
-```
-</details>
-
-Verificado: caption ok (480 chars, 6 hashtags, 2 mentions) · 5 slide(s) online · video online · story online · website article ok · Instagram accepted the post (with motion cover) · Instagram accepted the story · [ver no Instagram](https://www.instagram.com/hardmag.news/)
 
