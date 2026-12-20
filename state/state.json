@@ -1,6 +1,5 @@
 {
   "seen": {
-    "e17e661d5373": "2026-11-29T08:52:44.644Z",
     "87a10e93a398": "2026-11-29T09:52:43.917Z",
     "b3214fae9582": "2026-11-29T09:52:43.917Z",
     "61c56ede7563": "2026-11-29T09:52:43.917Z",
@@ -3084,6 +3083,16 @@
       "slug": "2026-12-19-poll-ideal-closing-time",
       "at": "2026-12-19T22:54:21.289Z",
       "igMediaId": "18130357129904530"
+    },
+    {
+      "id": "5a7186cb533f",
+      "url": "https://www.nit.pt/comida/cafes-e-bares/as-noites-de-rock-do-barracuda-estao-de-volta-reabre-num-espaco-iconico-do-porto",
+      "title": "As noites de rock do Barracuda estão de volta. Reabre num espaço icónico do Porto",
+      "headline": "Barracuda reopens in Porto's old Tendinha",
+      "source": "NiT",
+      "slug": "2026-12-20-barracuda-reopens-in-portos-old-tendinha",
+      "at": "2026-12-20T08:56:44.043Z",
+      "igMediaId": "18174869347513746"
     }
   ]
 }

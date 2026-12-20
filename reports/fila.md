@@ -1,34 +1,10 @@
 # HARDMAG: fila de posts
 
-Atualizado domingo, 20/12, 07:20 (hora de Lisboa). Cada post é escrito, revisado pelo editor-chefe, renderizado e testado na API do Instagram até 2 dias antes do horário. No horário, só é publicado.
+Atualizado domingo, 20/12, 08:56 (hora de Lisboa). Cada post é escrito, revisado pelo editor-chefe, renderizado e testado na API do Instagram até 2 dias antes do horário. No horário, só é publicado.
 
-**Prontos:** 3 · **Horários ainda sem post (próximas 24 h):** domingo, 20/12, 19:36 Cena, domingo, 20/12, 22:37 Noite, segunda, 21/12, 09:00 Notícias PT, segunda, 21/12, 12:23 Almoço, segunda, 21/12, 14:41 Artistas, segunda, 21/12, 19:30 Cena, segunda, 21/12, 22:31 Noite
+**Prontos:** 2 · **Horários ainda sem post (próximas 24 h):** domingo, 20/12, 19:36 Cena, domingo, 20/12, 22:37 Noite, segunda, 21/12, 09:00 Notícias PT, segunda, 21/12, 12:23 Almoço, segunda, 21/12, 14:41 Artistas, segunda, 21/12, 19:30 Cena, segunda, 21/12, 22:31 Noite
 
 ## Próximos
-### domingo, 20/12, 08:41 · Notícias PT · ✅ pronto
-**Barracuda reopens in Porto's old Tendinha** (news)
-
-<img src="https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-12-20/2026-12-20-barracuda-reopens-in-portos-old-tendinha-1.jpg" width="260"> <img src="https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-12-20/2026-12-20-barracuda-reopens-in-portos-old-tendinha-2.jpg" width="130"> <img src="https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-12-20/2026-12-20-barracuda-reopens-in-portos-old-tendinha-3.jpg" width="130"> <img src="https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-12-20/2026-12-20-barracuda-reopens-in-portos-old-tendinha-4.jpg" width="130"> <img src="https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-12-20/2026-12-20-barracuda-reopens-in-portos-old-tendinha-5.jpg" width="130">
-
-<details><summary>Legenda</summary>
-
-```
-Porto's movida rules shut it in January. Now Barracuda moves into the old Tendinha.
-
-The rock and punk club from Rua da Madeira reopens this month in the former Tendinha dos Clérigos. Founder Paulo Rodas took over the lease, chasing "better concert space than Rua da Madeira." No date yet.
-
-Our take: Every independent room that survives Porto's movida rules is good news for the whole noite, guitars or kick drums.
-
-Full story → hardmag.pt (link in bio)
-
-Source and photo: NiT
-
-#porto #barracuda #nightlife #undergroundmusic #clubculture #portugal
-```
-</details>
-
-Verificado: caption ok (548 chars, 6 hashtags, 0 mentions) · 5 slide(s) online · video online · story online · website article ok · Instagram accepted the post (with motion cover) · Instagram accepted the story
-
 ### domingo, 20/12, 12:06 · Almoço · ✅ pronto
 **I Hate Models' name targets genres, not Vogue** (spotlight)
 
@@ -79,6 +55,30 @@ Verificado: caption ok (524 chars, 5 hashtags, 0 mentions) · 4 slide(s) online 
 
 
 ## Recentes
+### domingo, 20/12, 08:41 · Notícias PT · 📤 publicado
+**Barracuda reopens in Porto's old Tendinha** (news)
+
+<img src="https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-12-20/2026-12-20-barracuda-reopens-in-portos-old-tendinha-1.jpg" width="260"> <img src="https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-12-20/2026-12-20-barracuda-reopens-in-portos-old-tendinha-2.jpg" width="130"> <img src="https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-12-20/2026-12-20-barracuda-reopens-in-portos-old-tendinha-3.jpg" width="130"> <img src="https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-12-20/2026-12-20-barracuda-reopens-in-portos-old-tendinha-4.jpg" width="130"> <img src="https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-12-20/2026-12-20-barracuda-reopens-in-portos-old-tendinha-5.jpg" width="130">
+
+<details><summary>Legenda</summary>
+
+```
+Porto's movida rules shut it in January. Now Barracuda moves into the old Tendinha.
+
+The rock and punk club from Rua da Madeira reopens this month in the former Tendinha dos Clérigos. Founder Paulo Rodas took over the lease, chasing "better concert space than Rua da Madeira." No date yet.
+
+Our take: Every independent room that survives Porto's movida rules is good news for the whole noite, guitars or kick drums.
+
+Full story → hardmag.pt (link in bio)
+
+Source and photo: NiT
+
+#porto #barracuda #nightlife #undergroundmusic #clubculture #portugal
+```
+</details>
+
+Verificado: caption ok (548 chars, 6 hashtags, 0 mentions) · 5 slide(s) online · video online · story online · website article ok · Instagram accepted the post (with motion cover) · Instagram accepted the story · [ver no Instagram](https://www.instagram.com/hardmag.news/)
+
 ### sábado, 19/12, 22:37 · Noite · 📤 publicado
 **What time should the club close?** (poll)
 
@@ -247,28 +247,4 @@ C: Half and half
 </details>
 
 Verificado: caption ok (565 chars, 6 hashtags, 0 mentions) · 1 slide(s) online · story online · website article ok · Instagram accepted the post · Instagram accepted the story · [ver no Instagram](https://www.instagram.com/hardmag.news/)
-
-### sexta, 18/12, 15:02 · Artistas · 📤 publicado
-**Marco Carola plays Leipzig's 91-metre monument** (news)
-
-<img src="https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-12-18/2026-12-18-marco-carola-plays-leipzigs-91-metre-monument-1.jpg" width="260"> <img src="https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-12-18/2026-12-18-marco-carola-plays-leipzigs-91-metre-monument-2.jpg" width="130"> <img src="https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-12-18/2026-12-18-marco-carola-plays-leipzigs-91-metre-monument-3.jpg" width="130">
-
-<details><summary>Legenda</summary>
-
-```
-91 metres of stone, one Music On boss behind the decks.
-
-Marco Carola plays an open-air show at Leipzig's Völkerschlachtdenkmal, Germany's tallest monument, on 6 May 2027. It's the latest one-day event from ORA Curated, whose long-set format has already hosted Black Coffee, Solomun and Paul Kalkbrenner.
-
-Our take: Taking house and techno out of the club and onto a landmark like this beats another hangar rave every time.
-
-Full story → hardmag.pt (link in bio)
-
-Source and photo: Rave Jungle
-
-#marcocarola #musicon #techno #housemusic #leipzig #openair
-```
-</details>
-
-Verificado: caption ok (554 chars, 6 hashtags, 0 mentions) · 3 slide(s) online · video online · story online · website article ok · Instagram accepted the post (with motion cover) · Instagram accepted the story · [ver no Instagram](https://www.instagram.com/hardmag.news/)
 
