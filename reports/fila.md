@@ -1,34 +1,10 @@
 # HARDMAG: fila de posts
 
-Atualizado domingo, 20/12, 11:56 (hora de Lisboa). Cada post é escrito, revisado pelo editor-chefe, renderizado e testado na API do Instagram até 2 dias antes do horário. No horário, só é publicado.
+Atualizado domingo, 20/12, 12:17 (hora de Lisboa). Cada post é escrito, revisado pelo editor-chefe, renderizado e testado na API do Instagram até 2 dias antes do horário. No horário, só é publicado.
 
-**Prontos:** 3 · **Horários ainda sem post (próximas 24 h):** domingo, 20/12, 22:37 Noite, segunda, 21/12, 09:00 Notícias PT, segunda, 21/12, 12:23 Almoço, segunda, 21/12, 14:41 Artistas, segunda, 21/12, 19:30 Cena, segunda, 21/12, 22:31 Noite
+**Prontos:** 2 · **Horários ainda sem post (próximas 24 h):** domingo, 20/12, 22:37 Noite, segunda, 21/12, 09:00 Notícias PT, segunda, 21/12, 12:23 Almoço, segunda, 21/12, 14:41 Artistas, segunda, 21/12, 19:30 Cena, segunda, 21/12, 22:31 Noite
 
 ## Próximos
-### domingo, 20/12, 12:06 · Almoço · ✅ pronto
-**I Hate Models' name targets genres, not Vogue** (spotlight)
-
-<img src="https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-12-20/2026-12-20-i-hate-models-name-targets-genres-not-vogue-1.jpg" width="260"> <img src="https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-12-20/2026-12-20-i-hate-models-name-targets-genres-not-vogue-2.jpg" width="130"> <img src="https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-12-20/2026-12-20-i-hate-models-name-targets-genres-not-vogue-3.jpg" width="130"> <img src="https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-12-20/2026-12-20-i-hate-models-name-targets-genres-not-vogue-4.jpg" width="130"> <img src="https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-12-20/2026-12-20-i-hate-models-name-targets-genres-not-vogue-5.jpg" width="130">
-
-<details><summary>Legenda</summary>
-
-```
-@ihatemodels1 has nothing against the faces on Vogue covers.
-
-Guillaume Labadie, the masked French techno DJ, took the name from his hatred of genres and of being put into boxes. A Shotgun study in January 2024 ranked him Generation Z's most listened-to live performance artist, ahead of Fred Again.
-
-Our take: Refusing boxes isn't a pose for him: it's the whole sound, from metal remixes to EBM-loaded techno.
-
-Full story → hardmag.pt (link in bio)
-
-📸 Charlestpt, CC BY-SA 4.0, via Wikimedia Commons
-
-#ihatemodels #techno #industrialtechno #perctrax #didyouknow
-```
-</details>
-
-Verificado: caption ok (563 chars, 5 hashtags, 1 mentions) · 5 slide(s) online · video online · story online · website article ok · Instagram accepted the post (with motion cover) · Instagram accepted the story
-
 ### domingo, 20/12, 15:02 · Artistas · ✅ pronto
 **Solomun remixes The Killers' 'Somebody Told Me'** (news)
 
@@ -79,6 +55,30 @@ Verificado: caption ok (591 chars, 6 hashtags, 0 mentions) · 1 slide(s) online 
 
 
 ## Recentes
+### domingo, 20/12, 12:06 · Almoço · 📤 publicado
+**I Hate Models' name targets genres, not Vogue** (spotlight)
+
+<img src="https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-12-20/2026-12-20-i-hate-models-name-targets-genres-not-vogue-1.jpg" width="260"> <img src="https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-12-20/2026-12-20-i-hate-models-name-targets-genres-not-vogue-2.jpg" width="130"> <img src="https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-12-20/2026-12-20-i-hate-models-name-targets-genres-not-vogue-3.jpg" width="130"> <img src="https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-12-20/2026-12-20-i-hate-models-name-targets-genres-not-vogue-4.jpg" width="130"> <img src="https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-12-20/2026-12-20-i-hate-models-name-targets-genres-not-vogue-5.jpg" width="130">
+
+<details><summary>Legenda</summary>
+
+```
+@ihatemodels1 has nothing against the faces on Vogue covers.
+
+Guillaume Labadie, the masked French techno DJ, took the name from his hatred of genres and of being put into boxes. A Shotgun study in January 2024 ranked him Generation Z's most listened-to live performance artist, ahead of Fred Again.
+
+Our take: Refusing boxes isn't a pose for him: it's the whole sound, from metal remixes to EBM-loaded techno.
+
+Full story → hardmag.pt (link in bio)
+
+📸 Charlestpt, CC BY-SA 4.0, via Wikimedia Commons
+
+#ihatemodels #techno #industrialtechno #perctrax #didyouknow
+```
+</details>
+
+Verificado: caption ok (563 chars, 5 hashtags, 1 mentions) · 5 slide(s) online · video online · story online · website article ok · Instagram accepted the post (with motion cover) · Instagram accepted the story · [ver no Instagram](https://www.instagram.com/hardmag.news/)
+
 ### domingo, 20/12, 08:41 · Notícias PT · 📤 publicado
 **Barracuda reopens in Porto's old Tendinha** (news)
 
@@ -248,27 +248,4 @@ Source and photo: @rimasebatidas
 </details>
 
 Verificado: caption ok (429 chars, 5 hashtags, 1 mentions) · 2 slide(s) online · video online · story online · website article ok · Instagram refused the video: images only, accepted · Instagram accepted the story · [ver no Instagram](https://www.instagram.com/hardmag.news/)
-
-### sexta, 18/12, 19:32 · Cena · 📤 publicado
-**House sets: classic records or new ones?** (poll)
-
-<img src="https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-12-18/2026-12-18-poll-classic-house-vs-new-records-1.jpg" width="260">
-
-<details><summary>Legenda</summary>
-
-```
-Chicago house records from the late '80s still fill floors almost 40 years later. Digital stores add thousands of new house tracks every week. A DJ gets maybe two hours.
-
-The case for classics: These records have already been tested on thousands of floors. When a classic drops, strangers sing the same line together.
-The case for new records: The scene only moves forward when DJs play tomorrow's records, not the ones everyone already owns.
-
-A: Classics all night
-B: New records only
-C: Half and half
-
-#house #housemusic #classichouse #chicagohouse #lisboa #porto
-```
-</details>
-
-Verificado: caption ok (565 chars, 6 hashtags, 0 mentions) · 1 slide(s) online · story online · website article ok · Instagram accepted the post · Instagram accepted the story · [ver no Instagram](https://www.instagram.com/hardmag.news/)
 

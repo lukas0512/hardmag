@@ -1,5 +1,56 @@
 [
   {
+    "slug": "2026-12-20-i-hate-models-name-targets-genres-not-vogue",
+    "kicker": "DID YOU KNOW",
+    "headline": "I Hate Models' name targets genres, not Vogue",
+    "highlight": [
+      "I Hate Models"
+    ],
+    "standfirst": "Guillaume Labadie, the masked French DJ behind I Hate Models, named himself after hating genres and being put into boxes, not after fashion models.",
+    "body": [
+      "I Hate Models isn't a dig at magazine covers. Guillaume Labadie, the French techno producer and DJ born on 8 June 1995, took the name from \"an abhorrence for literal models or genres and being put into boxes, rather than the faces gracing the covers of Vogue.\"",
+      "Hating boxes goes back a long way. Labadie grew up in the south of France listening mainly to hip-hop, punk rock and heavy metal. In middle school, an album of electronic remixes by one of his favourite bands got him remixing metal and punk tracks himself.",
+      "He stays out of the spotlight on purpose. He keeps press contact to a minimum and always wears a mask in public. At his early shows it was a bandana.",
+      "The anonymity hasn't held him back. His debut album L'Âge des métamorphoses came out on Perc Trax, the London industrial techno label, in June 2019, and Mixmag named him one of the DJ revelations of the year. In early 2021 he launched his own label, Disco Inferno, releasing the Disco Inferno 01 EP at the same time.",
+      "In March 2023 he headlined the opening night of Phantom, the club under the Accor Arena in Paris. In early 2024 he mixed an entire evening at the Halle Tony Garnier in Lyon, the first date of this type in over two decades. That January, a study by ticketing platform Shotgun found he was Generation Z's most listened-to live performance artist, ahead of Fred Again."
+    ],
+    "source": "HARDMAG",
+    "sourceUrl": "https://www.instagram.com/ihatemodels1/",
+    "image": "https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-12-20/2026-12-20-i-hate-models-name-targets-genres-not-vogue-wiki.jpg",
+    "hashtags": [
+      "ihatemodels",
+      "techno",
+      "industrialtechno",
+      "perctrax",
+      "didyouknow"
+    ],
+    "issue": 137,
+    "points": [
+      {
+        "title": "Metal kid first",
+        "text": "He grew up on hip-hop, punk rock and heavy metal. An album of electronic remixes by one of his favourite bands got him remixing metal and punk tracks himself."
+      },
+      {
+        "title": "Perc Trax to Disco Inferno",
+        "text": "Spreading Plague (2018) and debut album L'Âge des métamorphoses (2019) came out on Perc's London industrial techno label. In 2021 he launched his own label, Disco Inferno."
+      },
+      {
+        "title": "Lyon takeover",
+        "text": "In early 2024 he mixed an entire evening at Halle Tony Garnier in Lyon, the first date of its kind in over two decades."
+      }
+    ],
+    "beat": "club",
+    "heat": 7,
+    "quality": {
+      "interest": 6,
+      "accuracy": 9,
+      "hook": 7
+    },
+    "slot": "pt-midday",
+    "date": "2026-12-20T12:17:14.464Z",
+    "igMediaId": "18018783053760892"
+  },
+  {
     "slug": "2026-12-20-barracuda-reopens-in-portos-old-tendinha",
     "kicker": "CLUB CULTURE",
     "headline": "Barracuda reopens in Porto's old Tendinha",

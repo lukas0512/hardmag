@@ -5733,7 +5733,7 @@
     "day": "2026-12-20",
     "slot": "pt-midday",
     "at": "2026-12-20T12:06:00.000Z",
-    "status": "ready",
+    "status": "posted",
     "preparedAt": "2026-12-20T04:20:18.233Z",
     "headline": "I Hate Models' name targets genres, not Vogue",
     "kind": "spotlight",
@@ -5820,7 +5820,9 @@
     "previewMsgId": 726,
     "previewFor": "2026-12-20T04:20:18.233Z",
     "previewAt": "2026-12-20T04:21:42.570Z",
-    "board": "new"
+    "board": "new",
+    "igMediaId": "18018783053760892",
+    "publishedAt": "2026-12-20T12:17:14.464Z"
   },
   {
     "key": "2026-12-20-pt-artists",
