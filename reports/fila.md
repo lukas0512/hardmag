@@ -1,11 +1,73 @@
 # HARDMAG: fila de posts
 
-Atualizado domingo, 20/12, 19:36 (hora de Lisboa). Cada post é escrito, revisado pelo editor-chefe, renderizado e testado na API do Instagram até 2 dias antes do horário. No horário, só é publicado.
+Atualizado domingo, 20/12, 20:09 (hora de Lisboa). Cada post é escrito, revisado pelo editor-chefe, renderizado e testado na API do Instagram até 2 dias antes do horário. No horário, só é publicado.
 
-**Prontos:** 0 · **Horários ainda sem post (próximas 24 h):** segunda, 21/12, 09:00 Notícias PT, segunda, 21/12, 12:23 Almoço, segunda, 21/12, 14:41 Artistas, segunda, 21/12, 17:39 undefined, segunda, 21/12, 19:30 Cena, segunda, 21/12, 22:31 Noite
+**Prontos:** 1 · **Horários ainda sem post (próximas 24 h):** segunda, 21/12, 09:00 Notícias PT, segunda, 21/12, 14:41 Artistas, segunda, 21/12, 17:39 undefined, segunda, 21/12, 19:30 Cena, segunda, 21/12, 22:31 Noite
 
 ## Próximos
-_Nada na fila agora._
+### segunda, 21/12, 12:23 · Almoço · ✅ pronto
+**This week in Lisbon & Porto, 21–27 Dec** (agenda)
+
+<img src="https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-12-20/2026-12-21-this-week-lisbon-porto-1.jpg" width="260"> <img src="https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-12-20/2026-12-21-this-week-lisbon-porto-2.jpg" width="130"> <img src="https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-12-20/2026-12-21-this-week-lisbon-porto-3.jpg" width="130"> <img src="https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-12-20/2026-12-21-this-week-lisbon-porto-4.jpg" width="130"> <img src="https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-12-20/2026-12-21-this-week-lisbon-porto-5.jpg" width="130"> <img src="https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-12-20/2026-12-21-this-week-lisbon-porto-6.jpg" width="130"> <img src="https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-12-20/2026-12-21-this-week-lisbon-porto-7.jpg" width="130"> <img src="https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-12-20/2026-12-21-this-week-lisbon-porto-8.jpg" width="130"> <img src="https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-12-20/2026-12-21-this-week-lisbon-porto-9.jpg" width="130">
+
+<details><summary>Legenda</summary>
+
+```
+Forget the leftovers. The best gifts this week come with a booth. On Boxing Day, Helena Hauff tops a Lux Frágil bill with Horse Meat Disco upstairs. DVS1 plays all night at Gare Porto for 500 people on Christmas night. Boiler takes KØMPLEX bouncy for €8.
+
+On the cover: DVS1, FRI 25 at Gare Porto (DVS1 (all night)).
+
+TUE 22
+LISBON
+23:00 · ZEF @ MöTAO @noise.sessions
+
+WED 23
+PORTO
+23:59 · Pedro Tabuada @ Era Uma Vez no Porto @r4w.pt @Justcallmetabu
+
+THU 24
+PORTO
+00:00 · Pedro Tabuada @ Era Uma Vez no Porto @r4w.pt @Justcallmetabu
+
+FRI 25
+LISBON
+18:00 · Inércia Entre Amigos @ Collect LX Factory @collect_lxfactory
+late · Sama' Abdulhadi @ Lux Frágil
+05:00 · Johan @ Harbour Music Shelter
+PORTO
+★ 23:00 · DVS1 @ Gare Porto @gareporto @dvs1hush
+23:59 · Onlynumbers @ GATE 13 @gate13.pt
+23:59 · XipNoize @ Maria Pistolas
+
+SAT 26
+LISBON
+22:00 · Snts @ Ministerium
+★ 23:45 · Gaddam @ KØMPLEX @komplexlisbon @gaddam.mode
+23:45 · Byred @ Prior Velho
+23:59 · Sandro Martins @ Núcleo club
+★ late · Helena Hauff @ Lux Frágil @luxfragil
+PORTO
+23:00 · Sama' Abdulhadi @ Switch
+
+SUN 27
+LISBON
+15:00 · Clara Cuvé @ 8 Marvila
+16:00 · Sphazm @ Carmo Rooftop
+23:59 · Cruz @ Harbour Music Shelter
+
+★ = our picks.
+
+Tickets on Shotgun.
+📸 Celina Dzyacky, CC BY-SA 4.0, via Wikimedia Commons
+
+@luxfragil @gareporto @komplexlisbon
+
+#hardmag #lisbon #porto #lisbontechno #portotechno #housemusic
+```
+</details>
+
+Verificado: caption ok (1376 chars, 6 hashtags, 15 mentions) · 9 slide(s) online · story online · 6 animated stories online · website article ok
+
 
 ## Recentes
 ### domingo, 20/12, 22:37 · Noite · ⏭️ pulado
