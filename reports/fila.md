@@ -1,8 +1,8 @@
 # HARDMAG: fila de posts
 
-Atualizado domingo, 20/12, 01:02 (hora de Lisboa). Cada post é escrito, revisado pelo editor-chefe, renderizado e testado na API do Instagram até 2 dias antes do horário. No horário, só é publicado.
+Atualizado domingo, 20/12, 04:21 (hora de Lisboa). Cada post é escrito, revisado pelo editor-chefe, renderizado e testado na API do Instagram até 2 dias antes do horário. No horário, só é publicado.
 
-**Prontos:** 1 · **Horários ainda sem post (próximas 24 h):** domingo, 20/12, 12:06 Almoço, domingo, 20/12, 15:02 Artistas, domingo, 20/12, 19:36 Cena, domingo, 20/12, 22:37 Noite, segunda, 21/12, 09:00 Notícias PT, segunda, 21/12, 12:23 Almoço, segunda, 21/12, 14:41 Artistas, segunda, 21/12, 19:30 Cena, segunda, 21/12, 22:31 Noite
+**Prontos:** 2 · **Horários ainda sem post (próximas 24 h):** domingo, 20/12, 15:02 Artistas, domingo, 20/12, 19:36 Cena, domingo, 20/12, 22:37 Noite, segunda, 21/12, 09:00 Notícias PT, segunda, 21/12, 12:23 Almoço, segunda, 21/12, 14:41 Artistas, segunda, 21/12, 19:30 Cena, segunda, 21/12, 22:31 Noite
 
 ## Próximos
 ### domingo, 20/12, 08:41 · Notícias PT · ✅ pronto
@@ -28,6 +28,30 @@ Source and photo: NiT
 </details>
 
 Verificado: caption ok (548 chars, 6 hashtags, 0 mentions) · 5 slide(s) online · video online · story online · website article ok · Instagram accepted the post (with motion cover) · Instagram accepted the story
+
+### domingo, 20/12, 12:06 · Almoço · ✅ pronto
+**I Hate Models' name targets genres, not Vogue** (spotlight)
+
+<img src="https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-12-20/2026-12-20-i-hate-models-name-targets-genres-not-vogue-1.jpg" width="260"> <img src="https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-12-20/2026-12-20-i-hate-models-name-targets-genres-not-vogue-2.jpg" width="130"> <img src="https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-12-20/2026-12-20-i-hate-models-name-targets-genres-not-vogue-3.jpg" width="130"> <img src="https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-12-20/2026-12-20-i-hate-models-name-targets-genres-not-vogue-4.jpg" width="130"> <img src="https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-12-20/2026-12-20-i-hate-models-name-targets-genres-not-vogue-5.jpg" width="130">
+
+<details><summary>Legenda</summary>
+
+```
+@ihatemodels1 has nothing against the faces on Vogue covers.
+
+Guillaume Labadie, the masked French techno DJ, took the name from his hatred of genres and of being put into boxes. A Shotgun study in January 2024 ranked him Generation Z's most listened-to live performance artist, ahead of Fred Again.
+
+Our take: Refusing boxes isn't a pose for him: it's the whole sound, from metal remixes to EBM-loaded techno.
+
+Full story → hardmag.pt (link in bio)
+
+📸 Charlestpt, CC BY-SA 4.0, via Wikimedia Commons
+
+#ihatemodels #techno #industrialtechno #perctrax #didyouknow
+```
+</details>
+
+Verificado: caption ok (563 chars, 5 hashtags, 1 mentions) · 5 slide(s) online · video online · story online · website article ok · Instagram accepted the post (with motion cover) · Instagram accepted the story
 
 
 ## Recentes
