@@ -1,36 +1,10 @@
 # HARDMAG: fila de posts
 
-Atualizado domingo, 20/12, 18:43 (hora de Lisboa). Cada post é escrito, revisado pelo editor-chefe, renderizado e testado na API do Instagram até 2 dias antes do horário. No horário, só é publicado.
+Atualizado domingo, 20/12, 19:18 (hora de Lisboa). Cada post é escrito, revisado pelo editor-chefe, renderizado e testado na API do Instagram até 2 dias antes do horário. No horário, só é publicado.
 
-**Prontos:** 2 · **Horários ainda sem post (próximas 24 h):** segunda, 21/12, 09:00 Notícias PT, segunda, 21/12, 12:23 Almoço, segunda, 21/12, 14:41 Artistas, segunda, 21/12, 17:39 undefined, segunda, 21/12, 19:30 Cena, segunda, 21/12, 22:31 Noite
+**Prontos:** 1 · **Horários ainda sem post (próximas 24 h):** segunda, 21/12, 09:00 Notícias PT, segunda, 21/12, 12:23 Almoço, segunda, 21/12, 14:41 Artistas, segunda, 21/12, 17:39 undefined, segunda, 21/12, 19:30 Cena, segunda, 21/12, 22:31 Noite
 
 ## Próximos
-### domingo, 20/12, 17:20 · pt-reel · ✅ pronto
-**Diego Miranda takes Ericeira to Ibiza's Ushuaia** (reel)
-
-<img src="https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-12-20/2026-12-19-diego-miranda-takes-ericeira-to-ibizas-ushuaia-reel.jpg" width="260">
-
-<details><summary>Legenda</summary>
-
-```
-The story in 30 seconds, sound on.
-
-By summer 2011, a DJ from Ericeira was a regular in the Ushuaia booth in Ibiza.
-
-@djdiegomiranda broke out internationally with "Ibiza for Dreams" in 2009 and has played Creamfields, Sensation White, Rock in Rio and MTV Shakedown. In 2011, MTV nominated him for Best Portuguese Act.
-
-Our take: Love the sound or not, Miranda proved an Ericeira DJ could hold an Ibiza booth and big festival stages.
-
-Full story → hardmag.pt (link in bio)
-
-📸 DjDiegoMiranda, CC BY-SA 3.0, via Wikimedia Commons
-
-#diegomiranda #portuguesedj #ericeira #ibiza #ushuaia #creamfields
-```
-</details>
-
-Verificado: reel online (10.2 MB), cover online, caption ok (596 chars) · narration: 6 lines · Instagram accepted the reel
-
 ### domingo, 20/12, 19:36 · Cena · ✅ pronto
 **Disco edits at peak time: yes or no?** (poll)
 
@@ -72,6 +46,32 @@ Verificado: caption ok (591 chars, 6 hashtags, 0 mentions) · 1 slide(s) online 
 </details>
 
 Verificado: –
+
+### domingo, 20/12, 17:20 · pt-reel · 📤 publicado
+**Diego Miranda takes Ericeira to Ibiza's Ushuaia** (reel)
+
+<img src="https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-12-20/2026-12-19-diego-miranda-takes-ericeira-to-ibizas-ushuaia-reel.jpg" width="260">
+
+<details><summary>Legenda</summary>
+
+```
+The story in 30 seconds, sound on.
+
+By summer 2011, a DJ from Ericeira was a regular in the Ushuaia booth in Ibiza.
+
+@djdiegomiranda broke out internationally with "Ibiza for Dreams" in 2009 and has played Creamfields, Sensation White, Rock in Rio and MTV Shakedown. In 2011, MTV nominated him for Best Portuguese Act.
+
+Our take: Love the sound or not, Miranda proved an Ericeira DJ could hold an Ibiza booth and big festival stages.
+
+Full story → hardmag.pt (link in bio)
+
+📸 DjDiegoMiranda, CC BY-SA 3.0, via Wikimedia Commons
+
+#diegomiranda #portuguesedj #ericeira #ibiza #ushuaia #creamfields
+```
+</details>
+
+Verificado: reel online (10.2 MB), cover online, caption ok (596 chars) · narration: 6 lines · Instagram accepted the reel · [ver no Instagram](https://www.instagram.com/hardmag.news/)
 
 ### domingo, 20/12, 15:02 · Artistas · 📤 publicado
 **Solomun remixes The Killers' 'Somebody Told Me'** (news)
@@ -218,28 +218,4 @@ Source and photo: GROOVE
 </details>
 
 Verificado: caption ok (517 chars, 5 hashtags, 1 mentions) · 5 slide(s) online · video online · story online · website article ok · Instagram accepted the post (with motion cover) · Instagram accepted the story · [ver no Instagram](https://www.instagram.com/hardmag.news/)
-
-### sábado, 19/12, 11:57 · Almoço · 📤 publicado
-**Cocoon debuts at HEMKADE with Mochakk, Väth** (news)
-
-<img src="https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-12-19/2026-12-19-cocoon-debuts-at-hemkade-with-mochakk-vath-1.jpg" width="260"> <img src="https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-12-19/2026-12-19-cocoon-debuts-at-hemkade-with-mochakk-vath-2.jpg" width="130"> <img src="https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-12-19/2026-12-19-cocoon-debuts-at-hemkade-with-mochakk-vath-3.jpg" width="130"> <img src="https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-12-19/2026-12-19-cocoon-debuts-at-hemkade-with-mochakk-vath-4.jpg" width="130"> <img src="https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-12-19/2026-12-19-cocoon-debuts-at-hemkade-with-mochakk-vath-5.jpg" width="130">
-
-<details><summary>Legenda</summary>
-
-```
-Sven Väth founded Cocoon; Mochakk has never played one, until now.
-
-Cocoon makes its HEMKADE debut in Zaandam, just outside Amsterdam, on March 6, 2027: a full daytime edition headlined by Mochakk and Sven Väth, with Benny Rodrigues and Dana Ruh also on the bill.
-
-Our take: Putting Cocoon's founder next to tech house's breakout star on one daytime bill is a pairing Lisbon promoters should copy.
-
-Full story → hardmag.pt (link in bio)
-
-Source and photo: EDMTunes
-
-#cocoon #svenvath #mochakk #hemkade #techhouse #techno
-```
-</details>
-
-Verificado: caption ok (520 chars, 6 hashtags, 0 mentions) · 5 slide(s) online · video online · story online · website article ok · Instagram accepted the post (with motion cover) · Instagram accepted the story · [ver no Instagram](https://www.instagram.com/hardmag.news/)
 

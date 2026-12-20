@@ -5839,7 +5839,7 @@
     "day": "2026-12-20",
     "slot": "pt-reel",
     "at": "2026-12-20T17:20:00.000Z",
-    "status": "ready",
+    "status": "posted",
     "preparedAt": "2026-12-20T18:43:14.820Z",
     "headline": "Diego Miranda takes Ericeira to Ibiza's Ushuaia",
     "kind": "reel",
@@ -5921,6 +5921,8 @@
     "previewMsgId": 735,
     "previewFor": "2026-12-20T18:43:14.820Z",
     "previewAt": "2026-12-20T18:43:52.945Z",
-    "board": "new"
+    "board": "new",
+    "igMediaId": "18425256241085627",
+    "publishedAt": "2026-12-20T19:18:03.906Z"
   }
 ]
