@@ -1,8 +1,8 @@
 # HARDMAG: fila de posts
 
-Atualizado domingo, 20/12, 08:56 (hora de Lisboa). Cada post é escrito, revisado pelo editor-chefe, renderizado e testado na API do Instagram até 2 dias antes do horário. No horário, só é publicado.
+Atualizado domingo, 20/12, 11:56 (hora de Lisboa). Cada post é escrito, revisado pelo editor-chefe, renderizado e testado na API do Instagram até 2 dias antes do horário. No horário, só é publicado.
 
-**Prontos:** 2 · **Horários ainda sem post (próximas 24 h):** domingo, 20/12, 19:36 Cena, domingo, 20/12, 22:37 Noite, segunda, 21/12, 09:00 Notícias PT, segunda, 21/12, 12:23 Almoço, segunda, 21/12, 14:41 Artistas, segunda, 21/12, 19:30 Cena, segunda, 21/12, 22:31 Noite
+**Prontos:** 3 · **Horários ainda sem post (próximas 24 h):** domingo, 20/12, 22:37 Noite, segunda, 21/12, 09:00 Notícias PT, segunda, 21/12, 12:23 Almoço, segunda, 21/12, 14:41 Artistas, segunda, 21/12, 19:30 Cena, segunda, 21/12, 22:31 Noite
 
 ## Próximos
 ### domingo, 20/12, 12:06 · Almoço · ✅ pronto
@@ -52,6 +52,30 @@ Source and photo: Rave Jungle
 </details>
 
 Verificado: caption ok (524 chars, 5 hashtags, 0 mentions) · 4 slide(s) online · video online · story online · website article ok · Instagram accepted the post (with motion cover) · Instagram accepted the story
+
+### domingo, 20/12, 19:36 · Cena · ✅ pronto
+**Disco edits at peak time: yes or no?** (poll)
+
+<img src="https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-12-20/2026-12-20-poll-disco-edits-at-peak-time-1.jpg" width="260">
+
+<details><summary>Legenda</summary>
+
+```
+Disco edits now turn up everywhere from house rooms to day parties, and Lisbon has a whole label built on that sound in Discotexas. The real split is when they should drop.
+
+The case for peak-time edits: A familiar vocal and a big string break lift a full room faster than any tool track, and the whole floor sings back.
+The case for keep it driving: Peak time runs on tension and a locked groove, and a familiar disco loop releases it too early.
+
+A: Yes, at peak time
+B: Warm-up only
+C: Save them for the after
+D: Not in my set
+
+#hardmag #discoedits #househmusic #disco #clubculture #lisboa
+```
+</details>
+
+Verificado: caption ok (591 chars, 6 hashtags, 0 mentions) · 1 slide(s) online · story online · website article ok · Instagram accepted the post · Instagram accepted the story
 
 
 ## Recentes

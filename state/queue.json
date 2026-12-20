@@ -5909,5 +5909,68 @@
     "previewAt": "2026-12-20T07:20:40.136Z",
     "board": "new",
     "refreshTried": "2026-12-20T10:15:56.019Z"
+  },
+  {
+    "key": "2026-12-20-pt-scene",
+    "day": "2026-12-20",
+    "slot": "pt-scene",
+    "at": "2026-12-20T19:36:00.000Z",
+    "status": "ready",
+    "preparedAt": "2026-12-20T11:56:04.178Z",
+    "headline": "Disco edits at peak time: yes or no?",
+    "kind": "poll",
+    "urls": [
+      "https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-12-20/2026-12-20-poll-disco-edits-at-peak-time-1.jpg"
+    ],
+    "storyUrl": "https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-12-20/2026-12-20-poll-disco-edits-at-peak-time-story.jpg",
+    "caption": "Disco edits now turn up everywhere from house rooms to day parties, and Lisbon has a whole label built on that sound in Discotexas. The real split is when they should drop.\n\nThe case for peak-time edits: A familiar vocal and a big string break lift a full room faster than any tool track, and the whole floor sings back.\nThe case for keep it driving: Peak time runs on tension and a locked groove, and a familiar disco loop releases it too early.\n\nA: Yes, at peak time\nB: Warm-up only\nC: Save them for the after\nD: Not in my set\n\n#hardmag #discoedits #househmusic #disco #clubculture #lisboa",
+    "handles": [],
+    "article": {
+      "slug": "2026-12-20-poll-disco-edits-at-peak-time",
+      "kicker": "COMMUNITY POLL",
+      "headline": "Disco edits at peak time: yes or no?",
+      "highlight": [],
+      "standfirst": "Disco edits now turn up everywhere from house rooms to day parties, and Lisbon has a whole label built on that sound in Discotexas. The real split is when they should drop.\n\nThe case for peak-time edits: A familiar vocal and a big string break lift a full room faster than any tool track, and the whole floor sings back.\nThe case for keep it driving: Peak time runs on tension and a locked groove, and a familiar disco loop releases it too early.",
+      "body": [
+        "Disco edits now turn up everywhere from house rooms to day parties, and Lisbon has a whole label built on that sound in Discotexas. The real split is when they should drop.\n\nThe case for peak-time edits: A familiar vocal and a big string break lift a full room faster than any tool track, and the whole floor sings back.\nThe case for keep it driving: Peak time runs on tension and a locked groove, and a familiar disco loop releases it too early.",
+        "A: Yes, at peak time",
+        "B: Warm-up only",
+        "C: Save them for the after",
+        "D: Not in my set"
+      ],
+      "source": "HARDMAG",
+      "sourceUrl": "https://www.instagram.com/hardmag.news/",
+      "hashtags": [
+        "#hardmag",
+        "#discoedits",
+        "#househmusic",
+        "#disco",
+        "#clubculture",
+        "#lisboa",
+        "#porto",
+        "#portugal",
+        "#dj",
+        "#dancefloor"
+      ],
+      "issue": 139,
+      "beat": "pt",
+      "slot": "poll"
+    },
+    "posted": {
+      "id": "poll-2026-12-20",
+      "url": "https://hardmag.pt/news/2026-12-20-poll-disco-edits-at-peak-time/",
+      "title": "Disco edits at peak time: yes or no?",
+      "headline": "Disco edits at peak time: yes or no?",
+      "source": "HARDMAG",
+      "slug": "2026-12-20-poll-disco-edits-at-peak-time"
+    },
+    "checks": [
+      "caption ok (591 chars, 6 hashtags, 0 mentions)",
+      "1 slide(s) online",
+      "story online",
+      "website article ok",
+      "Instagram accepted the post",
+      "Instagram accepted the story"
+    ]
   }
 ]
