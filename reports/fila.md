@@ -1,11 +1,34 @@
 # HARDMAG: fila de posts
 
-Atualizado sábado, 19/12, 22:54 (hora de Lisboa). Cada post é escrito, revisado pelo editor-chefe, renderizado e testado na API do Instagram até 2 dias antes do horário. No horário, só é publicado.
+Atualizado domingo, 20/12, 01:02 (hora de Lisboa). Cada post é escrito, revisado pelo editor-chefe, renderizado e testado na API do Instagram até 2 dias antes do horário. No horário, só é publicado.
 
-**Prontos:** 0 · **Horários ainda sem post (próximas 24 h):** domingo, 20/12, 08:41 Notícias PT, domingo, 20/12, 12:06 Almoço, domingo, 20/12, 15:02 Artistas, domingo, 20/12, 19:36 Cena, domingo, 20/12, 22:37 Noite
+**Prontos:** 1 · **Horários ainda sem post (próximas 24 h):** domingo, 20/12, 12:06 Almoço, domingo, 20/12, 15:02 Artistas, domingo, 20/12, 19:36 Cena, domingo, 20/12, 22:37 Noite, segunda, 21/12, 09:00 Notícias PT, segunda, 21/12, 12:23 Almoço, segunda, 21/12, 14:41 Artistas, segunda, 21/12, 19:30 Cena, segunda, 21/12, 22:31 Noite
 
 ## Próximos
-_Nada na fila agora._
+### domingo, 20/12, 08:41 · Notícias PT · ✅ pronto
+**Barracuda reopens in Porto's old Tendinha** (news)
+
+<img src="https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-12-20/2026-12-20-barracuda-reopens-in-portos-old-tendinha-1.jpg" width="260"> <img src="https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-12-20/2026-12-20-barracuda-reopens-in-portos-old-tendinha-2.jpg" width="130"> <img src="https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-12-20/2026-12-20-barracuda-reopens-in-portos-old-tendinha-3.jpg" width="130"> <img src="https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-12-20/2026-12-20-barracuda-reopens-in-portos-old-tendinha-4.jpg" width="130"> <img src="https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-12-20/2026-12-20-barracuda-reopens-in-portos-old-tendinha-5.jpg" width="130">
+
+<details><summary>Legenda</summary>
+
+```
+Porto's movida rules shut it in January. Now Barracuda moves into the old Tendinha.
+
+The rock and punk club from Rua da Madeira reopens this month in the former Tendinha dos Clérigos. Founder Paulo Rodas took over the lease, chasing "better concert space than Rua da Madeira." No date yet.
+
+Our take: Every independent room that survives Porto's movida rules is good news for the whole noite, guitars or kick drums.
+
+Full story → hardmag.pt (link in bio)
+
+Source and photo: NiT
+
+#porto #barracuda #nightlife #undergroundmusic #clubculture #portugal
+```
+</details>
+
+Verificado: caption ok (548 chars, 6 hashtags, 0 mentions) · 5 slide(s) online · video online · story online · website article ok · Instagram accepted the post (with motion cover) · Instagram accepted the story
+
 
 ## Recentes
 ### sábado, 19/12, 22:37 · Noite · 📤 publicado

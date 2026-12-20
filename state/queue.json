@@ -5723,5 +5723,95 @@
     "igMediaId": "18130357129904530",
     "publishedAt": "2026-12-19T22:54:21.289Z",
     "permalink": "https://www.instagram.com/p/DhJcpccoMkR/"
+  },
+  {
+    "key": "2026-12-20-pt-news",
+    "day": "2026-12-20",
+    "slot": "pt-news",
+    "at": "2026-12-20T08:41:00.000Z",
+    "status": "ready",
+    "preparedAt": "2026-12-20T01:02:13.609Z",
+    "headline": "Barracuda reopens in Porto's old Tendinha",
+    "kind": "news",
+    "urls": [
+      "https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-12-20/2026-12-20-barracuda-reopens-in-portos-old-tendinha-1.jpg",
+      "https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-12-20/2026-12-20-barracuda-reopens-in-portos-old-tendinha-2.jpg",
+      "https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-12-20/2026-12-20-barracuda-reopens-in-portos-old-tendinha-3.jpg",
+      "https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-12-20/2026-12-20-barracuda-reopens-in-portos-old-tendinha-4.jpg",
+      "https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-12-20/2026-12-20-barracuda-reopens-in-portos-old-tendinha-5.jpg"
+    ],
+    "videoUrl": "https://cdn.jsdelivr.net/gh/lukas0512/hardmag@media/media/2026-12-20/2026-12-20-barracuda-reopens-in-portos-old-tendinha-1.mp4",
+    "storyUrl": "https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-12-20/2026-12-20-barracuda-reopens-in-portos-old-tendinha-story.jpg",
+    "caption": "Porto's movida rules shut it in January. Now Barracuda moves into the old Tendinha.\n\nThe rock and punk club from Rua da Madeira reopens this month in the former Tendinha dos Clérigos. Founder Paulo Rodas took over the lease, chasing \"better concert space than Rua da Madeira.\" No date yet.\n\nOur take: Every independent room that survives Porto's movida rules is good news for the whole noite, guitars or kick drums.\n\nFull story → hardmag.pt (link in bio)\n\nSource and photo: NiT\n\n#porto #barracuda #nightlife #undergroundmusic #clubculture #portugal",
+    "handles": [],
+    "article": {
+      "slug": "2026-12-20-barracuda-reopens-in-portos-old-tendinha",
+      "kicker": "CLUB CULTURE",
+      "headline": "Barracuda reopens in Porto's old Tendinha",
+      "highlight": [
+        "Barracuda"
+      ],
+      "standfirst": "Porto rock and punk club Barracuda, closed in January after a dispute over movida rules, reopens this month in the former Tendinha dos Clérigos.",
+      "body": [
+        "Barracuda, one of Porto's best-known spots for underground and alternative music, is coming back. The rock club reopens this month in the former home of Tendinha dos Clérigos, which closed in early 2026. There's no exact date yet. Live music stays at the core of the programme.",
+        "The club lost its original address on Rua da Madeira, next to São Bento station, in January. The closure was linked to a conflict over the municipal rules for Porto's movida area, and it left the city one rock venue short.",
+        "Finding a new room took time. The team first chose a building in Costa Cabral, but water infiltration sank that plan. Meanwhile the club's community raised money with benefit gigs, including the Bailarico solidário Barracuda at Woodstock 69 in Campanhã in October.",
+        "The Tendinha option came up in November, when Alberto Fonseca, who ran it, put the lease up for sale. Founder Paulo Rodas went ahead and took it over. He told Jornal de Notícias it was the ideal chance: \"a spot in the Baixa, already with history, and with better concert space than Rua da Madeira had.\" He may also hold a few one-off nights in tribute to the Tendinha.",
+        "Rodas has been part of Porto's alternative nightlife since the 1990s. Before Barracuda he passed through Comix in Cedofeita and Cave 45 near Teatro Carlos Alberto, and worked at the old Hard Club in Gaia and at Armazém do Chá. He says the new address keeps the project's identity: \"It's very me, for better and for worse.\"",
+        "Barracuda opened on Rua da Madeira in 2018 and became a meeting point for rock, punk and other alternative sounds, and a reference for the musicians and crowd in that circuit. Losing its first home paused the club but didn't end it."
+      ],
+      "source": "NiT",
+      "sourceUrl": "https://www.nit.pt/comida/cafes-e-bares/as-noites-de-rock-do-barracuda-estao-de-volta-reabre-num-espaco-iconico-do-porto",
+      "image": "https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-12-20/2026-12-20-barracuda-reopens-in-portos-old-tendinha-photo2.png",
+      "hashtags": [
+        "porto",
+        "barracuda",
+        "nightlife",
+        "undergroundmusic",
+        "clubculture",
+        "portugal"
+      ],
+      "issue": 136,
+      "points": [
+        {
+          "title": "Costa Cabral fell through",
+          "text": "Water infiltration sank a first building in Costa Cabral. The club's community raised money with benefit gigs, including October's Bailarico solidário Barracuda at Woodstock 69 in Campanhã."
+        },
+        {
+          "title": "Since the 1990s",
+          "text": "Rodas's path: Comix, Cave 45, the old Hard Club, Armazém do Chá. Then, in 2018, Barracuda, a rock and punk hub on Rua da Madeira by São Bento."
+        },
+        {
+          "title": "Tendinha tribute",
+          "text": "Tendinha dos Clérigos itself closed in early 2026, and Rodas may hold occasional tribute nights to it. \"It's very me, for better and for worse,\" he says."
+        }
+      ],
+      "beat": "pt",
+      "heat": 5,
+      "quality": {
+        "interest": 6,
+        "accuracy": 8,
+        "hook": 6
+      },
+      "slot": "pt-news"
+    },
+    "posted": {
+      "id": "5a7186cb533f",
+      "url": "https://www.nit.pt/comida/cafes-e-bares/as-noites-de-rock-do-barracuda-estao-de-volta-reabre-num-espaco-iconico-do-porto",
+      "title": "As noites de rock do Barracuda estão de volta. Reabre num espaço icónico do Porto",
+      "headline": "Barracuda reopens in Porto's old Tendinha",
+      "source": "NiT",
+      "slug": "2026-12-20-barracuda-reopens-in-portos-old-tendinha"
+    },
+    "storyAt": "2026-12-19T15:06:44.000Z",
+    "checks": [
+      "caption ok (548 chars, 6 hashtags, 0 mentions)",
+      "5 slide(s) online",
+      "video online",
+      "story online",
+      "website article ok",
+      "Instagram accepted the post (with motion cover)",
+      "Instagram accepted the story"
+    ]
   }
 ]
