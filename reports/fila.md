@@ -1,8 +1,8 @@
 # HARDMAG: fila de posts
 
-Atualizado domingo, 20/12, 04:21 (hora de Lisboa). Cada post é escrito, revisado pelo editor-chefe, renderizado e testado na API do Instagram até 2 dias antes do horário. No horário, só é publicado.
+Atualizado domingo, 20/12, 07:20 (hora de Lisboa). Cada post é escrito, revisado pelo editor-chefe, renderizado e testado na API do Instagram até 2 dias antes do horário. No horário, só é publicado.
 
-**Prontos:** 2 · **Horários ainda sem post (próximas 24 h):** domingo, 20/12, 15:02 Artistas, domingo, 20/12, 19:36 Cena, domingo, 20/12, 22:37 Noite, segunda, 21/12, 09:00 Notícias PT, segunda, 21/12, 12:23 Almoço, segunda, 21/12, 14:41 Artistas, segunda, 21/12, 19:30 Cena, segunda, 21/12, 22:31 Noite
+**Prontos:** 3 · **Horários ainda sem post (próximas 24 h):** domingo, 20/12, 19:36 Cena, domingo, 20/12, 22:37 Noite, segunda, 21/12, 09:00 Notícias PT, segunda, 21/12, 12:23 Almoço, segunda, 21/12, 14:41 Artistas, segunda, 21/12, 19:30 Cena, segunda, 21/12, 22:31 Noite
 
 ## Próximos
 ### domingo, 20/12, 08:41 · Notícias PT · ✅ pronto
@@ -52,6 +52,30 @@ Full story → hardmag.pt (link in bio)
 </details>
 
 Verificado: caption ok (563 chars, 5 hashtags, 1 mentions) · 5 slide(s) online · video online · story online · website article ok · Instagram accepted the post (with motion cover) · Instagram accepted the story
+
+### domingo, 20/12, 15:02 · Artistas · ✅ pronto
+**Solomun remixes The Killers' 'Somebody Told Me'** (news)
+
+<img src="https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-12-20/2026-12-20-solomun-remixes-the-killers-somebody-told-me-1.jpg" width="260"> <img src="https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-12-20/2026-12-20-solomun-remixes-the-killers-somebody-told-me-2.jpg" width="130"> <img src="https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-12-20/2026-12-20-solomun-remixes-the-killers-somebody-told-me-3.jpg" width="130"> <img src="https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-12-20/2026-12-20-solomun-remixes-the-killers-somebody-told-me-4.jpg" width="130">
+
+<details><summary>Legenda</summary>
+
+```
+A Killers chorus closed Solomun's sets from Turin's Kappa FuturFestival to the Pyramids of Giza.
+
+Solomun's remix of The Killers' 'Somebody Told Me' is out now on Island Records. A strummed bassline keeps the original's live-band attitude, built around Brandon Flowers' chorus.
+
+Our take: An indie-rock chorus as Solomun's closing weapon shows he cares more about the moment than about genre purity.
+
+Full story → hardmag.pt (link in bio)
+
+Source and photo: Rave Jungle
+
+#solomun #thekillers #housemusic #remix #melodichouse
+```
+</details>
+
+Verificado: caption ok (524 chars, 5 hashtags, 0 mentions) · 4 slide(s) online · video online · story online · website article ok · Instagram accepted the post (with motion cover) · Instagram accepted the story
 
 
 ## Recentes

@@ -1,21 +1,5 @@
 [
   {
-    "name": "Nicolas Etorena",
-    "at": "2026-11-25T07:04:17.940Z"
-  },
-  {
-    "name": "Fabiola Andriolo",
-    "at": "2026-11-25T07:04:17.940Z"
-  },
-  {
-    "name": "Polifonic",
-    "at": "2026-11-25T07:04:17.940Z"
-  },
-  {
-    "name": "Joe Delon",
-    "at": "2026-11-25T15:01:00.395Z"
-  },
-  {
     "name": "Welt Discos",
     "at": "2026-11-25T15:01:00.395Z"
   },
@@ -1223,5 +1207,24 @@
   {
     "name": "Shotgun",
     "at": "2026-12-20T04:20:01.773Z"
+  },
+  {
+    "name": "The Killers",
+    "guess": "thekillers",
+    "at": "2026-12-20T07:18:49.427Z"
+  },
+  {
+    "name": "Island Records",
+    "guess": "islandrecords",
+    "at": "2026-12-20T07:18:49.428Z"
+  },
+  {
+    "name": "Kappa FuturFestival",
+    "at": "2026-12-20T07:18:49.428Z"
+  },
+  {
+    "name": "Dom Dolla",
+    "guess": "domdolla",
+    "at": "2026-12-20T07:18:49.428Z"
   }
 ]
