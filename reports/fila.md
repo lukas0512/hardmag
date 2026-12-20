@@ -1,8 +1,8 @@
 # HARDMAG: fila de posts
 
-Atualizado domingo, 20/12, 12:17 (hora de Lisboa). Cada post é escrito, revisado pelo editor-chefe, renderizado e testado na API do Instagram até 2 dias antes do horário. No horário, só é publicado.
+Atualizado domingo, 20/12, 14:55 (hora de Lisboa). Cada post é escrito, revisado pelo editor-chefe, renderizado e testado na API do Instagram até 2 dias antes do horário. No horário, só é publicado.
 
-**Prontos:** 2 · **Horários ainda sem post (próximas 24 h):** domingo, 20/12, 22:37 Noite, segunda, 21/12, 09:00 Notícias PT, segunda, 21/12, 12:23 Almoço, segunda, 21/12, 14:41 Artistas, segunda, 21/12, 19:30 Cena, segunda, 21/12, 22:31 Noite
+**Prontos:** 2 · **Horários ainda sem post (próximas 24 h):** segunda, 21/12, 09:00 Notícias PT, segunda, 21/12, 12:23 Almoço, segunda, 21/12, 14:41 Artistas, segunda, 21/12, 19:30 Cena, segunda, 21/12, 22:31 Noite
 
 ## Próximos
 ### domingo, 20/12, 15:02 · Artistas · ✅ pronto
@@ -55,6 +55,22 @@ Verificado: caption ok (591 chars, 6 hashtags, 0 mentions) · 1 slide(s) online 
 
 
 ## Recentes
+### domingo, 20/12, 22:37 · Noite · ⏭️ pulado
+**(no post: nothing cleared the bar, and today already has a poll)** (news)
+
+> Erro: nothing cleared the bar, and today already has a poll
+
+
+
+<details><summary>Legenda</summary>
+
+```
+
+```
+</details>
+
+Verificado: –
+
 ### domingo, 20/12, 12:06 · Almoço · 📤 publicado
 **I Hate Models' name targets genres, not Vogue** (spotlight)
 
@@ -224,28 +240,4 @@ Source and photo: EDMTunes
 </details>
 
 Verificado: caption ok (480 chars, 6 hashtags, 2 mentions) · 5 slide(s) online · video online · story online · website article ok · Instagram accepted the post (with motion cover) · Instagram accepted the story · [ver no Instagram](https://www.instagram.com/hardmag.news/)
-
-### sexta, 18/12, 22:33 · Noite · 📤 publicado
-**Fylhas do Dragão take NYE to Passos Manuel** (news)
-
-<img src="https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-12-18/2026-12-18-fylhas-do-dragao-take-nye-to-passos-manuel-1.jpg" width="260"> <img src="https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-12-18/2026-12-18-fylhas-do-dragao-take-nye-to-passos-manuel-2.jpg" width="130">
-
-<details><summary>Legenda</summary>
-
-```
-Fylhas do Dragão are throwing New Year's Eve at Passos Manuel in Porto.
-
-DJ Lynce, Briana The Gemini and Rabiosa are among the names playing one of the city's first dancefloors of 2027.
-
-Our take: A Fylhas do Dragão party at Passos Manuel is a sharper way into 2027 than any big countdown.
-
-Full story → hardmag.pt (link in bio)
-
-Source and photo: @rimasebatidas
-
-#porto #passosmanuel #newyearseve #clubculture #portugalnightlife
-```
-</details>
-
-Verificado: caption ok (429 chars, 5 hashtags, 1 mentions) · 2 slide(s) online · video online · story online · website article ok · Instagram refused the video: images only, accepted · Instagram accepted the story · [ver no Instagram](https://www.instagram.com/hardmag.news/)
 
