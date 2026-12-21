@@ -1,34 +1,10 @@
 # HARDMAG: fila de posts
 
-Atualizado segunda, 21/12, 17:46 (hora de Lisboa). Cada post é escrito, revisado pelo editor-chefe, renderizado e testado na API do Instagram até 2 dias antes do horário. No horário, só é publicado.
+Atualizado segunda, 21/12, 19:46 (hora de Lisboa). Cada post é escrito, revisado pelo editor-chefe, renderizado e testado na API do Instagram até 2 dias antes do horário. No horário, só é publicado.
 
-**Prontos:** 2 · **Horários ainda sem post (próximas 24 h):** terça, 22/12, 08:38 Notícias PT, terça, 22/12, 12:30 Almoço, terça, 22/12, 15:01 Artistas, terça, 22/12, 17:58 undefined, terça, 22/12, 20:05 Cena, terça, 22/12, 22:25 Noite
+**Prontos:** 1 · **Horários ainda sem post (próximas 24 h):** terça, 22/12, 08:38 Notícias PT, terça, 22/12, 12:30 Almoço, terça, 22/12, 15:01 Artistas, terça, 22/12, 17:58 undefined, terça, 22/12, 20:05 Cena, terça, 22/12, 22:25 Noite
 
 ## Próximos
-### segunda, 21/12, 19:30 · Cena · ✅ pronto
-**DJ Nigga Fox takes Lisbon batida to Berghain** (spotlight)
-
-<img src="https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-12-21/2026-12-21-dj-nigga-fox-takes-lisbon-batida-to-berghain-1.jpg" width="260"> <img src="https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-12-21/2026-12-21-dj-nigga-fox-takes-lisbon-batida-to-berghain-2.jpg" width="130"> <img src="https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-12-21/2026-12-21-dj-nigga-fox-takes-lisbon-batida-to-berghain-3.jpg" width="130"> <img src="https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-12-21/2026-12-21-dj-nigga-fox-takes-lisbon-batida-to-berghain-4.jpg" width="130"> <img src="https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-12-21/2026-12-21-dj-nigga-fox-takes-lisbon-batida-to-berghain-5.jpg" width="130">
-
-<details><summary>Legenda</summary>
-
-```
-@djnigga.fox went from a bedroom on Lisbon's outskirts to playing Berghain.
-
-The Luanda-born producer, launched by Príncipe in 2011, bends kuduro and batida into disorienting polyrhythms; Warp Records released his Crânio in 2018.
-
-Our take: Lisbon's most original club sound grew up in the bairros, so our big rooms should book it to headline, not warm up.
-
-Full story → hardmag.pt (link in bio)
-
-📸 Rogerio18, CC BY-SA 4.0, via Wikimedia Commons
-
-#djniggafox #principediscos #batida #kuduro #lisbon #warprecords
-```
-</details>
-
-Verificado: caption ok (512 chars, 6 hashtags, 1 mentions) · 5 slide(s) online · video online · story online · website article ok · Instagram accepted the post (with motion cover) · Instagram accepted the story
-
 ### segunda, 21/12, 22:31 · Noite · ✅ pronto
 **Berlin drug tests find NEP sold as mephedrone** (news)
 
@@ -55,6 +31,30 @@ Verificado: caption ok (603 chars, 6 hashtags, 0 mentions) · 5 slide(s) online 
 
 
 ## Recentes
+### segunda, 21/12, 19:30 · Cena · 📤 publicado
+**DJ Nigga Fox takes Lisbon batida to Berghain** (spotlight)
+
+<img src="https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-12-21/2026-12-21-dj-nigga-fox-takes-lisbon-batida-to-berghain-1.jpg" width="260"> <img src="https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-12-21/2026-12-21-dj-nigga-fox-takes-lisbon-batida-to-berghain-2.jpg" width="130"> <img src="https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-12-21/2026-12-21-dj-nigga-fox-takes-lisbon-batida-to-berghain-3.jpg" width="130"> <img src="https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-12-21/2026-12-21-dj-nigga-fox-takes-lisbon-batida-to-berghain-4.jpg" width="130"> <img src="https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-12-21/2026-12-21-dj-nigga-fox-takes-lisbon-batida-to-berghain-5.jpg" width="130">
+
+<details><summary>Legenda</summary>
+
+```
+@djnigga.fox went from a bedroom on Lisbon's outskirts to playing Berghain.
+
+The Luanda-born producer, launched by Príncipe in 2011, bends kuduro and batida into disorienting polyrhythms; Warp Records released his Crânio in 2018.
+
+Our take: Lisbon's most original club sound grew up in the bairros, so our big rooms should book it to headline, not warm up.
+
+Full story → hardmag.pt (link in bio)
+
+📸 Rogerio18, CC BY-SA 4.0, via Wikimedia Commons
+
+#djniggafox #principediscos #batida #kuduro #lisbon #warprecords
+```
+</details>
+
+Verificado: caption ok (512 chars, 6 hashtags, 1 mentions) · 5 slide(s) online · video online · story online · website article ok · Instagram accepted the post (with motion cover) · Instagram accepted the story · [ver no Instagram](https://www.instagram.com/hardmag.news/)
+
 ### segunda, 21/12, 17:39 · pt-reel · 📤 publicado
 **Pedro Cazanova took house to #1 in Portugal** (reel)
 
@@ -257,28 +257,4 @@ Full story → hardmag.pt (link in bio)
 </details>
 
 Verificado: reel online (10.2 MB), cover online, caption ok (596 chars) · narration: 6 lines · Instagram accepted the reel · [ver no Instagram](https://www.instagram.com/hardmag.news/)
-
-### domingo, 20/12, 15:02 · Artistas · 📤 publicado
-**Solomun remixes The Killers' 'Somebody Told Me'** (news)
-
-<img src="https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-12-20/2026-12-20-solomun-remixes-the-killers-somebody-told-me-1.jpg" width="260"> <img src="https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-12-20/2026-12-20-solomun-remixes-the-killers-somebody-told-me-2.jpg" width="130"> <img src="https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-12-20/2026-12-20-solomun-remixes-the-killers-somebody-told-me-3.jpg" width="130"> <img src="https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-12-20/2026-12-20-solomun-remixes-the-killers-somebody-told-me-4.jpg" width="130">
-
-<details><summary>Legenda</summary>
-
-```
-A Killers chorus closed Solomun's sets from Turin's Kappa FuturFestival to the Pyramids of Giza.
-
-Solomun's remix of The Killers' 'Somebody Told Me' is out now on Island Records. A strummed bassline keeps the original's live-band attitude, built around Brandon Flowers' chorus.
-
-Our take: An indie-rock chorus as Solomun's closing weapon shows he cares more about the moment than about genre purity.
-
-Full story → hardmag.pt (link in bio)
-
-Source and photo: Rave Jungle
-
-#solomun #thekillers #housemusic #remix #melodichouse
-```
-</details>
-
-Verificado: caption ok (524 chars, 5 hashtags, 0 mentions) · 4 slide(s) online · video online · story online · website article ok · Instagram accepted the post (with motion cover) · Instagram accepted the story · [ver no Instagram](https://www.instagram.com/hardmag.news/)
 
