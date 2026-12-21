@@ -1,8 +1,8 @@
 # HARDMAG: fila de posts
 
-Atualizado segunda, 21/12, 14:56 (hora de Lisboa). Cada post é escrito, revisado pelo editor-chefe, renderizado e testado na API do Instagram até 2 dias antes do horário. No horário, só é publicado.
+Atualizado segunda, 21/12, 15:17 (hora de Lisboa). Cada post é escrito, revisado pelo editor-chefe, renderizado e testado na API do Instagram até 2 dias antes do horário. No horário, só é publicado.
 
-**Prontos:** 2 · **Horários ainda sem post (próximas 24 h):** segunda, 21/12, 22:31 Noite, terça, 22/12, 08:38 Notícias PT, terça, 22/12, 12:30 Almoço, terça, 22/12, 15:01 Artistas, terça, 22/12, 17:58 undefined, terça, 22/12, 20:05 Cena, terça, 22/12, 22:25 Noite
+**Prontos:** 3 · **Horários ainda sem post (próximas 24 h):** terça, 22/12, 08:38 Notícias PT, terça, 22/12, 12:30 Almoço, terça, 22/12, 15:01 Artistas, terça, 22/12, 17:58 undefined, terça, 22/12, 20:05 Cena, terça, 22/12, 22:25 Noite
 
 ## Próximos
 ### segunda, 21/12, 17:39 · pt-reel · ✅ pronto
@@ -54,6 +54,30 @@ Full story → hardmag.pt (link in bio)
 </details>
 
 Verificado: caption ok (512 chars, 6 hashtags, 1 mentions) · 5 slide(s) online · video online · story online · website article ok · Instagram accepted the post (with motion cover) · Instagram accepted the story
+
+### segunda, 21/12, 22:31 · Noite · ✅ pronto
+**Berlin drug tests find NEP sold as mephedrone** (news)
+
+<img src="https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-12-21/2026-12-21-berlin-drug-tests-find-nep-sold-as-mephedrone-1.jpg" width="260"> <img src="https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-12-21/2026-12-21-berlin-drug-tests-find-nep-sold-as-mephedrone-2.jpg" width="130"> <img src="https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-12-21/2026-12-21-berlin-drug-tests-find-nep-sold-as-mephedrone-3.jpg" width="130"> <img src="https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-12-21/2026-12-21-berlin-drug-tests-find-nep-sold-as-mephedrone-4.jpg" width="130"> <img src="https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-12-21/2026-12-21-berlin-drug-tests-find-nep-sold-as-mephedrone-5.jpg" width="130">
+
+<details><summary>Legenda</summary>
+
+```
+One October sample sold as mephedrone in Berlin was 96% NEP, with no mephedrone at all.
+
+Berlin's drug checking project flagged nearly half of 1,858 samples tested January–November 2026. NEP works at much lower doses, so dosing it like mephedrone risks overdose, and poisonings have already been reported from clubs and counselling sessions.
+
+Our take: When mephedrone can secretly be NEP, dosing out of habit is a gamble on any dancefloor, Lisbon and Porto included.
+
+Full story → hardmag.pt (link in bio)
+
+Source and photo: FAZEmag
+
+#drugchecking #harmreduction #berlin #clubculture #techno #nightlife
+```
+</details>
+
+Verificado: caption ok (603 chars, 6 hashtags, 0 mentions) · 5 slide(s) online · video online · story online · website article ok · Instagram accepted the post (with motion cover) · Instagram accepted the story
 
 
 ## Recentes

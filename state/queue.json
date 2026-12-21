@@ -1,75 +1,5 @@
 [
   {
-    "key": "2026-12-07-pt-artists",
-    "day": "2026-12-07",
-    "slot": "pt-artists",
-    "at": "2026-12-07T15:16:00.000Z",
-    "status": "posted",
-    "preparedAt": "2026-12-07T07:52:26.480Z",
-    "headline": "Behind the decks: vinyl or USB?",
-    "kind": "poll",
-    "urls": [
-      "https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-12-07/2026-12-07-poll-vinyl-vs-usb-1.jpg"
-    ],
-    "storyUrl": "https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-12-07/2026-12-07-poll-vinyl-vs-usb-story.jpg",
-    "caption": "Hard groove was born on wax. Its 90s sound was loops, tools and three-deck mixing on vinyl, and that's the root of the fast groove wave filling floors today. Now most of those tracks are new digital releases, cut fast and played at tempos where a slipping needle makes the whole room wince.\n\nThe case for vinyl: the selector has to commit. You can't carry 4,000 tracks, so every record is a choice, and you can hear it in a mix that breathes and drifts a little.\n\nThe case for USB: you get the same skill with fewer limits. Loops, edits, unreleased dubs from last night, and no crate dragged through the queue at the airport.\n\nSomewhere between them, a lot of DJs carry a bag of records and a stick in their back pocket.\n\nTranslation: at 6am in Lisbon, the malta on the floor won't see the format. They'll hear whether the blend lands.\n\nA: Vinyl, always\nB: USB, obviously\nC: Mix of both\nD: Only the pista matters\n\n#hardmag #vinyl #djing #hardgroove #fastgroove #techno",
-    "handles": [],
-    "article": {
-      "slug": "2026-12-07-poll-vinyl-vs-usb",
-      "kicker": "COMMUNITY POLL",
-      "headline": "Behind the decks: vinyl or USB?",
-      "highlight": [],
-      "standfirst": "Hard groove was born on wax. Its 90s sound was loops, tools and three-deck mixing on vinyl, and that's the root of the fast groove wave filling floors today. Now most of those tracks are new digital releases, cut fast and played at tempos where a slipping needle makes the whole room wince.\n\nThe case for vinyl: the selector has to commit. You can't carry 4,000 tracks, so every record is a choice, and you can hear it in a mix that breathes and drifts a little.\n\nThe case for USB: you get the same skill with fewer limits. Loops, edits, unreleased dubs from last night, and no crate dragged through the queue at the airport.\n\nSomewhere between them, a lot of DJs carry a bag of records and a stick in their back pocket.\n\nTranslation: at 6am in Lisbon, the malta on the floor won't see the format. They'll hear whether the blend lands.",
-      "body": [
-        "Hard groove was born on wax. Its 90s sound was loops, tools and three-deck mixing on vinyl, and that's the root of the fast groove wave filling floors today. Now most of those tracks are new digital releases, cut fast and played at tempos where a slipping needle makes the whole room wince.\n\nThe case for vinyl: the selector has to commit. You can't carry 4,000 tracks, so every record is a choice, and you can hear it in a mix that breathes and drifts a little.\n\nThe case for USB: you get the same skill with fewer limits. Loops, edits, unreleased dubs from last night, and no crate dragged through the queue at the airport.\n\nSomewhere between them, a lot of DJs carry a bag of records and a stick in their back pocket.\n\nTranslation: at 6am in Lisbon, the malta on the floor won't see the format. They'll hear whether the blend lands.",
-        "A: Vinyl, always",
-        "B: USB, obviously",
-        "C: Mix of both",
-        "D: Only the pista matters"
-      ],
-      "source": "HARDMAG",
-      "sourceUrl": "https://www.instagram.com/hardmag.news/",
-      "hashtags": [
-        "hardmag",
-        "vinyl",
-        "djing",
-        "hardgroove",
-        "fastgroove",
-        "techno",
-        "lisbon",
-        "portugal",
-        "clubculture"
-      ],
-      "issue": 85,
-      "beat": "pt",
-      "slot": "poll"
-    },
-    "posted": {
-      "id": "poll-2026-12-07",
-      "url": "https://hardmag.pt/news/2026-12-07-poll-vinyl-vs-usb/",
-      "title": "Behind the decks: vinyl or USB?",
-      "headline": "Behind the decks: vinyl or USB?",
-      "source": "HARDMAG",
-      "slug": "2026-12-07-poll-vinyl-vs-usb"
-    },
-    "checks": [
-      "caption ok (968 chars, 6 hashtags, 0 mentions)",
-      "1 slide(s) online",
-      "story online",
-      "website article ok",
-      "Instagram accepted the post",
-      "Instagram accepted the story"
-    ],
-    "previewMsgId": 409,
-    "previewFor": "2026-12-07T07:52:26.480Z",
-    "refreshTried": "2026-12-07T10:23:14.103Z",
-    "reminded": true,
-    "igMediaId": "18395618482227268",
-    "publishedAt": "2026-12-07T17:23:55.095Z",
-    "permalink": "https://www.instagram.com/p/Dgp9ShKmrDE/",
-    "board": "posted link"
-  },
-  {
     "key": "2026-12-07-pt-scene",
     "day": "2026-12-07",
     "slot": "pt-scene",
@@ -6208,5 +6138,96 @@
     "previewFor": "2026-12-21T14:55:00.637Z",
     "previewAt": "2026-12-21T14:56:17.676Z",
     "board": "new"
+  },
+  {
+    "key": "2026-12-21-pt-night",
+    "day": "2026-12-21",
+    "slot": "pt-night",
+    "at": "2026-12-21T22:31:00.000Z",
+    "status": "ready",
+    "preparedAt": "2026-12-21T15:16:01.183Z",
+    "headline": "Berlin drug tests find NEP sold as mephedrone",
+    "kind": "news",
+    "urls": [
+      "https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-12-21/2026-12-21-berlin-drug-tests-find-nep-sold-as-mephedrone-1.jpg",
+      "https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-12-21/2026-12-21-berlin-drug-tests-find-nep-sold-as-mephedrone-2.jpg",
+      "https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-12-21/2026-12-21-berlin-drug-tests-find-nep-sold-as-mephedrone-3.jpg",
+      "https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-12-21/2026-12-21-berlin-drug-tests-find-nep-sold-as-mephedrone-4.jpg",
+      "https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-12-21/2026-12-21-berlin-drug-tests-find-nep-sold-as-mephedrone-5.jpg"
+    ],
+    "videoUrl": "https://cdn.jsdelivr.net/gh/lukas0512/hardmag@media/media/2026-12-21/2026-12-21-berlin-drug-tests-find-nep-sold-as-mephedrone-1.mp4",
+    "storyUrl": "https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-12-21/2026-12-21-berlin-drug-tests-find-nep-sold-as-mephedrone-story.jpg",
+    "caption": "One October sample sold as mephedrone in Berlin was 96% NEP, with no mephedrone at all.\n\nBerlin's drug checking project flagged nearly half of 1,858 samples tested January–November 2026. NEP works at much lower doses, so dosing it like mephedrone risks overdose, and poisonings have already been reported from clubs and counselling sessions.\n\nOur take: When mephedrone can secretly be NEP, dosing out of habit is a gamble on any dancefloor, Lisbon and Porto included.\n\nFull story → hardmag.pt (link in bio)\n\nSource and photo: FAZEmag\n\n#drugchecking #harmreduction #berlin #clubculture #techno #nightlife",
+    "handles": [],
+    "article": {
+      "slug": "2026-12-21-berlin-drug-tests-find-nep-sold-as-mephedrone",
+      "kicker": "CLUB CULTURE",
+      "headline": "Berlin drug tests find NEP sold as mephedrone",
+      "highlight": [
+        "NEP"
+      ],
+      "standfirst": "Berlin's drug checking project warns NEP, a more potent cathinone, is apparently sold as mephedrone, with poisonings already reported from clubs and counselling sessions.",
+      "body": [
+        "Berlin's drug checking project warns that N-ethylpentedrone (NEP), a synthetic cathinone, is apparently being sold as mephedrone again and again. NEP works at much smaller doses, so anyone dosing it like mephedrone risks an overdose. Poisonings have been reported from Berlin clubs and from counselling sessions.",
+        "One sample handed in during October was bought as mephedrone crystals. The lab found 96% NEP and no mephedrone at all. Little is known so far about NEP's health risks, its interactions with other drugs or its long-term effects.",
+        "Between January and the end of November 2026, the project tested 1,858 samples, and nearly half were too strong, contaminated or a different substance entirely. Mephedrone and other synthetic cathinones came in most often, ahead of MDMA, cocaine, amphetamines and ketamine. Augustine Reppe of the addiction service provider Vista told the German Press Agency that demand for them surprised even the project team.",
+        "Since launching in June 2023, the model project has analysed 6,544 samples and turned away more than 2,000 people for lack of capacity. It reaches many people who had never contacted drug services before. About a third of users are 18 to 29, 40% are 30 to 39 and 27% are over 40.",
+        "Testing is free and anonymous at three Berlin locations and includes one-to-one counselling. Results are published, so people who never submit a sample can still see what is going around. There are limits: voluntary samples don't map neatly onto Berlin's whole drug market, and a clean result never makes use risk-free.",
+        "Organisers want more testing points, including in drug consumption rooms. Drug checking is well established in the club scene, but it still reaches only some of the most vulnerable users."
+      ],
+      "source": "FAZEmag",
+      "sourceUrl": "https://www.fazemag.de/drugchecking-berlin-fast-jede-zweite-drogenprobe-auffaellig/",
+      "image": "https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-12-21/2026-12-21-berlin-drug-tests-find-nep-sold-as-mephedrone-photo1.png",
+      "hashtags": [
+        "drugchecking",
+        "harmreduction",
+        "berlin",
+        "clubculture",
+        "techno",
+        "nightlife"
+      ],
+      "issue": 146,
+      "points": [
+        {
+          "title": "6,544 samples",
+          "text": "That's the total since the project launched in June 2023. Demand outruns capacity: more than 2,000 people have been turned away."
+        },
+        {
+          "title": "Cathinones on top",
+          "text": "Cathinones like mephedrone were the most-tested drugs, ahead of MDMA, cocaine, amphetamines and ketamine. Demand surprised even the project team, Vista's Augustine Reppe told dpa."
+        },
+        {
+          "title": "Read with care",
+          "text": "Voluntary samples don't represent the whole Berlin market, a clean result isn't a guarantee of safe use, and little is known about NEP's long-term effects."
+        }
+      ],
+      "beat": "club",
+      "heat": 6,
+      "quality": {
+        "interest": 7,
+        "accuracy": 9,
+        "hook": 8
+      },
+      "slot": "pt-night"
+    },
+    "posted": {
+      "id": "199a56c05015",
+      "url": "https://www.fazemag.de/drugchecking-berlin-fast-jede-zweite-drogenprobe-auffaellig/",
+      "title": "Drugchecking Berlin: Fast jede zweite Drogenprobe auffällig",
+      "headline": "Berlin drug tests find NEP sold as mephedrone",
+      "source": "FAZEmag",
+      "slug": "2026-12-21-berlin-drug-tests-find-nep-sold-as-mephedrone"
+    },
+    "storyAt": "2026-12-21T09:52:06.000Z",
+    "photoOf": "the source's own photo for this story",
+    "checks": [
+      "caption ok (603 chars, 6 hashtags, 0 mentions)",
+      "5 slide(s) online",
+      "video online",
+      "story online",
+      "website article ok",
+      "Instagram accepted the post (with motion cover)",
+      "Instagram accepted the story"
+    ]
   }
 ]
