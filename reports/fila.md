@@ -1,34 +1,10 @@
 # HARDMAG: fila de posts
 
-Atualizado segunda, 21/12, 06:54 (hora de Lisboa). Cada post é escrito, revisado pelo editor-chefe, renderizado e testado na API do Instagram até 2 dias antes do horário. No horário, só é publicado.
+Atualizado segunda, 21/12, 09:06 (hora de Lisboa). Cada post é escrito, revisado pelo editor-chefe, renderizado e testado na API do Instagram até 2 dias antes do horário. No horário, só é publicado.
 
-**Prontos:** 3 · **Horários ainda sem post (próximas 24 h):** segunda, 21/12, 17:39 undefined, segunda, 21/12, 19:30 Cena, segunda, 21/12, 22:31 Noite, terça, 22/12, 08:38 Notícias PT, terça, 22/12, 12:30 Almoço, terça, 22/12, 15:01 Artistas, terça, 22/12, 17:58 undefined, terça, 22/12, 20:05 Cena, terça, 22/12, 22:25 Noite
+**Prontos:** 2 · **Horários ainda sem post (próximas 24 h):** segunda, 21/12, 17:39 undefined, segunda, 21/12, 19:30 Cena, segunda, 21/12, 22:31 Noite, terça, 22/12, 08:38 Notícias PT, terça, 22/12, 12:30 Almoço, terça, 22/12, 15:01 Artistas, terça, 22/12, 17:58 undefined, terça, 22/12, 20:05 Cena, terça, 22/12, 22:25 Noite
 
 ## Próximos
-### segunda, 21/12, 09:00 · Notícias PT · ✅ pronto
-**Pedro Cazanova took house to #1 in Portugal** (spotlight)
-
-<img src="https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-12-21/2026-12-21-pedro-cazanova-took-house-to-1-in-portugal-1.jpg" width="260"> <img src="https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-12-21/2026-12-21-pedro-cazanova-took-house-to-1-in-portugal-2.jpg" width="130"> <img src="https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-12-21/2026-12-21-pedro-cazanova-took-house-to-1-in-portugal-3.jpg" width="130"> <img src="https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-12-21/2026-12-21-pedro-cazanova-took-house-to-1-in-portugal-4.jpg" width="130"> <img src="https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-12-21/2026-12-21-pedro-cazanova-took-house-to-1-in-portugal-5.jpg" width="130">
-
-<details><summary>Legenda</summary>
-
-```
-@pedrocazanova put a house record at #1 in Portugal.
-
-The Lisbon-born DJ and producer topped the chart with "Selfish Love" in 2009, founded Symphonik Records in 2013 and released his self-titled debut album in 2014.
-
-Our take: Portuguese house has more history than the malta under 25 knows, and Cazanova's chart run belongs in that story.
-
-Full story → hardmag.pt (link in bio)
-
-📸 Ray jay jay3001, CC BY-SA 3.0, via Wikimedia Commons
-
-#housemusic #portuguesehouse #lisbon #portugal #pedrocazanova
-```
-</details>
-
-Verificado: caption ok (498 chars, 6 hashtags, 1 mentions) · 5 slide(s) online · video online · story online · website article ok · Instagram accepted the post (with motion cover) · Instagram accepted the story
-
 ### segunda, 21/12, 12:23 · Almoço · ✅ pronto
 **This week in Lisbon & Porto, 21–27 Dec** (agenda)
 
@@ -118,6 +94,30 @@ Verificado: caption ok (599 chars, 6 hashtags, 1 mentions) · 5 slide(s) online 
 
 
 ## Recentes
+### segunda, 21/12, 09:00 · Notícias PT · 📤 publicado
+**Pedro Cazanova took house to #1 in Portugal** (spotlight)
+
+<img src="https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-12-21/2026-12-21-pedro-cazanova-took-house-to-1-in-portugal-1.jpg" width="260"> <img src="https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-12-21/2026-12-21-pedro-cazanova-took-house-to-1-in-portugal-2.jpg" width="130"> <img src="https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-12-21/2026-12-21-pedro-cazanova-took-house-to-1-in-portugal-3.jpg" width="130"> <img src="https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-12-21/2026-12-21-pedro-cazanova-took-house-to-1-in-portugal-4.jpg" width="130"> <img src="https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-12-21/2026-12-21-pedro-cazanova-took-house-to-1-in-portugal-5.jpg" width="130">
+
+<details><summary>Legenda</summary>
+
+```
+@pedrocazanova put a house record at #1 in Portugal.
+
+The Lisbon-born DJ and producer topped the chart with "Selfish Love" in 2009, founded Symphonik Records in 2013 and released his self-titled debut album in 2014.
+
+Our take: Portuguese house has more history than the malta under 25 knows, and Cazanova's chart run belongs in that story.
+
+Full story → hardmag.pt (link in bio)
+
+📸 Ray jay jay3001, CC BY-SA 3.0, via Wikimedia Commons
+
+#housemusic #portuguesehouse #lisbon #portugal #pedrocazanova
+```
+</details>
+
+Verificado: caption ok (498 chars, 6 hashtags, 1 mentions) · 5 slide(s) online · video online · story online · website article ok · Instagram accepted the post (with motion cover) · Instagram accepted the story · [ver no Instagram](https://www.instagram.com/hardmag.news/)
+
 ### domingo, 20/12, 22:37 · Noite · ⏭️ pulado
 **(no post: nothing cleared the bar, and today already has a poll)** (news)
 
@@ -279,28 +279,4 @@ D: When the DJ stops
 </details>
 
 Verificado: caption ok (541 chars, 6 hashtags, 0 mentions) · 1 slide(s) online · story online · website article ok · Instagram accepted the post · Instagram accepted the story · [ver no Instagram](https://www.instagram.com/hardmag.news/)
-
-### sábado, 19/12, 19:36 · Cena · 📤 publicado
-**Diego Miranda takes Ericeira to Ibiza's Ushuaia** (spotlight)
-
-<img src="https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-12-19/2026-12-19-diego-miranda-takes-ericeira-to-ibizas-ushuaia-1.jpg" width="260"> <img src="https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-12-19/2026-12-19-diego-miranda-takes-ericeira-to-ibizas-ushuaia-2.jpg" width="130"> <img src="https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-12-19/2026-12-19-diego-miranda-takes-ericeira-to-ibizas-ushuaia-3.jpg" width="130"> <img src="https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-12-19/2026-12-19-diego-miranda-takes-ericeira-to-ibizas-ushuaia-4.jpg" width="130">
-
-<details><summary>Legenda</summary>
-
-```
-By summer 2011, a DJ from Ericeira was a regular in the Ushuaia booth in Ibiza.
-
-@djdiegomiranda broke out internationally with "Ibiza for Dreams" in 2009 and has played Creamfields, Sensation White, Rock in Rio and MTV Shakedown. In 2011, MTV nominated him for Best Portuguese Act.
-
-Our take: Love the sound or not, Miranda proved an Ericeira DJ could hold an Ibiza booth and big festival stages.
-
-Full story → hardmag.pt (link in bio)
-
-📸 DjDiegoMiranda, CC BY-SA 3.0, via Wikimedia Commons
-
-#diegomiranda #portuguesedj #ericeira #ibiza #ushuaia #creamfields
-```
-</details>
-
-Verificado: caption ok (560 chars, 6 hashtags, 1 mentions) · 4 slide(s) online · video online · story online · website article ok · Instagram accepted the post (with motion cover) · Instagram accepted the story · [ver no Instagram](https://www.instagram.com/hardmag.news/)
 
