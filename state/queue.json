@@ -6051,7 +6051,7 @@
     "day": "2026-12-21",
     "slot": "pt-reel",
     "at": "2026-12-21T17:39:00.000Z",
-    "status": "ready",
+    "status": "posted",
     "preparedAt": "2026-12-21T14:55:00.637Z",
     "headline": "Pedro Cazanova took house to #1 in Portugal",
     "kind": "reel",
@@ -6137,7 +6137,9 @@
     "previewMsgId": 771,
     "previewFor": "2026-12-21T14:55:00.637Z",
     "previewAt": "2026-12-21T14:56:17.676Z",
-    "board": "new"
+    "board": "new",
+    "igMediaId": "17973765252234754",
+    "publishedAt": "2026-12-21T17:46:23.547Z"
   },
   {
     "key": "2026-12-21-pt-night",

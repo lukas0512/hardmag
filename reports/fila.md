@@ -1,36 +1,10 @@
 # HARDMAG: fila de posts
 
-Atualizado segunda, 21/12, 15:17 (hora de Lisboa). Cada post é escrito, revisado pelo editor-chefe, renderizado e testado na API do Instagram até 2 dias antes do horário. No horário, só é publicado.
+Atualizado segunda, 21/12, 17:46 (hora de Lisboa). Cada post é escrito, revisado pelo editor-chefe, renderizado e testado na API do Instagram até 2 dias antes do horário. No horário, só é publicado.
 
-**Prontos:** 3 · **Horários ainda sem post (próximas 24 h):** terça, 22/12, 08:38 Notícias PT, terça, 22/12, 12:30 Almoço, terça, 22/12, 15:01 Artistas, terça, 22/12, 17:58 undefined, terça, 22/12, 20:05 Cena, terça, 22/12, 22:25 Noite
+**Prontos:** 2 · **Horários ainda sem post (próximas 24 h):** terça, 22/12, 08:38 Notícias PT, terça, 22/12, 12:30 Almoço, terça, 22/12, 15:01 Artistas, terça, 22/12, 17:58 undefined, terça, 22/12, 20:05 Cena, terça, 22/12, 22:25 Noite
 
 ## Próximos
-### segunda, 21/12, 17:39 · pt-reel · ✅ pronto
-**Pedro Cazanova took house to #1 in Portugal** (reel)
-
-<img src="https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-12-21/2026-12-21-pedro-cazanova-took-house-to-1-in-portugal-reel.jpg" width="260">
-
-<details><summary>Legenda</summary>
-
-```
-The story in 30 seconds, sound on.
-
-@pedrocazanova put a house record at #1 in Portugal.
-
-The Lisbon-born DJ and producer topped the chart with "Selfish Love" in 2009, founded Symphonik Records in 2013 and released his self-titled debut album in 2014.
-
-Our take: Portuguese house has more history than the malta under 25 knows, and Cazanova's chart run belongs in that story.
-
-Full story → hardmag.pt (link in bio)
-
-📸 Ray jay jay3001, CC BY-SA 3.0, via Wikimedia Commons
-
-#housemusic #portuguesehouse #lisbon #portugal #pedrocazanova
-```
-</details>
-
-Verificado: reel online (10.6 MB), cover online, caption ok (534 chars) · narration: 6 lines · Instagram accepted the reel
-
 ### segunda, 21/12, 19:30 · Cena · ✅ pronto
 **DJ Nigga Fox takes Lisbon batida to Berghain** (spotlight)
 
@@ -81,6 +55,32 @@ Verificado: caption ok (603 chars, 6 hashtags, 0 mentions) · 5 slide(s) online 
 
 
 ## Recentes
+### segunda, 21/12, 17:39 · pt-reel · 📤 publicado
+**Pedro Cazanova took house to #1 in Portugal** (reel)
+
+<img src="https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-12-21/2026-12-21-pedro-cazanova-took-house-to-1-in-portugal-reel.jpg" width="260">
+
+<details><summary>Legenda</summary>
+
+```
+The story in 30 seconds, sound on.
+
+@pedrocazanova put a house record at #1 in Portugal.
+
+The Lisbon-born DJ and producer topped the chart with "Selfish Love" in 2009, founded Symphonik Records in 2013 and released his self-titled debut album in 2014.
+
+Our take: Portuguese house has more history than the malta under 25 knows, and Cazanova's chart run belongs in that story.
+
+Full story → hardmag.pt (link in bio)
+
+📸 Ray jay jay3001, CC BY-SA 3.0, via Wikimedia Commons
+
+#housemusic #portuguesehouse #lisbon #portugal #pedrocazanova
+```
+</details>
+
+Verificado: reel online (10.6 MB), cover online, caption ok (534 chars) · narration: 6 lines · Instagram accepted the reel · [ver no Instagram](https://www.instagram.com/hardmag.news/)
+
 ### segunda, 21/12, 14:41 · Artistas · 📤 publicado
 **Kappa FuturFestival lands Skrillex, de Witte** (news)
 
@@ -281,28 +281,4 @@ Source and photo: Rave Jungle
 </details>
 
 Verificado: caption ok (524 chars, 5 hashtags, 0 mentions) · 4 slide(s) online · video online · story online · website article ok · Instagram accepted the post (with motion cover) · Instagram accepted the story · [ver no Instagram](https://www.instagram.com/hardmag.news/)
-
-### domingo, 20/12, 12:06 · Almoço · 📤 publicado
-**I Hate Models' name targets genres, not Vogue** (spotlight)
-
-<img src="https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-12-20/2026-12-20-i-hate-models-name-targets-genres-not-vogue-1.jpg" width="260"> <img src="https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-12-20/2026-12-20-i-hate-models-name-targets-genres-not-vogue-2.jpg" width="130"> <img src="https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-12-20/2026-12-20-i-hate-models-name-targets-genres-not-vogue-3.jpg" width="130"> <img src="https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-12-20/2026-12-20-i-hate-models-name-targets-genres-not-vogue-4.jpg" width="130"> <img src="https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-12-20/2026-12-20-i-hate-models-name-targets-genres-not-vogue-5.jpg" width="130">
-
-<details><summary>Legenda</summary>
-
-```
-@ihatemodels1 has nothing against the faces on Vogue covers.
-
-Guillaume Labadie, the masked French techno DJ, took the name from his hatred of genres and of being put into boxes. A Shotgun study in January 2024 ranked him Generation Z's most listened-to live performance artist, ahead of Fred Again.
-
-Our take: Refusing boxes isn't a pose for him: it's the whole sound, from metal remixes to EBM-loaded techno.
-
-Full story → hardmag.pt (link in bio)
-
-📸 Charlestpt, CC BY-SA 4.0, via Wikimedia Commons
-
-#ihatemodels #techno #industrialtechno #perctrax #didyouknow
-```
-</details>
-
-Verificado: caption ok (563 chars, 5 hashtags, 1 mentions) · 5 slide(s) online · video online · story online · website article ok · Instagram accepted the post (with motion cover) · Instagram accepted the story · [ver no Instagram](https://www.instagram.com/hardmag.news/)
 
