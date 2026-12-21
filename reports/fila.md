@@ -1,10 +1,34 @@
 # HARDMAG: fila de posts
 
-Atualizado domingo, 20/12, 20:09 (hora de Lisboa). Cada post é escrito, revisado pelo editor-chefe, renderizado e testado na API do Instagram até 2 dias antes do horário. No horário, só é publicado.
+Atualizado segunda, 21/12, 01:12 (hora de Lisboa). Cada post é escrito, revisado pelo editor-chefe, renderizado e testado na API do Instagram até 2 dias antes do horário. No horário, só é publicado.
 
-**Prontos:** 1 · **Horários ainda sem post (próximas 24 h):** segunda, 21/12, 09:00 Notícias PT, segunda, 21/12, 14:41 Artistas, segunda, 21/12, 17:39 undefined, segunda, 21/12, 19:30 Cena, segunda, 21/12, 22:31 Noite
+**Prontos:** 2 · **Horários ainda sem post (próximas 24 h):** segunda, 21/12, 14:41 Artistas, segunda, 21/12, 17:39 undefined, segunda, 21/12, 19:30 Cena, segunda, 21/12, 22:31 Noite, terça, 22/12, 08:38 Notícias PT, terça, 22/12, 12:30 Almoço, terça, 22/12, 15:01 Artistas, terça, 22/12, 17:58 undefined, terça, 22/12, 20:05 Cena, terça, 22/12, 22:25 Noite
 
 ## Próximos
+### segunda, 21/12, 09:00 · Notícias PT · ✅ pronto
+**Pedro Cazanova took house to #1 in Portugal** (spotlight)
+
+<img src="https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-12-21/2026-12-21-pedro-cazanova-took-house-to-1-in-portugal-1.jpg" width="260"> <img src="https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-12-21/2026-12-21-pedro-cazanova-took-house-to-1-in-portugal-2.jpg" width="130"> <img src="https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-12-21/2026-12-21-pedro-cazanova-took-house-to-1-in-portugal-3.jpg" width="130"> <img src="https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-12-21/2026-12-21-pedro-cazanova-took-house-to-1-in-portugal-4.jpg" width="130"> <img src="https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-12-21/2026-12-21-pedro-cazanova-took-house-to-1-in-portugal-5.jpg" width="130">
+
+<details><summary>Legenda</summary>
+
+```
+@pedrocazanova put a house record at #1 in Portugal.
+
+The Lisbon-born DJ and producer topped the chart with "Selfish Love" in 2009, founded Symphonik Records in 2013 and released his self-titled debut album in 2014.
+
+Our take: Portuguese house has more history than the malta under 25 knows, and Cazanova's chart run belongs in that story.
+
+Full story → hardmag.pt (link in bio)
+
+📸 Ray jay jay3001, CC BY-SA 3.0, via Wikimedia Commons
+
+#housemusic #portuguesehouse #lisbon #portugal #pedrocazanova
+```
+</details>
+
+Verificado: caption ok (498 chars, 6 hashtags, 1 mentions) · 5 slide(s) online · video online · story online · website article ok · Instagram accepted the post (with motion cover) · Instagram accepted the story
+
 ### segunda, 21/12, 12:23 · Almoço · ✅ pronto
 **This week in Lisbon & Porto, 21–27 Dec** (agenda)
 
