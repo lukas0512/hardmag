@@ -1,34 +1,10 @@
 # HARDMAG: fila de posts
 
-Atualizado segunda, 21/12, 12:30 (hora de Lisboa). Cada post é escrito, revisado pelo editor-chefe, renderizado e testado na API do Instagram até 2 dias antes do horário. No horário, só é publicado.
+Atualizado segunda, 21/12, 14:46 (hora de Lisboa). Cada post é escrito, revisado pelo editor-chefe, renderizado e testado na API do Instagram até 2 dias antes do horário. No horário, só é publicado.
 
-**Prontos:** 2 · **Horários ainda sem post (próximas 24 h):** segunda, 21/12, 17:39 undefined, segunda, 21/12, 22:31 Noite, terça, 22/12, 08:38 Notícias PT, terça, 22/12, 12:30 Almoço, terça, 22/12, 15:01 Artistas, terça, 22/12, 17:58 undefined, terça, 22/12, 20:05 Cena, terça, 22/12, 22:25 Noite
+**Prontos:** 1 · **Horários ainda sem post (próximas 24 h):** segunda, 21/12, 17:39 undefined, segunda, 21/12, 22:31 Noite, terça, 22/12, 08:38 Notícias PT, terça, 22/12, 12:30 Almoço, terça, 22/12, 15:01 Artistas, terça, 22/12, 17:58 undefined, terça, 22/12, 20:05 Cena, terça, 22/12, 22:25 Noite
 
 ## Próximos
-### segunda, 21/12, 14:41 · Artistas · ✅ pronto
-**Kappa FuturFestival lands Skrillex, de Witte** (news)
-
-<img src="https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-12-21/2026-12-21-kappa-futurfestival-lands-skrillex-de-witte-1.jpg" width="260"> <img src="https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-12-21/2026-12-21-kappa-futurfestival-lands-skrillex-de-witte-2.jpg" width="130"> <img src="https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-12-21/2026-12-21-kappa-futurfestival-lands-skrillex-de-witte-3.jpg" width="130"> <img src="https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-12-21/2026-12-21-kappa-futurfestival-lands-skrillex-de-witte-4.jpg" width="130"> <img src="https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-12-21/2026-12-21-kappa-futurfestival-lands-skrillex-de-witte-5.jpg" width="130">
-
-<details><summary>Legenda</summary>
-
-```
-Kappa FuturFestival puts Joe Claussell B2B Louie Vega and Funk Tribu B2B Pegassi on one 2027 bill.
-
-The first wave for July 2–4 at Parco Dora, Torino, is led by Skrillex, @charlottedewittemusic and Chris Lake B2B Solomun, and it includes Hessle Audio's 20th anniversary. Early bird passes sold out in under 24 hours.
-
-Our take: Few European weekends cover New York house, Hessle and hard techno at once, and the malta who travel for festivals will notice.
-
-Full story → hardmag.pt (link in bio)
-
-Source and photo: Rave Jungle
-
-#kappafuturfestival #torino #techno #housemusic #hardtechno #hessleaudio
-```
-</details>
-
-Verificado: caption ok (599 chars, 6 hashtags, 1 mentions) · 5 slide(s) online · video online · story online · website article ok · Instagram accepted the post (with motion cover) · Instagram accepted the story
-
 ### segunda, 21/12, 19:30 · Cena · ✅ pronto
 **DJ Nigga Fox takes Lisbon batida to Berghain** (spotlight)
 
@@ -55,6 +31,30 @@ Verificado: caption ok (512 chars, 6 hashtags, 1 mentions) · 5 slide(s) online 
 
 
 ## Recentes
+### segunda, 21/12, 14:41 · Artistas · 📤 publicado
+**Kappa FuturFestival lands Skrillex, de Witte** (news)
+
+<img src="https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-12-21/2026-12-21-kappa-futurfestival-lands-skrillex-de-witte-1.jpg" width="260"> <img src="https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-12-21/2026-12-21-kappa-futurfestival-lands-skrillex-de-witte-2.jpg" width="130"> <img src="https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-12-21/2026-12-21-kappa-futurfestival-lands-skrillex-de-witte-3.jpg" width="130"> <img src="https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-12-21/2026-12-21-kappa-futurfestival-lands-skrillex-de-witte-4.jpg" width="130"> <img src="https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-12-21/2026-12-21-kappa-futurfestival-lands-skrillex-de-witte-5.jpg" width="130">
+
+<details><summary>Legenda</summary>
+
+```
+Kappa FuturFestival puts Joe Claussell B2B Louie Vega and Funk Tribu B2B Pegassi on one 2027 bill.
+
+The first wave for July 2–4 at Parco Dora, Torino, is led by Skrillex, @charlottedewittemusic and Chris Lake B2B Solomun, and it includes Hessle Audio's 20th anniversary. Early bird passes sold out in under 24 hours.
+
+Our take: Few European weekends cover New York house, Hessle and hard techno at once, and the malta who travel for festivals will notice.
+
+Full story → hardmag.pt (link in bio)
+
+Source and photo: Rave Jungle
+
+#kappafuturfestival #torino #techno #housemusic #hardtechno #hessleaudio
+```
+</details>
+
+Verificado: caption ok (599 chars, 6 hashtags, 1 mentions) · 5 slide(s) online · video online · story online · website article ok · Instagram accepted the post (with motion cover) · Instagram accepted the story · [ver no Instagram](https://www.instagram.com/hardmag.news/)
+
 ### segunda, 21/12, 12:23 · Almoço · 📤 publicado
 **This week in Lisbon & Porto, 21–27 Dec** (agenda)
 
@@ -255,28 +255,4 @@ Full story → hardmag.pt (link in bio)
 </details>
 
 Verificado: caption ok (563 chars, 5 hashtags, 1 mentions) · 5 slide(s) online · video online · story online · website article ok · Instagram accepted the post (with motion cover) · Instagram accepted the story · [ver no Instagram](https://www.instagram.com/hardmag.news/)
-
-### domingo, 20/12, 08:41 · Notícias PT · 📤 publicado
-**Barracuda reopens in Porto's old Tendinha** (news)
-
-<img src="https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-12-20/2026-12-20-barracuda-reopens-in-portos-old-tendinha-1.jpg" width="260"> <img src="https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-12-20/2026-12-20-barracuda-reopens-in-portos-old-tendinha-2.jpg" width="130"> <img src="https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-12-20/2026-12-20-barracuda-reopens-in-portos-old-tendinha-3.jpg" width="130"> <img src="https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-12-20/2026-12-20-barracuda-reopens-in-portos-old-tendinha-4.jpg" width="130"> <img src="https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-12-20/2026-12-20-barracuda-reopens-in-portos-old-tendinha-5.jpg" width="130">
-
-<details><summary>Legenda</summary>
-
-```
-Porto's movida rules shut it in January. Now Barracuda moves into the old Tendinha.
-
-The rock and punk club from Rua da Madeira reopens this month in the former Tendinha dos Clérigos. Founder Paulo Rodas took over the lease, chasing "better concert space than Rua da Madeira." No date yet.
-
-Our take: Every independent room that survives Porto's movida rules is good news for the whole noite, guitars or kick drums.
-
-Full story → hardmag.pt (link in bio)
-
-Source and photo: NiT
-
-#porto #barracuda #nightlife #undergroundmusic #clubculture #portugal
-```
-</details>
-
-Verificado: caption ok (548 chars, 6 hashtags, 0 mentions) · 5 slide(s) online · video online · story online · website article ok · Instagram accepted the post (with motion cover) · Instagram accepted the story · [ver no Instagram](https://www.instagram.com/hardmag.news/)
 

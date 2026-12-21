@@ -5924,7 +5924,7 @@
     "day": "2026-12-21",
     "slot": "pt-artists",
     "at": "2026-12-21T14:41:00.000Z",
-    "status": "ready",
+    "status": "posted",
     "preparedAt": "2026-12-21T06:53:26.327Z",
     "headline": "Kappa FuturFestival lands Skrillex, de Witte",
     "kind": "news",
@@ -6015,7 +6015,9 @@
     "previewFor": "2026-12-21T06:53:26.327Z",
     "previewAt": "2026-12-21T06:54:53.367Z",
     "board": "new",
-    "refreshTried": "2026-12-21T09:45:39.003Z"
+    "refreshTried": "2026-12-21T09:45:39.003Z",
+    "igMediaId": "17996991882106109",
+    "publishedAt": "2026-12-21T14:46:17.354Z"
   },
   {
     "key": "2026-12-21-pt-scene",
