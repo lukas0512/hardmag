@@ -1,11 +1,61 @@
 # HARDMAG: fila de posts
 
-Atualizado segunda, 21/12, 11:51 (hora de Lisboa). Cada post é escrito, revisado pelo editor-chefe, renderizado e testado na API do Instagram até 2 dias antes do horário. No horário, só é publicado.
+Atualizado segunda, 21/12, 12:30 (hora de Lisboa). Cada post é escrito, revisado pelo editor-chefe, renderizado e testado na API do Instagram até 2 dias antes do horário. No horário, só é publicado.
 
-**Prontos:** 3 · **Horários ainda sem post (próximas 24 h):** segunda, 21/12, 17:39 undefined, segunda, 21/12, 22:31 Noite, terça, 22/12, 08:38 Notícias PT, terça, 22/12, 12:30 Almoço, terça, 22/12, 15:01 Artistas, terça, 22/12, 17:58 undefined, terça, 22/12, 20:05 Cena, terça, 22/12, 22:25 Noite
+**Prontos:** 2 · **Horários ainda sem post (próximas 24 h):** segunda, 21/12, 17:39 undefined, segunda, 21/12, 22:31 Noite, terça, 22/12, 08:38 Notícias PT, terça, 22/12, 12:30 Almoço, terça, 22/12, 15:01 Artistas, terça, 22/12, 17:58 undefined, terça, 22/12, 20:05 Cena, terça, 22/12, 22:25 Noite
 
 ## Próximos
-### segunda, 21/12, 12:23 · Almoço · ✅ pronto
+### segunda, 21/12, 14:41 · Artistas · ✅ pronto
+**Kappa FuturFestival lands Skrillex, de Witte** (news)
+
+<img src="https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-12-21/2026-12-21-kappa-futurfestival-lands-skrillex-de-witte-1.jpg" width="260"> <img src="https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-12-21/2026-12-21-kappa-futurfestival-lands-skrillex-de-witte-2.jpg" width="130"> <img src="https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-12-21/2026-12-21-kappa-futurfestival-lands-skrillex-de-witte-3.jpg" width="130"> <img src="https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-12-21/2026-12-21-kappa-futurfestival-lands-skrillex-de-witte-4.jpg" width="130"> <img src="https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-12-21/2026-12-21-kappa-futurfestival-lands-skrillex-de-witte-5.jpg" width="130">
+
+<details><summary>Legenda</summary>
+
+```
+Kappa FuturFestival puts Joe Claussell B2B Louie Vega and Funk Tribu B2B Pegassi on one 2027 bill.
+
+The first wave for July 2–4 at Parco Dora, Torino, is led by Skrillex, @charlottedewittemusic and Chris Lake B2B Solomun, and it includes Hessle Audio's 20th anniversary. Early bird passes sold out in under 24 hours.
+
+Our take: Few European weekends cover New York house, Hessle and hard techno at once, and the malta who travel for festivals will notice.
+
+Full story → hardmag.pt (link in bio)
+
+Source and photo: Rave Jungle
+
+#kappafuturfestival #torino #techno #housemusic #hardtechno #hessleaudio
+```
+</details>
+
+Verificado: caption ok (599 chars, 6 hashtags, 1 mentions) · 5 slide(s) online · video online · story online · website article ok · Instagram accepted the post (with motion cover) · Instagram accepted the story
+
+### segunda, 21/12, 19:30 · Cena · ✅ pronto
+**DJ Nigga Fox takes Lisbon batida to Berghain** (spotlight)
+
+<img src="https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-12-21/2026-12-21-dj-nigga-fox-takes-lisbon-batida-to-berghain-1.jpg" width="260"> <img src="https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-12-21/2026-12-21-dj-nigga-fox-takes-lisbon-batida-to-berghain-2.jpg" width="130"> <img src="https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-12-21/2026-12-21-dj-nigga-fox-takes-lisbon-batida-to-berghain-3.jpg" width="130"> <img src="https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-12-21/2026-12-21-dj-nigga-fox-takes-lisbon-batida-to-berghain-4.jpg" width="130"> <img src="https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-12-21/2026-12-21-dj-nigga-fox-takes-lisbon-batida-to-berghain-5.jpg" width="130">
+
+<details><summary>Legenda</summary>
+
+```
+@djnigga.fox went from a bedroom on Lisbon's outskirts to playing Berghain.
+
+The Luanda-born producer, launched by Príncipe in 2011, bends kuduro and batida into disorienting polyrhythms; Warp Records released his Crânio in 2018.
+
+Our take: Lisbon's most original club sound grew up in the bairros, so our big rooms should book it to headline, not warm up.
+
+Full story → hardmag.pt (link in bio)
+
+📸 Rogerio18, CC BY-SA 4.0, via Wikimedia Commons
+
+#djniggafox #principediscos #batida #kuduro #lisbon #warprecords
+```
+</details>
+
+Verificado: caption ok (512 chars, 6 hashtags, 1 mentions) · 5 slide(s) online · video online · story online · website article ok · Instagram accepted the post (with motion cover) · Instagram accepted the story
+
+
+## Recentes
+### segunda, 21/12, 12:23 · Almoço · 📤 publicado
 **This week in Lisbon & Porto, 21–27 Dec** (agenda)
 
 <img src="https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-12-20/2026-12-21-this-week-lisbon-porto-1.jpg" width="260"> <img src="https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-12-20/2026-12-21-this-week-lisbon-porto-2.jpg" width="130"> <img src="https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-12-20/2026-12-21-this-week-lisbon-porto-3.jpg" width="130"> <img src="https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-12-20/2026-12-21-this-week-lisbon-porto-4.jpg" width="130"> <img src="https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-12-20/2026-12-21-this-week-lisbon-porto-5.jpg" width="130"> <img src="https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-12-20/2026-12-21-this-week-lisbon-porto-6.jpg" width="130"> <img src="https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-12-20/2026-12-21-this-week-lisbon-porto-7.jpg" width="130"> <img src="https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-12-20/2026-12-21-this-week-lisbon-porto-8.jpg" width="130"> <img src="https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-12-20/2026-12-21-this-week-lisbon-porto-9.jpg" width="130">
@@ -66,58 +116,8 @@ Tickets on Shotgun.
 ```
 </details>
 
-Verificado: caption ok (1376 chars, 6 hashtags, 15 mentions) · 9 slide(s) online · story online · 6 animated stories online · website article ok
+Verificado: caption ok (1376 chars, 6 hashtags, 15 mentions) · 9 slide(s) online · story online · 6 animated stories online · website article ok · [ver no Instagram](https://www.instagram.com/hardmag.news/)
 
-### segunda, 21/12, 14:41 · Artistas · ✅ pronto
-**Kappa FuturFestival lands Skrillex, de Witte** (news)
-
-<img src="https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-12-21/2026-12-21-kappa-futurfestival-lands-skrillex-de-witte-1.jpg" width="260"> <img src="https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-12-21/2026-12-21-kappa-futurfestival-lands-skrillex-de-witte-2.jpg" width="130"> <img src="https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-12-21/2026-12-21-kappa-futurfestival-lands-skrillex-de-witte-3.jpg" width="130"> <img src="https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-12-21/2026-12-21-kappa-futurfestival-lands-skrillex-de-witte-4.jpg" width="130"> <img src="https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-12-21/2026-12-21-kappa-futurfestival-lands-skrillex-de-witte-5.jpg" width="130">
-
-<details><summary>Legenda</summary>
-
-```
-Kappa FuturFestival puts Joe Claussell B2B Louie Vega and Funk Tribu B2B Pegassi on one 2027 bill.
-
-The first wave for July 2–4 at Parco Dora, Torino, is led by Skrillex, @charlottedewittemusic and Chris Lake B2B Solomun, and it includes Hessle Audio's 20th anniversary. Early bird passes sold out in under 24 hours.
-
-Our take: Few European weekends cover New York house, Hessle and hard techno at once, and the malta who travel for festivals will notice.
-
-Full story → hardmag.pt (link in bio)
-
-Source and photo: Rave Jungle
-
-#kappafuturfestival #torino #techno #housemusic #hardtechno #hessleaudio
-```
-</details>
-
-Verificado: caption ok (599 chars, 6 hashtags, 1 mentions) · 5 slide(s) online · video online · story online · website article ok · Instagram accepted the post (with motion cover) · Instagram accepted the story
-
-### segunda, 21/12, 19:30 · Cena · ✅ pronto
-**DJ Nigga Fox takes Lisbon batida to Berghain** (spotlight)
-
-<img src="https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-12-21/2026-12-21-dj-nigga-fox-takes-lisbon-batida-to-berghain-1.jpg" width="260"> <img src="https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-12-21/2026-12-21-dj-nigga-fox-takes-lisbon-batida-to-berghain-2.jpg" width="130"> <img src="https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-12-21/2026-12-21-dj-nigga-fox-takes-lisbon-batida-to-berghain-3.jpg" width="130"> <img src="https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-12-21/2026-12-21-dj-nigga-fox-takes-lisbon-batida-to-berghain-4.jpg" width="130"> <img src="https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-12-21/2026-12-21-dj-nigga-fox-takes-lisbon-batida-to-berghain-5.jpg" width="130">
-
-<details><summary>Legenda</summary>
-
-```
-@djnigga.fox went from a bedroom on Lisbon's outskirts to playing Berghain.
-
-The Luanda-born producer, launched by Príncipe in 2011, bends kuduro and batida into disorienting polyrhythms; Warp Records released his Crânio in 2018.
-
-Our take: Lisbon's most original club sound grew up in the bairros, so our big rooms should book it to headline, not warm up.
-
-Full story → hardmag.pt (link in bio)
-
-📸 Rogerio18, CC BY-SA 4.0, via Wikimedia Commons
-
-#djniggafox #principediscos #batida #kuduro #lisbon #warprecords
-```
-</details>
-
-Verificado: caption ok (512 chars, 6 hashtags, 1 mentions) · 5 slide(s) online · video online · story online · website article ok · Instagram accepted the post (with motion cover) · Instagram accepted the story
-
-
-## Recentes
 ### segunda, 21/12, 09:00 · Notícias PT · 📤 publicado
 **Pedro Cazanova took house to #1 in Portugal** (spotlight)
 
@@ -279,28 +279,4 @@ Source and photo: NiT
 </details>
 
 Verificado: caption ok (548 chars, 6 hashtags, 0 mentions) · 5 slide(s) online · video online · story online · website article ok · Instagram accepted the post (with motion cover) · Instagram accepted the story · [ver no Instagram](https://www.instagram.com/hardmag.news/)
-
-### sábado, 19/12, 22:37 · Noite · 📤 publicado
-**What time should the club close?** (poll)
-
-<img src="https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-12-19/2026-12-19-poll-ideal-closing-time-1.jpg" width="260">
-
-<details><summary>Legenda</summary>
-
-```
-It's almost the winter solstice, and sunrise in Lisbon is close to 8am. Close at 6 and you walk out into the dark. Stay past 8 and you leave in daylight.
-
-The case for close early: A shorter night keeps the room packed and the energy peaking, and you're home before your whole Sunday is gone.
-The case for go past sunrise: The deepest hours come after 6am, when the room thins out and only the people who really came to dance are left.
-
-A: 4am
-B: 6am
-C: After sunrise
-D: When the DJ stops
-
-#hardmag #lisbon #porto #clubculture #techno #house
-```
-</details>
-
-Verificado: caption ok (541 chars, 6 hashtags, 0 mentions) · 1 slide(s) online · story online · website article ok · Instagram accepted the post · Instagram accepted the story · [ver no Instagram](https://www.instagram.com/hardmag.news/)
 
