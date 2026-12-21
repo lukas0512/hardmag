@@ -1,11 +1,14 @@
 # HARDMAG: fila de posts
 
-Atualizado segunda, 21/12, 19:46 (hora de Lisboa). Cada post é escrito, revisado pelo editor-chefe, renderizado e testado na API do Instagram até 2 dias antes do horário. No horário, só é publicado.
+Atualizado segunda, 21/12, 22:46 (hora de Lisboa). Cada post é escrito, revisado pelo editor-chefe, renderizado e testado na API do Instagram até 2 dias antes do horário. No horário, só é publicado.
 
-**Prontos:** 1 · **Horários ainda sem post (próximas 24 h):** terça, 22/12, 08:38 Notícias PT, terça, 22/12, 12:30 Almoço, terça, 22/12, 15:01 Artistas, terça, 22/12, 17:58 undefined, terça, 22/12, 20:05 Cena, terça, 22/12, 22:25 Noite
+**Prontos:** 0 · **Horários ainda sem post (próximas 24 h):** terça, 22/12, 08:38 Notícias PT, terça, 22/12, 12:30 Almoço, terça, 22/12, 15:01 Artistas, terça, 22/12, 17:58 undefined, terça, 22/12, 20:05 Cena, terça, 22/12, 22:25 Noite
 
 ## Próximos
-### segunda, 21/12, 22:31 · Noite · ✅ pronto
+_Nada na fila agora._
+
+## Recentes
+### segunda, 21/12, 22:31 · Noite · 📤 publicado
 **Berlin drug tests find NEP sold as mephedrone** (news)
 
 <img src="https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-12-21/2026-12-21-berlin-drug-tests-find-nep-sold-as-mephedrone-1.jpg" width="260"> <img src="https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-12-21/2026-12-21-berlin-drug-tests-find-nep-sold-as-mephedrone-2.jpg" width="130"> <img src="https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-12-21/2026-12-21-berlin-drug-tests-find-nep-sold-as-mephedrone-3.jpg" width="130"> <img src="https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-12-21/2026-12-21-berlin-drug-tests-find-nep-sold-as-mephedrone-4.jpg" width="130"> <img src="https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-12-21/2026-12-21-berlin-drug-tests-find-nep-sold-as-mephedrone-5.jpg" width="130">
@@ -27,10 +30,8 @@ Source and photo: FAZEmag
 ```
 </details>
 
-Verificado: caption ok (603 chars, 6 hashtags, 0 mentions) · 5 slide(s) online · video online · story online · website article ok · Instagram accepted the post (with motion cover) · Instagram accepted the story
+Verificado: caption ok (603 chars, 6 hashtags, 0 mentions) · 5 slide(s) online · video online · story online · website article ok · Instagram accepted the post (with motion cover) · Instagram accepted the story · [ver no Instagram](https://www.instagram.com/hardmag.news/)
 
-
-## Recentes
 ### segunda, 21/12, 19:30 · Cena · 📤 publicado
 **DJ Nigga Fox takes Lisbon batida to Berghain** (spotlight)
 
@@ -231,30 +232,4 @@ D: Not in my set
 </details>
 
 Verificado: caption ok (591 chars, 6 hashtags, 0 mentions) · 1 slide(s) online · story online · website article ok · Instagram accepted the post · Instagram accepted the story · [ver no Instagram](https://www.instagram.com/hardmag.news/)
-
-### domingo, 20/12, 17:20 · pt-reel · 📤 publicado
-**Diego Miranda takes Ericeira to Ibiza's Ushuaia** (reel)
-
-<img src="https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-12-20/2026-12-19-diego-miranda-takes-ericeira-to-ibizas-ushuaia-reel.jpg" width="260">
-
-<details><summary>Legenda</summary>
-
-```
-The story in 30 seconds, sound on.
-
-By summer 2011, a DJ from Ericeira was a regular in the Ushuaia booth in Ibiza.
-
-@djdiegomiranda broke out internationally with "Ibiza for Dreams" in 2009 and has played Creamfields, Sensation White, Rock in Rio and MTV Shakedown. In 2011, MTV nominated him for Best Portuguese Act.
-
-Our take: Love the sound or not, Miranda proved an Ericeira DJ could hold an Ibiza booth and big festival stages.
-
-Full story → hardmag.pt (link in bio)
-
-📸 DjDiegoMiranda, CC BY-SA 3.0, via Wikimedia Commons
-
-#diegomiranda #portuguesedj #ericeira #ibiza #ushuaia #creamfields
-```
-</details>
-
-Verificado: reel online (10.2 MB), cover online, caption ok (596 chars) · narration: 6 lines · Instagram accepted the reel · [ver no Instagram](https://www.instagram.com/hardmag.news/)
 
