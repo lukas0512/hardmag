@@ -24,7 +24,7 @@ export const GUIDE_REEL_NIGHTS = 5;
 export type GuideNight = { date: string; day: string; time: string; city: string; venue: string; headliner: string; name: string; party?: string; genre: string; price?: string; pick: boolean; handles: string[]; photo: string; credit: string };
 export type GuideReelData = { kind: "week" | "weekend"; label: string; total: number; nights: GuideNight[] };
 
-const norm = (x = "") => x.toLowerCase().normalize("NFKD").replace(/[^a-z0-9]/g, "");
+const norm = (x = "") => x.replace(/[øØ]/g, "o").toLowerCase().normalize("NFKD").replace(/[^a-z0-9]/g, "");
 const cityOf = (e: { city: string }) => (e.city === "Porto" ? "Porto" : "Lisbon");
 
 // Our picks first, then the other nights; one night per artist; both cities when both have a night with a photo.

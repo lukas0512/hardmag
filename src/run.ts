@@ -8,7 +8,8 @@ import { fetchStories, fetchArticle, downloadImage, type Story, type Article as 
 import { pickCover, coverSubjects } from "./cover.ts";
 import { factProblems } from "./write.ts";
 import { pickStories, writePost, reviewPost, rewritePost, writeSpotlight, writeCuriosity, buildCaption, lengthProblems, hasClaude, type WrittenPost } from "./write.ts";
-import { postSlides, agendaCover, agendaList, pollCover, storyFrame, weekBoard, weekGenres, weekDay, weekSave, type PostContent, type Slide, type WeekItem } from "./templates.ts";
+import { postSlides, agendaCover, agendaList, pollCover, citySlides, storyFrame, weekBoard, weekGenres, weekDay, weekSave, type PostContent, type Slide, type WeekItem } from "./templates.ts";
+import { cityNumbers, cityCaption } from "./city.ts";
 import { guideNights, type GuideReelData } from "./guide-reel.ts";
 import { writeAgenda, agendaSlidesData, writePoll, writeWeek, dayLabel, GENRES, shotgunDetails, shotgunPortrait } from "./formats.ts";
 import { preparePhoto, prepareBanner } from "./photo.ts";
@@ -130,10 +131,10 @@ async function enqueue(p: { kind: QueueItem["kind"]; files: string[]; video?: st
   }
   const at = slotTime(prepareDay, slot);
   // Story version: the cover in a 9:16 frame with a call to action fitting the format.
-  const cta = { poll: ["The debate", "Both sides in our latest post"], agenda: p.article.slot === "week" ? ["Your week", "Day by day, by sound · latest post"] : p.article.slot === "tonight" ? ["Tonight", "Where to go · latest post"] : ["Your weekend", "Full guide on our latest post"] }[p.kind as "poll" | "agenda"] ?? ["New on HARDMAG", "Swipe the post · full story on hardmag.pt"];
+  const cta = { poll: ["The debate", "Both sides in our latest post"], agenda: p.article.slot === "week" ? ["Your week", "Day by day, by sound · latest post"] : p.article.slot === "city" ? ["By numbers", "The city, counted · latest post"] : p.article.slot === "tonight" ? ["Tonight", "Where to go · latest post"] : ["Your weekend", "Full guide on our latest post"] }[p.kind as "poll" | "agenda"] ?? ["New on HARDMAG", "Swipe the post · full story on hardmag.pt"];
   let storyUrl: string | undefined;
   try {
-    const [storyFile] = await renderSlides([storyFrame(path.resolve(p.files[0]), p.article.slug, p.article.issue, p.kind === "spotlight" ? "Feature" : p.kind === "poll" ? "Debate" : p.kind === "agenda" ? (p.article.slot === "week" ? "This week" : p.article.slot === "tonight" ? "Tonight" : "This weekend") : "News", cta[0], cta[1])], path.dirname(p.files[0]));
+    const [storyFile] = await renderSlides([storyFrame(path.resolve(p.files[0]), p.article.slug, p.article.issue, p.kind === "spotlight" ? "Feature" : p.kind === "poll" ? "Debate" : p.kind === "agenda" ? (p.article.slot === "week" ? "This week" : p.article.slot === "city" ? "By numbers" : p.article.slot === "tonight" ? "Tonight" : "This weekend") : "News", cta[0], cta[1])], path.dirname(p.files[0]));
     storyUrl = await hostImage(storyFile);
   } catch (e) {
     console.warn(`  [story] ${(e as Error).message.slice(0, 120)}`);
@@ -366,6 +367,20 @@ if (format && !tip) {
       people = w.people;
       hashtags = w.hashtags;
     } else console.log(`${format}: not enough listings, posting news instead`);
+  } else if (format === "city") {
+    // A city by its numbers (city.ts): only counts of what is listed on Shotgun today. --city Porto for the other one.
+    const city = args.includes("--city") && args[args.indexOf("--city") + 1] === "Porto" ? "Porto" : "Lisbon";
+    const c = await cityNumbers(city, { today: prepareDay ? new Date(`${prepareDay}T12:00:00Z`) : new Date() });
+    if (c && c.clubs.length >= 3) {
+      kicker = `${city.toUpperCase()} BY NUMBERS`;
+      headline = `${city} by numbers: ${c.nights} club nights, ${c.label}`;
+      slides = citySlides(`${day}-${city.toLowerCase()}-by-numbers`, c, issue, new Date());
+      const hs = (rows: { handle?: string }[]) => rows.flatMap((r) => (r.handle ? [r.handle] : []));
+      slideHandles = [[], hs(c.clubs), ...(c.djs.length ? [hs(c.djs)] : []), [], []];
+      caption = cityCaption(c);
+      body = caption.split(/\n\n+/).map((x) => x.replace(/\n/g, ", "));
+      hashtags = ["hardmag", city.toLowerCase(), `${city.toLowerCase()}techno`, "housemusic", "techno", "clubbing"];
+    } else console.log("city: not enough listings to count");
   } else if (format === "tonight") {
     const tonight = format === "tonight";
     const a = await writeAgenda(tonight ? "tonight" : "weekend");
@@ -435,7 +450,7 @@ if (format && !tip) {
       // The reel is made on another machine: its photos travel as hosted files. If hosting fails, no reel (the guide still goes out).
       const guide = guideData && (await Promise.all(guideData.nights.map(async (n) => ({ ...n, photo: await hostImage(n.photo) }))).then((nights) => ({ ...guideData!, nights })).catch((e) => (console.warn(`  guide reel: photos not hosted (${(e as Error).message.slice(0, 80)})`), undefined)));
       const article = { slug, kicker, headline, highlight: [], standfirst: body[0] ?? "", body, source: BRAND.name, sourceUrl: `https://www.instagram.com/${BRAND.handle.replace(/^@/, "")}/`, hashtags, issue, beat: "pt" as const, slot: format, ...(guide ? { guide } : {}) };
-      await enqueue({ kind: (format === "tonight" || format === "week" ? "agenda" : format) as "agenda" | "poll", files, video, stories, slideHandles, caption: fullCaption, handles: tags.map((t) => t.username), article, posted: { id: `${format}-${day}`, url: `${BRAND.site}/news/${slug}/`, title: headline, headline, source: BRAND.name, slug } });
+      await enqueue({ kind: (["tonight", "week", "city"].includes(format) ? "agenda" : format) as "agenda" | "poll", files, video, stories, slideHandles, caption: fullCaption, handles: tags.map((t) => t.username), article, posted: { id: `${format}-${day}`, url: `${BRAND.site}/news/${slug}/`, title: headline, headline, source: BRAND.name, slug } });
       syncQueue(slug);
     } else if (!dry) {
       let igMediaId: string | undefined;

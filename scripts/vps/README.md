@@ -6,7 +6,7 @@ what GitHub's servers cannot (Shotgun blocks them) and starts GitHub's run.
 
 | timer | when (Europe/Lisbon) | what |
 |---|---|---|
-| `hardmag-guides` | Sun 20:00, Mon/Tue 08:00 and 10:30, Thu 12:30, 18:00, 21:00, Fri 08:00 and 10:30 | "This week" (Monday midday) and "This weekend" (Thursday night), when one is missing |
+| `hardmag-guides` | Sun 20:00, Mon/Tue/Wed 08:00 and 10:30, Thu 12:30, 18:00, 21:00, Fri 08:00 and 10:30 | "This week" (Monday midday) and "This weekend" (Thursday night), when one is missing; "Lisbon by numbers" on the first Wednesday of the month and "Porto by numbers" on the third, at midday |
 | `hardmag-today` | every day 14:15 | "Today in Lisbon & Porto" stories |
 | `hardmag-trigger` | every 20 minutes | `gh workflow run post.yml` (GitHub's own clock skips runs) |
 

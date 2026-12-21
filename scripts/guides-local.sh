@@ -6,6 +6,7 @@
 # "This week" goes out Monday midday (prepared from Sunday evening, retried until Tuesday midday);
 # "This weekend" goes out Thursday night (retried until Friday midday).
 # The post goes in the queue and GitHub publishes it at its time, with its own Instagram token.
+# "Lisbon by numbers" (src/city.ts) goes out on the first Wednesday of the month at midday, "Porto by numbers" on the third.
 # "guides-local.sh today": the daily "Today in Lisbon & Porto" stories (src/today.ts), every afternoon.
 # HARDMAG_DIR: the project's folder (default: the one this script is in). .env there, when it exists,
 # gives the Telegram bot for the failure warning; nothing else is read from it.
@@ -45,9 +46,10 @@ fi
 # The job runs several times a week (see the timers), so a machine that was off on Sunday evening still
 # gets "This week" out on Monday or Tuesday, and "This weekend" on Thursday night or Friday midday.
 target=$(python3 - <<'PY'
-import json, datetime as dt
+import json, os, datetime as dt
 q = json.load(open('state/queue.json'))
-now = dt.datetime.now(dt.timezone.utc).replace(tzinfo=None)
+# HARDMAG_NOW=2027-01-06T08:00 HARDMAG_PLAN=1: print what the job would do at that moment, and stop.
+now = dt.datetime.fromisoformat(os.environ['HARDMAG_NOW']) if os.environ.get('HARDMAG_NOW') else dt.datetime.now(dt.timezone.utc).replace(tzinfo=None)
 today = now.date()
 wd = today.weekday()  # Monday = 0
 def guide(fmt, since):  # this guide is already queued or out
@@ -71,15 +73,22 @@ if not out and wd in (3, 4):
             if free(day, slot, hh, mm):
                 out = f'{day} {slot} agenda'
                 break
+# A city by its numbers: Lisbon on the month's first Wednesday, Porto on the third.
+if not out and wd == 2 and not guide('city', today) and free(today, 'pt-midday', 12, 15):
+    city = {0: 'Lisbon', 2: 'Porto'}.get((today.day - 1) // 7)
+    if city:
+        out = f'{today} pt-midday city:{city}'
 print(out)
 PY
 )
+if [ -n "$HARDMAG_PLAN" ]; then echo "plan: ${target:-nothing}"; exit 0; fi
 if [ -z "$target" ]; then echo "no guide to prepare now"; exit 0; fi
 day=${target%% *}; rest=${target#* }; slot=${rest%% *}; fmt=${rest#* }
-echo "preparing $fmt for $day $slot"
+city=; case $fmt in city:*) city=${fmt#city:}; fmt=city;; esac
+echo "preparing $fmt $city for $day $slot"
 # --guide-only: the guide replaces whatever is queued in that slot, and if Shotgun can't be read
 # the slot is left untouched (the next run tries again).
-GITHUB_TOKEN=$(gh auth token) MEDIA_REPO=lukas0512/hardmag IG_ACCESS_TOKEN= IG_USER_ID= node src/run.ts --slot $slot --prepare $day --format $fmt --guide-only
+GITHUB_TOKEN=$(gh auth token) MEDIA_REPO=lukas0512/hardmag IG_ACCESS_TOKEN= IG_USER_ID= node src/run.ts --slot $slot --prepare $day --format $fmt ${city:+--city $city} --guide-only
 for f in state/queue.json state/state.json state/articles.json reports/fila.md state/shotgun-handles.json state/handles-pending.json state/photos.json; do if [ -e "$f" ]; then git add "$f"; fi; done
 git commit -q -m "queue: $day-$slot (prepared on the $where)" || true
 send

@@ -497,6 +497,35 @@ export function weekSave(slug: string, question: string, issue: number | undefin
   return { html: page(body, extra, 1350), width: 1080, height: 1350, name: `${slug}-${index}` };
 }
 
+// A city by its numbers (city.ts): a cover with the count, then tables whose bars are drawn to scale.
+type Row = { name: string; n: number; handle?: string };
+export type CitySlides = { city: string; label: string; nights: number; venues: number; from: string; clubs: Row[]; djs: Row[]; sounds: Row[]; price: { median?: number; min?: number; max?: number; free: number } };
+export function citySlides(slug: string, c: CitySlides, issue: number | undefined, date: Date): Slide[] {
+  const tables: { h: string; sub: string; rows: Row[]; unit: string }[] = [
+    { h: `Most <span class="hl">nights</span>`, sub: `Clubs by house and techno nights listed, ${c.label}`, rows: c.clubs, unit: "nights" },
+    ...(c.djs.length ? [{ h: `Most <span class="hl">booked</span>`, sub: `DJs by nights they are listed on, ${c.label}`, rows: c.djs, unit: "nights" }] : []),
+    { h: `The <span class="hl">sound</span>`, sub: "Nights by the main genre of their listing", rows: c.sounds.slice(0, 7), unit: "nights" },
+  ];
+  const total = tables.length + 2;
+  const wrap = (index: number, main: string, extra: string, right: string): Slide => ({
+    html: page(`${crop}<div class="top-left">${stamp(issue, "By numbers")}</div><div class="top-right mono">${dotDate(date)}<br>${index} / ${total}</div><main>${main}</main><footer class="mono row"><span>${esc(BRAND.handle)}</span>${meter(index, total)}<span>${right}</span></footer>`,
+      `${frameCss}${gridBg} main{position:absolute;left:var(--frame);right:var(--frame);top:270px} footer.row{position:absolute;left:var(--frame);right:var(--frame);bottom:92px;margin:0}${extra}`, 1350),
+    width: 1080, height: 1350, name: `${slug}-${index}`,
+  });
+  const cover = wrap(1, `<div class="mono kick">${esc(c.label)}</div><h1 class="head h1">${esc(c.city)}<br><span class="hl">by numbers</span></h1>
+    <div class="big"><div><b class="head">${c.nights}</b><span class="mono">club nights</span></div><div><b class="head">${c.venues}</b><span class="mono">venues</span></div></div>`,
+    ` main{top:300px}.h1{font-size:158px;line-height:.88}.big{display:grid;grid-template-columns:1fr 1fr;gap:30px;margin-top:80px}.big>div{border-top:4px solid #f4f4f2;padding-top:22px}.big b{display:block;font-size:230px;line-height:.86}.big span{display:block;font-size:26px;margin-top:20px}`, "Swipe →");
+  const table = (t: (typeof tables)[number], index: number) => {
+    const max = Math.max(...t.rows.map((r) => r.n), 1);
+    return wrap(index, `<h2 class="head h2">${t.h}</h2><p class="mono sub">${esc(t.sub)}</p><div class="rows${t.rows.length > 9 ? " two" : ""}">${t.rows.map((r) => `<div class="r"><div class="l"><b>${esc(r.name)}</b><span class="head">${r.n}</span></div><i style="width:${((r.n / max) * 100).toFixed(1)}%"></i></div>`).join("")}</div>`,
+      ` .rows.two{grid-template-columns:1fr 1fr;column-gap:44px;row-gap:26px}.h2{font-size:112px;line-height:.9}.sub{font-size:21px;margin:22px 0 34px;color:#cfd0d2}.rows{display:grid;gap:${t.rows.length > 6 ? 16 : 24}px}.r .l{display:flex;justify-content:space-between;align-items:baseline;gap:20px}.r b{font-size:${t.rows.length > 7 ? 32 : t.rows.length > 6 ? 38 : 44}px;font-weight:700;letter-spacing:-.02em;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}.r .l span{font-size:${t.rows.length > 7 ? 38 : t.rows.length > 6 ? 46 : 54}px;line-height:1}.r i{display:block;height:14px;background:#f4f4f2;margin-top:8px}`, "Swipe →");
+  };
+  const last = wrap(total, `<h2 class="head h2">The <span class="hl">ticket</span></h2>${c.price.median ? `<div class="p"><b class="head">€${c.price.median}</b><span class="mono">the middle price of the paid nights</span></div><p class="q">From €${c.price.min} to €${c.price.max}${c.price.free ? `, and ${c.price.free} free` : ""}.</p>` : ""}
+    <div class="how"><div class="mono kick">How we counted</div><p>House and techno nights listed on Shotgun${c.city === "Lisbon" ? " and in Lux Frágil's own programme" : ""} on ${dotDate(new Date(`${c.from}T12:00:00Z`))}, one per venue and date. Nights sold elsewhere or not announced yet are not in it. A count, not a ranking of who is better.</p></div>`,
+    ` .h2{font-size:112px;line-height:.9}.p{margin-top:50px}.p b{display:block;font-size:250px;line-height:.86}.p span{display:block;font-size:24px;margin-top:20px}.q{font-size:42px;font-weight:700;letter-spacing:-.02em;margin-top:26px}.how{margin-top:60px;border-top:2px solid rgba(244,244,242,.5);padding-top:28px}.how p{font-size:30px;line-height:1.35;color:#dcdde0}`, "hardmag.pt");
+  return [cover, ...tables.map((t, i) => table(t, i + 2)), last];
+}
+
 // Story (1080x1920, animated): one night in one city, as a dense list (up to 4 parties a page).
 // Each row: start time on flaps (end time and a moon or sun under it), the full lineup headliner first,
 // the venue and who runs it, then the sounds and the kind of space. Rows slide in one per beat, then hold.

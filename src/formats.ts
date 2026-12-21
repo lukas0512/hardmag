@@ -12,19 +12,28 @@ import type { AgendaItem } from "./templates.ts";
 
 /* ---------- Weekend agenda ---------- */
 
-const PAGES = [
-  { city: "Lisbon", url: "https://shotgun.live/en/cities/lisbon/techno" },
-  { city: "Lisbon", url: "https://shotgun.live/en/cities/lisbon/house" },
-  { city: "Porto", url: "https://shotgun.live/en/cities/porto/techno" },
-  { city: "Porto", url: "https://shotgun.live/en/cities/porto/house" },
+// Shotgun has genre pages for techno and house only: a night tagged just HARD TECHNO is on neither (KØMPLEX's
+// Rage Rave, 25 December 2026, was left out of a guide that way). So the whole city's page is read too, and the
+// pages of the main clubs, which list everything they do.
+const SG = "https://shotgun.live/en";
+const PAGES: { city: "Lisbon" | "Porto"; url: string; all?: boolean }[] = [
+  ...(["Lisbon", "Porto"] as const).flatMap((city) => ["/techno", "/house", ""].map((g) => ({ city, url: `${SG}/cities/${city.toLowerCase()}${g}`, all: !g }))),
+  ...["komplex", "ministerium-club", "harbour-music-shelter", "discoteca-nucleo", "titanic-sur-mer"].map((v) => ({ city: "Lisbon" as const, url: `${SG}/venues/${v}` })),
+  ...["gare-porto", "gate-13", "switchclub"].map((v) => ({ city: "Porto" as const, url: `${SG}/venues/${v}` })),
 ];
+export const MAIN_CLUBS = "KØMPLEX, Lux Frágil, Ministerium, Harbour Music Shelter, Núcleo and Titanic Sur Mer in Lisbon; Gare Porto, GATE 13 and Switch in Porto";
+const OUR_TAGS = /TECHNO|HOUSE|GROOVE|BOUNCE|MINIMAL|INDUSTRIAL|SCHRANZ|DISCO|ELECTRO/;
+const MONTHS = "JanFebMarAprMayJunJulAugSepOctNovDec";
+// When a listing is, as a number to sort by (undated ones first).
+const whenOf = (l: string) => { const m = l.match(/ (Jan|Feb|Mar|Apr|May|Jun|Jul|Aug|Sep|Oct|Nov|Dec) (\d{1,2})(?:, (\d{4}))? \| \d/); if (!m) return 0; const now = new Date(), mon = MONTHS.indexOf(m[1]) / 3; return ((m[3] ? +m[3] : now.getUTCFullYear() + (mon < now.getUTCMonth() - 1 ? 1 : 0)) * 12 + mon) * 31 + +m[2]; };
 
 // pages: Shotgun's ?page=N is cumulative (about 3-4 days per page per genre); 3 covers a week.
-export async function scrapeListings(pages = 1): Promise<{ shotgun: string; lux: string }> {
+// max: characters kept (what goes into a prompt); city.ts reads the lines itself and wants them all.
+export async function scrapeListings(pages = 1, max = pages > 1 ? 30000 : 14000): Promise<{ shotgun: string; lux: string }> {
   const browser = await chromium.launch();
   const ctx = await browser.newContext({ userAgent: UA, locale: "en-GB" });
-  const lines = new Set<string>();
-  for (const pg of PAGES) {
+  const lines = new Map<string, string>(); // one line per event, whichever pages show it
+  const read = async (pg: (typeof PAGES)[number]) => {
     const p = await ctx.newPage();
     try {
       const resp = await p.goto(pages > 1 ? `${pg.url}?page=${pages}` : pg.url, { waitUntil: "domcontentloaded", timeout: 40000 });
@@ -34,15 +43,20 @@ export async function scrapeListings(pages = 1): Promise<{ shotgun: string; lux:
         await p.waitForTimeout(700);
       }
       const ev = await p.evaluate(() =>
-        [...document.querySelectorAll('a[href*="/events/"]')].map((a) => `${(a as HTMLElement).innerText.replace(/\s+/g, " ").trim()} | ${(a as HTMLAnchorElement).href}`),
+        [...document.querySelectorAll('a[href*="/events/"]')].map((a) => `${(a as HTMLElement).innerText.replace(/\s+/g, " ").trim()} | ${(a as HTMLAnchorElement).href.split("?")[0]}`),
       );
-      for (const e of ev) if (e.length > 20) lines.add(`[${pg.city}] ${e}`);
+      for (const e of ev) {
+        const [link, text] = [e.split(" | ").pop()!, e.slice(0, e.lastIndexOf(" | "))];
+        if (!/ \| \d/.test(text) || lines.has(link) || (pg.all && !OUR_TAGS.test(text.slice(text.lastIndexOf(" | "))))) continue;
+        lines.set(link, `[${pg.city}] ${e}`);
+      }
       if (!ev.length) console.warn(`  [agenda] ${pg.url}: no events (status ${resp?.status()}, title "${(await p.title()).slice(0, 60)}")`);
     } catch (e) {
       console.warn(`  [agenda] ${pg.url}: ${(e as Error).message.slice(0, 80)}`);
     }
     await p.close();
-  }
+  };
+  for (let i = 0; i < PAGES.length; i += 4) await Promise.all(PAGES.slice(i, i + 4).map(read));
   let lux = "";
   try {
     const p = await ctx.newPage();
@@ -51,7 +65,7 @@ export async function scrapeListings(pages = 1): Promise<{ shotgun: string; lux:
     lux = (await p.evaluate(() => document.body.innerText)).replace(/\n+/g, " / ").slice(0, 2500);
   } catch {}
   await browser.close();
-  return { shotgun: [...lines].join("\n").slice(0, pages > 1 ? 30000 : 14000), lux };
+  return { shotgun: [...lines.values()].sort((a, b) => whenOf(a) - whenOf(b)).join("\n").slice(0, max), lux };
 }
 
 const Ev = z.object({
@@ -175,7 +189,7 @@ export async function writeWeek(mode: "week" | "weekend" | "today" = "week", tod
   const out = await askClaudeJson(
     WeekSchema,
     `${mode === "today" ? `Build HARDMAG's "Today in Lisbon & Porto" stories: the electronic parties on ${iso(from)} (${DOW[from.getUTCDay()]}), day parties and nights, listed per city.` : `Build HARDMAG's "This week in Lisbon & Porto": the electronic nights from ${iso(from)} (${DOW[from.getUTCDay()]}) to ${iso(to)} (${DOW[to.getUTCDay()]}), shown day by day and by sound.`}
-We are HARDMAG: house and techno are our two pillars and weigh the same; fast groove, bouncy and hard techno are our signature lanes, minimal around them. Be a fair curator: pick on merit (lineup, occasion, sound, value), keep venues and sounds varied (at most 2 nights per venue per city), no favours.
+We are HARDMAG: house and techno are our two pillars and weigh the same; fast groove, bouncy and hard techno are our signature lanes, minimal around them. Be a fair curator: pick on merit (lineup, occasion, sound, value), keep venues and sounds varied (at most 2 nights per venue per city), no favours. These are the cities' main clubs: ${MAIN_CLUBS}. Every night of our sounds at a main club on these dates goes in (up to the 2 per venue above) before any night at a smaller place.
 Pick ${mode === "today" ? "every good party that day: up to 10 in Lisbon and up to 5 in Porto (fewer is fine on a quiet day; never pad with weak ones)" : mode === "weekend" ? "10-16 nights in total, up to 6 per night" : "14-24 nights in total, spread over the week (every night that has something good), up to 6 per day"}, Lisbon and Porto both covered (about a third in Porto when the listings allow). Balance the sounds: the best house nights (deep, disco, afro, minimal) get as much room as the best techno, fast groove, bouncy and hard techno nights. Skip duplicates, anything outside those dates, wellness/kickboxing gimmicks, pure psytrance or EDM.
 Mark ${mode === "today" ? "1-2 picks of the day" : `2-3 picks${mode === "weekend" ? " of the weekend" : " of the week"}`}; the first pick should be the night with the most recognisable headliner. Use only what is in the listings below (names, venues, times, prices). Shotgun lists genres after the price: use them to choose the one main genre.
 
