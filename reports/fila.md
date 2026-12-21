@@ -1,8 +1,8 @@
 # HARDMAG: fila de posts
 
-Atualizado segunda, 21/12, 01:12 (hora de Lisboa). Cada post é escrito, revisado pelo editor-chefe, renderizado e testado na API do Instagram até 2 dias antes do horário. No horário, só é publicado.
+Atualizado segunda, 21/12, 06:54 (hora de Lisboa). Cada post é escrito, revisado pelo editor-chefe, renderizado e testado na API do Instagram até 2 dias antes do horário. No horário, só é publicado.
 
-**Prontos:** 2 · **Horários ainda sem post (próximas 24 h):** segunda, 21/12, 14:41 Artistas, segunda, 21/12, 17:39 undefined, segunda, 21/12, 19:30 Cena, segunda, 21/12, 22:31 Noite, terça, 22/12, 08:38 Notícias PT, terça, 22/12, 12:30 Almoço, terça, 22/12, 15:01 Artistas, terça, 22/12, 17:58 undefined, terça, 22/12, 20:05 Cena, terça, 22/12, 22:25 Noite
+**Prontos:** 3 · **Horários ainda sem post (próximas 24 h):** segunda, 21/12, 17:39 undefined, segunda, 21/12, 19:30 Cena, segunda, 21/12, 22:31 Noite, terça, 22/12, 08:38 Notícias PT, terça, 22/12, 12:30 Almoço, terça, 22/12, 15:01 Artistas, terça, 22/12, 17:58 undefined, terça, 22/12, 20:05 Cena, terça, 22/12, 22:25 Noite
 
 ## Próximos
 ### segunda, 21/12, 09:00 · Notícias PT · ✅ pronto
@@ -91,6 +91,30 @@ Tickets on Shotgun.
 </details>
 
 Verificado: caption ok (1376 chars, 6 hashtags, 15 mentions) · 9 slide(s) online · story online · 6 animated stories online · website article ok
+
+### segunda, 21/12, 14:41 · Artistas · ✅ pronto
+**Kappa FuturFestival lands Skrillex, de Witte** (news)
+
+<img src="https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-12-21/2026-12-21-kappa-futurfestival-lands-skrillex-de-witte-1.jpg" width="260"> <img src="https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-12-21/2026-12-21-kappa-futurfestival-lands-skrillex-de-witte-2.jpg" width="130"> <img src="https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-12-21/2026-12-21-kappa-futurfestival-lands-skrillex-de-witte-3.jpg" width="130"> <img src="https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-12-21/2026-12-21-kappa-futurfestival-lands-skrillex-de-witte-4.jpg" width="130"> <img src="https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-12-21/2026-12-21-kappa-futurfestival-lands-skrillex-de-witte-5.jpg" width="130">
+
+<details><summary>Legenda</summary>
+
+```
+Kappa FuturFestival puts Joe Claussell B2B Louie Vega and Funk Tribu B2B Pegassi on one 2027 bill.
+
+The first wave for July 2–4 at Parco Dora, Torino, is led by Skrillex, @charlottedewittemusic and Chris Lake B2B Solomun, and it includes Hessle Audio's 20th anniversary. Early bird passes sold out in under 24 hours.
+
+Our take: Few European weekends cover New York house, Hessle and hard techno at once, and the malta who travel for festivals will notice.
+
+Full story → hardmag.pt (link in bio)
+
+Source and photo: Rave Jungle
+
+#kappafuturfestival #torino #techno #housemusic #hardtechno #hessleaudio
+```
+</details>
+
+Verificado: caption ok (599 chars, 6 hashtags, 1 mentions) · 5 slide(s) online · video online · story online · website article ok · Instagram accepted the post (with motion cover) · Instagram accepted the story
 
 
 ## Recentes
