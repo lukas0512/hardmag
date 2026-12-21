@@ -1,8 +1,8 @@
 # HARDMAG: fila de posts
 
-Atualizado segunda, 21/12, 09:06 (hora de Lisboa). Cada post é escrito, revisado pelo editor-chefe, renderizado e testado na API do Instagram até 2 dias antes do horário. No horário, só é publicado.
+Atualizado segunda, 21/12, 11:51 (hora de Lisboa). Cada post é escrito, revisado pelo editor-chefe, renderizado e testado na API do Instagram até 2 dias antes do horário. No horário, só é publicado.
 
-**Prontos:** 2 · **Horários ainda sem post (próximas 24 h):** segunda, 21/12, 17:39 undefined, segunda, 21/12, 19:30 Cena, segunda, 21/12, 22:31 Noite, terça, 22/12, 08:38 Notícias PT, terça, 22/12, 12:30 Almoço, terça, 22/12, 15:01 Artistas, terça, 22/12, 17:58 undefined, terça, 22/12, 20:05 Cena, terça, 22/12, 22:25 Noite
+**Prontos:** 3 · **Horários ainda sem post (próximas 24 h):** segunda, 21/12, 17:39 undefined, segunda, 21/12, 22:31 Noite, terça, 22/12, 08:38 Notícias PT, terça, 22/12, 12:30 Almoço, terça, 22/12, 15:01 Artistas, terça, 22/12, 17:58 undefined, terça, 22/12, 20:05 Cena, terça, 22/12, 22:25 Noite
 
 ## Próximos
 ### segunda, 21/12, 12:23 · Almoço · ✅ pronto
@@ -91,6 +91,30 @@ Source and photo: Rave Jungle
 </details>
 
 Verificado: caption ok (599 chars, 6 hashtags, 1 mentions) · 5 slide(s) online · video online · story online · website article ok · Instagram accepted the post (with motion cover) · Instagram accepted the story
+
+### segunda, 21/12, 19:30 · Cena · ✅ pronto
+**DJ Nigga Fox takes Lisbon batida to Berghain** (spotlight)
+
+<img src="https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-12-21/2026-12-21-dj-nigga-fox-takes-lisbon-batida-to-berghain-1.jpg" width="260"> <img src="https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-12-21/2026-12-21-dj-nigga-fox-takes-lisbon-batida-to-berghain-2.jpg" width="130"> <img src="https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-12-21/2026-12-21-dj-nigga-fox-takes-lisbon-batida-to-berghain-3.jpg" width="130"> <img src="https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-12-21/2026-12-21-dj-nigga-fox-takes-lisbon-batida-to-berghain-4.jpg" width="130"> <img src="https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-12-21/2026-12-21-dj-nigga-fox-takes-lisbon-batida-to-berghain-5.jpg" width="130">
+
+<details><summary>Legenda</summary>
+
+```
+@djnigga.fox went from a bedroom on Lisbon's outskirts to playing Berghain.
+
+The Luanda-born producer, launched by Príncipe in 2011, bends kuduro and batida into disorienting polyrhythms; Warp Records released his Crânio in 2018.
+
+Our take: Lisbon's most original club sound grew up in the bairros, so our big rooms should book it to headline, not warm up.
+
+Full story → hardmag.pt (link in bio)
+
+📸 Rogerio18, CC BY-SA 4.0, via Wikimedia Commons
+
+#djniggafox #principediscos #batida #kuduro #lisbon #warprecords
+```
+</details>
+
+Verificado: caption ok (512 chars, 6 hashtags, 1 mentions) · 5 slide(s) online · video online · story online · website article ok · Instagram accepted the post (with motion cover) · Instagram accepted the story
 
 
 ## Recentes

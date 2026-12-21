@@ -1,14 +1,5 @@
 [
   {
-    "name": "Chris Stussy",
-    "at": "2026-11-26T13:36:43.034Z"
-  },
-  {
-    "name": "Rockstar Games",
-    "guess": "rockstargames",
-    "at": "2026-11-26T13:36:43.034Z"
-  },
-  {
     "name": "Atlantic Records",
     "guess": "atlanticrecords",
     "at": "2026-11-26T13:36:43.034Z"
@@ -1226,5 +1217,13 @@
   {
     "name": "Hessle Audio",
     "at": "2026-12-21T06:53:11.189Z"
+  },
+  {
+    "name": "Príncipe",
+    "at": "2026-12-21T11:50:34.625Z"
+  },
+  {
+    "name": "Warp Records",
+    "at": "2026-12-21T11:50:34.625Z"
   }
 ]
