@@ -1,0 +1,17 @@
+# Times are the VPS's own (Europe/Lisbon), as the Mac's were.
+[Unit]
+Description=HARDMAG: when the guides are prepared
+[Timer]
+OnCalendar=Sun 20:00
+OnCalendar=Mon 08:00
+OnCalendar=Mon 10:30
+OnCalendar=Tue 08:00
+OnCalendar=Tue 10:30
+OnCalendar=Thu 12:30
+OnCalendar=Thu 18:00
+OnCalendar=Thu 21:00
+OnCalendar=Fri 08:00
+OnCalendar=Fri 10:30
+Persistent=true
+[Install]
+WantedBy=timers.target

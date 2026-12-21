@@ -1,0 +1,8 @@
+# Times are the VPS's own (Europe/Lisbon), as the Mac's were.
+[Unit]
+Description=HARDMAG: every 20 minutes
+[Timer]
+OnCalendar=*:05/20
+Persistent=false
+[Install]
+WantedBy=timers.target

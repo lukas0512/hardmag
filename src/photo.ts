@@ -30,9 +30,9 @@ const FEATHER = 220; // px of soft blend from the sharp photo into its blurred b
 // Exposure: lift dark photos (club shots are often near-black) and stretch flat ones, gently.
 async function tone(src: string): Promise<sharp.Sharp> {
   const st = await sharp(src).rotate().stats();
-  const [r, g, b] = st.channels;
+  const [r, g = r, b] = st.channels; // a black-and-white file has one channel
   const mean = 0.2126 * r.mean + 0.7152 * g.mean + 0.0722 * (b?.mean ?? g.mean);
-  let img = sharp(src).rotate();
+  let img = sharp(src).rotate().toColourspace("srgb");
   // Lift the shadows (gamma) rather than the whole image, and calm the colour of very dark, neon-lit shots.
   // Kept gentle on purpose: a club photo should still look like night, and a hard lift posterises.
   if (mean < 70) {

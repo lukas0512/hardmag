@@ -1,0 +1,9 @@
+# Installed on the VPS in ~/.config/systemd/user/ (see scripts/vps/README.md).
+[Unit]
+Description=HARDMAG: prepare the week / weekend guide when one is missing
+[Service]
+Type=oneshot
+Environment=HARDMAG_DIR=%h/hardmag-work/hardmag
+ExecStart=/usr/bin/bash -c 'bash %h/hardmag-work/bin/guides-local.sh >> %h/logs/hardmag-guides.log 2>&1'
+TimeoutStartSec=45min
+Nice=10

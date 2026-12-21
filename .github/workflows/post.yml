@@ -105,7 +105,8 @@ jobs:
             ~/.cache/hardmag-tts
             ~/.cache/hardmag-voice2
             ~/.cache/huggingface
-          key: hardmag-voices-kokoro-1.2.1-chatterbox-0.1.7
+          key: hardmag-voices-kokoro-1.2.1-chatterbox-0.1.7-depth-1
+          restore-keys: hardmag-voices-kokoro-1.2.1-chatterbox-0.1.7
       - name: uv (sets up the storyteller's Python)
         if: steps.plan.outputs.prepare_slot == 'pt-reel' || steps.plan.outputs.prepare_slot == 'pt-week' || inputs.slot == 'pt-reel' || inputs.slot == 'pt-week'
         run: pipx install uv || pip install --user uv

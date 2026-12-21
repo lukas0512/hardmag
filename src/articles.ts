@@ -4,6 +4,7 @@ import path from "node:path";
 import { ROOT, BRAND } from "./config.ts";
 
 export type Article = {
+  guide?: import("./guide-reel.ts").GuideReelData; // a guide post: the nights its reel tells (guide-reel.ts)
   slug: string;
   date: string;          // ISO
   kicker: string;

@@ -1,0 +1,9 @@
+# Installed on the VPS in ~/.config/systemd/user/ (see scripts/vps/README.md).
+[Unit]
+Description=HARDMAG: the day's Today in Lisbon and Porto stories
+[Service]
+Type=oneshot
+Environment=HARDMAG_DIR=%h/hardmag-work/hardmag
+ExecStart=/usr/bin/bash -c 'bash %h/hardmag-work/bin/guides-local.sh today >> %h/logs/hardmag-today.log 2>&1'
+TimeoutStartSec=45min
+Nice=10

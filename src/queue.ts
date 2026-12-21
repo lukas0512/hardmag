@@ -79,6 +79,7 @@ export type QueueItem = {
   photoOf?: string; // who or what the cover photo shows, and why we trust that (cover.ts)
   release?: { artist: string; title: string }; // the record this post is about, when it is about one: the music it should go out with
   spoken?: string[]; // reels: what the voice says, line by line
+  film?: string; // a reel: the footage that plays in it, and why we may use it
 };
 
 const FILE = path.join(ROOT, "state", "queue.json");

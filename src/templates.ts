@@ -592,6 +592,8 @@ export function storyDay(slug: string, title: string, day: string, city: string,
 //              split    two bands of photo sliding against each other
 //              number   the figure counts up over the photo, a ruler running under it
 //              quote    somebody's own words, word by word, next to their picture
+//              film     moving footage of the story's subject, when we have some we may use (clips.ts):
+//                       a band of film with its own label, running clock and credit
 //            each with its label (WHO / WHERE / HOW MUCH), its stamp and the sentence that explains it,
 //            whose words land while the voice says them
 //   take     our opinion, word by word, in the break of the loop
@@ -599,13 +601,21 @@ export function storyDay(slug: string, title: string, day: string, city: string,
 // Between scenes: a wipe, a glitch, a shutter, a flash (never the same cut twice in a row).
 // Everything stays between y 250 and 1480 and clear of the right edge: Instagram draws its header,
 // caption and buttons over the rest. window.draw(t) sets the frame at t seconds.
+// A photo with a depth map (depth.ts) is not a flat picture any more: the camera moves through it, and
+// what is near slides against what is far, as it would in front of a real lens. The picture is drawn by a
+// small shader (one WebGL surface, copied into each photo's canvas); without WebGL it is drawn flat.
 // say: what the voice reads, written for the ear (one sentence per scene). timing: beats per scene, set
 // once the narration is recorded so every scene lasts as long as its sentence. voice: when the voice
 // starts in each scene and for how long it speaks (the words on screen follow it).
-export type ReelFact = { key: string; line: string; tag?: string; quote?: { text: string; by: string } };
+// stage: asks for one staging (a guide's portraits go in collages: the two bands of "split" cut a face in half).
+export type ReelFact = { key: string; line: string; tag?: string; quote?: { text: string; by: string }; stage?: "collage" | "split" };
 export type ReelScript = { hook: string[]; facts: ReelFact[]; take?: string; say?: { hook: string; facts: string[]; take?: string; end: string }; timing?: number[]; voice?: { at: number; secs: number }[] };
 export type ReelScene = { kind: "hook" | "fact" | "take" | "end"; beats: number };
-type ReelShot = { file: string; back: string; height: number; fx: number; fy: number; maxZoom: number }; // photo.ts prepareReelPhoto
+// photo.ts prepareReelPhoto. depth: how far each part of the photo is (depth.ts): a grey map, near is white,
+// and the depth of the subject, which is the plane the camera turns about.
+export type ReelShot = { file: string; back: string; height: number; fx: number; fy: number; maxZoom: number; depth?: { file: string; focus: number } };
+// A piece of film cut for one fact scene (clips.ts): its frames as numbered JPEGs at 30 a second.
+export type ReelFilm = { dir: string; frames: number; width: number; height: number; label: string; credit: string };
 export type ReelContent = {
   slug: string;
   kicker: string;
@@ -619,7 +629,10 @@ export type ReelContent = {
   // A round-up: one photo per fact, each shown only while its own story is on screen (all cut to the same
   // window height). The first one also carries the hook and the end card.
   photos?: ReelShot[];
+  // Film for the fact scenes, one entry per fact in order (most are empty: we rarely have footage we may use).
+  films?: (ReelFilm | undefined)[];
   label?: string; // the stamp's section, when it isn't News / Feature (e.g. "Weekly")
+  lead?: number; // a round-up: which story's photo stands behind the title and the sign-off (default: the first)
   // Press cuttings for the collages: the story's own headline (a round-up: one per fact), set like a clipping
   // next to its photo, so a story with a single photo is not the same face twice.
   clips?: string[];
@@ -642,12 +655,14 @@ export function reelScenes(s: ReelScript): ReelScene[] {
 
 // How each fact is staged. A quote is always a quote scene; the first figure gets the counting number;
 // everything else alternates between the collage and the split, so no two scenes in a row look alike.
-export type ReelLayout = "collage" | "split" | "number" | "quote";
-export function reelLayouts(facts: ReelFact[]): ReelLayout[] {
+export type ReelLayout = "collage" | "split" | "number" | "quote" | "film";
+export function reelLayouts(facts: ReelFact[], films: (ReelFilm | undefined)[] = []): ReelLayout[] {
   const out: ReelLayout[] = [];
-  for (const f of facts) {
+  for (const [i, f] of facts.entries()) {
     const figure = /^[€£$]?\s?\d/.test(f.key.trim()) && !/^(19|20)\d\d$/.test(f.key.trim());
     if (f.quote) out.push("quote");
+    else if (films[i]) out.push("film");
+    else if (f.stage) out.push(f.stage);
     else if (figure && !out.includes("number")) out.push("number");
     else out.push(out.filter((x) => x === "collage").length <= out.filter((x) => x === "split").length ? "collage" : "split");
   }
@@ -682,7 +697,7 @@ export function reel(p: ReelContent): Slide {
   const wordsOf = (text: string, mark = false) => text.trim().split(/\s+/).map((w) => `<span class="w${mark && (marks.has(norm(w)) || /\d/.test(w)) ? " hi" : ""}">${esc(w)}</span>`).join(" ");
   const scenes = reelScenes(p.script);
   const facts = p.script.facts.slice(0, REEL_MAX_FACTS);
-  const layouts = reelLayouts(facts);
+  const layouts = reelLayouts(facts, p.films);
   const roundup = Boolean(p.photos?.length);
   const shots: ReelShot[] = roundup ? p.photos! : [p.photo, ...(p.extras ?? [])].filter((x): x is ReelShot => Boolean(x));
   const section = p.label ?? sectionOf(p.kicker);
@@ -718,8 +733,10 @@ export function reel(p: ReelContent): Slide {
     return [{ s: pool[0], z: 1 }, clip ? { s: pool[0], z: 1, clip } : { s: pool[0], z: 1.7, bw: true }, close];
   };
   const img = (f: Fig) => {
-    const pos = `${pct(f.s.fx / 1080 + (f.dx ?? 0))}% ${pct(f.s.fy / f.s.height + (f.dy ?? 0))}%`;
-    return `<img src="${pathToFileURL(f.s.file).href}" data-z="${f.z}"${f.bw ? ' class="bw"' : ""} style="object-position:${pos};transform-origin:${pos}">`;
+    const px = pct(f.s.fx / 1080 + (f.dx ?? 0)), py = pct(f.s.fy / f.s.height + (f.dy ?? 0)), pos = `${px}% ${py}%`;
+    // A photo with depth is a canvas the shader paints; data-pos is its object-position.
+    if (f.s.depth) return `<canvas class="pic lv${f.bw ? " bw" : ""}" data-s="${shots.indexOf(f.s)}" data-z="${f.z}" data-pos="${px} ${py}" style="transform-origin:${pos}"></canvas>`;
+    return `<img class="pic${f.bw ? " bw" : ""}" src="${pathToFileURL(f.s.file).href}" data-z="${f.z}" style="object-position:${pos};transform-origin:${pos}">`;
   };
   const cutting = (text: string) => `<figure class="card clip"><div class="mono ch"><span>${esc(p.kicker.split("·")[0].trim())}</span><span>${dotDate(p.date)}</span></div><p class="head ct">${esc(text)}</p><div class="mono cf">${esc(p.source && p.source !== BRAND.name ? `Source · ${p.source}` : `${BRAND.name} · ${catalog(p.issue)}`)}</div></figure>`;
   const cap = (j: number) => `<figcaption class="mono">Fig. ${String(j + 1).padStart(2, "0")}</figcaption>`;
@@ -727,6 +744,10 @@ export function reel(p: ReelContent): Slide {
     if (s.kind !== "fact") return "";
     const l = timed[i].l, f = figs(timed[i].n, l);
     if (l === "number") return `<div class="viz" data-i="${i}"><div class="ruler"></div></div>`;
+    if (l === "film") {
+      const m = p.films![timed[i].n]!;
+      return `<div class="viz" data-i="${i}"><figure class="film" data-w="${m.width}" data-h="${m.height}"><div class="im"><img class="vf" data-n="${m.frames}" data-dir="${pathToFileURL(m.dir).href}/"></div><div class="mono fb"><span class="chip">${esc(m.label)}</span><span class="tc">00:00:00</span></div><div class="mono fc">${esc(m.credit)}</div><i class="pg"></i></figure></div>`;
+    }
     if (!f.length) return "";
     if (l === "collage") return `<div class="viz" data-i="${i}">${f.map((x, j) => (x.clip ? cutting(x.clip) : `<figure class="card"><div class="im">${img(x)}</div>${cap(j)}</figure>`)).join("")}</div>`;
     if (l === "split") return `<div class="viz" data-i="${i}">${f.slice(0, 2).map((x, j) => `<figure class="strip"><div class="im">${img(x)}</div>${cap(j)}</figure>`).join("")}</div>`;
@@ -750,7 +771,7 @@ export function reel(p: ReelContent): Slide {
   const ticker = [BRAND.name, p.kicker, catalog(p.issue), `Full story on ${site()}`].map((x) => `<b>${esc(x)}</b>`).join("<u></u>") + "<u></u>";
   const body = `
   <div id="stage">
-  ${shots.map((x) => `<div class="bk" style="background-image:url(${pathToFileURL(x.back).href})"></div>`).join("")}<div id="cam">${shots.map((x) => `<img class="ph" src="${pathToFileURL(x.file).href}">`).join("")}</div>
+  ${shots.map((x) => `<div class="bk" style="background-image:url(${pathToFileURL(x.back).href})"></div>`).join("")}<div id="cam">${shots.map((x, j) => (x.depth ? `<canvas class="ph lv" data-s="${j}"></canvas>` : `<img class="ph" src="${pathToFileURL(x.file).href}">`)).join("")}</div>
   <div id="shade"></div><div id="under"></div>
   ${viz.filter(Boolean).join("\n  ")}
   <div id="grain"></div><div id="flash"></div>${crop}
@@ -762,13 +783,68 @@ export function reel(p: ReelContent): Slide {
   <div id="wipe"></div><div class="shut" id="shT"></div><div class="shut" id="shB"></div>
   </div>
   <script>
-  var B = ${beat.toFixed(5)}, TOTAL = ${total.toFixed(4)}, SC = ${JSON.stringify(timed)}, RU = ${roundup ? 1 : 0};
+  var B = ${beat.toFixed(5)}, TOTAL = ${total.toFixed(4)}, SC = ${JSON.stringify(timed)}, RU = ${roundup ? 1 : 0}, LEAD = ${roundup ? Math.max(0, Math.min(shots.length - 1, p.lead ?? 0)) : 0};
   var SH = ${JSON.stringify(shots.map((x) => ({ fx: x.fx, fy: x.fy, mz: +x.maxZoom.toFixed(3) })))}, PH = ${PH};
+  var DS = ${JSON.stringify(shots.map((x) => (x.depth ? { p: pathToFileURL(x.file).href, d: pathToFileURL(x.depth.file).href, f: +x.depth.focus.toFixed(3) } : null)))};
   var FX = SH[0] ? SH[0].fx : 540, FY = SH[0] ? SH[0].fy : 400, MZ = SH[0] ? SH[0].mz : 1.3;
   var cl = function (x) { return Math.min(1, Math.max(0, x)); };
   var o3 = function (k) { return 1 - Math.pow(1 - cl(k), 3); }, o5 = function (k) { return 1 - Math.pow(1 - cl(k), 5); };
   var bo = function (k) { k = cl(k) - 1; return 1 + 1.9 * k * k * k + 0.9 * k * k; }; // lands a touch past the mark, then settles
   var $ = function (q, el) { return [].slice.call((el || document).querySelectorAll(q)); };
+  // Photos with depth. K: how far the camera has moved sideways and up (as a share of the photo's width).
+  // Every pixel looks up the depth of the point it shows and takes its colour from where that point was
+  // before the move: three rounds, so the edge of a head does not drag the wall with it. Z is the subject's
+  // depth, the plane that stays put.
+  var glc = document.createElement('canvas'), gl = null, U = {}, TX = [], pend = [], AMP = 0.034;
+  try { gl = glc.getContext('webgl', { preserveDrawingBuffer: true, antialias: false }); } catch (e) {}
+  if (gl) {
+    var mkSh = function (type, src) { var o = gl.createShader(type); gl.shaderSource(o, src); gl.compileShader(o); return o; }, pr = gl.createProgram();
+    gl.attachShader(pr, mkSh(gl.VERTEX_SHADER, 'attribute vec2 a;varying vec2 v;void main(){v=vec2(a.x*.5+.5,.5-a.y*.5);gl_Position=vec4(a,0.,1.);}'));
+    gl.attachShader(pr, mkSh(gl.FRAGMENT_SHADER, 'precision highp float;uniform sampler2D P,D;uniform vec2 K;uniform vec4 F;uniform float Z;varying vec2 v;void main(){vec2 uv=F.zw+v*F.xy;vec2 q=uv;for(int i=0;i<3;i++){q=uv+K*(texture2D(D,clamp(q,0.,1.)).r-Z);}gl_FragColor=vec4(texture2D(P,clamp(q,0.,1.)).rgb,1.);}'));
+    gl.linkProgram(pr);
+    if (!gl.getProgramParameter(pr, gl.LINK_STATUS)) gl = null;
+    else {
+      gl.useProgram(pr);
+      gl.bindBuffer(gl.ARRAY_BUFFER, gl.createBuffer()); gl.bufferData(gl.ARRAY_BUFFER, new Float32Array([-1, -1, 1, -1, -1, 1, 1, 1]), gl.STATIC_DRAW);
+      var loc = gl.getAttribLocation(pr, 'a'); gl.enableVertexAttribArray(loc); gl.vertexAttribPointer(loc, 2, gl.FLOAT, false, 0, 0);
+      ['K', 'F', 'Z'].forEach(function (n) { U[n] = gl.getUniformLocation(pr, n); });
+      gl.uniform1i(gl.getUniformLocation(pr, 'P'), 0); gl.uniform1i(gl.getUniformLocation(pr, 'D'), 1);
+    }
+  }
+  var mkTex = function (im) {
+    var t = gl.createTexture(); gl.bindTexture(gl.TEXTURE_2D, t); gl.texImage2D(gl.TEXTURE_2D, 0, gl.RGBA, gl.RGBA, gl.UNSIGNED_BYTE, im);
+    gl.texParameteri(gl.TEXTURE_2D, gl.TEXTURE_MIN_FILTER, gl.LINEAR); gl.texParameteri(gl.TEXTURE_2D, gl.TEXTURE_MAG_FILTER, gl.LINEAR);
+    gl.texParameteri(gl.TEXTURE_2D, gl.TEXTURE_WRAP_S, gl.CLAMP_TO_EDGE); gl.texParameteri(gl.TEXTURE_2D, gl.TEXTURE_WRAP_T, gl.CLAMP_TO_EDGE);
+    return t;
+  };
+  var ready = Promise.all(DS.map(function (s, j) {
+    return s && new Promise(function (res) {
+      var a = new Image(), b = new Image(), n = 0;
+      a.onload = b.onload = a.onerror = b.onerror = function () {
+        if (++n < 2) return;
+        var ok = gl && a.naturalWidth && b.naturalWidth, tp = null, td = null;
+        try { if (ok) { tp = mkTex(a); td = mkTex(b); } } catch (e) { tp = td = null; } // no texture: the photo is drawn flat
+        TX[j] = { im: a, w: a.naturalWidth, h: a.naturalHeight, p: tp && td ? tp : null, d: td, f: s.f };
+        res();
+      };
+      a.src = s.p; b.src = s.d;
+    });
+  }));
+  // Paints one photo's canvas, cut to the canvas's shape the way object-fit: cover would (cv._pos is its object-position).
+  function paint(cv, kx, ky) {
+    var T = TX[+cv.dataset.s], w = cv.width, h = cv.height;
+    if (!T || !T.w || !w || !h) return;
+    var ab = w / h, ai = T.w / T.h, sx = 1, sy = 1, ox = 0, oy = 0, pos = cv._pos || [0.5, 0.5];
+    if (ai > ab) { sx = ab / ai; ox = (1 - sx) * pos[0]; } else { sy = ai / ab; oy = (1 - sy) * pos[1]; }
+    var cx = cv._cx || (cv._cx = cv.getContext('2d'));
+    if (!T.p) { cx.drawImage(T.im, ox * T.w, oy * T.h, sx * T.w, sy * T.h, 0, 0, w, h); return; }
+    if (glc.width < w || glc.height < h) { glc.width = Math.max(glc.width, w); glc.height = Math.max(glc.height, h); }
+    gl.viewport(0, glc.height - h, w, h);
+    gl.activeTexture(gl.TEXTURE0); gl.bindTexture(gl.TEXTURE_2D, T.p); gl.activeTexture(gl.TEXTURE1); gl.bindTexture(gl.TEXTURE_2D, T.d);
+    gl.uniform2f(U.K, kx * AMP, ky * AMP * T.w / T.h); gl.uniform4f(U.F, sx, sy, ox, oy); gl.uniform1f(U.Z, T.f);
+    gl.drawArrays(gl.TRIANGLE_STRIP, 0, 4);
+    cx.drawImage(glc, 0, 0, w, h, 0, 0, w, h);
+  }
   var stage = document.getElementById('stage'), cam = document.getElementById('cam'), wipe = document.getElementById('wipe'), shT = document.getElementById('shT'), shB = document.getElementById('shB');
   var phs = $('.ph'), bks = $('.bk'), ph = phs[0], bk = bks[0], under = document.getElementById('under'), flash = document.getElementById('flash'), grain = document.getElementById('grain'), tk = document.getElementById('tk'), tl = document.getElementById('tl');
   var secs = $('.sc'), segs = $('.seg b'), cells = $('.meter b'), tickW = 600, laid = false;
@@ -801,6 +877,7 @@ export function reel(p: ReelContent): Slide {
   // Runs on the first frame, once every text has its final size.
   function lay() {
     laid = true;
+    phs.forEach(function (el) { var T = TX[+el.dataset.s]; if (el.tagName === 'CANVAS' && T) { el.width = Math.min(1512, T.w); el.height = Math.round(el.width * PH / 1080); } });
     SC.forEach(function (s, i) {
       var v = viz[i], el = secs[i];
       if (s.k === 'fact' && s.l === 'number') {
@@ -816,7 +893,7 @@ export function reel(p: ReelContent): Slide {
       var put = function (c, x, y, w, h, rot, dir) {
         c.style.left = (flip ? 1080 - x - w : x) + 'px'; c.style.top = (y0 + y) + 'px'; c.style.width = w + 'px'; c.style.height = h + 'px';
         c._r = flip ? -rot : rot; c._d = flip ? -dir : dir;
-        var im = c.querySelector('img'), ct = c.querySelector('.ct');
+        var im = c.querySelector('.pic'), ct = c.querySelector('.ct');
         c._z = im ? +im.dataset.z : 1;
         if (ct) { var size = 70; ct.style.fontSize = size + 'px'; while (c.scrollHeight > c.clientHeight + 1 && size > 22) { size -= 2; ct.style.fontSize = size + 'px'; } } // the cutting's headline, as big as its card allows
       };
@@ -827,22 +904,35 @@ export function reel(p: ReelContent): Slide {
         if (H < 440) cs[2].style.display = 'none'; else put(cs[2], 120, H * 0.64, 340, H * 0.36, -6.5, -1);
       } else if (s.l === 'split') {
         var h1 = Math.round(H * 0.56);
-        $('.strip', v).forEach(function (c, j) { c.style.top = (y0 - 14 + (j ? h1 + 12 : 0)) + 'px'; c.style.height = (j ? H - h1 + 2 : h1) + 'px'; c._z = +c.querySelector('img').dataset.z; c._d = (j ? 1 : -1) * (flip ? -1 : 1); });
+        $('.strip', v).forEach(function (c, j) { c.style.top = (y0 - 14 + (j ? h1 + 12 : 0)) + 'px'; c.style.height = (j ? H - h1 + 2 : h1) + 'px'; c._z = +c.querySelector('.pic').dataset.z; c._d = (j ? 1 : -1) * (flip ? -1 : 1); });
       } else if (s.l === 'quote') {
         put(v.querySelector('.card'), 668, 6, 300, Math.min(H * 0.8, 380), 4, 1);
         v.querySelector('.qm').style.top = (y0 - 60) + 'px';
       } else if (s.l === 'number') v.querySelector('.ruler').style.top = (top - 58) + 'px';
+      else if (s.l === 'film') {
+        // The band of film: as tall as its frames are, or as the room above the text allows.
+        // It starts under the stamp, so its own label and clock stay readable.
+        var fm = v.querySelector('.film'), room = H - 70, fh = Math.round(Math.min(room, 1080 * +fm.dataset.h / +fm.dataset.w));
+        fm.style.top = Math.round(y0 + 70 + Math.max(0, (room - fh) / 2)) + 'px'; fm.style.height = fh + 'px';
+        v._fm = fm; fm._vf = fm.querySelector('.vf'); fm._n = +fm._vf.dataset.n; fm._tc = fm.querySelector('.tc'); fm._pg = fm.querySelector('.pg');
+      }
+      // A photo with depth is painted into a canvas a little finer than its box, so a slow push-in stays sharp.
+      v._lv = $('canvas.lv', v);
+      v._lv.forEach(function (cv) {
+        var box = cv.parentNode, q = Math.min(1.6, 1.1 * Math.max(1, +cv.dataset.z || 1)), pp = (cv.dataset.pos || '50 50').split(' ');
+        cv.width = Math.round(box.clientWidth * q); cv.height = Math.round(box.clientHeight * q); cv._pos = [pp[0] / 100, pp[1] / 100];
+      });
     });
   }
-  window.draw = function (t) {
+  function frame(t) {
     if (!laid) lay();
     t = Math.min(t, TOTAL - 0.0001);
     var i = 0; while (i < SC.length - 1 && t >= SC[i].b - 0.0005) i++;
     var s = SC[i], u = t - s.a, d = s.b - s.a, r = u / d, nx = SC[i + 1];
     var pre = nx ? cl((u - (d - 0.14)) / 0.14) : 0, out = pre * pre; // the last frames before a cut: pictures whip out, the next cut winds up
-    var v = viz[i], free = s.k === 'fact' && v && (s.l === 'collage' || s.l === 'split'); // the photo is on the table, not behind the text
+    var v = viz[i], free = s.k === 'fact' && v && (s.l === 'collage' || s.l === 'split' || s.l === 'film'); // the photo is on the table, not behind the text
     // Which photo: a round-up shows each story's own photo while that story is told, and only then.
-    var pi = RU && s.k === 'fact' ? Math.min(s.n, SH.length - 1) : 0;
+    var pi = RU && s.k === 'fact' ? Math.min(s.n, SH.length - 1) : LEAD;
     if (SH.length) { ph = phs[pi]; bk = bks[pi]; FX = SH[pi].fx; FY = SH[pi].fy; MZ = SH[pi].mz; }
     phs.forEach(function (el, j) { el.style.visibility = j === pi ? 'visible' : 'hidden'; });
     bks.forEach(function (el, j) { el.style.visibility = j === pi ? 'visible' : 'hidden'; });
@@ -875,6 +965,13 @@ export function reel(p: ReelContent): Slide {
       ph.style.transform = 'translate(' + tx.toFixed(2) + 'px,' + ty.toFixed(2) + 'px) scale(' + z.toFixed(4) + ')';
       ph.style.filter = look;
       bk.style.filter = 'blur(34px) saturate(1.25) grayscale(' + mono + ') brightness(' + (dim + 0.05 * kick).toFixed(3) + ')';
+      // The camera also drifts sideways through the photo's depth: one slow move per scene, never back and forth.
+      if (ph.tagName === 'CANVAS' && !free) {
+        if (s.k === 'hook') paint(ph, -0.75 + 1.5 * r, 0.14);
+        else if (s.k === 'fact') paint(ph, (s.n % 2 ? -1 : 1) * (0.85 - 1.7 * r), -0.1);
+        else if (s.k === 'take') paint(ph, 0.55 - 1.1 * r, 0.16 * r);
+        else paint(ph, -0.5 + r, 0);
+      }
     }
     under.style.transform = 'translateY(' + (s.k === 'fact' ? 150 : 0) + 'px)'; // the scrim starts where the text does
     // The cut into this scene, and the wind-up of the next one.
@@ -925,19 +1022,33 @@ export function reel(p: ReelContent): Slide {
         c.style.opacity = k > 0 ? 1 : 0;
         c.style.transform = 'translate(' + x.toFixed(1) + 'px,' + y.toFixed(1) + 'px) rotate(' + rot.toFixed(3) + 'deg) scale(' + sc.toFixed(4) + ')';
         c.style.filter = out > 0.02 ? 'blur(' + (10 * out).toFixed(1) + 'px)' : 'none';
-        var im = c.querySelector('img'); if (im) im.style.transform = 'scale(' + ((c._z || 1) * (1 + 0.06 * r)).toFixed(4) + ')';
+        var im = c.querySelector('.pic'); if (im) im.style.transform = 'scale(' + ((c._z || 1) * (1 + 0.06 * r)).toFixed(4) + ')';
+        if (im && im.tagName === 'CANVAS') paint(im, dir * (0.9 - 1.8 * r), 0.12 * (j - 1)); // every print has its own way through the picture
       });
       if (v && s.l === 'split') $('.strip', v).forEach(function (c, j) {
         var e = o5((u - j * 0.08) / 0.4), dir = c._d || 1;
         c.style.transform = 'translateX(' + (dir * ((1 - e) * 1100 + out * 1300)).toFixed(1) + 'px)';
-        c.querySelector('img').style.transform = 'translateX(' + (dir * (34 - 68 * r)).toFixed(1) + 'px) scale(' + ((c._z || 1) * 1.14 + 0.004 * kick).toFixed(4) + ')';
+        var im = c.querySelector('.pic');
+        im.style.transform = 'translateX(' + (dir * (34 - 68 * r)).toFixed(1) + 'px) scale(' + ((c._z || 1) * 1.14 + 0.004 * kick).toFixed(4) + ')';
+        if (im.tagName === 'CANVAS') paint(im, dir * (1 - 2 * r), 0);
       });
+      if (v && s.l === 'film') {
+        // The film plays from its first frame, one frame of it per frame of ours; the band opens like a shutter.
+        var fm = v._fm, fr = Math.floor(u * 30 + 0.001), src = fm._vf.dataset.dir + ('000' + (Math.min(fm._n, fr + 1))).slice(-4) + '.jpg';
+        if (fm._src !== src) { fm._src = src; fm._vf.src = src; pend.push(fm._vf.decode().catch(function () {})); }
+        fm.style.clipPath = 'inset(' + (50 * (1 - o5(u / 0.32))).toFixed(2) + '% 0)';
+        fm.style.transform = 'translateX(' + (out * 1300).toFixed(1) + 'px)';
+        fm._vf.style.transform = 'scale(' + (1.07 - 0.07 * o3(u / Math.min(d, 2.4))).toFixed(4) + ')';
+        fm._tc.textContent = '00:' + ('0' + Math.floor(fr / 30)).slice(-2) + ':' + ('0' + (fr % 30)).slice(-2);
+        fm._pg.style.transform = 'scaleX(' + cl(r).toFixed(4) + ')';
+      }
       if (v && s.l === 'quote') {
         var qm = v.querySelector('.qm'), pc = v.querySelector('.card'), kq = o3(u / 0.3), e2 = bo(cl((u - 0.08) / 0.5));
         qm.style.opacity = (0.95 * kq * (1 - out)).toFixed(3); qm.style.transform = 'scale(' + (1.25 - 0.25 * kq).toFixed(4) + ')';
         pc.style.opacity = u > 0.08 ? 1 : 0;
         pc.style.transform = 'translate(' + ((1 - e2) * 600).toFixed(1) + 'px,' + (-out * 1500 - 4 * u).toFixed(1) + 'px) rotate(' + ((pc._r || 0) + (1 - e2) * 14).toFixed(3) + 'deg)';
-        pc.querySelector('img').style.transform = 'scale(' + (1.08 + 0.06 * r).toFixed(4) + ')';
+        var qi = pc.querySelector('.pic'); qi.style.transform = 'scale(' + (1.08 + 0.06 * r).toFixed(4) + ')';
+        if (qi.tagName === 'CANVAS') paint(qi, 0.8 - 1.6 * r, 0);
       }
       if (v && s.l === 'number') { var ru = v.querySelector('.ruler'); ru.style.transform = 'translateX(' + (-((u * 150) % 40)).toFixed(2) + 'px)'; ru.style.opacity = (0.75 * o3(u / 0.3)).toFixed(3); }
     }
@@ -951,6 +1062,15 @@ export function reel(p: ReelContent): Slide {
       endIn.forEach(function (ln, j) { ln.style.transform = 'translateY(' + (112 * (1 - o5((u - (j + 1) * B) / 0.22))).toFixed(2) + '%)'; });
       fl.style.opacity = o3((u - 3 * B) / 0.25).toFixed(3);
     }
+  }
+  // The renderer waits for what draw() returns: the photos' textures on the first frame, then each frame
+  // of film as it is decoded.
+  var texOk = false;
+  window.draw = function (t) {
+    if (!texOk) return ready.then(function () { texOk = true; return window.draw(t); });
+    pend = [];
+    frame(t);
+    return pend.length ? Promise.all(pend).then(function () {}) : undefined;
   };
   </script>`;
   const extra = `${frameCss}
@@ -964,10 +1084,18 @@ export function reel(p: ReelContent): Slide {
   .viz{position:absolute;inset:0;visibility:hidden}
   .card{position:absolute;margin:0;padding:12px;background:#f4f4f2;box-shadow:0 34px 90px rgba(0,0,0,.6),0 4px 14px rgba(0,0,0,.45);opacity:0;will-change:transform}
   .im{width:100%;height:100%;overflow:hidden;background:#0b0b0c}
-  .im img{display:block;width:100%;height:100%;object-fit:cover;will-change:transform}
+  .im img,.im canvas{display:block;width:100%;height:100%;object-fit:cover;will-change:transform}
   .viz figcaption{position:absolute;right:12px;bottom:12px;background:#f4f4f2;color:#0b0b0c;font-size:16px;line-height:1;padding:8px 10px 5px;text-shadow:none}
   .strip{position:absolute;left:0;width:1080px;margin:0;overflow:hidden;border-top:3px solid #f4f4f2;border-bottom:3px solid #f4f4f2;will-change:transform}
-  img.bw{filter:grayscale(1) contrast(1.08)}
+  .bw{filter:grayscale(1) contrast(1.08)}
+  .film{position:absolute;left:0;width:1080px;margin:0;overflow:hidden;background:#0b0b0c;border-top:3px solid #f4f4f2;border-bottom:3px solid #f4f4f2;will-change:transform,clip-path}
+  .film .im{position:absolute;inset:0}
+  .film::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(11,11,12,.5) 0,rgba(11,11,12,0) 22%,rgba(11,11,12,0) 74%,rgba(11,11,12,.62) 100%)}
+  .fb{position:absolute;z-index:1;left:72px;right:72px;top:24px;display:flex;justify-content:space-between;align-items:center;font-size:19px;line-height:1}
+  .fb .tc{background:rgba(11,11,12,.78);padding:8px 10px 5px;font-variant-numeric:tabular-nums;text-shadow:none}
+  .fb .tc::before{content:"";display:inline-block;width:10px;height:10px;background:#f4f4f2;margin-right:10px}
+  .fc{position:absolute;z-index:1;left:72px;right:72px;bottom:22px;font-size:15px;line-height:1.2;color:#e2e2df;text-shadow:0 1px 3px rgba(0,0,0,.9);white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+  .pg{position:absolute;z-index:1;left:0;right:0;bottom:0;height:6px;background:#f4f4f2;transform-origin:0 50%;transform:scaleX(0)}
   .clip{display:flex;flex-direction:column;padding:26px 28px 22px;color:#0b0b0c;overflow:hidden}
   .clip .ch,.clip .cf{display:flex;justify-content:space-between;font-size:17px;line-height:1;color:#0b0b0c;text-shadow:none}
   .clip .ch{border-bottom:3px solid #0b0b0c;padding-bottom:12px}.clip .cf{border-top:2px solid rgba(11,11,12,.5);padding-top:12px}

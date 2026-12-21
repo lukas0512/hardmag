@@ -4,7 +4,7 @@
 <dict>
   <key>Label</key><string>pt.hardmag.guides</string>
   <key>ProgramArguments</key>
-  <array><string>/bin/zsh</string><string>/Users/lukasgalhardo/HardMag/scripts/guides-local.sh</string></array>
+  <array><string>/bin/bash</string><string>/Users/lukasgalhardo/HardMag/scripts/guides-local.sh</string></array>
   <key>StartCalendarInterval</key>
   <array>
     <dict><key>Weekday</key><integer>0</integer><key>Hour</key><integer>20</integer><key>Minute</key><integer>0</integer></dict>

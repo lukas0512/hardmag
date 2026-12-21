@@ -1,0 +1,8 @@
+# Times are the VPS's own (Europe/Lisbon), as the Mac's were.
+[Unit]
+Description=HARDMAG: the day's stories, every afternoon
+[Timer]
+OnCalendar=*-*-* 14:15
+Persistent=true
+[Install]
+WantedBy=timers.target

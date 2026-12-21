@@ -183,7 +183,8 @@ export async function fetchArticle(url: string): Promise<Article> {
 
 /* ---------- Image download ---------- */
 
-export async function downloadImage(url: string, name: string): Promise<string | undefined> {
+// min: the smallest photo taken (a guide reel shows artists' Shotgun portraits, which are 500 px square, in cards).
+export async function downloadImage(url: string, name: string, min = { w: 600, h: 400 }): Promise<string | undefined> {
   try {
     // Wikimedia blocks browser-like agents from servers; it wants a bot name with a contact.
     const ua = /wikimedia\.org|wikipedia\.org/.test(new URL(url).host) ? "HARDMAG-bot/1.0 (https://hardmag.pt; music news)" : UA;
@@ -194,7 +195,7 @@ export async function downloadImage(url: string, name: string): Promise<string |
     }
     const buf = Buffer.from(await res.arrayBuffer());
     const { width = 0, height = 0, type } = imageSize(buf);
-    if (width < 600 || height < 400) {
+    if (width < min.w || height < min.h) {
       console.warn(`[img] too small (${width}x${height}) — typographic cover instead`);
       return;
     }

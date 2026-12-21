@@ -1,0 +1,9 @@
+# Installed on the VPS in ~/.config/systemd/user/ (see scripts/vps/README.md).
+[Unit]
+Description=HARDMAG: start the publishing run on GitHub
+[Service]
+Type=oneshot
+Environment=HARDMAG_DIR=%h/hardmag-work/hardmag
+ExecStart=/usr/bin/bash -c '{ date -u +%%FT%%TZ; /usr/bin/gh workflow run post.yml -R lukas0512/hardmag -f auto=true; } >> %h/logs/hardmag-trigger.log 2>&1'
+TimeoutStartSec=2min
+Nice=10

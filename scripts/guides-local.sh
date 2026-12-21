@@ -1,27 +1,48 @@
-#!/bin/zsh
-# Prepares the Shotgun guides on this Mac: Shotgun blocks GitHub's servers, but opens normally here.
+#!/usr/bin/env bash
+# Prepares the Shotgun guides where Shotgun opens: it blocks GitHub's servers, but opens from the VPS
+# (checked on 2026-12-20) and from the Mac. Since 2026-12-20 the job lives on the VPS (komplex-vps), in a
+# clone of its own that nothing else edits, started by systemd timers (templates: scripts/vps/); the Mac's
+# launchd jobs are off. The same script still runs on a Mac (bash).
 # "This week" goes out Monday midday (prepared from Sunday evening, retried until Tuesday midday);
 # "This weekend" goes out Thursday night (retried until Friday midday).
 # The post goes in the queue and GitHub publishes it at its time, with its own Instagram token.
-# Run by ~/Library/LaunchAgents/pt.hardmag.guides.plist (template: scripts/pt.hardmag.guides.plist).
-# "guides-local.sh today": the daily "Today in Lisbon & Porto" stories (src/today.ts), every afternoon,
-# run by ~/Library/LaunchAgents/pt.hardmag.today.plist (template: scripts/pt.hardmag.today.plist).
+# "guides-local.sh today": the daily "Today in Lisbon & Porto" stories (src/today.ts), every afternoon.
+# HARDMAG_DIR: the project's folder (default: the one this script is in). .env there, when it exists,
+# gives the Telegram bot for the failure warning; nothing else is read from it.
 set -e
-cd /Users/lukasgalhardo/HardMag
-export PATH=/opt/homebrew/bin:/Users/lukasgalhardo/.local/bin:/usr/bin:/bin
-echo "--- $(date -u +%FT%TZ)"
+job=${1:-guides}
+cd "${HARDMAG_DIR:-$(cd "$(dirname "$0")/.." && pwd)}"
+export PATH="/opt/homebrew/bin:$HOME/.local/bin:$PATH"
+where=$(uname -s | sed 's/Darwin/Mac/; s/Linux/VPS/')
+echo "--- $(date -u +%FT%TZ) $job ($where)"
+# One run at a time: two of them would both push the queue.
+if command -v flock >/dev/null; then exec 9>"${TMPDIR:-/tmp}/hardmag-guides.lock"; flock -w 1800 9; fi
+# A run that fails says so on Telegram. In December 2026 this job stopped at "git pull" for three weeks
+# (the Mac's project folder had an unresolved merge conflict) and nobody knew: no guide went out.
+warn() {
+  node --env-file-if-exists=.env -e 'if (process.env.TELEGRAM_BOT_TOKEN) fetch("https://api.telegram.org/bot" + process.env.TELEGRAM_BOT_TOKEN + "/sendMessage", { method: "POST", headers: { "content-type": "application/json" }, body: JSON.stringify({ chat_id: process.env.TELEGRAM_CHAT_ID, text: process.argv[1] }) }).catch(() => {})' "$1" 2>/dev/null || true
+}
+trap 'warn "⚠️ HARDMAG: a tarefa que prepara os guias ($job, $where) falhou. Enquanto não for resolvido, esse guia não sai. Abre uma sessão do Claude no projeto e pede para ver o registo dos guias."' ERR
+# The queue changes on GitHub all day: bring it in, put ours on top, and try again if somebody pushed meanwhile.
+send() {
+  for n in 1 2 3 4; do
+    if git pull -q --rebase --autostash && git push -q; then return 0; fi
+    sleep 8
+  done
+  return 1
+}
 git pull -q --rebase --autostash
-if [ "$1" = "today" ]; then
+if [ "$job" = "today" ]; then
   day=$(TZ=Europe/Lisbon date +%F)
   GITHUB_TOKEN=$(gh auth token) MEDIA_REPO=lukas0512/hardmag IG_ACCESS_TOKEN= IG_USER_ID= node src/today.ts --day $day
-  for f in state/queue.json reports/fila.md state/shotgun-handles.json; do [ -e "$f" ] && git add "$f"; done
-  git commit -q -m "queue: $day-pt-today (prepared on the Mac)" || true
-  git pull -q --rebase --autostash && git push -q
+  for f in state/queue.json reports/fila.md state/shotgun-handles.json; do if [ -e "$f" ]; then git add "$f"; fi; done
+  git commit -q -m "queue: $day-pt-today (prepared on the $where)" || true
+  send
   echo "done: $day-pt-today"
   exit 0
 fi
 # Which guide is missing right now? Prints "day slot format", or nothing when every guide is in.
-# The job runs several times a week (see the plist), so a Mac that was off on Sunday evening still
+# The job runs several times a week (see the timers), so a machine that was off on Sunday evening still
 # gets "This week" out on Monday or Tuesday, and "This weekend" on Thursday night or Friday midday.
 target=$(python3 - <<'PY'
 import json, datetime as dt
@@ -59,7 +80,7 @@ echo "preparing $fmt for $day $slot"
 # --guide-only: the guide replaces whatever is queued in that slot, and if Shotgun can't be read
 # the slot is left untouched (the next run tries again).
 GITHUB_TOKEN=$(gh auth token) MEDIA_REPO=lukas0512/hardmag IG_ACCESS_TOKEN= IG_USER_ID= node src/run.ts --slot $slot --prepare $day --format $fmt --guide-only
-for f in state/queue.json state/state.json state/articles.json reports/fila.md state/shotgun-handles.json state/handles-pending.json state/photos.json; do [ -e "$f" ] && git add "$f"; done
-git commit -q -m "queue: $day-$slot (prepared on the Mac)" || true
-git pull -q --rebase --autostash && git push -q
+for f in state/queue.json state/state.json state/articles.json reports/fila.md state/shotgun-handles.json state/handles-pending.json state/photos.json; do if [ -e "$f" ]; then git add "$f"; fi; done
+git commit -q -m "queue: $day-$slot (prepared on the $where)" || true
+send
 echo "done: $day-$slot"

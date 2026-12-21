@@ -9,6 +9,7 @@ import { pickCover, coverSubjects } from "./cover.ts";
 import { factProblems } from "./write.ts";
 import { pickStories, writePost, reviewPost, rewritePost, writeSpotlight, writeCuriosity, buildCaption, lengthProblems, hasClaude, type WrittenPost } from "./write.ts";
 import { postSlides, agendaCover, agendaList, pollCover, storyFrame, weekBoard, weekGenres, weekDay, weekSave, type PostContent, type Slide, type WeekItem } from "./templates.ts";
+import { guideNights, type GuideReelData } from "./guide-reel.ts";
 import { writeAgenda, agendaSlidesData, writePoll, writeWeek, dayLabel, GENRES, shotgunDetails, shotgunPortrait } from "./formats.ts";
 import { preparePhoto, prepareBanner } from "./photo.ts";
 import { wikiPhoto, libraryPhoto } from "./library.ts";
@@ -260,6 +261,7 @@ if (format && !tip) {
   let hashtags: string[] = [];
   let kicker = "";
   let agendaCredit = "";
+  let guideData: GuideReelData | undefined; // the guide told again as a reel (guide-reel.ts), made later where the voice is
   let animated = false; // slide 1 is an animated cover (rendered to a clip after the stills)
   let slideHandles: string[][] | undefined; // per-slide tags (guides)
   let storySlides: Slide[] = []; // animated stories (guides: one per night)
@@ -305,6 +307,12 @@ if (format && !tip) {
         }
       }
       coverNight.cover = true;
+      // The same guide as a reel, the day it goes out (reel-slot.ts): its nights and each headliner's own photo.
+      if (prepare || dry) {
+        const ns = await guideNights(items, details, slug).catch((e) => (console.warn(`  guide reel: ${(e as Error).message}`), []));
+        if (ns.length >= 3) guideData = { kind: weekend ? "weekend" : "week", label: w.label, total: items.length, nights: ns };
+        console.log(`  guide reel: ${ns.length ? ns.map((n) => `${n.day} ${n.headliner}`).join(", ") : "no night with its artist's photo"}${ns.length && ns.length < 3 ? " (too few: no reel)" : ""}`);
+      }
       if (coverPhoto) console.log(`  cover: ${coverNight.name} (${agendaCredit})`);
       const dates = Array.from({ length: Math.round((w.to.getTime() - w.from.getTime()) / 864e5) + 1 }, (_, i) => new Date(w.from.getTime() + i * 864e5).toISOString().slice(0, 10));
       const nights = dates.map((d) => [dayLabel(d), items.filter((e) => e.date === d)] as [string, WeekItem[]]).filter(([, xs]) => xs.length);
@@ -421,9 +429,12 @@ if (format && !tip) {
     }
     if (stories.length) console.log(`  ${stories.length} animated stories rendered`);
     fs.writeFileSync(path.join(outDir, "caption.txt"), fullCaption + "\n");
+    if (guideData) fs.writeFileSync(path.join(outDir, "guide-reel.json"), JSON.stringify(guideData, null, 2) + "\n");
     console.log(`${format}: rendered ${files.length} slide(s) → ${path.relative(process.cwd(), outDir)}${tags.length ? ` · tags ${tags.map((t) => "@" + t.username).join(" ")}` : ""}`);
     if (prepare) {
-      const article = { slug, kicker, headline, highlight: [], standfirst: body[0] ?? "", body, source: BRAND.name, sourceUrl: `https://www.instagram.com/${BRAND.handle.replace(/^@/, "")}/`, hashtags, issue, beat: "pt" as const, slot: format };
+      // The reel is made on another machine: its photos travel as hosted files. If hosting fails, no reel (the guide still goes out).
+      const guide = guideData && (await Promise.all(guideData.nights.map(async (n) => ({ ...n, photo: await hostImage(n.photo) }))).then((nights) => ({ ...guideData!, nights })).catch((e) => (console.warn(`  guide reel: photos not hosted (${(e as Error).message.slice(0, 80)})`), undefined)));
+      const article = { slug, kicker, headline, highlight: [], standfirst: body[0] ?? "", body, source: BRAND.name, sourceUrl: `https://www.instagram.com/${BRAND.handle.replace(/^@/, "")}/`, hashtags, issue, beat: "pt" as const, slot: format, ...(guide ? { guide } : {}) };
       await enqueue({ kind: (format === "tonight" || format === "week" ? "agenda" : format) as "agenda" | "poll", files, video, stories, slideHandles, caption: fullCaption, handles: tags.map((t) => t.username), article, posted: { id: `${format}-${day}`, url: `${BRAND.site}/news/${slug}/`, title: headline, headline, source: BRAND.name, slug } });
       syncQueue(slug);
     } else if (!dry) {

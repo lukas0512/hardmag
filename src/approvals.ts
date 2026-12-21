@@ -120,7 +120,8 @@ function previewText(i: QueueItem, note = "") {
   const record = i.release && !baked && i.kind !== "reel" ? `🎵 É um lançamento: ${i.release.artist} – ${i.release.title}. Para sair com esta música, toca em 📲 Publico eu.\n` : "";
   const voice = i.kind === "reel" ? `🎙️ Reel com narração (${i.spoken?.length ?? 0} falas) e batida própria\n` : "";
   const photo = i.photoOf ? `📸 Foto: ${i.photoOf}\n` : "";
-  const head = `${note ? note + "\n\n" : ""}📝 ${KIND[i.kind] ?? i.kind} · ${late ? "sai na próxima passagem" : `sai ${lisbon(i.at)}`}\n${baked ? `🎵 Música no vídeo: ${baked}\n` : ""}${record}${voice}${photo}${tags.length ? `🏷️ ${tags.length} marcações: ${tags.slice(0, 12).map((h) => "@" + h).join(" ")}${tags.length > 12 ? " …" : ""}\n` : ""}\n`;
+  const film = i.film ? `🎬 Vídeo no reel: ${i.film}\n` : "";
+  const head = `${note ? note + "\n\n" : ""}📝 ${KIND[i.kind] ?? i.kind} · ${late ? "sai na próxima passagem" : `sai ${lisbon(i.at)}`}\n${baked ? `🎵 Música no vídeo: ${baked}\n` : ""}${record}${voice}${photo}${film}${tags.length ? `🏷️ ${tags.length} marcações: ${tags.slice(0, 12).map((h) => "@" + h).join(" ")}${tags.length > 12 ? " …" : ""}\n` : ""}\n`;
   const foot = i.kind === "today"
     ? "\n\nSó stories, sem legenda: o texto acima é o resumo. Se não fizeres nada, saem à hora marcada."
     : `\n\nSe não fizeres nada, sai ${APPROVAL_HOLD_H > 0 ? `até ${APPROVAL_HOLD_H} h depois da hora marcada` : "à hora marcada"}. Para mudar a legenda, responde a esta mensagem.`;

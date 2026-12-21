@@ -1,5 +1,6 @@
 // The two reel slots of the schedule (queue.ts SLOT_TIMES):
-//   pt-reel  every day     the day's strongest story, told again as a narrated reel of about 30 seconds
+//   pt-reel  every day     the day's strongest story, told again as a narrated reel of about 30 seconds;
+//                          the day a guide goes out, the guide itself (this week / this weekend), night by night
 //   pt-week  Sundays       the week in club culture: the 5 stories that mattered, each with its own photo
 // A reel only retells posts that already passed the editor and the fact checks, with the photo that post
 // went out with: nothing new is claimed here, and no story is shown under another story's picture.
@@ -12,6 +13,8 @@ import { hostImage } from "./publish.ts";
 import { downloadImage } from "./fetch.ts";
 import { storyExtras } from "./cover.ts";
 import { makeReel, type ReelPost } from "./reel.ts";
+import { guideReel } from "./guide-reel.ts";
+import { findFootage } from "./clips.ts";
 import { closeRenderer } from "./render.ts";
 import { writeRoundup, outletCount, REEL_SIGN_OFF } from "./write.ts";
 import { loadState } from "./state.ts";
@@ -43,7 +46,10 @@ function empty(q: QueueItem[], day: string, slot: string, why: string) {
   console.log(`reel: nothing to make (${why})`);
 }
 
-async function enqueueReel(day: string, slot: string, made: Awaited<ReturnType<typeof makeReel>>, o: { headline: string; caption: string; handles: string[]; article: QueueItem["article"]; id: string; photoOf?: string }, withInstagram: boolean) {
+// Whose film it is goes in the caption too (a free licence asks for it, and so does good manners).
+const filmCredit = (made: Awaited<ReturnType<typeof makeReel>>) => (made.film.length ? `\n\n🎥 ${[...new Set(made.film.map((f) => f.credit.replace(/^Film: /, "")))].join(" · ")}` : "");
+
+async function enqueueReel(day: string, slot: string, made: Awaited<ReturnType<typeof makeReel>>, o: { film?: string; headline: string; caption: string; handles: string[]; article: QueueItem["article"]; id: string; photoOf?: string }, withInstagram: boolean) {
   if (!made.video) throw new Error("the reel has no video (ffmpeg missing?)");
   if (made.sound !== "narrated") throw new Error("the reel has no narration: not publishing it without its voice");
   const cover = await hostImage(made.still);
@@ -52,7 +58,7 @@ async function enqueueReel(day: string, slot: string, made: Awaited<ReturnType<t
     key: `${day}-${slot}`, day, slot, at: slotTime(day, slot).toISOString(), status: "ready", preparedAt: new Date().toISOString(),
     headline: o.headline, kind: "reel", urls: [cover], videoUrl, caption: o.caption, handles: o.handles, article: o.article,
     posted: { id: o.id, url: o.article.sourceUrl, title: o.headline, headline: o.headline, source: BRAND.name, slug: o.article.slug },
-    checks: [], photoOf: o.photoOf, spoken: made.spoken,
+    checks: [], photoOf: o.photoOf, spoken: made.spoken, film: o.film,
   };
   try {
     item.checks = await validate(item, withInstagram);
@@ -90,6 +96,23 @@ export async function prepareReelSlot(day: string, slot: string, dry = false) {
   const outDir = path.join(PATHS.out, `${day}-${slot}`);
 
   if (slot === "pt-reel") {
+    // The day a guide goes out (Monday "This week", Friday for Thursday night's "This weekend") the reel is the
+    // guide: its nights, each over its own artist's photo (guide-reel.ts). If it cannot be made, the day's story.
+    const guide = q.filter((i) => i.kind === "agenda" && i.article?.guide && ["ready", "posted", "manual"].includes(i.status) && at - Date.parse(i.at) < 26 * 36e5 && Date.parse(i.at) < at && !told.has(`reel-${i.article.slug}`)).pop();
+    if (guide) {
+      try {
+        const g = guide.article.guide!;
+        console.log(`reel of the day: the guide (${guide.headline}), ${g.nights.length} nights`);
+        const made = await guideReel(g, { day, outDir, issue: guide.article.issue, hashtags: guide.article.hashtags });
+        await closeRenderer();
+        console.log(`  voice:\n    ${made.spoken.join("\n    ")}`);
+        if (dry) return console.log(`  dry run: ${made.video}`);
+        await enqueueReel(day, slot, made, { headline: made.headline, caption: made.caption, handles: made.handles, article: { ...guide.article, guide: undefined, slug: made.slug, slot }, id: `reel-${guide.article.slug}`, photoOf: `${g.nights.length} nights, each with its own headliner's photo (${[...new Set(g.nights.map((n) => n.credit))].join("; ")})` }, withInstagram);
+        return;
+      } catch (e) {
+        console.warn(`  guide reel not made (${(e as Error).message.slice(0, 160)}): the day's story instead`);
+      }
+    }
     // The last day's posts: published in the 26 h before the reel's time.
     const pool = q.filter(usable).filter((i) => at - Date.parse(i.at) < 26 * 36e5 && Date.parse(i.at) < at).filter((i) => !told.has(`reel-${i.article.slug}`)).sort((a, b) => strength(b) - strength(a));
     const pick = pool.find((i) => i.kind !== "spotlight" && (i.article.heat ?? 5) >= REEL_MIN_HEAT) ?? pool.find((i) => i.kind === "spotlight");
@@ -100,13 +123,14 @@ export async function prepareReelSlot(day: string, slot: string, dry = false) {
     if (!photo) return empty(q, day, slot, "the story's photo could not be fetched");
     const post: ReelPost = { slug: a.slug, kicker: a.kicker, headline: a.headline, highlight: a.highlight ?? [], body: a.body, points: a.points, take: takeOf(pick), issue: a.issue, source: a.source };
     const extras = await storyExtras({ slug: a.slug, sourceUrl: a.sourceUrl, subjects: a.highlight ?? [], main: photo });
-    const made = await makeReel({ post, photo, extras, outDir });
+    const footage = await findFootage(a.highlight ?? []);
+    const made = await makeReel({ post, photo, extras, footage, outDir });
     await closeRenderer();
     console.log(`  voice:\n    ${made.spoken.join("\n    ")}`);
     if (dry) return console.log(`  dry run: ${made.video}`);
     // Its own opening line: the caption of a post is how we recognise that post on Instagram (handoff.ts).
-    const caption = `The story in ${Math.round(made.secs / 5) * 5} seconds, sound on.\n\n${pick.caption}`.slice(0, 2200);
-    await enqueueReel(day, slot, made, { headline: a.headline, caption, handles: pick.handles, article: { ...a, slot }, id: `reel-${a.slug}`, photoOf: [pick.photoOf, extras.length ? `+ ${extras.length} more photo${extras.length > 1 ? "s" : ""} of the same story` : ""].filter(Boolean).join(" ") || undefined }, withInstagram);
+    const caption = `The story in ${Math.round(made.secs / 5) * 5} seconds, sound on.\n\n${pick.caption}${filmCredit(made)}`.slice(0, 2200);
+    await enqueueReel(day, slot, made, { film: made.film.map((f) => f.why).join("; ") || undefined, headline: a.headline, caption, handles: pick.handles, article: { ...a, slot }, id: `reel-${a.slug}`, photoOf: [pick.photoOf, extras.length ? `+ ${extras.length} more photo${extras.length > 1 ? "s" : ""} of the same story` : ""].filter(Boolean).join(" ") || undefined }, withInstagram);
     return;
   }
 
@@ -136,15 +160,17 @@ export async function prepareReelSlot(day: string, slot: string, dry = false) {
   };
   const issue = loadState().posted.length + 1;
   const post: ReelPost = { slug, kicker: `The week · ${span}`, headline: "The week in club culture", highlight: ["club culture"], body: rows.map((x) => x.s.line), issue };
-  const made = await makeReel({ post, photos: rows.map((x) => x.photo), clips: rows.map((x) => x.item.article.headline), outDir, script, label: "Weekly" });
+  // Film per story: only from our own library here (asking Commons about ten names would take minutes).
+  const footages = await Promise.all(rows.map((x) => findFootage(x.item.article.highlight ?? [], false)));
+  const made = await makeReel({ post, footages, photos: rows.map((x) => x.photo), clips: rows.map((x) => x.item.article.headline), outDir, script, label: "Weekly" });
   await closeRenderer();
   console.log(`  voice:\n    ${made.spoken.join("\n    ")}`);
   if (dry) return console.log(`  dry run: ${made.video}`);
   const handles = [...new Set(rows.flatMap((x) => x.item.handles))].slice(0, 8);
   const tags = [...new Set(rows.flatMap((x) => x.item.article.hashtags))].slice(0, 6);
-  const caption = `The week in club culture, ${span}. Sound on.\n\n${rows.map((x, n) => `${n + 1}. ${x.item.article.headline}`).join("\n")}${handles.length ? `\n\n${handles.map((h) => `@${h}`).join(" ")}` : ""}\n\nEvery story in full → ${BRAND.site.replace(/^https?:\/\//, "").replace(/\/$/, "")} (link in bio)\n\n${tags.map((t) => `#${t}`).join(" ")}`;
+  const caption = `The week in club culture, ${span}. Sound on.\n\n${rows.map((x, n) => `${n + 1}. ${x.item.article.headline}`).join("\n")}${handles.length ? `\n\n${handles.map((h) => `@${h}`).join(" ")}` : ""}\n\nEvery story in full → ${BRAND.site.replace(/^https?:\/\//, "").replace(/\/$/, "")} (link in bio)${filmCredit(made)}\n\n${tags.map((t) => `#${t}`).join(" ")}`;
   await enqueueReel(day, slot, made, {
-    headline: `The week in club culture, ${span}`, caption, handles: [],
+    film: made.film.map((f) => f.why).join("; ") || undefined, headline: `The week in club culture, ${span}`, caption, handles: [],
     article: { slug, kicker: "THE WEEK", headline: "The week in club culture", highlight: ["club culture"], standfirst: rows.map((x) => x.item.article.headline).join(" · "), body: rows.map((x) => x.s.say), source: BRAND.name, sourceUrl: BRAND.site, image: rows[0].item.article.image, hashtags: tags, issue, slot },
     id: `week-${day}`, photoOf: `${rows.length} stories, each with the photo its own post went out with`,
   }, withInstagram);

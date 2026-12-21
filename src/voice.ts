@@ -103,6 +103,12 @@ function storytellerPython(): string {
   return py;
 }
 
+// The storyteller's Python, when it is already installed (depth.ts borrows it; it never installs it).
+export function readyPython(): string | undefined {
+  const py = path.join(DIR2, ".venv", "bin", "python"), ready = path.join(DIR2, "ready");
+  return fs.existsSync(py) && fs.existsSync(ready) ? py : undefined;
+}
+
 function seconds(file: string): number {
   const r = spawnSync("ffprobe", ["-v", "error", "-show_entries", "format=duration", "-of", "csv=p=0", file], { encoding: "utf8" });
   return Number(r.stdout.trim()) || 0;
@@ -141,11 +147,28 @@ function speakStoryteller(lines: { text: string; feel?: number }[], dir: string,
     return { text: job.lines[i].text, file, secs: seconds(file), engine: "storyteller" as const };
   });
 }
+// A reel made again with the same words (a new clip, a new photo) keeps its recording: the note next to
+// the clips says what was said and how, and a take is only used again when nothing of that changed.
+const noteOf = (dir: string, name: string) => path.join(dir, `${name}-said.json`);
+const asked = (lines: Line[], voice: string, speed: number) => JSON.stringify(lines.map((l) => (typeof l === "string" ? { text: sayable(l) } : { text: sayable(l.text), feel: l.feel, voice: l.voice ?? voice, speed: l.speed ?? speed })));
+function keep(dir: string, name: string, key: string, said: Spoken[]): Spoken[] {
+  fs.writeFileSync(noteOf(dir, name), JSON.stringify({ key, said }, null, 1) + "\n");
+  return said;
+}
+
 export async function speak(lines: Line[], dir: string, name: string, voice = VOICE, speed = VOICE_SPEED): Promise<Spoken[]> {
   fs.mkdirSync(dir, { recursive: true });
+  const key = asked(lines, voice, speed);
+  try {
+    const note = JSON.parse(fs.readFileSync(noteOf(dir, name), "utf8")) as { key: string; said: Spoken[] };
+    if (note.key === key && note.said.length === lines.length && note.said.every((x) => fs.existsSync(x.file)) && (ENGINE !== "storyteller" || note.said[0]?.engine === "storyteller")) {
+      console.log("  [voice] same words as the last time: keeping that recording");
+      return note.said;
+    }
+  } catch {}
   if (ENGINE === "storyteller") {
     try {
-      return speakStoryteller(lines.map((l) => (typeof l === "string" ? { text: l } : l)), dir, name);
+      return keep(dir, name, key, speakStoryteller(lines.map((l) => (typeof l === "string" ? { text: l } : l)), dir, name));
     } catch (e) {
       console.warn(`  [voice] the storyteller voice is out (${(e as Error).message.slice(0, 240)}): using the plain voice for this reel`);
     }
@@ -161,7 +184,7 @@ export async function speak(lines: Line[], dir: string, name: string, voice = VO
     fs.writeFileSync(file, buf);
     out.push({ text, file, secs: (buf.length - 44) / 2 / a.sampling_rate, engine: "plain" });
   }
-  return out;
+  return keep(dir, name, key, out);
 }
 
 /** The narration over the reel's own loop: each line starts at its second; the loop ducks under the voice.

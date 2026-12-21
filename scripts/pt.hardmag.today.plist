@@ -4,7 +4,7 @@
 <dict>
   <key>Label</key><string>pt.hardmag.today</string>
   <key>ProgramArguments</key>
-  <array><string>/bin/zsh</string><string>/Users/lukasgalhardo/HardMag/scripts/guides-local.sh</string><string>today</string></array>
+  <array><string>/bin/bash</string><string>/Users/lukasgalhardo/HardMag/scripts/guides-local.sh</string><string>today</string></array>
   <key>StartCalendarInterval</key>
   <dict><key>Hour</key><integer>14</integer><key>Minute</key><integer>15</integer></dict>
   <key>StandardOutPath</key><string>/Users/lukasgalhardo/Library/Logs/hardmag-today.log</string>
