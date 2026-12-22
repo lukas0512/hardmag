@@ -1,36 +1,10 @@
 # HARDMAG: fila de posts
 
-Atualizado terça, 22/12, 17:32 (hora de Lisboa). Cada post é escrito, revisado pelo editor-chefe, renderizado e testado na API do Instagram até 2 dias antes do horário. No horário, só é publicado.
+Atualizado terça, 22/12, 18:06 (hora de Lisboa). Cada post é escrito, revisado pelo editor-chefe, renderizado e testado na API do Instagram até 2 dias antes do horário. No horário, só é publicado.
 
-**Prontos:** 3 · **Horários ainda sem post (próximas 24 h):** quarta, 23/12, 08:57 Notícias PT, quarta, 23/12, 11:56 Almoço, quarta, 23/12, 15:11 Artistas, quarta, 23/12, 17:36 undefined, quarta, 23/12, 19:28 Cena, quarta, 23/12, 22:19 Noite
+**Prontos:** 2 · **Horários ainda sem post (próximas 24 h):** quarta, 23/12, 08:57 Notícias PT, quarta, 23/12, 11:56 Almoço, quarta, 23/12, 15:11 Artistas, quarta, 23/12, 17:36 undefined, quarta, 23/12, 19:28 Cena, quarta, 23/12, 22:19 Noite
 
 ## Próximos
-### terça, 22/12, 17:58 · pt-reel · ✅ pronto
-**Berlin drug tests find NEP sold as mephedrone** (reel)
-
-<img src="https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-12-22/2026-12-21-berlin-drug-tests-find-nep-sold-as-mephedrone-reel.jpg" width="260">
-
-<details><summary>Legenda</summary>
-
-```
-The story in 35 seconds, sound on.
-
-One October sample sold as mephedrone in Berlin was 96% NEP, with no mephedrone at all.
-
-Berlin's drug checking project flagged nearly half of 1,858 samples tested January–November 2026. NEP works at much lower doses, so dosing it like mephedrone risks overdose, and poisonings have already been reported from clubs and counselling sessions.
-
-Our take: When mephedrone can secretly be NEP, dosing out of habit is a gamble on any dancefloor, Lisbon and Porto included.
-
-Full story → hardmag.pt (link in bio)
-
-Source and photo: FAZEmag
-
-#drugchecking #harmreduction #berlin #clubculture #techno #nightlife
-```
-</details>
-
-Verificado: reel online (11.6 MB), cover online, caption ok (639 chars) · narration: 6 lines · Instagram accepted the reel
-
 ### terça, 22/12, 20:05 · Cena · ✅ pronto
 **Front row or back of the room?** (poll)
 
@@ -79,6 +53,32 @@ Verificado: caption ok (511 chars, 6 hashtags, 0 mentions) · 5 slide(s) online 
 
 
 ## Recentes
+### terça, 22/12, 17:58 · pt-reel · 📤 publicado
+**Berlin drug tests find NEP sold as mephedrone** (reel)
+
+<img src="https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-12-22/2026-12-21-berlin-drug-tests-find-nep-sold-as-mephedrone-reel.jpg" width="260">
+
+<details><summary>Legenda</summary>
+
+```
+The story in 35 seconds, sound on.
+
+One October sample sold as mephedrone in Berlin was 96% NEP, with no mephedrone at all.
+
+Berlin's drug checking project flagged nearly half of 1,858 samples tested January–November 2026. NEP works at much lower doses, so dosing it like mephedrone risks overdose, and poisonings have already been reported from clubs and counselling sessions.
+
+Our take: When mephedrone can secretly be NEP, dosing out of habit is a gamble on any dancefloor, Lisbon and Porto included.
+
+Full story → hardmag.pt (link in bio)
+
+Source and photo: FAZEmag
+
+#drugchecking #harmreduction #berlin #clubculture #techno #nightlife
+```
+</details>
+
+Verificado: reel online (11.6 MB), cover online, caption ok (639 chars) · narration: 6 lines · Instagram accepted the reel · [ver no Instagram](https://www.instagram.com/hardmag.news/)
+
 ### terça, 22/12, 15:01 · Artistas · 📤 publicado
 **Robert Henke brings lasers to Culturgest** (news)
 
@@ -248,67 +248,4 @@ Source and photo: Rave Jungle
 </details>
 
 Verificado: caption ok (599 chars, 6 hashtags, 1 mentions) · 5 slide(s) online · video online · story online · website article ok · Instagram accepted the post (with motion cover) · Instagram accepted the story · [ver no Instagram](https://www.instagram.com/hardmag.news/)
-
-### segunda, 21/12, 12:23 · Almoço · 📤 publicado
-**This week in Lisbon & Porto, 21–27 Dec** (agenda)
-
-<img src="https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-12-20/2026-12-21-this-week-lisbon-porto-1.jpg" width="260"> <img src="https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-12-20/2026-12-21-this-week-lisbon-porto-2.jpg" width="130"> <img src="https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-12-20/2026-12-21-this-week-lisbon-porto-3.jpg" width="130"> <img src="https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-12-20/2026-12-21-this-week-lisbon-porto-4.jpg" width="130"> <img src="https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-12-20/2026-12-21-this-week-lisbon-porto-5.jpg" width="130"> <img src="https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-12-20/2026-12-21-this-week-lisbon-porto-6.jpg" width="130"> <img src="https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-12-20/2026-12-21-this-week-lisbon-porto-7.jpg" width="130"> <img src="https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-12-20/2026-12-21-this-week-lisbon-porto-8.jpg" width="130"> <img src="https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-12-20/2026-12-21-this-week-lisbon-porto-9.jpg" width="130">
-
-<details><summary>Legenda</summary>
-
-```
-Forget the leftovers. The best gifts this week come with a booth. On Boxing Day, Helena Hauff tops a Lux Frágil bill with Horse Meat Disco upstairs. DVS1 plays all night at Gare Porto for 500 people on Christmas night. Boiler takes KØMPLEX bouncy for €8.
-
-On the cover: DVS1, FRI 25 at Gare Porto (DVS1 (all night)).
-
-TUE 22
-LISBON
-23:00 · ZEF @ MöTAO @noise.sessions
-
-WED 23
-PORTO
-23:59 · Pedro Tabuada @ Era Uma Vez no Porto @r4w.pt @Justcallmetabu
-
-THU 24
-PORTO
-00:00 · Pedro Tabuada @ Era Uma Vez no Porto @r4w.pt @Justcallmetabu
-
-FRI 25
-LISBON
-18:00 · Inércia Entre Amigos @ Collect LX Factory @collect_lxfactory
-late · Sama' Abdulhadi @ Lux Frágil
-05:00 · Johan @ Harbour Music Shelter
-PORTO
-★ 23:00 · DVS1 @ Gare Porto @gareporto @dvs1hush
-23:59 · Onlynumbers @ GATE 13 @gate13.pt
-23:59 · XipNoize @ Maria Pistolas
-
-SAT 26
-LISBON
-22:00 · Snts @ Ministerium
-★ 23:45 · Gaddam @ KØMPLEX @komplexlisbon @gaddam.mode
-23:45 · Byred @ Prior Velho
-23:59 · Sandro Martins @ Núcleo club
-★ late · Helena Hauff @ Lux Frágil @luxfragil
-PORTO
-23:00 · Sama' Abdulhadi @ Switch
-
-SUN 27
-LISBON
-15:00 · Clara Cuvé @ 8 Marvila
-16:00 · Sphazm @ Carmo Rooftop
-23:59 · Cruz @ Harbour Music Shelter
-
-★ = our picks.
-
-Tickets on Shotgun.
-📸 Celina Dzyacky, CC BY-SA 4.0, via Wikimedia Commons
-
-@luxfragil @gareporto @komplexlisbon
-
-#hardmag #lisbon #porto #lisbontechno #portotechno #housemusic
-```
-</details>
-
-Verificado: caption ok (1376 chars, 6 hashtags, 15 mentions) · 9 slide(s) online · story online · 6 animated stories online · website article ok · [ver no Instagram](https://www.instagram.com/hardmag.news/)
 

@@ -6076,7 +6076,7 @@
     "day": "2026-12-22",
     "slot": "pt-reel",
     "at": "2026-12-22T17:58:00.000Z",
-    "status": "ready",
+    "status": "posted",
     "preparedAt": "2026-12-22T15:12:49.416Z",
     "headline": "Berlin drug tests find NEP sold as mephedrone",
     "kind": "reel",
@@ -6162,7 +6162,9 @@
     "previewMsgId": 808,
     "previewFor": "2026-12-22T15:12:49.416Z",
     "previewAt": "2026-12-22T15:13:31.676Z",
-    "board": "new"
+    "board": "new",
+    "igMediaId": "17901473352414331",
+    "publishedAt": "2026-12-22T18:06:32.070Z"
   },
   {
     "key": "2026-12-22-pt-night",
