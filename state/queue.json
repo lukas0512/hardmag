@@ -6186,86 +6186,87 @@
     "slot": "pt-artists",
     "at": "2026-12-22T15:01:00.000Z",
     "status": "ready",
-    "preparedAt": "2026-12-22T07:15:06.985Z",
-    "headline": "Native Instruments says customer data copied",
+    "preparedAt": "2026-12-22T10:10:22.142Z",
+    "headline": "Robert Henke brings lasers to Culturgest",
     "kind": "news",
     "urls": [
-      "https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-12-22/2026-12-22-native-instruments-says-customer-data-copied-1.jpg",
-      "https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-12-22/2026-12-22-native-instruments-says-customer-data-copied-2.jpg",
-      "https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-12-22/2026-12-22-native-instruments-says-customer-data-copied-3.jpg",
-      "https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-12-22/2026-12-22-native-instruments-says-customer-data-copied-4.jpg"
+      "https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-12-22/2026-12-22-robert-henke-brings-lasers-to-culturgest-1.jpg",
+      "https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-12-22/2026-12-22-robert-henke-brings-lasers-to-culturgest-2.jpg",
+      "https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-12-22/2026-12-22-robert-henke-brings-lasers-to-culturgest-3.jpg",
+      "https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-12-22/2026-12-22-robert-henke-brings-lasers-to-culturgest-4.jpg",
+      "https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-12-22/2026-12-22-robert-henke-brings-lasers-to-culturgest-5.jpg"
     ],
-    "videoUrl": "https://cdn.jsdelivr.net/gh/lukas0512/hardmag@media/media/2026-12-22/2026-12-22-native-instruments-says-customer-data-copied-1.mp4",
-    "storyUrl": "https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-12-22/2026-12-22-native-instruments-says-customer-data-copied-story.jpg",
-    "caption": "Got an unexpected email about your Native Instruments account? Treat it with care.\n\nNative Instruments says a related party's access credential was used on 1 December to copy customer account data, but it hasn't detailed what was taken. NI says passwords, login credentials and detailed payment info were not included.\n\nOur take: The leak itself sounds contained, but vague answers about what was copied won't help NI rebuild trust after a turbulent year.\n\nFull story → hardmag.pt (link in bio)\n\nSource and photo: MusicTech\n\n#nativeinstruments #musicproduction #producers #studiogear #datasecurity",
+    "storyUrl": "https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-12-22/2026-12-22-robert-henke-brings-lasers-to-culturgest-story.jpg",
+    "caption": "Lasers, Dolby Atmos and a telescope's first light in one Lisbon room.\n\nRobert Henke presents 'The First Light' at Culturgest on 14 May 2027, part of a first-half programme that also includes Drumming GP, Sarah Davachi and Sam Slater.\n\nOur take: Early 2027's sharpest electronic night in Lisbon might be in a concert hall, not a club.\n\nFull story → hardmag.pt (link in bio)\n\nSource and photo: Rimas e Batidas\n\n#roberthenke #culturgest #lisbon #electronicmusic #audiovisual #stevereich",
     "handles": [],
     "article": {
-      "slug": "2026-12-22-native-instruments-says-customer-data-copied",
-      "kicker": "GEAR",
-      "headline": "Native Instruments says customer data copied",
+      "slug": "2026-12-22-robert-henke-brings-lasers-to-culturgest",
+      "kicker": "NEWS",
+      "headline": "Robert Henke brings lasers to Culturgest",
       "highlight": [
-        "Native Instruments"
+        "Robert Henke"
       ],
-      "standfirst": "Native Instruments says a related party's credential was used on 1 December to copy limited customer account data.",
+      "standfirst": "On 14 May 2027, Robert Henke presents 'The First Light' at Lisbon's Culturgest, pairing a laser system with spatialised Dolby Atmos sound.",
       "body": [
-        "Native Instruments has disclosed a \"data incident\" in which some customer account information was copied from its systems without authorisation. The company is telling customers to treat any unexpected messages about their accounts with care.",
-        "According to a blog post on NI's website, the breach happened on 1 December 2026. An access credential belonging to a related party was used to copy what NI calls \"a limited set of customer account information\". NI says it is informing potentially affected customers by email. It hasn't said exactly what was copied, only that this depends on the account type.",
-        "NI says that, based on its investigation, the copied data did not include detailed sensitive payment or banking information, passwords, login credentials or any special category data under Article 9 of the GDPR. It also says no Native Instruments accounts were accessed, products and licences are unaffected, and subscriptions and billing are running as normal.",
-        "The company says it has found where the copied data is held and has formally asked for it to be deleted. It is still checking that the deletion has actually happened. It says it is making changes so this \"cannot happen again\" and has no reason to believe the data has been or will be misused. If you have concerns, NI asks you to write to data-protection@native-instruments.com.",
-        "The incident caps a turbulent year for the company. inMusic acquired NI in May. In July, inside reports said around 100 NI employees had been laid off, and in August it was reported that inMusic had shut down Native Instruments UK, which the company described as simplifying its organisational and legal structure. NI has kept releasing products in recent months, including the Maschine 3.7 update, Massive XL and the Vertikal piano emulation made with Galaxy Instruments."
+        "Robert Henke is coming to Lisbon with lasers. On 14 May 2027 he presents 'The First Light' at Culturgest, a piece that pairs a laser system with spatialised Dolby Atmos sound.",
+        "The work takes its idea from a telescope capturing cosmic light for the first time: light from deep space, turned into beams and sound in a Lisbon room. It is one of the highlights of the music programme Culturgest has unveiled for the first half of 2027.",
+        "Henke is not alone on the bill. On 3 April, Drumming GP play works by Steve Reich to mark the composer's 90th birthday. On 16 April, Sarah Davachi brings 'The Will of Tongues' to the venue.",
+        "On 26 May, Sam Slater presents 'Lunng', less than two weeks after Henke's laser piece.",
+        "The announcement lists no ticket prices for these dates. The only price detail it gives is free entry to the programme's 13 February concert.",
+        "None of this is a club night. But for anyone in Lisbon who cares where electronic sound, light and space meet, those four dates between April and May are worth putting in the calendar now."
       ],
-      "source": "MusicTech",
-      "sourceUrl": "https://musictech.com/news/gear/native-instruments-data-incident-december-2026/",
-      "image": "https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-12-22/2026-12-22-native-instruments-says-customer-data-copied-photo1.jpg",
+      "source": "Rimas e Batidas",
+      "sourceUrl": "https://www.rimasebatidas.pt/drumming-gp-sarah-davachi-e-robert-henke-na-nova-temporada-da-culturgest/",
       "hashtags": [
-        "nativeinstruments",
-        "musicproduction",
-        "producers",
-        "studiogear",
-        "datasecurity"
+        "roberthenke",
+        "culturgest",
+        "lisbon",
+        "electronicmusic",
+        "audiovisual",
+        "stevereich"
       ],
-      "issue": 150,
+      "issue": 151,
       "points": [
         {
-          "title": "Watch your inbox",
-          "text": "NI urges you to treat unexpected messages about your account with care. Questions go to data-protection@native-instruments.com."
+          "title": "Reich at 90",
+          "text": "Drumming GP play Steve Reich works on 3 April to mark his 90th birthday."
         },
         {
-          "title": "A year of upheaval",
-          "text": "inMusic bought NI in May. Around 100 NI staff were reportedly laid off in July, and NI UK was reportedly shut down in August."
+          "title": "Sarah Davachi",
+          "text": "Sarah Davachi presents 'The Will of Tongues' at Culturgest on 16 April."
+        },
+        {
+          "title": "Sam Slater",
+          "text": "Sam Slater brings 'Lunng' on 26 May, less than two weeks after Henke's laser piece."
         }
       ],
-      "beat": "tech",
-      "heat": 5,
+      "beat": "pt",
+      "heat": 4,
       "quality": {
-        "interest": 6,
+        "interest": 7,
         "accuracy": 10,
         "hook": 7
       },
       "slot": "pt-artists"
     },
     "posted": {
-      "id": "bb57abd2c2db",
-      "url": "https://musictech.com/news/gear/native-instruments-data-incident-december-2026/",
-      "title": "Native Instruments suffers “data incident”, urges customers to to treat unexpected messages about their account “with care”",
-      "headline": "Native Instruments says customer data copied",
-      "source": "MusicTech",
-      "slug": "2026-12-22-native-instruments-says-customer-data-copied"
+      "id": "1f67b40790d7",
+      "url": "https://www.rimasebatidas.pt/drumming-gp-sarah-davachi-e-robert-henke-na-nova-temporada-da-culturgest/",
+      "title": "Drumming GP, Sarah Davachi e Robert Henke na nova temporada da Culturgest",
+      "headline": "Robert Henke brings lasers to Culturgest",
+      "source": "Rimas e Batidas",
+      "slug": "2026-12-22-robert-henke-brings-lasers-to-culturgest"
     },
-    "storyAt": "2026-12-21T15:18:02.000Z",
-    "photoOf": "Native Instruments (the source's own photo for this story, file names Native Instruments)",
+    "storyAt": "2026-12-22T08:36:33.000Z",
+    "photoOf": "no photo: type-only cover",
     "checks": [
-      "caption ok (597 chars, 5 hashtags, 0 mentions)",
-      "4 slide(s) online",
-      "video online",
+      "caption ok (483 chars, 6 hashtags, 0 mentions)",
+      "5 slide(s) online",
       "story online",
       "website article ok",
-      "Instagram accepted the post (with motion cover)",
+      "Instagram accepted the post",
       "Instagram accepted the story"
     ],
-    "previewMsgId": 795,
-    "previewFor": "2026-12-22T07:15:06.985Z",
-    "previewAt": "2026-12-22T07:16:06.120Z",
-    "board": "new"
+    "replaces": 795
   }
 ]
