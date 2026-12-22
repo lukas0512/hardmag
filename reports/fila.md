@@ -1,11 +1,34 @@
 # HARDMAG: fila de posts
 
-Atualizado segunda, 21/12, 22:46 (hora de Lisboa). Cada post é escrito, revisado pelo editor-chefe, renderizado e testado na API do Instagram até 2 dias antes do horário. No horário, só é publicado.
+Atualizado terça, 22/12, 00:58 (hora de Lisboa). Cada post é escrito, revisado pelo editor-chefe, renderizado e testado na API do Instagram até 2 dias antes do horário. No horário, só é publicado.
 
-**Prontos:** 0 · **Horários ainda sem post (próximas 24 h):** terça, 22/12, 08:38 Notícias PT, terça, 22/12, 12:30 Almoço, terça, 22/12, 15:01 Artistas, terça, 22/12, 17:58 undefined, terça, 22/12, 20:05 Cena, terça, 22/12, 22:25 Noite
+**Prontos:** 1 · **Horários ainda sem post (próximas 24 h):** terça, 22/12, 12:30 Almoço, terça, 22/12, 15:01 Artistas, terça, 22/12, 17:58 undefined, terça, 22/12, 20:05 Cena, terça, 22/12, 22:25 Noite, quarta, 23/12, 08:57 Notícias PT, quarta, 23/12, 11:56 Almoço, quarta, 23/12, 15:11 Artistas, quarta, 23/12, 17:36 undefined, quarta, 23/12, 19:28 Cena, quarta, 23/12, 22:19 Noite
 
 ## Próximos
-_Nada na fila agora._
+### terça, 22/12, 08:38 · Notícias PT · ✅ pronto
+**Paganotto goes full psy on Cute But Psycho** (news)
+
+<img src="https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-12-22/2026-12-22-paganotto-goes-full-psy-on-cute-but-psycho-1.jpg" width="260"> <img src="https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-12-22/2026-12-22-paganotto-goes-full-psy-on-cute-but-psycho-2.jpg" width="130"> <img src="https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-12-22/2026-12-22-paganotto-goes-full-psy-on-cute-but-psycho-3.jpg" width="130"> <img src="https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-12-22/2026-12-22-paganotto-goes-full-psy-on-cute-but-psycho-4.jpg" width="130">
+
+<details><summary>Legenda</summary>
+
+```
+"Psy Mama is back": @indirapaganotto's title track goes straight hi-tech psytrance.
+
+Her new four-track EP Cute But Psycho returns to the psychedelic roots of her sound. Wild Heart brings in flamenco and Spanish vocals, and Kiss My Ass Cowboy turns heartbreak defiant, with a video built on love, betrayal and revenge.
+
+Our take: Floors already mixing techno and psy will get this instantly; the faster closer is the one to watch.
+
+Full story → hardmag.pt (link in bio)
+
+Source and photo: Rave Jungle
+
+#indirapaganotto #cutebutpsycho #psytrance #psytechno #techno
+```
+</details>
+
+Verificado: caption ok (563 chars, 5 hashtags, 1 mentions) · 4 slide(s) online · video online · story online · website article ok · Instagram accepted the post (with motion cover) · Instagram accepted the story
+
 
 ## Recentes
 ### segunda, 21/12, 22:31 · Noite · 📤 publicado
