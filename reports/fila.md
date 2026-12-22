@@ -1,10 +1,36 @@
 # HARDMAG: fila de posts
 
-Atualizado terça, 22/12, 15:06 (hora de Lisboa). Cada post é escrito, revisado pelo editor-chefe, renderizado e testado na API do Instagram até 2 dias antes do horário. No horário, só é publicado.
+Atualizado terça, 22/12, 15:13 (hora de Lisboa). Cada post é escrito, revisado pelo editor-chefe, renderizado e testado na API do Instagram até 2 dias antes do horário. No horário, só é publicado.
 
-**Prontos:** 2 · **Horários ainda sem post (próximas 24 h):** terça, 22/12, 17:58 undefined, quarta, 23/12, 08:57 Notícias PT, quarta, 23/12, 11:56 Almoço, quarta, 23/12, 15:11 Artistas, quarta, 23/12, 17:36 undefined, quarta, 23/12, 19:28 Cena, quarta, 23/12, 22:19 Noite
+**Prontos:** 3 · **Horários ainda sem post (próximas 24 h):** quarta, 23/12, 08:57 Notícias PT, quarta, 23/12, 11:56 Almoço, quarta, 23/12, 15:11 Artistas, quarta, 23/12, 17:36 undefined, quarta, 23/12, 19:28 Cena, quarta, 23/12, 22:19 Noite
 
 ## Próximos
+### terça, 22/12, 17:58 · pt-reel · ✅ pronto
+**Berlin drug tests find NEP sold as mephedrone** (reel)
+
+<img src="https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-12-22/2026-12-21-berlin-drug-tests-find-nep-sold-as-mephedrone-reel.jpg" width="260">
+
+<details><summary>Legenda</summary>
+
+```
+The story in 35 seconds, sound on.
+
+One October sample sold as mephedrone in Berlin was 96% NEP, with no mephedrone at all.
+
+Berlin's drug checking project flagged nearly half of 1,858 samples tested January–November 2026. NEP works at much lower doses, so dosing it like mephedrone risks overdose, and poisonings have already been reported from clubs and counselling sessions.
+
+Our take: When mephedrone can secretly be NEP, dosing out of habit is a gamble on any dancefloor, Lisbon and Porto included.
+
+Full story → hardmag.pt (link in bio)
+
+Source and photo: FAZEmag
+
+#drugchecking #harmreduction #berlin #clubculture #techno #nightlife
+```
+</details>
+
+Verificado: reel online (11.6 MB), cover online, caption ok (639 chars) · narration: 6 lines · Instagram accepted the reel
+
 ### terça, 22/12, 20:05 · Cena · ✅ pronto
 **Front row or back of the room?** (poll)
 
