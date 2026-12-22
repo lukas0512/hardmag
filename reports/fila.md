@@ -1,8 +1,8 @@
 # HARDMAG: fila de posts
 
-Atualizado terça, 22/12, 10:11 (hora de Lisboa). Cada post é escrito, revisado pelo editor-chefe, renderizado e testado na API do Instagram até 2 dias antes do horário. No horário, só é publicado.
+Atualizado terça, 22/12, 12:06 (hora de Lisboa). Cada post é escrito, revisado pelo editor-chefe, renderizado e testado na API do Instagram até 2 dias antes do horário. No horário, só é publicado.
 
-**Prontos:** 2 · **Horários ainda sem post (próximas 24 h):** terça, 22/12, 17:58 undefined, terça, 22/12, 20:05 Cena, terça, 22/12, 22:25 Noite, quarta, 23/12, 08:57 Notícias PT, quarta, 23/12, 11:56 Almoço, quarta, 23/12, 15:11 Artistas, quarta, 23/12, 17:36 undefined, quarta, 23/12, 19:28 Cena, quarta, 23/12, 22:19 Noite
+**Prontos:** 3 · **Horários ainda sem post (próximas 24 h):** terça, 22/12, 17:58 undefined, terça, 22/12, 22:25 Noite, quarta, 23/12, 08:57 Notícias PT, quarta, 23/12, 11:56 Almoço, quarta, 23/12, 15:11 Artistas, quarta, 23/12, 17:36 undefined, quarta, 23/12, 19:28 Cena, quarta, 23/12, 22:19 Noite
 
 ## Próximos
 ### terça, 22/12, 12:30 · Almoço · ✅ pronto
@@ -52,6 +52,28 @@ Source and photo: Rimas e Batidas
 </details>
 
 Verificado: caption ok (483 chars, 6 hashtags, 0 mentions) · 5 slide(s) online · story online · website article ok · Instagram accepted the post · Instagram accepted the story
+
+### terça, 22/12, 20:05 · Cena · ✅ pronto
+**Front row or back of the room?** (poll)
+
+<img src="https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-12-22/2026-12-22-poll-front-row-or-back-of-the-room-1.jpg" width="260">
+
+<details><summary>Legenda</summary>
+
+```
+Every club night splits in two: the crush at the booth and the space at the back. New Year's Eve is nine days away, and where you stand shapes the night you get.
+
+The case for front row: Up by the booth you see every mix and every drop as it happens, and the crowd's energy is at its thickest.
+The case for back of the room: At the back you get room to move and space to breathe, and you're dancing with the room, not watching the DJ.
+
+A: Front row
+B: Back of the room
+
+#hardmag #clubculture #techno #house #lisbon #porto
+```
+</details>
+
+Verificado: caption ok (521 chars, 6 hashtags, 0 mentions) · 1 slide(s) online · story online · website article ok · Instagram accepted the post · Instagram accepted the story
 
 
 ## Recentes

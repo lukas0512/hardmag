@@ -6271,5 +6271,64 @@
     "previewFor": "2026-12-22T10:10:22.142Z",
     "previewAt": "2026-12-22T10:11:16.850Z",
     "board": "new"
+  },
+  {
+    "key": "2026-12-22-pt-scene",
+    "day": "2026-12-22",
+    "slot": "pt-scene",
+    "at": "2026-12-22T20:05:00.000Z",
+    "status": "ready",
+    "preparedAt": "2026-12-22T12:06:02.681Z",
+    "headline": "Front row or back of the room?",
+    "kind": "poll",
+    "urls": [
+      "https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-12-22/2026-12-22-poll-front-row-or-back-of-the-room-1.jpg"
+    ],
+    "storyUrl": "https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-12-22/2026-12-22-poll-front-row-or-back-of-the-room-story.jpg",
+    "caption": "Every club night splits in two: the crush at the booth and the space at the back. New Year's Eve is nine days away, and where you stand shapes the night you get.\n\nThe case for front row: Up by the booth you see every mix and every drop as it happens, and the crowd's energy is at its thickest.\nThe case for back of the room: At the back you get room to move and space to breathe, and you're dancing with the room, not watching the DJ.\n\nA: Front row\nB: Back of the room\n\n#hardmag #clubculture #techno #house #lisbon #porto",
+    "handles": [],
+    "article": {
+      "slug": "2026-12-22-poll-front-row-or-back-of-the-room",
+      "kicker": "COMMUNITY POLL",
+      "headline": "Front row or back of the room?",
+      "highlight": [],
+      "standfirst": "Every club night splits in two: the crush at the booth and the space at the back. New Year's Eve is nine days away, and where you stand shapes the night you get.\n\nThe case for front row: Up by the booth you see every mix and every drop as it happens, and the crowd's energy is at its thickest.\nThe case for back of the room: At the back you get room to move and space to breathe, and you're dancing with the room, not watching the DJ.",
+      "body": [
+        "Every club night splits in two: the crush at the booth and the space at the back. New Year's Eve is nine days away, and where you stand shapes the night you get.\n\nThe case for front row: Up by the booth you see every mix and every drop as it happens, and the crowd's energy is at its thickest.\nThe case for back of the room: At the back you get room to move and space to breathe, and you're dancing with the room, not watching the DJ.",
+        "A: Front row",
+        "B: Back of the room"
+      ],
+      "source": "HARDMAG",
+      "sourceUrl": "https://www.instagram.com/hardmag.news/",
+      "hashtags": [
+        "#hardmag",
+        "#clubculture",
+        "#techno",
+        "#house",
+        "#lisbon",
+        "#porto",
+        "#ravers",
+        "#dancefloor"
+      ],
+      "issue": 151,
+      "beat": "pt",
+      "slot": "poll"
+    },
+    "posted": {
+      "id": "poll-2026-12-22",
+      "url": "https://hardmag.pt/news/2026-12-22-poll-front-row-or-back-of-the-room/",
+      "title": "Front row or back of the room?",
+      "headline": "Front row or back of the room?",
+      "source": "HARDMAG",
+      "slug": "2026-12-22-poll-front-row-or-back-of-the-room"
+    },
+    "checks": [
+      "caption ok (521 chars, 6 hashtags, 0 mentions)",
+      "1 slide(s) online",
+      "story online",
+      "website article ok",
+      "Instagram accepted the post",
+      "Instagram accepted the story"
+    ]
   }
 ]
