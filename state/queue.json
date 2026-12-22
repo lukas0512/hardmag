@@ -6178,5 +6178,94 @@
     "previewAt": "2026-12-22T00:59:17.478Z",
     "board": "new",
     "refreshTried": "2026-12-22T03:46:01.122Z"
+  },
+  {
+    "key": "2026-12-22-pt-midday",
+    "day": "2026-12-22",
+    "slot": "pt-midday",
+    "at": "2026-12-22T12:30:00.000Z",
+    "status": "ready",
+    "preparedAt": "2026-12-22T04:50:12.703Z",
+    "headline": "Sara Landry once remixed Cardi B's WAP",
+    "kind": "spotlight",
+    "urls": [
+      "https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-12-22/2026-12-22-sara-landry-once-remixed-cardi-bs-wap-1.jpg",
+      "https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-12-22/2026-12-22-sara-landry-once-remixed-cardi-bs-wap-2.jpg",
+      "https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-12-22/2026-12-22-sara-landry-once-remixed-cardi-bs-wap-3.jpg",
+      "https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-12-22/2026-12-22-sara-landry-once-remixed-cardi-bs-wap-4.jpg",
+      "https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-12-22/2026-12-22-sara-landry-once-remixed-cardi-bs-wap-5.jpg"
+    ],
+    "videoUrl": "https://cdn.jsdelivr.net/gh/lukas0512/hardmag@media/media/2026-12-22/2026-12-22-sara-landry-once-remixed-cardi-bs-wap-1.mp4",
+    "storyUrl": "https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-12-22/2026-12-22-sara-landry-once-remixed-cardi-bs-wap-story.jpg",
+    "caption": "The High Priestess of Hard Techno has a Cardi B remix in her discography.\n\nIn 2020, @saralandrydj put out her own remix of Cardi B and Megan Thee Stallion's \"WAP\". That was a year before she launched Hekate Records, and three years before her @boilerroomtv debut passed 6 million views.\n\nOur take: The biggest names in hard techno took strange routes in, so the malta making odd edits in their bedrooms should keep at it.\n\nFull story → hardmag.pt (link in bio)\n\n📸 Stormedelf, CC BY 4.0, via Wikimedia Commons\n\n#hardtechno #saralandry #techno #hekaterecords #boilerroom",
+    "handles": [
+      "saralandrydj",
+      "boilerroomtv"
+    ],
+    "article": {
+      "slug": "2026-12-22-sara-landry-once-remixed-cardi-bs-wap",
+      "kicker": "DID YOU KNOW",
+      "headline": "Sara Landry once remixed Cardi B's WAP",
+      "highlight": [
+        "Sara Landry"
+      ],
+      "standfirst": "Sara Landry is the American hard techno DJ, Hekate Records founder and so-called \"High Priestess of Hard Techno\", now based in Amsterdam.",
+      "body": [
+        "Sara Landry is the American hard techno DJ, Hekate Records founder and so-called \"High Priestess of Hard Techno\", now based in Amsterdam.",
+        "Her 2023 Boiler Room debut passed 6 million views. The road to that set took a few turns most of her fans never heard about."
+      ],
+      "source": "HARDMAG",
+      "sourceUrl": "https://www.instagram.com/saralandrydj/",
+      "image": "https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-12-22/2026-12-22-sara-landry-once-remixed-cardi-bs-wap-wiki.jpg",
+      "hashtags": [
+        "hardtechno",
+        "saralandry",
+        "techno",
+        "hekaterecords",
+        "boilerroom"
+      ],
+      "issue": 149,
+      "points": [
+        {
+          "title": "First EP on Mau5trap",
+          "text": "Before Hekate Records existed, Landry signed with Mau5trap in 2019 and released her first EP, \"Wait\", there."
+        },
+        {
+          "title": "Self-taught engineer",
+          "text": "No producer school here. Landry taught herself both production and audio engineering, and she went on to be Beatport's top-selling female producer in the genre."
+        },
+        {
+          "title": "Promoter at 17",
+          "text": "She moved to New York City at seventeen to study and started DJing while working as a promoter."
+        }
+      ],
+      "beat": "club",
+      "heat": 7,
+      "quality": {
+        "interest": 6,
+        "accuracy": 8,
+        "hook": 7
+      },
+      "slot": "pt-midday"
+    },
+    "posted": {
+      "id": "dyk-saralandrydj-2026-12-22",
+      "url": "https://www.instagram.com/saralandrydj/",
+      "title": "Sara Landry once remixed Cardi B's WAP",
+      "headline": "Sara Landry once remixed Cardi B's WAP",
+      "source": "HARDMAG",
+      "slug": "2026-12-22-sara-landry-once-remixed-cardi-bs-wap"
+    },
+    "featured": "Sara Landry",
+    "photoOf": "Sara Landry (their own photo: their Wikipedia page)",
+    "checks": [
+      "caption ok (569 chars, 5 hashtags, 2 mentions)",
+      "5 slide(s) online",
+      "video online",
+      "story online",
+      "website article ok",
+      "Instagram accepted the post (with motion cover)",
+      "Instagram accepted the story"
+    ]
   }
 ]
