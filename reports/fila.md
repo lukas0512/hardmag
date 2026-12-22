@@ -1,34 +1,10 @@
 # HARDMAG: fila de posts
 
-Atualizado terça, 22/12, 12:06 (hora de Lisboa). Cada post é escrito, revisado pelo editor-chefe, renderizado e testado na API do Instagram até 2 dias antes do horário. No horário, só é publicado.
+Atualizado terça, 22/12, 12:46 (hora de Lisboa). Cada post é escrito, revisado pelo editor-chefe, renderizado e testado na API do Instagram até 2 dias antes do horário. No horário, só é publicado.
 
-**Prontos:** 3 · **Horários ainda sem post (próximas 24 h):** terça, 22/12, 17:58 undefined, terça, 22/12, 22:25 Noite, quarta, 23/12, 08:57 Notícias PT, quarta, 23/12, 11:56 Almoço, quarta, 23/12, 15:11 Artistas, quarta, 23/12, 17:36 undefined, quarta, 23/12, 19:28 Cena, quarta, 23/12, 22:19 Noite
+**Prontos:** 2 · **Horários ainda sem post (próximas 24 h):** terça, 22/12, 17:58 undefined, terça, 22/12, 22:25 Noite, quarta, 23/12, 08:57 Notícias PT, quarta, 23/12, 11:56 Almoço, quarta, 23/12, 15:11 Artistas, quarta, 23/12, 17:36 undefined, quarta, 23/12, 19:28 Cena, quarta, 23/12, 22:19 Noite
 
 ## Próximos
-### terça, 22/12, 12:30 · Almoço · ✅ pronto
-**Sara Landry once remixed Cardi B's WAP** (spotlight)
-
-<img src="https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-12-22/2026-12-22-sara-landry-once-remixed-cardi-bs-wap-1.jpg" width="260"> <img src="https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-12-22/2026-12-22-sara-landry-once-remixed-cardi-bs-wap-2.jpg" width="130"> <img src="https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-12-22/2026-12-22-sara-landry-once-remixed-cardi-bs-wap-3.jpg" width="130"> <img src="https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-12-22/2026-12-22-sara-landry-once-remixed-cardi-bs-wap-4.jpg" width="130"> <img src="https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-12-22/2026-12-22-sara-landry-once-remixed-cardi-bs-wap-5.jpg" width="130">
-
-<details><summary>Legenda</summary>
-
-```
-The High Priestess of Hard Techno has a Cardi B remix in her discography.
-
-In 2020, @saralandrydj put out her own remix of Cardi B and Megan Thee Stallion's "WAP". That was a year before she launched Hekate Records, and three years before her @boilerroomtv debut passed 6 million views.
-
-Our take: The biggest names in hard techno took strange routes in, so the malta making odd edits in their bedrooms should keep at it.
-
-Full story → hardmag.pt (link in bio)
-
-📸 Stormedelf, CC BY 4.0, via Wikimedia Commons
-
-#hardtechno #saralandry #techno #hekaterecords #boilerroom
-```
-</details>
-
-Verificado: caption ok (569 chars, 5 hashtags, 2 mentions) · 5 slide(s) online · video online · story online · website article ok · Instagram accepted the post (with motion cover) · Instagram accepted the story
-
 ### terça, 22/12, 15:01 · Artistas · ✅ pronto
 **Robert Henke brings lasers to Culturgest** (news)
 
@@ -77,6 +53,30 @@ Verificado: caption ok (521 chars, 6 hashtags, 0 mentions) · 1 slide(s) online 
 
 
 ## Recentes
+### terça, 22/12, 12:30 · Almoço · 📤 publicado
+**Sara Landry once remixed Cardi B's WAP** (spotlight)
+
+<img src="https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-12-22/2026-12-22-sara-landry-once-remixed-cardi-bs-wap-1.jpg" width="260"> <img src="https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-12-22/2026-12-22-sara-landry-once-remixed-cardi-bs-wap-2.jpg" width="130"> <img src="https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-12-22/2026-12-22-sara-landry-once-remixed-cardi-bs-wap-3.jpg" width="130"> <img src="https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-12-22/2026-12-22-sara-landry-once-remixed-cardi-bs-wap-4.jpg" width="130"> <img src="https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-12-22/2026-12-22-sara-landry-once-remixed-cardi-bs-wap-5.jpg" width="130">
+
+<details><summary>Legenda</summary>
+
+```
+The High Priestess of Hard Techno has a Cardi B remix in her discography.
+
+In 2020, @saralandrydj put out her own remix of Cardi B and Megan Thee Stallion's "WAP". That was a year before she launched Hekate Records, and three years before her @boilerroomtv debut passed 6 million views.
+
+Our take: The biggest names in hard techno took strange routes in, so the malta making odd edits in their bedrooms should keep at it.
+
+Full story → hardmag.pt (link in bio)
+
+📸 Stormedelf, CC BY 4.0, via Wikimedia Commons
+
+#hardtechno #saralandry #techno #hekaterecords #boilerroom
+```
+</details>
+
+Verificado: caption ok (569 chars, 5 hashtags, 2 mentions) · 5 slide(s) online · video online · story online · website article ok · Instagram accepted the post (with motion cover) · Instagram accepted the story · [ver no Instagram](https://www.instagram.com/hardmag.news/)
+
 ### terça, 22/12, 08:38 · Notícias PT · 📤 publicado
 **Paganotto goes full psy on Cute But Psycho** (news)
 
@@ -285,20 +285,4 @@ Full story → hardmag.pt (link in bio)
 </details>
 
 Verificado: caption ok (498 chars, 6 hashtags, 1 mentions) · 5 slide(s) online · video online · story online · website article ok · Instagram accepted the post (with motion cover) · Instagram accepted the story · [ver no Instagram](https://www.instagram.com/hardmag.news/)
-
-### domingo, 20/12, 22:37 · Noite · ⏭️ pulado
-**(no post: nothing cleared the bar, and today already has a poll)** (news)
-
-> Erro: nothing cleared the bar, and today already has a poll
-
-
-
-<details><summary>Legenda</summary>
-
-```
-
-```
-</details>
-
-Verificado: –
 
