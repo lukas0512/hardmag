@@ -1,11 +1,14 @@
 # HARDMAG: fila de posts
 
-Atualizado terça, 22/12, 20:05 (hora de Lisboa). Cada post é escrito, revisado pelo editor-chefe, renderizado e testado na API do Instagram até 2 dias antes do horário. No horário, só é publicado.
+Atualizado terça, 22/12, 22:27 (hora de Lisboa). Cada post é escrito, revisado pelo editor-chefe, renderizado e testado na API do Instagram até 2 dias antes do horário. No horário, só é publicado.
 
-**Prontos:** 1 · **Horários ainda sem post (próximas 24 h):** quarta, 23/12, 08:57 Notícias PT, quarta, 23/12, 11:56 Almoço, quarta, 23/12, 15:11 Artistas, quarta, 23/12, 17:36 undefined, quarta, 23/12, 19:28 Cena, quarta, 23/12, 22:19 Noite
+**Prontos:** 0 · **Horários ainda sem post (próximas 24 h):** quarta, 23/12, 08:57 Notícias PT, quarta, 23/12, 11:56 Almoço, quarta, 23/12, 15:11 Artistas, quarta, 23/12, 17:36 undefined, quarta, 23/12, 19:28 Cena, quarta, 23/12, 22:19 Noite
 
 ## Próximos
-### terça, 22/12, 22:25 · Noite · ✅ pronto
+_Nada na fila agora._
+
+## Recentes
+### terça, 22/12, 22:25 · Noite · 📤 publicado
 **Del Campo opens Lee Foss's Repopulate Mars year** (news)
 
 <img src="https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-12-22/2026-12-22-del-campo-opens-lee-fosss-repopulate-mars-year-1.jpg" width="260"> <img src="https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-12-22/2026-12-22-del-campo-opens-lee-fosss-repopulate-mars-year-2.jpg" width="130"> <img src="https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-12-22/2026-12-22-del-campo-opens-lee-fosss-repopulate-mars-year-3.jpg" width="130"> <img src="https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-12-22/2026-12-22-del-campo-opens-lee-fosss-repopulate-mars-year-4.jpg" width="130"> <img src="https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-12-22/2026-12-22-del-campo-opens-lee-fosss-repopulate-mars-year-5.jpg" width="130">
@@ -27,10 +30,8 @@ Source and photo: NiT
 ```
 </details>
 
-Verificado: caption ok (511 chars, 6 hashtags, 0 mentions) · 5 slide(s) online · video online · story online · website article ok · Instagram accepted the post (with motion cover) · Instagram accepted the story
+Verificado: caption ok (511 chars, 6 hashtags, 0 mentions) · 5 slide(s) online · video online · story online · website article ok · Instagram accepted the post (with motion cover) · Instagram accepted the story · [ver no Instagram](https://www.instagram.com/hardmag.news/)
 
-
-## Recentes
 ### terça, 22/12, 20:05 · Cena · 📤 publicado
 **Front row or back of the room?** (poll)
 
@@ -198,30 +199,4 @@ Full story → hardmag.pt (link in bio)
 </details>
 
 Verificado: caption ok (512 chars, 6 hashtags, 1 mentions) · 5 slide(s) online · video online · story online · website article ok · Instagram accepted the post (with motion cover) · Instagram accepted the story · [ver no Instagram](https://www.instagram.com/hardmag.news/)
-
-### segunda, 21/12, 17:39 · pt-reel · 📤 publicado
-**Pedro Cazanova took house to #1 in Portugal** (reel)
-
-<img src="https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-12-21/2026-12-21-pedro-cazanova-took-house-to-1-in-portugal-reel.jpg" width="260">
-
-<details><summary>Legenda</summary>
-
-```
-The story in 30 seconds, sound on.
-
-@pedrocazanova put a house record at #1 in Portugal.
-
-The Lisbon-born DJ and producer topped the chart with "Selfish Love" in 2009, founded Symphonik Records in 2013 and released his self-titled debut album in 2014.
-
-Our take: Portuguese house has more history than the malta under 25 knows, and Cazanova's chart run belongs in that story.
-
-Full story → hardmag.pt (link in bio)
-
-📸 Ray jay jay3001, CC BY-SA 3.0, via Wikimedia Commons
-
-#housemusic #portuguesehouse #lisbon #portugal #pedrocazanova
-```
-</details>
-
-Verificado: reel online (10.6 MB), cover online, caption ok (534 chars) · narration: 6 lines · Instagram accepted the reel · [ver no Instagram](https://www.instagram.com/hardmag.news/)
 

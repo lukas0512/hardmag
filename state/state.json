@@ -1,21 +1,5 @@
 {
   "seen": {
-    "1d4e22b2c38d": "2026-12-01T20:44:50.368Z",
-    "f2870ecc5d64": "2026-12-01T20:44:50.368Z",
-    "616331bc087e": "2026-12-01T20:44:50.368Z",
-    "5969e20af65a": "2026-12-01T20:44:50.368Z",
-    "ca3624e5cbb8": "2026-12-01T20:44:50.368Z",
-    "29bf00ade733": "2026-12-01T20:44:50.368Z",
-    "e598a080f407": "2026-12-01T20:44:50.368Z",
-    "22b0ebc74dfc": "2026-12-01T20:44:50.368Z",
-    "b65907e5c97c": "2026-12-01T20:44:50.368Z",
-    "8f1962b899dd": "2026-12-01T20:44:50.368Z",
-    "7baaa347b813": "2026-12-01T20:44:50.368Z",
-    "75080620dcd5": "2026-12-01T20:44:50.368Z",
-    "64ec1defd221": "2026-12-01T20:44:50.368Z",
-    "011082876a95": "2026-12-01T20:44:50.368Z",
-    "561242784e9c": "2026-12-01T21:43:39.760Z",
-    "8d116c459ead": "2026-12-01T21:43:39.760Z",
     "d72fe5f79e74": "2026-12-02T09:45:31.431Z",
     "7221a398934b": "2026-12-02T09:45:31.431Z",
     "5c73d181a049": "2026-12-02T09:45:31.431Z",
@@ -3229,6 +3213,16 @@
       "slug": "2026-12-22-poll-front-row-or-back-of-the-room",
       "at": "2026-12-22T20:05:36.445Z",
       "igMediaId": "18125706632329953"
+    },
+    {
+      "id": "07ebc30cf567",
+      "url": "https://www.nit.pt/cultura/musica/del-campo-o-antigo-engenheiro-da-nestle-que-deu-concertos-em-35-paises-so-este-ano",
+      "title": "Del Campo: o antigo engenheiro da Nestlé que deu concertos em 35 países só este ano",
+      "headline": "Del Campo opens Lee Foss's Repopulate Mars year",
+      "source": "NiT",
+      "slug": "2026-12-22-del-campo-opens-lee-fosss-repopulate-mars-year",
+      "at": "2026-12-22T22:27:28.198Z",
+      "igMediaId": "18132827638899870"
     }
   ]
 }

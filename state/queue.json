@@ -1,103 +1,5 @@
 [
   {
-    "key": "2026-12-08-pt-night",
-    "day": "2026-12-08",
-    "slot": "pt-night",
-    "at": "2026-12-08T22:26:00.000Z",
-    "status": "posted",
-    "preparedAt": "2026-12-08T14:43:24.024Z",
-    "headline": "Magazino's idea becomes RTP Play docuseries",
-    "kind": "news",
-    "urls": [
-      "https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-12-08/2026-12-08-magazinos-idea-becomes-rtp-play-docuseries-1.jpg",
-      "https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-12-08/2026-12-08-magazinos-idea-becomes-rtp-play-docuseries-2.jpg",
-      "https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-12-08/2026-12-08-magazinos-idea-becomes-rtp-play-docuseries-3.jpg",
-      "https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-12-08/2026-12-08-magazinos-idea-becomes-rtp-play-docuseries-4.jpg",
-      "https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-12-08/2026-12-08-magazinos-idea-becomes-rtp-play-docuseries-5.jpg"
-    ],
-    "storyUrl": "https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-12-08/2026-12-08-magazinos-idea-becomes-rtp-play-docuseries-story.jpg",
-    "caption": "Magazino's idea finally lands: Tudo Parece Perfeito premieres 9 December, only on RTP Play.\n\nGonçalo Almeida's animated documentary series hears from nine DJs (DJ Vibe, Rui Vargas, Yen Sung, @moullinex, @violetakaviolet and more) and arrives five years to the day after Magazino died.\n\nOur take: Portuguese club history mostly lives in memories, so recording it in the DJs' own words matters more than another hype reel.\n\nFull story → hardmag.pt (link in bio)\n\nSource and photo: C7nema.net\n\n#magazino #portugueseclubculture #rtpplay #lisbonnightlife #housemusic #techno",
-    "handles": [
-      "moullinex",
-      "violetakaviolet"
-    ],
-    "article": {
-      "slug": "2026-12-08-magazinos-idea-becomes-rtp-play-docuseries",
-      "kicker": "SCENE",
-      "headline": "Magazino's idea becomes RTP Play docuseries",
-      "highlight": [
-        "Magazino's"
-      ],
-      "standfirst": "Tudo Parece Perfeito, Gonçalo Almeida's series on Portuguese electronic music, premieres Wednesday 9 December exclusively on RTP Play, five years after Magazino's death.",
-      "body": [
-        "Tudo Parece Perfeito, a documentary series about Portuguese electronic music, premieres this Wednesday, 9 December, exclusively on RTP Play. Gonçalo Almeida directed it, and it took a while: the first teaser came out five years ago.",
-        "Nine DJs from different generations appear in it: Carlos Manaça, Diana Oliveira, DJ Vibe, Gusta-vo, Magazino, Moullinex, Rui Vargas, Violet and Yen Sung.",
-        "This isn't a highlight reel. The DJs talk about first gigs and tours, but also about family, professional failures and the loneliness that follows the euphoria of the dancefloor. Those memories are recreated in motion comic, an animation style close to a comic book. Jorge Coelho did the illustrations and Bruno Carnide the animation.",
-        "The idea came from Luís Costa, the DJ known as Magazino. The project started out as a feature-length documentary, and in 2021 Almeida ran a crowdfunding campaign to get it made.",
-        "The series is also a tribute to Magazino. He died of leukaemia on 9 December 2021, aged 44. The premiere falls on the fifth anniversary of his death, so his own idea reaches the public on the day the scene remembers him."
-      ],
-      "source": "C7nema.net",
-      "sourceUrl": "https://c7nema.net/tv-musica/item/150496-tudo-parece-perfeito-os-bastidores-da-musica-eletronica-portuguesa-chegam-a-rtp-play.html",
-      "image": "https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-12-08/2026-12-08-magazinos-idea-becomes-rtp-play-docuseries-photo1.webp",
-      "hashtags": [
-        "magazino",
-        "portugueseclubculture",
-        "rtpplay",
-        "lisbonnightlife",
-        "housemusic",
-        "techno"
-      ],
-      "issue": 92,
-      "points": [
-        {
-          "title": "The artists behind it",
-          "text": "Illustrations by Jorge Coelho, animation by Bruno Carnide."
-        },
-        {
-          "title": "Born as a film",
-          "text": "Magazino, real name Luís Costa, came up with the idea. It started as a feature documentary, and Almeida ran a crowdfunding campaign for it in 2021."
-        },
-        {
-          "title": "Aged 44",
-          "text": "Magazino died of leukaemia in December 2021, aged 44. The series is also a tribute to him."
-        }
-      ],
-      "beat": "pt",
-      "heat": 8,
-      "quality": {
-        "interest": 8,
-        "accuracy": 10,
-        "hook": 7
-      },
-      "slot": "pt-night"
-    },
-    "posted": {
-      "id": "ce55eb22c675",
-      "url": "https://c7nema.net/tv-musica/item/150496-tudo-parece-perfeito-os-bastidores-da-musica-eletronica-portuguesa-chegam-a-rtp-play.html",
-      "title": "Tudo Parece Perfeito: Os bastidores da música eletrónica portuguesa chegam à RTP Play",
-      "headline": "Magazino's idea becomes RTP Play docuseries",
-      "source": "C7nema.net",
-      "slug": "2026-12-08-magazinos-idea-becomes-rtp-play-docuseries"
-    },
-    "storyAt": "2026-12-08T10:36:29.000Z",
-    "checks": [
-      "caption ok (569 chars, 6 hashtags, 2 mentions)",
-      "5 slide(s) online",
-      "story online",
-      "website article ok",
-      "Instagram accepted the post",
-      "Instagram accepted the story"
-    ],
-    "previewMsgId": 450,
-    "previewFor": "2026-12-08T14:43:24.024Z",
-    "previewAt": "2026-12-08T14:44:20.317Z",
-    "board": "posted link",
-    "refreshTried": "2026-12-08T17:41:35.066Z",
-    "igMediaId": "18489673795115044",
-    "publishedAt": "2026-12-08T22:39:31.504Z",
-    "permalink": "https://www.instagram.com/p/DgtGMYNDubq/"
-  },
-  {
     "key": "2026-12-09-pt-news",
     "day": "2026-12-09",
     "slot": "pt-news",
@@ -6109,7 +6011,7 @@
     "day": "2026-12-22",
     "slot": "pt-night",
     "at": "2026-12-22T22:25:00.000Z",
-    "status": "ready",
+    "status": "posted",
     "preparedAt": "2026-12-22T17:30:35.759Z",
     "headline": "Del Campo opens Lee Foss's Repopulate Mars year",
     "kind": "news",
@@ -6200,6 +6102,8 @@
     "previewMsgId": 809,
     "previewFor": "2026-12-22T17:30:35.759Z",
     "previewAt": "2026-12-22T17:33:03.254Z",
-    "board": "new"
+    "board": "new",
+    "igMediaId": "18132827638899870",
+    "publishedAt": "2026-12-22T22:27:28.198Z"
   }
 ]
