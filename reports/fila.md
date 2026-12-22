@@ -1,32 +1,10 @@
 # HARDMAG: fila de posts
 
-Atualizado terça, 22/12, 18:06 (hora de Lisboa). Cada post é escrito, revisado pelo editor-chefe, renderizado e testado na API do Instagram até 2 dias antes do horário. No horário, só é publicado.
+Atualizado terça, 22/12, 20:05 (hora de Lisboa). Cada post é escrito, revisado pelo editor-chefe, renderizado e testado na API do Instagram até 2 dias antes do horário. No horário, só é publicado.
 
-**Prontos:** 2 · **Horários ainda sem post (próximas 24 h):** quarta, 23/12, 08:57 Notícias PT, quarta, 23/12, 11:56 Almoço, quarta, 23/12, 15:11 Artistas, quarta, 23/12, 17:36 undefined, quarta, 23/12, 19:28 Cena, quarta, 23/12, 22:19 Noite
+**Prontos:** 1 · **Horários ainda sem post (próximas 24 h):** quarta, 23/12, 08:57 Notícias PT, quarta, 23/12, 11:56 Almoço, quarta, 23/12, 15:11 Artistas, quarta, 23/12, 17:36 undefined, quarta, 23/12, 19:28 Cena, quarta, 23/12, 22:19 Noite
 
 ## Próximos
-### terça, 22/12, 20:05 · Cena · ✅ pronto
-**Front row or back of the room?** (poll)
-
-<img src="https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-12-22/2026-12-22-poll-front-row-or-back-of-the-room-1.jpg" width="260">
-
-<details><summary>Legenda</summary>
-
-```
-Every club night splits in two: the crush at the booth and the space at the back. New Year's Eve is nine days away, and where you stand shapes the night you get.
-
-The case for front row: Up by the booth you see every mix and every drop as it happens, and the crowd's energy is at its thickest.
-The case for back of the room: At the back you get room to move and space to breathe, and you're dancing with the room, not watching the DJ.
-
-A: Front row
-B: Back of the room
-
-#hardmag #clubculture #techno #house #lisbon #porto
-```
-</details>
-
-Verificado: caption ok (521 chars, 6 hashtags, 0 mentions) · 1 slide(s) online · story online · website article ok · Instagram accepted the post · Instagram accepted the story
-
 ### terça, 22/12, 22:25 · Noite · ✅ pronto
 **Del Campo opens Lee Foss's Repopulate Mars year** (news)
 
@@ -53,6 +31,28 @@ Verificado: caption ok (511 chars, 6 hashtags, 0 mentions) · 5 slide(s) online 
 
 
 ## Recentes
+### terça, 22/12, 20:05 · Cena · 📤 publicado
+**Front row or back of the room?** (poll)
+
+<img src="https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-12-22/2026-12-22-poll-front-row-or-back-of-the-room-1.jpg" width="260">
+
+<details><summary>Legenda</summary>
+
+```
+Every club night splits in two: the crush at the booth and the space at the back. New Year's Eve is nine days away, and where you stand shapes the night you get.
+
+The case for front row: Up by the booth you see every mix and every drop as it happens, and the crowd's energy is at its thickest.
+The case for back of the room: At the back you get room to move and space to breathe, and you're dancing with the room, not watching the DJ.
+
+A: Front row
+B: Back of the room
+
+#hardmag #clubculture #techno #house #lisbon #porto
+```
+</details>
+
+Verificado: caption ok (521 chars, 6 hashtags, 0 mentions) · 1 slide(s) online · story online · website article ok · Instagram accepted the post · Instagram accepted the story · [ver no Instagram](https://www.instagram.com/hardmag.news/)
+
 ### terça, 22/12, 17:58 · pt-reel · 📤 publicado
 **Berlin drug tests find NEP sold as mephedrone** (reel)
 
@@ -224,28 +224,4 @@ Full story → hardmag.pt (link in bio)
 </details>
 
 Verificado: reel online (10.6 MB), cover online, caption ok (534 chars) · narration: 6 lines · Instagram accepted the reel · [ver no Instagram](https://www.instagram.com/hardmag.news/)
-
-### segunda, 21/12, 14:41 · Artistas · 📤 publicado
-**Kappa FuturFestival lands Skrillex, de Witte** (news)
-
-<img src="https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-12-21/2026-12-21-kappa-futurfestival-lands-skrillex-de-witte-1.jpg" width="260"> <img src="https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-12-21/2026-12-21-kappa-futurfestival-lands-skrillex-de-witte-2.jpg" width="130"> <img src="https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-12-21/2026-12-21-kappa-futurfestival-lands-skrillex-de-witte-3.jpg" width="130"> <img src="https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-12-21/2026-12-21-kappa-futurfestival-lands-skrillex-de-witte-4.jpg" width="130"> <img src="https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-12-21/2026-12-21-kappa-futurfestival-lands-skrillex-de-witte-5.jpg" width="130">
-
-<details><summary>Legenda</summary>
-
-```
-Kappa FuturFestival puts Joe Claussell B2B Louie Vega and Funk Tribu B2B Pegassi on one 2027 bill.
-
-The first wave for July 2–4 at Parco Dora, Torino, is led by Skrillex, @charlottedewittemusic and Chris Lake B2B Solomun, and it includes Hessle Audio's 20th anniversary. Early bird passes sold out in under 24 hours.
-
-Our take: Few European weekends cover New York house, Hessle and hard techno at once, and the malta who travel for festivals will notice.
-
-Full story → hardmag.pt (link in bio)
-
-Source and photo: Rave Jungle
-
-#kappafuturfestival #torino #techno #housemusic #hardtechno #hessleaudio
-```
-</details>
-
-Verificado: caption ok (599 chars, 6 hashtags, 1 mentions) · 5 slide(s) online · video online · story online · website article ok · Instagram accepted the post (with motion cover) · Instagram accepted the story · [ver no Instagram](https://www.instagram.com/hardmag.news/)
 
