@@ -6241,5 +6241,77 @@
     "previewFor": "2026-12-22T12:06:02.681Z",
     "previewAt": "2026-12-22T12:06:32.141Z",
     "board": "new"
+  },
+  {
+    "key": "2026-12-22-pt-night",
+    "day": "2026-12-22",
+    "slot": "pt-night",
+    "at": "2026-12-22T22:25:00.000Z",
+    "status": "ready",
+    "preparedAt": "2026-12-22T14:37:39.462Z",
+    "headline": "Metroplex shares Juan Atkins memorial recording",
+    "kind": "news",
+    "urls": [
+      "https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-12-22/2026-12-22-metroplex-shares-juan-atkins-memorial-recording-1.jpg",
+      "https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-12-22/2026-12-22-metroplex-shares-juan-atkins-memorial-recording-2.jpg"
+    ],
+    "videoUrl": "https://cdn.jsdelivr.net/gh/lukas0512/hardmag@media/media/2026-12-22/2026-12-22-metroplex-shares-juan-atkins-memorial-recording-1.mp4",
+    "storyUrl": "https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-12-22/2026-12-22-metroplex-shares-juan-atkins-memorial-recording-story.jpg",
+    "caption": "Juan Atkins' memorial, recorded in full: over two hours of Detroit's tributes.\n\nMetroplex has released the recording of his celebration of life, held on 22 November at The Lincoln Factory in Detroit, with tributes from Kevin Saunderson, Carl Craig, DJ Minx and more. It ends with his daughter, Milan Ariel, performing Cybotron's 'Clear'.\n\nOur take: Two hours of Detroit honouring one of its pioneers is worth your time if you've ever played a techno record.\n\nFull story → hardmag.pt (link in bio)\n\nSource and photo: @electronicgroove\n\n#juanatkins #detroittechno #techno #metroplex #cybotron",
+    "handles": [],
+    "article": {
+      "slug": "2026-12-22-metroplex-shares-juan-atkins-memorial-recording",
+      "kicker": "IN MEMORIAM",
+      "headline": "Metroplex shares Juan Atkins memorial recording",
+      "highlight": [
+        "Juan Atkins"
+      ],
+      "standfirst": "Metroplex has released a recording of techno pioneer Juan Atkins' celebration of life, held 22 November at The Lincoln Factory in Detroit.",
+      "body": [
+        "Metroplex has released a recording of the celebration of life held for Juan Atkins, the Detroit techno pioneer. The memorial took place on 22 November 2026 at The Lincoln Factory in Detroit. Now anyone who couldn't be there can watch the service.",
+        "The gathering brought together Atkins' family and friends with several generations of electronic music artists. Among them were Kevin Saunderson, Derrick May, Carl Craig, Moodymann, DJ Minx and Stacey Pullen.",
+        "The recording runs for more than two hours. It includes tributes from people who came to pay their respects, among them Saunderson, Craig and DJ Minx. It shows the city's scene gathering to honour one of its own.",
+        "The recording closes with Atkins' daughter, Milan Ariel, performing Cybotron's 'Clear'. After two hours of words from family, friends and peers, the final tribute is music."
+      ],
+      "source": "Electronic Groove",
+      "sourceUrl": "https://electronicgroove.com/metroplex-shares-recording-of-juan-atkins-celebration-of-life/",
+      "image": "https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-12-22/2026-12-22-metroplex-shares-juan-atkins-memorial-recording-photo1.jpg",
+      "hashtags": [
+        "juanatkins",
+        "detroittechno",
+        "techno",
+        "metroplex",
+        "cybotron"
+      ],
+      "issue": 152,
+      "points": [],
+      "beat": "club",
+      "heat": 6,
+      "quality": {
+        "interest": 7,
+        "accuracy": 8,
+        "hook": 6
+      },
+      "slot": "pt-night"
+    },
+    "posted": {
+      "id": "23e58b895389",
+      "url": "https://electronicgroove.com/metroplex-shares-recording-of-juan-atkins-celebration-of-life/",
+      "title": "Metroplex shares recording of Juan Atkins’ celebration of life",
+      "headline": "Metroplex shares Juan Atkins memorial recording",
+      "source": "Electronic Groove",
+      "slug": "2026-12-22-metroplex-shares-juan-atkins-memorial-recording"
+    },
+    "storyAt": "2026-12-22T14:00:33.000Z",
+    "photoOf": "Juan Atkins (the source's own photo for this story, file names Juan Atkins)",
+    "checks": [
+      "caption ok (590 chars, 5 hashtags, 1 mentions)",
+      "2 slide(s) online",
+      "video online",
+      "story online",
+      "website article ok",
+      "Instagram accepted the post (with motion cover)",
+      "Instagram accepted the story"
+    ]
   }
 ]

@@ -1,7 +1,43 @@
 {
-  "lastRun": "2026-12-22T10:07:09.158Z",
-  "trends": "mulher (200+), ctt (500+), joão neves (100+), metro (100+), wetter (100+), lakers - pacers (100+), navio de cruzeiro (100+), blitz posto emissor (100+), meteorologia (10000+), tiempo (100+)",
+  "lastRun": "2026-12-22T14:28:09.231Z",
+  "trends": "licença parental (200+), ansr (200+), fernando seara (500+), xbox (100+), dados (2000+), gonçalo ramos (2000+), sri lanka vs india (1000+), notícia (200+), crime (10000+), endrick (200+)",
   "stories": [
+    {
+      "title": "Já há cartaz para o Festival Neopop, Richie Hawtin entre os convidados",
+      "url": "https://rr.pt/noticia/vida/2026/12/22/ja-ha-cartaz-para-o-festival-neopop-richie-hawtin-entre-os-convidados/498579/",
+      "source": "Renascença",
+      "published": "2026-12-22T10:53:34.000Z",
+      "summary": "NEOPOP has named the first 12 artists for its 2027 edition, which runs 5–7 August 2027 at Forte de Santiago da Barra in Viana do Castelo. The names are Richie Hawtin, Dixon, Dax J (live), Funk Assault (Alarico & Chlär), Lisbon-based Rene Wise, Portuguese collective Hayes Collective (Temudo, Nørbak, Cravo and VIL playing face-to-face for its 10th anniversary), Fumi, DJ Pepo (vinyl set), AEREA (live), Cloudy, Ogazón and Freddy K. More names will follow in the coming months, and tickets are on sale at neopopfestival.com.",
+      "portugal": true,
+      "image": "https://images.rr.pt/432926312389dd79fafa_socialshare.jpg"
+    },
+    {
+      "title": "London Mayor Sadiq Khan introduces city-wide licensing policy in bid to boost nightlife",
+      "url": "https://ra.co/news/86625",
+      "source": "Resident Advisor",
+      "published": "2026-12-22T09:00",
+      "summary": "London's first Strategic Licensing Policy took effect on 22 December. It sets one framework for all 35 licensing authorities, with priorities that include flexible and staggered closing times, support for small, independent and LGBTQIA+ venues, and protection for established venues from nearby new developments. It does not guarantee later hours. The Mayor gains the power to call in decisions of strategic importance, and the policy followed a consultation with 4,002 responses.",
+      "portugal": false,
+      "image": "https://static.ra.co/images/news/2026/sadiqi.png"
+    },
+    {
+      "title": "Native Instruments confirms customer data breach after unauthorised access",
+      "url": "https://ra.co/news/86629",
+      "source": "Resident Advisor",
+      "published": "2026-12-22T10:30",
+      "summary": "Native Instruments says a limited amount of customer account information was copied using a technical access credential belonging to a related party. The credential had not been deactivated after that person's access was withdrawn, and the company identified the incident on 1 December. NI says payment details, passwords and login credentials were not included, accounts were not accessed, and products and licences are unaffected. It advises customers to be wary of unexpected emails asking for payment information.",
+      "portugal": false,
+      "image": "https://static.ra.co/images/news/2026/natinssssss.png"
+    },
+    {
+      "title": "Montreal club Apt. 200 to close after 13 years",
+      "url": "https://ra.co/news/86626",
+      "source": "Resident Advisor",
+      "published": "2026-12-21T15:30",
+      "summary": "Apt. 200, a loft-style club on Saint-Laurent Boulevard in Montreal, will close on 31 December after 13 years. The building was sold and the new owners chose not to keep it as a nightclub. The venue opened in 2013, is run by the creative agency Saintwoods, and hosted artists including Kaytranada. Its farewell message read: \"This is not goodbye forever, but goodbye for now.\"",
+      "portugal": false,
+      "image": "https://static.ra.co/images/news/2026/apt200mont.png"
+    },
     {
       "title": "Drumming GP, Sarah Davachi e Robert Henke na nova temporada da Culturgest",
       "url": "https://www.rimasebatidas.pt/drumming-gp-sarah-davachi-e-robert-henke-na-nova-temporada-da-culturgest/",

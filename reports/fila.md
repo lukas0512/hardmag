@@ -1,8 +1,8 @@
 # HARDMAG: fila de posts
 
-Atualizado terça, 22/12, 12:46 (hora de Lisboa). Cada post é escrito, revisado pelo editor-chefe, renderizado e testado na API do Instagram até 2 dias antes do horário. No horário, só é publicado.
+Atualizado terça, 22/12, 14:38 (hora de Lisboa). Cada post é escrito, revisado pelo editor-chefe, renderizado e testado na API do Instagram até 2 dias antes do horário. No horário, só é publicado.
 
-**Prontos:** 2 · **Horários ainda sem post (próximas 24 h):** terça, 22/12, 17:58 undefined, terça, 22/12, 22:25 Noite, quarta, 23/12, 08:57 Notícias PT, quarta, 23/12, 11:56 Almoço, quarta, 23/12, 15:11 Artistas, quarta, 23/12, 17:36 undefined, quarta, 23/12, 19:28 Cena, quarta, 23/12, 22:19 Noite
+**Prontos:** 3 · **Horários ainda sem post (próximas 24 h):** terça, 22/12, 17:58 undefined, quarta, 23/12, 08:57 Notícias PT, quarta, 23/12, 11:56 Almoço, quarta, 23/12, 15:11 Artistas, quarta, 23/12, 17:36 undefined, quarta, 23/12, 19:28 Cena, quarta, 23/12, 22:19 Noite
 
 ## Próximos
 ### terça, 22/12, 15:01 · Artistas · ✅ pronto
@@ -50,6 +50,30 @@ B: Back of the room
 </details>
 
 Verificado: caption ok (521 chars, 6 hashtags, 0 mentions) · 1 slide(s) online · story online · website article ok · Instagram accepted the post · Instagram accepted the story
+
+### terça, 22/12, 22:25 · Noite · ✅ pronto
+**Metroplex shares Juan Atkins memorial recording** (news)
+
+<img src="https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-12-22/2026-12-22-metroplex-shares-juan-atkins-memorial-recording-1.jpg" width="260"> <img src="https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-12-22/2026-12-22-metroplex-shares-juan-atkins-memorial-recording-2.jpg" width="130">
+
+<details><summary>Legenda</summary>
+
+```
+Juan Atkins' memorial, recorded in full: over two hours of Detroit's tributes.
+
+Metroplex has released the recording of his celebration of life, held on 22 November at The Lincoln Factory in Detroit, with tributes from Kevin Saunderson, Carl Craig, DJ Minx and more. It ends with his daughter, Milan Ariel, performing Cybotron's 'Clear'.
+
+Our take: Two hours of Detroit honouring one of its pioneers is worth your time if you've ever played a techno record.
+
+Full story → hardmag.pt (link in bio)
+
+Source and photo: @electronicgroove
+
+#juanatkins #detroittechno #techno #metroplex #cybotron
+```
+</details>
+
+Verificado: caption ok (590 chars, 5 hashtags, 1 mentions) · 2 slide(s) online · video online · story online · website article ok · Instagram accepted the post (with motion cover) · Instagram accepted the story
 
 
 ## Recentes
