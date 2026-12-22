@@ -6072,82 +6072,6 @@
     "board": "new"
   },
   {
-    "key": "2026-12-22-pt-night",
-    "day": "2026-12-22",
-    "slot": "pt-night",
-    "at": "2026-12-22T22:25:00.000Z",
-    "status": "ready",
-    "preparedAt": "2026-12-22T14:37:39.462Z",
-    "headline": "Metroplex shares Juan Atkins memorial recording",
-    "kind": "news",
-    "urls": [
-      "https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-12-22/2026-12-22-metroplex-shares-juan-atkins-memorial-recording-1.jpg",
-      "https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-12-22/2026-12-22-metroplex-shares-juan-atkins-memorial-recording-2.jpg"
-    ],
-    "videoUrl": "https://cdn.jsdelivr.net/gh/lukas0512/hardmag@media/media/2026-12-22/2026-12-22-metroplex-shares-juan-atkins-memorial-recording-1.mp4",
-    "storyUrl": "https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-12-22/2026-12-22-metroplex-shares-juan-atkins-memorial-recording-story.jpg",
-    "caption": "Juan Atkins' memorial, recorded in full: over two hours of Detroit's tributes.\n\nMetroplex has released the recording of his celebration of life, held on 22 November at The Lincoln Factory in Detroit, with tributes from Kevin Saunderson, Carl Craig, DJ Minx and more. It ends with his daughter, Milan Ariel, performing Cybotron's 'Clear'.\n\nOur take: Two hours of Detroit honouring one of its pioneers is worth your time if you've ever played a techno record.\n\nFull story → hardmag.pt (link in bio)\n\nSource and photo: @electronicgroove\n\n#juanatkins #detroittechno #techno #metroplex #cybotron",
-    "handles": [],
-    "article": {
-      "slug": "2026-12-22-metroplex-shares-juan-atkins-memorial-recording",
-      "kicker": "IN MEMORIAM",
-      "headline": "Metroplex shares Juan Atkins memorial recording",
-      "highlight": [
-        "Juan Atkins"
-      ],
-      "standfirst": "Metroplex has released a recording of techno pioneer Juan Atkins' celebration of life, held 22 November at The Lincoln Factory in Detroit.",
-      "body": [
-        "Metroplex has released a recording of the celebration of life held for Juan Atkins, the Detroit techno pioneer. The memorial took place on 22 November 2026 at The Lincoln Factory in Detroit. Now anyone who couldn't be there can watch the service.",
-        "The gathering brought together Atkins' family and friends with several generations of electronic music artists. Among them were Kevin Saunderson, Derrick May, Carl Craig, Moodymann, DJ Minx and Stacey Pullen.",
-        "The recording runs for more than two hours. It includes tributes from people who came to pay their respects, among them Saunderson, Craig and DJ Minx. It shows the city's scene gathering to honour one of its own.",
-        "The recording closes with Atkins' daughter, Milan Ariel, performing Cybotron's 'Clear'. After two hours of words from family, friends and peers, the final tribute is music."
-      ],
-      "source": "Electronic Groove",
-      "sourceUrl": "https://electronicgroove.com/metroplex-shares-recording-of-juan-atkins-celebration-of-life/",
-      "image": "https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-12-22/2026-12-22-metroplex-shares-juan-atkins-memorial-recording-photo1.jpg",
-      "hashtags": [
-        "juanatkins",
-        "detroittechno",
-        "techno",
-        "metroplex",
-        "cybotron"
-      ],
-      "issue": 152,
-      "points": [],
-      "beat": "club",
-      "heat": 6,
-      "quality": {
-        "interest": 7,
-        "accuracy": 8,
-        "hook": 6
-      },
-      "slot": "pt-night"
-    },
-    "posted": {
-      "id": "23e58b895389",
-      "url": "https://electronicgroove.com/metroplex-shares-recording-of-juan-atkins-celebration-of-life/",
-      "title": "Metroplex shares recording of Juan Atkins’ celebration of life",
-      "headline": "Metroplex shares Juan Atkins memorial recording",
-      "source": "Electronic Groove",
-      "slug": "2026-12-22-metroplex-shares-juan-atkins-memorial-recording"
-    },
-    "storyAt": "2026-12-22T14:00:33.000Z",
-    "photoOf": "Juan Atkins (the source's own photo for this story, file names Juan Atkins)",
-    "checks": [
-      "caption ok (590 chars, 5 hashtags, 1 mentions)",
-      "2 slide(s) online",
-      "video online",
-      "story online",
-      "website article ok",
-      "Instagram accepted the post (with motion cover)",
-      "Instagram accepted the story"
-    ],
-    "previewMsgId": 806,
-    "previewFor": "2026-12-22T14:37:39.462Z",
-    "previewAt": "2026-12-22T14:39:02.432Z",
-    "board": "new"
-  },
-  {
     "key": "2026-12-22-pt-reel",
     "day": "2026-12-22",
     "slot": "pt-reel",
@@ -6239,5 +6163,100 @@
     "previewFor": "2026-12-22T15:12:49.416Z",
     "previewAt": "2026-12-22T15:13:31.676Z",
     "board": "new"
+  },
+  {
+    "key": "2026-12-22-pt-night",
+    "day": "2026-12-22",
+    "slot": "pt-night",
+    "at": "2026-12-22T22:25:00.000Z",
+    "status": "ready",
+    "preparedAt": "2026-12-22T17:30:35.759Z",
+    "headline": "Del Campo opens Lee Foss's Repopulate Mars year",
+    "kind": "news",
+    "urls": [
+      "https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-12-22/2026-12-22-del-campo-opens-lee-fosss-repopulate-mars-year-1.jpg",
+      "https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-12-22/2026-12-22-del-campo-opens-lee-fosss-repopulate-mars-year-2.jpg",
+      "https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-12-22/2026-12-22-del-campo-opens-lee-fosss-repopulate-mars-year-3.jpg",
+      "https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-12-22/2026-12-22-del-campo-opens-lee-fosss-repopulate-mars-year-4.jpg",
+      "https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-12-22/2026-12-22-del-campo-opens-lee-fosss-repopulate-mars-year-5.jpg"
+    ],
+    "videoUrl": "https://cdn.jsdelivr.net/gh/lukas0512/hardmag@media/media/2026-12-22/2026-12-22-del-campo-opens-lee-fosss-repopulate-mars-year-1.mp4",
+    "storyUrl": "https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-12-22/2026-12-22-del-campo-opens-lee-fosss-repopulate-mars-year-story.jpg",
+    "caption": "From Nestlé engineer to 110 gigs in 35 countries this year.\n\nPortuguese DJ Del Campo releases 'Deseo' with BNY on Repopulate Mars, Lee Foss's US label, on 8 January. It's the label's first single of 2027, and a debut eight-track album is due next year.\n\nOur take: Del Campo wants a Portuguese date every month; after opening Lee Foss's label year, he's earned that spot on our floors.\n\nFull story → hardmag.pt (link in bio)\n\nSource and photo: NiT\n\n#housemusic #techhouse #repopulatemars #portugal #porto #djlife",
+    "handles": [],
+    "article": {
+      "slug": "2026-12-22-del-campo-opens-lee-fosss-repopulate-mars-year",
+      "kicker": "ARTIST SPOTLIGHT",
+      "headline": "Del Campo opens Lee Foss's Repopulate Mars year",
+      "highlight": [
+        "Del Campo"
+      ],
+      "standfirst": "Portuguese DJ and ex-Nestlé engineer Del Campo releases 'Deseo' with BNY on 8 January, the first single of Repopulate Mars's 2027.",
+      "body": [
+        "Del Campo, the Portuguese DJ and producer born Valter Silva, opens 2027 on Repopulate Mars. Lee Foss's American label releases 'Deseo', his single with BNY, on 8 January as the first record on its calendar. A debut eight-track album is planned for next year.",
+        "'Deseo' is built around a Spanish vocal, chosen after the two producers traded references. Foss liked the track but suggested changes so it would work better on the dancefloor. 'It's my biggest moment as an artist. There are giant artists releasing there,' Silva told NiT. He says Jamie Jones, Marco Carola and Solomun have downloaded the promo, and that Keinemusik's &ME played his earlier track 'One Million Flowers' at Scorpios in Mykonos.",
+        "The 33-year-old mixes house, disco and tech house. He has played 110 shows in 35 countries so far this year, including two tours of India, events around the Shanghai Formula 1 Grand Prix and Paris Fashion Week, and earlier Papaya Playa Project in Tulum. At one Indian party, police walked into the booth and stopped the music over what he understood was a permit for a foreign artist. About 20 minutes later he was back on, and the crowd was still there.",
+        "Born in Viana do Castelo and raised largely in Porto, he studied mechanical engineering at FEUP and worked for BorgWarner, the Kaizen Institute and Nestlé before leaving engineering during the pandemic, around 2021. He studied classical guitar for ten years. The name comes from a Facebook meme page his friends followed.",
+        "He started playing seriously about three years ago, with an early break at JNcQUOI Club in Lisbon. The jump came when Techno & Chill shared a video from his set in the Austrian Alps: he booked three international dates that week. He'd like to play at home once a month. 'I feel my music found space faster abroad than in Portugal.'"
+      ],
+      "source": "NiT",
+      "sourceUrl": "https://www.nit.pt/cultura/musica/del-campo-o-antigo-engenheiro-da-nestle-que-deu-concertos-em-35-paises-so-este-ano",
+      "image": "https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-12-22/2026-12-22-del-campo-opens-lee-fosss-repopulate-mars-year-photo1.jpg",
+      "hashtags": [
+        "housemusic",
+        "techhouse",
+        "repopulatemars",
+        "portugal",
+        "porto",
+        "djlife"
+      ],
+      "issue": 154,
+      "points": [
+        {
+          "title": "Police in the booth",
+          "text": "In India this year, police stopped his set over what he understood was a permit for a foreign artist. About 20 minutes later he was back on; nobody left."
+        },
+        {
+          "title": "One viral video",
+          "text": "Techno & Chill shared a clip from his gig in the Austrian Alps. He booked three international dates that week."
+        },
+        {
+          "title": "&ME at Scorpios",
+          "text": "He says Keinemusik's &ME played his earlier track 'One Million Flowers' at Scorpios, Mykonos."
+        }
+      ],
+      "beat": "pt",
+      "heat": 5,
+      "quality": {
+        "interest": 7,
+        "accuracy": 9,
+        "hook": 7
+      },
+      "slot": "pt-night"
+    },
+    "posted": {
+      "id": "07ebc30cf567",
+      "url": "https://www.nit.pt/cultura/musica/del-campo-o-antigo-engenheiro-da-nestle-que-deu-concertos-em-35-paises-so-este-ano",
+      "title": "Del Campo: o antigo engenheiro da Nestlé que deu concertos em 35 países só este ano",
+      "headline": "Del Campo opens Lee Foss's Repopulate Mars year",
+      "source": "NiT",
+      "slug": "2026-12-22-del-campo-opens-lee-fosss-repopulate-mars-year"
+    },
+    "storyAt": "2026-12-22T15:53:56.000Z",
+    "photoOf": "the source's own photo for this story",
+    "release": {
+      "artist": "Del Campo, BNY",
+      "title": "Deseo"
+    },
+    "checks": [
+      "caption ok (511 chars, 6 hashtags, 0 mentions)",
+      "5 slide(s) online",
+      "video online",
+      "story online",
+      "website article ok",
+      "Instagram accepted the post (with motion cover)",
+      "Instagram accepted the story"
+    ],
+    "replaces": 806
   }
 ]

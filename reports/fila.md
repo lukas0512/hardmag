@@ -1,6 +1,6 @@
 # HARDMAG: fila de posts
 
-Atualizado terça, 22/12, 15:13 (hora de Lisboa). Cada post é escrito, revisado pelo editor-chefe, renderizado e testado na API do Instagram até 2 dias antes do horário. No horário, só é publicado.
+Atualizado terça, 22/12, 17:32 (hora de Lisboa). Cada post é escrito, revisado pelo editor-chefe, renderizado e testado na API do Instagram até 2 dias antes do horário. No horário, só é publicado.
 
 **Prontos:** 3 · **Horários ainda sem post (próximas 24 h):** quarta, 23/12, 08:57 Notícias PT, quarta, 23/12, 11:56 Almoço, quarta, 23/12, 15:11 Artistas, quarta, 23/12, 17:36 undefined, quarta, 23/12, 19:28 Cena, quarta, 23/12, 22:19 Noite
 
@@ -54,28 +54,28 @@ B: Back of the room
 Verificado: caption ok (521 chars, 6 hashtags, 0 mentions) · 1 slide(s) online · story online · website article ok · Instagram accepted the post · Instagram accepted the story
 
 ### terça, 22/12, 22:25 · Noite · ✅ pronto
-**Metroplex shares Juan Atkins memorial recording** (news)
+**Del Campo opens Lee Foss's Repopulate Mars year** (news)
 
-<img src="https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-12-22/2026-12-22-metroplex-shares-juan-atkins-memorial-recording-1.jpg" width="260"> <img src="https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-12-22/2026-12-22-metroplex-shares-juan-atkins-memorial-recording-2.jpg" width="130">
+<img src="https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-12-22/2026-12-22-del-campo-opens-lee-fosss-repopulate-mars-year-1.jpg" width="260"> <img src="https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-12-22/2026-12-22-del-campo-opens-lee-fosss-repopulate-mars-year-2.jpg" width="130"> <img src="https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-12-22/2026-12-22-del-campo-opens-lee-fosss-repopulate-mars-year-3.jpg" width="130"> <img src="https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-12-22/2026-12-22-del-campo-opens-lee-fosss-repopulate-mars-year-4.jpg" width="130"> <img src="https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-12-22/2026-12-22-del-campo-opens-lee-fosss-repopulate-mars-year-5.jpg" width="130">
 
 <details><summary>Legenda</summary>
 
 ```
-Juan Atkins' memorial, recorded in full: over two hours of Detroit's tributes.
+From Nestlé engineer to 110 gigs in 35 countries this year.
 
-Metroplex has released the recording of his celebration of life, held on 22 November at The Lincoln Factory in Detroit, with tributes from Kevin Saunderson, Carl Craig, DJ Minx and more. It ends with his daughter, Milan Ariel, performing Cybotron's 'Clear'.
+Portuguese DJ Del Campo releases 'Deseo' with BNY on Repopulate Mars, Lee Foss's US label, on 8 January. It's the label's first single of 2027, and a debut eight-track album is due next year.
 
-Our take: Two hours of Detroit honouring one of its pioneers is worth your time if you've ever played a techno record.
+Our take: Del Campo wants a Portuguese date every month; after opening Lee Foss's label year, he's earned that spot on our floors.
 
 Full story → hardmag.pt (link in bio)
 
-Source and photo: @electronicgroove
+Source and photo: NiT
 
-#juanatkins #detroittechno #techno #metroplex #cybotron
+#housemusic #techhouse #repopulatemars #portugal #porto #djlife
 ```
 </details>
 
-Verificado: caption ok (590 chars, 5 hashtags, 1 mentions) · 2 slide(s) online · video online · story online · website article ok · Instagram accepted the post (with motion cover) · Instagram accepted the story
+Verificado: caption ok (511 chars, 6 hashtags, 0 mentions) · 5 slide(s) online · video online · story online · website article ok · Instagram accepted the post (with motion cover) · Instagram accepted the story
 
 
 ## Recentes
