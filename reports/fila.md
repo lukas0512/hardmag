@@ -1,34 +1,10 @@
 # HARDMAG: fila de posts
 
-Atualizado terça, 22/12, 14:38 (hora de Lisboa). Cada post é escrito, revisado pelo editor-chefe, renderizado e testado na API do Instagram até 2 dias antes do horário. No horário, só é publicado.
+Atualizado terça, 22/12, 15:06 (hora de Lisboa). Cada post é escrito, revisado pelo editor-chefe, renderizado e testado na API do Instagram até 2 dias antes do horário. No horário, só é publicado.
 
-**Prontos:** 3 · **Horários ainda sem post (próximas 24 h):** terça, 22/12, 17:58 undefined, quarta, 23/12, 08:57 Notícias PT, quarta, 23/12, 11:56 Almoço, quarta, 23/12, 15:11 Artistas, quarta, 23/12, 17:36 undefined, quarta, 23/12, 19:28 Cena, quarta, 23/12, 22:19 Noite
+**Prontos:** 2 · **Horários ainda sem post (próximas 24 h):** terça, 22/12, 17:58 undefined, quarta, 23/12, 08:57 Notícias PT, quarta, 23/12, 11:56 Almoço, quarta, 23/12, 15:11 Artistas, quarta, 23/12, 17:36 undefined, quarta, 23/12, 19:28 Cena, quarta, 23/12, 22:19 Noite
 
 ## Próximos
-### terça, 22/12, 15:01 · Artistas · ✅ pronto
-**Robert Henke brings lasers to Culturgest** (news)
-
-<img src="https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-12-22/2026-12-22-robert-henke-brings-lasers-to-culturgest-1.jpg" width="260"> <img src="https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-12-22/2026-12-22-robert-henke-brings-lasers-to-culturgest-2.jpg" width="130"> <img src="https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-12-22/2026-12-22-robert-henke-brings-lasers-to-culturgest-3.jpg" width="130"> <img src="https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-12-22/2026-12-22-robert-henke-brings-lasers-to-culturgest-4.jpg" width="130"> <img src="https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-12-22/2026-12-22-robert-henke-brings-lasers-to-culturgest-5.jpg" width="130">
-
-<details><summary>Legenda</summary>
-
-```
-Lasers, Dolby Atmos and a telescope's first light in one Lisbon room.
-
-Robert Henke presents 'The First Light' at Culturgest on 14 May 2027, part of a first-half programme that also includes Drumming GP, Sarah Davachi and Sam Slater.
-
-Our take: Early 2027's sharpest electronic night in Lisbon might be in a concert hall, not a club.
-
-Full story → hardmag.pt (link in bio)
-
-Source and photo: Rimas e Batidas
-
-#roberthenke #culturgest #lisbon #electronicmusic #audiovisual #stevereich
-```
-</details>
-
-Verificado: caption ok (483 chars, 6 hashtags, 0 mentions) · 5 slide(s) online · story online · website article ok · Instagram accepted the post · Instagram accepted the story
-
 ### terça, 22/12, 20:05 · Cena · ✅ pronto
 **Front row or back of the room?** (poll)
 
@@ -77,6 +53,30 @@ Verificado: caption ok (590 chars, 5 hashtags, 1 mentions) · 2 slide(s) online 
 
 
 ## Recentes
+### terça, 22/12, 15:01 · Artistas · 📤 publicado
+**Robert Henke brings lasers to Culturgest** (news)
+
+<img src="https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-12-22/2026-12-22-robert-henke-brings-lasers-to-culturgest-1.jpg" width="260"> <img src="https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-12-22/2026-12-22-robert-henke-brings-lasers-to-culturgest-2.jpg" width="130"> <img src="https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-12-22/2026-12-22-robert-henke-brings-lasers-to-culturgest-3.jpg" width="130"> <img src="https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-12-22/2026-12-22-robert-henke-brings-lasers-to-culturgest-4.jpg" width="130"> <img src="https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-12-22/2026-12-22-robert-henke-brings-lasers-to-culturgest-5.jpg" width="130">
+
+<details><summary>Legenda</summary>
+
+```
+Lasers, Dolby Atmos and a telescope's first light in one Lisbon room.
+
+Robert Henke presents 'The First Light' at Culturgest on 14 May 2027, part of a first-half programme that also includes Drumming GP, Sarah Davachi and Sam Slater.
+
+Our take: Early 2027's sharpest electronic night in Lisbon might be in a concert hall, not a club.
+
+Full story → hardmag.pt (link in bio)
+
+Source and photo: Rimas e Batidas
+
+#roberthenke #culturgest #lisbon #electronicmusic #audiovisual #stevereich
+```
+</details>
+
+Verificado: caption ok (483 chars, 6 hashtags, 0 mentions) · 5 slide(s) online · story online · website article ok · Instagram accepted the post · Instagram accepted the story · [ver no Instagram](https://www.instagram.com/hardmag.news/)
+
 ### terça, 22/12, 12:30 · Almoço · 📤 publicado
 **Sara Landry once remixed Cardi B's WAP** (spotlight)
 
@@ -285,28 +285,4 @@ Tickets on Shotgun.
 </details>
 
 Verificado: caption ok (1376 chars, 6 hashtags, 15 mentions) · 9 slide(s) online · story online · 6 animated stories online · website article ok · [ver no Instagram](https://www.instagram.com/hardmag.news/)
-
-### segunda, 21/12, 09:00 · Notícias PT · 📤 publicado
-**Pedro Cazanova took house to #1 in Portugal** (spotlight)
-
-<img src="https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-12-21/2026-12-21-pedro-cazanova-took-house-to-1-in-portugal-1.jpg" width="260"> <img src="https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-12-21/2026-12-21-pedro-cazanova-took-house-to-1-in-portugal-2.jpg" width="130"> <img src="https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-12-21/2026-12-21-pedro-cazanova-took-house-to-1-in-portugal-3.jpg" width="130"> <img src="https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-12-21/2026-12-21-pedro-cazanova-took-house-to-1-in-portugal-4.jpg" width="130"> <img src="https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-12-21/2026-12-21-pedro-cazanova-took-house-to-1-in-portugal-5.jpg" width="130">
-
-<details><summary>Legenda</summary>
-
-```
-@pedrocazanova put a house record at #1 in Portugal.
-
-The Lisbon-born DJ and producer topped the chart with "Selfish Love" in 2009, founded Symphonik Records in 2013 and released his self-titled debut album in 2014.
-
-Our take: Portuguese house has more history than the malta under 25 knows, and Cazanova's chart run belongs in that story.
-
-Full story → hardmag.pt (link in bio)
-
-📸 Ray jay jay3001, CC BY-SA 3.0, via Wikimedia Commons
-
-#housemusic #portuguesehouse #lisbon #portugal #pedrocazanova
-```
-</details>
-
-Verificado: caption ok (498 chars, 6 hashtags, 1 mentions) · 5 slide(s) online · video online · story online · website article ok · Instagram accepted the post (with motion cover) · Instagram accepted the story · [ver no Instagram](https://www.instagram.com/hardmag.news/)
 
