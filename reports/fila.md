@@ -1,8 +1,8 @@
 # HARDMAG: fila de posts
 
-Atualizado terça, 22/12, 04:51 (hora de Lisboa). Cada post é escrito, revisado pelo editor-chefe, renderizado e testado na API do Instagram até 2 dias antes do horário. No horário, só é publicado.
+Atualizado terça, 22/12, 07:15 (hora de Lisboa). Cada post é escrito, revisado pelo editor-chefe, renderizado e testado na API do Instagram até 2 dias antes do horário. No horário, só é publicado.
 
-**Prontos:** 2 · **Horários ainda sem post (próximas 24 h):** terça, 22/12, 15:01 Artistas, terça, 22/12, 17:58 undefined, terça, 22/12, 20:05 Cena, terça, 22/12, 22:25 Noite, quarta, 23/12, 08:57 Notícias PT, quarta, 23/12, 11:56 Almoço, quarta, 23/12, 15:11 Artistas, quarta, 23/12, 17:36 undefined, quarta, 23/12, 19:28 Cena, quarta, 23/12, 22:19 Noite
+**Prontos:** 3 · **Horários ainda sem post (próximas 24 h):** terça, 22/12, 17:58 undefined, terça, 22/12, 20:05 Cena, terça, 22/12, 22:25 Noite, quarta, 23/12, 08:57 Notícias PT, quarta, 23/12, 11:56 Almoço, quarta, 23/12, 15:11 Artistas, quarta, 23/12, 17:36 undefined, quarta, 23/12, 19:28 Cena, quarta, 23/12, 22:19 Noite
 
 ## Próximos
 ### terça, 22/12, 08:38 · Notícias PT · ✅ pronto
@@ -52,6 +52,30 @@ Full story → hardmag.pt (link in bio)
 </details>
 
 Verificado: caption ok (569 chars, 5 hashtags, 2 mentions) · 5 slide(s) online · video online · story online · website article ok · Instagram accepted the post (with motion cover) · Instagram accepted the story
+
+### terça, 22/12, 15:01 · Artistas · ✅ pronto
+**Native Instruments says customer data copied** (news)
+
+<img src="https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-12-22/2026-12-22-native-instruments-says-customer-data-copied-1.jpg" width="260"> <img src="https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-12-22/2026-12-22-native-instruments-says-customer-data-copied-2.jpg" width="130"> <img src="https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-12-22/2026-12-22-native-instruments-says-customer-data-copied-3.jpg" width="130"> <img src="https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-12-22/2026-12-22-native-instruments-says-customer-data-copied-4.jpg" width="130">
+
+<details><summary>Legenda</summary>
+
+```
+Got an unexpected email about your Native Instruments account? Treat it with care.
+
+Native Instruments says a related party's access credential was used on 1 December to copy customer account data, but it hasn't detailed what was taken. NI says passwords, login credentials and detailed payment info were not included.
+
+Our take: The leak itself sounds contained, but vague answers about what was copied won't help NI rebuild trust after a turbulent year.
+
+Full story → hardmag.pt (link in bio)
+
+Source and photo: MusicTech
+
+#nativeinstruments #musicproduction #producers #studiogear #datasecurity
+```
+</details>
+
+Verificado: caption ok (597 chars, 5 hashtags, 0 mentions) · 4 slide(s) online · video online · story online · website article ok · Instagram accepted the post (with motion cover) · Instagram accepted the story
 
 
 ## Recentes
