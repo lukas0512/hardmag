@@ -1,7 +1,34 @@
 {
-  "lastRun": "2026-12-22T14:28:09.231Z",
-  "trends": "licença parental (200+), ansr (200+), fernando seara (500+), xbox (100+), dados (2000+), gonçalo ramos (2000+), sri lanka vs india (1000+), notícia (200+), crime (10000+), endrick (200+)",
+  "lastRun": "2026-12-22T23:50:07.546Z",
+  "trends": "sesimbra (200+), stellantis (200+), diogo jota (500+), pimenta (200+), resultado sporting (100+), supercopa italiana (100+), números euromilhões (1000+), fábrica (200+), júlia pinheiro (1000+), bruna gomes (200+)",
   "stories": [
+    {
+      "title": "London Mayor Sadiq Khan introduces city-wide licensing policy in bid to boost nightlife",
+      "url": "https://ra.co/news/86625",
+      "source": "Resident Advisor",
+      "published": "2026-12-22T09:00",
+      "summary": "London's first Strategic Licensing Policy took effect on 22 December and covers all 35 of the city's licensing authorities. It pushes for flexible, staggered closing times, protection for venues under the Agent of Change principle, and support for grassroots and LGBTQIA+ spaces. The Mayor can also call in decisions of strategic importance. It does not guarantee later hours or change existing licences, and it follows a consultation with 4,002 responses in a nightlife economy worth over £21bn a year.",
+      "portugal": false,
+      "image": "https://static.ra.co/images/news/2026/sadiqi.png"
+    },
+    {
+      "title": "Native Instruments confirms customer data breach after unauthorised access",
+      "url": "https://ra.co/news/86629",
+      "source": "Resident Advisor",
+      "published": "2026-12-22T10:30",
+      "summary": "Native Instruments says a limited amount of customer account data was copied using a technical access credential belonging to a related party, which had not been deactivated. The company found the incident on 1 December and disclosed it on 18 December. It says no passwords, login credentials or detailed payment data were taken, accounts were not accessed, and products and licences are unaffected. Customers are told to watch out for unexpected emails asking for payment details.",
+      "portugal": false,
+      "image": "https://static.ra.co/images/news/2026/natinssssss.png"
+    },
+    {
+      "title": "John Doran assina a primeira biografia autorizada de Aphex Twin",
+      "url": "https://www.rimasebatidas.pt/john-doran-assina-a-primeira-biografia-autorizada-de-aphex-twin/",
+      "source": "Rimas e Batidas",
+      "published": "2026-12-22T09:33:09.000Z",
+      "summary": "The Quietus co-founder John Doran has written 'Selected Ambient Words: Aphex Twin and the Portal to Acid Cornwall', the first authorised biography of Richard D. James, approved by James and Warp Records. Astra House will publish the 352-page book in September 2027. It traces how Chicago house, Detroit techno, cheap synths and home computers shaped his generation, and maps Cornish history and folklore across 101 places linked to his music.",
+      "portugal": false,
+      "image": "https://www.rimasebatidas.pt/wp-content/uploads/2026/12/aphex-twin.jpeg"
+    },
     {
       "title": "Já há cartaz para o Festival Neopop, Richie Hawtin entre os convidados",
       "url": "https://rr.pt/noticia/vida/2026/12/22/ja-ha-cartaz-para-o-festival-neopop-richie-hawtin-entre-os-convidados/498579/",
@@ -12,33 +39,6 @@
       "image": "https://images.rr.pt/432926312389dd79fafa_socialshare.jpg"
     },
     {
-      "title": "London Mayor Sadiq Khan introduces city-wide licensing policy in bid to boost nightlife",
-      "url": "https://ra.co/news/86625",
-      "source": "Resident Advisor",
-      "published": "2026-12-22T09:00",
-      "summary": "London's first Strategic Licensing Policy took effect on 22 December. It sets one framework for all 35 licensing authorities, with priorities that include flexible and staggered closing times, support for small, independent and LGBTQIA+ venues, and protection for established venues from nearby new developments. It does not guarantee later hours. The Mayor gains the power to call in decisions of strategic importance, and the policy followed a consultation with 4,002 responses.",
-      "portugal": false,
-      "image": "https://static.ra.co/images/news/2026/sadiqi.png"
-    },
-    {
-      "title": "Native Instruments confirms customer data breach after unauthorised access",
-      "url": "https://ra.co/news/86629",
-      "source": "Resident Advisor",
-      "published": "2026-12-22T10:30",
-      "summary": "Native Instruments says a limited amount of customer account information was copied using a technical access credential belonging to a related party. The credential had not been deactivated after that person's access was withdrawn, and the company identified the incident on 1 December. NI says payment details, passwords and login credentials were not included, accounts were not accessed, and products and licences are unaffected. It advises customers to be wary of unexpected emails asking for payment information.",
-      "portugal": false,
-      "image": "https://static.ra.co/images/news/2026/natinssssss.png"
-    },
-    {
-      "title": "Montreal club Apt. 200 to close after 13 years",
-      "url": "https://ra.co/news/86626",
-      "source": "Resident Advisor",
-      "published": "2026-12-21T15:30",
-      "summary": "Apt. 200, a loft-style club on Saint-Laurent Boulevard in Montreal, will close on 31 December after 13 years. The building was sold and the new owners chose not to keep it as a nightclub. The venue opened in 2013, is run by the creative agency Saintwoods, and hosted artists including Kaytranada. Its farewell message read: \"This is not goodbye forever, but goodbye for now.\"",
-      "portugal": false,
-      "image": "https://static.ra.co/images/news/2026/apt200mont.png"
-    },
-    {
       "title": "Drumming GP, Sarah Davachi e Robert Henke na nova temporada da Culturgest",
       "url": "https://www.rimasebatidas.pt/drumming-gp-sarah-davachi-e-robert-henke-na-nova-temporada-da-culturgest/",
       "source": "Rimas e Batidas",
@@ -46,24 +46,6 @@
       "summary": "Culturgest in Lisbon has announced its music programme for the first half of 2027. On 14 May, Robert Henke presents 'The First Light', a piece that pairs a laser system with spatialised Dolby Atmos sound and is inspired by a telescope capturing cosmic light for the first time. Also on the programme: Drumming GP playing Steve Reich works for his 90th birthday (3 April), Sarah Davachi's 'The Will of Tongues' (16 April) and Sam Slater's 'Lunng' (26 May). The article gives no ticket prices except free entry to the 13 February concert.",
       "portugal": true,
       "image": "https://www.rimasebatidas.pt/wp-content/uploads/2026/12/Drumming-Plays-Steve-Reich_4_Original.jpeg"
-    },
-    {
-      "title": "John Doran assina a primeira biografia autorizada de Aphex Twin",
-      "url": "https://www.rimasebatidas.pt/john-doran-assina-a-primeira-biografia-autorizada-de-aphex-twin/",
-      "source": "Rimas e Batidas",
-      "published": "2026-12-22T09:33:09.000Z",
-      "summary": "The Quietus co-founder John Doran has written 'Selected Ambient Words: Aphex Twin and the Portal to Acid Cornwall', described as the first authorised Aphex Twin biography, with the blessing of Richard D. James and Warp. Astra House will publish the 352-page book in September 2027. The first half covers how Chicago house, Detroit techno and cheap synths shaped 1990s British electronic music. The second half maps 101 places in Cornwall and south-west England linked to his music.",
-      "portugal": false,
-      "image": "https://www.rimasebatidas.pt/wp-content/uploads/2026/12/aphex-twin.jpeg"
-    },
-    {
-      "title": "Neopop: HAYES, Rene Wise e DJ Pepo entre as confirmações para 2027",
-      "url": "https://acabine.pt/2026/12/neopop-hayes-rene-wise-e-dj-pepo-entre-as-confirmacoes-para-2027/",
-      "source": "A Cabine",
-      "published": "2026-12-21T19:00:52.000Z",
-      "summary": "Neopop has announced the first 12 names for its 2027 edition, which runs 5–7 August at Forte de Santiago da Barra in Viana do Castelo: Richie Hawtin, Dixon, Dax J (live), Funk Assault (Alarico & Chlär), Rene Wise, Hayes Collective, Fumi, DJ Pepo (exclusive vinyl set), AEREA (live), Cloudy, Ogazón and Freddy K. Portuguese collective HAYES marks ten years with a face-to-face set by Temudo, Nørbak, Cravo and VIL, a format they recently played at Lux Frágil. More names will follow in the coming months. Tickets are on sale at neopopfestival.com; no prices are given.",
-      "portugal": true,
-      "image": "https://acabine.pt/wp-content/uploads/2023/07/temudo-lisb-on-jardim-sonoro-2023-ruben-jose.jpg"
     }
   ]
 }
