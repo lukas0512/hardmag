@@ -1,201 +1,5 @@
 [
   {
-    "key": "2026-12-09-pt-scene",
-    "day": "2026-12-09",
-    "slot": "pt-scene",
-    "at": "2026-12-09T20:00:00.000Z",
-    "status": "posted",
-    "preparedAt": "2026-12-09T12:13:54.949Z",
-    "headline": "Ex-Goldman banker steers Beatport's new PE round",
-    "kind": "news",
-    "urls": [
-      "https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-12-09/2026-12-09-ex-goldman-banker-steers-beatports-new-pe-round-1.jpg",
-      "https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-12-09/2026-12-09-ex-goldman-banker-steers-beatports-new-pe-round-2.jpg",
-      "https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-12-09/2026-12-09-ex-goldman-banker-steers-beatports-new-pe-round-3.jpg",
-      "https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-12-09/2026-12-09-ex-goldman-banker-steers-beatports-new-pe-round-4.jpg",
-      "https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-12-09/2026-12-09-ex-goldman-banker-steers-beatports-new-pe-round-5.jpg"
-    ],
-    "videoUrl": "https://cdn.jsdelivr.net/gh/lukas0512/hardmag@media/media/2026-12-09/2026-12-09-ex-goldman-banker-steers-beatports-new-pe-round-1.mp4",
-    "storyUrl": "https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-12-09/2026-12-09-ex-goldman-banker-steers-beatports-new-pe-round-story.jpg",
-    "caption": "The store you buy your tracks from just took more private equity money.\n\nSquare Nine Capital is refinancing and recapitalising Beatport, whose incoming CEO Matt Gralen started at Goldman Sachs. 5 Mag says the platform keeps adding new fees on top of its 50% cut of sales.\n\nOur take: If you sell on Beatport from Lisbon or Porto, read every new fee: whoever sets them answers to investors, not the pista.\n\n@boilerroomtv\n\nFull story → hardmag.pt (link in bio)\n\nSource and photo: 5 Mag\n\n#beatport #musicindustry #privateequity #djlife #techno #housemusic",
-    "handles": [
-      "boilerroomtv"
-    ],
-    "article": {
-      "slug": "2026-12-09-ex-goldman-banker-steers-beatports-new-pe-round",
-      "kicker": "INDUSTRY",
-      "headline": "Ex-Goldman banker steers Beatport's new PE round",
-      "highlight": [
-        "Beatport's"
-      ],
-      "standfirst": "Private equity firm Square Nine Capital is refinancing and recapitalising Beatport, believed to be controlled by Axar Capital, on undisclosed terms.",
-      "body": [
-        "Beatport is taking fresh private equity money. Square Nine Capital is refinancing the dance music download store and adding a recapitalisation. Neither side has disclosed the terms.",
-        "The platform is believed to be controlled by another private equity firm, Axar Capital, though the size of Axar's stake isn't clear. In its statement, Square Nine said it had \"tremendous respect\" for Axar and what it had built with Beatport's management. Square Nine managing partner Nicole Musicco wrote on LinkedIn that she looked forward to supporting incoming CEO Matt Gralen, Axar and the Beatport team.",
-        "The business press reported the deal first. Music outlets took almost a week to notice it. When they did, they pointed to past statements from Gralen and his predecessor, Robb McDaniels, both of whom have hinted at an acquisition spree aimed at real-world businesses. Beatport has history there: it came out of the 2016 bankruptcy of SFX, Robert FX Sillerman's EDM conglomerate.",
-        "5 Mag looked at who has been running Beatport. Gralen started his career at Goldman Sachs and worked at investment bank Raine Group as recently as 2016. While McDaniels was CEO, he also worked as a venture advisor for TechInvest, a private equity firm in Dubai.",
-        "5 Mag argues that this is no accident. It says the job is to squeeze money out of both buyers and sellers. As proof, it points to new Beatport features that charge fees on top of the store's 50% cut of sales, for services artists and labels used to get for free.",
-        "Beatport isn't the only one. Boiler Room and Superstruct are also owned by private equity firms. 5 Mag argues it's now quicker to list the electronic music businesses that haven't taken private equity money than the ones that have."
-      ],
-      "source": "5 Mag",
-      "sourceUrl": "https://5mag.net/features/galaxy-brain/why-is-every-ceo-of-beatport-an-investment-banker/?utm_source=rss&utm_medium=rss&utm_campaign=why-is-every-ceo-of-beatport-an-investment-banker",
-      "image": "https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-12-09/2026-12-09-ex-goldman-banker-steers-beatports-new-pe-round-photo1.jpg",
-      "hashtags": [
-        "beatport",
-        "musicindustry",
-        "privateequity",
-        "djlife",
-        "techno",
-        "housemusic"
-      ],
-      "issue": 96,
-      "points": [
-        {
-          "title": "Been here before",
-          "text": "Beatport came out of the 2016 bankruptcy of SFX, Robert FX Sillerman's EDM conglomerate. Now Gralen and McDaniels have both hinted at an acquisition spree targeting real-world businesses."
-        },
-        {
-          "title": "5 Mag's charge",
-          "text": "5 Mag says Beatport keeps adding fees on top of its 50% cut of sales, for things artists and labels once got for free."
-        },
-        {
-          "title": "Not alone",
-          "text": "Boiler Room and Superstruct are also owned by private equity firms. 5 Mag argues the list of dance music businesses without PE money is now the shorter one."
-        }
-      ],
-      "beat": "club",
-      "heat": 5,
-      "quality": {
-        "interest": 6,
-        "accuracy": 8,
-        "hook": 7
-      },
-      "slot": "pt-scene"
-    },
-    "posted": {
-      "id": "e4c7143588a5",
-      "url": "https://5mag.net/features/galaxy-brain/why-is-every-ceo-of-beatport-an-investment-banker/?utm_source=rss&utm_medium=rss&utm_campaign=why-is-every-ceo-of-beatport-an-investment-banker",
-      "title": "Why Is Every CEO of Beatport an Investment Banker?",
-      "headline": "Ex-Goldman banker steers Beatport's new PE round",
-      "source": "5 Mag",
-      "slug": "2026-12-09-ex-goldman-banker-steers-beatports-new-pe-round"
-    },
-    "storyAt": "2026-12-08T20:04:02.000Z",
-    "checks": [
-      "caption ok (551 chars, 6 hashtags, 1 mentions)",
-      "5 slide(s) online",
-      "video online",
-      "story online",
-      "website article ok",
-      "Instagram accepted the post (with motion cover)",
-      "Instagram accepted the story"
-    ],
-    "previewMsgId": 478,
-    "previewFor": "2026-12-09T12:13:54.949Z",
-    "previewAt": "2026-12-09T12:14:59.367Z",
-    "board": "posted link",
-    "refreshTried": "2026-12-09T15:04:55.317Z",
-    "igMediaId": "17983751484143833",
-    "publishedAt": "2026-12-09T20:02:51.536Z",
-    "permalink": "https://www.instagram.com/p/DgvZEE_GWdp/"
-  },
-  {
-    "key": "2026-12-09-pt-night",
-    "day": "2026-12-09",
-    "slot": "pt-night",
-    "at": "2026-12-09T22:20:00.000Z",
-    "status": "posted",
-    "preparedAt": "2026-12-09T17:29:00.678Z",
-    "headline": "Buraka's RIOT releases debut album Croma",
-    "kind": "news",
-    "urls": [
-      "https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-12-09/2026-12-09-burakas-riot-releases-debut-album-croma-1.jpg",
-      "https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-12-09/2026-12-09-burakas-riot-releases-debut-album-croma-2.jpg",
-      "https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-12-09/2026-12-09-burakas-riot-releases-debut-album-croma-3.jpg",
-      "https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-12-09/2026-12-09-burakas-riot-releases-debut-album-croma-4.jpg",
-      "https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-12-09/2026-12-09-burakas-riot-releases-debut-album-croma-5.jpg"
-    ],
-    "videoUrl": "https://cdn.jsdelivr.net/gh/lukas0512/hardmag@media/media/2026-12-09/2026-12-09-burakas-riot-releases-debut-album-croma-1.mp4",
-    "storyUrl": "https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-12-09/2026-12-09-burakas-riot-releases-debut-album-croma-story.jpg",
-    "caption": "Buraka Som Sistema's RIOT drops 'Croma', his first solo album.\n\nTen tracks of afro house, dubstep and Brazilian funk on Mar Records, with Del Groove, Selma Uamusse and Supa Squad.\n\nOur take: After Buraka, Cool Train Crew and Metalheadz, a full album under Pité's own name feels overdue.\n\nFull story → hardmag.pt (link in bio)\n\nSource and photo: A Cabine\n\n#riot #burakasomsistema #afrohouse #drumandbass #lisbon",
-    "handles": [],
-    "article": {
-      "slug": "2026-12-09-burakas-riot-releases-debut-album-croma",
-      "kicker": "RELEASE",
-      "headline": "Buraka's RIOT releases debut album Croma",
-      "highlight": [
-        "RIOT"
-      ],
-      "standfirst": "RIOT, aka Buraka Som Sistema's Rui Pité, releases his first solo album under his own name, 'Croma', on Mar Records.",
-      "body": [
-        "RIOT has released 'Croma', his first solo album under his own name. The record is out now on Mar Records.",
-        "RIOT is the project of Rui Pité, the DJ, producer and drummer best known from Buraka Som Sistema. 'Croma' is the first time he has put a full-length record out under his own name.",
-        "The album runs to ten tracks and moves through afro house, dubstep and Brazilian funk. Three guests appear across it: Del Groove, Selma Uamusse and Supa Squad.",
-        "It isn't his first solo release. 'Croma' follows 'O Toque', the EP Pité put out in 2023.",
-        "Buraka is only part of his story. Pité was also in Cool Train Crew, a Lisbon drum & bass crew, and his productions have come out on Skalator, Counterpoint and Metalheadz.",
-        "So the album draws on several scenes at once: the Buraka years, the Lisbon drum & bass crew and those labels. On 'Croma' they all go out under one name, his own, and the guest list keeps the record rooted in the people around him."
-      ],
-      "source": "A Cabine",
-      "sourceUrl": "https://acabine.pt/2026/12/croma-riot-lanca-primeiro-album/",
-      "image": "https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-12-09/2026-12-09-burakas-riot-releases-debut-album-croma-photo1.jpg",
-      "hashtags": [
-        "riot",
-        "burakasomsistema",
-        "afrohouse",
-        "drumandbass",
-        "lisbon"
-      ],
-      "issue": 98,
-      "points": [
-        {
-          "title": "2023: 'O Toque'",
-          "text": "His first solo album follows the 2023 EP 'O Toque'."
-        },
-        {
-          "title": "Cool Train Crew",
-          "text": "He was part of Lisbon drum & bass crew Cool Train Crew."
-        },
-        {
-          "title": "Skalator, Counterpoint, Metalheadz",
-          "text": "He has released on Skalator, Counterpoint and Metalheadz."
-        }
-      ],
-      "beat": "pt",
-      "heat": 7,
-      "quality": {
-        "interest": 7,
-        "accuracy": 10,
-        "hook": 7
-      },
-      "slot": "pt-night"
-    },
-    "posted": {
-      "id": "286c67d29954",
-      "url": "https://acabine.pt/2026/12/croma-riot-lanca-primeiro-album/",
-      "title": "\"Croma\": RIOT lança primeiro álbum",
-      "headline": "Buraka's RIOT releases debut album Croma",
-      "source": "A Cabine",
-      "slug": "2026-12-09-burakas-riot-releases-debut-album-croma"
-    },
-    "storyAt": "2026-12-09T14:25:24.000Z",
-    "checks": [
-      "caption ok (410 chars, 5 hashtags, 0 mentions)",
-      "5 slide(s) online",
-      "video online",
-      "story online",
-      "website article ok",
-      "Instagram accepted the post (with motion cover)",
-      "Instagram accepted the story"
-    ],
-    "previewMsgId": 489,
-    "previewFor": "2026-12-09T17:29:00.678Z",
-    "previewAt": "2026-12-09T17:30:09.579Z",
-    "board": "posted link",
-    "igMediaId": "18142079056656291",
-    "publishedAt": "2026-12-09T22:22:58.608Z",
-    "permalink": "https://www.instagram.com/p/DgvpGTvCElL/"
-  },
-  {
     "key": "2026-12-10-pt-news",
     "day": "2026-12-10",
     "slot": "pt-news",
@@ -6198,7 +6002,7 @@
     "day": "2026-12-23",
     "slot": "pt-night",
     "at": "2026-12-23T22:19:00.000Z",
-    "status": "ready",
+    "status": "posted",
     "preparedAt": "2026-12-23T14:38:09.467Z",
     "headline": "Dom Dolla slams rise of AI tracks on Beatport",
     "kind": "news",
@@ -6269,7 +6073,9 @@
     "previewFor": "2026-12-23T14:38:09.467Z",
     "previewAt": "2026-12-23T14:39:21.071Z",
     "board": "new",
-    "refreshTried": "2026-12-23T17:26:00.186Z"
+    "refreshTried": "2026-12-23T17:26:00.186Z",
+    "igMediaId": "18349562392285613",
+    "publishedAt": "2026-12-23T22:26:03.529Z"
   },
   {
     "key": "2026-12-23-pt-reel",

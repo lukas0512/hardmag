@@ -1,11 +1,14 @@
 # HARDMAG: fila de posts
 
-Atualizado quarta, 23/12, 19:47 (hora de Lisboa). Cada post é escrito, revisado pelo editor-chefe, renderizado e testado na API do Instagram até 2 dias antes do horário. No horário, só é publicado.
+Atualizado quarta, 23/12, 22:26 (hora de Lisboa). Cada post é escrito, revisado pelo editor-chefe, renderizado e testado na API do Instagram até 2 dias antes do horário. No horário, só é publicado.
 
-**Prontos:** 1 · **Horários ainda sem post (próximas 24 h):** quinta, 24/12, 08:35 Notícias PT, quinta, 24/12, 12:03 Almoço, quinta, 24/12, 14:50 Artistas, quinta, 24/12, 17:55 undefined, quinta, 24/12, 20:03 Cena, quinta, 24/12, 22:23 Noite
+**Prontos:** 0 · **Horários ainda sem post (próximas 24 h):** quinta, 24/12, 08:35 Notícias PT, quinta, 24/12, 12:03 Almoço, quinta, 24/12, 14:50 Artistas, quinta, 24/12, 17:55 undefined, quinta, 24/12, 20:03 Cena, quinta, 24/12, 22:23 Noite
 
 ## Próximos
-### quarta, 23/12, 22:19 · Noite · ✅ pronto
+_Nada na fila agora._
+
+## Recentes
+### quarta, 23/12, 22:19 · Noite · 📤 publicado
 **Dom Dolla slams rise of AI tracks on Beatport** (news)
 
 <img src="https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-12-23/2026-12-23-dom-dolla-slams-rise-of-ai-tracks-on-beatport-1.jpg" width="260"> <img src="https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-12-23/2026-12-23-dom-dolla-slams-rise-of-ai-tracks-on-beatport-2.jpg" width="130">
@@ -28,10 +31,8 @@ Source: @djmagofficial
 ```
 </details>
 
-Verificado: caption ok (502 chars, 5 hashtags, 1 mentions) · 2 slide(s) online · video online · story online · website article ok · Instagram accepted the post (with motion cover) · Instagram accepted the story
+Verificado: caption ok (502 chars, 5 hashtags, 1 mentions) · 2 slide(s) online · video online · story online · website article ok · Instagram accepted the post (with motion cover) · Instagram accepted the story · [ver no Instagram](https://www.instagram.com/hardmag.news/)
 
-
-## Recentes
 ### quarta, 23/12, 19:28 · Cena · 📤 publicado
 **Kanye settles Marshall Jefferson sample suit** (news)
 
@@ -200,30 +201,4 @@ B: Back of the room
 </details>
 
 Verificado: caption ok (521 chars, 6 hashtags, 0 mentions) · 1 slide(s) online · story online · website article ok · Instagram accepted the post · Instagram accepted the story · [ver no Instagram](https://www.instagram.com/hardmag.news/)
-
-### terça, 22/12, 17:58 · pt-reel · 📤 publicado
-**Berlin drug tests find NEP sold as mephedrone** (reel)
-
-<img src="https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-12-22/2026-12-21-berlin-drug-tests-find-nep-sold-as-mephedrone-reel.jpg" width="260">
-
-<details><summary>Legenda</summary>
-
-```
-The story in 35 seconds, sound on.
-
-One October sample sold as mephedrone in Berlin was 96% NEP, with no mephedrone at all.
-
-Berlin's drug checking project flagged nearly half of 1,858 samples tested January–November 2026. NEP works at much lower doses, so dosing it like mephedrone risks overdose, and poisonings have already been reported from clubs and counselling sessions.
-
-Our take: When mephedrone can secretly be NEP, dosing out of habit is a gamble on any dancefloor, Lisbon and Porto included.
-
-Full story → hardmag.pt (link in bio)
-
-Source and photo: FAZEmag
-
-#drugchecking #harmreduction #berlin #clubculture #techno #nightlife
-```
-</details>
-
-Verificado: reel online (11.6 MB), cover online, caption ok (639 chars) · narration: 6 lines · Instagram accepted the reel · [ver no Instagram](https://www.instagram.com/hardmag.news/)
 
