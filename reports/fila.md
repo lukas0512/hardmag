@@ -1,8 +1,8 @@
 # HARDMAG: fila de posts
 
-Atualizado quarta, 23/12, 04:34 (hora de Lisboa). Cada post é escrito, revisado pelo editor-chefe, renderizado e testado na API do Instagram até 2 dias antes do horário. No horário, só é publicado.
+Atualizado quarta, 23/12, 07:35 (hora de Lisboa). Cada post é escrito, revisado pelo editor-chefe, renderizado e testado na API do Instagram até 2 dias antes do horário. No horário, só é publicado.
 
-**Prontos:** 2 · **Horários ainda sem post (próximas 24 h):** quarta, 23/12, 15:11 Artistas, quarta, 23/12, 17:36 undefined, quarta, 23/12, 19:28 Cena, quarta, 23/12, 22:19 Noite, quinta, 24/12, 08:35 Notícias PT, quinta, 24/12, 12:03 Almoço, quinta, 24/12, 14:50 Artistas, quinta, 24/12, 17:55 undefined, quinta, 24/12, 20:03 Cena, quinta, 24/12, 22:23 Noite
+**Prontos:** 3 · **Horários ainda sem post (próximas 24 h):** quarta, 23/12, 17:36 undefined, quarta, 23/12, 19:28 Cena, quarta, 23/12, 22:19 Noite, quinta, 24/12, 08:35 Notícias PT, quinta, 24/12, 12:03 Almoço, quinta, 24/12, 14:50 Artistas, quinta, 24/12, 17:55 undefined, quinta, 24/12, 20:03 Cena, quinta, 24/12, 22:23 Noite
 
 ## Próximos
 ### quarta, 23/12, 08:57 · Notícias PT · ✅ pronto
@@ -52,6 +52,30 @@ Source and photo: @electronicgroove
 </details>
 
 Verificado: caption ok (582 chars, 5 hashtags, 1 mentions) · 4 slide(s) online · story online · website article ok · Instagram accepted the post · Instagram accepted the story
+
+### quarta, 23/12, 15:11 · Artistas · ✅ pronto
+**UNIGHT seeks €200k to keep Kyiv clubs open** (news)
+
+<img src="https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-12-23/2026-12-23-unight-seeks-200k-to-keep-kyiv-clubs-open-1.jpg" width="260"> <img src="https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-12-23/2026-12-23-unight-seeks-200k-to-keep-kyiv-clubs-open-2.jpg" width="130"> <img src="https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-12-23/2026-12-23-unight-seeks-200k-to-keep-kyiv-clubs-open-3.jpg" width="130"> <img src="https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-12-23/2026-12-23-unight-seeks-200k-to-keep-kyiv-clubs-open-4.jpg" width="130"> <img src="https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-12-23/2026-12-23-unight-seeks-200k-to-keep-kyiv-clubs-open-5.jpg" width="130">
+
+<details><summary>Legenda</summary>
+
+```
+Kyiv's clubs face another winter of blackouts, with half of Ukraine's power capacity gone.
+
+UNIGHT, the city's nightlife association, has launched a €200,000 emergency fund to cover a season of electricity, heating, water, rent and salaries for independent venues, promoters and collectives. Clubs can get grants of up to €10,000.
+
+Our take: Any Lisbon or Porto crew with a free night should run a fundraiser for this; a story share isn't enough.
+
+Full story → hardmag.pt (link in bio)
+
+Source and photo: @crackmagazine
+
+#kyiv #unight #clubculture #techno #ukraine #nightlife
+```
+</details>
+
+Verificado: caption ok (575 chars, 6 hashtags, 1 mentions) · 5 slide(s) online · video online · story online · website article ok · Instagram accepted the post (with motion cover) · Instagram accepted the story
 
 
 ## Recentes

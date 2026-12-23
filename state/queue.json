@@ -6290,5 +6290,96 @@
     "previewAt": "2026-12-23T04:34:43.872Z",
     "board": "new",
     "refreshTried": "2026-12-23T07:05:51.746Z"
+  },
+  {
+    "key": "2026-12-23-pt-artists",
+    "day": "2026-12-23",
+    "slot": "pt-artists",
+    "at": "2026-12-23T15:11:00.000Z",
+    "status": "ready",
+    "preparedAt": "2026-12-23T07:34:55.472Z",
+    "headline": "UNIGHT seeks €200k to keep Kyiv clubs open",
+    "kind": "news",
+    "urls": [
+      "https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-12-23/2026-12-23-unight-seeks-200k-to-keep-kyiv-clubs-open-1.jpg",
+      "https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-12-23/2026-12-23-unight-seeks-200k-to-keep-kyiv-clubs-open-2.jpg",
+      "https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-12-23/2026-12-23-unight-seeks-200k-to-keep-kyiv-clubs-open-3.jpg",
+      "https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-12-23/2026-12-23-unight-seeks-200k-to-keep-kyiv-clubs-open-4.jpg",
+      "https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-12-23/2026-12-23-unight-seeks-200k-to-keep-kyiv-clubs-open-5.jpg"
+    ],
+    "videoUrl": "https://cdn.jsdelivr.net/gh/lukas0512/hardmag@media/media/2026-12-23/2026-12-23-unight-seeks-200k-to-keep-kyiv-clubs-open-1.mp4",
+    "storyUrl": "https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-12-23/2026-12-23-unight-seeks-200k-to-keep-kyiv-clubs-open-story.jpg",
+    "caption": "Kyiv's clubs face another winter of blackouts, with half of Ukraine's power capacity gone.\n\nUNIGHT, the city's nightlife association, has launched a €200,000 emergency fund to cover a season of electricity, heating, water, rent and salaries for independent venues, promoters and collectives. Clubs can get grants of up to €10,000.\n\nOur take: Any Lisbon or Porto crew with a free night should run a fundraiser for this; a story share isn't enough.\n\nFull story → hardmag.pt (link in bio)\n\nSource and photo: @crackmagazine\n\n#kyiv #unight #clubculture #techno #ukraine #nightlife",
+    "handles": [],
+    "article": {
+      "slug": "2026-12-23-unight-seeks-200k-to-keep-kyiv-clubs-open",
+      "kicker": "CLUB CULTURE",
+      "headline": "UNIGHT seeks €200k to keep Kyiv clubs open",
+      "highlight": [
+        "Kyiv"
+      ],
+      "standfirst": "Kyiv's nightlife association wants to cover a season of electricity, heating, water, rent and salaries for independent venues, promoters and collectives through the blackouts.",
+      "body": [
+        "UNIGHT, the association that represents Kyiv's nightlife, has launched a €200,000 emergency fund to help the city's independent clubs, promoters and collectives get through the winter.",
+        "The fund is meant to pay for one season of basic running costs: electricity, heating, water, rent and salaries. Clubs, bars and studios can apply for grants of up to €10,000, promoters and collectives for up to €5,000. UNIGHT was set up in 2022 by a group of clubs, promoters and collectives, and is now asking the international music community for help.",
+        "Before Russia's full-scale invasion in February 2022, Kyiv was one of Europe's most exciting club cities. Many of its clubs then served as shelters and volunteer hubs, and reopened with a clear purpose: bring people together and raise money for those hit by the war. Today curfews push parties earlier, venues run on generators and batteries during constant blackouts, and nearly every event is also a fundraiser.",
+        "This winter is expected to be harder. Ticket sales are falling, local brands are cutting budgets and running costs keep rising. UNIGHT says around half of Ukraine's power generation capacity has been lost, and last winter many Kyiv venues went days or even weeks without heating or electricity. In a normal winter the independent scene hosts around 100 events; without support, UNIGHT says many may not happen.",
+        "\"When so much else has fallen away, clubs and festivals are some of the few places that still hold people together,\" UNIGHT said. \"They're where displaced and regional artists get heard, where the scene raises money for the front, and where people get a few hours to feel like themselves.\"",
+        "Artists and promoters outside Ukraine can also support the fund by organising fundraisers of their own."
+      ],
+      "source": "Crack Magazine",
+      "sourceUrl": "https://crackmagazine.net/2026/12/donate-unight-kyiv-nightlife/?utm_source=rss&utm_medium=rss&utm_campaign=donate-unight-kyiv-nightlife",
+      "image": "https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-12-23/2026-12-23-unight-seeks-200k-to-keep-kyiv-clubs-open-photo1.jpg",
+      "hashtags": [
+        "kyiv",
+        "unight",
+        "clubculture",
+        "techno",
+        "ukraine",
+        "nightlife"
+      ],
+      "issue": 156,
+      "points": [
+        {
+          "title": "100 events at risk",
+          "text": "Kyiv's independent scene hosts around 100 events in a typical winter. Without support, UNIGHT says many may not happen this year."
+        },
+        {
+          "title": "Holding people together",
+          "text": "Clubs and festivals are \"some of the few places that still hold people together,\" UNIGHT said: where displaced artists get heard and the scene raises money for the front."
+        },
+        {
+          "title": "Help from abroad",
+          "text": "Artists and promoters outside Ukraine can back the fund by organising their own fundraisers."
+        }
+      ],
+      "beat": "club",
+      "heat": 4,
+      "quality": {
+        "interest": 7,
+        "accuracy": 8,
+        "hook": 7
+      },
+      "slot": "pt-artists"
+    },
+    "posted": {
+      "id": "a361ab1b30e1",
+      "url": "https://crackmagazine.net/2026/12/donate-unight-kyiv-nightlife/?utm_source=rss&utm_medium=rss&utm_campaign=donate-unight-kyiv-nightlife",
+      "title": "Donate to Kyiv’s emergency nightlife fund",
+      "headline": "UNIGHT seeks €200k to keep Kyiv clubs open",
+      "source": "Crack Magazine",
+      "slug": "2026-12-23-unight-seeks-200k-to-keep-kyiv-clubs-open"
+    },
+    "storyAt": "2026-12-22T17:00:49.000Z",
+    "photoOf": "the source's own photo for this story",
+    "checks": [
+      "caption ok (575 chars, 6 hashtags, 1 mentions)",
+      "5 slide(s) online",
+      "video online",
+      "story online",
+      "website article ok",
+      "Instagram accepted the post (with motion cover)",
+      "Instagram accepted the story"
+    ]
   }
 ]
