@@ -6017,7 +6017,7 @@
     "day": "2026-12-23",
     "slot": "pt-artists",
     "at": "2026-12-23T15:11:00.000Z",
-    "status": "ready",
+    "status": "posted",
     "preparedAt": "2026-12-23T07:34:55.472Z",
     "headline": "UNIGHT seeks €200k to keep Kyiv clubs open",
     "kind": "news",
@@ -6106,7 +6106,9 @@
     "previewFor": "2026-12-23T07:34:55.472Z",
     "previewAt": "2026-12-23T07:36:00.699Z",
     "board": "new",
-    "refreshTried": "2026-12-23T10:27:06.319Z"
+    "refreshTried": "2026-12-23T10:27:06.319Z",
+    "igMediaId": "18585250213075729",
+    "publishedAt": "2026-12-23T15:26:04.934Z"
   },
   {
     "key": "2026-12-23-pt-scene",
