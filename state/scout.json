@@ -1,7 +1,25 @@
 {
-  "lastRun": "2026-12-22T23:50:07.546Z",
-  "trends": "sesimbra (200+), stellantis (200+), diogo jota (500+), pimenta (200+), resultado sporting (100+), supercopa italiana (100+), números euromilhões (1000+), fábrica (200+), júlia pinheiro (1000+), bruna gomes (200+)",
+  "lastRun": "2026-12-23T04:07:40.376Z",
+  "trends": "chris hemsworth (100+), clint eastwood (2000+), natal (5000+), paul scholes (200+), sesimbra (1000+), stellantis (1000+), diogo jota (1000+), salvador blopa (100+), pimenta (500+), resultado sporting (100+)",
   "stories": [
+    {
+      "title": "Del Campo: o antigo engenheiro da Nestlé que deu concertos em 35 países só este ano",
+      "url": "https://www.nit.pt/cultura/musica/del-campo-o-antigo-engenheiro-da-nestle-que-deu-concertos-em-35-paises-so-este-ano",
+      "source": "NiT",
+      "published": "2026-12-22T15:53:56.000Z",
+      "summary": "Del Campo is Valter Silva, 33, born in Viana do Castelo and raised in Porto. He is a former mechanical engineer who worked at Nestlé and now plays house, disco and tech house. He has played 110 shows in 35 countries in 2026, including two tours of India and Papaya Playa Project in Tulum, and &ME (Keinemusik) has played his 'One Million Flowers'. His single 'Deseo' with BNY is out 8 January on Lee Foss's US label Repopulate Mars, a debut eight-track album is expected next year, and he says he would like to play in Portugal once a month.",
+      "portugal": true,
+      "image": "https://www.nit.pt/wp-content/plugins/madmen-opengraph-image-v2/madmen-opengraph-image.php?post_id=1747809&ts=20261222151246"
+    },
+    {
+      "title": "John Doran assina a primeira biografia autorizada de Aphex Twin",
+      "url": "https://www.rimasebatidas.pt/john-doran-assina-a-primeira-biografia-autorizada-de-aphex-twin/",
+      "source": "Rimas e Batidas",
+      "published": "2026-12-22T09:33:09.000Z",
+      "summary": "John Doran, co-founder and editor of The Quietus, has written 'Selected Ambient Words: Aphex Twin and the Portal to Acid Cornwall'. It is the first authorised biography of Richard D. James, written with his blessing and Warp Records'. Astra House publishes the 352-page book in September 2027. It links Chicago house and Detroit techno to the British teenagers who made experimental electronic music in the 1990s, and it surveys 101 places in southwest England tied to his music.",
+      "portugal": false,
+      "image": "https://www.rimasebatidas.pt/wp-content/uploads/2026/12/aphex-twin.jpeg"
+    },
     {
       "title": "London Mayor Sadiq Khan introduces city-wide licensing policy in bid to boost nightlife",
       "url": "https://ra.co/news/86625",
@@ -19,15 +37,6 @@
       "summary": "Native Instruments says a limited amount of customer account data was copied using a technical access credential belonging to a related party, which had not been deactivated. The company found the incident on 1 December and disclosed it on 18 December. It says no passwords, login credentials or detailed payment data were taken, accounts were not accessed, and products and licences are unaffected. Customers are told to watch out for unexpected emails asking for payment details.",
       "portugal": false,
       "image": "https://static.ra.co/images/news/2026/natinssssss.png"
-    },
-    {
-      "title": "John Doran assina a primeira biografia autorizada de Aphex Twin",
-      "url": "https://www.rimasebatidas.pt/john-doran-assina-a-primeira-biografia-autorizada-de-aphex-twin/",
-      "source": "Rimas e Batidas",
-      "published": "2026-12-22T09:33:09.000Z",
-      "summary": "The Quietus co-founder John Doran has written 'Selected Ambient Words: Aphex Twin and the Portal to Acid Cornwall', the first authorised biography of Richard D. James, approved by James and Warp Records. Astra House will publish the 352-page book in September 2027. It traces how Chicago house, Detroit techno, cheap synths and home computers shaped his generation, and maps Cornish history and folklore across 101 places linked to his music.",
-      "portugal": false,
-      "image": "https://www.rimasebatidas.pt/wp-content/uploads/2026/12/aphex-twin.jpeg"
     },
     {
       "title": "Já há cartaz para o Festival Neopop, Richie Hawtin entre os convidados",
