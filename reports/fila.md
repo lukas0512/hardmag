@@ -1,8 +1,8 @@
 # HARDMAG: fila de posts
 
-Atualizado quarta, 23/12, 09:06 (hora de Lisboa). Cada post é escrito, revisado pelo editor-chefe, renderizado e testado na API do Instagram até 2 dias antes do horário. No horário, só é publicado.
+Atualizado quarta, 23/12, 11:57 (hora de Lisboa). Cada post é escrito, revisado pelo editor-chefe, renderizado e testado na API do Instagram até 2 dias antes do horário. No horário, só é publicado.
 
-**Prontos:** 2 · **Horários ainda sem post (próximas 24 h):** quarta, 23/12, 17:36 undefined, quarta, 23/12, 19:28 Cena, quarta, 23/12, 22:19 Noite, quinta, 24/12, 08:35 Notícias PT, quinta, 24/12, 12:03 Almoço, quinta, 24/12, 14:50 Artistas, quinta, 24/12, 17:55 undefined, quinta, 24/12, 20:03 Cena, quinta, 24/12, 22:23 Noite
+**Prontos:** 3 · **Horários ainda sem post (próximas 24 h):** quarta, 23/12, 17:36 undefined, quarta, 23/12, 22:19 Noite, quinta, 24/12, 08:35 Notícias PT, quinta, 24/12, 12:03 Almoço, quinta, 24/12, 14:50 Artistas, quinta, 24/12, 17:55 undefined, quinta, 24/12, 20:03 Cena, quinta, 24/12, 22:23 Noite
 
 ## Próximos
 ### quarta, 23/12, 11:56 · Almoço · ✅ pronto
@@ -52,6 +52,31 @@ Source and photo: @crackmagazine
 </details>
 
 Verificado: caption ok (575 chars, 6 hashtags, 1 mentions) · 5 slide(s) online · video online · story online · website article ok · Instagram accepted the post (with motion cover) · Instagram accepted the story
+
+### quarta, 23/12, 19:28 · Cena · ✅ pronto
+**Kanye settles Marshall Jefferson sample suit** (news)
+
+<img src="https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-12-23/2026-12-23-kanye-settles-marshall-jefferson-sample-suit-1.jpg" width="260"> <img src="https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-12-23/2026-12-23-kanye-settles-marshall-jefferson-sample-suit-2.jpg" width="130">
+
+<details><summary>Legenda</summary>
+
+```
+Kanye West has settled Trax Records' lawsuit over his Marshall Jefferson sample.
+
+"Flowers" from Donda 2 samples the 1986 house anthem "Move Your Body", and this deal ends the second of two copyright suits over the track.
+
+Our take: Forty years on, 'Move Your Body' still carries enough weight to bring a superstar to the table.
+
+Full story → hardmag.pt (link in bio)
+
+Source: @musicbizworldwide
+📸 David Shankbone, Public domain, via Wikimedia Commons
+
+#housemusic #traxrecords #marshalljefferson #chicagohouse #sampling #musiccopyright
+```
+</details>
+
+Verificado: caption ok (537 chars, 6 hashtags, 1 mentions) · 2 slide(s) online · video online · story online · website article ok · Instagram accepted the post (with motion cover) · Instagram accepted the story
 
 
 ## Recentes

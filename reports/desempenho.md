@@ -1,6 +1,6 @@
 # HARDMAG: desempenho dos posts
 
-Atualizado em 2026-12-23 10:47 UTC · 144 posts analisados (com mais de 12h no ar).
+Atualizado em 2026-12-23 11:53 UTC · 144 posts analisados (com mais de 12h no ar).
 Pontuação = curtidas + 3×comentários + 4×salvos + 5×compartilhamentos.
 
 > Alcance, salvos e compartilhamentos aparecem quando o token tiver a permissão `instagram_manage_insights`.
@@ -16,7 +16,7 @@ Pontuação = curtidas + 3×comentários + 4×salvos + 5×compartilhamentos.
 - **THIS WEEKEND**: média 5.0 (1)
 - **IN MEMORIAM**: média 3.3 (3)
 - **RELEASE**: média 2.6 (9)
-- **ARTIST SPOTLIGHT**: média 2.4 (20)
+- **ARTIST SPOTLIGHT**: média 2.5 (20)
 - **FESTIVAL**: média 1.8 (6)
 - **THIS WEEK**: média 1.0 (1)
 - **SCENE**: média 1.0 (4)
@@ -55,7 +55,7 @@ Pontuação = curtidas + 3×comentários + 4×salvos + 5×compartilhamentos.
 | DJ Marfox took his name from Star Fox | Lisbon/Portugal | 125 | 3 | – | – | – |
 | Best hard techno DJ in Portugal right now? | Lisbon/Portugal | 16 | 35 | – | – | – |
 | Who's the best fast groove DJ in Portugal? | Lisbon/Portugal | 14 | 13 | – | – | – |
-| Pete Tha Zouk: from Locomia to DJ Mag's #37 | Lisbon/Portugal | 13 | 1 | – | – | – |
+| Del Campo opens Lee Foss's Repopulate Mars year | Lisbon/Portugal | 10 | 2 | – | – | – |
 
 ## Piores posts
 | Post | Tema | Curtidas | Coment. | Salvos | Compart. | Alcance |

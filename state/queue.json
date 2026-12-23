@@ -6302,5 +6302,79 @@
     "previewAt": "2026-12-23T07:36:00.699Z",
     "board": "new",
     "refreshTried": "2026-12-23T10:27:06.319Z"
+  },
+  {
+    "key": "2026-12-23-pt-scene",
+    "day": "2026-12-23",
+    "slot": "pt-scene",
+    "at": "2026-12-23T19:28:00.000Z",
+    "status": "ready",
+    "preparedAt": "2026-12-23T11:57:07.355Z",
+    "headline": "Kanye settles Marshall Jefferson sample suit",
+    "kind": "news",
+    "urls": [
+      "https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-12-23/2026-12-23-kanye-settles-marshall-jefferson-sample-suit-1.jpg",
+      "https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-12-23/2026-12-23-kanye-settles-marshall-jefferson-sample-suit-2.jpg"
+    ],
+    "videoUrl": "https://cdn.jsdelivr.net/gh/lukas0512/hardmag@media/media/2026-12-23/2026-12-23-kanye-settles-marshall-jefferson-sample-suit-1.mp4",
+    "storyUrl": "https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-12-23/2026-12-23-kanye-settles-marshall-jefferson-sample-suit-story.jpg",
+    "caption": "Kanye West has settled Trax Records' lawsuit over his Marshall Jefferson sample.\n\n\"Flowers\" from Donda 2 samples the 1986 house anthem \"Move Your Body\", and this deal ends the second of two copyright suits over the track.\n\nOur take: Forty years on, 'Move Your Body' still carries enough weight to bring a superstar to the table.\n\nFull story → hardmag.pt (link in bio)\n\nSource: @musicbizworldwide\n📸 David Shankbone, Public domain, via Wikimedia Commons\n\n#housemusic #traxrecords #marshalljefferson #chicagohouse #sampling #musiccopyright",
+    "handles": [],
+    "article": {
+      "slug": "2026-12-23-kanye-settles-marshall-jefferson-sample-suit",
+      "kicker": "INDUSTRY",
+      "headline": "Kanye settles Marshall Jefferson sample suit",
+      "highlight": [
+        "Marshall Jefferson"
+      ],
+      "standfirst": "Trax Records' copyright suit over \"Flowers\" from Donda 2 is settled, closing the second of two legal fights over the track.",
+      "body": [
+        "Kanye West has settled the copyright lawsuit Trax Records brought over a house sample on his album Donda 2, Music Business Worldwide reports.",
+        "The case was about \"Flowers\", a Donda 2 track built on a sample of \"Move Your Body\", the house anthem Marshall Jefferson released in 1986. That sample is why a house label ended up across the table from one of the biggest names in rap.",
+        "The deal ends the second of two copyright suits over \"Flowers\". The report does not give the terms of the settlement, and it does not say whether any money changed hands.",
+        "It also does not say who brought the first of the two suits, or how that one ended. For now, the settlement is the only part of the story on the record.",
+        "For DJs and producers, the point is simple. Forty years after it came out, \"Move Your Body\" sat at the centre of two separate copyright fights over a single track on a superstar's album. A 1986 house record still had the weight to take one of music's biggest names to court, and then to a settlement. If you build tracks on classic house samples, clearing them is not a formality."
+      ],
+      "source": "Music Business Worldwide",
+      "sourceUrl": "https://www.musicbusinessworldwide.com/kanye-west-settles-trax-records-lawsuit-over-house-music-sample-on-donda-2/",
+      "image": "https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-12-23/2026-12-23-kanye-settles-marshall-jefferson-sample-suit-wiki.jpg",
+      "hashtags": [
+        "housemusic",
+        "traxrecords",
+        "marshalljefferson",
+        "chicagohouse",
+        "sampling",
+        "musiccopyright"
+      ],
+      "issue": 157,
+      "points": [],
+      "beat": "tech",
+      "heat": 6,
+      "quality": {
+        "interest": 6,
+        "accuracy": 9,
+        "hook": 6
+      },
+      "slot": "pt-scene"
+    },
+    "posted": {
+      "id": "7cb53b094cb6",
+      "url": "https://www.musicbusinessworldwide.com/kanye-west-settles-trax-records-lawsuit-over-house-music-sample-on-donda-2/",
+      "title": "Kanye West settles Trax Records lawsuit over house music sample on ‘Donda 2’",
+      "headline": "Kanye settles Marshall Jefferson sample suit",
+      "source": "Music Business Worldwide",
+      "slug": "2026-12-23-kanye-settles-marshall-jefferson-sample-suit"
+    },
+    "storyAt": "2026-12-23T09:48:14.000Z",
+    "photoOf": "Kanye West (their Wikipedia page)",
+    "checks": [
+      "caption ok (537 chars, 6 hashtags, 1 mentions)",
+      "2 slide(s) online",
+      "video online",
+      "story online",
+      "website article ok",
+      "Instagram accepted the post (with motion cover)",
+      "Instagram accepted the story"
+    ]
   }
 ]
