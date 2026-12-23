@@ -1,8 +1,8 @@
 # HARDMAG: fila de posts
 
-Atualizado quarta, 23/12, 14:38 (hora de Lisboa). Cada post é escrito, revisado pelo editor-chefe, renderizado e testado na API do Instagram até 2 dias antes do horário. No horário, só é publicado.
+Atualizado quarta, 23/12, 15:13 (hora de Lisboa). Cada post é escrito, revisado pelo editor-chefe, renderizado e testado na API do Instagram até 2 dias antes do horário. No horário, só é publicado.
 
-**Prontos:** 3 · **Horários ainda sem post (próximas 24 h):** quarta, 23/12, 17:36 undefined, quinta, 24/12, 08:35 Notícias PT, quinta, 24/12, 12:03 Almoço, quinta, 24/12, 14:50 Artistas, quinta, 24/12, 17:55 undefined, quinta, 24/12, 20:03 Cena, quinta, 24/12, 22:23 Noite
+**Prontos:** 4 · **Horários ainda sem post (próximas 24 h):** quinta, 24/12, 08:35 Notícias PT, quinta, 24/12, 12:03 Almoço, quinta, 24/12, 14:50 Artistas, quinta, 24/12, 17:55 undefined, quinta, 24/12, 20:03 Cena, quinta, 24/12, 22:23 Noite
 
 ## Próximos
 ### quarta, 23/12, 15:11 · Artistas · ✅ pronto
@@ -28,6 +28,32 @@ Source and photo: @crackmagazine
 </details>
 
 Verificado: caption ok (575 chars, 6 hashtags, 1 mentions) · 5 slide(s) online · video online · story online · website article ok · Instagram accepted the post (with motion cover) · Instagram accepted the story
+
+### quarta, 23/12, 17:36 · pt-reel · ✅ pronto
+**Saunderson, Craig, DJ Minx honour Juan Atkins** (reel)
+
+<img src="https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-12-23/2026-12-23-saunderson-craig-dj-minx-honour-juan-atkins-reel.jpg" width="260">
+
+<details><summary>Legenda</summary>
+
+```
+The story in 30 seconds, sound on.
+
+Kevin Saunderson, Carl Craig and DJ Minx pay tribute to Juan Atkins in a new recording.
+
+Metroplex has shared the recording of the Celebration Of Life for the Detroit techno pioneer, held on November 22nd at The Lincoln Factory in Detroit. It closes with his daughter Milan Ariel performing Cybotron's 'Clear'.
+
+Our take: Ending with 'Clear' brings Atkins back to where techno began, and every techno night in Portugal still runs on what he started.
+
+Full story → hardmag.pt (link in bio)
+
+Source and photo: @electronicgroove
+
+#juanatkins #detroittechno #metroplex #cybotron #techno
+```
+</details>
+
+Verificado: reel online (11.7 MB), cover online, caption ok (618 chars) · narration: 6 lines · Instagram accepted the reel
 
 ### quarta, 23/12, 19:28 · Cena · ✅ pronto
 **Kanye settles Marshall Jefferson sample suit** (news)
