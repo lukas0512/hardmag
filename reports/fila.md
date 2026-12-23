@@ -1,11 +1,34 @@
 # HARDMAG: fila de posts
 
-Atualizado terça, 22/12, 22:27 (hora de Lisboa). Cada post é escrito, revisado pelo editor-chefe, renderizado e testado na API do Instagram até 2 dias antes do horário. No horário, só é publicado.
+Atualizado quarta, 23/12, 01:10 (hora de Lisboa). Cada post é escrito, revisado pelo editor-chefe, renderizado e testado na API do Instagram até 2 dias antes do horário. No horário, só é publicado.
 
-**Prontos:** 0 · **Horários ainda sem post (próximas 24 h):** quarta, 23/12, 08:57 Notícias PT, quarta, 23/12, 11:56 Almoço, quarta, 23/12, 15:11 Artistas, quarta, 23/12, 17:36 undefined, quarta, 23/12, 19:28 Cena, quarta, 23/12, 22:19 Noite
+**Prontos:** 1 · **Horários ainda sem post (próximas 24 h):** quarta, 23/12, 11:56 Almoço, quarta, 23/12, 15:11 Artistas, quarta, 23/12, 17:36 undefined, quarta, 23/12, 19:28 Cena, quarta, 23/12, 22:19 Noite, quinta, 24/12, 08:35 Notícias PT, quinta, 24/12, 12:03 Almoço, quinta, 24/12, 14:50 Artistas, quinta, 24/12, 17:55 undefined, quinta, 24/12, 20:03 Cena, quinta, 24/12, 22:23 Noite
 
 ## Próximos
-_Nada na fila agora._
+### quarta, 23/12, 08:57 · Notícias PT · ✅ pronto
+**Branko takes Lisbon's club sound worldwide** (spotlight)
+
+<img src="https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-12-23/2026-12-23-branko-takes-lisbons-club-sound-worldwide-1.jpg" width="260"> <img src="https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-12-23/2026-12-23-branko-takes-lisbons-club-sound-worldwide-2.jpg" width="130"> <img src="https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-12-23/2026-12-23-branko-takes-lisbons-club-sound-worldwide-3.jpg" width="130"> <img src="https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-12-23/2026-12-23-branko-takes-lisbons-club-sound-worldwide-4.jpg" width="130"> <img src="https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-12-23/2026-12-23-branko-takes-lisbons-club-sound-worldwide-5.jpg" width="130">
+
+<details><summary>Legenda</summary>
+
+```
+@brankoofficial went from Buraka Som Sistema to M.I.A.'s AIM and the Eurovision 2018 stage in Lisbon.
+
+His monthly NTS show Enchufada Na Zona airs live from Lisbon, and he released the album SOMA in March 2024.
+
+Our take: Few Lisbon producers have carried the city's name into so many rooms abroad.
+
+Full story → hardmag.pt (link in bio)
+
+📸 KingMak1, CC BY-SA 4.0, via Wikimedia Commons
+
+#branko #burakasomsistema #enchufada #nts #lisbon #portugal
+```
+</details>
+
+Verificado: caption ok (448 chars, 6 hashtags, 1 mentions) · 5 slide(s) online · video online · story online · website article ok · Instagram accepted the post (with motion cover) · Instagram accepted the story
+
 
 ## Recentes
 ### terça, 22/12, 22:25 · Noite · 📤 publicado
