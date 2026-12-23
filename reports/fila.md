@@ -1,8 +1,8 @@
 # HARDMAG: fila de posts
 
-Atualizado quarta, 23/12, 12:06 (hora de Lisboa). Cada post é escrito, revisado pelo editor-chefe, renderizado e testado na API do Instagram até 2 dias antes do horário. No horário, só é publicado.
+Atualizado quarta, 23/12, 14:38 (hora de Lisboa). Cada post é escrito, revisado pelo editor-chefe, renderizado e testado na API do Instagram até 2 dias antes do horário. No horário, só é publicado.
 
-**Prontos:** 2 · **Horários ainda sem post (próximas 24 h):** quarta, 23/12, 17:36 undefined, quarta, 23/12, 22:19 Noite, quinta, 24/12, 08:35 Notícias PT, quinta, 24/12, 12:03 Almoço, quinta, 24/12, 14:50 Artistas, quinta, 24/12, 17:55 undefined, quinta, 24/12, 20:03 Cena, quinta, 24/12, 22:23 Noite
+**Prontos:** 3 · **Horários ainda sem post (próximas 24 h):** quarta, 23/12, 17:36 undefined, quinta, 24/12, 08:35 Notícias PT, quinta, 24/12, 12:03 Almoço, quinta, 24/12, 14:50 Artistas, quinta, 24/12, 17:55 undefined, quinta, 24/12, 20:03 Cena, quinta, 24/12, 22:23 Noite
 
 ## Próximos
 ### quarta, 23/12, 15:11 · Artistas · ✅ pronto
@@ -53,6 +53,31 @@ Source: @musicbizworldwide
 </details>
 
 Verificado: caption ok (537 chars, 6 hashtags, 1 mentions) · 2 slide(s) online · video online · story online · website article ok · Instagram accepted the post (with motion cover) · Instagram accepted the story
+
+### quarta, 23/12, 22:19 · Noite · ✅ pronto
+**Dom Dolla slams rise of AI tracks on Beatport** (news)
+
+<img src="https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-12-23/2026-12-23-dom-dolla-slams-rise-of-ai-tracks-on-beatport-1.jpg" width="260"> <img src="https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-12-23/2026-12-23-dom-dolla-slams-rise-of-ai-tracks-on-beatport-2.jpg" width="130">
+
+<details><summary>Legenda</summary>
+
+```
+Dom Dolla's message to the AI producers on Beatport: “Find the joy in making music.”
+
+He called the rise of AI music on the store “incredibly depressing”, with “so many people doing it for the wrong reasons”, as reported by DJ Mag.
+
+Our take: When a name this big says it out loud, AI filler on Beatport stops being a niche gripe.
+
+Full story → hardmag.pt (link in bio)
+
+Source: @djmagofficial
+📸 Shevin Dissanayake, CC0, via Wikimedia Commons
+
+#domdolla #beatport #aimusic #musicproduction #housemusic
+```
+</details>
+
+Verificado: caption ok (502 chars, 5 hashtags, 1 mentions) · 2 slide(s) online · video online · story online · website article ok · Instagram accepted the post (with motion cover) · Instagram accepted the story
 
 
 ## Recentes
