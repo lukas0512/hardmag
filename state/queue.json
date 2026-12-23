@@ -6125,7 +6125,7 @@
     "day": "2026-12-23",
     "slot": "pt-midday",
     "at": "2026-12-23T11:56:00.000Z",
-    "status": "ready",
+    "status": "posted",
     "preparedAt": "2026-12-23T04:33:40.514Z",
     "headline": "Saunderson, Craig, DJ Minx honour Juan Atkins",
     "kind": "news",
@@ -6205,7 +6205,9 @@
     "previewFor": "2026-12-23T04:33:40.514Z",
     "previewAt": "2026-12-23T04:34:43.872Z",
     "board": "new",
-    "refreshTried": "2026-12-23T07:05:51.746Z"
+    "refreshTried": "2026-12-23T07:05:51.746Z",
+    "igMediaId": "18134444729493033",
+    "publishedAt": "2026-12-23T12:05:57.644Z"
   },
   {
     "key": "2026-12-23-pt-artists",

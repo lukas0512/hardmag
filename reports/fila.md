@@ -1,34 +1,10 @@
 # HARDMAG: fila de posts
 
-Atualizado quarta, 23/12, 11:57 (hora de Lisboa). Cada post é escrito, revisado pelo editor-chefe, renderizado e testado na API do Instagram até 2 dias antes do horário. No horário, só é publicado.
+Atualizado quarta, 23/12, 12:06 (hora de Lisboa). Cada post é escrito, revisado pelo editor-chefe, renderizado e testado na API do Instagram até 2 dias antes do horário. No horário, só é publicado.
 
-**Prontos:** 3 · **Horários ainda sem post (próximas 24 h):** quarta, 23/12, 17:36 undefined, quarta, 23/12, 22:19 Noite, quinta, 24/12, 08:35 Notícias PT, quinta, 24/12, 12:03 Almoço, quinta, 24/12, 14:50 Artistas, quinta, 24/12, 17:55 undefined, quinta, 24/12, 20:03 Cena, quinta, 24/12, 22:23 Noite
+**Prontos:** 2 · **Horários ainda sem post (próximas 24 h):** quarta, 23/12, 17:36 undefined, quarta, 23/12, 22:19 Noite, quinta, 24/12, 08:35 Notícias PT, quinta, 24/12, 12:03 Almoço, quinta, 24/12, 14:50 Artistas, quinta, 24/12, 17:55 undefined, quinta, 24/12, 20:03 Cena, quinta, 24/12, 22:23 Noite
 
 ## Próximos
-### quarta, 23/12, 11:56 · Almoço · ✅ pronto
-**Saunderson, Craig, DJ Minx honour Juan Atkins** (news)
-
-<img src="https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-12-23/2026-12-23-saunderson-craig-dj-minx-honour-juan-atkins-1.jpg" width="260"> <img src="https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-12-23/2026-12-23-saunderson-craig-dj-minx-honour-juan-atkins-2.jpg" width="130"> <img src="https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-12-23/2026-12-23-saunderson-craig-dj-minx-honour-juan-atkins-3.jpg" width="130"> <img src="https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-12-23/2026-12-23-saunderson-craig-dj-minx-honour-juan-atkins-4.jpg" width="130">
-
-<details><summary>Legenda</summary>
-
-```
-Kevin Saunderson, Carl Craig and DJ Minx pay tribute to Juan Atkins in a new recording.
-
-Metroplex has shared the recording of the Celebration Of Life for the Detroit techno pioneer, held on November 22nd at The Lincoln Factory in Detroit. It closes with his daughter Milan Ariel performing Cybotron's 'Clear'.
-
-Our take: Ending with 'Clear' brings Atkins back to where techno began, and every techno night in Portugal still runs on what he started.
-
-Full story → hardmag.pt (link in bio)
-
-Source and photo: @electronicgroove
-
-#juanatkins #detroittechno #metroplex #cybotron #techno
-```
-</details>
-
-Verificado: caption ok (582 chars, 5 hashtags, 1 mentions) · 4 slide(s) online · story online · website article ok · Instagram accepted the post · Instagram accepted the story
-
 ### quarta, 23/12, 15:11 · Artistas · ✅ pronto
 **UNIGHT seeks €200k to keep Kyiv clubs open** (news)
 
@@ -80,6 +56,30 @@ Verificado: caption ok (537 chars, 6 hashtags, 1 mentions) · 2 slide(s) online 
 
 
 ## Recentes
+### quarta, 23/12, 11:56 · Almoço · 📤 publicado
+**Saunderson, Craig, DJ Minx honour Juan Atkins** (news)
+
+<img src="https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-12-23/2026-12-23-saunderson-craig-dj-minx-honour-juan-atkins-1.jpg" width="260"> <img src="https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-12-23/2026-12-23-saunderson-craig-dj-minx-honour-juan-atkins-2.jpg" width="130"> <img src="https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-12-23/2026-12-23-saunderson-craig-dj-minx-honour-juan-atkins-3.jpg" width="130"> <img src="https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-12-23/2026-12-23-saunderson-craig-dj-minx-honour-juan-atkins-4.jpg" width="130">
+
+<details><summary>Legenda</summary>
+
+```
+Kevin Saunderson, Carl Craig and DJ Minx pay tribute to Juan Atkins in a new recording.
+
+Metroplex has shared the recording of the Celebration Of Life for the Detroit techno pioneer, held on November 22nd at The Lincoln Factory in Detroit. It closes with his daughter Milan Ariel performing Cybotron's 'Clear'.
+
+Our take: Ending with 'Clear' brings Atkins back to where techno began, and every techno night in Portugal still runs on what he started.
+
+Full story → hardmag.pt (link in bio)
+
+Source and photo: @electronicgroove
+
+#juanatkins #detroittechno #metroplex #cybotron #techno
+```
+</details>
+
+Verificado: caption ok (582 chars, 5 hashtags, 1 mentions) · 4 slide(s) online · story online · website article ok · Instagram accepted the post · Instagram accepted the story · [ver no Instagram](https://www.instagram.com/hardmag.news/)
+
 ### quarta, 23/12, 08:57 · Notícias PT · 📤 publicado
 **Branko takes Lisbon's club sound worldwide** (spotlight)
 
@@ -247,28 +247,4 @@ Source and photo: Rave Jungle
 </details>
 
 Verificado: caption ok (563 chars, 5 hashtags, 1 mentions) · 4 slide(s) online · video online · story online · website article ok · Instagram accepted the post (with motion cover) · Instagram accepted the story · [ver no Instagram](https://www.instagram.com/hardmag.news/)
-
-### segunda, 21/12, 22:31 · Noite · 📤 publicado
-**Berlin drug tests find NEP sold as mephedrone** (news)
-
-<img src="https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-12-21/2026-12-21-berlin-drug-tests-find-nep-sold-as-mephedrone-1.jpg" width="260"> <img src="https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-12-21/2026-12-21-berlin-drug-tests-find-nep-sold-as-mephedrone-2.jpg" width="130"> <img src="https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-12-21/2026-12-21-berlin-drug-tests-find-nep-sold-as-mephedrone-3.jpg" width="130"> <img src="https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-12-21/2026-12-21-berlin-drug-tests-find-nep-sold-as-mephedrone-4.jpg" width="130"> <img src="https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-12-21/2026-12-21-berlin-drug-tests-find-nep-sold-as-mephedrone-5.jpg" width="130">
-
-<details><summary>Legenda</summary>
-
-```
-One October sample sold as mephedrone in Berlin was 96% NEP, with no mephedrone at all.
-
-Berlin's drug checking project flagged nearly half of 1,858 samples tested January–November 2026. NEP works at much lower doses, so dosing it like mephedrone risks overdose, and poisonings have already been reported from clubs and counselling sessions.
-
-Our take: When mephedrone can secretly be NEP, dosing out of habit is a gamble on any dancefloor, Lisbon and Porto included.
-
-Full story → hardmag.pt (link in bio)
-
-Source and photo: FAZEmag
-
-#drugchecking #harmreduction #berlin #clubculture #techno #nightlife
-```
-</details>
-
-Verificado: caption ok (603 chars, 6 hashtags, 0 mentions) · 5 slide(s) online · video online · story online · website article ok · Instagram accepted the post (with motion cover) · Instagram accepted the story · [ver no Instagram](https://www.instagram.com/hardmag.news/)
 
