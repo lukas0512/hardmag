@@ -1,6 +1,6 @@
 # HARDMAG: desempenho dos posts
 
-Atualizado em 2026-12-23 14:47 UTC · 144 posts analisados (com mais de 12h no ar).
+Atualizado em 2026-12-23 17:28 UTC · 144 posts analisados (com mais de 12h no ar).
 Pontuação = curtidas + 3×comentários + 4×salvos + 5×compartilhamentos.
 
 > Alcance, salvos e compartilhamentos aparecem quando o token tiver a permissão `instagram_manage_insights`.
@@ -15,8 +15,8 @@ Pontuação = curtidas + 3×comentários + 4×salvos + 5×compartilhamentos.
 - **COMMUNITY POLL**: média 12.6 (31)
 - **THIS WEEKEND**: média 5.0 (1)
 - **IN MEMORIAM**: média 3.3 (3)
-- **RELEASE**: média 2.6 (9)
-- **ARTIST SPOTLIGHT**: média 2.5 (20)
+- **RELEASE**: média 2.7 (9)
+- **ARTIST SPOTLIGHT**: média 2.6 (20)
 - **FESTIVAL**: média 1.8 (6)
 - **THIS WEEK**: média 1.0 (1)
 - **SCENE**: média 1.0 (4)
@@ -33,8 +33,8 @@ Pontuação = curtidas + 3×comentários + 4×salvos + 5×compartilhamentos.
 - **19h**: média 21.3 (18)
 - **12h**: média 7.8 (20)
 - **17h**: média 3.8 (6)
-- **08h**: média 3.5 (4)
-- **22h**: média 2.0 (12)
+- **08h**: média 3.8 (4)
+- **22h**: média 2.1 (12)
 - **21h**: média 1.6 (8)
 - **10h**: média 1.3 (3)
 - **13h**: média 1.1 (9)
@@ -55,7 +55,7 @@ Pontuação = curtidas + 3×comentários + 4×salvos + 5×compartilhamentos.
 | DJ Marfox took his name from Star Fox | Lisbon/Portugal | 125 | 3 | – | – | – |
 | Best hard techno DJ in Portugal right now? | Lisbon/Portugal | 16 | 35 | – | – | – |
 | Who's the best fast groove DJ in Portugal? | Lisbon/Portugal | 14 | 13 | – | – | – |
-| Del Campo opens Lee Foss's Repopulate Mars year | Lisbon/Portugal | 12 | 2 | – | – | – |
+| Del Campo opens Lee Foss's Repopulate Mars year | Lisbon/Portugal | 13 | 2 | – | – | – |
 
 ## Piores posts
 | Post | Tema | Curtidas | Coment. | Salvos | Compart. | Alcance |
