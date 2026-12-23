@@ -1,8 +1,8 @@
 # HARDMAG: fila de posts
 
-Atualizado quarta, 23/12, 01:10 (hora de Lisboa). Cada post é escrito, revisado pelo editor-chefe, renderizado e testado na API do Instagram até 2 dias antes do horário. No horário, só é publicado.
+Atualizado quarta, 23/12, 04:34 (hora de Lisboa). Cada post é escrito, revisado pelo editor-chefe, renderizado e testado na API do Instagram até 2 dias antes do horário. No horário, só é publicado.
 
-**Prontos:** 1 · **Horários ainda sem post (próximas 24 h):** quarta, 23/12, 11:56 Almoço, quarta, 23/12, 15:11 Artistas, quarta, 23/12, 17:36 undefined, quarta, 23/12, 19:28 Cena, quarta, 23/12, 22:19 Noite, quinta, 24/12, 08:35 Notícias PT, quinta, 24/12, 12:03 Almoço, quinta, 24/12, 14:50 Artistas, quinta, 24/12, 17:55 undefined, quinta, 24/12, 20:03 Cena, quinta, 24/12, 22:23 Noite
+**Prontos:** 2 · **Horários ainda sem post (próximas 24 h):** quarta, 23/12, 15:11 Artistas, quarta, 23/12, 17:36 undefined, quarta, 23/12, 19:28 Cena, quarta, 23/12, 22:19 Noite, quinta, 24/12, 08:35 Notícias PT, quinta, 24/12, 12:03 Almoço, quinta, 24/12, 14:50 Artistas, quinta, 24/12, 17:55 undefined, quinta, 24/12, 20:03 Cena, quinta, 24/12, 22:23 Noite
 
 ## Próximos
 ### quarta, 23/12, 08:57 · Notícias PT · ✅ pronto
@@ -28,6 +28,30 @@ Full story → hardmag.pt (link in bio)
 </details>
 
 Verificado: caption ok (448 chars, 6 hashtags, 1 mentions) · 5 slide(s) online · video online · story online · website article ok · Instagram accepted the post (with motion cover) · Instagram accepted the story
+
+### quarta, 23/12, 11:56 · Almoço · ✅ pronto
+**Saunderson, Craig, DJ Minx honour Juan Atkins** (news)
+
+<img src="https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-12-23/2026-12-23-saunderson-craig-dj-minx-honour-juan-atkins-1.jpg" width="260"> <img src="https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-12-23/2026-12-23-saunderson-craig-dj-minx-honour-juan-atkins-2.jpg" width="130"> <img src="https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-12-23/2026-12-23-saunderson-craig-dj-minx-honour-juan-atkins-3.jpg" width="130"> <img src="https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-12-23/2026-12-23-saunderson-craig-dj-minx-honour-juan-atkins-4.jpg" width="130">
+
+<details><summary>Legenda</summary>
+
+```
+Kevin Saunderson, Carl Craig and DJ Minx pay tribute to Juan Atkins in a new recording.
+
+Metroplex has shared the recording of the Celebration Of Life for the Detroit techno pioneer, held on November 22nd at The Lincoln Factory in Detroit. It closes with his daughter Milan Ariel performing Cybotron's 'Clear'.
+
+Our take: Ending with 'Clear' brings Atkins back to where techno began, and every techno night in Portugal still runs on what he started.
+
+Full story → hardmag.pt (link in bio)
+
+Source and photo: @electronicgroove
+
+#juanatkins #detroittechno #metroplex #cybotron #techno
+```
+</details>
+
+Verificado: caption ok (582 chars, 5 hashtags, 1 mentions) · 4 slide(s) online · story online · website article ok · Instagram accepted the post · Instagram accepted the story
 
 
 ## Recentes

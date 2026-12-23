@@ -6203,5 +6203,87 @@
     "previewAt": "2026-12-23T01:11:06.046Z",
     "board": "new",
     "refreshTried": "2026-12-23T04:05:41.930Z"
+  },
+  {
+    "key": "2026-12-23-pt-midday",
+    "day": "2026-12-23",
+    "slot": "pt-midday",
+    "at": "2026-12-23T11:56:00.000Z",
+    "status": "ready",
+    "preparedAt": "2026-12-23T04:33:40.514Z",
+    "headline": "Saunderson, Craig, DJ Minx honour Juan Atkins",
+    "kind": "news",
+    "urls": [
+      "https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-12-23/2026-12-23-saunderson-craig-dj-minx-honour-juan-atkins-1.jpg",
+      "https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-12-23/2026-12-23-saunderson-craig-dj-minx-honour-juan-atkins-2.jpg",
+      "https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-12-23/2026-12-23-saunderson-craig-dj-minx-honour-juan-atkins-3.jpg",
+      "https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-12-23/2026-12-23-saunderson-craig-dj-minx-honour-juan-atkins-4.jpg"
+    ],
+    "storyUrl": "https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-12-23/2026-12-23-saunderson-craig-dj-minx-honour-juan-atkins-story.jpg",
+    "caption": "Kevin Saunderson, Carl Craig and DJ Minx pay tribute to Juan Atkins in a new recording.\n\nMetroplex has shared the recording of the Celebration Of Life for the Detroit techno pioneer, held on November 22nd at The Lincoln Factory in Detroit. It closes with his daughter Milan Ariel performing Cybotron's 'Clear'.\n\nOur take: Ending with 'Clear' brings Atkins back to where techno began, and every techno night in Portugal still runs on what he started.\n\nFull story → hardmag.pt (link in bio)\n\nSource and photo: @electronicgroove\n\n#juanatkins #detroittechno #metroplex #cybotron #techno",
+    "handles": [],
+    "article": {
+      "slug": "2026-12-23-saunderson-craig-dj-minx-honour-juan-atkins",
+      "kicker": "IN MEMORIAM",
+      "headline": "Saunderson, Craig, DJ Minx honour Juan Atkins",
+      "highlight": [
+        "Juan Atkins"
+      ],
+      "standfirst": "Metroplex has published a recording of the Celebration Of Life for Detroit techno pioneer Juan Atkins, who died on November 1st.",
+      "body": [
+        "Metroplex has published a recording of 'Celebration Of Life', the memorial service for Detroit techno pioneer Juan Atkins. Atkins died on November 1st, 2026.",
+        "The service took place on November 22nd at The Lincoln Factory in Detroit. It brought together family members, friends and several generations of electronic music artists.",
+        "The names on the guest list cover a long stretch of Detroit's history: Kevin Saunderson, Derrick May, Carl Craig, Moodymann, DJ Minx and Stacey Pullen were among those there. Tributes from Saunderson, Craig and DJ Minx feature in the recording.",
+        "The recording runs to more than two hours. It closes with Atkins' daughter, Milan Ariel, performing 'Clear' by Cybotron.",
+        "Most of the people whose nights were shaped by Atkins' music weren't in Detroit that day. The recording now lets them hear his peers and his family pay their respects."
+      ],
+      "source": "Electronic Groove",
+      "sourceUrl": "https://electronicgroove.com/metroplex-shares-recording-of-juan-atkins-celebration-of-life/",
+      "image": "https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-12-23/2026-12-23-saunderson-craig-dj-minx-honour-juan-atkins-photo1.jpg",
+      "hashtags": [
+        "juanatkins",
+        "detroittechno",
+        "metroplex",
+        "cybotron",
+        "techno"
+      ],
+      "issue": 155,
+      "points": [
+        {
+          "title": "Over two hours",
+          "text": "The recording runs to more than two hours."
+        },
+        {
+          "title": "The last song",
+          "text": "It closes with Atkins' daughter, Milan Ariel, performing Cybotron's 'Clear'."
+        }
+      ],
+      "beat": "club",
+      "heat": 7,
+      "quality": {
+        "interest": 7,
+        "accuracy": 10,
+        "hook": 7
+      },
+      "slot": "pt-midday"
+    },
+    "posted": {
+      "id": "23e58b895389",
+      "url": "https://electronicgroove.com/metroplex-shares-recording-of-juan-atkins-celebration-of-life/",
+      "title": "Metroplex shares recording of Juan Atkins’ celebration of life",
+      "headline": "Saunderson, Craig, DJ Minx honour Juan Atkins",
+      "source": "Electronic Groove",
+      "slug": "2026-12-23-saunderson-craig-dj-minx-honour-juan-atkins"
+    },
+    "storyAt": "2026-12-22T14:00:33.000Z",
+    "photoOf": "Juan Atkins (the source's own photo for this story, file names Juan Atkins)",
+    "checks": [
+      "caption ok (582 chars, 5 hashtags, 1 mentions)",
+      "4 slide(s) online",
+      "story online",
+      "website article ok",
+      "Instagram accepted the post",
+      "Instagram accepted the story"
+    ]
   }
 ]
