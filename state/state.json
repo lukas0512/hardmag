@@ -1,13 +1,5 @@
 {
   "seen": {
-    "057411ecf322": "2026-12-02T18:46:09.753Z",
-    "5a63d04a9d50": "2026-12-02T18:46:09.753Z",
-    "8d1575668c77": "2026-12-02T18:46:09.753Z",
-    "243d12ee6583": "2026-12-02T18:46:09.753Z",
-    "b6b90f2aef8f": "2026-12-02T18:46:09.753Z",
-    "5c147e872bf9": "2026-12-02T18:46:09.753Z",
-    "fd53379fc7c6": "2026-12-02T18:46:09.753Z",
-    "77ac262be174": "2026-12-02T18:46:09.753Z",
     "c075e42b84ae": "2026-12-02T20:06:26.981Z",
     "fb892de98441": "2026-12-02T20:06:26.981Z",
     "3bbba869dd5d": "2026-12-02T20:06:26.981Z",
@@ -3262,6 +3254,16 @@
       "slug": "2026-12-23-saunderson-craig-dj-minx-honour-juan-atkins",
       "at": "2026-12-23T17:46:07.149Z",
       "igMediaId": "18421478059088670"
+    },
+    {
+      "id": "7cb53b094cb6",
+      "url": "https://www.musicbusinessworldwide.com/kanye-west-settles-trax-records-lawsuit-over-house-music-sample-on-donda-2/",
+      "title": "Kanye West settles Trax Records lawsuit over house music sample on ‘Donda 2’",
+      "headline": "Kanye settles Marshall Jefferson sample suit",
+      "source": "Music Business Worldwide",
+      "slug": "2026-12-23-kanye-settles-marshall-jefferson-sample-suit",
+      "at": "2026-12-23T19:47:17.248Z",
+      "igMediaId": "18171692848530796"
     }
   ]
 }

@@ -6116,7 +6116,7 @@
     "day": "2026-12-23",
     "slot": "pt-scene",
     "at": "2026-12-23T19:28:00.000Z",
-    "status": "ready",
+    "status": "posted",
     "preparedAt": "2026-12-23T11:57:07.355Z",
     "headline": "Kanye settles Marshall Jefferson sample suit",
     "kind": "news",
@@ -6188,7 +6188,9 @@
     "previewFor": "2026-12-23T11:57:07.355Z",
     "previewAt": "2026-12-23T11:58:32.812Z",
     "board": "new",
-    "refreshTried": "2026-12-23T14:45:47.512Z"
+    "refreshTried": "2026-12-23T14:45:47.512Z",
+    "igMediaId": "18171692848530796",
+    "publishedAt": "2026-12-23T19:47:17.248Z"
   },
   {
     "key": "2026-12-23-pt-night",

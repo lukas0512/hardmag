@@ -1,35 +1,10 @@
 # HARDMAG: fila de posts
 
-Atualizado quarta, 23/12, 17:46 (hora de Lisboa). Cada post é escrito, revisado pelo editor-chefe, renderizado e testado na API do Instagram até 2 dias antes do horário. No horário, só é publicado.
+Atualizado quarta, 23/12, 19:47 (hora de Lisboa). Cada post é escrito, revisado pelo editor-chefe, renderizado e testado na API do Instagram até 2 dias antes do horário. No horário, só é publicado.
 
-**Prontos:** 2 · **Horários ainda sem post (próximas 24 h):** quinta, 24/12, 08:35 Notícias PT, quinta, 24/12, 12:03 Almoço, quinta, 24/12, 14:50 Artistas, quinta, 24/12, 17:55 undefined, quinta, 24/12, 20:03 Cena, quinta, 24/12, 22:23 Noite
+**Prontos:** 1 · **Horários ainda sem post (próximas 24 h):** quinta, 24/12, 08:35 Notícias PT, quinta, 24/12, 12:03 Almoço, quinta, 24/12, 14:50 Artistas, quinta, 24/12, 17:55 undefined, quinta, 24/12, 20:03 Cena, quinta, 24/12, 22:23 Noite
 
 ## Próximos
-### quarta, 23/12, 19:28 · Cena · ✅ pronto
-**Kanye settles Marshall Jefferson sample suit** (news)
-
-<img src="https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-12-23/2026-12-23-kanye-settles-marshall-jefferson-sample-suit-1.jpg" width="260"> <img src="https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-12-23/2026-12-23-kanye-settles-marshall-jefferson-sample-suit-2.jpg" width="130">
-
-<details><summary>Legenda</summary>
-
-```
-Kanye West has settled Trax Records' lawsuit over his Marshall Jefferson sample.
-
-"Flowers" from Donda 2 samples the 1986 house anthem "Move Your Body", and this deal ends the second of two copyright suits over the track.
-
-Our take: Forty years on, 'Move Your Body' still carries enough weight to bring a superstar to the table.
-
-Full story → hardmag.pt (link in bio)
-
-Source: @musicbizworldwide
-📸 David Shankbone, Public domain, via Wikimedia Commons
-
-#housemusic #traxrecords #marshalljefferson #chicagohouse #sampling #musiccopyright
-```
-</details>
-
-Verificado: caption ok (537 chars, 6 hashtags, 1 mentions) · 2 slide(s) online · video online · story online · website article ok · Instagram accepted the post (with motion cover) · Instagram accepted the story
-
 ### quarta, 23/12, 22:19 · Noite · ✅ pronto
 **Dom Dolla slams rise of AI tracks on Beatport** (news)
 
@@ -57,6 +32,31 @@ Verificado: caption ok (502 chars, 5 hashtags, 1 mentions) · 2 slide(s) online 
 
 
 ## Recentes
+### quarta, 23/12, 19:28 · Cena · 📤 publicado
+**Kanye settles Marshall Jefferson sample suit** (news)
+
+<img src="https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-12-23/2026-12-23-kanye-settles-marshall-jefferson-sample-suit-1.jpg" width="260"> <img src="https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-12-23/2026-12-23-kanye-settles-marshall-jefferson-sample-suit-2.jpg" width="130">
+
+<details><summary>Legenda</summary>
+
+```
+Kanye West has settled Trax Records' lawsuit over his Marshall Jefferson sample.
+
+"Flowers" from Donda 2 samples the 1986 house anthem "Move Your Body", and this deal ends the second of two copyright suits over the track.
+
+Our take: Forty years on, 'Move Your Body' still carries enough weight to bring a superstar to the table.
+
+Full story → hardmag.pt (link in bio)
+
+Source: @musicbizworldwide
+📸 David Shankbone, Public domain, via Wikimedia Commons
+
+#housemusic #traxrecords #marshalljefferson #chicagohouse #sampling #musiccopyright
+```
+</details>
+
+Verificado: caption ok (537 chars, 6 hashtags, 1 mentions) · 2 slide(s) online · video online · story online · website article ok · Instagram accepted the post (with motion cover) · Instagram accepted the story · [ver no Instagram](https://www.instagram.com/hardmag.news/)
+
 ### quarta, 23/12, 17:36 · pt-reel · 📤 publicado
 **Saunderson, Craig, DJ Minx honour Juan Atkins** (reel)
 
@@ -226,28 +226,4 @@ Source and photo: FAZEmag
 </details>
 
 Verificado: reel online (11.6 MB), cover online, caption ok (639 chars) · narration: 6 lines · Instagram accepted the reel · [ver no Instagram](https://www.instagram.com/hardmag.news/)
-
-### terça, 22/12, 15:01 · Artistas · 📤 publicado
-**Robert Henke brings lasers to Culturgest** (news)
-
-<img src="https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-12-22/2026-12-22-robert-henke-brings-lasers-to-culturgest-1.jpg" width="260"> <img src="https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-12-22/2026-12-22-robert-henke-brings-lasers-to-culturgest-2.jpg" width="130"> <img src="https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-12-22/2026-12-22-robert-henke-brings-lasers-to-culturgest-3.jpg" width="130"> <img src="https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-12-22/2026-12-22-robert-henke-brings-lasers-to-culturgest-4.jpg" width="130"> <img src="https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-12-22/2026-12-22-robert-henke-brings-lasers-to-culturgest-5.jpg" width="130">
-
-<details><summary>Legenda</summary>
-
-```
-Lasers, Dolby Atmos and a telescope's first light in one Lisbon room.
-
-Robert Henke presents 'The First Light' at Culturgest on 14 May 2027, part of a first-half programme that also includes Drumming GP, Sarah Davachi and Sam Slater.
-
-Our take: Early 2027's sharpest electronic night in Lisbon might be in a concert hall, not a club.
-
-Full story → hardmag.pt (link in bio)
-
-Source and photo: Rimas e Batidas
-
-#roberthenke #culturgest #lisbon #electronicmusic #audiovisual #stevereich
-```
-</details>
-
-Verificado: caption ok (483 chars, 6 hashtags, 0 mentions) · 5 slide(s) online · story online · website article ok · Instagram accepted the post · Instagram accepted the story · [ver no Instagram](https://www.instagram.com/hardmag.news/)
 
