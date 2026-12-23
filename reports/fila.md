@@ -1,36 +1,10 @@
 # HARDMAG: fila de posts
 
-Atualizado quarta, 23/12, 15:26 (hora de Lisboa). Cada post é escrito, revisado pelo editor-chefe, renderizado e testado na API do Instagram até 2 dias antes do horário. No horário, só é publicado.
+Atualizado quarta, 23/12, 17:46 (hora de Lisboa). Cada post é escrito, revisado pelo editor-chefe, renderizado e testado na API do Instagram até 2 dias antes do horário. No horário, só é publicado.
 
-**Prontos:** 3 · **Horários ainda sem post (próximas 24 h):** quinta, 24/12, 08:35 Notícias PT, quinta, 24/12, 12:03 Almoço, quinta, 24/12, 14:50 Artistas, quinta, 24/12, 17:55 undefined, quinta, 24/12, 20:03 Cena, quinta, 24/12, 22:23 Noite
+**Prontos:** 2 · **Horários ainda sem post (próximas 24 h):** quinta, 24/12, 08:35 Notícias PT, quinta, 24/12, 12:03 Almoço, quinta, 24/12, 14:50 Artistas, quinta, 24/12, 17:55 undefined, quinta, 24/12, 20:03 Cena, quinta, 24/12, 22:23 Noite
 
 ## Próximos
-### quarta, 23/12, 17:36 · pt-reel · ✅ pronto
-**Saunderson, Craig, DJ Minx honour Juan Atkins** (reel)
-
-<img src="https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-12-23/2026-12-23-saunderson-craig-dj-minx-honour-juan-atkins-reel.jpg" width="260">
-
-<details><summary>Legenda</summary>
-
-```
-The story in 30 seconds, sound on.
-
-Kevin Saunderson, Carl Craig and DJ Minx pay tribute to Juan Atkins in a new recording.
-
-Metroplex has shared the recording of the Celebration Of Life for the Detroit techno pioneer, held on November 22nd at The Lincoln Factory in Detroit. It closes with his daughter Milan Ariel performing Cybotron's 'Clear'.
-
-Our take: Ending with 'Clear' brings Atkins back to where techno began, and every techno night in Portugal still runs on what he started.
-
-Full story → hardmag.pt (link in bio)
-
-Source and photo: @electronicgroove
-
-#juanatkins #detroittechno #metroplex #cybotron #techno
-```
-</details>
-
-Verificado: reel online (11.7 MB), cover online, caption ok (618 chars) · narration: 6 lines · Instagram accepted the reel
-
 ### quarta, 23/12, 19:28 · Cena · ✅ pronto
 **Kanye settles Marshall Jefferson sample suit** (news)
 
@@ -83,6 +57,32 @@ Verificado: caption ok (502 chars, 5 hashtags, 1 mentions) · 2 slide(s) online 
 
 
 ## Recentes
+### quarta, 23/12, 17:36 · pt-reel · 📤 publicado
+**Saunderson, Craig, DJ Minx honour Juan Atkins** (reel)
+
+<img src="https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-12-23/2026-12-23-saunderson-craig-dj-minx-honour-juan-atkins-reel.jpg" width="260">
+
+<details><summary>Legenda</summary>
+
+```
+The story in 30 seconds, sound on.
+
+Kevin Saunderson, Carl Craig and DJ Minx pay tribute to Juan Atkins in a new recording.
+
+Metroplex has shared the recording of the Celebration Of Life for the Detroit techno pioneer, held on November 22nd at The Lincoln Factory in Detroit. It closes with his daughter Milan Ariel performing Cybotron's 'Clear'.
+
+Our take: Ending with 'Clear' brings Atkins back to where techno began, and every techno night in Portugal still runs on what he started.
+
+Full story → hardmag.pt (link in bio)
+
+Source and photo: @electronicgroove
+
+#juanatkins #detroittechno #metroplex #cybotron #techno
+```
+</details>
+
+Verificado: reel online (11.7 MB), cover online, caption ok (618 chars) · narration: 6 lines · Instagram accepted the reel · [ver no Instagram](https://www.instagram.com/hardmag.news/)
+
 ### quarta, 23/12, 15:11 · Artistas · 📤 publicado
 **UNIGHT seeks €200k to keep Kyiv clubs open** (news)
 
@@ -250,28 +250,4 @@ Source and photo: Rimas e Batidas
 </details>
 
 Verificado: caption ok (483 chars, 6 hashtags, 0 mentions) · 5 slide(s) online · story online · website article ok · Instagram accepted the post · Instagram accepted the story · [ver no Instagram](https://www.instagram.com/hardmag.news/)
-
-### terça, 22/12, 12:30 · Almoço · 📤 publicado
-**Sara Landry once remixed Cardi B's WAP** (spotlight)
-
-<img src="https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-12-22/2026-12-22-sara-landry-once-remixed-cardi-bs-wap-1.jpg" width="260"> <img src="https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-12-22/2026-12-22-sara-landry-once-remixed-cardi-bs-wap-2.jpg" width="130"> <img src="https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-12-22/2026-12-22-sara-landry-once-remixed-cardi-bs-wap-3.jpg" width="130"> <img src="https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-12-22/2026-12-22-sara-landry-once-remixed-cardi-bs-wap-4.jpg" width="130"> <img src="https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-12-22/2026-12-22-sara-landry-once-remixed-cardi-bs-wap-5.jpg" width="130">
-
-<details><summary>Legenda</summary>
-
-```
-The High Priestess of Hard Techno has a Cardi B remix in her discography.
-
-In 2020, @saralandrydj put out her own remix of Cardi B and Megan Thee Stallion's "WAP". That was a year before she launched Hekate Records, and three years before her @boilerroomtv debut passed 6 million views.
-
-Our take: The biggest names in hard techno took strange routes in, so the malta making odd edits in their bedrooms should keep at it.
-
-Full story → hardmag.pt (link in bio)
-
-📸 Stormedelf, CC BY 4.0, via Wikimedia Commons
-
-#hardtechno #saralandry #techno #hekaterecords #boilerroom
-```
-</details>
-
-Verificado: caption ok (569 chars, 5 hashtags, 2 mentions) · 5 slide(s) online · video online · story online · website article ok · Instagram accepted the post (with motion cover) · Instagram accepted the story · [ver no Instagram](https://www.instagram.com/hardmag.news/)
 

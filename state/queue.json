@@ -6273,7 +6273,7 @@
     "day": "2026-12-23",
     "slot": "pt-reel",
     "at": "2026-12-23T17:36:00.000Z",
-    "status": "ready",
+    "status": "posted",
     "preparedAt": "2026-12-23T15:11:49.906Z",
     "headline": "Saunderson, Craig, DJ Minx honour Juan Atkins",
     "kind": "reel",
@@ -6353,6 +6353,8 @@
     "previewMsgId": 834,
     "previewFor": "2026-12-23T15:11:49.906Z",
     "previewAt": "2026-12-23T15:13:08.624Z",
-    "board": "new"
+    "board": "new",
+    "igMediaId": "18421478059088670",
+    "publishedAt": "2026-12-23T17:46:07.149Z"
   }
 ]
