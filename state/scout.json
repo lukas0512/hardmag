@@ -1,15 +1,24 @@
 {
-  "lastRun": "2026-12-24T16:26:51.211Z",
-  "trends": "elma aveiro (200+), arrifana (200+), india national cricket team vs sri lanka national cricket team (500+), coreia do sul (100+), kevin de bruyne (200+), scarlett johansson (200+), luis suárez (200+), lua cheia (1000+), economia (500+), prestianni (500+)",
+  "lastRun": "2026-12-24T23:47:09.768Z",
+  "trends": "espanha (200+), criminoso (2000+), ps5 (200+), roblox (200+), joe pesci (200+), jake paul (1000+), macaulay culkin (1000+), sozinho em casa sic (100+), penamacor (200+), antonio guterres (200+)",
   "stories": [
     {
       "title": "Fatboy Slim apresenta \"On the Beach\" no Porto em 2027",
       "url": "https://backstage.pt/artigo/fatboy-slim-on-the-beach-porto-2027",
-      "source": "Backstage (backstage.pt)",
+      "source": "Backstage",
       "published": "2026-12-24T11:10:00+00:00",
-      "summary": "Fatboy Slim (Norman Cook) will play 'On the Beach' on a Porto beach on 17 July 2027, his only Portuguese date that year. The organisers are Bloom, Ágora and Porto City Council, and the beach will be named in the first quarter of 2027. Tickets went on sale at 12:00 on 24 December, and the first 50%-off presale batch sold out in four minutes. Bloom's 2026 Fatboy Slim shows also sold out: Parque do Avioso in Maia (1 May) and two nights at 8 Marvila in Lisbon (12–13 March).",
+      "summary": "Fatboy Slim will play \"On the Beach\" on a beach in Porto on 17 July 2027, his only Portugal date that year. Bloom organises it with Ágora and Porto City Council, and the beach will be revealed in the first quarter of 2027. General sale opened on 24 December at 12:00, after the first pre-sale batch at 50% off sold out in four minutes; no prices are given.",
       "portugal": true,
       "image": "https://backstage.pt/img/containers/assets/2026-articles/fatboy-slim-02.jpg/25476673f47d9683d1e4e394a21905f5/fatboy-slim-02.jpg"
+    },
+    {
+      "title": "A noite de Natal mais portuguesa acaba onde? Na discoteca",
+      "url": "https://theglitterdream.sapo.pt/2026/12/24/a-noite-de-natal-mais-portuguesa-acaba-onde-na-discoteca/",
+      "source": "The Glitter Dream (SAPO)",
+      "published": "2026-12-24T19:00:00.000Z",
+      "summary": "A guide to Christmas club nights across Portugal. On 25 December from 23:00, Luxxxmas at Lux Frágil has Sama' Abdulhadi in the main room, HNRQ in the Disco room, and Inês Duarte and Kaitlyn b2b Shcuro in the Bar. The same night Rui Vargas plays all night at Switch Porto (Natal RDZ), DVS1 plays all night at Gare Porto, and Village Underground Lisboa runs 'O Natal Possível' from 23:00 to 06:00. Other parties include Steven Rod at Lótus Disco Club in Monção on 24 December (promotional tickets €10).",
+      "portugal": true,
+      "image": "https://theglitterdream.sapo.pt/wp-content/uploads/2026/12/Capa-artigo-2026-12-17T152907.955.png"
     },
     {
       "title": "As melhores noites africanas em Lisboa",
@@ -73,15 +82,6 @@
       "summary": "Punta del Este's headline New Year's Eve party at MACA in Manantiales, with Jamie Jones and Franky Rizardo headlining plus Kerri Chandler, Miluhska and Gui Pimentel, charges different prices by gender. LA NACION lists US$550 for women and US$750 for men with open bar (US$605 and US$825 after a 10% fee), while Búsqueda gives a single 'from US$560' price.",
       "portugal": false,
       "image": "https://media.timetohouse.com/2026-12-23-punta-del-este-nye-gender-prices-808.jpg"
-    },
-    {
-      "title": "Like Father, Like Son: Laurent Garnier Shares the Decks With His Son at Rex Club",
-      "url": "https://timetohouse.com/en/articles/like-father-like-son-laurent-garnier-rex-club",
-      "source": "Time To House",
-      "published": "2026-12-23T18:39:25.309Z",
-      "summary": "On 20 December Laurent Garnier played back-to-back with his son Arthur Pringle during a sold-out All Night Long at Paris' Rex Club. Arthur, who mixes percussive house, groovy techno and bass music, released his production debut with Axel Blanc on COD3 QR, the label Garnier co-founded with Scan X, in July 2026.",
-      "portugal": false,
-      "image": "https://timetohouse.com/uploads/4279f68504970f9e-808.jpg"
     }
   ]
 }
