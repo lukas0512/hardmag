@@ -1,84 +1,5 @@
 [
   {
-    "key": "2026-12-10-pt-news",
-    "day": "2026-12-10",
-    "slot": "pt-news",
-    "at": "2026-12-10T08:47:00.000Z",
-    "status": "posted",
-    "preparedAt": "2026-12-10T01:14:05.328Z",
-    "headline": "Pioneer Works faces boycott over Palantir party",
-    "kind": "news",
-    "urls": [
-      "https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-12-10/2026-12-10-pioneer-works-faces-boycott-over-palantir-party-1.jpg",
-      "https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-12-10/2026-12-10-pioneer-works-faces-boycott-over-palantir-party-2.jpg"
-    ],
-    "videoUrl": "https://cdn.jsdelivr.net/gh/lukas0512/hardmag@media/media/2026-12-10/2026-12-10-pioneer-works-faces-boycott-over-palantir-party-1.mp4",
-    "storyUrl": "https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-12-10/2026-12-10-pioneer-works-faces-boycott-over-palantir-party-story.jpg",
-    "caption": "Artists are boycotting Brooklyn's Pioneer Works after it rented its space out for a Palantir party.\n\nThe arts and culture centre is closed until further notice.\n\nOur take: Venue hire is never neutral anymore: Lisbon and Porto spaces renting to corporate clients should expect artists to notice.\n\nFull story → hardmag.pt (link in bio)\n\nSource: @djmagofficial\n📸 Eozsllim, CC BY-SA 3.0, via Wikimedia Commons\n\n#pioneerworks #brooklyn #clubculture #boycott #palantir",
-    "handles": [],
-    "article": {
-      "slug": "2026-12-10-pioneer-works-faces-boycott-over-palantir-party",
-      "kicker": "CLUB CULTURE",
-      "headline": "Pioneer Works faces boycott over Palantir party",
-      "highlight": [
-        "Pioneer Works"
-      ],
-      "standfirst": "The Brooklyn arts and culture centre rented its space out for a Palantir party, and artists answered with a boycott.",
-      "body": [
-        "Pioneer Works, the arts and culture centre in Brooklyn, is facing a boycott from artists after it rented out its venue for a Palantir party.",
-        "The centre is currently closed until further notice.",
-        "So far there is no further detail on who is taking part in the boycott, what the closure is about or how long it will last.",
-        "Who a venue rents its rooms to has become a live question for artists, and this is one more case of a booking turning into a boycott. We'll update this when more details come out."
-      ],
-      "source": "DJ Mag",
-      "sourceUrl": "https://djmag.com/news/pioneer-works-faces-artist-boycott-after-renting-venue-out-palantir-party",
-      "image": "https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-12-10/2026-12-10-pioneer-works-faces-boycott-over-palantir-party-wiki.jpg",
-      "hashtags": [
-        "pioneerworks",
-        "brooklyn",
-        "clubculture",
-        "boycott",
-        "palantir"
-      ],
-      "issue": 98,
-      "points": [],
-      "beat": "club",
-      "heat": 6,
-      "quality": {
-        "interest": 6,
-        "accuracy": 9,
-        "hook": 7
-      },
-      "slot": "pt-news"
-    },
-    "posted": {
-      "id": "d3f24d6e8417",
-      "url": "https://djmag.com/news/pioneer-works-faces-artist-boycott-after-renting-venue-out-palantir-party",
-      "title": "Pioneer Works faces artist boycott after renting venue out for Palantir party",
-      "headline": "Pioneer Works faces boycott over Palantir party",
-      "source": "DJ Mag",
-      "slug": "2026-12-10-pioneer-works-faces-boycott-over-palantir-party"
-    },
-    "storyAt": "2026-12-09T16:16:45.000Z",
-    "checks": [
-      "caption ok (463 chars, 5 hashtags, 1 mentions)",
-      "2 slide(s) online",
-      "video online",
-      "story online",
-      "website article ok",
-      "Instagram accepted the post (with motion cover)",
-      "Instagram accepted the story"
-    ],
-    "previewMsgId": 492,
-    "previewFor": "2026-12-10T01:14:05.328Z",
-    "previewAt": "2026-12-10T01:15:06.272Z",
-    "board": "posted link",
-    "refreshTried": "2026-12-10T04:03:30.360Z",
-    "igMediaId": "18031960670874819",
-    "publishedAt": "2026-12-10T09:04:50.717Z",
-    "permalink": "https://www.instagram.com/p/Dgwyj87j0nF/"
-  },
-  {
     "key": "2026-12-10-pt-midday",
     "day": "2026-12-10",
     "slot": "pt-midday",
@@ -6244,10 +6165,11 @@
     "previewMsgId": 837,
     "previewFor": "2026-12-24T00:57:01.508Z",
     "previewAt": "2026-12-24T00:58:16.929Z",
-    "board": "new",
+    "board": "posted link",
     "refreshTried": "2026-12-24T03:46:20.128Z",
     "igMediaId": "18421758262089076",
-    "publishedAt": "2026-12-24T08:46:41.758Z"
+    "publishedAt": "2026-12-24T08:46:41.758Z",
+    "permalink": "https://www.instagram.com/p/DhUzmc9D313/"
   },
   {
     "key": "2026-12-24-pt-midday",
