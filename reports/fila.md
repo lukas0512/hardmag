@@ -1,35 +1,10 @@
 # HARDMAG: fila de posts
 
-Atualizado quinta, 24/12, 07:38 (hora de Lisboa). Cada post é escrito, revisado pelo editor-chefe, renderizado e testado na API do Instagram até 2 dias antes do horário. No horário, só é publicado.
+Atualizado quinta, 24/12, 08:46 (hora de Lisboa). Cada post é escrito, revisado pelo editor-chefe, renderizado e testado na API do Instagram até 2 dias antes do horário. No horário, só é publicado.
 
-**Prontos:** 3 · **Horários ainda sem post (próximas 24 h):** quinta, 24/12, 17:55 undefined, quinta, 24/12, 20:03 Cena, quinta, 24/12, 22:23 Noite, sexta, 25/12, 08:54 Notícias PT, sexta, 25/12, 12:20 Almoço, sexta, 25/12, 15:10 Artistas, sexta, 25/12, 17:33 undefined, sexta, 25/12, 19:57 Cena, sexta, 25/12, 22:17 Noite
+**Prontos:** 2 · **Horários ainda sem post (próximas 24 h):** quinta, 24/12, 17:55 undefined, quinta, 24/12, 20:03 Cena, quinta, 24/12, 22:23 Noite, sexta, 25/12, 08:54 Notícias PT, sexta, 25/12, 12:20 Almoço, sexta, 25/12, 15:10 Artistas, sexta, 25/12, 17:33 undefined, sexta, 25/12, 19:57 Cena, sexta, 25/12, 22:17 Noite
 
 ## Próximos
-### quinta, 24/12, 08:35 · Notícias PT · ✅ pronto
-**Adam Beyer to end Drumcode Radio after 16 years** (news)
-
-<img src="https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-12-24/2026-12-24-adam-beyer-to-end-drumcode-radio-after-16-years-1.jpg" width="260"> <img src="https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-12-24/2026-12-24-adam-beyer-to-end-drumcode-radio-after-16-years-2.jpg" width="130">
-
-<details><summary>Legenda</summary>
-
-```
-856 episodes, then the signal goes quiet.
-
-@realadambeyer is ending Drumcode Radio after 16 years, signing off with Episode 856.
-
-Our take: Sixteen years of Drumcode Radio leaves a gap in a lot of DJs' listening.
-
-Full story → hardmag.pt (link in bio)
-
-Source: @djmagofficial
-📸 Dave Walker from Royal Oak, MI, USA, CC BY 2.0, via Wikimedia Commons
-
-#techno #adambeyer #drumcode #drumcoderadio #radioshow
-```
-</details>
-
-Verificado: caption ok (404 chars, 5 hashtags, 2 mentions) · 2 slide(s) online · video online · story online · website article ok · Instagram accepted the post (with motion cover) · Instagram accepted the story
-
 ### quinta, 24/12, 12:03 · Almoço · ✅ pronto
 **AlphaTheta pauses one-way CDJ-3000 update** (news)
 
@@ -80,6 +55,31 @@ Verificado: caption ok (505 chars, 5 hashtags, 0 mentions) · 5 slide(s) online 
 
 
 ## Recentes
+### quinta, 24/12, 08:35 · Notícias PT · 📤 publicado
+**Adam Beyer to end Drumcode Radio after 16 years** (news)
+
+<img src="https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-12-24/2026-12-24-adam-beyer-to-end-drumcode-radio-after-16-years-1.jpg" width="260"> <img src="https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-12-24/2026-12-24-adam-beyer-to-end-drumcode-radio-after-16-years-2.jpg" width="130">
+
+<details><summary>Legenda</summary>
+
+```
+856 episodes, then the signal goes quiet.
+
+@realadambeyer is ending Drumcode Radio after 16 years, signing off with Episode 856.
+
+Our take: Sixteen years of Drumcode Radio leaves a gap in a lot of DJs' listening.
+
+Full story → hardmag.pt (link in bio)
+
+Source: @djmagofficial
+📸 Dave Walker from Royal Oak, MI, USA, CC BY 2.0, via Wikimedia Commons
+
+#techno #adambeyer #drumcode #drumcoderadio #radioshow
+```
+</details>
+
+Verificado: caption ok (404 chars, 5 hashtags, 2 mentions) · 2 slide(s) online · video online · story online · website article ok · Instagram accepted the post (with motion cover) · Instagram accepted the story · [ver no Instagram](https://www.instagram.com/hardmag.news/)
+
 ### quarta, 23/12, 22:19 · Noite · 📤 publicado
 **Dom Dolla slams rise of AI tracks on Beatport** (news)
 
@@ -251,26 +251,4 @@ Source and photo: NiT
 </details>
 
 Verificado: caption ok (511 chars, 6 hashtags, 0 mentions) · 5 slide(s) online · video online · story online · website article ok · Instagram accepted the post (with motion cover) · Instagram accepted the story · [ver no Instagram](https://www.instagram.com/hardmag.news/)
-
-### terça, 22/12, 20:05 · Cena · 📤 publicado
-**Front row or back of the room?** (poll)
-
-<img src="https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-12-22/2026-12-22-poll-front-row-or-back-of-the-room-1.jpg" width="260">
-
-<details><summary>Legenda</summary>
-
-```
-Every club night splits in two: the crush at the booth and the space at the back. New Year's Eve is nine days away, and where you stand shapes the night you get.
-
-The case for front row: Up by the booth you see every mix and every drop as it happens, and the crowd's energy is at its thickest.
-The case for back of the room: At the back you get room to move and space to breathe, and you're dancing with the room, not watching the DJ.
-
-A: Front row
-B: Back of the room
-
-#hardmag #clubculture #techno #house #lisbon #porto
-```
-</details>
-
-Verificado: caption ok (521 chars, 6 hashtags, 0 mentions) · 1 slide(s) online · story online · website article ok · Instagram accepted the post · Instagram accepted the story · [ver no Instagram](https://www.instagram.com/hardmag.news/)
 

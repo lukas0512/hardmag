@@ -6173,7 +6173,7 @@
     "day": "2026-12-24",
     "slot": "pt-news",
     "at": "2026-12-24T08:35:00.000Z",
-    "status": "ready",
+    "status": "posted",
     "preparedAt": "2026-12-24T00:57:01.508Z",
     "headline": "Adam Beyer to end Drumcode Radio after 16 years",
     "kind": "news",
@@ -6245,7 +6245,9 @@
     "previewFor": "2026-12-24T00:57:01.508Z",
     "previewAt": "2026-12-24T00:58:16.929Z",
     "board": "new",
-    "refreshTried": "2026-12-24T03:46:20.128Z"
+    "refreshTried": "2026-12-24T03:46:20.128Z",
+    "igMediaId": "18421758262089076",
+    "publishedAt": "2026-12-24T08:46:41.758Z"
   },
   {
     "key": "2026-12-24-pt-midday",
