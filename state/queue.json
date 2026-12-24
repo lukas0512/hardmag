@@ -6359,5 +6359,150 @@
     "previewFor": "2026-12-24T12:13:43.713Z",
     "previewAt": "2026-12-24T12:14:39.285Z",
     "board": "new"
+  },
+  {
+    "key": "2026-12-24-pt-night",
+    "day": "2026-12-24",
+    "slot": "pt-night",
+    "at": "2026-12-24T22:23:00.000Z",
+    "status": "ready",
+    "preparedAt": "2026-12-24T12:35:01.235Z",
+    "headline": "This weekend in Lisbon & Porto, 25–27 Dec",
+    "kind": "agenda",
+    "urls": [
+      "https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-12-24/2026-12-24-this-weekend-lisbon-porto-1.jpg",
+      "https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-12-24/2026-12-24-this-weekend-lisbon-porto-2.jpg",
+      "https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-12-24/2026-12-24-this-weekend-lisbon-porto-3.jpg",
+      "https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-12-24/2026-12-24-this-weekend-lisbon-porto-4.jpg",
+      "https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-12-24/2026-12-24-this-weekend-lisbon-porto-5.jpg",
+      "https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-12-24/2026-12-24-this-weekend-lisbon-porto-6.jpg"
+    ],
+    "videoUrl": "https://cdn.jsdelivr.net/gh/lukas0512/hardmag@media/media/2026-12-24/2026-12-24-this-weekend-lisbon-porto-1.mp4",
+    "storyUrl": "https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-12-24/2026-12-24-this-weekend-lisbon-porto-story.jpg",
+    "storyVideos": [
+      "https://cdn.jsdelivr.net/gh/lukas0512/hardmag@media/media/2026-12-24/2026-12-24-this-weekend-lisbon-porto-story-fri25-lisbon-1.mp4",
+      "https://cdn.jsdelivr.net/gh/lukas0512/hardmag@media/media/2026-12-24/2026-12-24-this-weekend-lisbon-porto-story-fri25-porto-1.mp4",
+      "https://cdn.jsdelivr.net/gh/lukas0512/hardmag@media/media/2026-12-24/2026-12-24-this-weekend-lisbon-porto-story-sat26-lisbon-1.mp4",
+      "https://cdn.jsdelivr.net/gh/lukas0512/hardmag@media/media/2026-12-24/2026-12-24-this-weekend-lisbon-porto-story-sat26-lisbon-2.mp4",
+      "https://cdn.jsdelivr.net/gh/lukas0512/hardmag@media/media/2026-12-24/2026-12-24-this-weekend-lisbon-porto-story-sat26-porto-1.mp4",
+      "https://cdn.jsdelivr.net/gh/lukas0512/hardmag@media/media/2026-12-24/2026-12-24-this-weekend-lisbon-porto-story-sun27-lisbon-1.mp4"
+    ],
+    "caption": "DVS1 gets Gare Porto to himself on Christmas night, all night, 500 tickets. Our other picks: Helena Hauff with Lake Haze live at Lux Frágil on Saturday, and Gaddam's bouncy Boiler at KØMPLEX for €8. The turkey can wait.\n\nOn the cover: Helena Hauff, SAT 26 at Lux Frágil (Helena Hauff, Lake Haze, Horse Meat Disco).\n\nFRI 25\nLISBON\n23:45 · Go$Pel @ KØMPLEX @disturbtechno @daskziii\nlate · Sama' Abdulhadi @ Lux Frágil @luxfragil\n05:00 · Johan @ Harbour Music Shelter\nPORTO\n★ 23:00 · Dvs1 @ Gare Porto @gareporto @dvs1hush\n23:00 · Rui Vargas @ Switch @rdzmusicagency @switch.portoclub\n23:59 · Onlynumbers @ GATE 13 @gate13.pt @ra_fa.pt\n\nSAT 26\nLISBON\n22:00 · Snts @ Ministerium\n22:00 · Alejandro Mosso @ Rūmu\n★ 23:45 · Gaddam @ KØMPLEX @komplexlisbon @gaddam.mode\n23:59 · Sandro Martins @ Núcleo\n★ late · Helena Hauff @ Lux Frágil @luxfragil\nPORTO\n23:00 · Sama' Abdulhadi @ Switch\n\nSUN 27\nLISBON\n15:00 · Clara Cuvé @ 8 Marvila\n16:00 · Sphazm @ Carmo Rooftop\n23:59 · Cruz @ Harbour Music Shelter\n\n★ = our picks.\n\nTickets on Shotgun.\n📸 deepskyobject from Saint Petersburg, Russia, CC BY-SA 2.0, via Wikimedia Commons\n\n@gareporto @luxfragil @komplexlisbon\n\n#hardmag #lisbon #porto #techno #house #lisbonnightlife",
+    "handles": [
+      "gareporto",
+      "luxfragil",
+      "komplexlisbon"
+    ],
+    "slideHandles": [
+      [],
+      [],
+      [
+        "gareporto",
+        "dvs1hush",
+        "rdzmusicagency",
+        "switch.portoclub",
+        "disturbtechno",
+        "daskziii",
+        "frik.music",
+        "gospel.techno",
+        "pharah_techno_",
+        "nandini.bpm",
+        "komplexlisbon",
+        "gate13.pt",
+        "ra_fa.pt",
+        "luxfragil",
+        "harbourlisboa"
+      ],
+      [
+        "riktus.party",
+        "snts_records",
+        "sober.industry",
+        "madsoncarpenter",
+        "_.morgaz_",
+        "cng1268",
+        "darzien._",
+        "d.lit_music",
+        "ministeriumclub",
+        "rumu.club",
+        "alejandromossomusic",
+        "switch.portoclub",
+        "samaabdulhadiofficial",
+        "dianaoliveira_____",
+        "komplexlisbon",
+        "gaddam.mode",
+        "disturbtechno",
+        "sandromartinsdj",
+        "luxfragil"
+      ],
+      [
+        "invdrs__techno",
+        "clara_cuve",
+        "cerakhin",
+        "bungee.fm",
+        "GckCu2ytcDvro7ZLkp",
+        "harbourlisboa",
+        "cruz_bloop",
+        "kaesar___"
+      ],
+      []
+    ],
+    "article": {
+      "slug": "2026-12-24-this-weekend-lisbon-porto",
+      "kicker": "THIS WEEKEND",
+      "headline": "This weekend in Lisbon & Porto, 25–27 Dec",
+      "highlight": [],
+      "standfirst": "DVS1 gets Gare Porto to himself on Christmas night, all night, 500 tickets. Our other picks: Helena Hauff with Lake Haze live at Lux Frágil on Saturday, and Gaddam's bouncy Boiler at KØMPLEX for €8. The turkey can wait.",
+      "body": [
+        "DVS1 gets Gare Porto to himself on Christmas night, all night, 500 tickets. Our other picks: Helena Hauff with Lake Haze live at Lux Frágil on Saturday, and Gaddam's bouncy Boiler at KØMPLEX for €8. The turkey can wait.",
+        "FRI 25 23:00 · Porto: Dvs1 (all night set) at Gare Porto (techno), €30.",
+        "FRI 25 23:00 · Porto: Rui Vargas (all night set) at Switch (house), €15.",
+        "FRI 25 23:45 · Lisbon: Go$Pel, Frik, Pharah, Daskzi at KØMPLEX (hard techno), €10.",
+        "FRI 25 23:59 · Porto: Onlynumbers at GATE 13 (fast groove), €20.",
+        "FRI 25 late · Lisbon: Sama' Abdulhadi, HNRQ, Inês Duarte at Lux Frágil (techno).",
+        "FRI 25 05:00 · Lisbon: Johan, Tiago at Harbour Music Shelter (house), €10.",
+        "SAT 26 22:00 · Lisbon: Snts, SOBER, Madson Carpenter, Morgazz at Ministerium (hard techno), €21.",
+        "SAT 26 22:00 · Lisbon: Alejandro Mosso (live), Nadezda at Rūmu (house), €10.",
+        "SAT 26 23:00 · Porto: Sama' Abdulhadi, Diana Oliveira at Switch (techno), €20.",
+        "SAT 26 23:45 · Lisbon: Gaddam, Brandi Herrera, Lkg at KØMPLEX (bouncy), €8.",
+        "SAT 26 23:59 · Lisbon: Sandro Martins at Núcleo (house), €15.",
+        "SAT 26 late · Lisbon: Helena Hauff, Lake Haze, Horse Meat Disco at Lux Frágil (techno).",
+        "SUN 27 15:00 · Lisbon: Clara Cuvé, Cera Khin at 8 Marvila (hard techno), €30.",
+        "SUN 27 16:00 · Lisbon: Sphazm & more at Carmo Rooftop (house), €2.50.",
+        "SUN 27 23:59 · Lisbon: Cruz, Kaesar at Harbour Music Shelter (house), €10."
+      ],
+      "source": "HARDMAG",
+      "sourceUrl": "https://www.instagram.com/hardmag.news/",
+      "hashtags": [
+        "#hardmag",
+        "#lisbon",
+        "#porto",
+        "#techno",
+        "#house",
+        "#lisbonnightlife",
+        "#portonightlife",
+        "#christmasrave",
+        "#hardtechno",
+        "#bouncy"
+      ],
+      "issue": 164,
+      "beat": "pt",
+      "slot": "agenda"
+    },
+    "posted": {
+      "id": "agenda-2026-12-24",
+      "url": "https://hardmag.pt/news/2026-12-24-this-weekend-lisbon-porto/",
+      "title": "This weekend in Lisbon & Porto, 25–27 Dec",
+      "headline": "This weekend in Lisbon & Porto, 25–27 Dec",
+      "source": "HARDMAG",
+      "slug": "2026-12-24-this-weekend-lisbon-porto"
+    },
+    "checks": [
+      "caption ok (1207 chars, 6 hashtags, 15 mentions)",
+      "6 slide(s) online",
+      "video online",
+      "story online",
+      "6 animated stories online",
+      "website article ok"
+    ]
   }
 ]
