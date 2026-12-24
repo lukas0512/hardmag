@@ -1,11 +1,35 @@
 # HARDMAG: fila de posts
 
-Atualizado quarta, 23/12, 22:26 (hora de Lisboa). Cada post é escrito, revisado pelo editor-chefe, renderizado e testado na API do Instagram até 2 dias antes do horário. No horário, só é publicado.
+Atualizado quinta, 24/12, 00:57 (hora de Lisboa). Cada post é escrito, revisado pelo editor-chefe, renderizado e testado na API do Instagram até 2 dias antes do horário. No horário, só é publicado.
 
-**Prontos:** 0 · **Horários ainda sem post (próximas 24 h):** quinta, 24/12, 08:35 Notícias PT, quinta, 24/12, 12:03 Almoço, quinta, 24/12, 14:50 Artistas, quinta, 24/12, 17:55 undefined, quinta, 24/12, 20:03 Cena, quinta, 24/12, 22:23 Noite
+**Prontos:** 1 · **Horários ainda sem post (próximas 24 h):** quinta, 24/12, 12:03 Almoço, quinta, 24/12, 14:50 Artistas, quinta, 24/12, 17:55 undefined, quinta, 24/12, 20:03 Cena, quinta, 24/12, 22:23 Noite, sexta, 25/12, 08:54 Notícias PT, sexta, 25/12, 12:20 Almoço, sexta, 25/12, 15:10 Artistas, sexta, 25/12, 17:33 undefined, sexta, 25/12, 19:57 Cena, sexta, 25/12, 22:17 Noite
 
 ## Próximos
-_Nada na fila agora._
+### quinta, 24/12, 08:35 · Notícias PT · ✅ pronto
+**Adam Beyer to end Drumcode Radio after 16 years** (news)
+
+<img src="https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-12-24/2026-12-24-adam-beyer-to-end-drumcode-radio-after-16-years-1.jpg" width="260"> <img src="https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-12-24/2026-12-24-adam-beyer-to-end-drumcode-radio-after-16-years-2.jpg" width="130">
+
+<details><summary>Legenda</summary>
+
+```
+856 episodes, then the signal goes quiet.
+
+@realadambeyer is ending Drumcode Radio after 16 years, signing off with Episode 856.
+
+Our take: Sixteen years of Drumcode Radio leaves a gap in a lot of DJs' listening.
+
+Full story → hardmag.pt (link in bio)
+
+Source: @djmagofficial
+📸 Dave Walker from Royal Oak, MI, USA, CC BY 2.0, via Wikimedia Commons
+
+#techno #adambeyer #drumcode #drumcoderadio #radioshow
+```
+</details>
+
+Verificado: caption ok (404 chars, 5 hashtags, 2 mentions) · 2 slide(s) online · video online · story online · website article ok · Instagram accepted the post (with motion cover) · Instagram accepted the story
+
 
 ## Recentes
 ### quarta, 23/12, 22:19 · Noite · 📤 publicado

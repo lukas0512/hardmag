@@ -6167,5 +6167,79 @@
     "igMediaId": "18421478059088670",
     "publishedAt": "2026-12-23T17:46:07.149Z",
     "permalink": "https://www.instagram.com/reel/DhTMgSchDsA/"
+  },
+  {
+    "key": "2026-12-24-pt-news",
+    "day": "2026-12-24",
+    "slot": "pt-news",
+    "at": "2026-12-24T08:35:00.000Z",
+    "status": "ready",
+    "preparedAt": "2026-12-24T00:57:01.508Z",
+    "headline": "Adam Beyer to end Drumcode Radio after 16 years",
+    "kind": "news",
+    "urls": [
+      "https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-12-24/2026-12-24-adam-beyer-to-end-drumcode-radio-after-16-years-1.jpg",
+      "https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-12-24/2026-12-24-adam-beyer-to-end-drumcode-radio-after-16-years-2.jpg"
+    ],
+    "videoUrl": "https://cdn.jsdelivr.net/gh/lukas0512/hardmag@media/media/2026-12-24/2026-12-24-adam-beyer-to-end-drumcode-radio-after-16-years-1.mp4",
+    "storyUrl": "https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-12-24/2026-12-24-adam-beyer-to-end-drumcode-radio-after-16-years-story.jpg",
+    "caption": "856 episodes, then the signal goes quiet.\n\n@realadambeyer is ending Drumcode Radio after 16 years, signing off with Episode 856.\n\nOur take: Sixteen years of Drumcode Radio leaves a gap in a lot of DJs' listening.\n\nFull story → hardmag.pt (link in bio)\n\nSource: @djmagofficial\n📸 Dave Walker from Royal Oak, MI, USA, CC BY 2.0, via Wikimedia Commons\n\n#techno #adambeyer #drumcode #drumcoderadio #radioshow",
+    "handles": [
+      "realadambeyer"
+    ],
+    "article": {
+      "slug": "2026-12-24-adam-beyer-to-end-drumcode-radio-after-16-years",
+      "kicker": "NEWS",
+      "headline": "Adam Beyer to end Drumcode Radio after 16 years",
+      "highlight": [
+        "Adam Beyer"
+      ],
+      "standfirst": "Adam Beyer will end Drumcode Radio after 16 years, with Episode 856 as the final show.",
+      "body": [
+        "Adam Beyer will bring Drumcode Radio to an end after 16 years, DJ Mag reports.",
+        "The show will sign off with Episode 856, its final instalment.",
+        "That's 856 episodes across 16 years of the show.",
+        "The report gives only those two facts so far: the 16-year run, and that Episode 856 will be the last. No date for the final episode has been given."
+      ],
+      "source": "DJ Mag",
+      "sourceUrl": "https://djmag.com/news/adam-beyer-end-drumcode-radio-after-16-years",
+      "image": "https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-12-24/2026-12-24-adam-beyer-to-end-drumcode-radio-after-16-years-wiki.jpg",
+      "hashtags": [
+        "techno",
+        "adambeyer",
+        "drumcode",
+        "drumcoderadio",
+        "radioshow"
+      ],
+      "issue": 160,
+      "points": [],
+      "beat": "club",
+      "heat": 7,
+      "quality": {
+        "interest": 7,
+        "accuracy": 10,
+        "hook": 6
+      },
+      "slot": "pt-news"
+    },
+    "posted": {
+      "id": "cfb27cb6f8cb",
+      "url": "https://djmag.com/news/adam-beyer-end-drumcode-radio-after-16-years",
+      "title": "Adam Beyer to end Drumcode Radio after 16 years",
+      "headline": "Adam Beyer to end Drumcode Radio after 16 years",
+      "source": "DJ Mag",
+      "slug": "2026-12-24-adam-beyer-to-end-drumcode-radio-after-16-years"
+    },
+    "storyAt": "2026-12-23T13:44:40.000Z",
+    "photoOf": "Adam Beyer (their Wikipedia page)",
+    "checks": [
+      "caption ok (404 chars, 5 hashtags, 2 mentions)",
+      "2 slide(s) online",
+      "video online",
+      "story online",
+      "website article ok",
+      "Instagram accepted the post (with motion cover)",
+      "Instagram accepted the story"
+    ]
   }
 ]
