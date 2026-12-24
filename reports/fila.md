@@ -1,36 +1,10 @@
 # HARDMAG: fila de posts
 
-Atualizado quinta, 24/12, 15:31 (hora de Lisboa). Cada post é escrito, revisado pelo editor-chefe, renderizado e testado na API do Instagram até 2 dias antes do horário. No horário, só é publicado.
+Atualizado quinta, 24/12, 18:06 (hora de Lisboa). Cada post é escrito, revisado pelo editor-chefe, renderizado e testado na API do Instagram até 2 dias antes do horário. No horário, só é publicado.
 
-**Prontos:** 3 · **Horários ainda sem post (próximas 24 h):** sexta, 25/12, 08:54 Notícias PT, sexta, 25/12, 12:20 Almoço, sexta, 25/12, 15:10 Artistas, sexta, 25/12, 17:33 undefined, sexta, 25/12, 19:57 Cena, sexta, 25/12, 22:17 Noite
+**Prontos:** 2 · **Horários ainda sem post (próximas 24 h):** sexta, 25/12, 08:54 Notícias PT, sexta, 25/12, 12:20 Almoço, sexta, 25/12, 15:10 Artistas, sexta, 25/12, 17:33 undefined, sexta, 25/12, 19:57 Cena, sexta, 25/12, 22:17 Noite
 
 ## Próximos
-### quinta, 24/12, 17:55 · pt-reel · ✅ pronto
-**AlphaTheta pauses one-way CDJ-3000 update** (reel)
-
-<img src="https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-12-24/2026-12-24-alphatheta-pauses-one-way-cdj-3000-update-reel.jpg" width="260">
-
-<details><summary>Legenda</summary>
-
-```
-The story in 35 seconds, sound on.
-
-AlphaTheta paused its CDJ-3000 security fix before NYE. Decks that took it can't go back.
-
-Firmware 3.64 was temporarily suspended on December 18, eight days after release, after reports of tracks failing to load in some setups. The download is gone from the firmware page. Not updated yet? Leave it.
-
-Our take: This NYE, the safest firmware in any Lisbon or Porto booth is the one nobody touched this month.
-
-Full story → hardmag.pt (link in bio)
-
-Source and photo: Time To House
-
-#cdj3000 #alphatheta #djgear #prodjlink #firmware #djlife
-```
-</details>
-
-Verificado: reel online (11.1 MB), cover online, caption ok (575 chars) · narration: 6 lines · Instagram accepted the reel
-
 ### quinta, 24/12, 20:03 · Cena · ✅ pronto
 **Fatboy Slim takes over a Porto beach** (news)
 
@@ -108,6 +82,32 @@ Verificado: caption ok (1207 chars, 6 hashtags, 15 mentions) · 6 slide(s) onlin
 
 
 ## Recentes
+### quinta, 24/12, 17:55 · pt-reel · 📤 publicado
+**AlphaTheta pauses one-way CDJ-3000 update** (reel)
+
+<img src="https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-12-24/2026-12-24-alphatheta-pauses-one-way-cdj-3000-update-reel.jpg" width="260">
+
+<details><summary>Legenda</summary>
+
+```
+The story in 35 seconds, sound on.
+
+AlphaTheta paused its CDJ-3000 security fix before NYE. Decks that took it can't go back.
+
+Firmware 3.64 was temporarily suspended on December 18, eight days after release, after reports of tracks failing to load in some setups. The download is gone from the firmware page. Not updated yet? Leave it.
+
+Our take: This NYE, the safest firmware in any Lisbon or Porto booth is the one nobody touched this month.
+
+Full story → hardmag.pt (link in bio)
+
+Source and photo: Time To House
+
+#cdj3000 #alphatheta #djgear #prodjlink #firmware #djlife
+```
+</details>
+
+Verificado: reel online (11.1 MB), cover online, caption ok (575 chars) · narration: 6 lines · Instagram accepted the reel · [ver no Instagram](https://www.instagram.com/hardmag.news/)
+
 ### quinta, 24/12, 14:50 · Artistas · 📤 publicado
 **France's free-party prison law meets New Year** (news)
 
@@ -280,28 +280,4 @@ Source and photo: @crackmagazine
 </details>
 
 Verificado: caption ok (575 chars, 6 hashtags, 1 mentions) · 5 slide(s) online · video online · story online · website article ok · Instagram accepted the post (with motion cover) · Instagram accepted the story · [ver no Instagram](https://www.instagram.com/hardmag.news/)
-
-### quarta, 23/12, 11:56 · Almoço · 📤 publicado
-**Saunderson, Craig, DJ Minx honour Juan Atkins** (news)
-
-<img src="https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-12-23/2026-12-23-saunderson-craig-dj-minx-honour-juan-atkins-1.jpg" width="260"> <img src="https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-12-23/2026-12-23-saunderson-craig-dj-minx-honour-juan-atkins-2.jpg" width="130"> <img src="https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-12-23/2026-12-23-saunderson-craig-dj-minx-honour-juan-atkins-3.jpg" width="130"> <img src="https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-12-23/2026-12-23-saunderson-craig-dj-minx-honour-juan-atkins-4.jpg" width="130">
-
-<details><summary>Legenda</summary>
-
-```
-Kevin Saunderson, Carl Craig and DJ Minx pay tribute to Juan Atkins in a new recording.
-
-Metroplex has shared the recording of the Celebration Of Life for the Detroit techno pioneer, held on November 22nd at The Lincoln Factory in Detroit. It closes with his daughter Milan Ariel performing Cybotron's 'Clear'.
-
-Our take: Ending with 'Clear' brings Atkins back to where techno began, and every techno night in Portugal still runs on what he started.
-
-Full story → hardmag.pt (link in bio)
-
-Source and photo: @electronicgroove
-
-#juanatkins #detroittechno #metroplex #cybotron #techno
-```
-</details>
-
-Verificado: caption ok (582 chars, 5 hashtags, 1 mentions) · 4 slide(s) online · story online · website article ok · Instagram accepted the post · Instagram accepted the story · [ver no Instagram](https://www.instagram.com/hardmag.news/)
 

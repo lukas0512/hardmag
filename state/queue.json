@@ -6437,7 +6437,7 @@
     "day": "2026-12-24",
     "slot": "pt-reel",
     "at": "2026-12-24T17:55:00.000Z",
-    "status": "ready",
+    "status": "posted",
     "preparedAt": "2026-12-24T15:30:22.785Z",
     "headline": "AlphaTheta pauses one-way CDJ-3000 update",
     "kind": "reel",
@@ -6522,6 +6522,8 @@
     "previewMsgId": 870,
     "previewFor": "2026-12-24T15:30:22.785Z",
     "previewAt": "2026-12-24T15:31:40.805Z",
-    "board": "new"
+    "board": "new",
+    "igMediaId": "18229357759341555",
+    "publishedAt": "2026-12-24T18:06:20.021Z"
   }
 ]
