@@ -6183,10 +6183,11 @@
     "previewMsgId": 849,
     "previewFor": "2026-12-24T07:37:08.585Z",
     "previewAt": "2026-12-24T07:39:26.145Z",
-    "board": "new",
+    "board": "posted link",
     "refreshTried": "2026-12-24T10:06:22.290Z",
     "igMediaId": "18037887392880048",
-    "publishedAt": "2026-12-24T15:06:02.533Z"
+    "publishedAt": "2026-12-24T15:06:02.533Z",
+    "permalink": "https://www.instagram.com/p/DhVfBxFiaHv/"
   },
   {
     "key": "2026-12-24-pt-scene",
@@ -6279,7 +6280,8 @@
     "previewMsgId": 855,
     "previewFor": "2026-12-24T12:13:43.713Z",
     "previewAt": "2026-12-24T12:14:39.285Z",
-    "board": "new"
+    "board": "new",
+    "refreshTried": "2026-12-24T15:07:12.540Z"
   },
   {
     "key": "2026-12-24-pt-night",
