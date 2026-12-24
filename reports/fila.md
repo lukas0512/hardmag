@@ -1,8 +1,8 @@
 # HARDMAG: fila de posts
 
-Atualizado quinta, 24/12, 04:18 (hora de Lisboa). Cada post é escrito, revisado pelo editor-chefe, renderizado e testado na API do Instagram até 2 dias antes do horário. No horário, só é publicado.
+Atualizado quinta, 24/12, 07:38 (hora de Lisboa). Cada post é escrito, revisado pelo editor-chefe, renderizado e testado na API do Instagram até 2 dias antes do horário. No horário, só é publicado.
 
-**Prontos:** 2 · **Horários ainda sem post (próximas 24 h):** quinta, 24/12, 14:50 Artistas, quinta, 24/12, 17:55 undefined, quinta, 24/12, 20:03 Cena, quinta, 24/12, 22:23 Noite, sexta, 25/12, 08:54 Notícias PT, sexta, 25/12, 12:20 Almoço, sexta, 25/12, 15:10 Artistas, sexta, 25/12, 17:33 undefined, sexta, 25/12, 19:57 Cena, sexta, 25/12, 22:17 Noite
+**Prontos:** 3 · **Horários ainda sem post (próximas 24 h):** quinta, 24/12, 17:55 undefined, quinta, 24/12, 20:03 Cena, quinta, 24/12, 22:23 Noite, sexta, 25/12, 08:54 Notícias PT, sexta, 25/12, 12:20 Almoço, sexta, 25/12, 15:10 Artistas, sexta, 25/12, 17:33 undefined, sexta, 25/12, 19:57 Cena, sexta, 25/12, 22:17 Noite
 
 ## Próximos
 ### quinta, 24/12, 08:35 · Notícias PT · ✅ pronto
@@ -53,6 +53,30 @@ Source and photo: Time To House
 </details>
 
 Verificado: caption ok (539 chars, 6 hashtags, 0 mentions) · 5 slide(s) online · video online · story online · website article ok · Instagram accepted the post (with motion cover) · Instagram accepted the story
+
+### quinta, 24/12, 14:50 · Artistas · ✅ pronto
+**France's free-party prison law meets New Year** (news)
+
+<img src="https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-12-24/2026-12-24-frances-free-party-prison-law-meets-new-year-1.jpg" width="260"> <img src="https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-12-24/2026-12-24-frances-free-party-prison-law-meets-new-year-2.jpg" width="130"> <img src="https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-12-24/2026-12-24-frances-free-party-prison-law-meets-new-year-3.jpg" width="130"> <img src="https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-12-24/2026-12-24-frances-free-party-prison-law-meets-new-year-4.jpg" width="130"> <img src="https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-12-24/2026-12-24-frances-free-party-prison-law-meets-new-year-5.jpg" width="130">
+
+<details><summary>Legenda</summary>
+
+```
+Up to two years in prison and €30,000 for organising an illegal free party. That's France now.
+
+Law 2026-798 of 18 August, the security law known as RIPOST, meets its first New Year's Eve. Dancers risk up to six months, and Côte-d'Or and Deux-Sèvres have added bans of their own.
+
+Our take: A crew can pay off a fine; it rarely rebuilds a lost rig. That's where this law bites.
+
+Full story → hardmag.pt (link in bio)
+
+Source and photo: Time To House
+
+#freeparty #soundsystem #nightlifepolicy #france #rave
+```
+</details>
+
+Verificado: caption ok (505 chars, 5 hashtags, 0 mentions) · 5 slide(s) online · video online · story online · website article ok · Instagram accepted the post (with motion cover) · Instagram accepted the story
 
 
 ## Recentes
