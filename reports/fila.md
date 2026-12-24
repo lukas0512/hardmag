@@ -1,8 +1,8 @@
 # HARDMAG: fila de posts
 
-Atualizado quinta, 24/12, 00:57 (hora de Lisboa). Cada post é escrito, revisado pelo editor-chefe, renderizado e testado na API do Instagram até 2 dias antes do horário. No horário, só é publicado.
+Atualizado quinta, 24/12, 04:18 (hora de Lisboa). Cada post é escrito, revisado pelo editor-chefe, renderizado e testado na API do Instagram até 2 dias antes do horário. No horário, só é publicado.
 
-**Prontos:** 1 · **Horários ainda sem post (próximas 24 h):** quinta, 24/12, 12:03 Almoço, quinta, 24/12, 14:50 Artistas, quinta, 24/12, 17:55 undefined, quinta, 24/12, 20:03 Cena, quinta, 24/12, 22:23 Noite, sexta, 25/12, 08:54 Notícias PT, sexta, 25/12, 12:20 Almoço, sexta, 25/12, 15:10 Artistas, sexta, 25/12, 17:33 undefined, sexta, 25/12, 19:57 Cena, sexta, 25/12, 22:17 Noite
+**Prontos:** 2 · **Horários ainda sem post (próximas 24 h):** quinta, 24/12, 14:50 Artistas, quinta, 24/12, 17:55 undefined, quinta, 24/12, 20:03 Cena, quinta, 24/12, 22:23 Noite, sexta, 25/12, 08:54 Notícias PT, sexta, 25/12, 12:20 Almoço, sexta, 25/12, 15:10 Artistas, sexta, 25/12, 17:33 undefined, sexta, 25/12, 19:57 Cena, sexta, 25/12, 22:17 Noite
 
 ## Próximos
 ### quinta, 24/12, 08:35 · Notícias PT · ✅ pronto
@@ -29,6 +29,30 @@ Source: @djmagofficial
 </details>
 
 Verificado: caption ok (404 chars, 5 hashtags, 2 mentions) · 2 slide(s) online · video online · story online · website article ok · Instagram accepted the post (with motion cover) · Instagram accepted the story
+
+### quinta, 24/12, 12:03 · Almoço · ✅ pronto
+**AlphaTheta pauses one-way CDJ-3000 update** (news)
+
+<img src="https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-12-24/2026-12-24-alphatheta-pauses-one-way-cdj-3000-update-1.jpg" width="260"> <img src="https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-12-24/2026-12-24-alphatheta-pauses-one-way-cdj-3000-update-2.jpg" width="130"> <img src="https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-12-24/2026-12-24-alphatheta-pauses-one-way-cdj-3000-update-3.jpg" width="130"> <img src="https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-12-24/2026-12-24-alphatheta-pauses-one-way-cdj-3000-update-4.jpg" width="130"> <img src="https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-12-24/2026-12-24-alphatheta-pauses-one-way-cdj-3000-update-5.jpg" width="130">
+
+<details><summary>Legenda</summary>
+
+```
+AlphaTheta paused its CDJ-3000 security fix before NYE. Decks that took it can't go back.
+
+Firmware 3.64 was temporarily suspended on December 18, eight days after release, after reports of tracks failing to load in some setups. The download is gone from the firmware page. Not updated yet? Leave it.
+
+Our take: This NYE, the safest firmware in any Lisbon or Porto booth is the one nobody touched this month.
+
+Full story → hardmag.pt (link in bio)
+
+Source and photo: Time To House
+
+#cdj3000 #alphatheta #djgear #prodjlink #firmware #djlife
+```
+</details>
+
+Verificado: caption ok (539 chars, 6 hashtags, 0 mentions) · 5 slide(s) online · video online · story online · website article ok · Instagram accepted the post (with motion cover) · Instagram accepted the story
 
 
 ## Recentes

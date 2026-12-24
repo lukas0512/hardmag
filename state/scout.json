@@ -1,5 +1,69 @@
 {
-  "lastRun": "2026-12-24T00:48:15.480Z",
-  "trends": "georgios vagiannidis (200+), app cgd (2000+), renda (200+), carta de condução (2000+), club atlético river plate (500+), ligapro (100+), classificações de clube desportivo de tondela x benfica b (10000+), pimentas tóxicas (500+), scuderia ferrari (200+), primeiro comando da capital (500+)",
-  "stories": []
+  "lastRun": "2026-12-24T04:09:15.275Z",
+  "trends": "nba (100+), mcdonald&apos;s (100+), celtics - trail blazers (200+), app cgd (2000+), georgios vagiannidis (200+), renda (200+), carta de condução (2000+), club atlético river plate (500+), ligapro (100+), classificações de clube desportivo de tondela x benfica b (10000+)",
+  "stories": [
+    {
+      "title": "Your CDJ-3000 Security Fix Just Got Pulled. Don't Install It Before New Year's Eve",
+      "url": "https://timetohouse.com/en/articles/cdj-3000-firmware-364-pulled-do-not-install",
+      "source": "Time To House",
+      "published": "2026-12-24T00:45:44.577Z",
+      "summary": "AlphaTheta temporarily withdrew CDJ-3000 firmware 3.64, released 10 December to secure PRO DJ LINK, after reports that tracks fail to load in some setups; the suspension was announced in an 18 December notice and updated players cannot be rolled back. AlphaTheta says no security update will come for the CDJ-2000NXS2, CDJ-900NXS, XDJ-1000MK2 and XDJ-700 because of hardware processing limits.",
+      "portugal": false,
+      "image": "https://media.timetohouse.com/2026-12-23-cdj-3000-firmware-364-pulled-808.jpg"
+    },
+    {
+      "title": "Court Papers Say Trax Settled With Ye. Trax's Owner Says She Hasn't Signed",
+      "url": "https://timetohouse.com/en/articles/trax-records-ye-move-your-body-settlement",
+      "source": "Time To House",
+      "published": "2026-12-24T00:46:13.147Z",
+      "summary": "A court filing dated 17 December 2026 reports a compromise ending Chicago label Trax Records' copyright case against Ye over 'Flowers', which sampled Marshall Jefferson's 'Move Your Body'; Trax sued in November 2022 and no terms were disclosed. Trax owner Rachael Cain says she has not personally signed any settlement and is seeking clarification.",
+      "portugal": false,
+      "image": "https://media.timetohouse.com/2026-12-23-trax-ye-move-your-body-settlement-808.jpg"
+    },
+    {
+      "title": "France Made the Free Party a Prison Offence. New Year's Eve Is the First Big Test.",
+      "url": "https://timetohouse.com/en/articles/france-new-years-eve-free-party-law-bans",
+      "source": "Time To House",
+      "published": "2026-12-24T00:45:52.634Z",
+      "summary": "France's RIPOST law (18 August 2026) makes organising an illegal free party punishable by up to two years in prison and a €30,000 fine, with participants facing up to six months and €7,500 or a €500 fixed fine. Côte-d'Or bans unauthorised music gatherings and transporting sound equipment to them until 3 January 2027, Deux-Sèvres has a 31 December–4 January ban window, and equipment seized at illegal gatherings must be confiscated unless a court decides otherwise.",
+      "portugal": false,
+      "image": "https://media.timetohouse.com/2026-12-23-france-nye-ripost-free-parties-808.jpg"
+    },
+    {
+      "title": "Hannover Has Been Charging You to Dance. Now It Has Two Years to Decide if It Should",
+      "url": "https://timetohouse.com/en/articles/hannover-dance-tax-suspended-two-years",
+      "source": "Time To House",
+      "published": "2026-12-24T00:45:07.883Z",
+      "summary": "Hannover's city council voted on 17 December to pause its dance tax for two years from 1 January 2027. The levy charged €2.80 per started 10 square metres of event space per day, and the city expects to lose €110,000–135,000 a year; it will decide by 2028 whether to repeal it permanently.",
+      "portugal": false,
+      "image": "https://media.timetohouse.com/2026-12-23-hannover-dance-tax-suspended-808.jpg"
+    },
+    {
+      "title": "A 40,000-Capacity Arena in Tulum's Jungle. Mexico's Environment Ministry Never Signed Off.",
+      "url": "https://timetohouse.com/en/articles/tulum-ux-arena-permit-zamna-old-venue",
+      "source": "Time To House",
+      "published": "2026-12-24T00:45:59.633Z",
+      "summary": "UX Arena, a 40,000-capacity venue on a former Tren Maya quarry in Tulum, reportedly lacked environmental authorisation according to Semarnat; Profepa opened an inspection on 26 November. Zamna's 10th-anniversary season (28 December 2026–10 January 2027) has moved back to its original Zamna Tulum venue, with UX giving no reason.",
+      "portugal": false,
+      "image": "https://media.timetohouse.com/2026-12-23-tulum-ux-arena-zamna-permit-808.jpg"
+    },
+    {
+      "title": "Same Midnight, Same DJs, US$220 Extra If You're a Man",
+      "url": "https://timetohouse.com/en/articles/punta-del-este-new-years-eve-men-pay-more",
+      "source": "Time To House",
+      "published": "2026-12-24T00:46:21.745Z",
+      "summary": "Punta del Este's headline New Year's Eve party at MACA in Manantiales, with Jamie Jones and Franky Rizardo headlining plus Kerri Chandler, Miluhska and Gui Pimentel, charges different prices by gender. LA NACION lists US$550 for women and US$750 for men with open bar (US$605 and US$825 after a 10% fee), while Búsqueda gives a single 'from US$560' price.",
+      "portugal": false,
+      "image": "https://media.timetohouse.com/2026-12-23-punta-del-este-nye-gender-prices-808.jpg"
+    },
+    {
+      "title": "Like Father, Like Son: Laurent Garnier Shares the Decks With His Son at Rex Club",
+      "url": "https://timetohouse.com/en/articles/like-father-like-son-laurent-garnier-rex-club",
+      "source": "Time To House",
+      "published": "2026-12-23T18:39:25.309Z",
+      "summary": "On 20 December Laurent Garnier played back-to-back with his son Arthur Pringle during a sold-out All Night Long at Paris' Rex Club. Arthur, who mixes percussive house, groovy techno and bass music, released his production debut with Axel Blanc on COD3 QR, the label Garnier co-founded with Scan X, in July 2026.",
+      "portugal": false,
+      "image": "https://timetohouse.com/uploads/4279f68504970f9e-808.jpg"
+    }
+  ]
 }
