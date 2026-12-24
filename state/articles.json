@@ -1,5 +1,56 @@
 [
   {
+    "slug": "2026-12-24-frances-free-party-prison-law-meets-new-year",
+    "kicker": "NIGHTLIFE POLICY",
+    "headline": "France's free-party prison law meets New Year",
+    "highlight": [
+      "France's"
+    ],
+    "standfirst": "Organisers of an illegal free party risk up to two years and €30,000, with local bans stacked on top for New Year's Eve.",
+    "body": [
+      "France heads into New Year's Eve with free parties under criminal law for the first time. Under law 2026-798 of 18 August 2026, the security law known as RIPOST, organisers of an illegal free party risk up to two years in prison and a €30,000 fine. Participants risk up to six months and €7,500, or a €500 fixed fine.",
+      "Local outlet eNiort reports that the participant penalty applies where the gathering's illegal nature has been made public, and that the fixed fine drops to €400 or rises to €1,000 depending on how it is paid. The harm-reduction collective Technoplus says people who rent out sound equipment are exposed too: two months and €3,750 if they skip a required check.",
+      "The rig is the bigger target. According to Technoplus, confiscation of the equipment used is now mandatory unless a court gives a specific, reasoned decision against it, and the vehicle that carried it can go the same way.",
+      "Prefects have added local bans on top. In Côte-d'Or, order no. 1986, signed on 15 December, bans unauthorised music gatherings and the transport of sound equipment to them on every road in the department until 3 January 2027 inclusive, because likely sites can't be identified in advance. The prefecture calls it a \"necessary and proportionate measure\". Declared or authorised events are exempt, and the order can be appealed within two months. Deux-Sèvres' order of 24 November sets five ban windows through December, mostly long weekends; the last runs from 31 December at 18:00 to 4 January at 12:00.",
+      "Legal parties remain possible through a declaration to the prefect. Technoplus reads the law as covering gatherings likely to draw more than 250 people, but warned that the 2006 decree, which sets the figure at 500, had not been amended as of its 24 August update. Check which number your prefecture applies."
+    ],
+    "source": "Time To House",
+    "sourceUrl": "https://timetohouse.com/en/articles/france-new-years-eve-free-party-law-bans",
+    "image": "https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-12-24/2026-12-24-frances-free-party-prison-law-meets-new-year-photo1.jpg",
+    "hashtags": [
+      "freeparty",
+      "soundsystem",
+      "nightlifepolicy",
+      "france",
+      "rave"
+    ],
+    "issue": 162,
+    "points": [
+      {
+        "title": "Côte-d'Or",
+        "text": "Order no. 1986 bans unauthorised music gatherings and moving sound gear to them, on every road in the department, until 3 January 2027 inclusive. Declared events are exempt."
+      },
+      {
+        "title": "Deux-Sèvres",
+        "text": "Deux-Sèvres' order of 24 November sets five ban windows through December; the last runs from 31 December 18:00 to 4 January 12:00."
+      },
+      {
+        "title": "250 or 500?",
+        "text": "Declaring to the prefect is the legal route. Technoplus reads the threshold as 250 people, but the 2006 decree still said 500 as of 24 August."
+      }
+    ],
+    "beat": "club",
+    "heat": 6,
+    "quality": {
+      "interest": 8,
+      "accuracy": 9,
+      "hook": 6
+    },
+    "slot": "pt-artists",
+    "date": "2026-12-24T15:06:02.533Z",
+    "igMediaId": "18037887392880048"
+  },
+  {
     "slug": "2026-12-24-alphatheta-pauses-one-way-cdj-3000-update",
     "kicker": "GEAR",
     "headline": "AlphaTheta pauses one-way CDJ-3000 update",
