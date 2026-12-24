@@ -1,9 +1,5 @@
 {
   "seen": {
-    "d4c82bd6f0a0": "2026-12-03T18:18:19.912Z",
-    "a5850dbd3078": "2026-12-03T18:18:19.912Z",
-    "36d755adac83": "2026-12-03T18:18:19.912Z",
-    "0e4e0ac14e18": "2026-12-03T18:18:19.912Z",
     "564c89cbfb1d": "2026-12-03T20:48:20.380Z",
     "e94d98b5ec16": "2026-12-03T20:48:20.380Z",
     "850e826a397a": "2026-12-03T20:48:20.380Z",
@@ -3248,6 +3244,16 @@
       "slug": "2026-12-24-alphatheta-pauses-one-way-cdj-3000-update",
       "at": "2026-12-24T18:06:20.021Z",
       "igMediaId": "18229357759341555"
+    },
+    {
+      "id": "0d3ad3f61e57",
+      "url": "https://comunidadeculturaearte.com/bloom-apresenta-fatboy-slim-on-thebeach-no-porto/",
+      "title": "Bloom apresenta Fatboy Slim – On theBeach no Porto",
+      "headline": "Fatboy Slim takes over a Porto beach",
+      "source": "Comunidade Cultura e Arte",
+      "slug": "2026-12-24-fatboy-slim-takes-over-a-porto-beach",
+      "at": "2026-12-24T20:06:06.724Z",
+      "igMediaId": "17901931749418922"
     }
   ]
 }

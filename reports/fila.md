@@ -1,34 +1,10 @@
 # HARDMAG: fila de posts
 
-Atualizado quinta, 24/12, 18:06 (hora de Lisboa). Cada post é escrito, revisado pelo editor-chefe, renderizado e testado na API do Instagram até 2 dias antes do horário. No horário, só é publicado.
+Atualizado quinta, 24/12, 20:06 (hora de Lisboa). Cada post é escrito, revisado pelo editor-chefe, renderizado e testado na API do Instagram até 2 dias antes do horário. No horário, só é publicado.
 
-**Prontos:** 2 · **Horários ainda sem post (próximas 24 h):** sexta, 25/12, 08:54 Notícias PT, sexta, 25/12, 12:20 Almoço, sexta, 25/12, 15:10 Artistas, sexta, 25/12, 17:33 undefined, sexta, 25/12, 19:57 Cena, sexta, 25/12, 22:17 Noite
+**Prontos:** 1 · **Horários ainda sem post (próximas 24 h):** sexta, 25/12, 08:54 Notícias PT, sexta, 25/12, 12:20 Almoço, sexta, 25/12, 15:10 Artistas, sexta, 25/12, 17:33 undefined, sexta, 25/12, 19:57 Cena, sexta, 25/12, 22:17 Noite
 
 ## Próximos
-### quinta, 24/12, 20:03 · Cena · ✅ pronto
-**Fatboy Slim takes over a Porto beach** (news)
-
-<img src="https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-12-24/2026-12-24-fatboy-slim-takes-over-a-porto-beach-1.jpg" width="260"> <img src="https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-12-24/2026-12-24-fatboy-slim-takes-over-a-porto-beach-2.jpg" width="130"> <img src="https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-12-24/2026-12-24-fatboy-slim-takes-over-a-porto-beach-3.jpg" width="130"> <img src="https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-12-24/2026-12-24-fatboy-slim-takes-over-a-porto-beach-4.jpg" width="130"> <img src="https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-12-24/2026-12-24-fatboy-slim-takes-over-a-porto-beach-5.jpg" width="130">
-
-<details><summary>Legenda</summary>
-
-```
-Fatboy Slim is bringing Brighton's Big Beach Boutique spirit to Porto.
-
-He plays On the Beach at a public beach in Porto on 17 July 2027, his only Portugal date, produced by Bloom. General sale opens today at 12:00, after the first batch sold out in four minutes.
-
-Our take: Restaging Brighton's anniversary on a public Porto beach is the kind of big swing Portuguese club culture rarely gets.
-
-Full story → hardmag.pt (link in bio)
-
-Source and photo: @comunidadeculturaearte
-
-#fatboyslim #porto #bigbeat #beachparty #portugal
-```
-</details>
-
-Verificado: caption ok (526 chars, 5 hashtags, 1 mentions) · 5 slide(s) online · video online · story online · website article ok · Instagram accepted the post (with motion cover) · Instagram accepted the story
-
 ### quinta, 24/12, 22:23 · Noite · ✅ pronto
 **This weekend in Lisbon & Porto, 25–27 Dec** (agenda)
 
@@ -82,6 +58,30 @@ Verificado: caption ok (1207 chars, 6 hashtags, 15 mentions) · 6 slide(s) onlin
 
 
 ## Recentes
+### quinta, 24/12, 20:03 · Cena · 📤 publicado
+**Fatboy Slim takes over a Porto beach** (news)
+
+<img src="https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-12-24/2026-12-24-fatboy-slim-takes-over-a-porto-beach-1.jpg" width="260"> <img src="https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-12-24/2026-12-24-fatboy-slim-takes-over-a-porto-beach-2.jpg" width="130"> <img src="https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-12-24/2026-12-24-fatboy-slim-takes-over-a-porto-beach-3.jpg" width="130"> <img src="https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-12-24/2026-12-24-fatboy-slim-takes-over-a-porto-beach-4.jpg" width="130"> <img src="https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-12-24/2026-12-24-fatboy-slim-takes-over-a-porto-beach-5.jpg" width="130">
+
+<details><summary>Legenda</summary>
+
+```
+Fatboy Slim is bringing Brighton's Big Beach Boutique spirit to Porto.
+
+He plays On the Beach at a public beach in Porto on 17 July 2027, his only Portugal date, produced by Bloom. General sale opens today at 12:00, after the first batch sold out in four minutes.
+
+Our take: Restaging Brighton's anniversary on a public Porto beach is the kind of big swing Portuguese club culture rarely gets.
+
+Full story → hardmag.pt (link in bio)
+
+Source and photo: @comunidadeculturaearte
+
+#fatboyslim #porto #bigbeat #beachparty #portugal
+```
+</details>
+
+Verificado: caption ok (526 chars, 5 hashtags, 1 mentions) · 5 slide(s) online · video online · story online · website article ok · Instagram accepted the post (with motion cover) · Instagram accepted the story · [ver no Instagram](https://www.instagram.com/hardmag.news/)
+
 ### quinta, 24/12, 17:55 · pt-reel · 📤 publicado
 **AlphaTheta pauses one-way CDJ-3000 update** (reel)
 
@@ -256,28 +256,4 @@ Source and photo: @electronicgroove
 </details>
 
 Verificado: reel online (11.7 MB), cover online, caption ok (618 chars) · narration: 6 lines · Instagram accepted the reel · [ver no Instagram](https://www.instagram.com/hardmag.news/)
-
-### quarta, 23/12, 15:11 · Artistas · 📤 publicado
-**UNIGHT seeks €200k to keep Kyiv clubs open** (news)
-
-<img src="https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-12-23/2026-12-23-unight-seeks-200k-to-keep-kyiv-clubs-open-1.jpg" width="260"> <img src="https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-12-23/2026-12-23-unight-seeks-200k-to-keep-kyiv-clubs-open-2.jpg" width="130"> <img src="https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-12-23/2026-12-23-unight-seeks-200k-to-keep-kyiv-clubs-open-3.jpg" width="130"> <img src="https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-12-23/2026-12-23-unight-seeks-200k-to-keep-kyiv-clubs-open-4.jpg" width="130"> <img src="https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-12-23/2026-12-23-unight-seeks-200k-to-keep-kyiv-clubs-open-5.jpg" width="130">
-
-<details><summary>Legenda</summary>
-
-```
-Kyiv's clubs face another winter of blackouts, with half of Ukraine's power capacity gone.
-
-UNIGHT, the city's nightlife association, has launched a €200,000 emergency fund to cover a season of electricity, heating, water, rent and salaries for independent venues, promoters and collectives. Clubs can get grants of up to €10,000.
-
-Our take: Any Lisbon or Porto crew with a free night should run a fundraiser for this; a story share isn't enough.
-
-Full story → hardmag.pt (link in bio)
-
-Source and photo: @crackmagazine
-
-#kyiv #unight #clubculture #techno #ukraine #nightlife
-```
-</details>
-
-Verificado: caption ok (575 chars, 6 hashtags, 1 mentions) · 5 slide(s) online · video online · story online · website article ok · Instagram accepted the post (with motion cover) · Instagram accepted the story · [ver no Instagram](https://www.instagram.com/hardmag.news/)
 
