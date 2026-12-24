@@ -1,7 +1,16 @@
 {
-  "lastRun": "2026-12-24T07:27:58.358Z",
-  "trends": "nuno santos (100+), pagamento (1000+), nba (100+), mcdonald&apos;s (100+), celtics - trail blazers (500+), georgios vagiannidis (500+), renda (200+), carta de condução (5000+), club atlético river plate (1000+), ligapro (100+)",
+  "lastRun": "2026-12-24T12:09:42.312Z",
+  "trends": "rafael leão (500+), asae pimenta rosa (1000+), f16 (1000+), fidelidade (200+), sam garrett (200+), vice-presidente (5000+), influenciador (500+), pedro neto (2000+), sonhos (100+), fraude (2000+)",
   "stories": [
+    {
+      "title": "As melhores noites africanas em Lisboa",
+      "url": "https://www.timeout.pt/lisboa/pt/noite/melhores-noites-africanas-lisboa",
+      "source": "Time Out Lisboa",
+      "published": "2026-12-24T09:53:00.000Z",
+      "summary": "Time Out Lisboa's guide (by Beatriz Magalhães) lists Lisbon's African and diaspora nights: Noite Príncipe from Príncipe Discos with DJ Marfox, Nídia and DJ Nigga Fox, which the article says moved from Musicbox (closed in 2025, per the piece) to Casa Capitão or Ministerium Club; B. Leza in Cais do Sodré; Casa Mocambo; Fábrica Braço de Prata; and Village Underground's Afro Encircle weekends with Saga Party. Genres mentioned include kuduro, kizomba, funaná, semba and afro-house. It gives no specific dates for most nights; readers are pointed to venue listings and Instagram.",
+      "portugal": true,
+      "image": "https://mediacontent.timeout.com/dims4/default/9ba56bc/2147483647/strip/true/crop/2048x1152+0+192/resize/1440x810!/format/webp/quality/90/?url=https%3A%2F%2Fmedia.timeout.com%2Fimages%2F103729475%2Fimage.jpg"
+    },
     {
       "title": "Your CDJ-3000 Security Fix Just Got Pulled. Don't Install It Before New Year's Eve",
       "url": "https://timetohouse.com/en/articles/cdj-3000-firmware-364-pulled-do-not-install",
