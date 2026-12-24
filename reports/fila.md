@@ -1,10 +1,36 @@
 # HARDMAG: fila de posts
 
-Atualizado quinta, 24/12, 15:06 (hora de Lisboa). Cada post é escrito, revisado pelo editor-chefe, renderizado e testado na API do Instagram até 2 dias antes do horário. No horário, só é publicado.
+Atualizado quinta, 24/12, 15:31 (hora de Lisboa). Cada post é escrito, revisado pelo editor-chefe, renderizado e testado na API do Instagram até 2 dias antes do horário. No horário, só é publicado.
 
-**Prontos:** 2 · **Horários ainda sem post (próximas 24 h):** quinta, 24/12, 17:55 undefined, sexta, 25/12, 08:54 Notícias PT, sexta, 25/12, 12:20 Almoço, sexta, 25/12, 15:10 Artistas, sexta, 25/12, 17:33 undefined, sexta, 25/12, 19:57 Cena, sexta, 25/12, 22:17 Noite
+**Prontos:** 3 · **Horários ainda sem post (próximas 24 h):** sexta, 25/12, 08:54 Notícias PT, sexta, 25/12, 12:20 Almoço, sexta, 25/12, 15:10 Artistas, sexta, 25/12, 17:33 undefined, sexta, 25/12, 19:57 Cena, sexta, 25/12, 22:17 Noite
 
 ## Próximos
+### quinta, 24/12, 17:55 · pt-reel · ✅ pronto
+**AlphaTheta pauses one-way CDJ-3000 update** (reel)
+
+<img src="https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-12-24/2026-12-24-alphatheta-pauses-one-way-cdj-3000-update-reel.jpg" width="260">
+
+<details><summary>Legenda</summary>
+
+```
+The story in 35 seconds, sound on.
+
+AlphaTheta paused its CDJ-3000 security fix before NYE. Decks that took it can't go back.
+
+Firmware 3.64 was temporarily suspended on December 18, eight days after release, after reports of tracks failing to load in some setups. The download is gone from the firmware page. Not updated yet? Leave it.
+
+Our take: This NYE, the safest firmware in any Lisbon or Porto booth is the one nobody touched this month.
+
+Full story → hardmag.pt (link in bio)
+
+Source and photo: Time To House
+
+#cdj3000 #alphatheta #djgear #prodjlink #firmware #djlife
+```
+</details>
+
+Verificado: reel online (11.1 MB), cover online, caption ok (575 chars) · narration: 6 lines · Instagram accepted the reel
+
 ### quinta, 24/12, 20:03 · Cena · ✅ pronto
 **Fatboy Slim takes over a Porto beach** (news)
 
