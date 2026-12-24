@@ -1,84 +1,5 @@
 [
   {
-    "key": "2026-12-10-pt-night",
-    "day": "2026-12-10",
-    "slot": "pt-night",
-    "at": "2026-12-10T22:20:00.000Z",
-    "status": "posted",
-    "preparedAt": "2026-12-10T14:35:38.425Z",
-    "headline": "Daft Punk's Bangalter to curate Kyoto festival",
-    "kind": "news",
-    "urls": [
-      "https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-12-10/2026-12-10-daft-punks-bangalter-to-curate-kyoto-festival-1.jpg",
-      "https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-12-10/2026-12-10-daft-punks-bangalter-to-curate-kyoto-festival-2.jpg"
-    ],
-    "storyUrl": "https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-12-10/2026-12-10-daft-punks-bangalter-to-curate-kyoto-festival-story.jpg",
-    "caption": "Daft Punk's Thomas Bangalter is curating a festival in Kyoto.\n\nThe French artist's 2027 programme will mix live performances, sound installations and more, DJ Mag reports.\n\nOur take: Bangalter as a curator rather than a headliner is the most interesting post-Daft Punk move he could make.\n\nFull story → hardmag.pt (link in bio)\n\nSource: @djmagofficial\n📸 LucaFazPhoto, CC BY-SA 4.0, via Wikimedia Commons\n\n#daftpunk #thomasbangalter #kyoto #electronicmusic #soundinstallation",
-    "handles": [],
-    "article": {
-      "slug": "2026-12-10-daft-punks-bangalter-to-curate-kyoto-festival",
-      "kicker": "FESTIVAL",
-      "headline": "Daft Punk's Bangalter to curate Kyoto festival",
-      "highlight": [
-        "Bangalter"
-      ],
-      "standfirst": "Thomas Bangalter will programme a 2027 festival in Kyoto, Japan, with live performances, sound installations and more on the bill.",
-      "body": [
-        "Thomas Bangalter, one half of Daft Punk, will curate a festival in Kyoto, Japan, in 2027, DJ Mag reports.",
-        "The French artist will programme the lineup himself. According to the report, it will bring together live performances, sound installations and more, so expect more than one format on the programme.",
-        "That puts Bangalter in a different seat. Here he isn't the act on the bill. As curator, he decides who and what ends up on the Kyoto programme, and the people who come will be hearing his choices, not his records.",
-        "The report gives no festival name, dates, venues or partners. It also doesn't say which artists he plans to book or when tickets go on sale. For now the news is simple: who is choosing the programme, where, and the year it happens.",
-        "That's still enough to watch closely. Curating means putting your taste on display without hiding behind your own tracks, and for anyone who grew up on Daft Punk records, seeing what Bangalter wants to put in front of an audience is reason enough to pay attention.",
-        "We'll follow up when the full programme is out."
-      ],
-      "source": "DJ Mag",
-      "sourceUrl": "https://djmag.com/news/daft-punks-thomas-bangalter-curate-kyoto-festival-2027",
-      "image": "https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-12-10/2026-12-10-daft-punks-bangalter-to-curate-kyoto-festival-wiki.jpg",
-      "hashtags": [
-        "daftpunk",
-        "thomasbangalter",
-        "kyoto",
-        "electronicmusic",
-        "soundinstallation"
-      ],
-      "issue": 102,
-      "points": [],
-      "beat": "club",
-      "heat": 6,
-      "quality": {
-        "interest": 8,
-        "accuracy": 10,
-        "hook": 7
-      },
-      "slot": "pt-night"
-    },
-    "posted": {
-      "id": "4429d81242b8",
-      "url": "https://djmag.com/news/daft-punks-thomas-bangalter-curate-kyoto-festival-2027",
-      "title": "Daft Punk's Thomas Bangalter to curate Kyoto festival in 2027",
-      "headline": "Daft Punk's Bangalter to curate Kyoto festival",
-      "source": "DJ Mag",
-      "slug": "2026-12-10-daft-punks-bangalter-to-curate-kyoto-festival"
-    },
-    "storyAt": "2026-12-10T13:13:05.000Z",
-    "checks": [
-      "caption ok (475 chars, 5 hashtags, 1 mentions)",
-      "2 slide(s) online",
-      "story online",
-      "website article ok",
-      "Instagram accepted the post",
-      "Instagram accepted the story"
-    ],
-    "previewMsgId": 509,
-    "previewFor": "2026-12-10T14:35:38.425Z",
-    "previewAt": "2026-12-10T14:36:22.354Z",
-    "board": "posted link",
-    "refreshTried": "2026-12-10T17:36:00.379Z",
-    "igMediaId": "18404134261163454",
-    "publishedAt": "2026-12-10T22:27:38.379Z",
-    "permalink": "https://www.instagram.com/p/DgyOb7rjblk/"
-  },
-  {
     "key": "2026-12-11-pt-news",
     "day": "2026-12-11",
     "slot": "pt-news",
@@ -6199,7 +6120,7 @@
     "day": "2026-12-24",
     "slot": "pt-night",
     "at": "2026-12-24T22:23:00.000Z",
-    "status": "ready",
+    "status": "posted",
     "preparedAt": "2026-12-24T12:35:01.235Z",
     "headline": "This weekend in Lisbon & Porto, 25–27 Dec",
     "kind": "agenda",
@@ -6341,7 +6262,9 @@
     "previewMsgId": 868,
     "previewFor": "2026-12-24T12:35:01.235Z",
     "previewAt": "2026-12-24T12:45:55.734Z",
-    "board": "new"
+    "board": "new",
+    "igMediaId": "18189831235424683",
+    "publishedAt": "2026-12-24T22:26:12.526Z"
   },
   {
     "key": "2026-12-24-pt-reel",

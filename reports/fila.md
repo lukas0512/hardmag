@@ -1,11 +1,14 @@
 # HARDMAG: fila de posts
 
-Atualizado quinta, 24/12, 20:06 (hora de Lisboa). Cada post é escrito, revisado pelo editor-chefe, renderizado e testado na API do Instagram até 2 dias antes do horário. No horário, só é publicado.
+Atualizado quinta, 24/12, 22:29 (hora de Lisboa). Cada post é escrito, revisado pelo editor-chefe, renderizado e testado na API do Instagram até 2 dias antes do horário. No horário, só é publicado.
 
-**Prontos:** 1 · **Horários ainda sem post (próximas 24 h):** sexta, 25/12, 08:54 Notícias PT, sexta, 25/12, 12:20 Almoço, sexta, 25/12, 15:10 Artistas, sexta, 25/12, 17:33 undefined, sexta, 25/12, 19:57 Cena, sexta, 25/12, 22:17 Noite
+**Prontos:** 0 · **Horários ainda sem post (próximas 24 h):** sexta, 25/12, 08:54 Notícias PT, sexta, 25/12, 12:20 Almoço, sexta, 25/12, 15:10 Artistas, sexta, 25/12, 17:33 undefined, sexta, 25/12, 19:57 Cena, sexta, 25/12, 22:17 Noite
 
 ## Próximos
-### quinta, 24/12, 22:23 · Noite · ✅ pronto
+_Nada na fila agora._
+
+## Recentes
+### quinta, 24/12, 22:23 · Noite · 📤 publicado
 **This weekend in Lisbon & Porto, 25–27 Dec** (agenda)
 
 <img src="https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-12-24/2026-12-24-this-weekend-lisbon-porto-1.jpg" width="260"> <img src="https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-12-24/2026-12-24-this-weekend-lisbon-porto-2.jpg" width="130"> <img src="https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-12-24/2026-12-24-this-weekend-lisbon-porto-3.jpg" width="130"> <img src="https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-12-24/2026-12-24-this-weekend-lisbon-porto-4.jpg" width="130"> <img src="https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-12-24/2026-12-24-this-weekend-lisbon-porto-5.jpg" width="130"> <img src="https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-12-24/2026-12-24-this-weekend-lisbon-porto-6.jpg" width="130">
@@ -54,10 +57,8 @@ Tickets on Shotgun.
 ```
 </details>
 
-Verificado: caption ok (1207 chars, 6 hashtags, 15 mentions) · 6 slide(s) online · video online · story online · 6 animated stories online · website article ok
+Verificado: caption ok (1207 chars, 6 hashtags, 15 mentions) · 6 slide(s) online · video online · story online · 6 animated stories online · website article ok · [ver no Instagram](https://www.instagram.com/hardmag.news/)
 
-
-## Recentes
 ### quinta, 24/12, 20:03 · Cena · 📤 publicado
 **Fatboy Slim takes over a Porto beach** (news)
 
@@ -230,30 +231,4 @@ Source: @musicbizworldwide
 </details>
 
 Verificado: caption ok (537 chars, 6 hashtags, 1 mentions) · 2 slide(s) online · video online · story online · website article ok · Instagram accepted the post (with motion cover) · Instagram accepted the story · [ver no Instagram](https://www.instagram.com/hardmag.news/)
-
-### quarta, 23/12, 17:36 · pt-reel · 📤 publicado
-**Saunderson, Craig, DJ Minx honour Juan Atkins** (reel)
-
-<img src="https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-12-23/2026-12-23-saunderson-craig-dj-minx-honour-juan-atkins-reel.jpg" width="260">
-
-<details><summary>Legenda</summary>
-
-```
-The story in 30 seconds, sound on.
-
-Kevin Saunderson, Carl Craig and DJ Minx pay tribute to Juan Atkins in a new recording.
-
-Metroplex has shared the recording of the Celebration Of Life for the Detroit techno pioneer, held on November 22nd at The Lincoln Factory in Detroit. It closes with his daughter Milan Ariel performing Cybotron's 'Clear'.
-
-Our take: Ending with 'Clear' brings Atkins back to where techno began, and every techno night in Portugal still runs on what he started.
-
-Full story → hardmag.pt (link in bio)
-
-Source and photo: @electronicgroove
-
-#juanatkins #detroittechno #metroplex #cybotron #techno
-```
-</details>
-
-Verificado: reel online (11.7 MB), cover online, caption ok (618 chars) · narration: 6 lines · Instagram accepted the reel · [ver no Instagram](https://www.instagram.com/hardmag.news/)
 
