@@ -1,5 +1,57 @@
 [
   {
+    "slug": "2026-12-24-alphatheta-pauses-one-way-cdj-3000-update",
+    "kicker": "GEAR",
+    "headline": "AlphaTheta pauses one-way CDJ-3000 update",
+    "highlight": [
+      "CDJ-3000"
+    ],
+    "standfirst": "AlphaTheta temporarily suspended CDJ-3000 firmware 3.64, its PRO DJ LINK security fix, after reports of tracks failing to load in some setups.",
+    "body": [
+      "AlphaTheta has temporarily suspended CDJ-3000 firmware 3.64, the update built to secure PRO DJ LINK, after reports that tracks fail to load in some setups. Released on December 10, 2026, it was pulled in a notice update dated December 18. The catch: the install is one-way, so a player already on 3.64 cannot return to an earlier version.",
+      "AlphaTheta asks owners who haven't updated to hold off for now, and anyone affected to contact its support team. The official firmware page has stopped serving the file, and the release notes are temporarily unavailable. There's no word yet on which setups fail or when a new version arrives, so don't assume your booth is fine.",
+      "The update targets a flaw Time To House reported in August: PRO DJ LINK put the contents of a DJ's drive within reach of other devices on the network. The fix encrypts that link, so unpatched players stay exposed. The CDJ-2000NXS2, CDJ-900NXS, XDJ-1000MK2 and XDJ-700 will get no security update at all, because of hardware processing limits.",
+      "Meanwhile, AlphaTheta's advice is isolation: connect only the booth equipment and the performing DJ's device, away from shared venue Wi-Fi and public networks. Where that can't be done, it suggests considering switching PRO DJ LINK off when your USB or SD card carries unreleased or sensitive music. The same notice lists updates for the CDJ-3000X and RMX-IGNITE, with fixes for other affected models still to come. Updated players may show an \"Unencrypted connection\" prompt when they spot unpatched gear: check that the model name and player number match what you plugged in.",
+      "Before a holiday gig, ask the venue which firmware its players run, load your real drives on the real setup at soundcheck, and report any failure to AlphaTheta. DJs rarely control what's installed on a club's players, so a one-way update that misbehaves is a booking risk for artists and venues alike."
+    ],
+    "source": "Time To House",
+    "sourceUrl": "https://timetohouse.com/en/articles/cdj-3000-firmware-364-pulled-do-not-install",
+    "image": "https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-12-24/2026-12-24-alphatheta-pauses-one-way-cdj-3000-update-photo1.jpg",
+    "hashtags": [
+      "cdj3000",
+      "alphatheta",
+      "djgear",
+      "prodjlink",
+      "firmware",
+      "djlife"
+    ],
+    "issue": 161,
+    "points": [
+      {
+        "title": "No fix for older decks",
+        "text": "CDJ-2000NXS2, CDJ-900NXS, XDJ-1000MK2 and XDJ-700 get no security update at all. AlphaTheta blames hardware processing limits."
+      },
+      {
+        "title": "The flaw stays open",
+        "text": "Unpatched players leave your drive reachable on the network. Isolate the booth from venue and public Wi-Fi; if you can't, consider switching PRO DJ LINK off with unreleased music."
+      },
+      {
+        "title": "Before your gig",
+        "text": "Ask the venue which firmware its players run, and test your actual USBs on the actual booth setup at soundcheck."
+      }
+    ],
+    "beat": "club",
+    "heat": 7,
+    "quality": {
+      "interest": 8,
+      "accuracy": 9,
+      "hook": 8
+    },
+    "slot": "pt-midday",
+    "date": "2026-12-24T12:06:10.005Z",
+    "igMediaId": "18103022771437748"
+  },
+  {
     "slug": "2026-12-24-adam-beyer-to-end-drumcode-radio-after-16-years",
     "kicker": "NEWS",
     "headline": "Adam Beyer to end Drumcode Radio after 16 years",

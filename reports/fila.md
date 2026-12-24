@@ -1,34 +1,10 @@
 # HARDMAG: fila de posts
 
-Atualizado quinta, 24/12, 08:46 (hora de Lisboa). Cada post é escrito, revisado pelo editor-chefe, renderizado e testado na API do Instagram até 2 dias antes do horário. No horário, só é publicado.
+Atualizado quinta, 24/12, 12:06 (hora de Lisboa). Cada post é escrito, revisado pelo editor-chefe, renderizado e testado na API do Instagram até 2 dias antes do horário. No horário, só é publicado.
 
-**Prontos:** 2 · **Horários ainda sem post (próximas 24 h):** quinta, 24/12, 17:55 undefined, quinta, 24/12, 20:03 Cena, quinta, 24/12, 22:23 Noite, sexta, 25/12, 08:54 Notícias PT, sexta, 25/12, 12:20 Almoço, sexta, 25/12, 15:10 Artistas, sexta, 25/12, 17:33 undefined, sexta, 25/12, 19:57 Cena, sexta, 25/12, 22:17 Noite
+**Prontos:** 1 · **Horários ainda sem post (próximas 24 h):** quinta, 24/12, 17:55 undefined, quinta, 24/12, 20:03 Cena, quinta, 24/12, 22:23 Noite, sexta, 25/12, 08:54 Notícias PT, sexta, 25/12, 12:20 Almoço, sexta, 25/12, 15:10 Artistas, sexta, 25/12, 17:33 undefined, sexta, 25/12, 19:57 Cena, sexta, 25/12, 22:17 Noite
 
 ## Próximos
-### quinta, 24/12, 12:03 · Almoço · ✅ pronto
-**AlphaTheta pauses one-way CDJ-3000 update** (news)
-
-<img src="https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-12-24/2026-12-24-alphatheta-pauses-one-way-cdj-3000-update-1.jpg" width="260"> <img src="https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-12-24/2026-12-24-alphatheta-pauses-one-way-cdj-3000-update-2.jpg" width="130"> <img src="https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-12-24/2026-12-24-alphatheta-pauses-one-way-cdj-3000-update-3.jpg" width="130"> <img src="https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-12-24/2026-12-24-alphatheta-pauses-one-way-cdj-3000-update-4.jpg" width="130"> <img src="https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-12-24/2026-12-24-alphatheta-pauses-one-way-cdj-3000-update-5.jpg" width="130">
-
-<details><summary>Legenda</summary>
-
-```
-AlphaTheta paused its CDJ-3000 security fix before NYE. Decks that took it can't go back.
-
-Firmware 3.64 was temporarily suspended on December 18, eight days after release, after reports of tracks failing to load in some setups. The download is gone from the firmware page. Not updated yet? Leave it.
-
-Our take: This NYE, the safest firmware in any Lisbon or Porto booth is the one nobody touched this month.
-
-Full story → hardmag.pt (link in bio)
-
-Source and photo: Time To House
-
-#cdj3000 #alphatheta #djgear #prodjlink #firmware #djlife
-```
-</details>
-
-Verificado: caption ok (539 chars, 6 hashtags, 0 mentions) · 5 slide(s) online · video online · story online · website article ok · Instagram accepted the post (with motion cover) · Instagram accepted the story
-
 ### quinta, 24/12, 14:50 · Artistas · ✅ pronto
 **France's free-party prison law meets New Year** (news)
 
@@ -55,6 +31,30 @@ Verificado: caption ok (505 chars, 5 hashtags, 0 mentions) · 5 slide(s) online 
 
 
 ## Recentes
+### quinta, 24/12, 12:03 · Almoço · 📤 publicado
+**AlphaTheta pauses one-way CDJ-3000 update** (news)
+
+<img src="https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-12-24/2026-12-24-alphatheta-pauses-one-way-cdj-3000-update-1.jpg" width="260"> <img src="https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-12-24/2026-12-24-alphatheta-pauses-one-way-cdj-3000-update-2.jpg" width="130"> <img src="https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-12-24/2026-12-24-alphatheta-pauses-one-way-cdj-3000-update-3.jpg" width="130"> <img src="https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-12-24/2026-12-24-alphatheta-pauses-one-way-cdj-3000-update-4.jpg" width="130"> <img src="https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-12-24/2026-12-24-alphatheta-pauses-one-way-cdj-3000-update-5.jpg" width="130">
+
+<details><summary>Legenda</summary>
+
+```
+AlphaTheta paused its CDJ-3000 security fix before NYE. Decks that took it can't go back.
+
+Firmware 3.64 was temporarily suspended on December 18, eight days after release, after reports of tracks failing to load in some setups. The download is gone from the firmware page. Not updated yet? Leave it.
+
+Our take: This NYE, the safest firmware in any Lisbon or Porto booth is the one nobody touched this month.
+
+Full story → hardmag.pt (link in bio)
+
+Source and photo: Time To House
+
+#cdj3000 #alphatheta #djgear #prodjlink #firmware #djlife
+```
+</details>
+
+Verificado: caption ok (539 chars, 6 hashtags, 0 mentions) · 5 slide(s) online · video online · story online · website article ok · Instagram accepted the post (with motion cover) · Instagram accepted the story · [ver no Instagram](https://www.instagram.com/hardmag.news/)
+
 ### quinta, 24/12, 08:35 · Notícias PT · 📤 publicado
 **Adam Beyer to end Drumcode Radio after 16 years** (news)
 
@@ -227,28 +227,4 @@ Full story → hardmag.pt (link in bio)
 </details>
 
 Verificado: caption ok (448 chars, 6 hashtags, 1 mentions) · 5 slide(s) online · video online · story online · website article ok · Instagram accepted the post (with motion cover) · Instagram accepted the story · [ver no Instagram](https://www.instagram.com/hardmag.news/)
-
-### terça, 22/12, 22:25 · Noite · 📤 publicado
-**Del Campo opens Lee Foss's Repopulate Mars year** (news)
-
-<img src="https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-12-22/2026-12-22-del-campo-opens-lee-fosss-repopulate-mars-year-1.jpg" width="260"> <img src="https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-12-22/2026-12-22-del-campo-opens-lee-fosss-repopulate-mars-year-2.jpg" width="130"> <img src="https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-12-22/2026-12-22-del-campo-opens-lee-fosss-repopulate-mars-year-3.jpg" width="130"> <img src="https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-12-22/2026-12-22-del-campo-opens-lee-fosss-repopulate-mars-year-4.jpg" width="130"> <img src="https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-12-22/2026-12-22-del-campo-opens-lee-fosss-repopulate-mars-year-5.jpg" width="130">
-
-<details><summary>Legenda</summary>
-
-```
-From Nestlé engineer to 110 gigs in 35 countries this year.
-
-Portuguese DJ Del Campo releases 'Deseo' with BNY on Repopulate Mars, Lee Foss's US label, on 8 January. It's the label's first single of 2027, and a debut eight-track album is due next year.
-
-Our take: Del Campo wants a Portuguese date every month; after opening Lee Foss's label year, he's earned that spot on our floors.
-
-Full story → hardmag.pt (link in bio)
-
-Source and photo: NiT
-
-#housemusic #techhouse #repopulatemars #portugal #porto #djlife
-```
-</details>
-
-Verificado: caption ok (511 chars, 6 hashtags, 0 mentions) · 5 slide(s) online · video online · story online · website article ok · Instagram accepted the post (with motion cover) · Instagram accepted the story · [ver no Instagram](https://www.instagram.com/hardmag.news/)
 

@@ -1,17 +1,5 @@
 {
   "seen": {
-    "a74cb1d47120": "2026-12-03T11:05:13.338Z",
-    "827521c733f6": "2026-12-03T11:05:13.338Z",
-    "90c89c99978d": "2026-12-03T11:05:13.338Z",
-    "0d9d31936f9d": "2026-12-03T11:05:13.338Z",
-    "fdf8d929d673": "2026-12-03T12:05:00.662Z",
-    "a3edaaece09b": "2026-12-03T12:05:00.662Z",
-    "453a97c9747f": "2026-12-03T12:05:00.662Z",
-    "01d6c4fb7441": "2026-12-03T12:05:00.662Z",
-    "65c3076979d4": "2026-12-03T12:05:00.663Z",
-    "146d907f8b41": "2026-12-03T12:05:00.663Z",
-    "8f903e7d13fb": "2026-12-03T12:05:00.663Z",
-    "bb58dd23a0ed": "2026-12-03T12:05:00.663Z",
     "8db389abdaab": "2026-12-03T12:10:45.170Z",
     "ef24d58ddb2a": "2026-12-03T12:25:13.200Z",
     "68a09d264d00": "2026-12-03T12:25:13.200Z",
@@ -3274,6 +3262,16 @@
       "slug": "2026-12-24-adam-beyer-to-end-drumcode-radio-after-16-years",
       "at": "2026-12-24T08:46:41.758Z",
       "igMediaId": "18421758262089076"
+    },
+    {
+      "id": "495bdec2374b",
+      "url": "https://timetohouse.com/en/articles/cdj-3000-firmware-364-pulled-do-not-install",
+      "title": "Your CDJ-3000 Security Fix Just Got Pulled. Don't Install It Before New Year's Eve",
+      "headline": "AlphaTheta pauses one-way CDJ-3000 update",
+      "source": "Time To House",
+      "slug": "2026-12-24-alphatheta-pauses-one-way-cdj-3000-update",
+      "at": "2026-12-24T12:06:10.005Z",
+      "igMediaId": "18103022771437748"
     }
   ]
 }
