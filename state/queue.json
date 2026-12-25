@@ -6445,5 +6445,64 @@
     "previewAt": "2026-12-25T01:13:13.973Z",
     "board": "new",
     "refreshTried": "2026-12-25T04:06:19.482Z"
+  },
+  {
+    "key": "2026-12-25-pt-midday",
+    "day": "2026-12-25",
+    "slot": "pt-midday",
+    "at": "2026-12-25T12:20:00.000Z",
+    "status": "ready",
+    "preparedAt": "2026-12-25T04:30:13.971Z",
+    "headline": "Lisbon or Porto: where's the better night?",
+    "kind": "poll",
+    "urls": [
+      "https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-12-25/2026-12-25-poll-lisbon-or-porto-for-a-night-out-1.jpg"
+    ],
+    "storyUrl": "https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-12-25/2026-12-25-poll-lisbon-or-porto-for-a-night-out-story.jpg",
+    "caption": "Lisbon and Porto are under three hours apart on the Alfa Pendular. Lots of ravers pick a city on Friday and cross the country for the right lineup.\n\nThe case for Lisbon: More rooms across every sound, from Lux Frágil to KØMPLEX, Ministerium and Planeta Manas, so every weekend has house and techno.\nThe case for Porto: A smaller, closer scene built around rooms like Gare, where the crowd comes for the music and keeps coming back.\n\nA: Lisbon\nB: Porto\n\n#hardmag #lisboa #porto #clubculture #techno #house",
+    "handles": [],
+    "article": {
+      "slug": "2026-12-25-poll-lisbon-or-porto-for-a-night-out",
+      "kicker": "COMMUNITY POLL",
+      "headline": "Lisbon or Porto: where's the better night?",
+      "highlight": [],
+      "standfirst": "Lisbon and Porto are under three hours apart on the Alfa Pendular. Lots of ravers pick a city on Friday and cross the country for the right lineup.\n\nThe case for Lisbon: More rooms across every sound, from Lux Frágil to KØMPLEX, Ministerium and Planeta Manas, so every weekend has house and techno.\nThe case for Porto: A smaller, closer scene built around rooms like Gare, where the crowd comes for the music and keeps coming back.",
+      "body": [
+        "Lisbon and Porto are under three hours apart on the Alfa Pendular. Lots of ravers pick a city on Friday and cross the country for the right lineup.\n\nThe case for Lisbon: More rooms across every sound, from Lux Frágil to KØMPLEX, Ministerium and Planeta Manas, so every weekend has house and techno.\nThe case for Porto: A smaller, closer scene built around rooms like Gare, where the crowd comes for the music and keeps coming back.",
+        "A: Lisbon",
+        "B: Porto"
+      ],
+      "source": "HARDMAG",
+      "sourceUrl": "https://www.instagram.com/hardmag.news/",
+      "hashtags": [
+        "#hardmag",
+        "#lisboa",
+        "#porto",
+        "#clubculture",
+        "#techno",
+        "#house",
+        "#nightlife",
+        "#portugal"
+      ],
+      "issue": 167,
+      "beat": "pt",
+      "slot": "poll"
+    },
+    "posted": {
+      "id": "poll-2026-12-25",
+      "url": "https://hardmag.pt/news/2026-12-25-poll-lisbon-or-porto-for-a-night-out/",
+      "title": "Lisbon or Porto: where's the better night?",
+      "headline": "Lisbon or Porto: where's the better night?",
+      "source": "HARDMAG",
+      "slug": "2026-12-25-poll-lisbon-or-porto-for-a-night-out"
+    },
+    "checks": [
+      "caption ok (504 chars, 6 hashtags, 0 mentions)",
+      "1 slide(s) online",
+      "story online",
+      "website article ok",
+      "Instagram accepted the post",
+      "Instagram accepted the story"
+    ]
   }
 ]

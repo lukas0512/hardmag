@@ -1,8 +1,8 @@
 # HARDMAG: fila de posts
 
-Atualizado sexta, 25/12, 01:12 (hora de Lisboa). Cada post é escrito, revisado pelo editor-chefe, renderizado e testado na API do Instagram até 2 dias antes do horário. No horário, só é publicado.
+Atualizado sexta, 25/12, 04:30 (hora de Lisboa). Cada post é escrito, revisado pelo editor-chefe, renderizado e testado na API do Instagram até 2 dias antes do horário. No horário, só é publicado.
 
-**Prontos:** 1 · **Horários ainda sem post (próximas 24 h):** sexta, 25/12, 12:20 Almoço, sexta, 25/12, 15:10 Artistas, sexta, 25/12, 17:33 undefined, sexta, 25/12, 19:57 Cena, sexta, 25/12, 22:17 Noite, sábado, 26/12, 08:32 Notícias PT, sábado, 26/12, 12:27 Almoço, sábado, 26/12, 14:49 Artistas, sábado, 26/12, 17:52 undefined, sábado, 26/12, 19:51 Cena, sábado, 26/12, 22:11 Noite
+**Prontos:** 2 · **Horários ainda sem post (próximas 24 h):** sexta, 25/12, 15:10 Artistas, sexta, 25/12, 17:33 undefined, sexta, 25/12, 19:57 Cena, sexta, 25/12, 22:17 Noite, sábado, 26/12, 08:32 Notícias PT, sábado, 26/12, 12:27 Almoço, sábado, 26/12, 14:49 Artistas, sábado, 26/12, 17:52 undefined, sábado, 26/12, 19:51 Cena, sábado, 26/12, 22:11 Noite
 
 ## Próximos
 ### sexta, 25/12, 08:54 · Notícias PT · ✅ pronto
@@ -29,6 +29,28 @@ Source: The Glitter Dream (SAPO)
 </details>
 
 Verificado: caption ok (587 chars, 6 hashtags, 2 mentions) · 2 slide(s) online · video online · story online · website article ok · Instagram accepted the post (with motion cover) · Instagram accepted the story
+
+### sexta, 25/12, 12:20 · Almoço · ✅ pronto
+**Lisbon or Porto: where's the better night?** (poll)
+
+<img src="https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-12-25/2026-12-25-poll-lisbon-or-porto-for-a-night-out-1.jpg" width="260">
+
+<details><summary>Legenda</summary>
+
+```
+Lisbon and Porto are under three hours apart on the Alfa Pendular. Lots of ravers pick a city on Friday and cross the country for the right lineup.
+
+The case for Lisbon: More rooms across every sound, from Lux Frágil to KØMPLEX, Ministerium and Planeta Manas, so every weekend has house and techno.
+The case for Porto: A smaller, closer scene built around rooms like Gare, where the crowd comes for the music and keeps coming back.
+
+A: Lisbon
+B: Porto
+
+#hardmag #lisboa #porto #clubculture #techno #house
+```
+</details>
+
+Verificado: caption ok (504 chars, 6 hashtags, 0 mentions) · 1 slide(s) online · story online · website article ok · Instagram accepted the post · Instagram accepted the story
 
 
 ## Recentes
