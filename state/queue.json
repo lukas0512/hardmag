@@ -6501,5 +6501,39 @@
     "previewFor": "2026-12-25T12:06:39.919Z",
     "previewAt": "2026-12-25T12:07:29.127Z",
     "board": "new"
+  },
+  {
+    "key": "2026-12-25-pt-night",
+    "day": "2026-12-25",
+    "slot": "pt-night",
+    "at": "2026-12-25T22:17:00.000Z",
+    "status": "skipped",
+    "preparedAt": "2026-12-25T14:30:17.615Z",
+    "headline": "(no post: nothing cleared the bar, and today already has a poll)",
+    "kind": "news",
+    "urls": [],
+    "caption": "",
+    "handles": [],
+    "checks": [],
+    "error": "nothing cleared the bar, and today already has a poll",
+    "article": {
+      "slug": "2026-12-25-pt-night",
+      "kicker": "",
+      "headline": "",
+      "highlight": [],
+      "standfirst": "",
+      "body": [],
+      "source": "HARDMAG",
+      "sourceUrl": "",
+      "hashtags": []
+    },
+    "posted": {
+      "id": "empty-2026-12-25-pt-night",
+      "url": "",
+      "title": "",
+      "headline": "",
+      "source": "HARDMAG",
+      "slug": "2026-12-25-pt-night"
+    }
   }
 ]

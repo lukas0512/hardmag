@@ -1,8 +1,8 @@
 # HARDMAG: fila de posts
 
-Atualizado sexta, 25/12, 12:25 (hora de Lisboa). Cada post é escrito, revisado pelo editor-chefe, renderizado e testado na API do Instagram até 2 dias antes do horário. No horário, só é publicado.
+Atualizado sexta, 25/12, 14:30 (hora de Lisboa). Cada post é escrito, revisado pelo editor-chefe, renderizado e testado na API do Instagram até 2 dias antes do horário. No horário, só é publicado.
 
-**Prontos:** 2 · **Horários ainda sem post (próximas 24 h):** sexta, 25/12, 17:33 undefined, sexta, 25/12, 22:17 Noite, sábado, 26/12, 08:32 Notícias PT, sábado, 26/12, 12:27 Almoço, sábado, 26/12, 14:49 Artistas, sábado, 26/12, 17:52 undefined, sábado, 26/12, 19:51 Cena, sábado, 26/12, 22:11 Noite
+**Prontos:** 2 · **Horários ainda sem post (próximas 24 h):** sexta, 25/12, 17:33 undefined, sábado, 26/12, 08:32 Notícias PT, sábado, 26/12, 12:27 Almoço, sábado, 26/12, 14:49 Artistas, sábado, 26/12, 17:52 undefined, sábado, 26/12, 19:51 Cena, sábado, 26/12, 22:11 Noite
 
 ## Próximos
 ### sexta, 25/12, 15:10 · Artistas · ✅ pronto
@@ -55,6 +55,22 @@ Verificado: caption ok (461 chars, 6 hashtags, 1 mentions) · 2 slide(s) online 
 
 
 ## Recentes
+### sexta, 25/12, 22:17 · Noite · ⏭️ pulado
+**(no post: nothing cleared the bar, and today already has a poll)** (news)
+
+> Erro: nothing cleared the bar, and today already has a poll
+
+
+
+<details><summary>Legenda</summary>
+
+```
+
+```
+</details>
+
+Verificado: –
+
 ### sexta, 25/12, 12:20 · Almoço · 📤 publicado
 **Lisbon or Porto: where's the better night?** (poll)
 
@@ -250,29 +266,4 @@ Source and photo: Time To House
 </details>
 
 Verificado: caption ok (539 chars, 6 hashtags, 0 mentions) · 5 slide(s) online · video online · story online · website article ok · Instagram accepted the post (with motion cover) · Instagram accepted the story · [ver no Instagram](https://www.instagram.com/hardmag.news/)
-
-### quinta, 24/12, 08:35 · Notícias PT · 📤 publicado
-**Adam Beyer to end Drumcode Radio after 16 years** (news)
-
-<img src="https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-12-24/2026-12-24-adam-beyer-to-end-drumcode-radio-after-16-years-1.jpg" width="260"> <img src="https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-12-24/2026-12-24-adam-beyer-to-end-drumcode-radio-after-16-years-2.jpg" width="130">
-
-<details><summary>Legenda</summary>
-
-```
-856 episodes, then the signal goes quiet.
-
-@realadambeyer is ending Drumcode Radio after 16 years, signing off with Episode 856.
-
-Our take: Sixteen years of Drumcode Radio leaves a gap in a lot of DJs' listening.
-
-Full story → hardmag.pt (link in bio)
-
-Source: @djmagofficial
-📸 Dave Walker from Royal Oak, MI, USA, CC BY 2.0, via Wikimedia Commons
-
-#techno #adambeyer #drumcode #drumcoderadio #radioshow
-```
-</details>
-
-Verificado: caption ok (404 chars, 5 hashtags, 2 mentions) · 2 slide(s) online · video online · story online · website article ok · Instagram accepted the post (with motion cover) · Instagram accepted the story · [ver no Instagram](https://www.instagram.com/hardmag.news/)
 
