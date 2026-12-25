@@ -1,8 +1,8 @@
 # HARDMAG: fila de posts
 
-Atualizado sexta, 25/12, 04:30 (hora de Lisboa). Cada post é escrito, revisado pelo editor-chefe, renderizado e testado na API do Instagram até 2 dias antes do horário. No horário, só é publicado.
+Atualizado sexta, 25/12, 07:52 (hora de Lisboa). Cada post é escrito, revisado pelo editor-chefe, renderizado e testado na API do Instagram até 2 dias antes do horário. No horário, só é publicado.
 
-**Prontos:** 2 · **Horários ainda sem post (próximas 24 h):** sexta, 25/12, 15:10 Artistas, sexta, 25/12, 17:33 undefined, sexta, 25/12, 19:57 Cena, sexta, 25/12, 22:17 Noite, sábado, 26/12, 08:32 Notícias PT, sábado, 26/12, 12:27 Almoço, sábado, 26/12, 14:49 Artistas, sábado, 26/12, 17:52 undefined, sábado, 26/12, 19:51 Cena, sábado, 26/12, 22:11 Noite
+**Prontos:** 3 · **Horários ainda sem post (próximas 24 h):** sexta, 25/12, 17:33 undefined, sexta, 25/12, 19:57 Cena, sexta, 25/12, 22:17 Noite, sábado, 26/12, 08:32 Notícias PT, sábado, 26/12, 12:27 Almoço, sábado, 26/12, 14:49 Artistas, sábado, 26/12, 17:52 undefined, sábado, 26/12, 19:51 Cena, sábado, 26/12, 22:11 Noite
 
 ## Próximos
 ### sexta, 25/12, 08:54 · Notícias PT · ✅ pronto
@@ -51,6 +51,30 @@ B: Porto
 </details>
 
 Verificado: caption ok (504 chars, 6 hashtags, 0 mentions) · 1 slide(s) online · story online · website article ok · Instagram accepted the post · Instagram accepted the story
+
+### sexta, 25/12, 15:10 · Artistas · ✅ pronto
+**Pete Tha Zouk climbed to DJ Mag's No. 37** (spotlight)
+
+<img src="https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-12-25/2026-12-25-pete-tha-zouk-climbed-to-dj-mags-no-37-1.jpg" width="260"> <img src="https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-12-25/2026-12-25-pete-tha-zouk-climbed-to-dj-mags-no-37-2.jpg" width="130"> <img src="https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-12-25/2026-12-25-pete-tha-zouk-climbed-to-dj-mags-no-37-3.jpg" width="130"> <img src="https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-12-25/2026-12-25-pete-tha-zouk-climbed-to-dj-mags-no-37-4.jpg" width="130"> <img src="https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-12-25/2026-12-25-pete-tha-zouk-climbed-to-dj-mags-no-37-5.jpg" width="130">
+
+<details><summary>Legenda</summary>
+
+```
+Olhão's @petethazouk reached No. 37 in DJ Mag's Top 100 in October 2011.
+
+He had entered at No. 81 in 2010. The 44-place jump made his ranking the highest ever for a Portuguese DJ at the time.
+
+Our take: An Algarve resident who learned from the booth's edge out-climbed every Portuguese DJ before him.
+
+Full story → hardmag.pt (link in bio)
+
+📸 Pete Tha Zouk, CC BY-SA 3.0, via Wikimedia Commons
+
+#petethazouk #djmag #portugal #algarve #olhao #locomia
+```
+</details>
+
+Verificado: caption ok (451 chars, 6 hashtags, 1 mentions) · 5 slide(s) online · video online · story online · website article ok · Instagram accepted the post (with motion cover) · Instagram accepted the story
 
 
 ## Recentes

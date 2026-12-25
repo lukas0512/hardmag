@@ -6509,5 +6509,97 @@
     "previewAt": "2026-12-25T04:30:49.066Z",
     "board": "new",
     "refreshTried": "2026-12-25T07:25:47.422Z"
+  },
+  {
+    "key": "2026-12-25-pt-artists",
+    "day": "2026-12-25",
+    "slot": "pt-artists",
+    "at": "2026-12-25T15:10:00.000Z",
+    "status": "ready",
+    "preparedAt": "2026-12-25T07:50:42.406Z",
+    "headline": "Pete Tha Zouk climbed to DJ Mag's No. 37",
+    "kind": "spotlight",
+    "urls": [
+      "https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-12-25/2026-12-25-pete-tha-zouk-climbed-to-dj-mags-no-37-1.jpg",
+      "https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-12-25/2026-12-25-pete-tha-zouk-climbed-to-dj-mags-no-37-2.jpg",
+      "https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-12-25/2026-12-25-pete-tha-zouk-climbed-to-dj-mags-no-37-3.jpg",
+      "https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-12-25/2026-12-25-pete-tha-zouk-climbed-to-dj-mags-no-37-4.jpg",
+      "https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-12-25/2026-12-25-pete-tha-zouk-climbed-to-dj-mags-no-37-5.jpg"
+    ],
+    "videoUrl": "https://cdn.jsdelivr.net/gh/lukas0512/hardmag@media/media/2026-12-25/2026-12-25-pete-tha-zouk-climbed-to-dj-mags-no-37-1.mp4",
+    "storyUrl": "https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-12-25/2026-12-25-pete-tha-zouk-climbed-to-dj-mags-no-37-story.jpg",
+    "caption": "Olhão's @petethazouk reached No. 37 in DJ Mag's Top 100 in October 2011.\n\nHe had entered at No. 81 in 2010. The 44-place jump made his ranking the highest ever for a Portuguese DJ at the time.\n\nOur take: An Algarve resident who learned from the booth's edge out-climbed every Portuguese DJ before him.\n\nFull story → hardmag.pt (link in bio)\n\n📸 Pete Tha Zouk, CC BY-SA 3.0, via Wikimedia Commons\n\n#petethazouk #djmag #portugal #algarve #olhao #locomia",
+    "handles": [
+      "petethazouk"
+    ],
+    "article": {
+      "slug": "2026-12-25-pete-tha-zouk-climbed-to-dj-mags-no-37",
+      "kicker": "ARTIST SPOTLIGHT",
+      "headline": "Pete Tha Zouk climbed to DJ Mag's No. 37",
+      "highlight": [
+        "Pete Tha Zouk"
+      ],
+      "standfirst": "In 2011 Pete Tha Zouk climbed 44 places to No. 37 in DJ Mag's Top 100, then the highest ever for a Portuguese DJ.",
+      "body": [
+        "In 2011, Pete Tha Zouk climbed 44 places in DJ Mag's Top 100 and landed at No. 37. No Portuguese DJ had ranked higher in the poll until then. It capped a decade in which António Pedro, born in Olhão in 1978, went from Algarve residencies to the most in-demand booking in the country.",
+        "He started as a resident at two spots: Mitto, a bar that changed how the south did the start of the night, and Locomia, the ocean-view club on Santa Eulália beach where the world's biggest DJs played every summer. Pete watched them up close and learned from them.",
+        "The studio paid off early. “First Tribal Feeling”, made with Bruno Marciano, caught the ear of DJ Chus and was mastered in Madrid at the Chus & Ceballos studio. “Kashmira” and “Enchantments” followed. In 2003 he made “Solid Textures” with DJ Vibe for Low Pressings. It topped the charts and won Best Producer and Best Single of the Year at Dance Club's 2004 awards. The same magazine had named him Revelation DJ in 2002.",
+        "After joining the agency WDB in 2006, he became the name promoters booked to guarantee a full room. He was voted Best Portuguese DJ at the Prémios Noite.pt in 2005, 2006, 2008, 2009 and 2010, and WDB took his career to Brazil, Switzerland and Angola. Brazil voted him Revelation DJ in summer 2009, and he played his first show outside Portugal there on New Year's Eve 2010/2011.",
+        "2010 brought “I'm Back Again” with Mastercris and Abigail Bailey, “Check This Out” on Erick Morillo's Sondos label and a Top 100 debut at No. 81. A year later he was at No. 37. Records with Rae, Deepblue and Yasmeen, and Kellie Allen followed, plus a debut at SWTMN in 2012."
+      ],
+      "source": "HARDMAG",
+      "sourceUrl": "https://www.instagram.com/petethazouk/",
+      "image": "https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-12-25/2026-12-25-pete-tha-zouk-climbed-to-dj-mags-no-37-wiki.jpg",
+      "hashtags": [
+        "petethazouk",
+        "djmag",
+        "portugal",
+        "algarve",
+        "olhao",
+        "locomia"
+      ],
+      "issue": 168,
+      "points": [
+        {
+          "title": "Solid Textures, 2003",
+          "text": "Made with DJ Vibe and released on Low Pressings, it topped the charts and won Best Single of the Year at Dance Club's 2004 awards."
+        },
+        {
+          "title": "WDB, 2006",
+          "text": "Joining the agency WDB took his career to Brazil, Switzerland and Angola. Brazil voted him “DJ Revelação” in summer 2009."
+        },
+        {
+          "title": "Learn To Love, 2012",
+          "text": "His track with British DJ and producer Rae had its video shot entirely in Hollywood/Los Angeles, directed by Leonel Vieira."
+        }
+      ],
+      "beat": "pt",
+      "heat": 7,
+      "quality": {
+        "interest": 6,
+        "accuracy": 10,
+        "hook": 7
+      },
+      "slot": "pt-artists"
+    },
+    "posted": {
+      "id": "spot-petethazouk-2026-12-25",
+      "url": "https://www.instagram.com/petethazouk/",
+      "title": "Pete Tha Zouk puts Portugal in DJ Mag's top 40",
+      "headline": "Pete Tha Zouk climbed to DJ Mag's No. 37",
+      "source": "HARDMAG",
+      "slug": "2026-12-25-pete-tha-zouk-climbed-to-dj-mags-no-37"
+    },
+    "featured": "Pete Tha Zouk",
+    "photoOf": "Pete Tha Zouk (their own photo: their Wikipedia page)",
+    "checks": [
+      "caption ok (451 chars, 6 hashtags, 1 mentions)",
+      "5 slide(s) online",
+      "video online",
+      "story online",
+      "website article ok",
+      "Instagram accepted the post (with motion cover)",
+      "Instagram accepted the story"
+    ]
   }
 ]
