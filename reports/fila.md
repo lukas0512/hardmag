@@ -1,8 +1,8 @@
 # HARDMAG: fila de posts
 
-Atualizado sexta, 25/12, 09:06 (hora de Lisboa). Cada post é escrito, revisado pelo editor-chefe, renderizado e testado na API do Instagram até 2 dias antes do horário. No horário, só é publicado.
+Atualizado sexta, 25/12, 12:07 (hora de Lisboa). Cada post é escrito, revisado pelo editor-chefe, renderizado e testado na API do Instagram até 2 dias antes do horário. No horário, só é publicado.
 
-**Prontos:** 2 · **Horários ainda sem post (próximas 24 h):** sexta, 25/12, 17:33 undefined, sexta, 25/12, 19:57 Cena, sexta, 25/12, 22:17 Noite, sábado, 26/12, 08:32 Notícias PT, sábado, 26/12, 12:27 Almoço, sábado, 26/12, 14:49 Artistas, sábado, 26/12, 17:52 undefined, sábado, 26/12, 19:51 Cena, sábado, 26/12, 22:11 Noite
+**Prontos:** 3 · **Horários ainda sem post (próximas 24 h):** sexta, 25/12, 17:33 undefined, sexta, 25/12, 22:17 Noite, sábado, 26/12, 08:32 Notícias PT, sábado, 26/12, 12:27 Almoço, sábado, 26/12, 14:49 Artistas, sábado, 26/12, 17:52 undefined, sábado, 26/12, 19:51 Cena, sábado, 26/12, 22:11 Noite
 
 ## Próximos
 ### sexta, 25/12, 12:20 · Almoço · ✅ pronto
@@ -50,6 +50,30 @@ Full story → hardmag.pt (link in bio)
 </details>
 
 Verificado: caption ok (451 chars, 6 hashtags, 1 mentions) · 5 slide(s) online · video online · story online · website article ok · Instagram accepted the post (with motion cover) · Instagram accepted the story
+
+### sexta, 25/12, 19:57 · Cena · ✅ pronto
+**Tonight in Lisbon & Porto, Fri 25** (agenda)
+
+<img src="https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-12-25/2026-12-25-tonight-lisbon-porto-1.jpg" width="260"> <img src="https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-12-25/2026-12-25-tonight-lisbon-porto-2.jpg" width="130">
+
+<details><summary>Legenda</summary>
+
+```
+Christmas night, and only one club in our listings is open: Lux Frágil. Go for LUXXXMAS. Sama' Abdulhadi and HNRQ take the Disco. When you need air, Inês Duarte and Kaitlyn b2b Shcuro run the Bar. Leave the leftovers at home.
+
+LISBON
+FRI 25 TBA · LUXXXMAS: Sama' Abdulhadi, HNRQ @ Lux Frágil (Disco)
+FRI 25 TBA · LUXXXMAS: Inês Duarte, Kaitlyn b2b Shcuro @ Lux Frágil (Bar)
+
+Tickets on Shotgun.
+
+@luxfragil
+
+#hardmag #lisbon #lisboa #luxfragil #luxxxmas #techno
+```
+</details>
+
+Verificado: caption ok (461 chars, 6 hashtags, 1 mentions) · 2 slide(s) online · story online · website article ok · Instagram accepted the post · Instagram accepted the story
 
 
 ## Recentes
