@@ -1,8 +1,8 @@
 # HARDMAG: fila de posts
 
-Atualizado sexta, 25/12, 14:30 (hora de Lisboa). Cada post é escrito, revisado pelo editor-chefe, renderizado e testado na API do Instagram até 2 dias antes do horário. No horário, só é publicado.
+Atualizado sexta, 25/12, 14:53 (hora de Lisboa). Cada post é escrito, revisado pelo editor-chefe, renderizado e testado na API do Instagram até 2 dias antes do horário. No horário, só é publicado.
 
-**Prontos:** 2 · **Horários ainda sem post (próximas 24 h):** sexta, 25/12, 17:33 undefined, sábado, 26/12, 08:32 Notícias PT, sábado, 26/12, 12:27 Almoço, sábado, 26/12, 14:49 Artistas, sábado, 26/12, 17:52 undefined, sábado, 26/12, 19:51 Cena, sábado, 26/12, 22:11 Noite
+**Prontos:** 3 · **Horários ainda sem post (próximas 24 h):** sábado, 26/12, 08:32 Notícias PT, sábado, 26/12, 12:27 Almoço, sábado, 26/12, 14:49 Artistas, sábado, 26/12, 17:52 undefined, sábado, 26/12, 19:51 Cena, sábado, 26/12, 22:11 Noite
 
 ## Próximos
 ### sexta, 25/12, 15:10 · Artistas · ✅ pronto
@@ -28,6 +28,32 @@ Full story → hardmag.pt (link in bio)
 </details>
 
 Verificado: caption ok (451 chars, 6 hashtags, 1 mentions) · 5 slide(s) online · video online · story online · website article ok · Instagram accepted the post (with motion cover) · Instagram accepted the story
+
+### sexta, 25/12, 17:33 · pt-reel · ✅ pronto
+**Fatboy Slim takes over a Porto beach** (reel)
+
+<img src="https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-12-25/2026-12-24-fatboy-slim-takes-over-a-porto-beach-reel.jpg" width="260">
+
+<details><summary>Legenda</summary>
+
+```
+The story in 30 seconds, sound on.
+
+Fatboy Slim is bringing Brighton's Big Beach Boutique spirit to Porto.
+
+He plays On the Beach at a public beach in Porto on 17 July 2027, his only Portugal date, produced by Bloom. General sale opens today at 12:00, after the first batch sold out in four minutes.
+
+Our take: Restaging Brighton's anniversary on a public Porto beach is the kind of big swing Portuguese club culture rarely gets.
+
+Full story → hardmag.pt (link in bio)
+
+Source and photo: @comunidadeculturaearte
+
+#fatboyslim #porto #bigbeat #beachparty #portugal
+```
+</details>
+
+Verificado: reel online (10.9 MB), cover online, caption ok (562 chars) · narration: 6 lines · Instagram accepted the reel
 
 ### sexta, 25/12, 19:57 · Cena · ✅ pronto
 **Tonight in Lisbon & Porto, Fri 25** (agenda)

@@ -6535,5 +6535,96 @@
       "source": "HARDMAG",
       "slug": "2026-12-25-pt-night"
     }
+  },
+  {
+    "key": "2026-12-25-pt-reel",
+    "day": "2026-12-25",
+    "slot": "pt-reel",
+    "at": "2026-12-25T17:33:00.000Z",
+    "status": "ready",
+    "preparedAt": "2026-12-25T14:52:31.115Z",
+    "headline": "Fatboy Slim takes over a Porto beach",
+    "kind": "reel",
+    "urls": [
+      "https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-12-25/2026-12-24-fatboy-slim-takes-over-a-porto-beach-reel.jpg"
+    ],
+    "videoUrl": "https://cdn.jsdelivr.net/gh/lukas0512/hardmag@media/media/2026-12-25/2026-12-24-fatboy-slim-takes-over-a-porto-beach-reel.mp4",
+    "caption": "The story in 30 seconds, sound on.\n\nFatboy Slim is bringing Brighton's Big Beach Boutique spirit to Porto.\n\nHe plays On the Beach at a public beach in Porto on 17 July 2027, his only Portugal date, produced by Bloom. General sale opens today at 12:00, after the first batch sold out in four minutes.\n\nOur take: Restaging Brighton's anniversary on a public Porto beach is the kind of big swing Portuguese club culture rarely gets.\n\nFull story → hardmag.pt (link in bio)\n\nSource and photo: @comunidadeculturaearte\n\n#fatboyslim #porto #bigbeat #beachparty #portugal",
+    "handles": [],
+    "article": {
+      "slug": "2026-12-24-fatboy-slim-takes-over-a-porto-beach",
+      "kicker": "NEWS",
+      "headline": "Fatboy Slim takes over a Porto beach",
+      "highlight": [
+        "Fatboy Slim"
+      ],
+      "standfirst": "Fatboy Slim plays a public beach in Porto on 17 July 2027, his only Portuguese date; general sale opens today (24 December) at 12:00.",
+      "body": [
+        "Fatboy Slim is bringing his beach party to Porto. The British DJ plays a public beach in the city on 17 July 2027, his only date in Portugal. General ticket sales open today, 24 December, at 12:00.",
+        "Bloom is putting on Fatboy Slim – On the Beach as a special edition, requested by the artist's own team, in partnership with Ágora and Porto City Council. The exact beach will be named during the first quarter of 2027, and a special guest will be announced soon.",
+        "The date is not random. On 13 July 2002, Big Beach Boutique II turned Brighton beach, on England's south coast, into a dancefloor for around 250 thousand people, one of the defining moments in electronic music history. The Porto show falls in the same week, 25 years later.",
+        "Demand is already there. Since the event was announced in the first week of August, more than 14 thousand people have pre-registered for the early sale, and the first batch of tickets went in four minutes. Bloom brings him back just over a year after he sold out the natural amphitheatre at Parque de Avioso in Maia in May 2026.",
+        "For newcomers: Norman Cook, aka Fatboy Slim, is one of the people most responsible for taking big beat mainstream in the 90s. His 1998 album You've Come a Long Way, Baby carried Right Here, Right Now, Praise You and The Rockafeller Skank, records that still cross generations. Across more than three decades, his DJ sets have been known for irreverence, humour and a close bond with the crowd. Brighton beach was that bond at its biggest, and Porto is next."
+      ],
+      "source": "Comunidade Cultura e Arte",
+      "sourceUrl": "https://comunidadeculturaearte.com/bloom-apresenta-fatboy-slim-on-thebeach-no-porto/",
+      "image": "https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-12-24/2026-12-24-fatboy-slim-takes-over-a-porto-beach-photo1.jpg",
+      "hashtags": [
+        "fatboyslim",
+        "porto",
+        "bigbeat",
+        "beachparty",
+        "portugal"
+      ],
+      "issue": 163,
+      "points": [
+        {
+          "title": "Brighton, 2002",
+          "text": "On 13 July 2002, Big Beach Boutique II turned Brighton beach into a dancefloor for around 250 thousand people. Porto lands in that anniversary week, 25 years on."
+        },
+        {
+          "title": "Four minutes",
+          "text": "More than 14 thousand people pre-registered since the August announcement. The first batch of tickets sold out in four minutes."
+        },
+        {
+          "title": "Back again",
+          "text": "Bloom brings him back just over a year after he sold out the natural amphitheatre at Parque de Avioso, Maia, in May 2026."
+        }
+      ],
+      "beat": "pt",
+      "heat": 7,
+      "quality": {
+        "interest": 8,
+        "accuracy": 9,
+        "hook": 8
+      },
+      "slot": "pt-reel"
+    },
+    "posted": {
+      "id": "reel-2026-12-24-fatboy-slim-takes-over-a-porto-beach",
+      "url": "https://comunidadeculturaearte.com/bloom-apresenta-fatboy-slim-on-thebeach-no-porto/",
+      "title": "Fatboy Slim takes over a Porto beach",
+      "headline": "Fatboy Slim takes over a Porto beach",
+      "source": "HARDMAG",
+      "slug": "2026-12-24-fatboy-slim-takes-over-a-porto-beach"
+    },
+    "checks": [
+      "reel online (10.9 MB), cover online, caption ok (562 chars)",
+      "narration: 6 lines",
+      "Instagram accepted the reel"
+    ],
+    "photoOf": "the source's own photo for this story + 1 more photo of the same story",
+    "spoken": [
+      "Fatboy Slim is taking over a beach in Porto. And the date's no accident.",
+      "Thirteenth of July, two thousand two. Brighton beach. Around two hundred fifty thousand people.",
+      "Porto lands that same week, twenty-five years later, and the first tickets went in four minutes.",
+      "Seventeenth of July, his only date in Portugal. The exact beach gets named early next year.",
+      "Portuguese club culture rarely gets a swing this big.",
+      "Full story on hardmag dot P T."
+    ],
+    "previewMsgId": 887,
+    "previewFor": "2026-12-25T14:52:31.115Z",
+    "previewAt": "2026-12-25T14:53:10.295Z",
+    "board": "new"
   }
 ]
