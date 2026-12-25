@@ -1,19 +1,5 @@
 {
   "seen": {
-    "b79cc79c5307": "2026-12-04T08:23:25.239Z",
-    "c03365818314": "2026-12-04T08:23:25.239Z",
-    "20e24744be1f": "2026-12-04T08:23:25.239Z",
-    "822d5f11b67a": "2026-12-04T08:23:25.239Z",
-    "e0de25269967": "2026-12-04T08:23:25.239Z",
-    "d1a43bc05bd0": "2026-12-04T08:23:25.239Z",
-    "515045581076": "2026-12-04T08:23:25.239Z",
-    "1f255c3d520e": "2026-12-04T08:23:25.239Z",
-    "2125ea0de1ac": "2026-12-04T08:23:25.239Z",
-    "fc0dc9e64c64": "2026-12-04T08:23:25.239Z",
-    "44a829634221": "2026-12-04T08:23:25.239Z",
-    "df1836268ab6": "2026-12-04T08:23:25.239Z",
-    "674700962392": "2026-12-04T08:23:25.239Z",
-    "6805f0617b6f": "2026-12-04T08:23:25.239Z",
     "8fa982ef346f": "2026-12-04T09:42:00.748Z",
     "e6f208b60859": "2026-12-04T09:42:00.748Z",
     "89c3e06dcd67": "2026-12-04T09:42:00.748Z",
@@ -3262,6 +3248,16 @@
       "slug": "2026-12-24-this-weekend-lisbon-porto",
       "at": "2026-12-24T22:26:12.526Z",
       "igMediaId": "18189831235424683"
+    },
+    {
+      "id": "3bfd57b48439",
+      "url": "https://theglitterdream.sapo.pt/2026/12/24/a-noite-de-natal-mais-portuguesa-acaba-onde-na-discoteca/",
+      "title": "A noite de Natal mais portuguesa acaba onde? Na discoteca",
+      "headline": "Sama' Abdulhadi and DVS1 play Christmas night",
+      "source": "The Glitter Dream (SAPO)",
+      "slug": "2026-12-25-sama-abdulhadi-and-dvs1-play-christmas-night",
+      "at": "2026-12-25T09:06:04.278Z",
+      "igMediaId": "18127852555945714"
     }
   ]
 }

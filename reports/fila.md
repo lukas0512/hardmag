@@ -1,35 +1,10 @@
 # HARDMAG: fila de posts
 
-Atualizado sexta, 25/12, 07:52 (hora de Lisboa). Cada post é escrito, revisado pelo editor-chefe, renderizado e testado na API do Instagram até 2 dias antes do horário. No horário, só é publicado.
+Atualizado sexta, 25/12, 09:06 (hora de Lisboa). Cada post é escrito, revisado pelo editor-chefe, renderizado e testado na API do Instagram até 2 dias antes do horário. No horário, só é publicado.
 
-**Prontos:** 3 · **Horários ainda sem post (próximas 24 h):** sexta, 25/12, 17:33 undefined, sexta, 25/12, 19:57 Cena, sexta, 25/12, 22:17 Noite, sábado, 26/12, 08:32 Notícias PT, sábado, 26/12, 12:27 Almoço, sábado, 26/12, 14:49 Artistas, sábado, 26/12, 17:52 undefined, sábado, 26/12, 19:51 Cena, sábado, 26/12, 22:11 Noite
+**Prontos:** 2 · **Horários ainda sem post (próximas 24 h):** sexta, 25/12, 17:33 undefined, sexta, 25/12, 19:57 Cena, sexta, 25/12, 22:17 Noite, sábado, 26/12, 08:32 Notícias PT, sábado, 26/12, 12:27 Almoço, sábado, 26/12, 14:49 Artistas, sábado, 26/12, 17:52 undefined, sábado, 26/12, 19:51 Cena, sábado, 26/12, 22:11 Noite
 
 ## Próximos
-### sexta, 25/12, 08:54 · Notícias PT · ✅ pronto
-**Sama' Abdulhadi and DVS1 play Christmas night** (news)
-
-<img src="https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-12-25/2026-12-25-sama-abdulhadi-and-dvs1-play-christmas-night-1.jpg" width="260"> <img src="https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-12-25/2026-12-25-sama-abdulhadi-and-dvs1-play-christmas-night-2.jpg" width="130">
-
-<details><summary>Legenda</summary>
-
-```
-Christmas night in Portugal finishes on the dancefloor.
-
-On 25 December, Sama' Abdulhadi headlines Luxxxmas at @luxfragil from 23:00, and DVS1 plays all night at @gareporto. Rui Vargas also plays all night at Switch Porto, and Village Underground Lisboa runs 'O Natal Possível' until 06:00.
-
-Our take: Two all-nighters in Porto and a full Lux bill: 25 December is a real club night now, not a night off.
-
-Full story → hardmag.pt (link in bio)
-
-Source: The Glitter Dream (SAPO)
-📸 TSolange, CC BY-SA 4.0, via Wikimedia Commons
-
-#techno #luxfragil #gareporto #lisboa #porto #christmasparty
-```
-</details>
-
-Verificado: caption ok (587 chars, 6 hashtags, 2 mentions) · 2 slide(s) online · video online · story online · website article ok · Instagram accepted the post (with motion cover) · Instagram accepted the story
-
 ### sexta, 25/12, 12:20 · Almoço · ✅ pronto
 **Lisbon or Porto: where's the better night?** (poll)
 
@@ -78,6 +53,31 @@ Verificado: caption ok (451 chars, 6 hashtags, 1 mentions) · 5 slide(s) online 
 
 
 ## Recentes
+### sexta, 25/12, 08:54 · Notícias PT · 📤 publicado
+**Sama' Abdulhadi and DVS1 play Christmas night** (news)
+
+<img src="https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-12-25/2026-12-25-sama-abdulhadi-and-dvs1-play-christmas-night-1.jpg" width="260"> <img src="https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-12-25/2026-12-25-sama-abdulhadi-and-dvs1-play-christmas-night-2.jpg" width="130">
+
+<details><summary>Legenda</summary>
+
+```
+Christmas night in Portugal finishes on the dancefloor.
+
+On 25 December, Sama' Abdulhadi headlines Luxxxmas at @luxfragil from 23:00, and DVS1 plays all night at @gareporto. Rui Vargas also plays all night at Switch Porto, and Village Underground Lisboa runs 'O Natal Possível' until 06:00.
+
+Our take: Two all-nighters in Porto and a full Lux bill: 25 December is a real club night now, not a night off.
+
+Full story → hardmag.pt (link in bio)
+
+Source: The Glitter Dream (SAPO)
+📸 TSolange, CC BY-SA 4.0, via Wikimedia Commons
+
+#techno #luxfragil #gareporto #lisboa #porto #christmasparty
+```
+</details>
+
+Verificado: caption ok (587 chars, 6 hashtags, 2 mentions) · 2 slide(s) online · video online · story online · website article ok · Instagram accepted the post (with motion cover) · Instagram accepted the story · [ver no Instagram](https://www.instagram.com/hardmag.news/)
+
 ### quinta, 24/12, 22:23 · Noite · 📤 publicado
 **This weekend in Lisbon & Porto, 25–27 Dec** (agenda)
 
@@ -276,29 +276,4 @@ Source: @djmagofficial
 </details>
 
 Verificado: caption ok (502 chars, 5 hashtags, 1 mentions) · 2 slide(s) online · video online · story online · website article ok · Instagram accepted the post (with motion cover) · Instagram accepted the story · [ver no Instagram](https://www.instagram.com/hardmag.news/)
-
-### quarta, 23/12, 19:28 · Cena · 📤 publicado
-**Kanye settles Marshall Jefferson sample suit** (news)
-
-<img src="https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-12-23/2026-12-23-kanye-settles-marshall-jefferson-sample-suit-1.jpg" width="260"> <img src="https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-12-23/2026-12-23-kanye-settles-marshall-jefferson-sample-suit-2.jpg" width="130">
-
-<details><summary>Legenda</summary>
-
-```
-Kanye West has settled Trax Records' lawsuit over his Marshall Jefferson sample.
-
-"Flowers" from Donda 2 samples the 1986 house anthem "Move Your Body", and this deal ends the second of two copyright suits over the track.
-
-Our take: Forty years on, 'Move Your Body' still carries enough weight to bring a superstar to the table.
-
-Full story → hardmag.pt (link in bio)
-
-Source: @musicbizworldwide
-📸 David Shankbone, Public domain, via Wikimedia Commons
-
-#housemusic #traxrecords #marshalljefferson #chicagohouse #sampling #musiccopyright
-```
-</details>
-
-Verificado: caption ok (537 chars, 6 hashtags, 1 mentions) · 2 slide(s) online · video online · story online · website article ok · Instagram accepted the post (with motion cover) · Instagram accepted the story · [ver no Instagram](https://www.instagram.com/hardmag.news/)
 
