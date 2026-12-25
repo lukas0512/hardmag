@@ -1,36 +1,10 @@
 # HARDMAG: fila de posts
 
-Atualizado sexta, 25/12, 15:26 (hora de Lisboa). Cada post é escrito, revisado pelo editor-chefe, renderizado e testado na API do Instagram até 2 dias antes do horário. No horário, só é publicado.
+Atualizado sexta, 25/12, 17:46 (hora de Lisboa). Cada post é escrito, revisado pelo editor-chefe, renderizado e testado na API do Instagram até 2 dias antes do horário. No horário, só é publicado.
 
-**Prontos:** 2 · **Horários ainda sem post (próximas 24 h):** sábado, 26/12, 08:32 Notícias PT, sábado, 26/12, 12:27 Almoço, sábado, 26/12, 14:49 Artistas, sábado, 26/12, 17:52 undefined, sábado, 26/12, 19:51 Cena, sábado, 26/12, 22:11 Noite
+**Prontos:** 1 · **Horários ainda sem post (próximas 24 h):** sábado, 26/12, 08:32 Notícias PT, sábado, 26/12, 12:27 Almoço, sábado, 26/12, 14:49 Artistas, sábado, 26/12, 17:52 undefined, sábado, 26/12, 19:51 Cena, sábado, 26/12, 22:11 Noite
 
 ## Próximos
-### sexta, 25/12, 17:33 · pt-reel · ✅ pronto
-**Fatboy Slim takes over a Porto beach** (reel)
-
-<img src="https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-12-25/2026-12-24-fatboy-slim-takes-over-a-porto-beach-reel.jpg" width="260">
-
-<details><summary>Legenda</summary>
-
-```
-The story in 30 seconds, sound on.
-
-Fatboy Slim is bringing Brighton's Big Beach Boutique spirit to Porto.
-
-He plays On the Beach at a public beach in Porto on 17 July 2027, his only Portugal date, produced by Bloom. General sale opens today at 12:00, after the first batch sold out in four minutes.
-
-Our take: Restaging Brighton's anniversary on a public Porto beach is the kind of big swing Portuguese club culture rarely gets.
-
-Full story → hardmag.pt (link in bio)
-
-Source and photo: @comunidadeculturaearte
-
-#fatboyslim #porto #bigbeat #beachparty #portugal
-```
-</details>
-
-Verificado: reel online (10.9 MB), cover online, caption ok (562 chars) · narration: 6 lines · Instagram accepted the reel
-
 ### sexta, 25/12, 19:57 · Cena · ✅ pronto
 **Tonight in Lisbon & Porto, Fri 25** (agenda)
 
@@ -72,6 +46,32 @@ Verificado: caption ok (461 chars, 6 hashtags, 1 mentions) · 2 slide(s) online 
 </details>
 
 Verificado: –
+
+### sexta, 25/12, 17:33 · pt-reel · 📤 publicado
+**Fatboy Slim takes over a Porto beach** (reel)
+
+<img src="https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-12-25/2026-12-24-fatboy-slim-takes-over-a-porto-beach-reel.jpg" width="260">
+
+<details><summary>Legenda</summary>
+
+```
+The story in 30 seconds, sound on.
+
+Fatboy Slim is bringing Brighton's Big Beach Boutique spirit to Porto.
+
+He plays On the Beach at a public beach in Porto on 17 July 2027, his only Portugal date, produced by Bloom. General sale opens today at 12:00, after the first batch sold out in four minutes.
+
+Our take: Restaging Brighton's anniversary on a public Porto beach is the kind of big swing Portuguese club culture rarely gets.
+
+Full story → hardmag.pt (link in bio)
+
+Source and photo: @comunidadeculturaearte
+
+#fatboyslim #porto #bigbeat #beachparty #portugal
+```
+</details>
+
+Verificado: reel online (10.9 MB), cover online, caption ok (562 chars) · narration: 6 lines · Instagram accepted the reel · [ver no Instagram](https://www.instagram.com/hardmag.news/)
 
 ### sexta, 25/12, 15:10 · Artistas · 📤 publicado
 **Pete Tha Zouk climbed to DJ Mag's No. 37** (spotlight)
@@ -244,28 +244,4 @@ Source and photo: Time To House
 </details>
 
 Verificado: reel online (11.1 MB), cover online, caption ok (575 chars) · narration: 6 lines · Instagram accepted the reel · [ver no Instagram](https://www.instagram.com/hardmag.news/)
-
-### quinta, 24/12, 14:50 · Artistas · 📤 publicado
-**France's free-party prison law meets New Year** (news)
-
-<img src="https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-12-24/2026-12-24-frances-free-party-prison-law-meets-new-year-1.jpg" width="260"> <img src="https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-12-24/2026-12-24-frances-free-party-prison-law-meets-new-year-2.jpg" width="130"> <img src="https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-12-24/2026-12-24-frances-free-party-prison-law-meets-new-year-3.jpg" width="130"> <img src="https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-12-24/2026-12-24-frances-free-party-prison-law-meets-new-year-4.jpg" width="130"> <img src="https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-12-24/2026-12-24-frances-free-party-prison-law-meets-new-year-5.jpg" width="130">
-
-<details><summary>Legenda</summary>
-
-```
-Up to two years in prison and €30,000 for organising an illegal free party. That's France now.
-
-Law 2026-798 of 18 August, the security law known as RIPOST, meets its first New Year's Eve. Dancers risk up to six months, and Côte-d'Or and Deux-Sèvres have added bans of their own.
-
-Our take: A crew can pay off a fine; it rarely rebuilds a lost rig. That's where this law bites.
-
-Full story → hardmag.pt (link in bio)
-
-Source and photo: Time To House
-
-#freeparty #soundsystem #nightlifepolicy #france #rave
-```
-</details>
-
-Verificado: caption ok (505 chars, 5 hashtags, 0 mentions) · 5 slide(s) online · video online · story online · website article ok · Instagram accepted the post (with motion cover) · Instagram accepted the story · [ver no Instagram](https://www.instagram.com/hardmag.news/)
 

@@ -6447,7 +6447,7 @@
     "day": "2026-12-25",
     "slot": "pt-reel",
     "at": "2026-12-25T17:33:00.000Z",
-    "status": "ready",
+    "status": "posted",
     "preparedAt": "2026-12-25T14:52:31.115Z",
     "headline": "Fatboy Slim takes over a Porto beach",
     "kind": "reel",
@@ -6531,6 +6531,8 @@
     "previewMsgId": 887,
     "previewFor": "2026-12-25T14:52:31.115Z",
     "previewAt": "2026-12-25T14:53:10.295Z",
-    "board": "new"
+    "board": "new",
+    "igMediaId": "18007314317806874",
+    "publishedAt": "2026-12-25T17:46:02.222Z"
   }
 ]
