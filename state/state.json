@@ -1,6 +1,5 @@
 {
   "seen": {
-    "f4f84bb3f53d": "2026-12-04T18:03:32.721Z",
     "213bd10c7a08": "2026-12-04T20:45:31.622Z",
     "3f1bc1e4b5cb": "2026-12-04T20:45:31.622Z",
     "c3f16c29e4fe": "2026-12-04T20:45:31.622Z",
@@ -3230,6 +3229,16 @@
       "slug": "2026-12-24-fatboy-slim-takes-over-a-porto-beach",
       "at": "2026-12-25T17:46:02.222Z",
       "igMediaId": "18007314317806874"
+    },
+    {
+      "id": "tonight-2026-12-25",
+      "url": "https://hardmag.pt/news/2026-12-25-tonight-lisbon-porto/",
+      "title": "Tonight in Lisbon & Porto, Fri 25",
+      "headline": "Tonight in Lisbon & Porto, Fri 25",
+      "source": "HARDMAG",
+      "slug": "2026-12-25-tonight-lisbon-porto",
+      "at": "2026-12-25T20:05:43.659Z",
+      "igMediaId": "17907865821375470"
     }
   ]
 }

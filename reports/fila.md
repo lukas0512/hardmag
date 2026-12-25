@@ -1,11 +1,30 @@
 # HARDMAG: fila de posts
 
-Atualizado sexta, 25/12, 17:46 (hora de Lisboa). Cada post é escrito, revisado pelo editor-chefe, renderizado e testado na API do Instagram até 2 dias antes do horário. No horário, só é publicado.
+Atualizado sexta, 25/12, 20:05 (hora de Lisboa). Cada post é escrito, revisado pelo editor-chefe, renderizado e testado na API do Instagram até 2 dias antes do horário. No horário, só é publicado.
 
-**Prontos:** 1 · **Horários ainda sem post (próximas 24 h):** sábado, 26/12, 08:32 Notícias PT, sábado, 26/12, 12:27 Almoço, sábado, 26/12, 14:49 Artistas, sábado, 26/12, 17:52 undefined, sábado, 26/12, 19:51 Cena, sábado, 26/12, 22:11 Noite
+**Prontos:** 0 · **Horários ainda sem post (próximas 24 h):** sábado, 26/12, 08:32 Notícias PT, sábado, 26/12, 12:27 Almoço, sábado, 26/12, 14:49 Artistas, sábado, 26/12, 17:52 undefined, sábado, 26/12, 19:51 Cena, sábado, 26/12, 22:11 Noite
 
 ## Próximos
-### sexta, 25/12, 19:57 · Cena · ✅ pronto
+_Nada na fila agora._
+
+## Recentes
+### sexta, 25/12, 22:17 · Noite · ⏭️ pulado
+**(no post: nothing cleared the bar, and today already has a poll)** (news)
+
+> Erro: nothing cleared the bar, and today already has a poll
+
+
+
+<details><summary>Legenda</summary>
+
+```
+
+```
+</details>
+
+Verificado: –
+
+### sexta, 25/12, 19:57 · Cena · 📤 publicado
 **Tonight in Lisbon & Porto, Fri 25** (agenda)
 
 <img src="https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-12-25/2026-12-25-tonight-lisbon-porto-1.jpg" width="260"> <img src="https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-12-25/2026-12-25-tonight-lisbon-porto-2.jpg" width="130">
@@ -27,25 +46,7 @@ Tickets on Shotgun.
 ```
 </details>
 
-Verificado: caption ok (461 chars, 6 hashtags, 1 mentions) · 2 slide(s) online · story online · website article ok · Instagram accepted the post · Instagram accepted the story
-
-
-## Recentes
-### sexta, 25/12, 22:17 · Noite · ⏭️ pulado
-**(no post: nothing cleared the bar, and today already has a poll)** (news)
-
-> Erro: nothing cleared the bar, and today already has a poll
-
-
-
-<details><summary>Legenda</summary>
-
-```
-
-```
-</details>
-
-Verificado: –
+Verificado: caption ok (461 chars, 6 hashtags, 1 mentions) · 2 slide(s) online · story online · website article ok · Instagram accepted the post · Instagram accepted the story · [ver no Instagram](https://www.instagram.com/hardmag.news/)
 
 ### sexta, 25/12, 17:33 · pt-reel · 📤 publicado
 **Fatboy Slim takes over a Porto beach** (reel)
@@ -218,30 +219,4 @@ Source and photo: @comunidadeculturaearte
 </details>
 
 Verificado: caption ok (526 chars, 5 hashtags, 1 mentions) · 5 slide(s) online · video online · story online · website article ok · Instagram accepted the post (with motion cover) · Instagram accepted the story · [ver no Instagram](https://www.instagram.com/hardmag.news/)
-
-### quinta, 24/12, 17:55 · pt-reel · 📤 publicado
-**AlphaTheta pauses one-way CDJ-3000 update** (reel)
-
-<img src="https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-12-24/2026-12-24-alphatheta-pauses-one-way-cdj-3000-update-reel.jpg" width="260">
-
-<details><summary>Legenda</summary>
-
-```
-The story in 35 seconds, sound on.
-
-AlphaTheta paused its CDJ-3000 security fix before NYE. Decks that took it can't go back.
-
-Firmware 3.64 was temporarily suspended on December 18, eight days after release, after reports of tracks failing to load in some setups. The download is gone from the firmware page. Not updated yet? Leave it.
-
-Our take: This NYE, the safest firmware in any Lisbon or Porto booth is the one nobody touched this month.
-
-Full story → hardmag.pt (link in bio)
-
-Source and photo: Time To House
-
-#cdj3000 #alphatheta #djgear #prodjlink #firmware #djlife
-```
-</details>
-
-Verificado: reel online (11.1 MB), cover online, caption ok (575 chars) · narration: 6 lines · Instagram accepted the reel · [ver no Instagram](https://www.instagram.com/hardmag.news/)
 
