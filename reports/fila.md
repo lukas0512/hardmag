@@ -1,11 +1,35 @@
 # HARDMAG: fila de posts
 
-Atualizado quinta, 24/12, 22:29 (hora de Lisboa). Cada post é escrito, revisado pelo editor-chefe, renderizado e testado na API do Instagram até 2 dias antes do horário. No horário, só é publicado.
+Atualizado sexta, 25/12, 01:12 (hora de Lisboa). Cada post é escrito, revisado pelo editor-chefe, renderizado e testado na API do Instagram até 2 dias antes do horário. No horário, só é publicado.
 
-**Prontos:** 0 · **Horários ainda sem post (próximas 24 h):** sexta, 25/12, 08:54 Notícias PT, sexta, 25/12, 12:20 Almoço, sexta, 25/12, 15:10 Artistas, sexta, 25/12, 17:33 undefined, sexta, 25/12, 19:57 Cena, sexta, 25/12, 22:17 Noite
+**Prontos:** 1 · **Horários ainda sem post (próximas 24 h):** sexta, 25/12, 12:20 Almoço, sexta, 25/12, 15:10 Artistas, sexta, 25/12, 17:33 undefined, sexta, 25/12, 19:57 Cena, sexta, 25/12, 22:17 Noite, sábado, 26/12, 08:32 Notícias PT, sábado, 26/12, 12:27 Almoço, sábado, 26/12, 14:49 Artistas, sábado, 26/12, 17:52 undefined, sábado, 26/12, 19:51 Cena, sábado, 26/12, 22:11 Noite
 
 ## Próximos
-_Nada na fila agora._
+### sexta, 25/12, 08:54 · Notícias PT · ✅ pronto
+**Sama' Abdulhadi and DVS1 play Christmas night** (news)
+
+<img src="https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-12-25/2026-12-25-sama-abdulhadi-and-dvs1-play-christmas-night-1.jpg" width="260"> <img src="https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-12-25/2026-12-25-sama-abdulhadi-and-dvs1-play-christmas-night-2.jpg" width="130">
+
+<details><summary>Legenda</summary>
+
+```
+Christmas night in Portugal finishes on the dancefloor.
+
+On 25 December, Sama' Abdulhadi headlines Luxxxmas at @luxfragil from 23:00, and DVS1 plays all night at @gareporto. Rui Vargas also plays all night at Switch Porto, and Village Underground Lisboa runs 'O Natal Possível' until 06:00.
+
+Our take: Two all-nighters in Porto and a full Lux bill: 25 December is a real club night now, not a night off.
+
+Full story → hardmag.pt (link in bio)
+
+Source: The Glitter Dream (SAPO)
+📸 TSolange, CC BY-SA 4.0, via Wikimedia Commons
+
+#techno #luxfragil #gareporto #lisboa #porto #christmasparty
+```
+</details>
+
+Verificado: caption ok (587 chars, 6 hashtags, 2 mentions) · 2 slide(s) online · video online · story online · website article ok · Instagram accepted the post (with motion cover) · Instagram accepted the story
+
 
 ## Recentes
 ### quinta, 24/12, 22:23 · Noite · 📤 publicado

@@ -6361,5 +6361,84 @@
     "igMediaId": "18229357759341555",
     "publishedAt": "2026-12-24T18:06:20.021Z",
     "permalink": "https://www.instagram.com/reel/DhVzni1O3oz/"
+  },
+  {
+    "key": "2026-12-25-pt-news",
+    "day": "2026-12-25",
+    "slot": "pt-news",
+    "at": "2026-12-25T08:54:00.000Z",
+    "status": "ready",
+    "preparedAt": "2026-12-25T01:11:58.887Z",
+    "headline": "Sama' Abdulhadi and DVS1 play Christmas night",
+    "kind": "news",
+    "urls": [
+      "https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-12-25/2026-12-25-sama-abdulhadi-and-dvs1-play-christmas-night-1.jpg",
+      "https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-12-25/2026-12-25-sama-abdulhadi-and-dvs1-play-christmas-night-2.jpg"
+    ],
+    "videoUrl": "https://cdn.jsdelivr.net/gh/lukas0512/hardmag@media/media/2026-12-25/2026-12-25-sama-abdulhadi-and-dvs1-play-christmas-night-1.mp4",
+    "storyUrl": "https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-12-25/2026-12-25-sama-abdulhadi-and-dvs1-play-christmas-night-story.jpg",
+    "caption": "Christmas night in Portugal finishes on the dancefloor.\n\nOn 25 December, Sama' Abdulhadi headlines Luxxxmas at @luxfragil from 23:00, and DVS1 plays all night at @gareporto. Rui Vargas also plays all night at Switch Porto, and Village Underground Lisboa runs 'O Natal Possível' until 06:00.\n\nOur take: Two all-nighters in Porto and a full Lux bill: 25 December is a real club night now, not a night off.\n\nFull story → hardmag.pt (link in bio)\n\nSource: The Glitter Dream (SAPO)\n📸 TSolange, CC BY-SA 4.0, via Wikimedia Commons\n\n#techno #luxfragil #gareporto #lisboa #porto #christmasparty",
+    "handles": [
+      "luxfragil",
+      "gareporto"
+    ],
+    "article": {
+      "slug": "2026-12-25-sama-abdulhadi-and-dvs1-play-christmas-night",
+      "kicker": "LINEUP",
+      "headline": "Sama' Abdulhadi and DVS1 play Christmas night",
+      "highlight": [
+        "Sama' Abdulhadi",
+        "DVS1"
+      ],
+      "standfirst": "On 25 December, Lisbon and Porto clubs throw Christmas parties: Sama' Abdulhadi headlines Luxxxmas at Lux Frágil, DVS1 plays all night at Gare Porto.",
+      "body": [
+        "Christmas dinner is done. In Lisbon and Porto, the night of 25 December carries on in the clubs.",
+        "Lux Frágil runs Luxxxmas from 23:00. Sama' Abdulhadi plays the main room, HNRQ takes the Disco room, and Inês Duarte and Kaitlyn b2b Shcuro play the Bar.",
+        "Porto has two all-nighters on the same date. DVS1 plays from open to close at Gare Porto, and Rui Vargas does the same at Switch Porto for Natal RDZ.",
+        "Back in Lisbon, Village Underground Lisboa hosts 'O Natal Possível', running from 23:00 to 06:00.",
+        "Further north, Lótus Disco Club in Monção booked Steven Rod for Christmas Eve, 24 December, with promotional tickets at €10.",
+        "The list comes from The Glitter Dream's guide to Christmas club nights across Portugal. Pick your room and leave the leftovers for tomorrow."
+      ],
+      "source": "The Glitter Dream (SAPO)",
+      "sourceUrl": "https://theglitterdream.sapo.pt/2026/12/24/a-noite-de-natal-mais-portuguesa-acaba-onde-na-discoteca/",
+      "image": "https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-12-25/2026-12-25-sama-abdulhadi-and-dvs1-play-christmas-night-wiki.jpg",
+      "hashtags": [
+        "techno",
+        "luxfragil",
+        "gareporto",
+        "lisboa",
+        "porto",
+        "christmasparty"
+      ],
+      "issue": 166,
+      "points": [],
+      "beat": "pt",
+      "heat": 4,
+      "quality": {
+        "interest": 7,
+        "accuracy": 9,
+        "hook": 7
+      },
+      "slot": "pt-news"
+    },
+    "posted": {
+      "id": "3bfd57b48439",
+      "url": "https://theglitterdream.sapo.pt/2026/12/24/a-noite-de-natal-mais-portuguesa-acaba-onde-na-discoteca/",
+      "title": "A noite de Natal mais portuguesa acaba onde? Na discoteca",
+      "headline": "Sama' Abdulhadi and DVS1 play Christmas night",
+      "source": "The Glitter Dream (SAPO)",
+      "slug": "2026-12-25-sama-abdulhadi-and-dvs1-play-christmas-night"
+    },
+    "storyAt": "2026-12-24T19:00:00.000Z",
+    "photoOf": "Sama' Abdulhadi (their Wikipedia page)",
+    "checks": [
+      "caption ok (587 chars, 6 hashtags, 2 mentions)",
+      "2 slide(s) online",
+      "video online",
+      "story online",
+      "website article ok",
+      "Instagram accepted the post (with motion cover)",
+      "Instagram accepted the story"
+    ]
   }
 ]
