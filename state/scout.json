@@ -1,7 +1,25 @@
 {
-  "lastRun": "2026-12-24T23:47:09.768Z",
-  "trends": "espanha (200+), criminoso (2000+), ps5 (200+), roblox (200+), joe pesci (200+), jake paul (1000+), macaulay culkin (1000+), sozinho em casa sic (100+), penamacor (200+), antonio guterres (200+)",
+  "lastRun": "2026-12-25T04:08:01.845Z",
+  "trends": "síndrome respiratória do oriente médio (1000+), apple (100+), iphone 15 (100+), veja (100+), nike (200+), one (200+), hbo (200+), venezuela (200+), euro dreams (200+), espanha (1000+)",
   "stories": [
+    {
+      "title": "A noite de Natal mais portuguesa acaba onde? Na discoteca",
+      "url": "https://theglitterdream.sapo.pt/2026/12/24/a-noite-de-natal-mais-portuguesa-acaba-onde-na-discoteca/",
+      "source": "The Glitter Dream (SAPO)",
+      "published": "2026-12-24T19:00:00.000Z",
+      "summary": "A guide to Christmas night parties in Portugal on 25 December. At Lux Frágil in Lisbon, 'Luxxxmas' starts at 23:00 with Sama' Abdulhadi on the main floor, HNRQ in the Disco room and Inês Duarte plus Kaitlyn b2b Shcuro in the Bar. In Porto, DVS1 plays an all-night set at Gare and Rui Vargas plays all night at Switch ('Natal RDZ', from 23:00). Village Underground Lisboa runs 'O Natal Possível' from 23:00 to 06:00. The article gives no prices except for one venue in Monção.",
+      "portugal": true,
+      "image": "https://theglitterdream.sapo.pt/wp-content/uploads/2026/12/Capa-artigo-2026-12-17T152907.955.png"
+    },
+    {
+      "title": "South African house music DJ and producer DJ Kabila dies",
+      "url": "https://magic828.co.za/south-african-house-music-dj-and-producer-dj-kabila-dies/",
+      "source": "Magic 828",
+      "published": "2026-12-24T16:55:51.000Z",
+      "summary": "South African house DJ and producer Siyanda Makanya, known as DJ Kabila, has died. South Africa's Ministry of Sport, Arts and Culture confirmed it in a statement from Deputy Minister Peace Mabe. He was one of the first artists signed to Black Coffee's Soulistic Music, released the album 'Believe' in 2007 and played with Black Coffee at a sold-out Madison Square Garden in October 2023. He used a wheelchair after a car accident in 1999 and founded the Beyond Disability initiative. Mabe called on promoters, festivals and venues to make their spaces more accessible to artists with disabilities. SNL24 reports he was 48 and that the cause of death has not been confirmed.",
+      "portugal": false,
+      "image": "https://magic828.co.za/wp-content/uploads/2023/03/Youtube-Profile-Banner-e1678864839744.jpg"
+    },
     {
       "title": "Fatboy Slim apresenta \"On the Beach\" no Porto em 2027",
       "url": "https://backstage.pt/artigo/fatboy-slim-on-the-beach-porto-2027",
@@ -12,15 +30,6 @@
       "image": "https://backstage.pt/img/containers/assets/2026-articles/fatboy-slim-02.jpg/25476673f47d9683d1e4e394a21905f5/fatboy-slim-02.jpg"
     },
     {
-      "title": "A noite de Natal mais portuguesa acaba onde? Na discoteca",
-      "url": "https://theglitterdream.sapo.pt/2026/12/24/a-noite-de-natal-mais-portuguesa-acaba-onde-na-discoteca/",
-      "source": "The Glitter Dream (SAPO)",
-      "published": "2026-12-24T19:00:00.000Z",
-      "summary": "A guide to Christmas club nights across Portugal. On 25 December from 23:00, Luxxxmas at Lux Frágil has Sama' Abdulhadi in the main room, HNRQ in the Disco room, and Inês Duarte and Kaitlyn b2b Shcuro in the Bar. The same night Rui Vargas plays all night at Switch Porto (Natal RDZ), DVS1 plays all night at Gare Porto, and Village Underground Lisboa runs 'O Natal Possível' from 23:00 to 06:00. Other parties include Steven Rod at Lótus Disco Club in Monção on 24 December (promotional tickets €10).",
-      "portugal": true,
-      "image": "https://theglitterdream.sapo.pt/wp-content/uploads/2026/12/Capa-artigo-2026-12-17T152907.955.png"
-    },
-    {
       "title": "As melhores noites africanas em Lisboa",
       "url": "https://www.timeout.pt/lisboa/pt/noite/melhores-noites-africanas-lisboa",
       "source": "Time Out Lisboa",
@@ -28,60 +37,6 @@
       "summary": "Time Out Lisboa's guide (by Beatriz Magalhães) lists Lisbon's African and diaspora nights: Noite Príncipe from Príncipe Discos with DJ Marfox, Nídia and DJ Nigga Fox, which the article says moved from Musicbox (closed in 2025, per the piece) to Casa Capitão or Ministerium Club; B. Leza in Cais do Sodré; Casa Mocambo; Fábrica Braço de Prata; and Village Underground's Afro Encircle weekends with Saga Party. Genres mentioned include kuduro, kizomba, funaná, semba and afro-house. It gives no specific dates for most nights; readers are pointed to venue listings and Instagram.",
       "portugal": true,
       "image": "https://mediacontent.timeout.com/dims4/default/9ba56bc/2147483647/strip/true/crop/2048x1152+0+192/resize/1440x810!/format/webp/quality/90/?url=https%3A%2F%2Fmedia.timeout.com%2Fimages%2F103729475%2Fimage.jpg"
-    },
-    {
-      "title": "Your CDJ-3000 Security Fix Just Got Pulled. Don't Install It Before New Year's Eve",
-      "url": "https://timetohouse.com/en/articles/cdj-3000-firmware-364-pulled-do-not-install",
-      "source": "Time To House",
-      "published": "2026-12-24T00:45:44.577Z",
-      "summary": "AlphaTheta temporarily withdrew CDJ-3000 firmware 3.64, released 10 December to secure PRO DJ LINK, after reports that tracks fail to load in some setups; the suspension was announced in an 18 December notice and updated players cannot be rolled back. AlphaTheta says no security update will come for the CDJ-2000NXS2, CDJ-900NXS, XDJ-1000MK2 and XDJ-700 because of hardware processing limits.",
-      "portugal": false,
-      "image": "https://media.timetohouse.com/2026-12-23-cdj-3000-firmware-364-pulled-808.jpg"
-    },
-    {
-      "title": "Court Papers Say Trax Settled With Ye. Trax's Owner Says She Hasn't Signed",
-      "url": "https://timetohouse.com/en/articles/trax-records-ye-move-your-body-settlement",
-      "source": "Time To House",
-      "published": "2026-12-24T00:46:13.147Z",
-      "summary": "A court filing dated 17 December 2026 reports a compromise ending Chicago label Trax Records' copyright case against Ye over 'Flowers', which sampled Marshall Jefferson's 'Move Your Body'; Trax sued in November 2022 and no terms were disclosed. Trax owner Rachael Cain says she has not personally signed any settlement and is seeking clarification.",
-      "portugal": false,
-      "image": "https://media.timetohouse.com/2026-12-23-trax-ye-move-your-body-settlement-808.jpg"
-    },
-    {
-      "title": "France Made the Free Party a Prison Offence. New Year's Eve Is the First Big Test.",
-      "url": "https://timetohouse.com/en/articles/france-new-years-eve-free-party-law-bans",
-      "source": "Time To House",
-      "published": "2026-12-24T00:45:52.634Z",
-      "summary": "France's RIPOST law (18 August 2026) makes organising an illegal free party punishable by up to two years in prison and a €30,000 fine, with participants facing up to six months and €7,500 or a €500 fixed fine. Côte-d'Or bans unauthorised music gatherings and transporting sound equipment to them until 3 January 2027, Deux-Sèvres has a 31 December–4 January ban window, and equipment seized at illegal gatherings must be confiscated unless a court decides otherwise.",
-      "portugal": false,
-      "image": "https://media.timetohouse.com/2026-12-23-france-nye-ripost-free-parties-808.jpg"
-    },
-    {
-      "title": "Hannover Has Been Charging You to Dance. Now It Has Two Years to Decide if It Should",
-      "url": "https://timetohouse.com/en/articles/hannover-dance-tax-suspended-two-years",
-      "source": "Time To House",
-      "published": "2026-12-24T00:45:07.883Z",
-      "summary": "Hannover's city council voted on 17 December to pause its dance tax for two years from 1 January 2027. The levy charged €2.80 per started 10 square metres of event space per day, and the city expects to lose €110,000–135,000 a year; it will decide by 2028 whether to repeal it permanently.",
-      "portugal": false,
-      "image": "https://media.timetohouse.com/2026-12-23-hannover-dance-tax-suspended-808.jpg"
-    },
-    {
-      "title": "A 40,000-Capacity Arena in Tulum's Jungle. Mexico's Environment Ministry Never Signed Off.",
-      "url": "https://timetohouse.com/en/articles/tulum-ux-arena-permit-zamna-old-venue",
-      "source": "Time To House",
-      "published": "2026-12-24T00:45:59.633Z",
-      "summary": "UX Arena, a 40,000-capacity venue on a former Tren Maya quarry in Tulum, reportedly lacked environmental authorisation according to Semarnat; Profepa opened an inspection on 26 November. Zamna's 10th-anniversary season (28 December 2026–10 January 2027) has moved back to its original Zamna Tulum venue, with UX giving no reason.",
-      "portugal": false,
-      "image": "https://media.timetohouse.com/2026-12-23-tulum-ux-arena-zamna-permit-808.jpg"
-    },
-    {
-      "title": "Same Midnight, Same DJs, US$220 Extra If You're a Man",
-      "url": "https://timetohouse.com/en/articles/punta-del-este-new-years-eve-men-pay-more",
-      "source": "Time To House",
-      "published": "2026-12-24T00:46:21.745Z",
-      "summary": "Punta del Este's headline New Year's Eve party at MACA in Manantiales, with Jamie Jones and Franky Rizardo headlining plus Kerri Chandler, Miluhska and Gui Pimentel, charges different prices by gender. LA NACION lists US$550 for women and US$750 for men with open bar (US$605 and US$825 after a 10% fee), while Búsqueda gives a single 'from US$560' price.",
-      "portugal": false,
-      "image": "https://media.timetohouse.com/2026-12-23-punta-del-este-nye-gender-prices-808.jpg"
     }
   ]
 }

@@ -1,13 +1,13 @@
 # HARDMAG: desempenho dos posts
 
-Atualizado em 2026-12-25 01:07 UTC · 151 posts analisados (com mais de 12h no ar).
+Atualizado em 2026-12-25 04:09 UTC · 152 posts analisados (com mais de 12h no ar).
 Pontuação = curtidas + 3×comentários + 4×salvos + 5×compartilhamentos.
 
 > Alcance, salvos e compartilhamentos aparecem quando o token tiver a permissão `instagram_manage_insights`.
 
 ## Por tema
 - **Lisbon/Portugal**: média 7.5 (85 posts)
-- **club/hard techno**: média 0.8 (61 posts)
+- **club/hard techno**: média 0.8 (62 posts)
 - **AI/tech**: média 0.6 (5 posts)
 
 ## Por editoria
@@ -24,7 +24,7 @@ Pontuação = curtidas + 3×comentários + 4×salvos + 5×compartilhamentos.
 - **SCENE**: média 1.0 (4)
 - **CLUB CULTURE**: média 0.8 (17)
 - **NEWS**: média 0.6 (17)
-- **NIGHTLIFE POLICY**: média 0.5 (2)
+- **NIGHTLIFE POLICY**: média 0.3 (3)
 - **INDUSTRY**: média 0.2 (9)
 - **TONIGHT**: média 0.0 (1)
 - **MIX**: média 0.0 (2)
@@ -40,8 +40,8 @@ Pontuação = curtidas + 3×comentários + 4×salvos + 5×compartilhamentos.
 - **13h**: média 1.1 (9)
 - **09h**: média 1.1 (15)
 - **02h**: média 1.0 (2)
-- **15h**: média 0.9 (18)
 - **14h**: média 0.9 (12)
+- **15h**: média 0.9 (19)
 - **16h**: média 0.7 (3)
 - **11h**: média 0.6 (5)
 - **23h**: média 0.5 (2)
@@ -67,4 +67,4 @@ Pontuação = curtidas + 3×comentários + 4×salvos + 5×compartilhamentos.
 | DJ Ride wins DMC World Open title at London's KOKO | club/hard techno | 0 | 0 | – | – | – |
 
 ## O que o editor está usando agora
-Average engagement score by theme: Lisbon/Portugal 7.5 (85), club/hard techno 0.8 (61), AI/tech 0.6 (5). Best kickers: DID YOU KNOW 14.5, COMMUNITY POLL 12.6, THIS WEEKEND 5.0, RELEASE 2.7. Best posts: "Fast groove, bouncy or hard techno?" (48 likes, 47 comments); "DJ Marfox took his name from Star Fox" (125 likes, 3 comments); "Best hard techno DJ in Portugal right now?" (16 likes, 35 comments). Weakest: "Spotify vows to protect artists from misattributed AI tracks"; "Berlin Atonal condemns Kraftwerk over AI military event". Lean towards what works, but keep every theme in the mix.
+Average engagement score by theme: Lisbon/Portugal 7.5 (85), club/hard techno 0.8 (62), AI/tech 0.6 (5). Best kickers: DID YOU KNOW 14.5, COMMUNITY POLL 12.6, THIS WEEKEND 5.0, RELEASE 2.7. Best posts: "Fast groove, bouncy or hard techno?" (48 likes, 47 comments); "DJ Marfox took his name from Star Fox" (125 likes, 3 comments); "Best hard techno DJ in Portugal right now?" (16 likes, 35 comments). Weakest: "Spotify vows to protect artists from misattributed AI tracks"; "Berlin Atonal condemns Kraftwerk over AI military event". Lean towards what works, but keep every theme in the mix.
