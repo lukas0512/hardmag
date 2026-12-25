@@ -1,7 +1,5 @@
 {
   "seen": {
-    "3e5e8b962348": "2026-12-04T12:22:32.809Z",
-    "ed6abb0e57d9": "2026-12-04T12:22:32.809Z",
     "25045b53d194": "2026-12-04T14:43:22.165Z",
     "674ec7d5a15b": "2026-12-04T14:43:22.165Z",
     "92610726a0fb": "2026-12-04T14:43:22.165Z",
@@ -3243,6 +3241,16 @@
       "slug": "2026-12-25-sama-abdulhadi-and-dvs1-play-christmas-night",
       "at": "2026-12-25T09:06:04.278Z",
       "igMediaId": "18127852555945714"
+    },
+    {
+      "id": "poll-2026-12-25",
+      "url": "https://hardmag.pt/news/2026-12-25-poll-lisbon-or-porto-for-a-night-out/",
+      "title": "Lisbon or Porto: where's the better night?",
+      "headline": "Lisbon or Porto: where's the better night?",
+      "source": "HARDMAG",
+      "slug": "2026-12-25-poll-lisbon-or-porto-for-a-night-out",
+      "at": "2026-12-25T12:25:30.262Z",
+      "igMediaId": "18119751601869012"
     }
   ]
 }

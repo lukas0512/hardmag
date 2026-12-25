@@ -1,32 +1,10 @@
 # HARDMAG: fila de posts
 
-Atualizado sexta, 25/12, 12:07 (hora de Lisboa). Cada post é escrito, revisado pelo editor-chefe, renderizado e testado na API do Instagram até 2 dias antes do horário. No horário, só é publicado.
+Atualizado sexta, 25/12, 12:25 (hora de Lisboa). Cada post é escrito, revisado pelo editor-chefe, renderizado e testado na API do Instagram até 2 dias antes do horário. No horário, só é publicado.
 
-**Prontos:** 3 · **Horários ainda sem post (próximas 24 h):** sexta, 25/12, 17:33 undefined, sexta, 25/12, 22:17 Noite, sábado, 26/12, 08:32 Notícias PT, sábado, 26/12, 12:27 Almoço, sábado, 26/12, 14:49 Artistas, sábado, 26/12, 17:52 undefined, sábado, 26/12, 19:51 Cena, sábado, 26/12, 22:11 Noite
+**Prontos:** 2 · **Horários ainda sem post (próximas 24 h):** sexta, 25/12, 17:33 undefined, sexta, 25/12, 22:17 Noite, sábado, 26/12, 08:32 Notícias PT, sábado, 26/12, 12:27 Almoço, sábado, 26/12, 14:49 Artistas, sábado, 26/12, 17:52 undefined, sábado, 26/12, 19:51 Cena, sábado, 26/12, 22:11 Noite
 
 ## Próximos
-### sexta, 25/12, 12:20 · Almoço · ✅ pronto
-**Lisbon or Porto: where's the better night?** (poll)
-
-<img src="https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-12-25/2026-12-25-poll-lisbon-or-porto-for-a-night-out-1.jpg" width="260">
-
-<details><summary>Legenda</summary>
-
-```
-Lisbon and Porto are under three hours apart on the Alfa Pendular. Lots of ravers pick a city on Friday and cross the country for the right lineup.
-
-The case for Lisbon: More rooms across every sound, from Lux Frágil to KØMPLEX, Ministerium and Planeta Manas, so every weekend has house and techno.
-The case for Porto: A smaller, closer scene built around rooms like Gare, where the crowd comes for the music and keeps coming back.
-
-A: Lisbon
-B: Porto
-
-#hardmag #lisboa #porto #clubculture #techno #house
-```
-</details>
-
-Verificado: caption ok (504 chars, 6 hashtags, 0 mentions) · 1 slide(s) online · story online · website article ok · Instagram accepted the post · Instagram accepted the story
-
 ### sexta, 25/12, 15:10 · Artistas · ✅ pronto
 **Pete Tha Zouk climbed to DJ Mag's No. 37** (spotlight)
 
@@ -77,6 +55,28 @@ Verificado: caption ok (461 chars, 6 hashtags, 1 mentions) · 2 slide(s) online 
 
 
 ## Recentes
+### sexta, 25/12, 12:20 · Almoço · 📤 publicado
+**Lisbon or Porto: where's the better night?** (poll)
+
+<img src="https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-12-25/2026-12-25-poll-lisbon-or-porto-for-a-night-out-1.jpg" width="260">
+
+<details><summary>Legenda</summary>
+
+```
+Lisbon and Porto are under three hours apart on the Alfa Pendular. Lots of ravers pick a city on Friday and cross the country for the right lineup.
+
+The case for Lisbon: More rooms across every sound, from Lux Frágil to KØMPLEX, Ministerium and Planeta Manas, so every weekend has house and techno.
+The case for Porto: A smaller, closer scene built around rooms like Gare, where the crowd comes for the music and keeps coming back.
+
+A: Lisbon
+B: Porto
+
+#hardmag #lisboa #porto #clubculture #techno #house
+```
+</details>
+
+Verificado: caption ok (504 chars, 6 hashtags, 0 mentions) · 1 slide(s) online · story online · website article ok · Instagram accepted the post · Instagram accepted the story · [ver no Instagram](https://www.instagram.com/hardmag.news/)
+
 ### sexta, 25/12, 08:54 · Notícias PT · 📤 publicado
 **Sama' Abdulhadi and DVS1 play Christmas night** (news)
 
@@ -275,29 +275,4 @@ Source: @djmagofficial
 </details>
 
 Verificado: caption ok (404 chars, 5 hashtags, 2 mentions) · 2 slide(s) online · video online · story online · website article ok · Instagram accepted the post (with motion cover) · Instagram accepted the story · [ver no Instagram](https://www.instagram.com/hardmag.news/)
-
-### quarta, 23/12, 22:19 · Noite · 📤 publicado
-**Dom Dolla slams rise of AI tracks on Beatport** (news)
-
-<img src="https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-12-23/2026-12-23-dom-dolla-slams-rise-of-ai-tracks-on-beatport-1.jpg" width="260"> <img src="https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-12-23/2026-12-23-dom-dolla-slams-rise-of-ai-tracks-on-beatport-2.jpg" width="130">
-
-<details><summary>Legenda</summary>
-
-```
-Dom Dolla's message to the AI producers on Beatport: “Find the joy in making music.”
-
-He called the rise of AI music on the store “incredibly depressing”, with “so many people doing it for the wrong reasons”, as reported by DJ Mag.
-
-Our take: When a name this big says it out loud, AI filler on Beatport stops being a niche gripe.
-
-Full story → hardmag.pt (link in bio)
-
-Source: @djmagofficial
-📸 Shevin Dissanayake, CC0, via Wikimedia Commons
-
-#domdolla #beatport #aimusic #musicproduction #housemusic
-```
-</details>
-
-Verificado: caption ok (502 chars, 5 hashtags, 1 mentions) · 2 slide(s) online · video online · story online · website article ok · Instagram accepted the post (with motion cover) · Instagram accepted the story · [ver no Instagram](https://www.instagram.com/hardmag.news/)
 

@@ -6276,7 +6276,7 @@
     "day": "2026-12-25",
     "slot": "pt-midday",
     "at": "2026-12-25T12:20:00.000Z",
-    "status": "ready",
+    "status": "posted",
     "preparedAt": "2026-12-25T04:30:13.971Z",
     "headline": "Lisbon or Porto: where's the better night?",
     "kind": "poll",
@@ -6333,7 +6333,9 @@
     "previewFor": "2026-12-25T04:30:13.971Z",
     "previewAt": "2026-12-25T04:30:49.066Z",
     "board": "new",
-    "refreshTried": "2026-12-25T07:25:47.422Z"
+    "refreshTried": "2026-12-25T07:25:47.422Z",
+    "igMediaId": "18119751601869012",
+    "publishedAt": "2026-12-25T12:25:30.262Z"
   },
   {
     "key": "2026-12-25-pt-artists",
