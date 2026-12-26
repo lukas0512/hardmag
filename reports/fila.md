@@ -1,8 +1,8 @@
 # HARDMAG: fila de posts
 
-Atualizado sábado, 26/12, 12:11 (hora de Lisboa). Cada post é escrito, revisado pelo editor-chefe, renderizado e testado na API do Instagram até 2 dias antes do horário. No horário, só é publicado.
+Atualizado sábado, 26/12, 14:31 (hora de Lisboa). Cada post é escrito, revisado pelo editor-chefe, renderizado e testado na API do Instagram até 2 dias antes do horário. No horário, só é publicado.
 
-**Prontos:** 2 · **Horários ainda sem post (próximas 24 h):** sábado, 26/12, 17:52 undefined, sábado, 26/12, 22:11 Noite, domingo, 27/12, 08:51 Notícias PT, domingo, 27/12, 10:55 undefined, domingo, 27/12, 12:34 Almoço, domingo, 27/12, 15:09 Artistas, domingo, 27/12, 17:40 undefined, domingo, 27/12, 19:45 Cena, domingo, 27/12, 22:46 Noite
+**Prontos:** 2 · **Horários ainda sem post (próximas 24 h):** sábado, 26/12, 17:52 undefined, domingo, 27/12, 08:51 Notícias PT, domingo, 27/12, 10:55 undefined, domingo, 27/12, 12:34 Almoço, domingo, 27/12, 15:09 Artistas, domingo, 27/12, 17:40 undefined, domingo, 27/12, 19:45 Cena, domingo, 27/12, 22:46 Noite
 
 ## Próximos
 ### sábado, 26/12, 14:49 · Artistas · ✅ pronto
@@ -55,6 +55,22 @@ Verificado: caption ok (558 chars, 6 hashtags, 1 mentions) · 5 slide(s) online 
 
 
 ## Recentes
+### sábado, 26/12, 22:11 · Noite · ⏭️ pulado
+**(no post: nothing cleared the bar, and today already has a poll)** (news)
+
+> Erro: nothing cleared the bar, and today already has a poll
+
+
+
+<details><summary>Legenda</summary>
+
+```
+
+```
+</details>
+
+Verificado: –
+
 ### sábado, 26/12, 12:27 · Almoço · ⏭️ pulado
 **(no post: nothing cleared the bar, and today already has a poll)** (news)
 
@@ -204,29 +220,4 @@ B: Porto
 </details>
 
 Verificado: caption ok (504 chars, 6 hashtags, 0 mentions) · 1 slide(s) online · story online · website article ok · Instagram accepted the post · Instagram accepted the story · [ver no Instagram](https://www.instagram.com/hardmag.news/)
-
-### sexta, 25/12, 08:54 · Notícias PT · 📤 publicado
-**Sama' Abdulhadi and DVS1 play Christmas night** (news)
-
-<img src="https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-12-25/2026-12-25-sama-abdulhadi-and-dvs1-play-christmas-night-1.jpg" width="260"> <img src="https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-12-25/2026-12-25-sama-abdulhadi-and-dvs1-play-christmas-night-2.jpg" width="130">
-
-<details><summary>Legenda</summary>
-
-```
-Christmas night in Portugal finishes on the dancefloor.
-
-On 25 December, Sama' Abdulhadi headlines Luxxxmas at @luxfragil from 23:00, and DVS1 plays all night at @gareporto. Rui Vargas also plays all night at Switch Porto, and Village Underground Lisboa runs 'O Natal Possível' until 06:00.
-
-Our take: Two all-nighters in Porto and a full Lux bill: 25 December is a real club night now, not a night off.
-
-Full story → hardmag.pt (link in bio)
-
-Source: The Glitter Dream (SAPO)
-📸 TSolange, CC BY-SA 4.0, via Wikimedia Commons
-
-#techno #luxfragil #gareporto #lisboa #porto #christmasparty
-```
-</details>
-
-Verificado: caption ok (587 chars, 6 hashtags, 2 mentions) · 2 slide(s) online · video online · story online · website article ok · Instagram accepted the post (with motion cover) · Instagram accepted the story · [ver no Instagram](https://www.instagram.com/hardmag.news/)
 
