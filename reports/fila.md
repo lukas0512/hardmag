@@ -1,36 +1,10 @@
 # HARDMAG: fila de posts
 
-Atualizado sábado, 26/12, 15:15 (hora de Lisboa). Cada post é escrito, revisado pelo editor-chefe, renderizado e testado na API do Instagram até 2 dias antes do horário. No horário, só é publicado.
+Atualizado sábado, 26/12, 18:06 (hora de Lisboa). Cada post é escrito, revisado pelo editor-chefe, renderizado e testado na API do Instagram até 2 dias antes do horário. No horário, só é publicado.
 
-**Prontos:** 2 · **Horários ainda sem post (próximas 24 h):** domingo, 27/12, 08:51 Notícias PT, domingo, 27/12, 10:55 undefined, domingo, 27/12, 12:34 Almoço, domingo, 27/12, 15:09 Artistas, domingo, 27/12, 17:40 undefined, domingo, 27/12, 19:45 Cena, domingo, 27/12, 22:46 Noite
+**Prontos:** 1 · **Horários ainda sem post (próximas 24 h):** domingo, 27/12, 08:51 Notícias PT, domingo, 27/12, 10:55 undefined, domingo, 27/12, 12:34 Almoço, domingo, 27/12, 15:09 Artistas, domingo, 27/12, 17:40 undefined, domingo, 27/12, 19:45 Cena, domingo, 27/12, 22:46 Noite
 
 ## Próximos
-### sábado, 26/12, 17:52 · pt-reel · ✅ pronto
-**Hannah Laing brings the doof home to Dundee** (reel)
-
-<img src="https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-12-26/2026-12-26-hannah-laing-brings-the-doof-home-to-dundee-reel.jpg" width="260">
-
-<details><summary>Legenda</summary>
-
-```
-The story in 30 seconds, sound on.
-
-Ten years as a dental nurse, then one Creamfields set changed everything.
-
-@hannahlaingdj, the Dundee DJ behind the bouncy hard house sound she calls doof, went full-time in 2022. Since then she's had a Platinum top 10 with Good Love and launched her own festival, Doof in the Park, which drew around 15,000 people to her hometown.
-
-Our take: Dundee shows what one local DJ with a festival can do; Portuguese promoters should study the model, not just book the headliner.
-
-Full story → hardmag.pt (link in bio)
-
-📸 KeyKing666, CC BY-SA 4.0, via Wikimedia Commons
-
-#hardhouse #hannahlaing #bounce #trance #doof #dundee
-```
-</details>
-
-Verificado: reel online (12.0 MB), cover online, caption ok (653 chars) · narration: 6 lines · Instagram accepted the reel
-
 ### sábado, 26/12, 19:51 · Cena · ✅ pronto
 **DJ Marfox pioneered Lisbon's ghetto sound** (spotlight)
 
@@ -72,6 +46,32 @@ Verificado: caption ok (558 chars, 6 hashtags, 1 mentions) · 5 slide(s) online 
 </details>
 
 Verificado: –
+
+### sábado, 26/12, 17:52 · pt-reel · 📤 publicado
+**Hannah Laing brings the doof home to Dundee** (reel)
+
+<img src="https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-12-26/2026-12-26-hannah-laing-brings-the-doof-home-to-dundee-reel.jpg" width="260">
+
+<details><summary>Legenda</summary>
+
+```
+The story in 30 seconds, sound on.
+
+Ten years as a dental nurse, then one Creamfields set changed everything.
+
+@hannahlaingdj, the Dundee DJ behind the bouncy hard house sound she calls doof, went full-time in 2022. Since then she's had a Platinum top 10 with Good Love and launched her own festival, Doof in the Park, which drew around 15,000 people to her hometown.
+
+Our take: Dundee shows what one local DJ with a festival can do; Portuguese promoters should study the model, not just book the headliner.
+
+Full story → hardmag.pt (link in bio)
+
+📸 KeyKing666, CC BY-SA 4.0, via Wikimedia Commons
+
+#hardhouse #hannahlaing #bounce #trance #doof #dundee
+```
+</details>
+
+Verificado: reel online (12.0 MB), cover online, caption ok (653 chars) · narration: 6 lines · Instagram accepted the reel · [ver no Instagram](https://www.instagram.com/hardmag.news/)
 
 ### sábado, 26/12, 14:49 · Artistas · 📤 publicado
 **Hannah Laing brings the doof home to Dundee** (spotlight)
@@ -200,28 +200,4 @@ Source and photo: @comunidadeculturaearte
 </details>
 
 Verificado: reel online (10.9 MB), cover online, caption ok (562 chars) · narration: 6 lines · Instagram accepted the reel · [ver no Instagram](https://www.instagram.com/hardmag.news/)
-
-### sexta, 25/12, 15:10 · Artistas · 📤 publicado
-**Pete Tha Zouk climbed to DJ Mag's No. 37** (spotlight)
-
-<img src="https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-12-25/2026-12-25-pete-tha-zouk-climbed-to-dj-mags-no-37-1.jpg" width="260"> <img src="https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-12-25/2026-12-25-pete-tha-zouk-climbed-to-dj-mags-no-37-2.jpg" width="130"> <img src="https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-12-25/2026-12-25-pete-tha-zouk-climbed-to-dj-mags-no-37-3.jpg" width="130"> <img src="https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-12-25/2026-12-25-pete-tha-zouk-climbed-to-dj-mags-no-37-4.jpg" width="130"> <img src="https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-12-25/2026-12-25-pete-tha-zouk-climbed-to-dj-mags-no-37-5.jpg" width="130">
-
-<details><summary>Legenda</summary>
-
-```
-Olhão's @petethazouk reached No. 37 in DJ Mag's Top 100 in October 2011.
-
-He had entered at No. 81 in 2010. The 44-place jump made his ranking the highest ever for a Portuguese DJ at the time.
-
-Our take: An Algarve resident who learned from the booth's edge out-climbed every Portuguese DJ before him.
-
-Full story → hardmag.pt (link in bio)
-
-📸 Pete Tha Zouk, CC BY-SA 3.0, via Wikimedia Commons
-
-#petethazouk #djmag #portugal #algarve #olhao #locomia
-```
-</details>
-
-Verificado: caption ok (451 chars, 6 hashtags, 1 mentions) · 5 slide(s) online · video online · story online · website article ok · Instagram accepted the post (with motion cover) · Instagram accepted the story · [ver no Instagram](https://www.instagram.com/hardmag.news/)
 
