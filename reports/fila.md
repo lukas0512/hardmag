@@ -1,8 +1,8 @@
 # HARDMAG: fila de posts
 
-Atualizado sábado, 26/12, 04:50 (hora de Lisboa). Cada post é escrito, revisado pelo editor-chefe, renderizado e testado na API do Instagram até 2 dias antes do horário. No horário, só é publicado.
+Atualizado sábado, 26/12, 07:10 (hora de Lisboa). Cada post é escrito, revisado pelo editor-chefe, renderizado e testado na API do Instagram até 2 dias antes do horário. No horário, só é publicado.
 
-**Prontos:** 1 · **Horários ainda sem post (próximas 24 h):** sábado, 26/12, 14:49 Artistas, sábado, 26/12, 17:52 undefined, sábado, 26/12, 19:51 Cena, sábado, 26/12, 22:11 Noite, domingo, 27/12, 08:51 Notícias PT, domingo, 27/12, 10:55 undefined, domingo, 27/12, 12:34 Almoço, domingo, 27/12, 15:09 Artistas, domingo, 27/12, 17:40 undefined, domingo, 27/12, 19:45 Cena, domingo, 27/12, 22:46 Noite
+**Prontos:** 2 · **Horários ainda sem post (próximas 24 h):** sábado, 26/12, 17:52 undefined, sábado, 26/12, 19:51 Cena, sábado, 26/12, 22:11 Noite, domingo, 27/12, 08:51 Notícias PT, domingo, 27/12, 10:55 undefined, domingo, 27/12, 12:34 Almoço, domingo, 27/12, 15:09 Artistas, domingo, 27/12, 17:40 undefined, domingo, 27/12, 19:45 Cena, domingo, 27/12, 22:46 Noite
 
 ## Próximos
 ### sábado, 26/12, 08:32 · Notícias PT · ✅ pronto
@@ -26,6 +26,30 @@ B: Club
 </details>
 
 Verificado: caption ok (514 chars, 6 hashtags, 0 mentions) · 1 slide(s) online · story online · website article ok · Instagram accepted the post · Instagram accepted the story
+
+### sábado, 26/12, 14:49 · Artistas · ✅ pronto
+**Hannah Laing brings the doof home to Dundee** (spotlight)
+
+<img src="https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-12-26/2026-12-26-hannah-laing-brings-the-doof-home-to-dundee-1.jpg" width="260"> <img src="https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-12-26/2026-12-26-hannah-laing-brings-the-doof-home-to-dundee-2.jpg" width="130"> <img src="https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-12-26/2026-12-26-hannah-laing-brings-the-doof-home-to-dundee-3.jpg" width="130"> <img src="https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-12-26/2026-12-26-hannah-laing-brings-the-doof-home-to-dundee-4.jpg" width="130"> <img src="https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-12-26/2026-12-26-hannah-laing-brings-the-doof-home-to-dundee-5.jpg" width="130">
+
+<details><summary>Legenda</summary>
+
+```
+Ten years as a dental nurse, then one Creamfields set changed everything.
+
+@hannahlaingdj, the Dundee DJ behind the bouncy hard house sound she calls doof, went full-time in 2022. Since then she's had a Platinum top 10 with Good Love and launched her own festival, Doof in the Park, which drew around 15,000 people to her hometown.
+
+Our take: Dundee shows what one local DJ with a festival can do; Portuguese promoters should study the model, not just book the headliner.
+
+Full story → hardmag.pt (link in bio)
+
+📸 KeyKing666, CC BY-SA 4.0, via Wikimedia Commons
+
+#hardhouse #hannahlaing #bounce #trance #doof #dundee
+```
+</details>
+
+Verificado: caption ok (617 chars, 6 hashtags, 1 mentions) · 5 slide(s) online · video online · story online · website article ok · Instagram accepted the post (with motion cover) · Instagram accepted the story
 
 
 ## Recentes
