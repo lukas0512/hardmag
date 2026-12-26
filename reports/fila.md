@@ -1,11 +1,30 @@
 # HARDMAG: fila de posts
 
-Atualizado sábado, 26/12, 18:06 (hora de Lisboa). Cada post é escrito, revisado pelo editor-chefe, renderizado e testado na API do Instagram até 2 dias antes do horário. No horário, só é publicado.
+Atualizado sábado, 26/12, 20:07 (hora de Lisboa). Cada post é escrito, revisado pelo editor-chefe, renderizado e testado na API do Instagram até 2 dias antes do horário. No horário, só é publicado.
 
-**Prontos:** 1 · **Horários ainda sem post (próximas 24 h):** domingo, 27/12, 08:51 Notícias PT, domingo, 27/12, 10:55 undefined, domingo, 27/12, 12:34 Almoço, domingo, 27/12, 15:09 Artistas, domingo, 27/12, 17:40 undefined, domingo, 27/12, 19:45 Cena, domingo, 27/12, 22:46 Noite
+**Prontos:** 0 · **Horários ainda sem post (próximas 24 h):** domingo, 27/12, 08:51 Notícias PT, domingo, 27/12, 10:55 undefined, domingo, 27/12, 12:34 Almoço, domingo, 27/12, 15:09 Artistas, domingo, 27/12, 17:40 undefined, domingo, 27/12, 19:45 Cena, domingo, 27/12, 22:46 Noite
 
 ## Próximos
-### sábado, 26/12, 19:51 · Cena · ✅ pronto
+_Nada na fila agora._
+
+## Recentes
+### sábado, 26/12, 22:11 · Noite · ⏭️ pulado
+**(no post: nothing cleared the bar, and today already has a poll)** (news)
+
+> Erro: nothing cleared the bar, and today already has a poll
+
+
+
+<details><summary>Legenda</summary>
+
+```
+
+```
+</details>
+
+Verificado: –
+
+### sábado, 26/12, 19:51 · Cena · 📤 publicado
 **DJ Marfox pioneered Lisbon's ghetto sound** (spotlight)
 
 <img src="https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-12-26/2026-12-26-dj-marfox-pioneered-lisbons-ghetto-sound-1.jpg" width="260"> <img src="https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-12-26/2026-12-26-dj-marfox-pioneered-lisbons-ghetto-sound-2.jpg" width="130"> <img src="https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-12-26/2026-12-26-dj-marfox-pioneered-lisbons-ghetto-sound-3.jpg" width="130"> <img src="https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-12-26/2026-12-26-dj-marfox-pioneered-lisbons-ghetto-sound-4.jpg" width="130"> <img src="https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-12-26/2026-12-26-dj-marfox-pioneered-lisbons-ghetto-sound-5.jpg" width="130">
@@ -27,25 +46,7 @@ Full story → hardmag.pt (link in bio)
 ```
 </details>
 
-Verificado: caption ok (558 chars, 6 hashtags, 1 mentions) · 5 slide(s) online · video online · story online · website article ok · Instagram accepted the post (with motion cover) · Instagram accepted the story
-
-
-## Recentes
-### sábado, 26/12, 22:11 · Noite · ⏭️ pulado
-**(no post: nothing cleared the bar, and today already has a poll)** (news)
-
-> Erro: nothing cleared the bar, and today already has a poll
-
-
-
-<details><summary>Legenda</summary>
-
-```
-
-```
-</details>
-
-Verificado: –
+Verificado: caption ok (558 chars, 6 hashtags, 1 mentions) · 5 slide(s) online · video online · story online · website article ok · Instagram accepted the post (with motion cover) · Instagram accepted the story · [ver no Instagram](https://www.instagram.com/hardmag.news/)
 
 ### sábado, 26/12, 17:52 · pt-reel · 📤 publicado
 **Hannah Laing brings the doof home to Dundee** (reel)
@@ -174,30 +175,4 @@ Tickets on Shotgun.
 </details>
 
 Verificado: caption ok (461 chars, 6 hashtags, 1 mentions) · 2 slide(s) online · story online · website article ok · Instagram accepted the post · Instagram accepted the story · [ver no Instagram](https://www.instagram.com/hardmag.news/)
-
-### sexta, 25/12, 17:33 · pt-reel · 📤 publicado
-**Fatboy Slim takes over a Porto beach** (reel)
-
-<img src="https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-12-25/2026-12-24-fatboy-slim-takes-over-a-porto-beach-reel.jpg" width="260">
-
-<details><summary>Legenda</summary>
-
-```
-The story in 30 seconds, sound on.
-
-Fatboy Slim is bringing Brighton's Big Beach Boutique spirit to Porto.
-
-He plays On the Beach at a public beach in Porto on 17 July 2027, his only Portugal date, produced by Bloom. General sale opens today at 12:00, after the first batch sold out in four minutes.
-
-Our take: Restaging Brighton's anniversary on a public Porto beach is the kind of big swing Portuguese club culture rarely gets.
-
-Full story → hardmag.pt (link in bio)
-
-Source and photo: @comunidadeculturaearte
-
-#fatboyslim #porto #bigbeat #beachparty #portugal
-```
-</details>
-
-Verificado: reel online (10.9 MB), cover online, caption ok (562 chars) · narration: 6 lines · Instagram accepted the reel · [ver no Instagram](https://www.instagram.com/hardmag.news/)
 
