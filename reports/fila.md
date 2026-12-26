@@ -1,8 +1,8 @@
 # HARDMAG: fila de posts
 
-Atualizado sábado, 26/12, 00:50 (hora de Lisboa). Cada post é escrito, revisado pelo editor-chefe, renderizado e testado na API do Instagram até 2 dias antes do horário. No horário, só é publicado.
+Atualizado sábado, 26/12, 04:50 (hora de Lisboa). Cada post é escrito, revisado pelo editor-chefe, renderizado e testado na API do Instagram até 2 dias antes do horário. No horário, só é publicado.
 
-**Prontos:** 1 · **Horários ainda sem post (próximas 24 h):** sábado, 26/12, 12:27 Almoço, sábado, 26/12, 14:49 Artistas, sábado, 26/12, 17:52 undefined, sábado, 26/12, 19:51 Cena, sábado, 26/12, 22:11 Noite, domingo, 27/12, 08:51 Notícias PT, domingo, 27/12, 10:55 undefined, domingo, 27/12, 12:34 Almoço, domingo, 27/12, 15:09 Artistas, domingo, 27/12, 17:40 undefined, domingo, 27/12, 19:45 Cena, domingo, 27/12, 22:46 Noite
+**Prontos:** 1 · **Horários ainda sem post (próximas 24 h):** sábado, 26/12, 14:49 Artistas, sábado, 26/12, 17:52 undefined, sábado, 26/12, 19:51 Cena, sábado, 26/12, 22:11 Noite, domingo, 27/12, 08:51 Notícias PT, domingo, 27/12, 10:55 undefined, domingo, 27/12, 12:34 Almoço, domingo, 27/12, 15:09 Artistas, domingo, 27/12, 17:40 undefined, domingo, 27/12, 19:45 Cena, domingo, 27/12, 22:46 Noite
 
 ## Próximos
 ### sábado, 26/12, 08:32 · Notícias PT · ✅ pronto
@@ -29,6 +29,22 @@ Verificado: caption ok (514 chars, 6 hashtags, 0 mentions) · 1 slide(s) online 
 
 
 ## Recentes
+### sábado, 26/12, 12:27 · Almoço · ⏭️ pulado
+**(no post: nothing cleared the bar, and today already has a poll)** (news)
+
+> Erro: nothing cleared the bar, and today already has a poll
+
+
+
+<details><summary>Legenda</summary>
+
+```
+
+```
+</details>
+
+Verificado: –
+
 ### sexta, 25/12, 22:17 · Noite · ⏭️ pulado
 **(no post: nothing cleared the bar, and today already has a poll)** (news)
 
@@ -216,28 +232,4 @@ Tickets on Shotgun.
 </details>
 
 Verificado: caption ok (1207 chars, 6 hashtags, 15 mentions) · 6 slide(s) online · video online · story online · 6 animated stories online · website article ok · [ver no Instagram](https://www.instagram.com/hardmag.news/)
-
-### quinta, 24/12, 20:03 · Cena · 📤 publicado
-**Fatboy Slim takes over a Porto beach** (news)
-
-<img src="https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-12-24/2026-12-24-fatboy-slim-takes-over-a-porto-beach-1.jpg" width="260"> <img src="https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-12-24/2026-12-24-fatboy-slim-takes-over-a-porto-beach-2.jpg" width="130"> <img src="https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-12-24/2026-12-24-fatboy-slim-takes-over-a-porto-beach-3.jpg" width="130"> <img src="https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-12-24/2026-12-24-fatboy-slim-takes-over-a-porto-beach-4.jpg" width="130"> <img src="https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-12-24/2026-12-24-fatboy-slim-takes-over-a-porto-beach-5.jpg" width="130">
-
-<details><summary>Legenda</summary>
-
-```
-Fatboy Slim is bringing Brighton's Big Beach Boutique spirit to Porto.
-
-He plays On the Beach at a public beach in Porto on 17 July 2027, his only Portugal date, produced by Bloom. General sale opens today at 12:00, after the first batch sold out in four minutes.
-
-Our take: Restaging Brighton's anniversary on a public Porto beach is the kind of big swing Portuguese club culture rarely gets.
-
-Full story → hardmag.pt (link in bio)
-
-Source and photo: @comunidadeculturaearte
-
-#fatboyslim #porto #bigbeat #beachparty #portugal
-```
-</details>
-
-Verificado: caption ok (526 chars, 5 hashtags, 1 mentions) · 5 slide(s) online · video online · story online · website article ok · Instagram accepted the post (with motion cover) · Instagram accepted the story · [ver no Instagram](https://www.instagram.com/hardmag.news/)
 

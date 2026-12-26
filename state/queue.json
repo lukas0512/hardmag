@@ -6442,5 +6442,39 @@
     "previewAt": "2026-12-26T00:51:06.164Z",
     "board": "new",
     "refreshTried": "2026-12-26T03:46:09.170Z"
+  },
+  {
+    "key": "2026-12-26-pt-midday",
+    "day": "2026-12-26",
+    "slot": "pt-midday",
+    "at": "2026-12-26T12:27:00.000Z",
+    "status": "skipped",
+    "preparedAt": "2026-12-26T04:50:01.035Z",
+    "headline": "(no post: nothing cleared the bar, and today already has a poll)",
+    "kind": "news",
+    "urls": [],
+    "caption": "",
+    "handles": [],
+    "checks": [],
+    "error": "nothing cleared the bar, and today already has a poll",
+    "article": {
+      "slug": "2026-12-26-pt-midday",
+      "kicker": "",
+      "headline": "",
+      "highlight": [],
+      "standfirst": "",
+      "body": [],
+      "source": "HARDMAG",
+      "sourceUrl": "",
+      "hashtags": []
+    },
+    "posted": {
+      "id": "empty-2026-12-26-pt-midday",
+      "url": "",
+      "title": "",
+      "headline": "",
+      "source": "HARDMAG",
+      "slug": "2026-12-26-pt-midday"
+    }
   }
 ]
