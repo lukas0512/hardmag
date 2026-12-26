@@ -1,97 +1,5 @@
 [
   {
-    "key": "2026-12-12-pt-news",
-    "day": "2026-12-12",
-    "slot": "pt-news",
-    "at": "2026-12-12T08:44:00.000Z",
-    "status": "expired",
-    "preparedAt": "2026-12-12T03:06:08.250Z",
-    "headline": "Jamie Jones goes solo on Hot Creations return",
-    "kind": "news",
-    "urls": [
-      "https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-12-12/2026-12-12-jamie-jones-goes-solo-on-hot-creations-return-1.jpg",
-      "https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-12-12/2026-12-12-jamie-jones-goes-solo-on-hot-creations-return-2.jpg",
-      "https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-12-12/2026-12-12-jamie-jones-goes-solo-on-hot-creations-return-3.jpg",
-      "https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-12-12/2026-12-12-jamie-jones-goes-solo-on-hot-creations-return-4.jpg",
-      "https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-12-12/2026-12-12-jamie-jones-goes-solo-on-hot-creations-return-5.jpg"
-    ],
-    "videoUrl": "https://cdn.jsdelivr.net/gh/lukas0512/hardmag@media/media/2026-12-12/2026-12-12-jamie-jones-goes-solo-on-hot-creations-return-1.mp4",
-    "storyUrl": "https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-12-12/2026-12-12-jamie-jones-goes-solo-on-hot-creations-return-story.jpg",
-    "caption": "Jamie Jones goes back to his own label alone: 'Shapeshifter' is out on Hot Creations.\n\nReleased December 11, it's his first 2026 single on the label he co-founded with Lee Foss in 2010, and it follows records with Emmanuel Jal and Camden Cox. The bass carries it. The vocal is just a few well-timed syllables.\n\nOur take: After a year of features, Jones sounds sharpest when the vocal shrinks to a few syllables and the bass does the talking.\n\nFull story → hardmag.pt (link in bio)\n\nSource and photo: Magnetic Magazine\n\n#housemusic #jamiejones #hotcreations #newrelease #newmusic",
-    "handles": [],
-    "article": {
-      "slug": "2026-12-12-jamie-jones-goes-solo-on-hot-creations-return",
-      "kicker": "RELEASE",
-      "headline": "Jamie Jones goes solo on Hot Creations return",
-      "highlight": [
-        "Jamie Jones"
-      ],
-      "standfirst": "Jamie Jones released solo single 'Shapeshifter' on Hot Creations on December 11, his first single of 2026 on the label.",
-      "body": [
-        "Jamie Jones is back on Hot Creations, the house label he co-founded with Lee Foss in 2010. 'Shapeshifter' came out on December 11. It's his first single of 2026 on the imprint, and it's credited to Jones alone.",
-        "The track runs on its low end. Single bass notes land in odd places and change how you count the gaps between vocal cuts. The vocal and the guitar work the same way: each gets a short phrase, makes a rhythmic point and gets out of the way. A string phrase steps forward now and then too, so a different element catches your ear every few bars.",
-        "The obvious comparison is 'Murder Mystery', Jones' previous Hot Creations release, which came out for the label's 15th anniversary in 2025. That record was sparse, carried by a swinging bassline and percussion, with enough space for a DJ to lay it over another track. 'Shapeshifter' keeps those displaced bass accents and gives them more sounds to play against.",
-        "It also breaks from his recent run of collaborations. Jones made 'Shawang' with Emmanuel Jal and 'State of Mind' with Camden Cox, which he revisited in a separate peak mix. He also remixed Robotman's 'Do Da Doo' featuring Marshall Jefferson. On those records you follow a singer. Here the voice is cut down to a few well-timed syllables, and where it lands against the drums tells you more than any lyric.",
-        "If you follow the label, pair it with Bontan's 'Talking Slow', a Hot Creations single Jones played a lot during the Ibiza season before it came out. That record also lives on the push and pull between drums, bass and voice. Play the two together and you hear what Jones picks for his sets, then what he puts out under his own name."
-      ],
-      "source": "Magnetic Magazine",
-      "sourceUrl": "https://magneticmag.com/2026/12/jamie-jones-returns-to-hot-creations-with-shapeshifter/",
-      "image": "https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-12-12/2026-12-12-jamie-jones-goes-solo-on-hot-creations-return-photo1.jpg",
-      "hashtags": [
-        "housemusic",
-        "jamiejones",
-        "hotcreations",
-        "newrelease",
-        "newmusic"
-      ],
-      "issue": 108,
-      "points": [
-        {
-          "title": "Murder Mystery, 2025",
-          "text": "'Murder Mystery' marked the label's 15th anniversary in 2025, its swinging bassline carrying a sparse arrangement. 'Shapeshifter' keeps the displaced bass accents and gives them more to play against."
-        },
-        {
-          "title": "The recent run",
-          "text": "Before this: 'Shawang' with Emmanuel Jal, 'State of Mind' with Camden Cox, and a remix of Robotman's 'Do Da Doo' featuring Marshall Jefferson."
-        },
-        {
-          "title": "Voice as rhythm",
-          "text": "The vocal is a few well-timed syllables, not a lyric. Listen for how it lands against the drums: that tells you more about the track."
-        }
-      ],
-      "beat": "club",
-      "heat": 5,
-      "quality": {
-        "interest": 6,
-        "accuracy": 8,
-        "hook": 6
-      },
-      "slot": "pt-news"
-    },
-    "posted": {
-      "id": "6b7c1a9a51ba",
-      "url": "https://magneticmag.com/2026/12/jamie-jones-returns-to-hot-creations-with-shapeshifter/",
-      "title": "Jamie Jones returns to Hot Creations with “Shapeshifter”",
-      "headline": "Jamie Jones goes solo on Hot Creations return",
-      "source": "Magnetic Magazine",
-      "slug": "2026-12-12-jamie-jones-goes-solo-on-hot-creations-return"
-    },
-    "storyAt": "2026-12-11T20:54:25.000Z",
-    "checks": [
-      "caption ok (578 chars, 5 hashtags, 0 mentions)",
-      "5 slide(s) online",
-      "video online",
-      "story online",
-      "website article ok",
-      "Instagram accepted the post (with motion cover)",
-      "Instagram accepted the story"
-    ],
-    "previewMsgId": 546,
-    "previewFor": "2026-12-12T03:06:08.250Z",
-    "previewAt": "2026-12-12T03:07:20.872Z",
-    "board": "expired"
-  },
-  {
     "key": "2026-12-12-pt-artists",
     "day": "2026-12-12",
     "slot": "pt-artists",
@@ -6383,7 +6291,7 @@
     "day": "2026-12-26",
     "slot": "pt-news",
     "at": "2026-12-26T08:32:00.000Z",
-    "status": "ready",
+    "status": "posted",
     "preparedAt": "2026-12-26T00:50:20.440Z",
     "headline": "Festival or club: where's the better night?",
     "kind": "poll",
@@ -6441,7 +6349,9 @@
     "previewFor": "2026-12-26T00:50:20.440Z",
     "previewAt": "2026-12-26T00:51:06.164Z",
     "board": "new",
-    "refreshTried": "2026-12-26T03:46:09.170Z"
+    "refreshTried": "2026-12-26T03:46:09.170Z",
+    "igMediaId": "17972801838235260",
+    "publishedAt": "2026-12-26T08:45:29.643Z"
   },
   {
     "key": "2026-12-26-pt-midday",

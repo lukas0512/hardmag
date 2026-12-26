@@ -1,32 +1,10 @@
 # HARDMAG: fila de posts
 
-Atualizado sábado, 26/12, 07:10 (hora de Lisboa). Cada post é escrito, revisado pelo editor-chefe, renderizado e testado na API do Instagram até 2 dias antes do horário. No horário, só é publicado.
+Atualizado sábado, 26/12, 08:45 (hora de Lisboa). Cada post é escrito, revisado pelo editor-chefe, renderizado e testado na API do Instagram até 2 dias antes do horário. No horário, só é publicado.
 
-**Prontos:** 2 · **Horários ainda sem post (próximas 24 h):** sábado, 26/12, 17:52 undefined, sábado, 26/12, 19:51 Cena, sábado, 26/12, 22:11 Noite, domingo, 27/12, 08:51 Notícias PT, domingo, 27/12, 10:55 undefined, domingo, 27/12, 12:34 Almoço, domingo, 27/12, 15:09 Artistas, domingo, 27/12, 17:40 undefined, domingo, 27/12, 19:45 Cena, domingo, 27/12, 22:46 Noite
+**Prontos:** 1 · **Horários ainda sem post (próximas 24 h):** sábado, 26/12, 17:52 undefined, sábado, 26/12, 19:51 Cena, sábado, 26/12, 22:11 Noite, domingo, 27/12, 08:51 Notícias PT, domingo, 27/12, 10:55 undefined, domingo, 27/12, 12:34 Almoço, domingo, 27/12, 15:09 Artistas, domingo, 27/12, 17:40 undefined, domingo, 27/12, 19:45 Cena, domingo, 27/12, 22:46 Noite
 
 ## Próximos
-### sábado, 26/12, 08:32 · Notícias PT · ✅ pronto
-**Festival or club: where's the better night?** (poll)
-
-<img src="https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-12-26/2026-12-26-poll-festival-or-club-1.jpg" width="260">
-
-<details><summary>Legenda</summary>
-
-```
-Portuguese summers run on festivals like Neopop in Viana do Castelo, and the rest of the year belongs to the clubs. The same artists often play both, in very different rooms.
-
-The case for festival: Big stages bring lineups no single club can afford, plus open air, sunsets and three days straight with your whole crew.
-The case for club: A dark room, a proper system and one DJ playing six hours tell a story no short festival slot can.
-
-A: Festival
-B: Club
-
-#hardmag #techno #house #clubculture #festival #lisboa
-```
-</details>
-
-Verificado: caption ok (514 chars, 6 hashtags, 0 mentions) · 1 slide(s) online · story online · website article ok · Instagram accepted the post · Instagram accepted the story
-
 ### sábado, 26/12, 14:49 · Artistas · ✅ pronto
 **Hannah Laing brings the doof home to Dundee** (spotlight)
 
@@ -68,6 +46,28 @@ Verificado: caption ok (617 chars, 6 hashtags, 1 mentions) · 5 slide(s) online 
 </details>
 
 Verificado: –
+
+### sábado, 26/12, 08:32 · Notícias PT · 📤 publicado
+**Festival or club: where's the better night?** (poll)
+
+<img src="https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-12-26/2026-12-26-poll-festival-or-club-1.jpg" width="260">
+
+<details><summary>Legenda</summary>
+
+```
+Portuguese summers run on festivals like Neopop in Viana do Castelo, and the rest of the year belongs to the clubs. The same artists often play both, in very different rooms.
+
+The case for festival: Big stages bring lineups no single club can afford, plus open air, sunsets and three days straight with your whole crew.
+The case for club: A dark room, a proper system and one DJ playing six hours tell a story no short festival slot can.
+
+A: Festival
+B: Club
+
+#hardmag #techno #house #clubculture #festival #lisboa
+```
+</details>
+
+Verificado: caption ok (514 chars, 6 hashtags, 0 mentions) · 1 slide(s) online · story online · website article ok · Instagram accepted the post · Instagram accepted the story · [ver no Instagram](https://www.instagram.com/hardmag.news/)
 
 ### sexta, 25/12, 22:17 · Noite · ⏭️ pulado
 **(no post: nothing cleared the bar, and today already has a poll)** (news)
@@ -205,55 +205,4 @@ Source: The Glitter Dream (SAPO)
 </details>
 
 Verificado: caption ok (587 chars, 6 hashtags, 2 mentions) · 2 slide(s) online · video online · story online · website article ok · Instagram accepted the post (with motion cover) · Instagram accepted the story · [ver no Instagram](https://www.instagram.com/hardmag.news/)
-
-### quinta, 24/12, 22:23 · Noite · 📤 publicado
-**This weekend in Lisbon & Porto, 25–27 Dec** (agenda)
-
-<img src="https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-12-24/2026-12-24-this-weekend-lisbon-porto-1.jpg" width="260"> <img src="https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-12-24/2026-12-24-this-weekend-lisbon-porto-2.jpg" width="130"> <img src="https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-12-24/2026-12-24-this-weekend-lisbon-porto-3.jpg" width="130"> <img src="https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-12-24/2026-12-24-this-weekend-lisbon-porto-4.jpg" width="130"> <img src="https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-12-24/2026-12-24-this-weekend-lisbon-porto-5.jpg" width="130"> <img src="https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-12-24/2026-12-24-this-weekend-lisbon-porto-6.jpg" width="130">
-
-<details><summary>Legenda</summary>
-
-```
-DVS1 gets Gare Porto to himself on Christmas night, all night, 500 tickets. Our other picks: Helena Hauff with Lake Haze live at Lux Frágil on Saturday, and Gaddam's bouncy Boiler at KØMPLEX for €8. The turkey can wait.
-
-On the cover: Helena Hauff, SAT 26 at Lux Frágil (Helena Hauff, Lake Haze, Horse Meat Disco).
-
-FRI 25
-LISBON
-23:45 · Go$Pel @ KØMPLEX @disturbtechno @daskziii
-late · Sama' Abdulhadi @ Lux Frágil @luxfragil
-05:00 · Johan @ Harbour Music Shelter
-PORTO
-★ 23:00 · Dvs1 @ Gare Porto @gareporto @dvs1hush
-23:00 · Rui Vargas @ Switch @rdzmusicagency @switch.portoclub
-23:59 · Onlynumbers @ GATE 13 @gate13.pt @ra_fa.pt
-
-SAT 26
-LISBON
-22:00 · Snts @ Ministerium
-22:00 · Alejandro Mosso @ Rūmu
-★ 23:45 · Gaddam @ KØMPLEX @komplexlisbon @gaddam.mode
-23:59 · Sandro Martins @ Núcleo
-★ late · Helena Hauff @ Lux Frágil @luxfragil
-PORTO
-23:00 · Sama' Abdulhadi @ Switch
-
-SUN 27
-LISBON
-15:00 · Clara Cuvé @ 8 Marvila
-16:00 · Sphazm @ Carmo Rooftop
-23:59 · Cruz @ Harbour Music Shelter
-
-★ = our picks.
-
-Tickets on Shotgun.
-📸 deepskyobject from Saint Petersburg, Russia, CC BY-SA 2.0, via Wikimedia Commons
-
-@gareporto @luxfragil @komplexlisbon
-
-#hardmag #lisbon #porto #techno #house #lisbonnightlife
-```
-</details>
-
-Verificado: caption ok (1207 chars, 6 hashtags, 15 mentions) · 6 slide(s) online · video online · story online · 6 animated stories online · website article ok · [ver no Instagram](https://www.instagram.com/hardmag.news/)
 
