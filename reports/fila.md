@@ -1,34 +1,10 @@
 # HARDMAG: fila de posts
 
-Atualizado sábado, 26/12, 14:31 (hora de Lisboa). Cada post é escrito, revisado pelo editor-chefe, renderizado e testado na API do Instagram até 2 dias antes do horário. No horário, só é publicado.
+Atualizado sábado, 26/12, 15:06 (hora de Lisboa). Cada post é escrito, revisado pelo editor-chefe, renderizado e testado na API do Instagram até 2 dias antes do horário. No horário, só é publicado.
 
-**Prontos:** 2 · **Horários ainda sem post (próximas 24 h):** sábado, 26/12, 17:52 undefined, domingo, 27/12, 08:51 Notícias PT, domingo, 27/12, 10:55 undefined, domingo, 27/12, 12:34 Almoço, domingo, 27/12, 15:09 Artistas, domingo, 27/12, 17:40 undefined, domingo, 27/12, 19:45 Cena, domingo, 27/12, 22:46 Noite
+**Prontos:** 1 · **Horários ainda sem post (próximas 24 h):** sábado, 26/12, 17:52 undefined, domingo, 27/12, 08:51 Notícias PT, domingo, 27/12, 10:55 undefined, domingo, 27/12, 12:34 Almoço, domingo, 27/12, 15:09 Artistas, domingo, 27/12, 17:40 undefined, domingo, 27/12, 19:45 Cena, domingo, 27/12, 22:46 Noite
 
 ## Próximos
-### sábado, 26/12, 14:49 · Artistas · ✅ pronto
-**Hannah Laing brings the doof home to Dundee** (spotlight)
-
-<img src="https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-12-26/2026-12-26-hannah-laing-brings-the-doof-home-to-dundee-1.jpg" width="260"> <img src="https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-12-26/2026-12-26-hannah-laing-brings-the-doof-home-to-dundee-2.jpg" width="130"> <img src="https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-12-26/2026-12-26-hannah-laing-brings-the-doof-home-to-dundee-3.jpg" width="130"> <img src="https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-12-26/2026-12-26-hannah-laing-brings-the-doof-home-to-dundee-4.jpg" width="130"> <img src="https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-12-26/2026-12-26-hannah-laing-brings-the-doof-home-to-dundee-5.jpg" width="130">
-
-<details><summary>Legenda</summary>
-
-```
-Ten years as a dental nurse, then one Creamfields set changed everything.
-
-@hannahlaingdj, the Dundee DJ behind the bouncy hard house sound she calls doof, went full-time in 2022. Since then she's had a Platinum top 10 with Good Love and launched her own festival, Doof in the Park, which drew around 15,000 people to her hometown.
-
-Our take: Dundee shows what one local DJ with a festival can do; Portuguese promoters should study the model, not just book the headliner.
-
-Full story → hardmag.pt (link in bio)
-
-📸 KeyKing666, CC BY-SA 4.0, via Wikimedia Commons
-
-#hardhouse #hannahlaing #bounce #trance #doof #dundee
-```
-</details>
-
-Verificado: caption ok (617 chars, 6 hashtags, 1 mentions) · 5 slide(s) online · video online · story online · website article ok · Instagram accepted the post (with motion cover) · Instagram accepted the story
-
 ### sábado, 26/12, 19:51 · Cena · ✅ pronto
 **DJ Marfox pioneered Lisbon's ghetto sound** (spotlight)
 
@@ -70,6 +46,30 @@ Verificado: caption ok (558 chars, 6 hashtags, 1 mentions) · 5 slide(s) online 
 </details>
 
 Verificado: –
+
+### sábado, 26/12, 14:49 · Artistas · 📤 publicado
+**Hannah Laing brings the doof home to Dundee** (spotlight)
+
+<img src="https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-12-26/2026-12-26-hannah-laing-brings-the-doof-home-to-dundee-1.jpg" width="260"> <img src="https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-12-26/2026-12-26-hannah-laing-brings-the-doof-home-to-dundee-2.jpg" width="130"> <img src="https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-12-26/2026-12-26-hannah-laing-brings-the-doof-home-to-dundee-3.jpg" width="130"> <img src="https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-12-26/2026-12-26-hannah-laing-brings-the-doof-home-to-dundee-4.jpg" width="130"> <img src="https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-12-26/2026-12-26-hannah-laing-brings-the-doof-home-to-dundee-5.jpg" width="130">
+
+<details><summary>Legenda</summary>
+
+```
+Ten years as a dental nurse, then one Creamfields set changed everything.
+
+@hannahlaingdj, the Dundee DJ behind the bouncy hard house sound she calls doof, went full-time in 2022. Since then she's had a Platinum top 10 with Good Love and launched her own festival, Doof in the Park, which drew around 15,000 people to her hometown.
+
+Our take: Dundee shows what one local DJ with a festival can do; Portuguese promoters should study the model, not just book the headliner.
+
+Full story → hardmag.pt (link in bio)
+
+📸 KeyKing666, CC BY-SA 4.0, via Wikimedia Commons
+
+#hardhouse #hannahlaing #bounce #trance #doof #dundee
+```
+</details>
+
+Verificado: caption ok (617 chars, 6 hashtags, 1 mentions) · 5 slide(s) online · video online · story online · website article ok · Instagram accepted the post (with motion cover) · Instagram accepted the story · [ver no Instagram](https://www.instagram.com/hardmag.news/)
 
 ### sábado, 26/12, 12:27 · Almoço · ⏭️ pulado
 **(no post: nothing cleared the bar, and today already has a poll)** (news)
@@ -198,26 +198,4 @@ Full story → hardmag.pt (link in bio)
 </details>
 
 Verificado: caption ok (451 chars, 6 hashtags, 1 mentions) · 5 slide(s) online · video online · story online · website article ok · Instagram accepted the post (with motion cover) · Instagram accepted the story · [ver no Instagram](https://www.instagram.com/hardmag.news/)
-
-### sexta, 25/12, 12:20 · Almoço · 📤 publicado
-**Lisbon or Porto: where's the better night?** (poll)
-
-<img src="https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-12-25/2026-12-25-poll-lisbon-or-porto-for-a-night-out-1.jpg" width="260">
-
-<details><summary>Legenda</summary>
-
-```
-Lisbon and Porto are under three hours apart on the Alfa Pendular. Lots of ravers pick a city on Friday and cross the country for the right lineup.
-
-The case for Lisbon: More rooms across every sound, from Lux Frágil to KØMPLEX, Ministerium and Planeta Manas, so every weekend has house and techno.
-The case for Porto: A smaller, closer scene built around rooms like Gare, where the crowd comes for the music and keeps coming back.
-
-A: Lisbon
-B: Porto
-
-#hardmag #lisboa #porto #clubculture #techno #house
-```
-</details>
-
-Verificado: caption ok (504 chars, 6 hashtags, 0 mentions) · 1 slide(s) online · story online · website article ok · Instagram accepted the post · Instagram accepted the story · [ver no Instagram](https://www.instagram.com/hardmag.news/)
 

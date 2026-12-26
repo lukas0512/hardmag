@@ -1,101 +1,5 @@
 [
   {
-    "key": "2026-12-12-pt-artists",
-    "day": "2026-12-12",
-    "slot": "pt-artists",
-    "at": "2026-12-12T14:44:00.000Z",
-    "status": "expired",
-    "preparedAt": "2026-12-12T18:06:38.903Z",
-    "headline": "Branko wires Lisbon to Cape Town and São Paulo",
-    "kind": "spotlight",
-    "urls": [
-      "https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-12-12/2026-12-12-branko-wires-lisbon-to-cape-town-and-sao-paulo-1.jpg",
-      "https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-12-12/2026-12-12-branko-wires-lisbon-to-cape-town-and-sao-paulo-2.jpg",
-      "https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-12-12/2026-12-12-branko-wires-lisbon-to-cape-town-and-sao-paulo-3.jpg",
-      "https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-12-12/2026-12-12-branko-wires-lisbon-to-cape-town-and-sao-paulo-4.jpg",
-      "https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-12-12/2026-12-12-branko-wires-lisbon-to-cape-town-and-sao-paulo-5.jpg"
-    ],
-    "videoUrl": "https://cdn.jsdelivr.net/gh/lukas0512/hardmag@media/media/2026-12-12/2026-12-12-branko-wires-lisbon-to-cape-town-and-sao-paulo-1.mp4",
-    "storyUrl": "https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-12-12/2026-12-12-branko-wires-lisbon-to-cape-town-and-sao-paulo-story.jpg",
-    "caption": "Buraka Som Sistema, M.I.A.'s AIM, the Eurovision 2018 interval in Lisbon: @brankoofficial did all three.\n\nThe Portuguese DJ and producer, born João Barbosa, released his third solo album SOMA in March 2024, trailed by \"Slide\" with Jay Prince.\n\nOur take: Branko builds from a Lisbon label HQ and pulls global names: a better blueprint for the pista than copying Berlin.\n\nFull story → hardmag.pt (link in bio)\n\n📸 KingMak1, CC BY-SA 4.0, via Wikimedia Commons\n\n#branko #enchufada #burakasomsistema #lisbon #clubmusic #ntsradio",
-    "handles": [
-      "brankoofficial"
-    ],
-    "article": {
-      "slug": "2026-12-12-branko-wires-lisbon-to-cape-town-and-sao-paulo",
-      "kicker": "ARTIST SPOTLIGHT",
-      "headline": "Branko wires Lisbon to Cape Town and São Paulo",
-      "highlight": [
-        "Branko"
-      ],
-      "standfirst": "Born João Barbosa (formerly J-Wow), the ex-Buraka Som Sistema member has made three solo albums and worked on M.I.A.'s 2016 album AIM.",
-      "body": [
-        "João Barbosa, born in 1980 and known as Branko, first made his name as part of Buraka Som Sistema. He used to go by J-Wow. As Branko, he has since released three albums and built a long list of collaborators.",
-        "His debut as Branko, Atlas, arrived in 2015. It was inspired by his travels through Cape Town, New York, Amsterdam and São Paulo, and featured Princess Nokia and DJ Sliink, plus Rodes Rollins on \"Out Of Sight (So Right)\". His track \"Let Me Go\", with Mr. Carmack and Nonku Phiri, got picked up by i-D, Hypebeast and The Fader.",
-        "Beyond his own records, he has worked with Santigold and Anik Khan, and with M.I.A. on her 2016 album AIM. In 2018, when the Eurovision Song Contest final was held in Lisbon, he was one of the interval acts, alongside Sara Tavares, Mayra de Andrade and Dino D'Santiago.",
-        "Rolling Stone announced his second solo album, Nosso, on 22 January 2019. The guest list: Sango, Cosima, Mallu Magalhães, Dino d'Santiago, Catalina García of Monsieur Periné, Pierre Kwenders, Miles From Kinshasa, Umi Copper, PEDRO and Dengue Dengue Dengue.",
-        "In 2024 the single \"Slide\", featuring Jay Prince, led into the album SOMA, released that March.",
-        "He also oversees Enchufada Na Zona, a monthly radio show on NTS broadcast live from the Enchufada label's headquarters in Lisbon. The show inspired a compilation of the same name."
-      ],
-      "source": "HARDMAG",
-      "sourceUrl": "https://www.instagram.com/brankoofficial/",
-      "image": "https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-12-12/2026-12-12-branko-wires-lisbon-to-cape-town-and-sao-paulo-wiki.jpg",
-      "hashtags": [
-        "branko",
-        "enchufada",
-        "burakasomsistema",
-        "lisbon",
-        "clubmusic",
-        "ntsradio"
-      ],
-      "issue": 107,
-      "points": [
-        {
-          "title": "Eurovision 2018",
-          "text": "He played the interval at the Lisbon final alongside Sara Tavares, Mayra de Andrade and Dino D'Santiago."
-        },
-        {
-          "title": "Atlas, 2015",
-          "text": "His debut as Branko came out of trips to Cape Town, New York, Amsterdam and São Paulo, with Princess Nokia and DJ Sliink on board."
-        },
-        {
-          "title": "Enchufada Na Zona",
-          "text": "His monthly NTS show broadcasts live from Enchufada's Lisbon headquarters, and it inspired a compilation of the same name."
-        }
-      ],
-      "beat": "pt",
-      "heat": 7,
-      "quality": {
-        "interest": 7,
-        "accuracy": 10,
-        "hook": 7
-      },
-      "slot": "pt-artists"
-    },
-    "posted": {
-      "id": "spot-brankoofficial-2026-12-12",
-      "url": "https://www.instagram.com/brankoofficial/",
-      "title": "Branko maps Lisbon's sound onto the world",
-      "headline": "Branko wires Lisbon to Cape Town and São Paulo",
-      "source": "HARDMAG",
-      "slug": "2026-12-12-branko-wires-lisbon-to-cape-town-and-sao-paulo"
-    },
-    "featured": "Branko",
-    "checks": [
-      "caption ok (524 chars, 6 hashtags, 1 mentions)",
-      "5 slide(s) online",
-      "video online",
-      "story online",
-      "website article ok",
-      "Instagram accepted the post (with motion cover)",
-      "Instagram accepted the story"
-    ],
-    "previewMsgId": 555,
-    "previewFor": "2026-12-12T18:06:38.903Z",
-    "previewAt": "2026-12-12T18:08:09.905Z",
-    "board": "expired"
-  },
-  {
     "key": "2026-12-13-pt-news",
     "day": "2026-12-13",
     "slot": "pt-news",
@@ -6393,7 +6297,7 @@
     "day": "2026-12-26",
     "slot": "pt-artists",
     "at": "2026-12-26T14:49:00.000Z",
-    "status": "ready",
+    "status": "posted",
     "preparedAt": "2026-12-26T07:09:31.291Z",
     "headline": "Hannah Laing brings the doof home to Dundee",
     "kind": "spotlight",
@@ -6483,7 +6387,9 @@
     "previewMsgId": 895,
     "previewFor": "2026-12-26T07:09:31.291Z",
     "previewAt": "2026-12-26T07:11:15.294Z",
-    "board": "new"
+    "board": "new",
+    "igMediaId": "17918910711579836",
+    "publishedAt": "2026-12-26T15:06:24.903Z"
   },
   {
     "key": "2026-12-26-pt-scene",
