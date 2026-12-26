@@ -6484,5 +6484,97 @@
     "previewFor": "2026-12-26T07:09:31.291Z",
     "previewAt": "2026-12-26T07:11:15.294Z",
     "board": "new"
+  },
+  {
+    "key": "2026-12-26-pt-scene",
+    "day": "2026-12-26",
+    "slot": "pt-scene",
+    "at": "2026-12-26T19:51:00.000Z",
+    "status": "ready",
+    "preparedAt": "2026-12-26T12:10:25.966Z",
+    "headline": "DJ Marfox pioneered Lisbon's ghetto sound",
+    "kind": "spotlight",
+    "urls": [
+      "https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-12-26/2026-12-26-dj-marfox-pioneered-lisbons-ghetto-sound-1.jpg",
+      "https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-12-26/2026-12-26-dj-marfox-pioneered-lisbons-ghetto-sound-2.jpg",
+      "https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-12-26/2026-12-26-dj-marfox-pioneered-lisbons-ghetto-sound-3.jpg",
+      "https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-12-26/2026-12-26-dj-marfox-pioneered-lisbons-ghetto-sound-4.jpg",
+      "https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-12-26/2026-12-26-dj-marfox-pioneered-lisbons-ghetto-sound-5.jpg"
+    ],
+    "videoUrl": "https://cdn.jsdelivr.net/gh/lukas0512/hardmag@media/media/2026-12-26/2026-12-26-dj-marfox-pioneered-lisbons-ghetto-sound-1.mp4",
+    "storyUrl": "https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-12-26/2026-12-26-dj-marfox-pioneered-lisbons-ghetto-sound-story.jpg",
+    "caption": "@djmarfox is credited with pioneering batida, the ghetto sound of Lisbon.\n\nBorn Marlon Silva in Lisbon in 1988, he co-founded the DJs do Guetto crew in 2005. By 2014 he was playing MoMA PS1, and Rolling Stone named him one of its '10 New Artists You Need to Know'.\n\nOur take: Every Lisbon pista that slips batida into house and techno owes Marfox a debt, so book him instead of just name-checking him.\n\nFull story → hardmag.pt (link in bio)\n\n📸 DJ Marfox, CC BY-SA 4.0, via Wikimedia Commons\n\n#djmarfox #batida #principediscos #lisbon #kuduro #afroportuguese",
+    "handles": [
+      "djmarfox"
+    ],
+    "article": {
+      "slug": "2026-12-26-dj-marfox-pioneered-lisbons-ghetto-sound",
+      "kicker": "ARTIST SPOTLIGHT",
+      "headline": "DJ Marfox pioneered Lisbon's ghetto sound",
+      "highlight": [
+        "DJ Marfox"
+      ],
+      "standfirst": "Lisbon-born Marlon Silva, son of São Tomé parents, co-founded DJs do Guetto and pioneered batida, the Afro-Portuguese club sound from the city's estates.",
+      "body": [
+        "Lisbon's ghetto sound has a release widely seen as its foundation, and it first went out on eMule. DJ Marfox, born Marlon Silva in Lisbon in June 1988 to parents from São Tomé e Príncipe, is credited with pioneering it. His name joins 'Marl' from Marlon with Star Fox, the Nintendo character he played as a teenager. He has DJed as Marfox since 2002.",
+        "In 2005 he founded DJs do Guetto with DJ Pausas and DJ Fofuxo. A year later the crew put DJs do Ghetto Vol. I, a 37-track digital compilation, on eMule. Príncipe Discos later reissued it as a free download, and it is viewed as the foundational release of the 'ghetto sound of Lisbon'.",
+        "That sound, also called batida or batucada, came out of Lisbon's housing estates, mixing kuduro, kizomba, funaná and tarraxinha with house and techno. Marfox's first solo album, Eu Sei Quem Eu Sou (I Know Who I Am), came out on Príncipe in early 2011. Philip Sherburne called it \"an atomic field of taut drums, hiccupping yelps, zapping synths and pinprick details.\"",
+        "Artist Unknown (Pollinaire, 2012) and Subliminar (Enchufada, 2013) followed. In 2014 the Lucky Punch EP landed on Lit City Trax and made Dazed's top ten albums for August. That year he played Red Bull Music Academy in New York and MoMA PS1's Warm Up on 30 August, and Rolling Stone named him one of its '10 New Artists You Need to Know'.",
+        "In March 2015, Revolução 2005–2008 collected his bedroom tracks from those years on CD and as a free download. Warp then announced the Cargaa 1 EP for 7 April, with Marfox as the central figure among Lisbon producers. The Chapa Quente EP, with 'Tarraxo Everyday', followed in April 2016."
+      ],
+      "source": "HARDMAG",
+      "sourceUrl": "https://www.instagram.com/djmarfox/",
+      "image": "https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-12-26/2026-12-26-dj-marfox-pioneered-lisbons-ghetto-sound-wiki.jpg",
+      "hashtags": [
+        "djmarfox",
+        "batida",
+        "principediscos",
+        "lisbon",
+        "kuduro",
+        "afroportuguese"
+      ],
+      "issue": 173,
+      "points": [
+        {
+          "title": "DJs do Ghetto Vol. I",
+          "text": "With DJ Pausas and DJ Fofuxo, he put its 37 tracks on eMule in 2006. Príncipe later reissued it as a free download. It is seen as the scene's founding release."
+        },
+        {
+          "title": "Príncipe, 2011",
+          "text": "His first solo album, Eu Sei Quem Eu Sou, came out on Príncipe Discos. Philip Sherburne called it \"an atomic field of taut drums, hiccupping yelps, zapping synths and pinprick details.\""
+        },
+        {
+          "title": "2014",
+          "text": "Lucky Punch came out on Lit City Trax and made Dazed's top ten albums for August. He also played RBMA New York and MoMA PS1's Warm Up (30 August)."
+        }
+      ],
+      "beat": "pt",
+      "heat": 7,
+      "quality": {
+        "interest": 7,
+        "accuracy": 9,
+        "hook": 6
+      },
+      "slot": "pt-scene"
+    },
+    "posted": {
+      "id": "spot-djmarfox-2026-12-26",
+      "url": "https://www.instagram.com/djmarfox/",
+      "title": "DJ Marfox is the architect of Lisbon's batida",
+      "headline": "DJ Marfox pioneered Lisbon's ghetto sound",
+      "source": "HARDMAG",
+      "slug": "2026-12-26-dj-marfox-pioneered-lisbons-ghetto-sound"
+    },
+    "featured": "DJ Marfox",
+    "photoOf": "DJ Marfox (their own photo: their Wikipedia page)",
+    "checks": [
+      "caption ok (558 chars, 6 hashtags, 1 mentions)",
+      "5 slide(s) online",
+      "video online",
+      "story online",
+      "website article ok",
+      "Instagram accepted the post (with motion cover)",
+      "Instagram accepted the story"
+    ]
   }
 ]

@@ -1,8 +1,8 @@
 # HARDMAG: fila de posts
 
-Atualizado sábado, 26/12, 08:45 (hora de Lisboa). Cada post é escrito, revisado pelo editor-chefe, renderizado e testado na API do Instagram até 2 dias antes do horário. No horário, só é publicado.
+Atualizado sábado, 26/12, 12:11 (hora de Lisboa). Cada post é escrito, revisado pelo editor-chefe, renderizado e testado na API do Instagram até 2 dias antes do horário. No horário, só é publicado.
 
-**Prontos:** 1 · **Horários ainda sem post (próximas 24 h):** sábado, 26/12, 17:52 undefined, sábado, 26/12, 19:51 Cena, sábado, 26/12, 22:11 Noite, domingo, 27/12, 08:51 Notícias PT, domingo, 27/12, 10:55 undefined, domingo, 27/12, 12:34 Almoço, domingo, 27/12, 15:09 Artistas, domingo, 27/12, 17:40 undefined, domingo, 27/12, 19:45 Cena, domingo, 27/12, 22:46 Noite
+**Prontos:** 2 · **Horários ainda sem post (próximas 24 h):** sábado, 26/12, 17:52 undefined, sábado, 26/12, 22:11 Noite, domingo, 27/12, 08:51 Notícias PT, domingo, 27/12, 10:55 undefined, domingo, 27/12, 12:34 Almoço, domingo, 27/12, 15:09 Artistas, domingo, 27/12, 17:40 undefined, domingo, 27/12, 19:45 Cena, domingo, 27/12, 22:46 Noite
 
 ## Próximos
 ### sábado, 26/12, 14:49 · Artistas · ✅ pronto
@@ -28,6 +28,30 @@ Full story → hardmag.pt (link in bio)
 </details>
 
 Verificado: caption ok (617 chars, 6 hashtags, 1 mentions) · 5 slide(s) online · video online · story online · website article ok · Instagram accepted the post (with motion cover) · Instagram accepted the story
+
+### sábado, 26/12, 19:51 · Cena · ✅ pronto
+**DJ Marfox pioneered Lisbon's ghetto sound** (spotlight)
+
+<img src="https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-12-26/2026-12-26-dj-marfox-pioneered-lisbons-ghetto-sound-1.jpg" width="260"> <img src="https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-12-26/2026-12-26-dj-marfox-pioneered-lisbons-ghetto-sound-2.jpg" width="130"> <img src="https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-12-26/2026-12-26-dj-marfox-pioneered-lisbons-ghetto-sound-3.jpg" width="130"> <img src="https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-12-26/2026-12-26-dj-marfox-pioneered-lisbons-ghetto-sound-4.jpg" width="130"> <img src="https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-12-26/2026-12-26-dj-marfox-pioneered-lisbons-ghetto-sound-5.jpg" width="130">
+
+<details><summary>Legenda</summary>
+
+```
+@djmarfox is credited with pioneering batida, the ghetto sound of Lisbon.
+
+Born Marlon Silva in Lisbon in 1988, he co-founded the DJs do Guetto crew in 2005. By 2014 he was playing MoMA PS1, and Rolling Stone named him one of its '10 New Artists You Need to Know'.
+
+Our take: Every Lisbon pista that slips batida into house and techno owes Marfox a debt, so book him instead of just name-checking him.
+
+Full story → hardmag.pt (link in bio)
+
+📸 DJ Marfox, CC BY-SA 4.0, via Wikimedia Commons
+
+#djmarfox #batida #principediscos #lisbon #kuduro #afroportuguese
+```
+</details>
+
+Verificado: caption ok (558 chars, 6 hashtags, 1 mentions) · 5 slide(s) online · video online · story online · website article ok · Instagram accepted the post (with motion cover) · Instagram accepted the story
 
 
 ## Recentes
