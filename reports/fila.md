@@ -1,11 +1,32 @@
 # HARDMAG: fila de posts
 
-Atualizado sexta, 25/12, 20:05 (hora de Lisboa). Cada post é escrito, revisado pelo editor-chefe, renderizado e testado na API do Instagram até 2 dias antes do horário. No horário, só é publicado.
+Atualizado sábado, 26/12, 00:50 (hora de Lisboa). Cada post é escrito, revisado pelo editor-chefe, renderizado e testado na API do Instagram até 2 dias antes do horário. No horário, só é publicado.
 
-**Prontos:** 0 · **Horários ainda sem post (próximas 24 h):** sábado, 26/12, 08:32 Notícias PT, sábado, 26/12, 12:27 Almoço, sábado, 26/12, 14:49 Artistas, sábado, 26/12, 17:52 undefined, sábado, 26/12, 19:51 Cena, sábado, 26/12, 22:11 Noite
+**Prontos:** 1 · **Horários ainda sem post (próximas 24 h):** sábado, 26/12, 12:27 Almoço, sábado, 26/12, 14:49 Artistas, sábado, 26/12, 17:52 undefined, sábado, 26/12, 19:51 Cena, sábado, 26/12, 22:11 Noite, domingo, 27/12, 08:51 Notícias PT, domingo, 27/12, 10:55 undefined, domingo, 27/12, 12:34 Almoço, domingo, 27/12, 15:09 Artistas, domingo, 27/12, 17:40 undefined, domingo, 27/12, 19:45 Cena, domingo, 27/12, 22:46 Noite
 
 ## Próximos
-_Nada na fila agora._
+### sábado, 26/12, 08:32 · Notícias PT · ✅ pronto
+**Festival or club: where's the better night?** (poll)
+
+<img src="https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-12-26/2026-12-26-poll-festival-or-club-1.jpg" width="260">
+
+<details><summary>Legenda</summary>
+
+```
+Portuguese summers run on festivals like Neopop in Viana do Castelo, and the rest of the year belongs to the clubs. The same artists often play both, in very different rooms.
+
+The case for festival: Big stages bring lineups no single club can afford, plus open air, sunsets and three days straight with your whole crew.
+The case for club: A dark room, a proper system and one DJ playing six hours tell a story no short festival slot can.
+
+A: Festival
+B: Club
+
+#hardmag #techno #house #clubculture #festival #lisboa
+```
+</details>
+
+Verificado: caption ok (514 chars, 6 hashtags, 0 mentions) · 1 slide(s) online · story online · website article ok · Instagram accepted the post · Instagram accepted the story
+
 
 ## Recentes
 ### sexta, 25/12, 22:17 · Noite · ⏭️ pulado
