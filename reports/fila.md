@@ -1,8 +1,8 @@
 # HARDMAG: fila de posts
 
-Atualizado domingo, 27/12, 11:06 (hora de Lisboa). Cada post é escrito, revisado pelo editor-chefe, renderizado e testado na API do Instagram até 2 dias antes do horário. No horário, só é publicado.
+Atualizado domingo, 27/12, 11:46 (hora de Lisboa). Cada post é escrito, revisado pelo editor-chefe, renderizado e testado na API do Instagram até 2 dias antes do horário. No horário, só é publicado.
 
-**Prontos:** 2 · **Horários ainda sem post (próximas 24 h):** domingo, 27/12, 17:40 undefined, domingo, 27/12, 19:45 Cena, domingo, 27/12, 22:46 Noite, segunda, 28/12, 08:39 Notícias PT, segunda, 28/12, 12:10 Almoço, segunda, 28/12, 15:19 Artistas, segunda, 28/12, 17:59 undefined, segunda, 28/12, 19:49 Cena, segunda, 28/12, 22:50 Noite
+**Prontos:** 3 · **Horários ainda sem post (próximas 24 h):** domingo, 27/12, 17:40 undefined, domingo, 27/12, 22:46 Noite, segunda, 28/12, 08:39 Notícias PT, segunda, 28/12, 12:10 Almoço, segunda, 28/12, 15:19 Artistas, segunda, 28/12, 17:59 undefined, segunda, 28/12, 19:49 Cena, segunda, 28/12, 22:50 Noite
 
 ## Próximos
 ### domingo, 27/12, 12:34 · Almoço · ✅ pronto
@@ -51,6 +51,30 @@ C: Only the music matters
 </details>
 
 Verificado: caption ok (581 chars, 6 hashtags, 0 mentions) · 1 slide(s) online · story online · website article ok · Instagram accepted the post · Instagram accepted the story
+
+### domingo, 27/12, 19:45 · Cena · ✅ pronto
+**When do you actually arrive at the club?** (poll)
+
+<img src="https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-12-27/2026-12-27-poll-best-time-to-arrive-1.jpg" width="260">
+
+<details><summary>Legenda</summary>
+
+```
+New Year's Eve in Lisbon and Porto means parties that run from midnight until well after sunrise. Most floors fill hours after doors open, so when you walk in shapes your whole night.
+
+The case for early: The warm-up DJ builds the story, there's room to move, and you hear the system before the crowd fills it.
+The case for late: The room is full, the sound is at its peak, and you save your energy for the hottest hours.
+
+A: Doors, before 1am
+B: Between 1 and 3am
+C: Peak, 3 to 5am
+D: After sunrise
+
+#hardmag #lisbonnightlife #portonightlife #clubculture #techno #house
+```
+</details>
+
+Verificado: caption ok (570 chars, 6 hashtags, 0 mentions) · 1 slide(s) online · story online · website article ok · Instagram accepted the post · Instagram accepted the story
 
 
 ## Recentes

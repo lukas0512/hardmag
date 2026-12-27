@@ -6842,5 +6842,67 @@
     "igMediaId": "18106595219384437",
     "publishedAt": "2026-12-27T11:06:17.485Z",
     "permalink": "https://www.instagram.com/reel/Dhcx5GqpSfk/"
+  },
+  {
+    "key": "2026-12-27-pt-scene",
+    "day": "2026-12-27",
+    "slot": "pt-scene",
+    "at": "2026-12-27T19:45:00.000Z",
+    "status": "ready",
+    "preparedAt": "2026-12-27T11:46:32.479Z",
+    "headline": "When do you actually arrive at the club?",
+    "kind": "poll",
+    "urls": [
+      "https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-12-27/2026-12-27-poll-best-time-to-arrive-1.jpg"
+    ],
+    "storyUrl": "https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-12-27/2026-12-27-poll-best-time-to-arrive-story.jpg",
+    "caption": "New Year's Eve in Lisbon and Porto means parties that run from midnight until well after sunrise. Most floors fill hours after doors open, so when you walk in shapes your whole night.\n\nThe case for early: The warm-up DJ builds the story, there's room to move, and you hear the system before the crowd fills it.\nThe case for late: The room is full, the sound is at its peak, and you save your energy for the hottest hours.\n\nA: Doors, before 1am\nB: Between 1 and 3am\nC: Peak, 3 to 5am\nD: After sunrise\n\n#hardmag #lisbonnightlife #portonightlife #clubculture #techno #house",
+    "handles": [],
+    "article": {
+      "slug": "2026-12-27-poll-best-time-to-arrive",
+      "kicker": "COMMUNITY POLL",
+      "headline": "When do you actually arrive at the club?",
+      "highlight": [],
+      "standfirst": "New Year's Eve in Lisbon and Porto means parties that run from midnight until well after sunrise. Most floors fill hours after doors open, so when you walk in shapes your whole night.\n\nThe case for early: The warm-up DJ builds the story, there's room to move, and you hear the system before the crowd fills it.\nThe case for late: The room is full, the sound is at its peak, and you save your energy for the hottest hours.",
+      "body": [
+        "New Year's Eve in Lisbon and Porto means parties that run from midnight until well after sunrise. Most floors fill hours after doors open, so when you walk in shapes your whole night.\n\nThe case for early: The warm-up DJ builds the story, there's room to move, and you hear the system before the crowd fills it.\nThe case for late: The room is full, the sound is at its peak, and you save your energy for the hottest hours.",
+        "A: Doors, before 1am",
+        "B: Between 1 and 3am",
+        "C: Peak, 3 to 5am",
+        "D: After sunrise"
+      ],
+      "source": "HARDMAG",
+      "sourceUrl": "https://www.instagram.com/hardmag.news/",
+      "hashtags": [
+        "#hardmag",
+        "#lisbonnightlife",
+        "#portonightlife",
+        "#clubculture",
+        "#techno",
+        "#house",
+        "#ravers",
+        "#newyearseve",
+        "#pista"
+      ],
+      "issue": 179,
+      "beat": "pt",
+      "slot": "poll"
+    },
+    "posted": {
+      "id": "poll-2026-12-27",
+      "url": "https://hardmag.pt/news/2026-12-27-poll-best-time-to-arrive/",
+      "title": "When do you actually arrive at the club?",
+      "headline": "When do you actually arrive at the club?",
+      "source": "HARDMAG",
+      "slug": "2026-12-27-poll-best-time-to-arrive"
+    },
+    "checks": [
+      "caption ok (570 chars, 6 hashtags, 0 mentions)",
+      "1 slide(s) online",
+      "story online",
+      "website article ok",
+      "Instagram accepted the post",
+      "Instagram accepted the story"
+    ]
   }
 ]
