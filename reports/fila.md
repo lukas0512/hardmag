@@ -1,34 +1,10 @@
 # HARDMAG: fila de posts
 
-Atualizado domingo, 27/12, 08:15 (hora de Lisboa). Cada post é escrito, revisado pelo editor-chefe, renderizado e testado na API do Instagram até 2 dias antes do horário. No horário, só é publicado.
+Atualizado domingo, 27/12, 09:06 (hora de Lisboa). Cada post é escrito, revisado pelo editor-chefe, renderizado e testado na API do Instagram até 2 dias antes do horário. No horário, só é publicado.
 
-**Prontos:** 4 · **Horários ainda sem post (próximas 24 h):** domingo, 27/12, 17:40 undefined, domingo, 27/12, 19:45 Cena, domingo, 27/12, 22:46 Noite, segunda, 28/12, 08:39 Notícias PT, segunda, 28/12, 12:10 Almoço, segunda, 28/12, 15:19 Artistas, segunda, 28/12, 17:59 undefined, segunda, 28/12, 19:49 Cena, segunda, 28/12, 22:50 Noite
+**Prontos:** 3 · **Horários ainda sem post (próximas 24 h):** domingo, 27/12, 17:40 undefined, domingo, 27/12, 19:45 Cena, domingo, 27/12, 22:46 Noite, segunda, 28/12, 08:39 Notícias PT, segunda, 28/12, 12:10 Almoço, segunda, 28/12, 15:19 Artistas, segunda, 28/12, 17:59 undefined, segunda, 28/12, 19:49 Cena, segunda, 28/12, 22:50 Noite
 
 ## Próximos
-### domingo, 27/12, 08:51 · Notícias PT · ✅ pronto
-**Solomun pairs Christmas mix with message on AI** (news)
-
-<img src="https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-12-27/2026-12-27-solomun-pairs-christmas-mix-with-message-on-ai-1.jpg" width="260"> <img src="https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-12-27/2026-12-27-solomun-pairs-christmas-mix-with-message-on-ai-2.jpg" width="130">
-
-<details><summary>Legenda</summary>
-
-```
-Machines can make music now. Solomun says they'll never feel a room let go.
-
-He shared his annual 'Christmas in Bed 2026' mix with a year-end message on AI in music: "They will never be fragile. We are."
-
-Our take: The argument that the dancefloor stays human carries weight from someone who fills dancefloors.
-
-Full story → hardmag.pt (link in bio)
-
-Source and photo: @electronicgroove
-
-#solomun #housemusic #christmasinbed #aimusic #djmix
-```
-</details>
-
-Verificado: caption ok (440 chars, 5 hashtags, 1 mentions) · 2 slide(s) online · video online · story online · website article ok · Instagram accepted the post (with motion cover) · Instagram accepted the story
-
 ### domingo, 27/12, 10:55 · pt-week · ✅ pronto
 **The week in club culture, 21 Dec – 27 Dec** (reel)
 
@@ -104,6 +80,30 @@ Verificado: caption ok (581 chars, 6 hashtags, 0 mentions) · 1 slide(s) online 
 
 
 ## Recentes
+### domingo, 27/12, 08:51 · Notícias PT · 📤 publicado
+**Solomun pairs Christmas mix with message on AI** (news)
+
+<img src="https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-12-27/2026-12-27-solomun-pairs-christmas-mix-with-message-on-ai-1.jpg" width="260"> <img src="https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-12-27/2026-12-27-solomun-pairs-christmas-mix-with-message-on-ai-2.jpg" width="130">
+
+<details><summary>Legenda</summary>
+
+```
+Machines can make music now. Solomun says they'll never feel a room let go.
+
+He shared his annual 'Christmas in Bed 2026' mix with a year-end message on AI in music: "They will never be fragile. We are."
+
+Our take: The argument that the dancefloor stays human carries weight from someone who fills dancefloors.
+
+Full story → hardmag.pt (link in bio)
+
+Source and photo: @electronicgroove
+
+#solomun #housemusic #christmasinbed #aimusic #djmix
+```
+</details>
+
+Verificado: caption ok (440 chars, 5 hashtags, 1 mentions) · 2 slide(s) online · video online · story online · website article ok · Instagram accepted the post (with motion cover) · Instagram accepted the story · [ver no Instagram](https://www.instagram.com/hardmag.news/)
+
 ### sábado, 26/12, 22:11 · Noite · ⏭️ pulado
 **(no post: nothing cleared the bar, and today already has a poll)** (news)
 
@@ -247,28 +247,4 @@ Verificado: caption ok (514 chars, 6 hashtags, 0 mentions) · 1 slide(s) online 
 </details>
 
 Verificado: –
-
-### sexta, 25/12, 19:57 · Cena · 📤 publicado
-**Tonight in Lisbon & Porto, Fri 25** (agenda)
-
-<img src="https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-12-25/2026-12-25-tonight-lisbon-porto-1.jpg" width="260"> <img src="https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-12-25/2026-12-25-tonight-lisbon-porto-2.jpg" width="130">
-
-<details><summary>Legenda</summary>
-
-```
-Christmas night, and only one club in our listings is open: Lux Frágil. Go for LUXXXMAS. Sama' Abdulhadi and HNRQ take the Disco. When you need air, Inês Duarte and Kaitlyn b2b Shcuro run the Bar. Leave the leftovers at home.
-
-LISBON
-FRI 25 TBA · LUXXXMAS: Sama' Abdulhadi, HNRQ @ Lux Frágil (Disco)
-FRI 25 TBA · LUXXXMAS: Inês Duarte, Kaitlyn b2b Shcuro @ Lux Frágil (Bar)
-
-Tickets on Shotgun.
-
-@luxfragil
-
-#hardmag #lisbon #lisboa #luxfragil #luxxxmas #techno
-```
-</details>
-
-Verificado: caption ok (461 chars, 6 hashtags, 1 mentions) · 2 slide(s) online · story online · website article ok · Instagram accepted the post · Instagram accepted the story · [ver no Instagram](https://www.instagram.com/hardmag.news/)
 
