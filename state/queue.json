@@ -6860,5 +6860,77 @@
     "previewFor": "2026-12-27T07:32:51.656Z",
     "previewAt": "2026-12-27T07:33:30.612Z",
     "board": "new"
+  },
+  {
+    "key": "2026-12-27-pt-week",
+    "day": "2026-12-27",
+    "slot": "pt-week",
+    "at": "2026-12-27T10:55:00.000Z",
+    "status": "ready",
+    "preparedAt": "2026-12-27T08:14:49.469Z",
+    "headline": "The week in club culture, 21 Dec – 27 Dec",
+    "kind": "reel",
+    "urls": [
+      "https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-12-27/2026-12-27-the-week-in-club-culture-reel.jpg"
+    ],
+    "videoUrl": "https://cdn.jsdelivr.net/gh/lukas0512/hardmag@media/media/2026-12-27/2026-12-27-the-week-in-club-culture-reel.mp4",
+    "caption": "The week in club culture, 21 Dec – 27 Dec. Sound on.\n\n1. Fatboy Slim takes over a Porto beach\n2. Adam Beyer to end Drumcode Radio after 16 years\n3. Del Campo opens Lee Foss's Repopulate Mars year\n4. Saunderson, Craig, DJ Minx honour Juan Atkins\n5. Berlin drug tests find NEP sold as mephedrone\n\n@realadambeyer\n\nEvery story in full → hardmag.pt (link in bio)\n\n#fatboyslim #porto #bigbeat #beachparty #portugal #techno",
+    "handles": [],
+    "article": {
+      "slug": "2026-12-27-the-week-in-club-culture",
+      "kicker": "THE WEEK",
+      "headline": "The week in club culture",
+      "highlight": [
+        "club culture"
+      ],
+      "standfirst": "Fatboy Slim takes over a Porto beach · Adam Beyer to end Drumcode Radio after 16 years · Del Campo opens Lee Foss's Repopulate Mars year · Saunderson, Craig, DJ Minx honour Juan Atkins · Berlin drug tests find NEP sold as mephedrone",
+      "body": [
+        "Porto gets Fatboy Slim on a public beach next July, his only Portuguese date.",
+        "Sixteen years in, Adam Beyer ends Drumcode Radio, and episode eight fifty-six is the last.",
+        "Del Campo, Portuguese DJ and ex-Nestlé engineer, opens Lee Foss's Repopulate Mars year.",
+        "Out now: Detroit pioneer Juan Atkins's celebration of life, with Saunderson, Craig and DJ Minx.",
+        "Careful out there: Berlin testers say NEP, a stronger cathinone, is being sold as mephedrone."
+      ],
+      "source": "HARDMAG",
+      "sourceUrl": "https://hardmag.pt",
+      "image": "https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-12-24/2026-12-24-fatboy-slim-takes-over-a-porto-beach-photo1.jpg",
+      "hashtags": [
+        "fatboyslim",
+        "porto",
+        "bigbeat",
+        "beachparty",
+        "portugal",
+        "techno"
+      ],
+      "issue": 175,
+      "slot": "pt-week"
+    },
+    "posted": {
+      "id": "week-2026-12-27",
+      "url": "https://hardmag.pt",
+      "title": "The week in club culture, 21 Dec – 27 Dec",
+      "headline": "The week in club culture, 21 Dec – 27 Dec",
+      "source": "HARDMAG",
+      "slug": "2026-12-27-the-week-in-club-culture"
+    },
+    "checks": [
+      "reel online (17.7 MB), cover online, caption ok (416 chars)",
+      "narration: 7 lines",
+      "Instagram accepted the reel"
+    ],
+    "photoOf": "5 stories, each with the photo its own post went out with",
+    "spoken": [
+      "Week in club culture: Fatboy Slim books a Porto beach.",
+      "Porto gets Fatboy Slim on a public beach next July, his only Portuguese date.",
+      "Sixteen years in, Adam Beyer ends Drumcode Radio, and episode eight fifty-six is the last.",
+      "Del Campo, Portuguese D J and ex-Nestlé engineer, opens Lee Foss's Repopulate Mars year.",
+      "Out now: Detroit pioneer Juan Atkins's celebration of life, with Saunderson, Craig and D J Minx.",
+      "Careful out there: Berlin testers say NEP, a stronger cathinone, is being sold as mephedrone.",
+      "That was the week. Full story on hardmag dot P T."
+    ],
+    "previewMsgId": 917,
+    "previewFor": "2026-12-27T08:14:49.469Z",
+    "previewAt": "2026-12-27T08:15:23.410Z",
+    "board": "new"
   }
 ]
