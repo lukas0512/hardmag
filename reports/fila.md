@@ -1,36 +1,10 @@
 # HARDMAG: fila de posts
 
-Atualizado domingo, 27/12, 09:06 (hora de Lisboa). Cada post é escrito, revisado pelo editor-chefe, renderizado e testado na API do Instagram até 2 dias antes do horário. No horário, só é publicado.
+Atualizado domingo, 27/12, 11:06 (hora de Lisboa). Cada post é escrito, revisado pelo editor-chefe, renderizado e testado na API do Instagram até 2 dias antes do horário. No horário, só é publicado.
 
-**Prontos:** 3 · **Horários ainda sem post (próximas 24 h):** domingo, 27/12, 17:40 undefined, domingo, 27/12, 19:45 Cena, domingo, 27/12, 22:46 Noite, segunda, 28/12, 08:39 Notícias PT, segunda, 28/12, 12:10 Almoço, segunda, 28/12, 15:19 Artistas, segunda, 28/12, 17:59 undefined, segunda, 28/12, 19:49 Cena, segunda, 28/12, 22:50 Noite
+**Prontos:** 2 · **Horários ainda sem post (próximas 24 h):** domingo, 27/12, 17:40 undefined, domingo, 27/12, 19:45 Cena, domingo, 27/12, 22:46 Noite, segunda, 28/12, 08:39 Notícias PT, segunda, 28/12, 12:10 Almoço, segunda, 28/12, 15:19 Artistas, segunda, 28/12, 17:59 undefined, segunda, 28/12, 19:49 Cena, segunda, 28/12, 22:50 Noite
 
 ## Próximos
-### domingo, 27/12, 10:55 · pt-week · ✅ pronto
-**The week in club culture, 21 Dec – 27 Dec** (reel)
-
-<img src="https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-12-27/2026-12-27-the-week-in-club-culture-reel.jpg" width="260">
-
-<details><summary>Legenda</summary>
-
-```
-The week in club culture, 21 Dec – 27 Dec. Sound on.
-
-1. Fatboy Slim takes over a Porto beach
-2. Adam Beyer to end Drumcode Radio after 16 years
-3. Del Campo opens Lee Foss's Repopulate Mars year
-4. Saunderson, Craig, DJ Minx honour Juan Atkins
-5. Berlin drug tests find NEP sold as mephedrone
-
-@realadambeyer
-
-Every story in full → hardmag.pt (link in bio)
-
-#fatboyslim #porto #bigbeat #beachparty #portugal #techno
-```
-</details>
-
-Verificado: reel online (17.7 MB), cover online, caption ok (416 chars) · narration: 7 lines · Instagram accepted the reel
-
 ### domingo, 27/12, 12:34 · Almoço · ✅ pronto
 **DJ Marfox took his name from Star Fox** (spotlight)
 
@@ -80,6 +54,32 @@ Verificado: caption ok (581 chars, 6 hashtags, 0 mentions) · 1 slide(s) online 
 
 
 ## Recentes
+### domingo, 27/12, 10:55 · pt-week · 📤 publicado
+**The week in club culture, 21 Dec – 27 Dec** (reel)
+
+<img src="https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-12-27/2026-12-27-the-week-in-club-culture-reel.jpg" width="260">
+
+<details><summary>Legenda</summary>
+
+```
+The week in club culture, 21 Dec – 27 Dec. Sound on.
+
+1. Fatboy Slim takes over a Porto beach
+2. Adam Beyer to end Drumcode Radio after 16 years
+3. Del Campo opens Lee Foss's Repopulate Mars year
+4. Saunderson, Craig, DJ Minx honour Juan Atkins
+5. Berlin drug tests find NEP sold as mephedrone
+
+@realadambeyer
+
+Every story in full → hardmag.pt (link in bio)
+
+#fatboyslim #porto #bigbeat #beachparty #portugal #techno
+```
+</details>
+
+Verificado: reel online (17.7 MB), cover online, caption ok (416 chars) · narration: 7 lines · Instagram accepted the reel · [ver no Instagram](https://www.instagram.com/hardmag.news/)
+
 ### domingo, 27/12, 08:51 · Notícias PT · 📤 publicado
 **Solomun pairs Christmas mix with message on AI** (news)
 
@@ -231,20 +231,4 @@ B: Club
 </details>
 
 Verificado: caption ok (514 chars, 6 hashtags, 0 mentions) · 1 slide(s) online · story online · website article ok · Instagram accepted the post · Instagram accepted the story · [ver no Instagram](https://www.instagram.com/hardmag.news/)
-
-### sexta, 25/12, 22:17 · Noite · ⏭️ pulado
-**(no post: nothing cleared the bar, and today already has a poll)** (news)
-
-> Erro: nothing cleared the bar, and today already has a poll
-
-
-
-<details><summary>Legenda</summary>
-
-```
-
-```
-</details>
-
-Verificado: –
 

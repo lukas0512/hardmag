@@ -6773,7 +6773,7 @@
     "day": "2026-12-27",
     "slot": "pt-week",
     "at": "2026-12-27T10:55:00.000Z",
-    "status": "ready",
+    "status": "posted",
     "preparedAt": "2026-12-27T08:14:49.469Z",
     "headline": "The week in club culture, 21 Dec – 27 Dec",
     "kind": "reel",
@@ -6838,6 +6838,8 @@
     "previewMsgId": 917,
     "previewFor": "2026-12-27T08:14:49.469Z",
     "previewAt": "2026-12-27T08:15:23.410Z",
-    "board": "new"
+    "board": "new",
+    "igMediaId": "18106595219384437",
+    "publishedAt": "2026-12-27T11:06:17.485Z"
   }
 ]
