@@ -6518,7 +6518,7 @@
     "day": "2026-12-27",
     "slot": "pt-artists",
     "at": "2026-12-27T15:09:00.000Z",
-    "status": "ready",
+    "status": "posted",
     "preparedAt": "2026-12-27T07:32:51.656Z",
     "headline": "Vinyl or USB: does it matter on the pista?",
     "kind": "poll",
@@ -6578,7 +6578,9 @@
     "previewFor": "2026-12-27T07:32:51.656Z",
     "previewAt": "2026-12-27T07:33:30.612Z",
     "board": "new",
-    "refreshTried": "2026-12-27T10:25:46.785Z"
+    "refreshTried": "2026-12-27T10:25:46.785Z",
+    "igMediaId": "17938081176182356",
+    "publishedAt": "2026-12-27T15:25:31.187Z"
   },
   {
     "key": "2026-12-27-pt-week",

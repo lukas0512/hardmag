@@ -1,33 +1,10 @@
 # HARDMAG: fila de posts
 
-Atualizado domingo, 27/12, 15:15 (hora de Lisboa). Cada post é escrito, revisado pelo editor-chefe, renderizado e testado na API do Instagram até 2 dias antes do horário. No horário, só é publicado.
+Atualizado domingo, 27/12, 15:25 (hora de Lisboa). Cada post é escrito, revisado pelo editor-chefe, renderizado e testado na API do Instagram até 2 dias antes do horário. No horário, só é publicado.
 
-**Prontos:** 3 · **Horários ainda sem post (próximas 24 h):** segunda, 28/12, 08:39 Notícias PT, segunda, 28/12, 12:10 Almoço, segunda, 28/12, 15:19 Artistas, segunda, 28/12, 17:59 undefined, segunda, 28/12, 19:49 Cena, segunda, 28/12, 22:50 Noite
+**Prontos:** 2 · **Horários ainda sem post (próximas 24 h):** segunda, 28/12, 08:39 Notícias PT, segunda, 28/12, 12:10 Almoço, segunda, 28/12, 15:19 Artistas, segunda, 28/12, 17:59 undefined, segunda, 28/12, 19:49 Cena, segunda, 28/12, 22:50 Noite
 
 ## Próximos
-### domingo, 27/12, 15:09 · Artistas · ✅ pronto
-**Vinyl or USB: does it matter on the pista?** (poll)
-
-<img src="https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-12-27/2026-12-27-poll-vinyl-vs-usb-1.jpg" width="260">
-
-<details><summary>Legenda</summary>
-
-```
-Most club booths are built around CDJs and USB sticks now. Promoters still bill "all-vinyl set" as a selling point, though, and record shops keep their crates full of fresh 12"s.
-
-The case for vinyl: Records force you to dig, commit and mix by ear, and that care shows on the floor in the warmth and the risks taken.
-The case for USB: USB lets a DJ carry thousands of tracks, play fresh promos and edits, and read the room without hauling heavy crates through airports.
-
-A: Vinyl, always
-B: USB, no shame
-C: Only the music matters
-
-#hardmag #vinyl #vinylonly #djlife #techno #house
-```
-</details>
-
-Verificado: caption ok (581 chars, 6 hashtags, 0 mentions) · 1 slide(s) online · story online · website article ok · Instagram accepted the post · Instagram accepted the story
-
 ### domingo, 27/12, 17:40 · pt-reel · ✅ pronto
 **DJ Marfox took his name from Star Fox** (reel)
 
@@ -95,6 +72,29 @@ Verificado: caption ok (570 chars, 6 hashtags, 0 mentions) · 1 slide(s) online 
 </details>
 
 Verificado: –
+
+### domingo, 27/12, 15:09 · Artistas · 📤 publicado
+**Vinyl or USB: does it matter on the pista?** (poll)
+
+<img src="https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-12-27/2026-12-27-poll-vinyl-vs-usb-1.jpg" width="260">
+
+<details><summary>Legenda</summary>
+
+```
+Most club booths are built around CDJs and USB sticks now. Promoters still bill "all-vinyl set" as a selling point, though, and record shops keep their crates full of fresh 12"s.
+
+The case for vinyl: Records force you to dig, commit and mix by ear, and that care shows on the floor in the warmth and the risks taken.
+The case for USB: USB lets a DJ carry thousands of tracks, play fresh promos and edits, and read the room without hauling heavy crates through airports.
+
+A: Vinyl, always
+B: USB, no shame
+C: Only the music matters
+
+#hardmag #vinyl #vinylonly #djlife #techno #house
+```
+</details>
+
+Verificado: caption ok (581 chars, 6 hashtags, 0 mentions) · 1 slide(s) online · story online · website article ok · Instagram accepted the post · Instagram accepted the story · [ver no Instagram](https://www.instagram.com/hardmag.news/)
 
 ### domingo, 27/12, 12:34 · Almoço · 📤 publicado
 **DJ Marfox took his name from Star Fox** (spotlight)
@@ -235,28 +235,4 @@ Full story → hardmag.pt (link in bio)
 </details>
 
 Verificado: reel online (12.0 MB), cover online, caption ok (653 chars) · narration: 6 lines · Instagram accepted the reel · [ver no Instagram](https://www.instagram.com/hardmag.news/)
-
-### sábado, 26/12, 14:49 · Artistas · 📤 publicado
-**Hannah Laing brings the doof home to Dundee** (spotlight)
-
-<img src="https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-12-26/2026-12-26-hannah-laing-brings-the-doof-home-to-dundee-1.jpg" width="260"> <img src="https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-12-26/2026-12-26-hannah-laing-brings-the-doof-home-to-dundee-2.jpg" width="130"> <img src="https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-12-26/2026-12-26-hannah-laing-brings-the-doof-home-to-dundee-3.jpg" width="130"> <img src="https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-12-26/2026-12-26-hannah-laing-brings-the-doof-home-to-dundee-4.jpg" width="130"> <img src="https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-12-26/2026-12-26-hannah-laing-brings-the-doof-home-to-dundee-5.jpg" width="130">
-
-<details><summary>Legenda</summary>
-
-```
-Ten years as a dental nurse, then one Creamfields set changed everything.
-
-@hannahlaingdj, the Dundee DJ behind the bouncy hard house sound she calls doof, went full-time in 2022. Since then she's had a Platinum top 10 with Good Love and launched her own festival, Doof in the Park, which drew around 15,000 people to her hometown.
-
-Our take: Dundee shows what one local DJ with a festival can do; Portuguese promoters should study the model, not just book the headliner.
-
-Full story → hardmag.pt (link in bio)
-
-📸 KeyKing666, CC BY-SA 4.0, via Wikimedia Commons
-
-#hardhouse #hannahlaing #bounce #trance #doof #dundee
-```
-</details>
-
-Verificado: caption ok (617 chars, 6 hashtags, 1 mentions) · 5 slide(s) online · video online · story online · website article ok · Instagram accepted the post (with motion cover) · Instagram accepted the story · [ver no Instagram](https://www.instagram.com/hardmag.news/)
 
