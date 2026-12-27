@@ -1,8 +1,8 @@
 # HARDMAG: fila de posts
 
-Atualizado domingo, 27/12, 12:46 (hora de Lisboa). Cada post é escrito, revisado pelo editor-chefe, renderizado e testado na API do Instagram até 2 dias antes do horário. No horário, só é publicado.
+Atualizado domingo, 27/12, 14:51 (hora de Lisboa). Cada post é escrito, revisado pelo editor-chefe, renderizado e testado na API do Instagram até 2 dias antes do horário. No horário, só é publicado.
 
-**Prontos:** 2 · **Horários ainda sem post (próximas 24 h):** domingo, 27/12, 17:40 undefined, domingo, 27/12, 22:46 Noite, segunda, 28/12, 08:39 Notícias PT, segunda, 28/12, 12:10 Almoço, segunda, 28/12, 15:19 Artistas, segunda, 28/12, 17:59 undefined, segunda, 28/12, 19:49 Cena, segunda, 28/12, 22:50 Noite
+**Prontos:** 3 · **Horários ainda sem post (próximas 24 h):** domingo, 27/12, 22:46 Noite, segunda, 28/12, 08:39 Notícias PT, segunda, 28/12, 12:10 Almoço, segunda, 28/12, 15:19 Artistas, segunda, 28/12, 17:59 undefined, segunda, 28/12, 19:49 Cena, segunda, 28/12, 22:50 Noite
 
 ## Próximos
 ### domingo, 27/12, 15:09 · Artistas · ✅ pronto
@@ -27,6 +27,32 @@ C: Only the music matters
 </details>
 
 Verificado: caption ok (581 chars, 6 hashtags, 0 mentions) · 1 slide(s) online · story online · website article ok · Instagram accepted the post · Instagram accepted the story
+
+### domingo, 27/12, 17:40 · pt-reel · ✅ pronto
+**DJ Marfox took his name from Star Fox** (reel)
+
+<img src="https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-12-27/2026-12-27-dj-marfox-took-his-name-from-star-fox-reel.jpg" width="260">
+
+<details><summary>Legenda</summary>
+
+```
+The story in 25 seconds, sound on.
+
+The Lisbon DJ who pioneered batida named himself after a Nintendo character.
+
+@djmarfox, born Marlon Silva in Lisbon to parents from São Tomé e Príncipe, took "Marl" from his first name and joined it to Star Fox, the character he played as a teenager.
+
+Our take: Fitting that batida's pioneer named himself after a teenage video game: his early tracks were made in his bedroom too.
+
+Full story → hardmag.pt (link in bio)
+
+📸 DJ Marfox, CC BY-SA 4.0, via Wikimedia Commons
+
+#djmarfox #batida #principediscos #lisbon #kuduro #clubculture
+```
+</details>
+
+Verificado: reel online (11.5 MB), cover online, caption ok (571 chars) · narration: 6 lines · Instagram accepted the reel
 
 ### domingo, 27/12, 19:45 · Cena · ✅ pronto
 **When do you actually arrive at the club?** (poll)
