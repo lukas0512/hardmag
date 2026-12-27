@@ -1,36 +1,10 @@
 # HARDMAG: fila de posts
 
-Atualizado domingo, 27/12, 15:25 (hora de Lisboa). Cada post é escrito, revisado pelo editor-chefe, renderizado e testado na API do Instagram até 2 dias antes do horário. No horário, só é publicado.
+Atualizado domingo, 27/12, 17:46 (hora de Lisboa). Cada post é escrito, revisado pelo editor-chefe, renderizado e testado na API do Instagram até 2 dias antes do horário. No horário, só é publicado.
 
-**Prontos:** 2 · **Horários ainda sem post (próximas 24 h):** segunda, 28/12, 08:39 Notícias PT, segunda, 28/12, 12:10 Almoço, segunda, 28/12, 15:19 Artistas, segunda, 28/12, 17:59 undefined, segunda, 28/12, 19:49 Cena, segunda, 28/12, 22:50 Noite
+**Prontos:** 1 · **Horários ainda sem post (próximas 24 h):** segunda, 28/12, 08:39 Notícias PT, segunda, 28/12, 12:10 Almoço, segunda, 28/12, 15:19 Artistas, segunda, 28/12, 17:59 undefined, segunda, 28/12, 19:49 Cena, segunda, 28/12, 22:50 Noite
 
 ## Próximos
-### domingo, 27/12, 17:40 · pt-reel · ✅ pronto
-**DJ Marfox took his name from Star Fox** (reel)
-
-<img src="https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-12-27/2026-12-27-dj-marfox-took-his-name-from-star-fox-reel.jpg" width="260">
-
-<details><summary>Legenda</summary>
-
-```
-The story in 25 seconds, sound on.
-
-The Lisbon DJ who pioneered batida named himself after a Nintendo character.
-
-@djmarfox, born Marlon Silva in Lisbon to parents from São Tomé e Príncipe, took "Marl" from his first name and joined it to Star Fox, the character he played as a teenager.
-
-Our take: Fitting that batida's pioneer named himself after a teenage video game: his early tracks were made in his bedroom too.
-
-Full story → hardmag.pt (link in bio)
-
-📸 DJ Marfox, CC BY-SA 4.0, via Wikimedia Commons
-
-#djmarfox #batida #principediscos #lisbon #kuduro #clubculture
-```
-</details>
-
-Verificado: reel online (11.5 MB), cover online, caption ok (571 chars) · narration: 6 lines · Instagram accepted the reel
-
 ### domingo, 27/12, 19:45 · Cena · ✅ pronto
 **When do you actually arrive at the club?** (poll)
 
@@ -72,6 +46,32 @@ Verificado: caption ok (570 chars, 6 hashtags, 0 mentions) · 1 slide(s) online 
 </details>
 
 Verificado: –
+
+### domingo, 27/12, 17:40 · pt-reel · 📤 publicado
+**DJ Marfox took his name from Star Fox** (reel)
+
+<img src="https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-12-27/2026-12-27-dj-marfox-took-his-name-from-star-fox-reel.jpg" width="260">
+
+<details><summary>Legenda</summary>
+
+```
+The story in 25 seconds, sound on.
+
+The Lisbon DJ who pioneered batida named himself after a Nintendo character.
+
+@djmarfox, born Marlon Silva in Lisbon to parents from São Tomé e Príncipe, took "Marl" from his first name and joined it to Star Fox, the character he played as a teenager.
+
+Our take: Fitting that batida's pioneer named himself after a teenage video game: his early tracks were made in his bedroom too.
+
+Full story → hardmag.pt (link in bio)
+
+📸 DJ Marfox, CC BY-SA 4.0, via Wikimedia Commons
+
+#djmarfox #batida #principediscos #lisbon #kuduro #clubculture
+```
+</details>
+
+Verificado: reel online (11.5 MB), cover online, caption ok (571 chars) · narration: 6 lines · Instagram accepted the reel · [ver no Instagram](https://www.instagram.com/hardmag.news/)
 
 ### domingo, 27/12, 15:09 · Artistas · 📤 publicado
 **Vinyl or USB: does it matter on the pista?** (poll)
@@ -209,30 +209,4 @@ Full story → hardmag.pt (link in bio)
 </details>
 
 Verificado: caption ok (558 chars, 6 hashtags, 1 mentions) · 5 slide(s) online · video online · story online · website article ok · Instagram accepted the post (with motion cover) · Instagram accepted the story · [ver no Instagram](https://www.instagram.com/hardmag.news/)
-
-### sábado, 26/12, 17:52 · pt-reel · 📤 publicado
-**Hannah Laing brings the doof home to Dundee** (reel)
-
-<img src="https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-12-26/2026-12-26-hannah-laing-brings-the-doof-home-to-dundee-reel.jpg" width="260">
-
-<details><summary>Legenda</summary>
-
-```
-The story in 30 seconds, sound on.
-
-Ten years as a dental nurse, then one Creamfields set changed everything.
-
-@hannahlaingdj, the Dundee DJ behind the bouncy hard house sound she calls doof, went full-time in 2022. Since then she's had a Platinum top 10 with Good Love and launched her own festival, Doof in the Park, which drew around 15,000 people to her hometown.
-
-Our take: Dundee shows what one local DJ with a festival can do; Portuguese promoters should study the model, not just book the headliner.
-
-Full story → hardmag.pt (link in bio)
-
-📸 KeyKing666, CC BY-SA 4.0, via Wikimedia Commons
-
-#hardhouse #hannahlaing #bounce #trance #doof #dundee
-```
-</details>
-
-Verificado: reel online (12.0 MB), cover online, caption ok (653 chars) · narration: 6 lines · Instagram accepted the reel · [ver no Instagram](https://www.instagram.com/hardmag.news/)
 

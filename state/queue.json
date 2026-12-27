@@ -6729,7 +6729,7 @@
     "day": "2026-12-27",
     "slot": "pt-reel",
     "at": "2026-12-27T17:40:00.000Z",
-    "status": "ready",
+    "status": "posted",
     "preparedAt": "2026-12-27T14:51:21.389Z",
     "headline": "DJ Marfox took his name from Star Fox",
     "kind": "reel",
@@ -6813,7 +6813,9 @@
     "previewMsgId": 922,
     "previewFor": "2026-12-27T14:51:21.389Z",
     "previewAt": "2026-12-27T14:51:53.226Z",
-    "board": "new"
+    "board": "new",
+    "igMediaId": "18024514622971673",
+    "publishedAt": "2026-12-27T17:46:10.238Z"
   },
   {
     "key": "2026-12-27-pt-night",
