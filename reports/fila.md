@@ -1,11 +1,30 @@
 # HARDMAG: fila de posts
 
-Atualizado domingo, 27/12, 17:46 (hora de Lisboa). Cada post é escrito, revisado pelo editor-chefe, renderizado e testado na API do Instagram até 2 dias antes do horário. No horário, só é publicado.
+Atualizado domingo, 27/12, 19:45 (hora de Lisboa). Cada post é escrito, revisado pelo editor-chefe, renderizado e testado na API do Instagram até 2 dias antes do horário. No horário, só é publicado.
 
-**Prontos:** 1 · **Horários ainda sem post (próximas 24 h):** segunda, 28/12, 08:39 Notícias PT, segunda, 28/12, 12:10 Almoço, segunda, 28/12, 15:19 Artistas, segunda, 28/12, 17:59 undefined, segunda, 28/12, 19:49 Cena, segunda, 28/12, 22:50 Noite
+**Prontos:** 0 · **Horários ainda sem post (próximas 24 h):** segunda, 28/12, 08:39 Notícias PT, segunda, 28/12, 12:10 Almoço, segunda, 28/12, 15:19 Artistas, segunda, 28/12, 17:59 undefined, segunda, 28/12, 19:49 Cena, segunda, 28/12, 22:50 Noite
 
 ## Próximos
-### domingo, 27/12, 19:45 · Cena · ✅ pronto
+_Nada na fila agora._
+
+## Recentes
+### domingo, 27/12, 22:46 · Noite · ⏭️ pulado
+**(no post: nothing cleared the bar, and today already has a poll)** (news)
+
+> Erro: nothing cleared the bar, and today already has a poll
+
+
+
+<details><summary>Legenda</summary>
+
+```
+
+```
+</details>
+
+Verificado: –
+
+### domingo, 27/12, 19:45 · Cena · 📤 publicado
 **When do you actually arrive at the club?** (poll)
 
 <img src="https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-12-27/2026-12-27-poll-best-time-to-arrive-1.jpg" width="260">
@@ -27,25 +46,7 @@ D: After sunrise
 ```
 </details>
 
-Verificado: caption ok (570 chars, 6 hashtags, 0 mentions) · 1 slide(s) online · story online · website article ok · Instagram accepted the post · Instagram accepted the story
-
-
-## Recentes
-### domingo, 27/12, 22:46 · Noite · ⏭️ pulado
-**(no post: nothing cleared the bar, and today already has a poll)** (news)
-
-> Erro: nothing cleared the bar, and today already has a poll
-
-
-
-<details><summary>Legenda</summary>
-
-```
-
-```
-</details>
-
-Verificado: –
+Verificado: caption ok (570 chars, 6 hashtags, 0 mentions) · 1 slide(s) online · story online · website article ok · Instagram accepted the post · Instagram accepted the story · [ver no Instagram](https://www.instagram.com/hardmag.news/)
 
 ### domingo, 27/12, 17:40 · pt-reel · 📤 publicado
 **DJ Marfox took his name from Star Fox** (reel)
@@ -185,28 +186,4 @@ Verificado: caption ok (440 chars, 5 hashtags, 1 mentions) · 2 slide(s) online 
 </details>
 
 Verificado: –
-
-### sábado, 26/12, 19:51 · Cena · 📤 publicado
-**DJ Marfox pioneered Lisbon's ghetto sound** (spotlight)
-
-<img src="https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-12-26/2026-12-26-dj-marfox-pioneered-lisbons-ghetto-sound-1.jpg" width="260"> <img src="https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-12-26/2026-12-26-dj-marfox-pioneered-lisbons-ghetto-sound-2.jpg" width="130"> <img src="https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-12-26/2026-12-26-dj-marfox-pioneered-lisbons-ghetto-sound-3.jpg" width="130"> <img src="https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-12-26/2026-12-26-dj-marfox-pioneered-lisbons-ghetto-sound-4.jpg" width="130"> <img src="https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-12-26/2026-12-26-dj-marfox-pioneered-lisbons-ghetto-sound-5.jpg" width="130">
-
-<details><summary>Legenda</summary>
-
-```
-@djmarfox is credited with pioneering batida, the ghetto sound of Lisbon.
-
-Born Marlon Silva in Lisbon in 1988, he co-founded the DJs do Guetto crew in 2005. By 2014 he was playing MoMA PS1, and Rolling Stone named him one of its '10 New Artists You Need to Know'.
-
-Our take: Every Lisbon pista that slips batida into house and techno owes Marfox a debt, so book him instead of just name-checking him.
-
-Full story → hardmag.pt (link in bio)
-
-📸 DJ Marfox, CC BY-SA 4.0, via Wikimedia Commons
-
-#djmarfox #batida #principediscos #lisbon #kuduro #afroportuguese
-```
-</details>
-
-Verificado: caption ok (558 chars, 6 hashtags, 1 mentions) · 5 slide(s) online · video online · story online · website article ok · Instagram accepted the post (with motion cover) · Instagram accepted the story · [ver no Instagram](https://www.instagram.com/hardmag.news/)
 

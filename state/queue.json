@@ -6663,7 +6663,7 @@
     "day": "2026-12-27",
     "slot": "pt-scene",
     "at": "2026-12-27T19:45:00.000Z",
-    "status": "ready",
+    "status": "posted",
     "preparedAt": "2026-12-27T11:46:32.479Z",
     "headline": "When do you actually arrive at the club?",
     "kind": "poll",
@@ -6722,7 +6722,9 @@
     "previewMsgId": 919,
     "previewFor": "2026-12-27T11:46:32.479Z",
     "previewAt": "2026-12-27T11:47:12.322Z",
-    "board": "new"
+    "board": "new",
+    "igMediaId": "17962777386292658",
+    "publishedAt": "2026-12-27T19:45:34.606Z"
   },
   {
     "key": "2026-12-27-pt-reel",

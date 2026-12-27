@@ -1,7 +1,5 @@
 {
   "seen": {
-    "a70194a49009": "2026-12-06T19:41:26.292Z",
-    "b00cb2310d2c": "2026-12-06T19:41:26.292Z",
     "29836c8aa56e": "2026-12-06T23:03:23.246Z",
     "3e96aba942a7": "2026-12-06T23:03:23.246Z",
     "81aa7b86ffff": "2026-12-07T01:22:40.680Z",
@@ -3280,6 +3278,16 @@
       "slug": "2026-12-27-dj-marfox-took-his-name-from-star-fox",
       "at": "2026-12-27T17:46:10.238Z",
       "igMediaId": "18024514622971673"
+    },
+    {
+      "id": "poll-2026-12-27",
+      "url": "https://hardmag.pt/news/2026-12-27-poll-best-time-to-arrive/",
+      "title": "When do you actually arrive at the club?",
+      "headline": "When do you actually arrive at the club?",
+      "source": "HARDMAG",
+      "slug": "2026-12-27-poll-best-time-to-arrive",
+      "at": "2026-12-27T19:45:34.606Z",
+      "igMediaId": "17962777386292658"
     }
   ]
 }
