@@ -1,34 +1,10 @@
 # HARDMAG: fila de posts
 
-Atualizado domingo, 27/12, 11:46 (hora de Lisboa). Cada post é escrito, revisado pelo editor-chefe, renderizado e testado na API do Instagram até 2 dias antes do horário. No horário, só é publicado.
+Atualizado domingo, 27/12, 12:46 (hora de Lisboa). Cada post é escrito, revisado pelo editor-chefe, renderizado e testado na API do Instagram até 2 dias antes do horário. No horário, só é publicado.
 
-**Prontos:** 3 · **Horários ainda sem post (próximas 24 h):** domingo, 27/12, 17:40 undefined, domingo, 27/12, 22:46 Noite, segunda, 28/12, 08:39 Notícias PT, segunda, 28/12, 12:10 Almoço, segunda, 28/12, 15:19 Artistas, segunda, 28/12, 17:59 undefined, segunda, 28/12, 19:49 Cena, segunda, 28/12, 22:50 Noite
+**Prontos:** 2 · **Horários ainda sem post (próximas 24 h):** domingo, 27/12, 17:40 undefined, domingo, 27/12, 22:46 Noite, segunda, 28/12, 08:39 Notícias PT, segunda, 28/12, 12:10 Almoço, segunda, 28/12, 15:19 Artistas, segunda, 28/12, 17:59 undefined, segunda, 28/12, 19:49 Cena, segunda, 28/12, 22:50 Noite
 
 ## Próximos
-### domingo, 27/12, 12:34 · Almoço · ✅ pronto
-**DJ Marfox took his name from Star Fox** (spotlight)
-
-<img src="https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-12-27/2026-12-27-dj-marfox-took-his-name-from-star-fox-1.jpg" width="260"> <img src="https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-12-27/2026-12-27-dj-marfox-took-his-name-from-star-fox-2.jpg" width="130"> <img src="https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-12-27/2026-12-27-dj-marfox-took-his-name-from-star-fox-3.jpg" width="130"> <img src="https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-12-27/2026-12-27-dj-marfox-took-his-name-from-star-fox-4.jpg" width="130"> <img src="https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-12-27/2026-12-27-dj-marfox-took-his-name-from-star-fox-5.jpg" width="130">
-
-<details><summary>Legenda</summary>
-
-```
-The Lisbon DJ who pioneered batida named himself after a Nintendo character.
-
-@djmarfox, born Marlon Silva in Lisbon to parents from São Tomé e Príncipe, took "Marl" from his first name and joined it to Star Fox, the character he played as a teenager.
-
-Our take: Fitting that batida's pioneer named himself after a teenage video game: his early tracks were made in his bedroom too.
-
-Full story → hardmag.pt (link in bio)
-
-📸 DJ Marfox, CC BY-SA 4.0, via Wikimedia Commons
-
-#djmarfox #batida #principediscos #lisbon #kuduro #clubculture
-```
-</details>
-
-Verificado: caption ok (535 chars, 6 hashtags, 1 mentions) · 5 slide(s) online · video online · story online · website article ok · Instagram accepted the post (with motion cover) · Instagram accepted the story
-
 ### domingo, 27/12, 15:09 · Artistas · ✅ pronto
 **Vinyl or USB: does it matter on the pista?** (poll)
 
@@ -78,6 +54,30 @@ Verificado: caption ok (570 chars, 6 hashtags, 0 mentions) · 1 slide(s) online 
 
 
 ## Recentes
+### domingo, 27/12, 12:34 · Almoço · 📤 publicado
+**DJ Marfox took his name from Star Fox** (spotlight)
+
+<img src="https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-12-27/2026-12-27-dj-marfox-took-his-name-from-star-fox-1.jpg" width="260"> <img src="https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-12-27/2026-12-27-dj-marfox-took-his-name-from-star-fox-2.jpg" width="130"> <img src="https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-12-27/2026-12-27-dj-marfox-took-his-name-from-star-fox-3.jpg" width="130"> <img src="https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-12-27/2026-12-27-dj-marfox-took-his-name-from-star-fox-4.jpg" width="130"> <img src="https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-12-27/2026-12-27-dj-marfox-took-his-name-from-star-fox-5.jpg" width="130">
+
+<details><summary>Legenda</summary>
+
+```
+The Lisbon DJ who pioneered batida named himself after a Nintendo character.
+
+@djmarfox, born Marlon Silva in Lisbon to parents from São Tomé e Príncipe, took "Marl" from his first name and joined it to Star Fox, the character he played as a teenager.
+
+Our take: Fitting that batida's pioneer named himself after a teenage video game: his early tracks were made in his bedroom too.
+
+Full story → hardmag.pt (link in bio)
+
+📸 DJ Marfox, CC BY-SA 4.0, via Wikimedia Commons
+
+#djmarfox #batida #principediscos #lisbon #kuduro #clubculture
+```
+</details>
+
+Verificado: caption ok (535 chars, 6 hashtags, 1 mentions) · 5 slide(s) online · video online · story online · website article ok · Instagram accepted the post (with motion cover) · Instagram accepted the story · [ver no Instagram](https://www.instagram.com/hardmag.news/)
+
 ### domingo, 27/12, 10:55 · pt-week · 📤 publicado
 **The week in club culture, 21 Dec – 27 Dec** (reel)
 
@@ -233,26 +233,4 @@ Verificado: caption ok (617 chars, 6 hashtags, 1 mentions) · 5 slide(s) online 
 </details>
 
 Verificado: –
-
-### sábado, 26/12, 08:32 · Notícias PT · 📤 publicado
-**Festival or club: where's the better night?** (poll)
-
-<img src="https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-12-26/2026-12-26-poll-festival-or-club-1.jpg" width="260">
-
-<details><summary>Legenda</summary>
-
-```
-Portuguese summers run on festivals like Neopop in Viana do Castelo, and the rest of the year belongs to the clubs. The same artists often play both, in very different rooms.
-
-The case for festival: Big stages bring lineups no single club can afford, plus open air, sunsets and three days straight with your whole crew.
-The case for club: A dark room, a proper system and one DJ playing six hours tell a story no short festival slot can.
-
-A: Festival
-B: Club
-
-#hardmag #techno #house #clubculture #festival #lisboa
-```
-</details>
-
-Verificado: caption ok (514 chars, 6 hashtags, 0 mentions) · 1 slide(s) online · story online · website article ok · Instagram accepted the post · Instagram accepted the story · [ver no Instagram](https://www.instagram.com/hardmag.news/)
 
