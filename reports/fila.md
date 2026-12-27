@@ -1,8 +1,8 @@
 # HARDMAG: fila de posts
 
-Atualizado domingo, 27/12, 04:51 (hora de Lisboa). Cada post é escrito, revisado pelo editor-chefe, renderizado e testado na API do Instagram até 2 dias antes do horário. No horário, só é publicado.
+Atualizado domingo, 27/12, 07:33 (hora de Lisboa). Cada post é escrito, revisado pelo editor-chefe, renderizado e testado na API do Instagram até 2 dias antes do horário. No horário, só é publicado.
 
-**Prontos:** 2 · **Horários ainda sem post (próximas 24 h):** domingo, 27/12, 10:55 undefined, domingo, 27/12, 15:09 Artistas, domingo, 27/12, 17:40 undefined, domingo, 27/12, 19:45 Cena, domingo, 27/12, 22:46 Noite, segunda, 28/12, 08:39 Notícias PT, segunda, 28/12, 12:10 Almoço, segunda, 28/12, 15:19 Artistas, segunda, 28/12, 17:59 undefined, segunda, 28/12, 19:49 Cena, segunda, 28/12, 22:50 Noite
+**Prontos:** 3 · **Horários ainda sem post (próximas 24 h):** domingo, 27/12, 10:55 undefined, domingo, 27/12, 17:40 undefined, domingo, 27/12, 19:45 Cena, domingo, 27/12, 22:46 Noite, segunda, 28/12, 08:39 Notícias PT, segunda, 28/12, 12:10 Almoço, segunda, 28/12, 15:19 Artistas, segunda, 28/12, 17:59 undefined, segunda, 28/12, 19:49 Cena, segunda, 28/12, 22:50 Noite
 
 ## Próximos
 ### domingo, 27/12, 08:51 · Notícias PT · ✅ pronto
@@ -52,6 +52,29 @@ Full story → hardmag.pt (link in bio)
 </details>
 
 Verificado: caption ok (535 chars, 6 hashtags, 1 mentions) · 5 slide(s) online · video online · story online · website article ok · Instagram accepted the post (with motion cover) · Instagram accepted the story
+
+### domingo, 27/12, 15:09 · Artistas · ✅ pronto
+**Vinyl or USB: does it matter on the pista?** (poll)
+
+<img src="https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-12-27/2026-12-27-poll-vinyl-vs-usb-1.jpg" width="260">
+
+<details><summary>Legenda</summary>
+
+```
+Most club booths are built around CDJs and USB sticks now. Promoters still bill "all-vinyl set" as a selling point, though, and record shops keep their crates full of fresh 12"s.
+
+The case for vinyl: Records force you to dig, commit and mix by ear, and that care shows on the floor in the warmth and the risks taken.
+The case for USB: USB lets a DJ carry thousands of tracks, play fresh promos and edits, and read the room without hauling heavy crates through airports.
+
+A: Vinyl, always
+B: USB, no shame
+C: Only the music matters
+
+#hardmag #vinyl #vinylonly #djlife #techno #house
+```
+</details>
+
+Verificado: caption ok (581 chars, 6 hashtags, 0 mentions) · 1 slide(s) online · story online · website article ok · Instagram accepted the post · Instagram accepted the story
 
 
 ## Recentes

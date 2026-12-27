@@ -6794,5 +6794,67 @@
     "previewFor": "2026-12-27T04:50:19.156Z",
     "previewAt": "2026-12-27T04:51:42.101Z",
     "board": "new"
+  },
+  {
+    "key": "2026-12-27-pt-artists",
+    "day": "2026-12-27",
+    "slot": "pt-artists",
+    "at": "2026-12-27T15:09:00.000Z",
+    "status": "ready",
+    "preparedAt": "2026-12-27T07:32:51.656Z",
+    "headline": "Vinyl or USB: does it matter on the pista?",
+    "kind": "poll",
+    "urls": [
+      "https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-12-27/2026-12-27-poll-vinyl-vs-usb-1.jpg"
+    ],
+    "storyUrl": "https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-12-27/2026-12-27-poll-vinyl-vs-usb-story.jpg",
+    "caption": "Most club booths are built around CDJs and USB sticks now. Promoters still bill \"all-vinyl set\" as a selling point, though, and record shops keep their crates full of fresh 12\"s.\n\nThe case for vinyl: Records force you to dig, commit and mix by ear, and that care shows on the floor in the warmth and the risks taken.\nThe case for USB: USB lets a DJ carry thousands of tracks, play fresh promos and edits, and read the room without hauling heavy crates through airports.\n\nA: Vinyl, always\nB: USB, no shame\nC: Only the music matters\n\n#hardmag #vinyl #vinylonly #djlife #techno #house",
+    "handles": [],
+    "article": {
+      "slug": "2026-12-27-poll-vinyl-vs-usb",
+      "kicker": "COMMUNITY POLL",
+      "headline": "Vinyl or USB: does it matter on the pista?",
+      "highlight": [],
+      "standfirst": "Most club booths are built around CDJs and USB sticks now. Promoters still bill \"all-vinyl set\" as a selling point, though, and record shops keep their crates full of fresh 12\"s.\n\nThe case for vinyl: Records force you to dig, commit and mix by ear, and that care shows on the floor in the warmth and the risks taken.\nThe case for USB: USB lets a DJ carry thousands of tracks, play fresh promos and edits, and read the room without hauling heavy crates through airports.",
+      "body": [
+        "Most club booths are built around CDJs and USB sticks now. Promoters still bill \"all-vinyl set\" as a selling point, though, and record shops keep their crates full of fresh 12\"s.\n\nThe case for vinyl: Records force you to dig, commit and mix by ear, and that care shows on the floor in the warmth and the risks taken.\nThe case for USB: USB lets a DJ carry thousands of tracks, play fresh promos and edits, and read the room without hauling heavy crates through airports.",
+        "A: Vinyl, always",
+        "B: USB, no shame",
+        "C: Only the music matters"
+      ],
+      "source": "HARDMAG",
+      "sourceUrl": "https://www.instagram.com/hardmag.news/",
+      "hashtags": [
+        "#hardmag",
+        "#vinyl",
+        "#vinylonly",
+        "#djlife",
+        "#techno",
+        "#house",
+        "#lisboa",
+        "#porto",
+        "#clubculture",
+        "#djing"
+      ],
+      "issue": 177,
+      "beat": "pt",
+      "slot": "poll"
+    },
+    "posted": {
+      "id": "poll-2026-12-27",
+      "url": "https://hardmag.pt/news/2026-12-27-poll-vinyl-vs-usb/",
+      "title": "Vinyl or USB: does it matter on the pista?",
+      "headline": "Vinyl or USB: does it matter on the pista?",
+      "source": "HARDMAG",
+      "slug": "2026-12-27-poll-vinyl-vs-usb"
+    },
+    "checks": [
+      "caption ok (581 chars, 6 hashtags, 0 mentions)",
+      "1 slide(s) online",
+      "story online",
+      "website article ok",
+      "Instagram accepted the post",
+      "Instagram accepted the story"
+    ]
   }
 ]
