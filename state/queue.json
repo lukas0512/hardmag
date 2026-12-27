@@ -6622,5 +6622,79 @@
     "igMediaId": "18463415668127755",
     "publishedAt": "2026-12-26T18:06:03.202Z",
     "permalink": "https://www.instagram.com/reel/Dha9K2NBnnq/"
+  },
+  {
+    "key": "2026-12-27-pt-news",
+    "day": "2026-12-27",
+    "slot": "pt-news",
+    "at": "2026-12-27T08:51:00.000Z",
+    "status": "ready",
+    "preparedAt": "2026-12-27T01:13:01.115Z",
+    "headline": "Solomun pairs Christmas mix with message on AI",
+    "kind": "news",
+    "urls": [
+      "https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-12-27/2026-12-27-solomun-pairs-christmas-mix-with-message-on-ai-1.jpg",
+      "https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-12-27/2026-12-27-solomun-pairs-christmas-mix-with-message-on-ai-2.jpg"
+    ],
+    "videoUrl": "https://cdn.jsdelivr.net/gh/lukas0512/hardmag@media/media/2026-12-27/2026-12-27-solomun-pairs-christmas-mix-with-message-on-ai-1.mp4",
+    "storyUrl": "https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-12-27/2026-12-27-solomun-pairs-christmas-mix-with-message-on-ai-story.jpg",
+    "caption": "Machines can make music now. Solomun says they'll never feel a room let go.\n\nHe shared his annual 'Christmas in Bed 2026' mix with a year-end message on AI in music: \"They will never be fragile. We are.\"\n\nOur take: The argument that the dancefloor stays human carries weight from someone who fills dancefloors.\n\nFull story → hardmag.pt (link in bio)\n\nSource and photo: @electronicgroove\n\n#solomun #housemusic #christmasinbed #aimusic #djmix",
+    "handles": [],
+    "article": {
+      "slug": "2026-12-27-solomun-pairs-christmas-mix-with-message-on-ai",
+      "kicker": "MIX",
+      "headline": "Solomun pairs Christmas mix with message on AI",
+      "highlight": [
+        "Solomun"
+      ],
+      "standfirst": "Solomun's annual 'Christmas in Bed 2026' mix came with a note on AI: machines make music but can't stand beside you on a dancefloor.",
+      "body": [
+        "Solomun has shared his annual holiday session, 'Christmas in Bed 2026'. This year it arrived with a year-end message about the rise of artificial intelligence in music.",
+        "The note looks back to two older warnings. One is a Sting song about human fragility, released nearly four decades ago. The other is Charlie Chaplin's 1940 speech, which called for humanity over machinery.",
+        "Then Solomun brings it to the club. \"Now, machines can write our words, paint our pictures, even make our music. But they will never stand next to you on a dancefloor. They will never feel a room let go. They will never be fragile. We are. And that is exactly what makes us human,\" he wrote.",
+        "He closed by asking people to \"see the fragility in each other, and handle it with care\", then wished everyone \"Peace to all of you. Merry Christmas and a happy new year!\"",
+        "The message lands as AI becomes a live question for anyone making music. Solomun's point is simple: whatever software can produce, the moment a crowd lets go together belongs to people.",
+        "'Christmas in Bed' is a yearly tradition for Solomun, and the 2026 edition is out now."
+      ],
+      "source": "Electronic Groove",
+      "sourceUrl": "https://electronicgroove.com/solomun-shares-his-annual-christmas-in-bed-mix/",
+      "image": "https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-12-27/2026-12-27-solomun-pairs-christmas-mix-with-message-on-ai-photo1.webp",
+      "hashtags": [
+        "solomun",
+        "housemusic",
+        "christmasinbed",
+        "aimusic",
+        "djmix"
+      ],
+      "issue": 175,
+      "points": [],
+      "beat": "club",
+      "heat": 4,
+      "quality": {
+        "interest": 6,
+        "accuracy": 10,
+        "hook": 7
+      },
+      "slot": "pt-news"
+    },
+    "posted": {
+      "id": "e8cb33a8ee4a",
+      "url": "https://electronicgroove.com/solomun-shares-his-annual-christmas-in-bed-mix/",
+      "title": "Solomun shares his annual ‘Christmas in Bed’ mix",
+      "headline": "Solomun pairs Christmas mix with message on AI",
+      "source": "Electronic Groove",
+      "slug": "2026-12-27-solomun-pairs-christmas-mix-with-message-on-ai"
+    },
+    "storyAt": "2026-12-26T14:00:41.000Z",
+    "photoOf": "Solomun (the source's own photo for this story, file names Solomun)",
+    "checks": [
+      "caption ok (440 chars, 5 hashtags, 1 mentions)",
+      "2 slide(s) online",
+      "video online",
+      "story online",
+      "website article ok",
+      "Instagram accepted the post (with motion cover)",
+      "Instagram accepted the story"
+    ]
   }
 ]

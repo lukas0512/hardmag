@@ -1,11 +1,34 @@
 # HARDMAG: fila de posts
 
-Atualizado sábado, 26/12, 20:07 (hora de Lisboa). Cada post é escrito, revisado pelo editor-chefe, renderizado e testado na API do Instagram até 2 dias antes do horário. No horário, só é publicado.
+Atualizado domingo, 27/12, 01:13 (hora de Lisboa). Cada post é escrito, revisado pelo editor-chefe, renderizado e testado na API do Instagram até 2 dias antes do horário. No horário, só é publicado.
 
-**Prontos:** 0 · **Horários ainda sem post (próximas 24 h):** domingo, 27/12, 08:51 Notícias PT, domingo, 27/12, 10:55 undefined, domingo, 27/12, 12:34 Almoço, domingo, 27/12, 15:09 Artistas, domingo, 27/12, 17:40 undefined, domingo, 27/12, 19:45 Cena, domingo, 27/12, 22:46 Noite
+**Prontos:** 1 · **Horários ainda sem post (próximas 24 h):** domingo, 27/12, 10:55 undefined, domingo, 27/12, 12:34 Almoço, domingo, 27/12, 15:09 Artistas, domingo, 27/12, 17:40 undefined, domingo, 27/12, 19:45 Cena, domingo, 27/12, 22:46 Noite, segunda, 28/12, 08:39 Notícias PT, segunda, 28/12, 12:10 Almoço, segunda, 28/12, 15:19 Artistas, segunda, 28/12, 17:59 undefined, segunda, 28/12, 19:49 Cena, segunda, 28/12, 22:50 Noite
 
 ## Próximos
-_Nada na fila agora._
+### domingo, 27/12, 08:51 · Notícias PT · ✅ pronto
+**Solomun pairs Christmas mix with message on AI** (news)
+
+<img src="https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-12-27/2026-12-27-solomun-pairs-christmas-mix-with-message-on-ai-1.jpg" width="260"> <img src="https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-12-27/2026-12-27-solomun-pairs-christmas-mix-with-message-on-ai-2.jpg" width="130">
+
+<details><summary>Legenda</summary>
+
+```
+Machines can make music now. Solomun says they'll never feel a room let go.
+
+He shared his annual 'Christmas in Bed 2026' mix with a year-end message on AI in music: "They will never be fragile. We are."
+
+Our take: The argument that the dancefloor stays human carries weight from someone who fills dancefloors.
+
+Full story → hardmag.pt (link in bio)
+
+Source and photo: @electronicgroove
+
+#solomun #housemusic #christmasinbed #aimusic #djmix
+```
+</details>
+
+Verificado: caption ok (440 chars, 5 hashtags, 1 mentions) · 2 slide(s) online · video online · story online · website article ok · Instagram accepted the post (with motion cover) · Instagram accepted the story
+
 
 ## Recentes
 ### sábado, 26/12, 22:11 · Noite · ⏭️ pulado
