@@ -1,8 +1,8 @@
 # HARDMAG: fila de posts
 
-Atualizado domingo, 27/12, 01:13 (hora de Lisboa). Cada post é escrito, revisado pelo editor-chefe, renderizado e testado na API do Instagram até 2 dias antes do horário. No horário, só é publicado.
+Atualizado domingo, 27/12, 04:51 (hora de Lisboa). Cada post é escrito, revisado pelo editor-chefe, renderizado e testado na API do Instagram até 2 dias antes do horário. No horário, só é publicado.
 
-**Prontos:** 1 · **Horários ainda sem post (próximas 24 h):** domingo, 27/12, 10:55 undefined, domingo, 27/12, 12:34 Almoço, domingo, 27/12, 15:09 Artistas, domingo, 27/12, 17:40 undefined, domingo, 27/12, 19:45 Cena, domingo, 27/12, 22:46 Noite, segunda, 28/12, 08:39 Notícias PT, segunda, 28/12, 12:10 Almoço, segunda, 28/12, 15:19 Artistas, segunda, 28/12, 17:59 undefined, segunda, 28/12, 19:49 Cena, segunda, 28/12, 22:50 Noite
+**Prontos:** 2 · **Horários ainda sem post (próximas 24 h):** domingo, 27/12, 10:55 undefined, domingo, 27/12, 15:09 Artistas, domingo, 27/12, 17:40 undefined, domingo, 27/12, 19:45 Cena, domingo, 27/12, 22:46 Noite, segunda, 28/12, 08:39 Notícias PT, segunda, 28/12, 12:10 Almoço, segunda, 28/12, 15:19 Artistas, segunda, 28/12, 17:59 undefined, segunda, 28/12, 19:49 Cena, segunda, 28/12, 22:50 Noite
 
 ## Próximos
 ### domingo, 27/12, 08:51 · Notícias PT · ✅ pronto
@@ -28,6 +28,30 @@ Source and photo: @electronicgroove
 </details>
 
 Verificado: caption ok (440 chars, 5 hashtags, 1 mentions) · 2 slide(s) online · video online · story online · website article ok · Instagram accepted the post (with motion cover) · Instagram accepted the story
+
+### domingo, 27/12, 12:34 · Almoço · ✅ pronto
+**DJ Marfox took his name from Star Fox** (spotlight)
+
+<img src="https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-12-27/2026-12-27-dj-marfox-took-his-name-from-star-fox-1.jpg" width="260"> <img src="https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-12-27/2026-12-27-dj-marfox-took-his-name-from-star-fox-2.jpg" width="130"> <img src="https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-12-27/2026-12-27-dj-marfox-took-his-name-from-star-fox-3.jpg" width="130"> <img src="https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-12-27/2026-12-27-dj-marfox-took-his-name-from-star-fox-4.jpg" width="130"> <img src="https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-12-27/2026-12-27-dj-marfox-took-his-name-from-star-fox-5.jpg" width="130">
+
+<details><summary>Legenda</summary>
+
+```
+The Lisbon DJ who pioneered batida named himself after a Nintendo character.
+
+@djmarfox, born Marlon Silva in Lisbon to parents from São Tomé e Príncipe, took "Marl" from his first name and joined it to Star Fox, the character he played as a teenager.
+
+Our take: Fitting that batida's pioneer named himself after a teenage video game: his early tracks were made in his bedroom too.
+
+Full story → hardmag.pt (link in bio)
+
+📸 DJ Marfox, CC BY-SA 4.0, via Wikimedia Commons
+
+#djmarfox #batida #principediscos #lisbon #kuduro #clubculture
+```
+</details>
+
+Verificado: caption ok (535 chars, 6 hashtags, 1 mentions) · 5 slide(s) online · video online · story online · website article ok · Instagram accepted the post (with motion cover) · Instagram accepted the story
 
 
 ## Recentes

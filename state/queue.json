@@ -6701,5 +6701,94 @@
     "previewAt": "2026-12-27T01:14:24.715Z",
     "board": "new",
     "refreshTried": "2026-12-27T04:05:41.047Z"
+  },
+  {
+    "key": "2026-12-27-pt-midday",
+    "day": "2026-12-27",
+    "slot": "pt-midday",
+    "at": "2026-12-27T12:34:00.000Z",
+    "status": "ready",
+    "preparedAt": "2026-12-27T04:50:19.156Z",
+    "headline": "DJ Marfox took his name from Star Fox",
+    "kind": "spotlight",
+    "urls": [
+      "https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-12-27/2026-12-27-dj-marfox-took-his-name-from-star-fox-1.jpg",
+      "https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-12-27/2026-12-27-dj-marfox-took-his-name-from-star-fox-2.jpg",
+      "https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-12-27/2026-12-27-dj-marfox-took-his-name-from-star-fox-3.jpg",
+      "https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-12-27/2026-12-27-dj-marfox-took-his-name-from-star-fox-4.jpg",
+      "https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-12-27/2026-12-27-dj-marfox-took-his-name-from-star-fox-5.jpg"
+    ],
+    "videoUrl": "https://cdn.jsdelivr.net/gh/lukas0512/hardmag@media/media/2026-12-27/2026-12-27-dj-marfox-took-his-name-from-star-fox-1.mp4",
+    "storyUrl": "https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-12-27/2026-12-27-dj-marfox-took-his-name-from-star-fox-story.jpg",
+    "caption": "The Lisbon DJ who pioneered batida named himself after a Nintendo character.\n\n@djmarfox, born Marlon Silva in Lisbon to parents from São Tomé e Príncipe, took \"Marl\" from his first name and joined it to Star Fox, the character he played as a teenager.\n\nOur take: Fitting that batida's pioneer named himself after a teenage video game: his early tracks were made in his bedroom too.\n\nFull story → hardmag.pt (link in bio)\n\n📸 DJ Marfox, CC BY-SA 4.0, via Wikimedia Commons\n\n#djmarfox #batida #principediscos #lisbon #kuduro #clubculture",
+    "handles": [
+      "djmarfox"
+    ],
+    "article": {
+      "slug": "2026-12-27-dj-marfox-took-his-name-from-star-fox",
+      "kicker": "DID YOU KNOW",
+      "headline": "DJ Marfox took his name from Star Fox",
+      "highlight": [
+        "DJ Marfox"
+      ],
+      "standfirst": "DJ Marfox, born Marlon Silva in Lisbon in 1988, joined 'Marl' to Star Fox, the Nintendo character he played as a teenager.",
+      "body": [
+        "DJ Marfox, born Marlon Silva in Lisbon in 1988, joined 'Marl' to Star Fox, the Nintendo character he played as a teenager.",
+        "He has played as DJ Marfox since 2002 and pioneered batida, Lisbon's 'ghetto sound' mixing kuduro, kizomba, funaná and tarraxinha with house and techno."
+      ],
+      "source": "HARDMAG",
+      "sourceUrl": "https://www.instagram.com/djmarfox/",
+      "image": "https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-12-27/2026-12-27-dj-marfox-took-his-name-from-star-fox-wiki.jpg",
+      "hashtags": [
+        "djmarfox",
+        "batida",
+        "principediscos",
+        "lisbon",
+        "kuduro",
+        "clubculture"
+      ],
+      "issue": 176,
+      "points": [
+        {
+          "title": "37 tracks on eMule",
+          "text": "In 2005 he founded DJs do Guetto with DJ Pausas and DJ Fofuxo. Their 37-track 2006 eMule compilation, later reissued by Príncipe, is seen as the sound's founding release."
+        },
+        {
+          "title": "Warp, 2015",
+          "text": "Warp released Cargaa 1 on 7 April 2015, with Marfox at the centre of its Lisbon line-up."
+        },
+        {
+          "title": "New York, 2014",
+          "text": "On 30 August 2014 he played MoMA PS1's Warm Up series in New York. He also played Red Bull Music Academy in the city that year."
+        }
+      ],
+      "beat": "pt",
+      "heat": 7,
+      "quality": {
+        "interest": 7,
+        "accuracy": 9,
+        "hook": 8
+      },
+      "slot": "pt-midday"
+    },
+    "posted": {
+      "id": "dyk-djmarfox-2026-12-27",
+      "url": "https://www.instagram.com/djmarfox/",
+      "title": "DJ Marfox took his name from Star Fox",
+      "headline": "DJ Marfox took his name from Star Fox",
+      "source": "HARDMAG",
+      "slug": "2026-12-27-dj-marfox-took-his-name-from-star-fox"
+    },
+    "featured": "DJ Marfox",
+    "photoOf": "DJ Marfox (their own photo: their Wikipedia page)",
+    "checks": [
+      "caption ok (535 chars, 6 hashtags, 1 mentions)",
+      "5 slide(s) online",
+      "video online",
+      "story online",
+      "website article ok",
+      "Instagram accepted the post (with motion cover)",
+      "Instagram accepted the story"
+    ]
   }
 ]
