@@ -27,16 +27,43 @@ trap 'warn "⚠️ HARDMAG: a tarefa que prepara os guias ($job, $where) falhou.
 # The queue changes on GitHub all day: bring it in, put ours on top, and try again if somebody pushed meanwhile.
 send() {
   for n in 1 2 3 4; do
-    if git pull -q --rebase --autostash && git push -q; then return 0; fi
+    # From the second try on, where both sides changed the same lines ours stays (as in post.yml).
+    if git pull -q --rebase --autostash $([ $n -gt 1 ] && echo "-X theirs") && git push -q; then return 0; fi
+    git rebase --abort 2>/dev/null || true
     sleep 8
   done
   return 1
 }
-git pull -q --rebase --autostash
+# Starting point: the project as it is on GitHub. HARDMAG_CLONE=1 (set in the VPS's systemd units) says that this
+# folder is a clone only these jobs write to: whatever an earlier run left half done is put aside in
+# ../leftovers/ and the clone goes back to GitHub's version. Without it (a Mac, where people work in the folder)
+# nothing is ever thrown away. On 26 December 2026 one run left two state files changed, the next pull ended in a
+# merge conflict, and from then on every run died here: two days without stories and no "This week".
+bring_in() {
+  if [ "$HARDMAG_CLONE" != 1 ]; then git pull -q --rebase --autostash || return 1; return 0; fi
+  if [ -z "$(git status --porcelain --untracked-files=no)" ] && git pull -q --rebase; then return 0; fi
+  local keep="../leftovers/$(date -u +%Y%m%dT%H%M%SZ)"
+  mkdir -p "$keep"
+  git status --short > "$keep/status.txt" || true
+  git diff HEAD > "$keep/changes.patch" 2>/dev/null || true
+  git rebase --abort 2>/dev/null || true
+  git merge --abort 2>/dev/null || true
+  git fetch -q origin main || return 1
+  git format-patch -q -o "$keep" origin/main..HEAD >/dev/null 2>&1 || true
+  git checkout -q -f -B main origin/main && git reset -q --hard origin/main || return 1
+  echo "the clone was not clean: back to GitHub's version (what was there is in $keep)"
+  ls -1d ../leftovers/*/ 2>/dev/null | sort | head -n -15 | xargs -r rm -rf # the last 15 are enough
+}
+bring_in
+# New dependencies since the last install (only in the clone: elsewhere that is the owner's business).
+if [ "$HARDMAG_CLONE" = 1 ] && [ package-lock.json -nt node_modules/.package-lock.json ]; then
+  npm ci --no-audit --no-fund --cache ../.npm-cache
+  npx playwright install chromium
+fi
 if [ "$job" = "today" ]; then
   day=$(TZ=Europe/Lisbon date +%F)
   GITHUB_TOKEN=$(gh auth token) MEDIA_REPO=lukas0512/hardmag IG_ACCESS_TOKEN= IG_USER_ID= node src/today.ts --day $day
-  for f in state/queue.json reports/fila.md state/shotgun-handles.json; do if [ -e "$f" ]; then git add "$f"; fi; done
+  for f in state/queue.json reports/fila.md state/shotgun-handles.json state/handles-pending.json state/identities.json; do if [ -e "$f" ]; then git add "$f"; fi; done
   git commit -q -m "queue: $day-pt-today (prepared on the $where)" || true
   send
   echo "done: $day-pt-today"
@@ -89,7 +116,7 @@ echo "preparing $fmt $city for $day $slot"
 # --guide-only: the guide replaces whatever is queued in that slot, and if Shotgun can't be read
 # the slot is left untouched (the next run tries again).
 GITHUB_TOKEN=$(gh auth token) MEDIA_REPO=lukas0512/hardmag IG_ACCESS_TOKEN= IG_USER_ID= node src/run.ts --slot $slot --prepare $day --format $fmt ${city:+--city $city} --guide-only
-for f in state/queue.json state/state.json state/articles.json reports/fila.md state/shotgun-handles.json state/handles-pending.json state/photos.json; do if [ -e "$f" ]; then git add "$f"; fi; done
+for f in state/queue.json state/state.json state/articles.json reports/fila.md state/shotgun-handles.json state/handles-pending.json state/identities.json state/photos.json; do if [ -e "$f" ]; then git add "$f"; fi; done
 git commit -q -m "queue: $day-$slot (prepared on the $where)" || true
 send
 echo "done: $day-$slot"

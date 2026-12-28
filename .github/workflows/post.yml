@@ -9,9 +9,9 @@ name: HARDMAG — post
 #      spotlight) gets one re-check for something fresher.
 #   4. when there's nothing to prepare: the hourly breaking-news radar (08:00-24:00), which posts
 #      at once only a story under 6 h old that the editor rates 9/10 or more.
-# Slots (UTC = Lisbon winter time, ±20 min per day): pt-news 08:50, pt-midday 12:15, pt-artists 15:00, pt-reel 17:40, pt-scene 19:45, pt-night 22:30,
-# and pt-week on Sundays at 10:40. pt-reel and pt-week are narrated reels (src/reel-slot.ts): the day's strongest
-# story and the week's five, retold with the photos their own posts went out with.
+# Slots (UTC = Lisbon winter time, ±20 min per day): pt-news 08:50, pt-midday 12:15, pt-artists 15:00, pt-reel 17:40, pt-scene 19:45, pt-reel2 21:05, pt-night 22:30,
+# and pt-week on Sundays at 10:40. pt-reel, pt-reel2 and pt-week are narrated reels (src/reel-slot.ts): the day's two
+# strongest stories and the week's five, retold with the photos their own posts went out with.
 # GitHub's cron is best effort (it can skip hours), so the backup trigger also calls this with auto=true.
 
 on:
@@ -28,7 +28,7 @@ on:
         type: boolean
         default: false
       slot:
-        description: "Direct mode: post this slot now (pt-news, pt-midday, pt-artists, pt-scene, pt-night; pt-reel and pt-week only render)"
+        description: "Direct mode: post this slot now (pt-news, pt-midday, pt-artists, pt-scene, pt-night; pt-reel, pt-reel2 and pt-week only render)"
         default: ""
       count:
         description: "Direct mode: posts in this run"
@@ -98,17 +98,19 @@ jobs:
       # The reel slots need the voices (src/voice.ts), kept between runs and installed only for them:
       # the storyteller (a Python environment and its models, about 5 GB) and the plain voice it falls back to (400 MB).
       - name: Voices for the reels (cached)
-        if: steps.plan.outputs.prepare_slot == 'pt-reel' || steps.plan.outputs.prepare_slot == 'pt-week' || inputs.slot == 'pt-reel' || inputs.slot == 'pt-week'
+        if: contains(fromJSON('["pt-reel","pt-reel2","pt-week"]'), steps.plan.outputs.prepare_slot) || contains(fromJSON('["pt-reel","pt-reel2","pt-week"]'), inputs.slot)
         uses: actions/cache@v4
         with:
           path: |
             ~/.cache/hardmag-tts
             ~/.cache/hardmag-voice2
             ~/.cache/huggingface
-          key: hardmag-voices-kokoro-1.2.1-chatterbox-0.1.7-depth-1
-          restore-keys: hardmag-voices-kokoro-1.2.1-chatterbox-0.1.7
+          # A new key whenever the way it is installed changes: a saved cache is never written again. "own-python":
+          # uv's Python is kept inside the folder (without it the saved environment pointed at nothing, and the
+          # reels of 26 and 27 December 2026 went out with the plain voice).
+          key: hardmag-voices-kokoro-1.2.1-chatterbox-0.1.7-own-python-1
       - name: uv (sets up the storyteller's Python)
-        if: steps.plan.outputs.prepare_slot == 'pt-reel' || steps.plan.outputs.prepare_slot == 'pt-week' || inputs.slot == 'pt-reel' || inputs.slot == 'pt-week'
+        if: contains(fromJSON('["pt-reel","pt-reel2","pt-week"]'), steps.plan.outputs.prepare_slot) || contains(fromJSON('["pt-reel","pt-reel2","pt-week"]'), inputs.slot)
         run: pipx install uv || pip install --user uv
       - name: Prepare the next slot
         if: steps.plan.outputs.prepare_slot != ''
@@ -138,7 +140,7 @@ jobs:
       - name: Save state
         if: always()
         run: |
-          for f in state/state.json state/articles.json state/queue.json reports/fila.md state/handles-pending.json state/performance.json state/spotlight.json state/polls.json state/poll-ideas.json state/photos.json state/scout.json state/radar.json state/shotgun-handles.json state/telegram.json reports/desempenho.md; do [ -e "$f" ] && git add "$f"; done
+          for f in state/state.json state/articles.json state/queue.json reports/fila.md state/handles-pending.json state/identities.json state/performance.json state/spotlight.json state/polls.json state/poll-ideas.json state/photos.json state/scout.json state/radar.json state/shotgun-handles.json state/telegram.json reports/desempenho.md; do [ -e "$f" ] && git add "$f"; done
           git diff --cached --quiet || git commit -m "state: $(date -u +%FT%TZ)"
           # Push whatever is still only here: this commit, and any earlier one of this run whose push didn't go through.
           git fetch -q origin main

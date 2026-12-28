@@ -1,5 +1,5 @@
 {
-  "_note": "Artist Spotlight roster: original posts about mid-level artists who are likely to reshare. Handles verified on instagram.com. Add artists here (name, handle, lane). photo: \"wiki\" = free photo on their own Wikipedia page; or {\"file\": \"name.jpg in photos/\", \"credit\": \"Photographer\"} for a photo we got permission to use. No photo = no spotlight. curiosity: extra (bigger) artists for the \"Did you know?\" format; roster artists with a photo are used too.",
+  "_note": "Artist Spotlight roster: original posts about mid-level artists who are likely to reshare. Handles verified on instagram.com. Add artists here (name, handle, lane). photo: \"wiki\" = free photo on their own Wikipedia page; or {\"file\": \"name.jpg in photos/\", \"credit\": \"Photographer\"} for a photo we got permission to use. No photo = no spotlight. curiosity: bigger house and techno names, used by both formats once the Portuguese ones have had their turn. An artist rests 60 days between posts, whichever the format (src/spotlight.ts).",
   "artists": [
     {
       "name": "Shlømo",
@@ -221,7 +221,12 @@
       "name": "Lilly Palmer",
       "handle": "lilly_palmerdj",
       "lane": "bouncy peak techno",
-      "wiki": "en:Lilly Palmer"
+      "wiki": "en:Lilly Palmer",
+      "photo": "wiki",
+      "focus": {
+        "x": 0.5,
+        "y": 0.33
+      }
     },
     {
       "name": "Kettama",
@@ -258,6 +263,39 @@
       "name": "DJ Gigola",
       "handle": "dj_gigola",
       "lane": "bouncy trance techno"
+    },
+    {
+      "name": "Padre Guilherme",
+      "handle": "padre.guilherme",
+      "lane": "Lisbon / Portugal, techno",
+      "wiki": "en:Guilherme Peixoto",
+      "photo": "wiki",
+      "focus": {
+        "x": 0.52,
+        "y": 0.7,
+        "zoom": 1.4
+      }
+    },
+    {
+      "name": "Buraka Som Sistema",
+      "handle": "burakaofficial",
+      "lane": "Lisbon / Portugal, kuduro and club",
+      "wiki": "en:Buraka Som Sistema",
+      "photo": "wiki"
+    },
+    {
+      "name": "DJ Vibe",
+      "handle": "djvibeofficial",
+      "lane": "Lisbon / Portugal, house",
+      "wiki": "pt:DJ Vibe",
+      "photo": "wiki"
+    },
+    {
+      "name": "Rui da Silva",
+      "handle": "ruidasilva",
+      "lane": "Lisbon / Portugal, house",
+      "wiki": "en:Rui da Silva (DJ)",
+      "photo": "wiki"
     }
   ],
   "featured": {
@@ -361,6 +399,454 @@
       "name": "DJ Tennis",
       "handle": "djtennis",
       "lane": "house",
+      "photo": "wiki"
+    },
+    {
+      "name": "Louie Vega",
+      "handle": "louievega",
+      "lane": "house",
+      "wiki": "en:Little Louie Vega",
+      "photo": "wiki"
+    },
+    {
+      "name": "Kevin Saunderson",
+      "handle": "kevinsaunderson",
+      "lane": "techno",
+      "wiki": "en:Kevin Saunderson",
+      "photo": "wiki"
+    },
+    {
+      "name": "Todd Terry",
+      "handle": "djtoddterry",
+      "lane": "house",
+      "wiki": "en:Todd Terry",
+      "photo": "wiki",
+      "focus": {
+        "x": 0.5,
+        "y": 0.36
+      }
+    },
+    {
+      "name": "Carl Craig",
+      "handle": "carlcraignet",
+      "lane": "techno",
+      "wiki": "en:Carl Craig",
+      "photo": "wiki"
+    },
+    {
+      "name": "Honey Dijon",
+      "handle": "honeydijon",
+      "lane": "house",
+      "wiki": "en:Honey Dijon",
+      "photo": "wiki"
+    },
+    {
+      "name": "The Blessed Madonna",
+      "handle": "theblessedmadonna",
+      "lane": "house",
+      "wiki": "en:The Blessed Madonna",
+      "photo": "wiki"
+    },
+    {
+      "name": "DVS1",
+      "handle": "dvs1hush",
+      "lane": "techno",
+      "wiki": "en:DVS1",
+      "photo": "wiki"
+    },
+    {
+      "name": "Green Velvet",
+      "handle": "officialgreenvelvet",
+      "lane": "house",
+      "wiki": "en:Green Velvet",
+      "photo": "wiki",
+      "focus": {
+        "x": 0.42,
+        "y": 0.2
+      }
+    },
+    {
+      "name": "Ellen Allien",
+      "handle": "ellen.allien",
+      "lane": "techno",
+      "wiki": "en:Ellen Allien",
+      "photo": "wiki"
+    },
+    {
+      "name": "Four Tet",
+      "handle": "fourtetkieran",
+      "lane": "house",
+      "wiki": "en:Four Tet",
+      "photo": "wiki"
+    },
+    {
+      "name": "Surgeon",
+      "handle": "tony_surgeon",
+      "lane": "techno",
+      "wiki": "en:Surgeon (musician)",
+      "photo": "wiki"
+    },
+    {
+      "name": "Floating Points",
+      "handle": "floatingpoints",
+      "lane": "house",
+      "wiki": "en:Floating Points",
+      "photo": "wiki"
+    },
+    {
+      "name": "Maceo Plex",
+      "handle": "maceoplex",
+      "lane": "techno",
+      "wiki": "en:Maceo Plex",
+      "photo": "wiki",
+      "focus": {
+        "x": 0.33,
+        "y": 0.28
+      }
+    },
+    {
+      "name": "Claude VonStroke",
+      "handle": "vonstroke",
+      "lane": "house",
+      "wiki": "en:Claude VonStroke",
+      "photo": "wiki"
+    },
+    {
+      "name": "Reinier Zonneveld",
+      "handle": "reinierzonneveld",
+      "lane": "techno",
+      "wiki": "en:Reinier Zonneveld",
+      "photo": "wiki"
+    },
+    {
+      "name": "Chris Lake",
+      "handle": "chrislake",
+      "lane": "house",
+      "wiki": "en:Chris Lake",
+      "photo": "wiki"
+    },
+    {
+      "name": "Stephan Bodzin",
+      "handle": "stephanbodzin",
+      "lane": "techno",
+      "wiki": "en:Stephan Bodzin",
+      "photo": "wiki"
+    },
+    {
+      "name": "Gesaffelstein",
+      "handle": "gesaffelsteinmusic",
+      "lane": "techno",
+      "wiki": "en:Gesaffelstein",
+      "photo": "wiki"
+    },
+    {
+      "name": "Patrick Topping",
+      "handle": "patricktopping",
+      "lane": "house",
+      "wiki": "en:Patrick Topping",
+      "photo": "wiki"
+    },
+    {
+      "name": "Speedy J",
+      "handle": "speedyj_jochempaap",
+      "lane": "techno",
+      "wiki": "en:Speedy J",
+      "photo": "wiki"
+    },
+    {
+      "name": "Eats Everything",
+      "handle": "eatseverything",
+      "lane": "house",
+      "wiki": "en:Eats Everything",
+      "photo": "wiki"
+    },
+    {
+      "name": "Luke Slater",
+      "handle": "lukeslater_planetary",
+      "lane": "techno",
+      "wiki": "en:Luke Slater",
+      "photo": "wiki"
+    },
+    {
+      "name": "DJ Koze",
+      "handle": "djkozeofficial",
+      "lane": "house",
+      "wiki": "en:DJ Koze",
+      "photo": "wiki"
+    },
+    {
+      "name": "Len Faki",
+      "handle": "len_faki",
+      "lane": "techno",
+      "wiki": "en:Len Faki",
+      "photo": "wiki"
+    },
+    {
+      "name": "Boris Brejcha",
+      "handle": "borisbrejcha",
+      "lane": "house",
+      "wiki": "en:Boris Brejcha",
+      "photo": "wiki"
+    },
+    {
+      "name": "Boys Noize",
+      "handle": "boysnoize",
+      "lane": "techno",
+      "wiki": "en:Boys Noize",
+      "photo": "wiki"
+    },
+    {
+      "name": "Paul Kalkbrenner",
+      "handle": "iampaulkalkbrenner",
+      "lane": "house",
+      "wiki": "en:Paul Kalkbrenner",
+      "photo": "wiki"
+    },
+    {
+      "name": "Modeselektor",
+      "handle": "modeselektor_berlin",
+      "lane": "techno",
+      "wiki": "en:Modeselektor",
+      "photo": "wiki"
+    },
+    {
+      "name": "Loco Dice",
+      "handle": "locodice",
+      "lane": "house",
+      "wiki": "en:Loco Dice",
+      "photo": "wiki"
+    },
+    {
+      "name": "Apparat",
+      "handle": "apparat3000",
+      "lane": "techno",
+      "wiki": "en:Apparat (musician)",
+      "photo": "wiki"
+    },
+    {
+      "name": "Marco Carola",
+      "handle": "marcocarola",
+      "lane": "house",
+      "wiki": "en:Marco Carola",
+      "photo": "wiki"
+    },
+    {
+      "name": "Monika Kruse",
+      "handle": "monikakrusedj",
+      "lane": "techno",
+      "wiki": "en:Monika Kruse",
+      "photo": "wiki"
+    },
+    {
+      "name": "Basement Jaxx",
+      "handle": "basement_jaxx",
+      "lane": "house",
+      "wiki": "en:Basement Jaxx",
+      "photo": "wiki"
+    },
+    {
+      "name": "Kobosil",
+      "handle": "kobosil",
+      "lane": "techno",
+      "wiki": "en:Kobosil",
+      "photo": "wiki"
+    },
+    {
+      "name": "Purple Disco Machine",
+      "handle": "purple_disco_machine",
+      "lane": "house",
+      "wiki": "en:Purple Disco Machine",
+      "photo": "wiki"
+    },
+    {
+      "name": "Klangkuenstler",
+      "handle": "klangkuenstler",
+      "lane": "techno",
+      "wiki": "en:Klangkuenstler",
+      "photo": "wiki"
+    },
+    {
+      "name": "Vintage Culture",
+      "handle": "vintageculture",
+      "lane": "house",
+      "wiki": "en:Vintage Culture",
+      "photo": "wiki"
+    },
+    {
+      "name": "DJ Hell",
+      "handle": "djhellofficial",
+      "lane": "techno",
+      "wiki": "en:DJ Hell",
+      "photo": "wiki"
+    },
+    {
+      "name": "Nicole Moudaber",
+      "handle": "nicolemoudaber",
+      "lane": "house",
+      "wiki": "en:Nicole Moudaber",
+      "photo": "wiki"
+    },
+    {
+      "name": "Paul van Dyk",
+      "handle": "paulvandyk",
+      "lane": "techno",
+      "wiki": "en:Paul van Dyk",
+      "photo": "wiki"
+    },
+    {
+      "name": "Laurent Garnier",
+      "handle": "laurent_garnier",
+      "lane": "house",
+      "wiki": "en:Laurent Garnier",
+      "photo": "wiki"
+    },
+    {
+      "name": "Marie Davidson",
+      "handle": "mariedavidson.official",
+      "lane": "techno",
+      "wiki": "en:Marie Davidson",
+      "photo": "wiki",
+      "focus": {
+        "x": 0.35,
+        "y": 0.27
+      }
+    },
+    {
+      "name": "Danny Tenaglia",
+      "handle": "dannytenagliaofficial",
+      "lane": "house",
+      "wiki": "en:Danny Tenaglia",
+      "photo": "wiki"
+    },
+    {
+      "name": "Laidback Luke",
+      "handle": "laidbackluke",
+      "lane": "techno",
+      "wiki": "en:Laidback Luke",
+      "photo": "wiki"
+    },
+    {
+      "name": "John Summit",
+      "handle": "johnsummit",
+      "lane": "house",
+      "wiki": "en:John Summit",
+      "photo": "wiki"
+    },
+    {
+      "name": "Dom Dolla",
+      "handle": "domdolla",
+      "lane": "house",
+      "wiki": "en:Dom Dolla",
+      "photo": "wiki"
+    },
+    {
+      "name": "Satoshi Tomiie",
+      "handle": "satoshi_tomiie",
+      "lane": "house",
+      "wiki": "en:Satoshi Tomiie",
+      "photo": "wiki"
+    },
+    {
+      "name": "Kaytranada",
+      "handle": "kaytranada",
+      "lane": "house",
+      "wiki": "en:Kaytranada",
+      "photo": "wiki"
+    },
+    {
+      "name": "Fred Again",
+      "handle": "fredagainagainagainagainagain",
+      "lane": "house",
+      "wiki": "en:Fred Again",
+      "photo": "wiki"
+    },
+    {
+      "name": "Roger Sanchez",
+      "handle": "djrogersanchez",
+      "lane": "house",
+      "wiki": "en:Roger Sanchez",
+      "photo": "wiki"
+    },
+    {
+      "name": "Jeff Mills",
+      "handle": "jeff_mills_official",
+      "lane": "techno",
+      "wiki": "en:Jeff Mills",
+      "photo": "wiki"
+    },
+    {
+      "name": "Disclosure",
+      "handle": "disclosure",
+      "lane": "house",
+      "wiki": "en:Disclosure (band)",
+      "photo": "wiki"
+    },
+    {
+      "name": "Robert Hood",
+      "handle": "roberthoodfloorplan",
+      "lane": "techno",
+      "wiki": "en:Robert Hood",
+      "photo": "wiki"
+    },
+    {
+      "name": "Joseph Capriati",
+      "handle": "josephcapriati",
+      "lane": "house",
+      "wiki": "en:Joseph Capriati",
+      "photo": "wiki"
+    },
+    {
+      "name": "Chris Liebing",
+      "handle": "chris_liebing",
+      "lane": "techno",
+      "wiki": "en:Chris Liebing",
+      "photo": "wiki"
+    },
+    {
+      "name": "Vitalic",
+      "handle": "vitalicofficial",
+      "lane": "techno",
+      "wiki": "en:Vitalic",
+      "photo": "wiki"
+    },
+    {
+      "name": "Sven Väth",
+      "handle": "svenvaeth_official",
+      "lane": "house",
+      "wiki": "en:Sven Väth",
+      "photo": "wiki"
+    },
+    {
+      "name": "Pan-Pot",
+      "handle": "panpotofficial",
+      "lane": "techno",
+      "wiki": "en:Pan-Pot",
+      "photo": "wiki"
+    },
+    {
+      "name": "Miss Kittin",
+      "handle": "misskittinofficial",
+      "lane": "house",
+      "wiki": "en:Miss Kittin",
+      "photo": "wiki"
+    },
+    {
+      "name": "KI/KI",
+      "handle": "ki.slash.ki",
+      "lane": "techno",
+      "wiki": "en:KI/KI",
+      "photo": "wiki",
+      "focus": {
+        "x": 0.49,
+        "y": 0.32,
+        "zoom": 1.5
+      }
+    },
+    {
+      "name": "Felix da Housecat",
+      "handle": "felixdahousecat",
+      "lane": "house",
+      "wiki": "en:Felix da Housecat",
       "photo": "wiki"
     }
   ],

@@ -4,8 +4,9 @@
 // A post goes out at its time unless the editor dropped it on Telegram (approvals.ts): silence is a yes.
 // What happened to each post is shown back on Telegram by approvals.ts at the end of the run.
 import { spawnSync } from "node:child_process";
+import fs from "node:fs";
 import { CONFIG } from "./config.ts";
-import { loadQueue, saveQueue, expireOld, PUBLISH_WINDOW_H, tooOld, type QueueItem } from "./queue.ts";
+import { loadQueue, saveQueue, storyMentions, expireOld, PUBLISH_WINDOW_H, tooOld, type QueueItem } from "./queue.ts";
 import { awaitingApproval } from "./approvals.ts";
 import { findManualPost, manualDeadline } from "./handoff.ts";
 import { writeQueueReport } from "./queue-status.ts";
@@ -32,14 +33,18 @@ for (const i of q.filter((i) => i.status === "ready" && Date.parse(i.at) <= now 
 const due = q.filter((i) => i.status === "ready" && Date.parse(i.at) <= now && !heldForMorning(i) && !awaitingApproval(i, now)).sort((a, b) => Number(Boolean(b.asap)) - Number(Boolean(a.asap)) || Date.parse(a.at) - Date.parse(b.at))[0];
 async function publishStories(i: QueueItem): Promise<string[]> {
   const ids: string[] = [];
-  for (const v of i.storyVideos?.length ? i.storyVideos : i.storyUrl ? [i.storyUrl] : []) {
+  for (const [n, v] of (i.storyVideos?.length ? i.storyVideos : i.storyUrl ? [i.storyUrl] : []).entries()) {
     try {
-      const id = await publishStory(v);
+      const id = await publishStory(v, storyMentions(i, n));
       ids.push(id);
       console.log(`  ✓ story: ${id}`);
     } catch (e) {
       console.warn(`  story failed${i.kind === "today" ? "" : " (the post is out)"}: ${(e as Error).message.slice(0, 160)}`);
     }
+  }
+  // Instagram refused the clip: the still version goes out instead.
+  if (!ids.length && i.storyVideos?.length && i.storyUrl) {
+    await publishStory(i.storyUrl, i.handles.slice(0, 20)).then((id) => { ids.push(id); console.log(`  ✓ story (still): ${id}`); }, (e: Error) => console.warn(`  still story failed: ${e.message.slice(0, 160)}`));
   }
   return ids;
 }
@@ -65,7 +70,7 @@ async function publishNow(i: QueueItem) {
   }
   if (i.kind === "reel") {
     // The reel retells a post that already has its article on the site: only the reel itself is new.
-    const id = await publishReel(i.videoUrl!, i.caption, i.handles, i.urls[0]);
+    const id = await publishReel(i.videoUrl!, i.caption, i.handles, i.urls[0], i.slot !== "pt-week");
     markPosted(i, id);
     console.log(`  ✓ reel published on Instagram: ${id}`);
     return;
@@ -145,7 +150,7 @@ if (changed && !dry) {
     // --autostash below: files other steps changed and didn't commit (the Telegram offset, for one) used
     // to make the pull refuse, so the push never happened and the published post was only saved if the
     // run reached its last step.
-    sh("git", ["add", "state/queue.json", "reports/fila.md", "state/state.json", "state/articles.json"]);
+    sh("git", ["add", "state/queue.json", "reports/fila.md", "state/state.json", "state/articles.json", ...(fs.existsSync("state/identities.json") ? ["state/identities.json"] : [])]);
     if (spawnSync("git", ["diff", "--cached", "--quiet"]).status !== 0) {
       sh("git", ["commit", "-q", "-m", `publish: ${due?.key ?? handled?.key ?? "queue"}`]);
       for (let i = 0; i < 3; i++) if ((sh("git", ["pull", "-q", "--rebase", "--autostash", "-X", "theirs"]) || (sh("git", ["rebase", "--abort"]), false)) && sh("git", ["push", "-q"])) break;

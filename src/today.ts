@@ -9,7 +9,7 @@ import path from "node:path";
 import { BRAND, CONFIG, PATHS } from "./config.ts";
 import { writeWeek, dayLabel, shotgunDetails } from "./formats.ts";
 import { enrichNights, nightStories } from "./nights.ts";
-import { renderAnimation, STORY_BEATS } from "./video.ts";
+import { renderAnimation } from "./video.ts";
 import { closeRenderer } from "./render.ts";
 import { hostImage } from "./publish.ts";
 import { loadQueue, saveQueue, validate, type QueueItem } from "./queue.ts";
@@ -44,7 +44,7 @@ if (!w || w.events.length < MIN_PARTIES) {
 }
 const same = (a: string, b: string) => { const n = (x: string) => x.toLowerCase().replace(/[^a-z0-9]/g, ""); return !n(a) || n(b).includes(n(a)) || n(a).includes(n(b)); };
 const items: WeekItem[] = w.events.map((e) => ({ ...e, party: same(e.party, e.name) ? "" : e.party, time: /\d/.test(e.time) ? e.time : "late", day: dayLabel(e.date) }));
-enrichNights(items, w.events, await shotgunDetails(items.map((e) => e.link ?? "")));
+await enrichNights(items, w.events, await shotgunDetails(items.map((e) => e.link ?? "")));
 // Day parties first, then by start time (a 02:00 start belongs to the night before, so it sorts last).
 const order = (e: WeekItem) => `${e.daytime ? 0 : 1}${e.time < "06" ? "z" : ""}${e.time}`;
 items.sort((a, b) => order(a).localeCompare(order(b)));
@@ -55,10 +55,10 @@ const outDir = path.join(PATHS.out, slug);
 fs.mkdirSync(outDir, { recursive: true });
 const issue = loadState().posted.length || undefined;
 const pages = nightStories(slug, "Today", [[dayLabel(day), items]], issue, { line: "Tickets on Shotgun", sub: "Send it to who you're going with" });
-const videos: string[] = [];
+const videos: string[] = [], storyHandles: string[][] = [];
 for (const p of pages) {
-  const r = await renderAnimation(p.slide, outDir, p.track, STORY_BEATS);
-  if (r.video) videos.push(r.video);
+  const r = await renderAnimation(p.slide, outDir, p.sound);
+  if (r.video) { videos.push(r.video); storyHandles.push(p.handles); }
   else console.warn(`  no video for ${p.slide.name} (still: ${r.still})`);
 }
 await closeRenderer();
@@ -70,12 +70,16 @@ const summary = ["Lisbon", "Porto"].map((c) => { const xs = items.filter((e) => 
 fs.writeFileSync(path.join(outDir, "summary.txt"), summary + "\n");
 if (dry || !videos.length) process.exit(0);
 
-const storyVideos: string[] = [];
-for (const v of videos) storyVideos.push(await hostImage(v));
+const storyVideos: string[] = [], hostedHandles: string[][] = [];
+for (const [i, v] of videos.entries()) {
+  const u = await hostImage(v).catch((e) => void console.warn(`  story ${i + 1} not hosted, going on without it: ${(e as Error).message.slice(0, 120)}`));
+  if (u) { storyVideos.push(u); hostedHandles.push(storyHandles[i]); }
+}
+if (!storyVideos.length) throw new Error("none of the day's stories could be hosted");
 const headline = `Today in Lisbon & Porto, ${dayLabel(day)}`;
 const item: QueueItem = {
   key, day, slot: "pt-today", at: at.toISOString(), status: "ready", preparedAt: new Date().toISOString(),
-  headline, kind: "today", urls: [], storyVideos, caption: summary, handles: [...new Set(items.flatMap((e) => e.handles ?? []))].slice(0, 30), checks: [],
+  headline, kind: "today", urls: [], storyVideos, storyHandles: hostedHandles, caption: summary, handles: [...new Set(hostedHandles.flat())], checks: [],
   article: { slug, kicker: "TODAY", headline, highlight: [], standfirst: headline, body: summary.split("\n"), source: BRAND.name, sourceUrl: BRAND.site, hashtags: [], issue, beat: "pt", slot: "today" },
   posted: { id: `today-${day}`, url: BRAND.site, title: headline, headline, source: BRAND.name, slug },
 };
@@ -92,3 +96,5 @@ q.push(item);
 saveQueue(q);
 writeQueueReport();
 console.log(`  ${item.status === "ready" ? "✓ queued" : "✗ not queued"} for ${item.at.slice(0, 16).replace("T", " ")} UTC (${key})`);
+
+process.exit(0); // looking accounts up leaves idle keep-alive sockets behind

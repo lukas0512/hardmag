@@ -3,6 +3,8 @@
 Description=HARDMAG: the day's stories, every afternoon
 [Timer]
 OnCalendar=*-*-* 14:15
+# A second chance: when the first run queued the stories, this one sees them and stops.
+OnCalendar=*-*-* 15:45
 Persistent=true
 [Install]
 WantedBy=timers.target

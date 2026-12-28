@@ -73,7 +73,11 @@ function feedImage(it: Item): string | undefined {
 
 async function readFeed(src: Source, firstSeen: Record<string, string>): Promise<Story[]> {
   try {
-    const feed = await parser.parseURL(src.feed);
+    // A feed that answers with an error, or with a "wait a moment" page instead of XML, gets a second chance.
+    const feed = await parser.parseURL(src.feed).catch(async () => {
+      await new Promise((r) => setTimeout(r, 4000));
+      return parser.parseURL(src.feed);
+    });
     // Undated feeds list newest first: only trust the top of the list.
     const items = src.noDate ? feed.items.slice(0, 12) : feed.items;
     return items.flatMap((it) => {

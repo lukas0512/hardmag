@@ -8,6 +8,7 @@
 //   node src/guide-reel.ts out/<slug>/guide-reel.json [--out DIR] [--no-voice]
 //   (that file is written by: node src/run.ts --slot pt-midday --format week --dry)
 import fs from "node:fs";
+import { inTurn } from "./nights.ts";
 import path from "node:path";
 import { z } from "zod";
 import { PATHS } from "./config.ts";
@@ -21,7 +22,7 @@ import type { ReelScript, WeekItem } from "./templates.ts";
 
 export const GUIDE_REEL_NIGHTS = 5;
 // photo: a hosted address (queue) or a file on this machine (dry run). credit: whose photo it is.
-export type GuideNight = { date: string; day: string; time: string; city: string; venue: string; headliner: string; name: string; party?: string; genre: string; price?: string; pick: boolean; handles: string[]; photo: string; credit: string };
+export type GuideNight = { date: string; day: string; time: string; city: string; venue: string; headliner: string; name: string; party?: string; genre: string; price?: string; pick: boolean; artistHandle?: string; venueHandle?: string; handles: string[]; photo: string; credit: string };
 export type GuideReelData = { kind: "week" | "weekend"; label: string; total: number; nights: GuideNight[] };
 
 const norm = (x = "") => x.replace(/[øØ]/g, "o").toLowerCase().normalize("NFKD").replace(/[^a-z0-9]/g, "");
@@ -55,7 +56,7 @@ export async function guideNights(items: WeekItem[], details: Map<string, EventD
       if (file) [photo, credit] = [file, `${who} via Shotgun`];
     }
     if (!photo) continue;
-    out.push({ date: e.date, day: e.day, time: e.time, city: c, venue: e.venue, headliner: who, name: e.name, party: e.party || undefined, genre: e.genre, price: e.price, pick: e.pick, handles: (e.handles ?? []).slice(0, 3), photo, credit });
+    out.push({ date: e.date, day: e.day, time: e.time, city: c, venue: e.venue, headliner: who, name: e.name, party: e.party || undefined, genre: e.genre, price: e.price, pick: e.pick, handles: (e.handles ?? []).slice(0, 5), artistHandle: e.artistHandle, venueHandle: e.venueHandle, photo, credit });
   }
   const late = (n: GuideNight) => n.date + (n.time < "12" ? "z" : "") + n.time;
   return out.sort((a, b) => late(a).localeCompare(late(b)));
@@ -120,15 +121,12 @@ export async function guideReel(g: GuideReelData, o: { day: string; outDir: stri
     post: { slug, kicker: `${T} · ${g.label}`, headline: `${T} in Lisbon & Porto`, highlight: ["Lisbon", "Porto"], body: g.nights.map((n) => `${n.day} · ${n.headliner} at ${n.venue}, ${n.city}`), issue: o.issue },
     photos, clips: g.nights.map((n) => `${n.party || n.name} · ${n.venue}, ${n.city} · ${n.genre.toLowerCase()}`), outDir: o.outDir, script, voice: o.voice, label: "Guide", lead: Math.max(0, g.nights.findIndex((n) => n.pick)), // the title stands over our first pick
   });
-  // Caption: the nights of the reel, each with its own accounts (Instagram limits mentions: 12 here).
-  let mentions = 0;
-  const at = (n: GuideNight) => {
-    const hs = n.handles.filter(() => mentions++ < 12);
-    return hs.length ? ` ${hs.map((h) => `@${h}`).join(" ")}` : "";
-  };
+  // Caption: the nights of the reel, each account right after the name it belongs to (once each).
+  const said = new Set<string>();
+  const at = (h?: string) => (h && !said.has(h) && said.size < 20 ? (said.add(h), ` @${h}`) : "");
   const credits = [...new Set(g.nights.map((n) => n.credit))];
-  const caption = `${headline}: ${g.nights.length} nights to know, sound on.\n\n${g.nights.map((n) => `${n.pick ? "★ " : ""}${n.day} · ${n.headliner} @ ${n.venue}, ${n.city} · ${n.genre.toLowerCase()}${at(n)}`).join("\n")}\n\n${g.nights.some((n) => n.pick) ? "★ = our picks. " : ""}All ${g.total} nights, day by day, in the guide on our page. Tickets on Shotgun.\n\n📸 ${credits.join(" · ")}${o.hashtags?.length ? `\n\n${o.hashtags.slice(0, 6).map((t) => `#${t.replace(/^#/, "")}`).join(" ")}` : ""}`.slice(0, 2200);
-  return { ...made, caption, handles: [...new Set(g.nights.flatMap((n) => n.handles))].slice(0, 12), slug, headline };
+  const caption = `${headline}: ${g.nights.length} nights to know, sound on.\n\n${g.nights.map((n) => `${n.pick ? "★ " : ""}${n.day} · ${n.headliner}${at(n.artistHandle)} at ${n.venue}${at(n.venueHandle)}, ${n.city} · ${n.genre.toLowerCase()}`).join("\n")}\n\n${g.nights.some((n) => n.pick) ? "★ = our picks. " : ""}All ${g.total} nights, day by day, in the guide on our page. Tickets on Shotgun.\n\n📸 ${credits.join(" · ")}${o.hashtags?.length ? `\n\n${o.hashtags.slice(0, 6).map((t) => `#${t.replace(/^#/, "")}`).join(" ")}` : ""}`.slice(0, 2200);
+  return { ...made, caption, handles: inTurn(g.nights.map((n) => n.handles), 20), slug, headline };
 }
 
 /* ---------- command line ---------- */

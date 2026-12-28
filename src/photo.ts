@@ -102,13 +102,23 @@ async function overBlur(front: Buffer, width: number, full: number, height: numb
   return sharp(back).composite([{ input: faded, top: 0, left: 0 }]).png().toBuffer();
 }
 
-export async function preparePhoto(src: string): Promise<PreparedPhoto | undefined> {
+// focus: where the person is, as fractions of the photo's width and height, for a photo whose automatic crop goes
+// for the stage lights instead (looked at once by eye, state/spotlight.json). zoom: how much closer to come.
+export type Focus = { x: number; y: number; zoom?: number };
+export async function preparePhoto(src: string, focus?: Focus): Promise<PreparedPhoto | undefined> {
   try {
     const meta = await sharp(src).rotate().metadata();
-    const w = meta.autoOrient?.width ?? meta.width ?? 0, h = meta.autoOrient?.height ?? meta.height ?? 0;
+    let w = meta.autoOrient?.width ?? meta.width ?? 0, h = meta.autoOrient?.height ?? meta.height ?? 0;
     if (!w || !h) return;
     const out = outFile(src, "prepared");
-    const toned = await (await tone(src)).toBuffer();
+    let toned = await (await tone(src)).toBuffer();
+    if (focus) {
+      const k = Math.min(w / W, h / H) / (focus.zoom ?? 1), cw = Math.round(W * k), ch = Math.round(H * k);
+      // The face sits a little above the middle: the headline covers the lower half.
+      const left = Math.round(Math.max(0, Math.min(w - cw, focus.x * w - cw / 2))), top = Math.round(Math.max(0, Math.min(h - ch, focus.y * h - ch * 0.36)));
+      toned = await sharp(toned).extract({ left, top, width: cw, height: ch }).toBuffer();
+      [w, h] = [cw, ch];
+    }
     const done = async (layout: Buffer, mode: PreparedPhoto["mode"], scale: number): Promise<PreparedPhoto> => {
       const file = await finish(layout, W, H);
       fs.writeFileSync(out, file);
@@ -129,7 +139,7 @@ export async function preparePhoto(src: string): Promise<PreparedPhoto | undefin
     const height = Math.min(Math.max(Math.round(h * (W / w)), MIN_FRAMED_H), MAX_FRAMED_H);
     const scale = Math.max(W / w, height / h);
     const front = await sharp(toned)
-      .resize(W, height, { fit: "cover", position: sharp.strategy.attention, kernel: "lanczos3" })
+      .resize(W, height, { fit: "cover", position: focus ? "top" : sharp.strategy.attention, kernel: "lanczos3" })
       .sharpen(scale > 1.05 ? { sigma: Math.min(1.2, 0.5 + (scale - 1) * 0.6) } : undefined)
       .toBuffer();
     const layout = await overBlur(front, W, H, height);
@@ -141,12 +151,25 @@ export async function preparePhoto(src: string): Promise<PreparedPhoto | undefin
   }
 }
 
+// A wide cut of an upright or square photo. sharp's attention goes for bare arms, T-shirts and mixers, and the
+// "This week" cover of 28 December 2026 came out without a head. In an upright photo of a person the face is near
+// the top, so the cut never starts lower than 10% of the way down (compared by eye on 57 artists' photos).
+const LOWEST_START = 0.1;
+async function cutWide(img: Buffer, width: number, height: number): Promise<Buffer> {
+  const { width: w = 0, height: h = 0 } = await sharp(img).metadata();
+  const auto = await sharp(img).resize(width, height, { fit: "cover", position: sharp.strategy.attention, kernel: "lanczos3" }).toBuffer({ resolveWithObject: true });
+  const full = Math.round((h * width) / w);
+  const start = -(auto.info.cropOffsetTop ?? 0), highest = Math.round(LOWEST_START * full);
+  if (w / h > 1.15 || full <= height || start <= highest) return auto.data;
+  return sharp(img).resize(width, full, { fit: "fill", kernel: "lanczos3" }).extract({ left: 0, top: Math.min(highest, full - height), width, height }).toBuffer();
+}
+
 // A photo cropped to a banner (the strip across the top of a guide's cover), with the same tone and finish.
 export async function prepareBanner(src: string, width = W, height = 600, tag = "banner"): Promise<string | undefined> {
   try {
     const out = outFile(src, tag);
     const toned = await (await tone(src)).toBuffer();
-    const cropped = await sharp(toned).resize(width, height, { fit: "cover", position: sharp.strategy.attention, kernel: "lanczos3" }).toBuffer();
+    const cropped = await cutWide(toned, width, height);
     fs.writeFileSync(out, await finish(cropped, width, height));
     return out;
   } catch (e) {

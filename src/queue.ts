@@ -6,18 +6,20 @@ import path from "node:path";
 import { ROOT } from "./config.ts";
 import type { Article } from "./articles.ts";
 import type { PostedEntry } from "./state.ts";
-import { buildContainer, buildStory, buildReel } from "./publish.ts";
+import { buildContainer, buildStory, buildReel, withoutDeadMentions } from "./publish.ts";
 
 // Slot times in UTC (= Lisbon in winter). Each day gets its own random offset so posts don't land
 // at the exact same minute every day.
 // 5 posts a day (UTC = Lisbon winter time), plus the breaking-news radar.
-// Plus two reels (reel-slot.ts): pt-reel every day at the end of the afternoon (the day's strongest story,
-// narrated), and pt-week on Sunday morning (the week in club culture). 6 posts a day, 7 on Sundays.
-export const SLOT_TIMES: Record<string, string> = { "pt-news": "08:50", "pt-week": "10:40", "pt-midday": "12:15", "pt-artists": "15:00", "pt-reel": "17:40", "pt-scene": "19:45", "pt-night": "22:30" };
+// Plus the reels (reel-slot.ts): pt-reel every day at the end of the afternoon (the day's strongest story,
+// narrated), pt-reel2 in the evening (the next strongest, only when there is one), and pt-week on Sunday morning
+// (the week in club culture). Reels are what reaches people who don't follow us: in December 2026 nearly all
+// their views came from non-followers, while posts and stories were seen almost only by our 49 followers.
+export const SLOT_TIMES: Record<string, string> = { "pt-news": "08:50", "pt-week": "10:40", "pt-midday": "12:15", "pt-artists": "15:00", "pt-reel": "17:40", "pt-scene": "19:45", "pt-reel2": "21:05", "pt-night": "22:30" };
 export const SLOT_ORDER = Object.keys(SLOT_TIMES);
 // Slots that only exist on some weekdays (0 = Sunday).
 export const SLOT_DAYS: Record<string, number[]> = { "pt-week": [0] };
-export const REEL_SLOTS = ["pt-reel", "pt-week"];
+export const REEL_SLOTS = ["pt-reel", "pt-reel2", "pt-week"];
 // A reel retells posts that are already out, so it is made late: 3 h before its time, the day's posts are known.
 export const REEL_AHEAD_H = 3;
 const onDay = (slot: string, day: string) => !SLOT_DAYS[slot] || SLOT_DAYS[slot].includes(new Date(`${day}T12:00:00Z`).getUTCDay());
@@ -52,6 +54,7 @@ export type QueueItem = {
   videoUrl?: string;
   storyUrl?: string; // 9:16 story shared right after the feed post
   storyVideos?: string[]; // animated 9:16 stories (guides: one per night), shared in order after the post, instead of storyUrl
+  storyHandles?: string[][]; // who is mentioned in each of storyVideos (same order); without it, `handles`
   caption: string;
   handles: string[];
   slideHandles?: string[][]; // per-slide tags (guides: each night's artists and venue on its slide)
@@ -78,9 +81,13 @@ export type QueueItem = {
   reminded?: boolean;
   photoOf?: string; // who or what the cover photo shows, and why we trust that (cover.ts)
   release?: { artist: string; title: string }; // the record this post is about, when it is about one: the music it should go out with
+  sound?: string; // what plays in the story and the motion cover, when it is our own loop: "house · 124 BPM"
   spoken?: string[]; // reels: what the voice says, line by line
   film?: string; // a reel: the footage that plays in it, and why we may use it
 };
+
+/** The accounts story number n mentions. */
+export const storyMentions = (i: QueueItem, n = 0): string[] => (i.storyHandles?.[n] ?? i.handles).slice(0, 20);
 
 const FILE = path.join(ROOT, "state", "queue.json");
 export const loadQueue = (): QueueItem[] => (fs.existsSync(FILE) ? JSON.parse(fs.readFileSync(FILE, "utf8")) : []);
@@ -172,10 +179,11 @@ export async function validate(item: QueueItem, withInstagram: boolean): Promise
       if (h.ok && h.size > 50_000) ok.push(u);
     }
     if (!ok.length) fail("no story online");
+    item.storyHandles &&= item.storyHandles.filter((_, n) => ok.includes(item.storyVideos![n]));
     item.storyVideos = ok;
     checks.push(`${ok.length} stories online`);
     if (withInstagram) {
-      await buildStory(ok[0]);
+      await buildStory(ok[0], storyMentions(item));
       checks.push("Instagram accepted the story");
     }
     return checks;
@@ -191,7 +199,8 @@ export async function validate(item: QueueItem, withInstagram: boolean): Promise
     if (!item.spoken?.length) fail("reel has no narration");
     checks.push(`narration: ${item.spoken!.length} lines`);
     if (withInstagram) {
-      await buildReel(item.videoUrl!, item.caption, item.handles, item.urls[0]);
+      await buildReel(item.videoUrl!, item.caption, item.handles, item.urls[0], item.slot !== "pt-week");
+      item.caption = withoutDeadMentions(item.caption);
       checks.push("Instagram accepted the reel");
     }
     return checks;
@@ -229,6 +238,7 @@ export async function validate(item: QueueItem, withInstagram: boolean): Promise
       const h = await head(u).catch(() => ({ ok: false, type: "", size: 0 }));
       if (h.ok && h.size > 50_000) ok.push(u);
     }
+    item.storyHandles &&= item.storyHandles.filter((_, n) => ok.includes(item.storyVideos![n]));
     item.storyVideos = ok;
     checks.push(`${ok.length} animated stories online`);
   }
@@ -245,9 +255,10 @@ export async function validate(item: QueueItem, withInstagram: boolean): Promise
       checks.push("Instagram refused the video: images only, accepted");
     }
   }
+  item.caption = withoutDeadMentions(item.caption);
   if (withInstagram && item.storyUrl) {
     try {
-      await buildStory(item.storyUrl);
+      await buildStory(item.storyUrl, item.handles);
       checks.push("Instagram accepted the story");
     } catch (e) {
       item.storyUrl = undefined;
@@ -256,7 +267,7 @@ export async function validate(item: QueueItem, withInstagram: boolean): Promise
   }
   if (withInstagram && item.storyVideos?.length) {
     try {
-      await buildStory(item.storyVideos[0]);
+      await buildStory(item.storyVideos[0], storyMentions(item));
       checks.push("Instagram accepted the animated story");
     } catch (e) {
       item.storyVideos = undefined;

@@ -317,12 +317,61 @@ export function storyFrame(coverFile: string, slug: string, issue: number | unde
   return { html: page(body, extra, 1920), width: 1080, height: 1920, name: `${slug}-story` };
 }
 
+// The same story in motion, with sound: the cover breathes on the kick, the bars are the music's own lows, mids
+// and highs (levels, one value per frame), and everybody in the post is named with their account.
+export function storyMotion(o: { cover: string; slug: string; label: string; cta: string; sub: string; handles: string[]; sound: string; levels: number[][]; fps?: number }): Slide {
+  const shown = o.handles.slice(0, 6), more = o.handles.length - shown.length;
+  const extra = `
+  html,body{width:1080px;background:var(--black);overflow:hidden}
+  .bg{position:absolute;left:-140px;top:-140px;width:1360px;height:2200px;object-fit:cover;filter:blur(46px) brightness(.42) saturate(.9)}
+  .top{position:absolute;top:172px;left:86px;right:86px;display:flex;justify-content:space-between;align-items:center}
+  .tag{font-size:26px;letter-spacing:.14em;text-transform:uppercase;display:flex;gap:14px;align-items:center}
+  .tag::before{content:"";width:14px;height:14px;background:var(--white)}
+  .card{position:absolute;top:250px;left:110px;width:860px;height:1075px;overflow:hidden;outline:2px solid rgba(244,244,242,.3);will-change:transform}
+  .card img{width:100%;height:100%;object-fit:cover;display:block}
+  .who{position:absolute;left:86px;right:86px;top:1376px;font-size:31px;line-height:1.38;color:var(--white);display:flex;flex-wrap:wrap;gap:0 24px;text-transform:none;letter-spacing:0}
+  .cta{position:absolute;left:86px;right:86px;top:${shown.length > 3 ? 1486 : shown.length ? 1446 : 1392}px}
+  .cta .big{font-size:58px;line-height:1;letter-spacing:-.03em;text-transform:uppercase;font-weight:900}
+  .cta .small{margin-top:16px;font-size:25px;letter-spacing:.08em;text-transform:uppercase;color:#c9c9c6}
+  .eq{position:absolute;left:86px;right:86px;top:1612px;height:88px;display:flex;align-items:flex-end;gap:7px}
+  .eq i{flex:1;background:var(--white);height:100%;transform-origin:bottom;transform:scaleY(.05)}
+  .snd{position:absolute;left:86px;right:86px;top:1716px;font-size:23px;letter-spacing:.1em;text-transform:uppercase;display:flex;justify-content:space-between;color:#c9c9c6}`;
+  const N = 48;
+  const body = `<img class="bg" src="file://${o.cover}"><div class="top"><span class="tag mono">${esc(o.label)}</span><span class="tag mono">${esc(BRAND.handle)}</span></div>
+<div class="card"><img src="file://${o.cover}"></div>
+${shown.length ? `<div class="who mono">${shown.map((h) => `<span>@${esc(h)}</span>`).join("")}${more > 0 ? `<span>+${more}</span>` : ""}</div>` : ""}
+<div class="cta"><div class="big">${esc(o.cta)}</div><div class="small mono">${esc(o.sub)}</div></div>
+<div class="eq">${"<i></i>".repeat(N)}</div><div class="snd mono"><span>♪ ${esc(o.sound)}</span><span>Sound on</span></div>
+<script>
+  const L = ${JSON.stringify(o.levels)}, FPS = ${o.fps ?? 30}, N = ${N}, bars = [...document.querySelectorAll('.eq i')];
+  const card = document.querySelector('.card'), pic = document.querySelector('.card img'), bg = document.querySelector('.bg');
+  const at = (b, f) => (L[b] || [])[Math.max(0, Math.min(f, (L[b] || []).length - 1))] || 0;
+  // Bars fall slower than they rise, like a real meter.
+  const held = (b, f) => { let v = 0; for (let k = 0; k < 6; k++) if (f - k >= 0) v = Math.max(v, at(b, f - k) * Math.pow(.72, k)); return v; };
+  const wob = (i, f) => { const x = Math.sin(i * 12.9898 + Math.floor(f / 2) * 4.137) * 43758.5453; return x - Math.floor(x); };
+  window.draw = (t) => {
+    const f = Math.round(t * FPS), low = held(0, f), total = Math.max(1, (L[0] || [1]).length);
+    card.style.transform = 'scale(' + (1 + .016 * low) + ')';
+    pic.style.transform = 'scale(' + (1 + .05 * f / total) + ')';
+    bg.style.transform = 'scale(' + (1.02 + .05 * low) + ')';
+    bg.style.opacity = .75 + .25 * low;
+    bars.forEach((el, i) => {
+      const x = i / (N - 1), w = [Math.max(0, 1 - x * 2.6), Math.max(0, 1 - Math.abs(x - .5) * 2.6), Math.max(0, (x - .55) * 2.4)];
+      const v = w[0] * held(0, f) + w[1] * held(1, f) + w[2] * held(2, f);
+      el.style.transform = 'scaleY(' + Math.max(.05, Math.min(1, v * (.62 + .5 * wob(i, f)))) + ')';
+    });
+  };
+  window.draw(0);
+</script>`;
+  return { html: page(body, extra, 1920), width: 1080, height: 1920, name: `${o.slug}-story-motion` };
+}
+
 /* ---------- This week / this weekend in Lisbon & Porto (by day, city and sound) ---------- */
 // Grid: Instagram's profile grid shows the middle 3:4 of a 4:5 post (about 34px off each side),
 // so everything that must read in the thumbnail stays inside the 80px frame.
 // Concept: a split-flap departures board. No stock photo: the nights are the image.
 
-export type WeekItem = { date: string; day: string; time: string; name: string; party?: string; short: string; venue: string; city: string; price?: string; genre: string; pick: boolean; handles?: string[]; cover?: boolean; link?: string; headliner?: string; support?: string[]; organizer?: string; moods?: string[]; end?: string; space?: string; daytime?: boolean };
+export type WeekItem = { date: string; day: string; time: string; name: string; party?: string; short: string; venue: string; city: string; price?: string; genre: string; pick: boolean; handles?: string[]; artistHandle?: string; venueHandle?: string; cover?: boolean; link?: string; headliner?: string; support?: string[]; organizer?: string; moods?: string[]; end?: string; space?: string; daytime?: boolean };
 const CORE = new Set(["HARD TECHNO", "FAST GROOVE", "BOUNCY"]);
 const chip = (g: string, n?: number) => `<span class="chip mono${CORE.has(g) ? " core" : ""}">${esc(g)}${n ? ` <b>${n}</b>` : ""}</span>`;
 const chipCss = `

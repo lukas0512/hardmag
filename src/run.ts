@@ -6,28 +6,30 @@ import path from "node:path";
 import { CONFIG, PATHS, BRAND, ROOT } from "./config.ts";
 import { fetchStories, fetchArticle, downloadImage, type Story, type Article as SourceArticle } from "./fetch.ts";
 import { pickCover, coverSubjects } from "./cover.ts";
-import { factProblems } from "./write.ts";
+import { factProblems, nameProblems } from "./write.ts";
 import { pickStories, writePost, reviewPost, rewritePost, writeSpotlight, writeCuriosity, buildCaption, lengthProblems, hasClaude, type WrittenPost } from "./write.ts";
-import { postSlides, agendaCover, agendaList, pollCover, citySlides, storyFrame, weekBoard, weekGenres, weekDay, weekSave, type PostContent, type Slide, type WeekItem } from "./templates.ts";
+import { postSlides, agendaCover, agendaList, pollCover, citySlides, storyFrame, storyMotion, weekBoard, weekGenres, weekDay, weekSave, type PostContent, type Slide, type WeekItem } from "./templates.ts";
 import { cityNumbers, cityCaption } from "./city.ts";
 import { guideNights, type GuideReelData } from "./guide-reel.ts";
 import { writeAgenda, agendaSlidesData, writePoll, writeWeek, dayLabel, GENRES, shotgunDetails, shotgunPortrait } from "./formats.ts";
 import { preparePhoto, prepareBanner } from "./photo.ts";
 import { wikiPhoto, libraryPhoto } from "./library.ts";
 import { scoutStories } from "./scout.ts";
-import { renderCoverVideo, renderAnimation, STORY_BEATS } from "./video.ts";
-import { enrichNights, nightStories } from "./nights.ts";
-import { pickTrack, trackCredit, type Track } from "./music.ts";
-import { nextArtist, nextCuriosity, markCuriosity, gatherMaterial, markFeatured, markTried, type Artist } from "./spotlight.ts";
+import { renderCoverVideo, renderAnimation } from "./video.ts";
+import { inTurn, nightMentions, enrichNights, nightStories } from "./nights.ts";
+import { COVER_BEATS, levels, soundFor, STORY_BEATS, trackCredit, type Sound } from "./music.ts";
+import { nextArtist, nextCuriosity, alreadyTold, markCuriosity, gatherMaterial, markFeatured, markTried, type Artist } from "./spotlight.ts";
 import { renderSlides, closeRenderer } from "./render.ts";
 import { hostImage, publishToInstagram, publishStory } from "./publish.ts";
 import { loadState, saveState, normTitle } from "./state.ts";
-import { saveArticle, articleUrl } from "./articles.ts";
-import { resolveTags } from "./people.ts";
+import { loadArticles, saveArticle, articleUrl } from "./articles.ts";
+import { alsoNamed, findTags, MAX_TAGS, spellNames } from "./people.ts";
+import { spelling } from "./identity.ts";
+import { completeNames, nameKey } from "./names.ts";
 import { collectInsights, learnings, writeReport } from "./insights.ts";
 import { SOURCES } from "./sources.ts";
 import crypto from "node:crypto";
-import { loadQueue, saveQueue, slotTime, validate, tooOld, type QueueItem } from "./queue.ts";
+import { loadQueue, saveQueue, slotTime, validate, tooOld, REEL_SLOTS, type QueueItem } from "./queue.ts";
 import { writeQueueReport } from "./queue-status.ts";
 
 const args = process.argv.slice(2);
@@ -90,7 +92,7 @@ const prepareDay = prepArg >= 0 ? args[prepArg + 1] : "";
 const prepare = Boolean(prepareDay) && !dry;
 // The reel slots have their own desk (reel-slot.ts): they retell posts that are already written and checked.
 // In a process of its own, which ends by itself: the speech engine does not survive a process.exit().
-if (slotArg >= 0 && ["pt-reel", "pt-week"].includes(args[slotArg + 1])) {
+if (slotArg >= 0 && REEL_SLOTS.includes(args[slotArg + 1])) {
   const r = spawnSync(process.execPath, [path.join(ROOT, "src", "reel-slot.ts"), prepareDay || new Date().toISOString().slice(0, 10), args[slotArg + 1], ...(prepare ? [] : ["--dry"])], { stdio: "inherit" });
   process.exit(r.status ?? 1);
 }
@@ -102,7 +104,7 @@ function syncSite(label: string) {
   if (prepare) return syncQueue(label);
   const sh = (cmd: string, a: string[]) => spawnSync(cmd, a, { stdio: "inherit" }).status === 0;
   saveState(state);
-  sh("git", ["add", "--", ...existing("state/state.json", "state/articles.json", "state/handles-pending.json", "state/performance.json", "state/spotlight.json", "state/polls.json", "state/poll-ideas.json", "state/photos.json", "state/scout.json", "reports/desempenho.md")]);
+  sh("git", ["add", "--", ...existing("state/state.json", "state/articles.json", "state/handles-pending.json", "state/identities.json", "state/performance.json", "state/spotlight.json", "state/polls.json", "state/poll-ideas.json", "state/photos.json", "state/scout.json", "reports/desempenho.md")]);
   if (spawnSync("git", ["diff", "--cached", "--quiet"]).status === 0) return;
   sh("git", ["commit", "-q", "-m", `post: ${label}`]);
   (sh("git", ["pull", "-q", "--rebase", "--autostash", "-X", "theirs"]) || (sh("git", ["rebase", "--abort"]), false));
@@ -112,36 +114,57 @@ function syncSite(label: string) {
 function syncQueue(label: string) {
   const sh = (cmd: string, a: string[]) => spawnSync(cmd, a, { stdio: "inherit" }).status === 0;
   saveState(state);
-  sh("git", ["add", "--", ...existing("state/queue.json", "reports/fila.md", "state/state.json", "state/handles-pending.json", "state/performance.json", "state/spotlight.json", "state/polls.json", "state/poll-ideas.json", "state/photos.json", "state/scout.json", "reports/desempenho.md")]);
+  sh("git", ["add", "--", ...existing("state/queue.json", "reports/fila.md", "state/state.json", "state/handles-pending.json", "state/identities.json", "state/performance.json", "state/spotlight.json", "state/polls.json", "state/poll-ideas.json", "state/photos.json", "state/scout.json", "reports/desempenho.md")]);
   if (spawnSync("git", ["diff", "--cached", "--quiet"]).status === 0) return;
   sh("git", ["commit", "-q", "-m", `queue: ${label}`]);
   for (let i = 0; i < 3; i++) if ((sh("git", ["pull", "-q", "--rebase", "--autostash", "-X", "theirs"]) || (sh("git", ["rebase", "--abort"]), false)) && sh("git", ["push", "-q"])) break;
 }
 
+// A post's story: its cover moving to its own music, with everybody in it named.
+async function postStory(o: { cover: string; slug: string; label: string; cta: string; sub: string; handles: string[]; names?: string[]; genres?: string[] }): Promise<{ video: string; sound: Sound } | undefined> {
+  const sound = soundFor({ names: o.names, genres: o.genres, seed: o.slug, beats: STORY_BEATS });
+  const slide = storyMotion({ cover: path.resolve(o.cover), slug: o.slug, label: o.label, cta: o.cta, sub: o.sub, handles: o.handles, sound: sound.label, levels: levels(sound) });
+  const { video } = await renderAnimation(slide, path.dirname(o.cover), sound);
+  if (video) console.log(`  story with music: ${sound.label}, ${sound.secs.toFixed(1)} s`);
+  return video ? { video, sound } : undefined;
+}
+
 // Prepare mode: host the rendered files, validate everything (incl. a real Instagram container that is
 // never published) and add the post to the queue.
-async function enqueue(p: { kind: QueueItem["kind"]; files: string[]; video?: string; stories?: string[]; slideHandles?: string[][]; caption: string; handles: string[]; article: QueueItem["article"]; posted: QueueItem["posted"]; featured?: string; storyAt?: string; photoOf?: string; release?: QueueItem["release"] }) {
+async function enqueue(p: { kind: QueueItem["kind"]; files: string[]; video?: string; stories?: string[]; storyHandles?: string[][]; genres?: string[]; names?: string[]; slideHandles?: string[][]; caption: string; handles: string[]; article: QueueItem["article"]; posted: QueueItem["posted"]; featured?: string; storyAt?: string; photoOf?: string; release?: QueueItem["release"] }) {
   const urls: string[] = [];
   for (const f of p.files) urls.push(await hostImage(f));
   const videoUrl = p.video ? await hostImage(p.video).catch(() => undefined) : undefined;
   const storyVideos: string[] = [];
-  for (const f of p.stories ?? []) {
+  let storyHandles: string[][] | undefined = p.storyHandles?.length ? [] : undefined;
+  for (const [i, f] of (p.stories ?? []).entries()) {
     const u = await hostImage(f).catch(() => undefined);
-    if (u) storyVideos.push(u);
+    if (u) { storyVideos.push(u); storyHandles?.push(p.storyHandles![i] ?? []); }
   }
   const at = slotTime(prepareDay, slot);
   // Story version: the cover in a 9:16 frame with a call to action fitting the format.
   const cta = { poll: ["The debate", "Both sides in our latest post"], agenda: p.article.slot === "week" ? ["Your week", "Day by day, by sound · latest post"] : p.article.slot === "city" ? ["By numbers", "The city, counted · latest post"] : p.article.slot === "tonight" ? ["Tonight", "Where to go · latest post"] : ["Your weekend", "Full guide on our latest post"] }[p.kind as "poll" | "agenda"] ?? ["New on HARDMAG", "Swipe the post · full story on hardmag.pt"];
-  let storyUrl: string | undefined;
+  const storyLabel = p.kind === "spotlight" ? "Feature" : p.kind === "poll" ? "Debate" : p.kind === "agenda" ? (p.article.slot === "week" ? "This week" : p.article.slot === "city" ? "By numbers" : p.article.slot === "tonight" ? "Tonight" : "This weekend") : "News";
+  let storyUrl: string | undefined, sound: string | undefined;
+  // With music and movement (a guide already has its own animated stories, one per night).
+  if (!storyVideos.length) {
+    try {
+      const s = await postStory({ cover: p.files[0], slug: p.article.slug, label: storyLabel, cta: cta[0], sub: cta[1], handles: p.handles, names: p.names, genres: p.genres });
+      if (s) { storyVideos.push(await hostImage(s.video)); sound = s.sound.label; }
+    } catch (e) {
+      console.warn(`  [story] ${(e as Error).message.slice(0, 120)}`);
+    }
+  }
+  // The still one is the safety net, should Instagram refuse the clip.
   try {
-    const [storyFile] = await renderSlides([storyFrame(path.resolve(p.files[0]), p.article.slug, p.article.issue, p.kind === "spotlight" ? "Feature" : p.kind === "poll" ? "Debate" : p.kind === "agenda" ? (p.article.slot === "week" ? "This week" : p.article.slot === "city" ? "By numbers" : p.article.slot === "tonight" ? "Tonight" : "This weekend") : "News", cta[0], cta[1])], path.dirname(p.files[0]));
+    const [storyFile] = await renderSlides([storyFrame(path.resolve(p.files[0]), p.article.slug, p.article.issue, storyLabel, cta[0], cta[1])], path.dirname(p.files[0]));
     storyUrl = await hostImage(storyFile);
   } catch (e) {
     console.warn(`  [story] ${(e as Error).message.slice(0, 120)}`);
   }
   const item: QueueItem = {
     key: `${prepareDay}-${slot}`, day: prepareDay, slot, at: at.toISOString(), status: "ready", preparedAt: new Date().toISOString(),
-    headline: p.article.headline, kind: p.kind, urls, videoUrl, storyUrl, storyVideos: storyVideos.length ? storyVideos : undefined, caption: p.caption, handles: p.handles, slideHandles: p.slideHandles, article: p.article, posted: p.posted, featured: p.featured, storyAt: p.storyAt, photoOf: p.photoOf, release: p.release, checks: [],
+    headline: p.article.headline, kind: p.kind, urls, videoUrl, storyUrl, storyVideos: storyVideos.length ? storyVideos : undefined, storyHandles, sound, caption: p.caption, handles: p.handles, slideHandles: p.slideHandles, article: p.article, posted: p.posted, featured: p.featured, storyAt: p.storyAt, photoOf: p.photoOf, release: p.release, checks: [],
   };
   try {
     item.checks = await validate(item, Boolean(CONFIG.igUserId && CONFIG.igToken));
@@ -244,9 +267,16 @@ const weekGuideOut = (() => {
   return state.posted.some((p) => p.id?.startsWith("week-") && p.id.slice(5) >= monday) || loadQueue().some((i) => i.article?.slot === "week" && i.day >= monday && ["ready", "posted", "manual"].includes(i.status));
 })();
 // Wednesday evening: what's on tonight too (midweek is when house and techno nights get missed).
+// Polls: two evenings a week, and as a last resort elsewhere. Never close to each other: in December there were
+// 11 in two weeks, two of them on the same Sunday, and hardly anybody answered.
+const POLL_DAYS = [0, 2];
+function pollWithin(hours: number): boolean {
+  const ref = prepareDay && slot ? slotTime(prepareDay, slot).getTime() : Date.now();
+  return loadQueue().some((i) => i.kind === "poll" && !["failed", "skipped"].includes(i.status) && i.key !== `${prepareDay}-${slot}` && Math.abs(Date.parse(i.at) - ref) < hours * 36e5);
+}
 // The fallback runs (--any, --last) come after a guide that could not be built: they go straight to
 // news instead of scraping Shotgun again (three failed scrapes cost minutes on every attempt).
-const format0 = refresh ? "" : fmtArg >= 0 ? args[fmtArg + 1] : anyStory ? "" : slot === "pt-midday" && (weekday === 1 || (weekday === 2 && !weekGuideOut)) ? "week" : slot === "pt-night" && weekday === 4 ? "agenda" : slot === "pt-scene" && [3, 5, 6].includes(weekday) ? "tonight" : slot === "pt-scene" && [0, 2].includes(weekday) ? "poll" : "";
+const format0 = refresh ? "" : fmtArg >= 0 ? args[fmtArg + 1] : anyStory ? "" : slot === "pt-midday" && (weekday === 1 || (weekday === 2 && !weekGuideOut)) ? "week" : slot === "pt-night" && weekday === 4 ? "agenda" : slot === "pt-scene" && [3, 5, 6].includes(weekday) ? "tonight" : slot === "pt-scene" && POLL_DAYS.includes(weekday) && !pollWithin(36) ? "poll" : "";
 // A guide that already went out today (posted by hand earlier) isn't made twice: the slot takes news instead.
 const guideDone = ["week", "agenda"].includes(format0) && state.posted.some((p) => p.id === `${format0}-${prepareDay || new Date().toISOString().slice(0, 10)}`);
 if (guideDone) console.log(`${format0}: already posted today, this slot takes news`);
@@ -266,8 +296,9 @@ if (format && !tip) {
   let animated = false; // slide 1 is an animated cover (rendered to a clip after the stills)
   let slideHandles: string[][] | undefined; // per-slide tags (guides)
   let storySlides: Slide[] = []; // animated stories (guides: one per night)
-  let coverTrack: Track | undefined; // music for the animated cover (only permitted tracks; else silent)
-  const storyTracks: (Track | undefined)[] = [];
+  let coverSound: Sound | undefined; // what plays under the animated cover
+  let sounds: string[] = []; // the format's genres, for its music
+  const storySounds: Sound[] = [], storyHandles: string[][] = [];
   if (format === "week" || format === "agenda") {
     // Monday "This week" (Mon-Sun) and Thursday night "This weekend" (Fri-Sun): a departures board,
     // then the nights by sound, one slide per night (Lisbon and Porto apart), and a save-and-send slide.
@@ -283,7 +314,9 @@ if (format && !tip) {
       const items: WeekItem[] = w.events.map((e) => ({ ...e, party: same(e.party, e.name) ? "" : e.party, time: /\d/.test(e.time) ? e.time : "late", day: dayLabel(e.date) }));
       // Each night's own Shotgun page: lineup, promoter, genres, times, space and Instagram accounts.
       const details = await shotgunDetails(items.map((e) => e.link ?? ""));
-      enrichNights(items, w.events, details);
+      await enrichNights(items, w.events, details);
+      const names = [...items.flatMap((e) => [e.headliner ?? "", ...(e.support ?? []), e.venue]), ...w.people.map((x) => x.name)].filter(Boolean).map(spelling);
+      Object.assign(w, spellNames({ caption: w.caption, question: w.question, people: w.people }, names));
       console.log(`  tags found for ${items.filter((e) => e.handles?.length).length}/${items.length} nights, promoter for ${items.filter((e) => e.organizer).length}`);
       // Cover: a headliner from our picks (then the other nights): their free Wikipedia/Commons photo,
       // else their own portrait on Shotgun. Never the flyer (text on text). No photo found: the board alone.
@@ -328,30 +361,28 @@ if (format && !tip) {
       const total = 2 + nights.length + 1;
       const picks = items.filter((e) => e.pick).length;
       if (coverPhoto) coverPhoto = (await prepareBanner(coverPhoto)) ?? coverPhoto;
-      slides.push(weekBoard(slug, T, w.label, pages, items.length, picks, total, issue, new Date(), coverPhoto));
+      const lead = [coverNight, ...items.filter((e) => e.pick)];
+      sounds = lead.map((e) => e.genre);
+      coverSound = soundFor({ names: lead.map((e) => e.headliner ?? ""), genres: sounds, seed: slug, beats: COVER_BEATS, loop: true });
+      console.log(`  music: ${coverSound.label}`);
+      slides.push(weekBoard(slug, T, w.label, pages, items.length, picks, total, issue, new Date(), coverPhoto, 60 / coverSound.bpm));
       slides.push(weekGenres(slug, groups, issue, new Date(), 2, total, T));
       nights.forEach(([d, xs]) => slides.push(weekDay(slug, d, xs.slice(0, 7), issue, new Date(), slides.length + 1, total, T)));
       slides.push(weekSave(slug, w.question.trim(), issue, new Date(), total, total, T, weekend ? "Next guide on Monday" : "Weekend guide on Thursday"));
       // Stories: every night, per city, as dense lists (5 parties a page).
       for (const st of nightStories(slug, T, nights, issue, { line: "Full guide on our latest post", sub: "Lineups, times and prices · tickets on Shotgun" })) {
         storySlides.push(st.slide);
-        storyTracks.push(st.track);
+        storySounds.push(st.sound);
+        storyHandles.push(st.handles);
       }
-      slideHandles = [[], [], ...nights.map(([, xs]) => [...new Set(xs.slice(0, 7).flatMap((e) => e.handles ?? []))].slice(0, 20)), []];
+      slideHandles = [[], [], ...nights.map(([, xs]) => inTurn(xs.slice(0, 7).map((e) => e.handles ?? []), MAX_TAGS)), []];
       animated = true;
-      // Caption: day by day, Lisbon then Porto, with the night's accounts mentioned (capped, Instagram limits mentions).
-      let mentions = 0;
-      const at = (e: WeekItem) => {
-        const hs = (e.handles ?? []).slice(0, 2).filter(() => mentions < 12);
-        mentions += hs.length;
-        return hs.length ? ` ${hs.map((h) => "@" + h).join(" ")}` : "";
-      };
-      const ordered = [...items].sort((x, y) => Number(!x.pick) - Number(!y.pick));
-      const withAt = new Map(ordered.map((e) => [e, at(e)]));
-      const line = (e: WeekItem) => `${e.pick ? "★ " : ""}${e.time} · ${e.headliner || e.name}${e.support?.length ? ` w/ ${e.support.slice(0, 3).join(", ")}` : ""}${e.party ? ` (${e.party})` : ""} @ ${e.venue} · ${e.genre.toLowerCase()}${e.price ? ` (${e.price})` : ""}${withAt.get(e) ?? ""}`;
+      // Caption: day by day, Lisbon then Porto, every account right after the name it belongs to.
+      const at = nightMentions(items, MAX_TAGS - 2);
+      const line = (e: WeekItem) => `${e.pick ? "★ " : ""}${e.time} · ${e.headliner || e.name}${at(e).artist}${e.support?.length ? ` w/ ${e.support.slice(0, 3).join(", ")}` : ""}${e.party ? ` (${e.party})` : ""} at ${e.venue}${at(e).venue} · ${e.genre.toLowerCase()}${e.price ? ` (${e.price})` : ""}`;
       // Short form when the full list doesn't fit Instagram's 2200 characters: no support acts, no prices,
       // then only our picks and the first nights of each day (the slides carry the full list).
-      const short = (e: WeekItem) => `${e.pick ? "★ " : ""}${e.time} · ${e.headliner || e.name} @ ${e.venue}${withAt.get(e) ?? ""}`;
+      const short = (e: WeekItem) => `${e.pick ? "★ " : ""}${e.time} · ${e.headliner || e.name}${at(e).artist} at ${e.venue}${at(e).venue}`;
       const build = (fmt: (e: WeekItem) => string, perDay = 99) => nights
         .map(([d, xs]) => `\n\n${d}${["Lisbon", "Porto"].map((c) => { const ys = xs.filter((e) => (e.city === "Porto" ? "Porto" : "Lisbon") === c).filter((e, i) => e.pick || i < perDay); return ys.length ? `\n${c.toUpperCase()}\n${ys.map(fmt).join("\n")}` : ""; }).join("")}`)
         .join("");
@@ -360,9 +391,7 @@ if (format && !tip) {
       const lines = [build(line), build(short), build(short, 3), build(short, 2), build(short, 1)].find((x) => x.length + fixed + tail <= 2200) ?? build(short, 1);
       if (lines !== build(line)) console.log("  caption: short list (full one is on the slides)");
       const onCover = coverPhoto ? `\n\nOn the cover: ${coverNight.headliner}, ${coverNight.day} at ${coverNight.venue} (${coverNight.name}).` : "";
-      coverTrack = pickTrack([coverNight.headliner ?? "", ...items.filter((e) => e.pick).map((e) => e.headliner ?? "")], [coverNight.genre, ...items.filter((e) => e.pick).map((e) => e.genre)], slug);
-      if (coverTrack) console.log(`  music: ${trackCredit(coverTrack)}`);
-      caption = `${w.caption.trim()}${onCover}${lines}\n\n★ = our picks.\n\nTickets on Shotgun.${agendaCredit ? `\n📸 ${agendaCredit}` : ""}${coverTrack ? `\n${trackCredit(coverTrack)}` : ""}`;
+      caption = `${w.caption.trim()}${onCover}${lines}\n\n★ = our picks.\n\nTickets on Shotgun.${agendaCredit ? `\n📸 ${agendaCredit}` : ""}${coverSound?.track ? `\n${trackCredit(coverSound.track)}` : ""}`;
       body = [w.caption, ...items.map((e) => `${e.day} ${e.time} · ${e.city}: ${e.name} at ${e.venue} (${e.genre.toLowerCase()})${e.price ? `, ${e.price}` : ""}.`)];
       people = w.people;
       hashtags = w.hashtags;
@@ -405,8 +434,9 @@ if (format && !tip) {
   } else if (format === "poll") {
     const handles = JSON.parse(fs.readFileSync(path.join(PATHS.state, "..", "handles.json"), "utf8")).handles as Record<string, string>;
     const names = [...new Set(Object.keys(handles))].filter((n) => !["Mixmag", "DJ Mag", "Crack Magazine", "Electronic Groove", "Rimas e Batidas"].includes(n));
+    const weekNews = loadArticles().filter((a) => Date.now() - Date.parse(a.date) < 7 * 864e5 && a.source !== BRAND.name).slice(-20).map((a) => `${a.headline}. ${a.standfirst || a.body[0] || ""}`.slice(0, 260));
     const angleArg = args.indexOf("--angle"); // --angle "...": force the poll's topic
-    const pl = await writePoll(names, angleArg >= 0 ? args[angleArg + 1] : "");
+    const pl = await writePoll(names, angleArg >= 0 ? args[angleArg + 1] : "", weekNews);
     if (pl) {
       const slug = `${day}-poll-${slugify(pl.topic)}`;
       kicker = "COMMUNITY POLL";
@@ -426,8 +456,11 @@ if (format && !tip) {
   }
   if (slides.length) {
     const slug = slides[0].name.replace(/-1$/, "");
-    const tags = resolveTags(people);
-    const tagLine = tags.length ? `\n\n${tags.map((t) => "@" + t.username).join(" ")}` : "";
+    const tags = await findTags(people, headline);
+    // Whoever the caption already mentions isn't repeated, and a caption takes 20 mentions at most.
+    const said = new Set((caption.match(/@[\w.]*\w/g) ?? []).map((h) => h.slice(1).toLowerCase()));
+    const more = tags.filter((t) => !said.has(t.username)).slice(0, Math.max(0, MAX_TAGS - said.size));
+    const tagLine = more.length ? `\n\n${more.map((t) => "@" + t.username).join(" ")}` : "";
     const tagsLine = `\n\n${[...new Set(hashtags.map((h) => h.replace(/^#/, "").toLowerCase()))].slice(0, 6).map((h) => "#" + h).join(" ")}`;
     // Never let a guide fail on Instagram's 2200-character limit: drop the tag line, then the hashtags.
     let fullCaption = `${caption}${tagLine}${tagsLine}`;
@@ -435,12 +468,12 @@ if (format && !tip) {
     if (fullCaption.length > 2200) fullCaption = caption.slice(0, 2190).replace(/\n[^\n]*$/, "");
     const outDir = path.join(PATHS.out, slug);
     const files = await renderSlides(slides, outDir);
-    const video = animated ? (await renderAnimation(slides[0], outDir, coverTrack)).video : undefined;
+    const video = animated ? (await renderAnimation(slides[0], outDir, coverSound)).video : undefined;
     if (video) console.log("  animated cover rendered");
-    const stories: string[] = [];
+    const stories: string[] = [], storyTags: string[][] = [];
     for (const [i, st] of storySlides.entries()) {
-      const v = (await renderAnimation(st, outDir, storyTracks[i], STORY_BEATS)).video;
-      if (v) stories.push(v);
+      const v = (await renderAnimation(st, outDir, storySounds[i])).video;
+      if (v) { stories.push(v); storyTags.push(storyHandles[i]); }
     }
     if (stories.length) console.log(`  ${stories.length} animated stories rendered`);
     fs.writeFileSync(path.join(outDir, "caption.txt"), fullCaption + "\n");
@@ -448,9 +481,18 @@ if (format && !tip) {
     console.log(`${format}: rendered ${files.length} slide(s) → ${path.relative(process.cwd(), outDir)}${tags.length ? ` · tags ${tags.map((t) => "@" + t.username).join(" ")}` : ""}`);
     if (prepare) {
       // The reel is made on another machine: its photos travel as hosted files. If hosting fails, no reel (the guide still goes out).
-      const guide = guideData && (await Promise.all(guideData.nights.map(async (n) => ({ ...n, photo: await hostImage(n.photo) }))).then((nights) => ({ ...guideData!, nights })).catch((e) => (console.warn(`  guide reel: photos not hosted (${(e as Error).message.slice(0, 80)})`), undefined)));
+      // One by one: uploads at the same time collide on GitHub.
+      let guide: GuideReelData | undefined;
+      if (guideData) {
+        const nights: GuideReelData["nights"] = [];
+        for (const n of guideData.nights) {
+          const photo = await hostImage(n.photo).catch((e) => void console.warn(`  guide reel: a night left out, photo not hosted (${(e as Error).message.slice(0, 80)})`));
+          if (photo) nights.push({ ...n, photo });
+        }
+        if (nights.length >= Math.min(3, guideData.nights.length)) guide = { ...guideData, nights };
+      }
       const article = { slug, kicker, headline, highlight: [], standfirst: body[0] ?? "", body, source: BRAND.name, sourceUrl: `https://www.instagram.com/${BRAND.handle.replace(/^@/, "")}/`, hashtags, issue, beat: "pt" as const, slot: format, ...(guide ? { guide } : {}) };
-      await enqueue({ kind: (["tonight", "week", "city"].includes(format) ? "agenda" : format) as "agenda" | "poll", files, video, stories, slideHandles, caption: fullCaption, handles: tags.map((t) => t.username), article, posted: { id: `${format}-${day}`, url: `${BRAND.site}/news/${slug}/`, title: headline, headline, source: BRAND.name, slug } });
+      await enqueue({ kind: (["tonight", "week", "city"].includes(format) ? "agenda" : format) as "agenda" | "poll", files, video, stories, storyHandles: storyTags, genres: sounds, slideHandles, caption: fullCaption, handles: tags.map((t) => t.username), article, posted: { id: `${format}-${day}`, url: `${BRAND.site}/news/${slug}/`, title: headline, headline, source: BRAND.name, slug } });
       syncQueue(slug);
     } else if (!dry) {
       let igMediaId: string | undefined;
@@ -466,9 +508,9 @@ if (format && !tip) {
           igMediaId = await publishToInstagram(urls, fullCaption, tags.map((t) => t.username), undefined, slideHandles);
         }
         console.log(`  ✓ published on Instagram: ${igMediaId}`);
-        for (const f of stories) {
+        for (const [i, f] of stories.entries()) {
           try {
-            console.log(`  ✓ story: ${await publishStory(await hostImage(f))}`);
+            console.log(`  ✓ story: ${await publishStory(await hostImage(f), storyTags[i])}`);
           } catch (e) {
             console.warn(`  story failed (the post is out): ${(e as Error).message.slice(0, 160)}`);
           }
@@ -479,6 +521,12 @@ if (format && !tip) {
       syncSite(slug);
     }
     await closeRenderer();
+    saveState(state);
+    process.exit(0);
+  }
+  if (format === "poll" && fmtArg >= 0 && prepare) {
+    // The poll was the last resort and there is no new question to ask: better no post than the same one again.
+    leaveEmpty("nothing cleared the bar, and no poll we haven't asked already");
     saveState(state);
     process.exit(0);
   }
@@ -544,9 +592,9 @@ if (curiosityDay) {
     markCuriosity(artist); // rotate even if this one fails
     const mat = await gatherMaterial(artist, stories);
     if (!mat.wiki) { console.log("  no Wikipedia page to take facts from, next artist"); continue; }
-    const w = await writeCuriosity(artist, mat.text);
+    const w = await writeCuriosity(artist, mat.text, alreadyTold(artist));
     if (!w || w.skip) { console.log("  not enough surprising facts, next artist"); continue; }
-    w.people = [{ name: artist.name, instagram: artist.handle }, ...(w.people ?? []).filter((p) => p.name !== artist.name)];
+    w.people = [{ name: artist.name }, ...(w.people ?? []).filter((p) => p.name !== artist.name)];
     spotStory = {
       id: `dyk-${artist.handle}-${new Date().toISOString().slice(0, 10)}`,
       source: BRAND.name, weight: 3, title: w.headline, url: `https://www.instagram.com/${artist.handle}/`,
@@ -560,14 +608,14 @@ if (!spotStory && !refresh && !radar && (slot === "artists" || ["pt-news", "pt-a
   // pt-artists alternates: a Portuguese artist on Sun/Mon/Wed/Fri, a fast groove or bouncy artist on Tue/Thu/Sat.
   const groove = slot === "pt-artists" && [2, 4, 6].includes(weekday);
   const artist = groove
-    ? (nextArtist(/groove|bounc/i, 14) ?? nextArtist(/portugal|lisbon/i, 10))
-    : slot.startsWith("pt-") ? (nextArtist(/portugal|lisbon/i, 10) ?? (slot === "pt-artists" ? nextArtist(/groove|bounc/i, 14) : undefined)) : nextArtist();
+    ? (nextArtist(/groove|bounc/i) ?? nextArtist(/portugal|lisbon/i) ?? nextArtist())
+    : slot.startsWith("pt-") ? (nextArtist(/portugal|lisbon/i) ?? (slot === "pt-artists" ? nextArtist() : undefined)) : nextArtist();
   if (artist) {
     console.log(`spotlight: ${artist.name} (@${artist.handle})`);
     const mat = await gatherMaterial(artist, stories);
-    const w = await writeSpotlight(artist, mat.text);
+    const w = await writeSpotlight(artist, mat.text, alreadyTold(artist));
     if (w && !w.skip) {
-      w.people = [{ name: artist.name, instagram: artist.handle }, ...(w.people ?? []).filter((p) => p.name !== artist.name)];
+      w.people = [{ name: artist.name }, ...(w.people ?? []).filter((p) => p.name !== artist.name)];
       spotStory = {
         id: `spot-${artist.handle}-${new Date().toISOString().slice(0, 10)}`,
         source: BRAND.name, weight: 3, title: w.headline, url: `https://www.instagram.com/${artist.handle}/`,
@@ -666,6 +714,8 @@ for (const s of queue) {
     // once more. On the last round a good draft still goes out (the slides shrink text to fit).
     const long = lengthProblems(written);
     if (long.length) console.log(`  too long: ${long.join("; ")}`);
+    const half = nameProblems(written);
+    if (half.length) console.log(`  names: ${half.join("; ")}`);
     // Figures and names the source doesn't have: a draft that still carries one after the last rewrite is
     // dropped, however well it reads. Accuracy is the one bar that never comes down.
     const wrong = factProblems(written, material);
@@ -678,7 +728,11 @@ for (const s of queue) {
       r.problems.push(...wrong);
       r.fixes = `${r.fixes}\nFacts (checked against the source, not negotiable): ${wrong.join("; ")}.`.trim();
     }
-    if (!wrong.length && good && ((r.verdict === "publish" && !long.length) || round === ROUNDS - 1)) break; // never ship an unreviewed rewrite
+    if (!wrong.length && good && ((r.verdict === "publish" && !long.length && !half.length) || round === ROUNDS - 1)) break; // never ship an unreviewed rewrite
+    if (half.length) {
+      r.problems.push(...half);
+      r.fixes = `${r.fixes}\nNames (checked by the code, not negotiable): ${half.join("; ")}.`.trim();
+    }
     if (long.length) {
       r.problems.push(...long);
       r.fixes = `${r.fixes}\nLengths (counted, not negotiable): ${long.join("; ")}. Cut the weakest sentence first; never drop a name, date or number to save words.`.trim();
@@ -698,12 +752,26 @@ for (const s of queue) {
     continue;
   }
 
+  // Names: who is in the post, how they write their own name, and which Instagram account is really theirs.
+  // It happens before anything is rendered, so the slides, the caption and the site all carry the same spelling.
+  const everything = [written.headline, ...written.body, ...(written.points ?? []).flatMap((x) => [x.title, x.text]), written.caption].join(" \n ");
+  written.people = written.people.filter((x, i, a) => nameKey(everything).includes(nameKey(x.name)) && a.findIndex((y) => nameKey(y.name) === nameKey(x.name)) === i);
+  if (pre && !written.people.some((x) => nameKey(x.name) === nameKey(pre.artist.name))) written.people.unshift({ name: pre.artist.name });
+  written.people.push(...alsoNamed(everything, written.people));
+  await findTags(written.people, `${written.headline}. ${written.body[0] ?? ""}`);
+  {
+    const names = written.people.map((x) => spelling(x.name));
+    written = { ...spellNames(written, names), people: names.map((name) => ({ name })) };
+    written.headline = completeNames(written.headline, names);
+    written.caption = completeNames(written.caption, names);
+  }
+
   const slug = `${prepareDay || new Date().toISOString().slice(0, 10)}-${slugify(written.headline)}`;
   // The cover shows who the headline is about, or no photo at all (cover.ts). photoOf: what we know the
   // photo shows and why we trust it; it goes to the editor's preview on Telegram.
   let imagePath: string | undefined;
   let photoCredit: string | undefined; // set when the photo isn't the source's own press photo
-  let photoOf = "";
+  let photoOf = "", fromRoster = false; // fromRoster: the artist's own photo from our list, whose crop we know
   const names = written.people.map((x) => x.name);
   const subjects = pre ? [pre.artist.name] : coverSubjects(written.headline, written.highlight, written.people);
   // A hand-picked tip's photo was chosen by the editor: it is the story's photo as given.
@@ -728,6 +796,7 @@ for (const s of queue) {
       continue;
     }
     imagePath = real.file;
+    fromRoster = true;
     photoCredit = real.credit;
     photoOf = `${pre.artist.name} (their own photo: ${given ? "given to us" : "their Wikipedia page"})`;
     console.log(`  artist photo: ${real.credit}`);
@@ -750,7 +819,7 @@ for (const s of queue) {
     console.warn(`  [cover] no photo that shows ${subjects.join(" / ") || "this story"}: typographic cover`);
   }
 
-  const photo = imagePath ? await preparePhoto(imagePath) : undefined;
+  const photo = imagePath ? await preparePhoto(imagePath, fromRoster ? pre?.artist.focus : undefined) : undefined;
   if (photo) console.log(`  photo: ${photo.mode}, scale ${photo.scale.toFixed(2)}x`);
   const outDir = path.join(PATHS.out, slug);
   const content: PostContent = {
@@ -769,25 +838,27 @@ for (const s of queue) {
       photoTone: photo ? { top: photo.top, bottom: photo.bottom } : undefined,
   };
   const files = await renderSlides(postSlides(content), outDir);
-  // Music: a permitted track by the artist this story is about (none: the clip goes out silent).
-  const track = pickTrack([...written.people.map((x) => x.name), written.headline]);
-  const video = files.length > 1 ? await renderCoverVideo(content, files.length, outDir, track) : undefined;
-  if (video && track) console.log(`  music: ${trackCredit(track)}`);
+  // Music: a permitted track by the artist this story is about, or our own loop in its genre.
+  const genres = written.sound ? [written.sound] : [];
+  const sound = soundFor({ names: written.people.map((x) => x.name), genres, seed: slug, beats: COVER_BEATS, loop: true }), track = sound.track;
+  const video = files.length > 1 ? await renderCoverVideo(content, files.length, outDir, sound) : undefined;
+  if (video) console.log(`  music: ${sound.label}`);
   if (video) console.log("  video cover rendered");
   const link = articleUrl(slug);
-  const tags = resolveTags(written.people);
+  const tags = await findTags(written.people);
   if (tags.length) console.log(`  tags: ${tags.map((t) => "@" + t.username).join(" ")}`);
   const caption = buildCaption(written, s, link, tags, photoCredit) + (video && track ? `\n${trackCredit(track)}` : "");
   fs.writeFileSync(path.join(outDir, "caption.txt"), caption + "\n");
   fs.writeFileSync(path.join(outDir, "source.json"), JSON.stringify({ ...s, written }, null, 2));
   console.log(`  rendered ${files.length} slide(s) → ${path.relative(process.cwd(), outDir)}`);
 
+  if (dry) await postStory({ cover: files[0], slug, label: pre ? "Feature" : "News", cta: "New post", sub: "Read it on our page", handles: tags.map((t) => t.username), names: written.people.map((x) => x.name), genres }).catch((e) => console.warn(`  [story] ${(e as Error).message.slice(0, 120)}`));
   if (prepare) {
     const photoUrl = imagePath ? await hostImage(imagePath).catch(() => undefined) : undefined;
     const web = written.article?.length ? written.article : written.body;
     const ok = await enqueue({
       kind: pre ? "spotlight" : tip ? "tip" : "news",
-      files, video, caption, handles: tags.map((t) => t.username),
+      files, video, genres, names: written.people.map((x) => x.name), caption, handles: tags.map((t) => t.username),
       article: {
         slug, kicker: written.kicker, headline: written.headline, highlight: written.highlight, standfirst: written.body[0] ?? web[0], body: web,
         source: s.source, sourceUrl: s.url, image: photoUrl, hashtags: written.hashtags.map((h) => h.replace(/^#/, "").toLowerCase()),
@@ -895,6 +966,10 @@ function tryTonight(ref: number): boolean {
   if (!prepare) return r.status === 0;
   return loadQueue().some((i) => i.key === `${day}-${slot}` && i.status === "ready");
 }
+// A poll in the last or next two days, or the evening poll still to come today: no fallback poll.
+function noMorePolls(): boolean {
+  return pollWithin(48) || (POLL_DAYS.includes(weekday) && slot !== "pt-scene");
+}
 // Nothing worth posting for this slot: say so in the queue. Without the marker the planner sees an
 // empty slot and prepares it again on every run, which burns editor calls and holds back the radar.
 function leaveEmpty(why: string) {
@@ -930,7 +1005,7 @@ if (done === 0 && slot.startsWith("pt-") && !tip && fmtArg < 0 && !anyStory && !
   const ref = prepare ? slotTime(prepareDay, slot).getTime() : Date.now();
   // Afternoon and evening: what's on tonight in Lisbon and Porto is more useful than a poll.
   if (tryTonight(ref)) process.exit(0);
-  const pollNear = loadQueue().some((i) => i.kind === "poll" && i.status !== "failed" && Math.abs(Date.parse(i.at) - ref) < 48 * 36e5); // at most one poll every two days
+  const pollNear = noMorePolls();
   // A good house or techno story from abroad beats a poll: try it first, the poll is the last resort.
   const next = ["--any"];
   console.log(`\nnothing Portuguese cleared the bar: trying a big story from abroad${pollNear ? "" : " (then a poll)"}`);
@@ -943,10 +1018,10 @@ if (done === 0 && slot.startsWith("pt-") && !tip && fmtArg < 0 && anyStory && !r
   // A poll already runs near this slot: rather than another poll, take the best story from abroad at
   // the normal bar (--last). Only if even that fails does the slot get a poll.
   if (lastResort && tryTonight(prepare ? slotTime(prepareDay, slot).getTime() : Date.now())) process.exit(0);
-  // At most one poll a day: a day of polls reads like a dead account.
-  if (lastResort && loadQueue().some((i) => i.kind === "poll" && !["failed", "skipped"].includes(i.status) && i.day === (prepareDay || new Date().toISOString().slice(0, 10)))) {
-    console.log("\nnothing cleared the bar and today already has a poll: the slot stays empty");
-    leaveEmpty("nothing cleared the bar, and today already has a poll");
+  // At most one poll every two days: a feed of polls reads like a dead account.
+  if (lastResort && noMorePolls()) {
+    console.log("\nnothing cleared the bar and there is a poll close by: the slot stays empty");
+    leaveEmpty("nothing cleared the bar, and there is a poll close by");
     process.exit(0);
   }
   const next = lastResort ? args.filter((a) => a !== "--any" && a !== "--last").concat("--format", "poll") : [...args, "--last"];

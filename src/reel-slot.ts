@@ -1,6 +1,7 @@
-// The two reel slots of the schedule (queue.ts SLOT_TIMES):
+// The reel slots of the schedule (queue.ts SLOT_TIMES):
 //   pt-reel  every day     the day's strongest story, told again as a narrated reel of about 30 seconds;
 //                          the day a guide goes out, the guide itself (this week / this weekend), night by night
+//   pt-reel2 every day     the next strongest news story, in the evening; none good enough, no reel
 //   pt-week  Sundays       the week in club culture: the 5 stories that mattered, each with its own photo
 // A reel only retells posts that already passed the editor and the fact checks, with the photo that post
 // went out with: nothing new is claimed here, and no story is shown under another story's picture.
@@ -12,6 +13,7 @@ import { writeQueueReport } from "./queue-status.ts";
 import { hostImage } from "./publish.ts";
 import { downloadImage } from "./fetch.ts";
 import { storyExtras } from "./cover.ts";
+import { inTurn } from "./nights.ts";
 import { makeReel, type ReelPost } from "./reel.ts";
 import { guideReel } from "./guide-reel.ts";
 import { findFootage } from "./clips.ts";
@@ -22,17 +24,20 @@ import type { ReelScript } from "./templates.ts";
 
 const REEL_MIN_HEAT = Number(process.env.REEL_MIN_HEAT ?? 6);
 const takeOf = (i: QueueItem) => i.caption.match(/^Our take: (.+)$/m)?.[1];
-const strength = (i: QueueItem) => (i.article.heat ?? 5) * 10 + (i.article.quality ? i.article.quality.interest + i.article.quality.hook : 12) + (i.article.beat === "pt" ? 6 : 0) + (i.kind === "spotlight" ? -15 : 0);
+// News people act on: the reels about a CDJ firmware and about drug tests are the two that travelled furthest.
+const USEFUL = /^(GEAR|NIGHTLIFE POLICY)$/;
+const strength = (i: QueueItem) => (i.article.heat ?? 5) * 10 + (i.article.quality ? i.article.quality.interest + i.article.quality.hook : 12) + (i.article.beat === "pt" ? 6 : 0) + (i.kind === "spotlight" ? -15 : 0) + (USEFUL.test(i.article.kicker) ? 8 : 0);
 const reach = (i: QueueItem): number => {
   try {
     const p = JSON.parse(fs.readFileSync(path.join(ROOT, "state", "performance.json"), "utf8"))[i.igMediaId ?? ""];
-    return p ? (p.reach ?? 0) + 5 * ((p.likes ?? 0) + 3 * (p.comments ?? 0) + 4 * (p.shares ?? 0) + 3 * (p.saved ?? 0)) : 0;
+    return p ? (p.reach ?? 0) + 5 * ((p.likes ?? 0) + 3 * (p.comments ?? 0) + 4 * (p.shares ?? 0) + 3 * (p.saves ?? 0)) : 0;
   } catch {
     return 0;
   }
 };
 
 function empty(q: QueueItem[], day: string, slot: string, why: string) {
+  if (process.argv.includes("--dry")) return console.log(`reel: nothing to make (${why})`);
   const key = `${day}-${slot}`;
   if (q.some((i) => i.key === key && i.status !== "failed")) return;
   q.push({
@@ -95,10 +100,10 @@ export async function prepareReelSlot(day: string, slot: string, dry = false) {
   const usable = (i: QueueItem) => ["news", "tip", "spotlight"].includes(i.kind) && Boolean(i.article?.image) && Boolean(i.article.headline) && i.status === "posted"; // only what is already out: its article is on the site and nobody turned it down
   const outDir = path.join(PATHS.out, `${day}-${slot}`);
 
-  if (slot === "pt-reel") {
+  if (slot === "pt-reel" || slot === "pt-reel2") {
     // The day a guide goes out (Monday "This week", Friday for Thursday night's "This weekend") the reel is the
     // guide: its nights, each over its own artist's photo (guide-reel.ts). If it cannot be made, the day's story.
-    const guide = q.filter((i) => i.kind === "agenda" && i.article?.guide && ["ready", "posted", "manual"].includes(i.status) && at - Date.parse(i.at) < 26 * 36e5 && Date.parse(i.at) < at && !told.has(`reel-${i.article.slug}`)).pop();
+    const guide = slot !== "pt-reel" ? undefined : q.filter((i) => i.kind === "agenda" && i.article?.guide && ["ready", "posted", "manual"].includes(i.status) && at - Date.parse(i.at) < 26 * 36e5 && Date.parse(i.at) < at && !told.has(`reel-${i.article.slug}`)).pop();
     if (guide) {
       try {
         const g = guide.article.guide!;
@@ -113,10 +118,13 @@ export async function prepareReelSlot(day: string, slot: string, dry = false) {
         console.warn(`  guide reel not made (${(e as Error).message.slice(0, 160)}): the day's story instead`);
       }
     }
+    // The last two days' reels: a follow-up of a story we just told is not another reel.
+    const reels = distinct(q.filter((i) => i.kind === "reel" && i.article?.headline && ["ready", "posted"].includes(i.status) && Math.abs(at - Date.parse(i.at)) < 48 * 36e5));
     // The last day's posts: published in the 26 h before the reel's time.
-    const pool = q.filter(usable).filter((i) => at - Date.parse(i.at) < 26 * 36e5 && Date.parse(i.at) < at).filter((i) => !told.has(`reel-${i.article.slug}`)).sort((a, b) => strength(b) - strength(a));
-    const pick = pool.find((i) => i.kind !== "spotlight" && (i.article.heat ?? 5) >= REEL_MIN_HEAT) ?? pool.find((i) => i.kind === "spotlight");
-    if (!pick) return empty(q, day, slot, `no story at heat ${REEL_MIN_HEAT}+ with a photo in the last day`);
+    const pool = q.filter(usable).filter((i) => at - Date.parse(i.at) < 26 * 36e5 && Date.parse(i.at) < at).filter((i) => !told.has(`reel-${i.article.slug}`)).filter((i) => !reels.length || distinct([...reels, i]).includes(i)).sort((a, b) => strength(b) - strength(a));
+    const minHeat = slot === "pt-reel2" ? REEL_MIN_HEAT - 1 : REEL_MIN_HEAT; // solid news is enough for the second one
+    const pick = pool.find((i) => i.kind !== "spotlight" && (i.article.heat ?? 5) >= minHeat) ?? (slot === "pt-reel" ? pool.find((i) => i.kind === "spotlight") : undefined); // the second reel is news or nothing
+    if (!pick) return empty(q, day, slot, `no story at heat ${minHeat}+ with a photo in the last day`);
     const a = pick.article;
     console.log(`reel of the day: ${a.headline} (heat ${a.heat ?? "?"}, ${pick.kind})`);
     const photo = await downloadImage(a.image!, `${a.slug}-reel-src`);
@@ -166,17 +174,17 @@ export async function prepareReelSlot(day: string, slot: string, dry = false) {
   await closeRenderer();
   console.log(`  voice:\n    ${made.spoken.join("\n    ")}`);
   if (dry) return console.log(`  dry run: ${made.video}`);
-  const handles = [...new Set(rows.flatMap((x) => x.item.handles))].slice(0, 8);
+  const handles = inTurn(rows.map((x) => x.item.handles), 18); // everybody in the five stories, story by story
   const tags = [...new Set(rows.flatMap((x) => x.item.article.hashtags))].slice(0, 6);
   const caption = `The week in club culture, ${span}. Sound on.\n\n${rows.map((x, n) => `${n + 1}. ${x.item.article.headline}`).join("\n")}${handles.length ? `\n\n${handles.map((h) => `@${h}`).join(" ")}` : ""}\n\nEvery story in full → ${BRAND.site.replace(/^https?:\/\//, "").replace(/\/$/, "")} (link in bio)${filmCredit(made)}\n\n${tags.map((t) => `#${t}`).join(" ")}`;
   await enqueueReel(day, slot, made, {
-    film: made.film.map((f) => f.why).join("; ") || undefined, headline: `The week in club culture, ${span}`, caption, handles: [],
+    film: made.film.map((f) => f.why).join("; ") || undefined, headline: `The week in club culture, ${span}`, caption, handles,
     article: { slug, kicker: "THE WEEK", headline: "The week in club culture", highlight: ["club culture"], standfirst: rows.map((x) => x.item.article.headline).join(" · "), body: rows.map((x) => x.s.say), source: BRAND.name, sourceUrl: BRAND.site, image: rows[0].item.article.image, hashtags: tags, issue, slot },
     id: `week-${day}`, photoOf: `${rows.length} stories, each with the photo its own post went out with`,
   }, withInstagram);
 }
 
-// node src/reel-slot.ts <day> <pt-reel|pt-week> [--dry]
+// node src/reel-slot.ts <day> <pt-reel|pt-reel2|pt-week> [--dry]
 if (process.argv[1]?.endsWith("reel-slot.ts")) {
   const [day, slot] = process.argv.slice(2).filter((a) => !a.startsWith("--"));
   if (!day || !slot) throw new Error("usage: node src/reel-slot.ts <YYYY-MM-DD> <pt-reel|pt-week> [--dry]");

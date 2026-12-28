@@ -3,6 +3,8 @@
 // - Community poll (Tuesdays and Sundays): "who's the reference…", "best club…", debates; vote in the comments.
 import fs from "node:fs";
 import path from "node:path";
+import { cleanHandle } from "./names.ts";
+import { learnFromShotgun } from "./identity.ts";
 import { z } from "zod";
 import { chromium } from "playwright";
 import { ROOT } from "./config.ts";
@@ -224,28 +226,52 @@ export type Poll = z.infer<typeof PollSchema> & { caption: string };
 
 // state/poll-ideas.json: angles we asked for by hand, used first (one per poll), oldest first.
 const IDEAS = path.join(ROOT, "state", "poll-ideas.json");
-export async function writePoll(verifiedNames: string[], angle = ""): Promise<Poll | null> {
+// The same question in other words: "fast-groove-or-bouncy" and "fast-groove-vs-bouncy", "best-time-to-arrive" and
+// "When do you actually arrive at the club?". Compared by their telling words, against everything we ever asked.
+const FILLER = new Set("the a an or vs and of in on at to for with is it its do does you your what when who which how best better good right now pt club clubs night out nov26 nominations actually really".split(" "));
+const telling = (t: string) => new Set(t.toLowerCase().normalize("NFKD").replace(/[\u0300-\u036f]/g, "").split(/[^a-z0-9]+/).filter((w) => w.length > 1 && !FILLER.has(w)).map((w) => w.replace(/(ing|ies|es|s|y)$/, "")));
+export function askedBefore(poll: { topic: string; question: string }, used: string[]): string | undefined {
+  const mine = [telling(poll.topic), telling(poll.question)];
+  return used.find((u) => {
+    const old = telling(u);
+    return mine.some((m) => { const both = [...m].filter((w) => old.has(w)).length; return m.size > 0 && old.size > 0 && both / Math.min(m.size, old.size) >= 0.6; });
+  });
+}
+export async function writePoll(verifiedNames: string[], angle = "", news: string[] = []): Promise<Poll | null> {
   const used: string[] = fs.existsSync(POLLS) ? JSON.parse(fs.readFileSync(POLLS, "utf8")) : [];
   const ideas: string[] = fs.existsSync(IDEAS) ? JSON.parse(fs.readFileSync(IDEAS, "utf8")) : [];
   const fromIdeas = !angle && ideas.length > 0;
   if (fromIdeas) angle = ideas[0];
-  const poll = await askClaudeJson(
+  const ask = (again = "") => askClaudeJson(
     PollSchema,
     `Create a HARDMAG community poll for our audience in Portugal (house, techno, fast groove, bouncy, hard techno, club culture). It must be a question the scene is genuinely split on, backed by context, so people want to weigh in without being asked.
-Our account is still small, so polls should be things everyone can answer. Angles to rotate (pick one we haven't used recently, and never a near-copy of a recent one: BPM, fast groove vs X and phones questions have been done to death):
-- Name-free debates (most polls): house or techno for the after; deep house or tech house; disco edits at peak time; Sunday day party with house; classic house records vs new ones; fast groove or bouncy; bouncy: guilty pleasure or the future; fast groove vs hard techno; hard techno vs groovy techno; vinyl vs USB; phones on the dancefloor; ideal closing time; day party or all-nighter; front row or back of the room; alone or with your crew; the BPM that feels right; earplugs or not; best time to arrive; festival or club; dark room or big lights; Lisbon or Porto for a night out; what makes a perfect closing track; what ruins a night.
-- With names (rarely, 3 options only): best club in Lisbon; best club in Porto; best Portuguese festival for electronic music.
-${angle ? `Use exactly this angle: ${angle}\n` : ""}Recently used topics (avoid): ${used.slice(-12).join(", ") || "none"}.
+Start from something concrete the scene is dealing with right now, not from a timeless either/or ("vinyl or USB", "festival or club", "house or techno", "phones: yes or no" have all been asked, and nobody answers a question they have seen ten times). Best source: this week's stories below. Take one and ask the question it raises for people who go out in Portugal, or who play here: what they would pay, accept, change, give up or choose. It must be answerable in one second by somebody who never read the story.
+This week's stories on HARDMAG (the only facts you may state in the context; name the fact, never "a recent story"):
+${news.map((n) => `- ${n}`).join("\n") || "(none)"}
+If none of them raises a real question, ask about the Portuguese scene itself (a room, a habit, a price, an hour, a sound), and keep the context to what everybody in the scene already knows: no invented figures.
+Questions with names (clubs, festivals, artists) are welcome about one time in three.
+${angle ? `Use exactly this angle: ${angle}\n` : ""}Already asked, in any wording (never again): ${used.join(", ") || "none"}.${again}
 Be neutral: options must be a fair, representative set (the names people would actually argue about), never stacked to favour one club, artist or sound. Club polls in Lisbon should cover the main rooms across sounds (e.g. KØMPLEX, Lux Frágil, Ministerium, Planeta Manas). Mix angles: house, techno and club culture in general as much as fast groove, bouncy and hard techno. A poll carries no take from us: never hint at a preferred answer, in the context or in the cases.
 Keep it short: the whole caption is the context plus one sentence per side. No middle-ground paragraph, no closing line.
 Rules: when options are people, clubs or festivals, use only names from this verified list (exact spelling): ${verifiedNames.join(", ")}. Otherwise 3-4 short options (2-4 words each). Keep it respectful: celebrate, don't mock anyone.`,
   );
+  let poll = await ask();
+  let twin = poll && !angle ? askedBefore(poll, used) : undefined;
+  if (poll && twin) {
+    console.log(`  poll "${poll.question}" is "${twin}" again: asking for another`);
+    poll = await ask(` Your last idea, "${poll.question}", is one of those ("${twin}"): a different subject this time.`);
+    twin = poll ? askedBefore(poll, used) : undefined;
+  }
   if (!poll) return null;
+  if (twin) {
+    console.log(`  poll "${poll.question}" is "${twin}" again: no poll`);
+    return null;
+  }
   if (poll.options.length === 1) poll.options = [];
   poll.options = poll.options.map((o) => o.replace(/^\s*[A-Ea-e1-5][).:\-]\s*/, "").trim());
   const caption = `${poll.context.trim()}\n\n${poll.cases.map((c) => `The case for ${c.side.trim().replace(/^the case for\s+/i, "")}: ${c.argument.trim()}`).join("\n")}`;
   if (fromIdeas) fs.writeFileSync(IDEAS, JSON.stringify(ideas.slice(1), null, 2) + "\n");
-  fs.writeFileSync(POLLS, JSON.stringify([...used, poll.topic].slice(-50), null, 2) + "\n");
+  fs.writeFileSync(POLLS, JSON.stringify([...used, poll.topic].slice(-300), null, 2) + "\n");
   return { ...poll, caption };
 }
 
@@ -265,13 +291,13 @@ export async function shotgunDetails(links: string[]): Promise<Map<string, Event
   const ctx = await browser.newContext({ userAgent: UA, locale: "en-GB" });
   const p = await ctx.newPage();
   const igOf = async (url: string) => {
-    if (url in cache) return cache[url];
+    if (url in cache) return cleanHandle(cache[url]);
     let h = "";
     try {
       await p.goto(url, { waitUntil: "domcontentloaded", timeout: 30000 });
       await p.waitForTimeout(1500);
       const igs: string[] = await p.evaluate(() => [...document.querySelectorAll('a[href*="instagram.com/"]')].map((a) => (a as HTMLAnchorElement).href));
-      const own = igs.map((u) => u.match(/instagram\.com\/([A-Za-z0-9._]+)/)?.[1] ?? "").find((x) => x && !/^shotgun/i.test(x) && !["p", "reel", "explore"].includes(x));
+      const own = igs.map((u) => cleanHandle(u.match(/instagram\.com\/([A-Za-z0-9._]+)/)?.[1])).find(Boolean);
       h = own ?? "";
     } catch {}
     cache[url] = h;
@@ -297,6 +323,7 @@ export async function shotgunDetails(links: string[]): Promise<Map<string, Event
       const tags: EventDetails["tags"] = [];
       for (const [href, name] of info.refs) {
         const h = await igOf(href);
+        if (h && name) learnFromShotgun(name, h, href);
         if (h && !tags.some((t) => t.username === h)) tags.push({ name: name || h, username: h });
       }
       const performers: string[] = (ev.performer ?? []).map((x: { name?: string }) => x.name ?? "").filter(Boolean);

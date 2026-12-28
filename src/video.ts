@@ -1,38 +1,33 @@
 // Turns a cover into a short motion clip for the first carousel slide:
 // the photo slowly pushes in under the static HARDMAG overlay, with the text layer fading in,
-// with a permitted track from our music library (music.ts) when one fits the post, otherwise silent.
+// over the post's own music (music.ts): a permitted track, or our loop in its genre.
 import { spawnSync } from "node:child_process";
 import path from "node:path";
 import fs from "node:fs";
 import { cover, type PostContent } from "./templates.ts";
 import { renderSlides, renderFrames } from "./render.ts";
 import type { Slide } from "./templates.ts";
-import { ROOT } from "./config.ts";
-import type { Track } from "./music.ts";
+import type { Sound } from "./music.ts";
 
-const BPM = 130;
-const BEAT = 60 / BPM;
-const SECONDS = +(BEAT * 16).toFixed(3); // 4 bars ≈ 7.4 s
+const SECONDS = 7.385; // a silent clip: 4 bars at 130
 const FPS = 30;
 
 export const hasFfmpeg = spawnSync("ffmpeg", ["-version"], { stdio: "ignore" }).status === 0;
 
-// Audio inputs and options: the track's clip with short fades, or no audio stream at all.
-// Stories with a list to read run longer: 6 bars ≈ 11 s.
-export const STORY_BEATS = 24;
-const audioIn = (t?: Track, secs = SECONDS) => (t ? ["-ss", String(t.start ?? 0), "-t", String(secs), "-i", path.join(ROOT, t.file)] : []);
-const audioOut = (t: Track | undefined, index: number, secs = SECONDS) =>
+const audioIn = (t?: Sound) => (t ? ["-ss", String(t.start), "-t", String(t.secs), "-i", t.file] : []);
+// Our own loops are cut to the bar and carry their own ending; a record gets short fades.
+const audioOut = (t: Sound | undefined, index: number) =>
   t
-    ? ["-map", `${index}:a`, "-c:a", "aac", "-b:a", "192k", "-af", `afade=t=in:st=0:d=0.3,afade=t=out:st=${secs - 0.6}:d=0.6,alimiter=limit=0.9`]
+    ? ["-map", `${index}:a`, "-c:a", "aac", "-b:a", "192k", "-ar", "48000", "-af", `${t.track ? `afade=t=in:st=0:d=0.3,afade=t=out:st=${t.secs - 0.6}:d=0.6,` : ""}alimiter=limit=0.9:level=disabled`]
     : ["-an"];
 
-export async function renderCoverVideo(p: PostContent, total: number, outDir: string, track?: Track): Promise<string | undefined> {
+export async function renderCoverVideo(p: PostContent, total: number, outDir: string, sound?: Sound): Promise<string | undefined> {
   if (!hasFfmpeg || !p.imagePath) return;
   try {
     const [overlay] = await renderSlides([cover(p, total, true)], outDir, "png");
     const out = path.join(outDir, `${p.slug}-1.mp4`);
     const h = p.photoMode === "framed" ? (p.photoHeight ?? 780) : 1350;
-    const frames = Math.round(SECONDS * FPS);
+    const secs = sound?.secs ?? SECONDS, frames = Math.round(secs * FPS);
     // Photo: upscale 2x first so the slow zoom stays smooth, then push in ~8% over the clip.
     const photo =
       `[0:v]scale=2160:-2:flags=lanczos,zoompan=z='1+0.08*on/${frames}':d=${frames}:` +
@@ -45,10 +40,10 @@ export async function renderCoverVideo(p: PostContent, total: number, outDir: st
         "-y", "-loglevel", "error",
         "-loop", "1", "-i", p.imagePath,
         "-loop", "1", "-i", overlay,
-        ...audioIn(track),
+        ...audioIn(sound),
         "-filter_complex", photo,
-        "-map", "[v]", ...audioOut(track, 2),
-        "-t", String(SECONDS), "-r", String(FPS),
+        "-map", "[v]", ...audioOut(sound, 2),
+        "-t", String(secs), "-r", String(FPS),
         "-c:v", "libx264", "-profile:v", "high", "-preset", "medium", "-crf", "19", "-pix_fmt", "yuv420p",
         "-movflags", "+faststart",
         out,
@@ -97,11 +92,10 @@ async function encodeAnimation(slide: Slide, outDir: string, secs: number, still
   return { video: out, still };
 }
 
-// A clip of `beats` beats (default 4 bars) at the house tempo, over a permitted track when one fits.
-// Returns the clip and a still (by default the first frame, the finished design, used as the thumbnail).
-export function renderAnimation(slide: Slide, outDir: string, track?: Track, beats = 16, stillAt = 0): Promise<{ video?: string; still: string }> {
-  const secs = +(BEAT * beats).toFixed(3);
-  return encodeAnimation(slide, outDir, secs, stillAt, { input: audioIn(track, secs), output: audioOut(track, 1, secs) });
+// A clip as long as its sound. Returns it and a still (by default the first frame, the finished design, used
+// as the thumbnail). The bitrate is capped: hosting stops at 20 MB, and Instagram re-encodes everything anyway.
+export function renderAnimation(slide: Slide, outDir: string, sound?: Sound, stillAt = 0): Promise<{ video?: string; still: string }> {
+  return encodeAnimation(slide, outDir, sound?.secs ?? SECONDS, stillAt, { input: audioIn(sound), output: audioOut(sound, 1) }, ["-maxrate", "7000k", "-bufsize", "14000k"]);
 }
 
 // A reel: `secs` long, over its own loop (beat.ts, a WAV cut to length: no fades, so it loops) or silent.

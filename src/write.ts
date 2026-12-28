@@ -6,6 +6,7 @@ import { tmpdir } from "node:os";
 import { z } from "zod";
 import { CONFIG, BRAND } from "./config.ts";
 import type { Story } from "./fetch.ts";
+import { shortenedNames } from "./names.ts";
 
 const CLI = process.env.CLAUDE_BIN || "claude";
 export const hasClaude = spawnSync(CLI, ["--version"], { stdio: "ignore" }).status === 0;
@@ -87,6 +88,7 @@ House style (the same on every post, so the feed reads as one magazine):
 - Concise first. One idea per sentence, plain words, active verbs, no warm-up. If a sentence can go without losing a fact, cut it. Respect the length given for each field: short and exact beats long and complete.
 - Don't repeat yourself. Each extra slide (point) is a fact the headline and slide 2 don't have, and no detail is told at length twice. The caption is read on its own by people who never swipe: it states the news once, in its own words, naming who and what, and stops there instead of walking through the slides again.
 - Specific beats vague: the names, dates, venues, cities, numbers, titles, prices and attributed quotes in the material ("82 hours on three floors at RSO", not "a long party"). Give a newcomer the one line of context they need (who the artist is, what the label or club is known for), from the material.
+- Names are sacred. Every artist, label, club and festival is written in full, exactly as they write it themselves (capitals, accents, symbols, "DJ" included). Never a surname alone ("Kevin Saunderson", not "Saunderson"; "Charlotte de Witte", not "de Witte"), in headlines too: when there is no room, name fewer people, never half a name.
 - When the material is thin, write less. Never pad.
 - The take: one honest sentence on what the story means for the dancefloor in Portugal. Clearly opinion, never a new fact. It has its own field and we print it as "Our take: ...", so never write "Our take", "Take" or "Translation" yourself, and never put a take inside the caption.
 - The caption opens with a hook: a surprising fact, a number or a strong claim backed by the material. Never "X has announced...".
@@ -136,7 +138,7 @@ export async function pickStories(cands: Story[], recentHeadlines: string[], n: 
         `id=${s.id} | ${s.source} [${s.beat ?? "club"}] | ${s.published.toISOString().slice(0, 16)} | ${s.feedImage ? "has photo" : "photo unknown"}${(outlets.get(s.id) ?? 1) > 1 ? ` | ON ${outlets.get(s.id)} OUTLETS` : ""}\n  ${s.title}\n  ${s.summary.slice(0, 280)}`,
     )
     .join("\n");
-  const out = await askClaude(PickSchema, VOICE, `Candidate stories:\n${list}\n\nAlready posted recently (do not repeat these stories, even from another outlet):\n${recentHeadlines.join("\n") || "(none)"}\n\n${focus ? `This slot's theme: ${focus}\nStrongly prefer stories that fit this theme; only fall back to the best story overall if nothing on-theme is worth posting.\n\n` : ""}${learnings ? `What has worked on our account so far (use it to choose angles and stories):\n${learnings}\n\n` : ""}Pick the ${n} best stories to post next, best first, and rate each one's heat. We are a news channel: a story earns its place by being true, new and something people will pass on. Ask of each one "would a raver send this to a friend tonight?" and "is this a fact that happened, not a rumour or a promo?". A story marked ON 2+ OUTLETS is confirmed and travelling: rate it at least 2 points higher than you would alone. A rumour, a teaser with no confirmed fact, an "is X about to...?" piece or a sponsored announcement is heat 1-3 however big the name. Prefer what will get people talking and sharing: Lisbon and Porto first (including big nights and lineups coming up), then the strongest house and techno stories (big names, landmark labels and clubs, records people will play), fast groove, bouncy and hard techno, controversies, stories several outlets are covering at once. Keep the sound varied: don't pick only techno or only house. Rate crossovers high: club music landing in mainstream culture (video games like GTA, film and TV, fashion, sport, huge brands) travels far beyond the scene, as long as our artists, labels or clubs are at the centre of it. Mix the beats: when there are worthy candidates, include Lisbon/Portugal, house and techno, not only one lane. Rate low (heat 1-3): plugin freebies and product deals, generic crime or court news that only happens to involve a club door, press-release festival recaps with no news in them, and stories older than a day that everyone already covered. If the same story appears from several outlets, pick it once (prefer the outlet with the most detail). Skip anything off-topic for our audience. Return fewer than ${n} if fewer are worth posting.`, "low");
+  const out = await askClaude(PickSchema, VOICE, `Candidate stories:\n${list}\n\nAlready posted recently (do not repeat these stories, even from another outlet):\n${recentHeadlines.join("\n") || "(none)"}\n\n${focus ? `This slot's theme: ${focus}\nStrongly prefer stories that fit this theme; only fall back to the best story overall if nothing on-theme is worth posting.\n\n` : ""}${learnings ? `How our own posts have done lately (small numbers: a hint for choosing between two good stories, never a reason to repeat a story or an artist):\n${learnings}\n\n` : ""}Pick the ${n} best stories to post next, best first, and rate each one's heat. We are a news channel: a story earns its place by being true, new and something people will pass on. Ask of each one "would a raver send this to a friend tonight?" and "is this a fact that happened, not a rumour or a promo?". A story marked ON 2+ OUTLETS is confirmed and travelling: rate it at least 2 points higher than you would alone. A rumour, a teaser with no confirmed fact, an "is X about to...?" piece or a sponsored announcement is heat 1-3 however big the name. Prefer what will get people talking and sharing: Lisbon and Porto first (including big nights and lineups coming up), then the strongest house and techno stories (big names, landmark labels and clubs, records people will play), fast groove, bouncy and hard techno, controversies, stories several outlets are covering at once. Rate useful news high too (heat 7+): a fact that changes what a DJ, a producer or a raver does this week, such as an update that breaks or fixes the players every club has, a recall, a drug or safety warning, a new rule, transport for a big night, tickets going on sale in Portugal. That is what has travelled furthest beyond our own followers. Keep the sound varied: don't pick only techno or only house. Rate crossovers high: club music landing in mainstream culture (video games like GTA, film and TV, fashion, sport, huge brands) travels far beyond the scene, as long as our artists, labels or clubs are at the centre of it. Mix the beats: when there are worthy candidates, include Lisbon/Portugal, house and techno, not only one lane. Rate low (heat 1-3): plugin freebies and product deals, generic crime or court news that only happens to involve a club door, press-release festival recaps with no news in them, and stories older than a day that everyone already covered. If the same story appears from several outlets, pick it once (prefer the outlet with the most detail). Skip anything off-topic for our audience. Return fewer than ${n} if fewer are worth posting.`, "low");
   return out ? out.picks.map((p) => ({ id: p.id, heat: p.heat })) : [];
 }
 
@@ -150,10 +152,11 @@ const PostSchema = z.object({
   body: z.array(z.string()).describe("slide 2, 2-3 paragraphs, 70 words at most in total. body[0] is the whole news in ONE sentence of max 24 words that makes sense on its own (it is set large, and Instagram often opens a carousel on this slide); it adds to the headline instead of repeating it. Then 1-2 short paragraphs (max 26 words each) with the next most important facts."),
   points: z.array(z.object({ title: z.string().describe("2-4 words, a label for the fact (a number, a name, a date), not a sentence"), text: z.string().describe("1-2 sentences, max 30 words") })).max(3).optional().describe("0-3 extra carousel slides, one fact each that is NOT in the headline or the body: why it matters, what changes for DJs, producers or clubs, what happens next. Only facts from the material. Leave empty for simple news: an empty list beats a filler slide."),
   article: z.array(z.string()).optional().describe("the website version: 4-6 paragraphs, 180-320 words, inverted pyramid, same facts only, with context a reader of a club-culture magazine would want. No headline, no source line."),
-  people: z.array(z.object({ name: z.string(), instagram: z.string().optional().describe("their Instagram handle only if you are sure") })).max(6).describe("every artist, DJ, label, club or festival in this story whose attention we want (as written in the story), most central first, so we can tag them"),
+  people: z.array(z.object({ name: z.string() })).max(15).describe("EVERY artist, DJ, label, club, promoter and festival named anywhere in the headline, body, points or caption, most central first, artists before companies. We tag every one of them, so nobody may be missing. The full stage name exactly as they write it, capitals, accents and symbols included (DVS1, SNTS, KØMPLEX, Clara Cuvé), one entry per act ('A B2B B' is two entries)"),
   caption: z.string().describe("Instagram caption, 60 words at most: a hook line (max 100 characters), a blank line, then 1-2 sentences that say what happened, naming who and what (the artist, club, label, record, date or place), plus the one detail that matters most. It is read without the slides, so someone who only reads the caption must know the news. Concrete, never a riddle or a teaser. No take here (it has its own field), no question, no call to action, no hashtags, no source line. Spell the main artist, label, club or festival exactly as in people (we turn those names into @tags)."),
   take: z.string().describe("HARDMAG's take: ONE sentence, max 22 words, plain opinion on what this means for the dancefloor in Portugal, no new facts, no label in front (we add 'Our take:'). An empty string only when an opinion would be out of place (a death, an accident, a court case)."),
   hashtags: z.array(z.string()).describe("4-6 specific lowercase hashtags without #, e.g. techno, berghain, housemusic"),
+  sound: z.enum(["HOUSE", "TECHNO", "HARD TECHNO", "FAST GROOVE", "BOUNCY", "MINIMAL", "CALM"]).optional().describe("the music that plays under this post: the sound of the artist, label, club or record it is about. FAST GROOVE = hard groove, fast groovy techno. BOUNCY = bounce, hard house. MINIMAL = minimal, deep, ambient-leaning, experimental. HOUSE = house in every form, disco, batida, garage. CALM only for a death, an accident, violence or a health warning. No clear sound (gear, politics, industry): TECHNO or HOUSE, whichever is closer"),
   release: z.object({ artist: z.string(), title: z.string() }).optional().describe("ONLY when the story is about one specific record that is out or announced (a single, EP, album, remix): the artist and the title exactly as they appear on streaming services, e.g. { artist: 'Solomun', title: 'Somebody Told Me (Solomun Remix)' }. Leave it out for every other story (line-ups, clubs, politics, a label signing with no named record)."),
 });
 export type WrittenPost = z.infer<typeof PostSchema>;
@@ -180,15 +183,18 @@ export async function writePost(s: Story, articleText: string): Promise<WrittenP
   return askClaude(PostSchema, VOICE, `Write a ${BRAND.name} Instagram carousel post for this story.\n\nOutlet: ${s.source}\nOriginal title: ${s.title}\nURL: ${s.url}\n\nArticle text:\n${material}${thin}\n\nSlide 1 shows the kicker and headline over the photo. Slide 2 shows the body, its first sentence set large. Optional "points" become extra slides; use them only when the story has more facts worth a slide each. The long version goes in "article" (the full story on our website, in your own words, never copying sentences from the source), so the slides and the caption can stay short. Write everything in English. Stick strictly to the facts above; if a date, venue or name is not in the text, leave it out.`, "medium");
 }
 
-// Tags go inside the text: the first time a tagged name appears in the caption it becomes its @handle
-// (that notifies them and reads like a news post). Tagged names the caption never mentions get their own line.
+// Tags go inside the text, next to the name and never instead of it: "Kevin Saunderson (@kevinsaunderson)".
+// The reader gets the artist's real name, the artist gets the notification. The first few are tagged where they
+// are named; the others (and whoever the caption doesn't name) go together on their own line.
+const INLINE_TAGS = 4;
 export function inlineMentions(text: string, tags: { name: string; username: string }[]): { text: string; rest: string[] } {
   const rest: string[] = [];
+  let inline = 0;
   for (const t of tags) {
-    if (text.includes(`@${t.username}`)) continue;
+    if (new RegExp(`@${t.username.replace(/\./g, "\\.")}(?![\\w.]*\\w)`, "i").test(text)) continue;
     const esc = t.name.replace(/[.*+?^${}()|[\]\\]/g, "\\$&");
-    const re = new RegExp(`(^|[^\\p{L}\\p{N}@])${esc}(?![\\p{L}\\p{N}])`, "u");
-    if (re.test(text)) text = text.replace(re, `$1@${t.username}`);
+    const re = new RegExp(`(^|[^\\p{L}\\p{N}@#])(${esc}(?:['’]s)?)(?![\\p{L}\\p{N}])(?! \\(@)`, "u");
+    if (inline < INLINE_TAGS && re.test(text)) { text = text.replace(re, (_, a, b) => `${a}${b} (@${t.username})`); inline++; }
     else rest.push(t.username);
   }
   return { text, rest };
@@ -213,6 +219,10 @@ export function buildCaption(p: WrittenPost, s: Story, articleUrl?: string, tags
 // Facts checked by the code, not by a second opinion: every figure of three digits or more (years,
 // prices, capacities, counts) and every name we are about to tag must be in the source material.
 // A wrong year or an invented name is the fastest way for a news channel to lose its readers.
+// Half names in what everybody reads first: "Saunderson, Craig honour Juan Atkins".
+export const nameProblems = (p: WrittenPost): string[] =>
+  shortenedNames({ "the headline": p.headline, "the caption": p.caption }, p.people.map((x) => x.name));
+
 const digits = (t: string) => t.replace(/(\d)[.,\u00a0 ](?=\d{3}\b)/g, "$1");
 const plain = (t: string) => t.replace(/[øØ]/g, "o").normalize("NFKD").replace(/[\u0300-\u036f]/g, "").toLowerCase().replace(/[^a-z0-9]+/g, " ");
 export function factProblems(p: WrittenPost, material: string): string[] {
@@ -260,7 +270,9 @@ export function lengthProblems(p: WrittenPost): string[] {
 
 /* ---------- Original content: Artist Spotlight ---------- */
 
-export async function writeSpotlight(artist: { name: string; handle: string; lane: string }, material: string): Promise<WrittenPost | null> {
+// What we already published about somebody: "DJ Marfox took his name from Star Fox" went out twice in a month.
+const toldLine = (told: string[]) => (told.length ? ` We already published these about this artist, so build the piece on something else, and set skip=true if nothing else is worth telling: ${told.map((h) => `"${h}"`).join("; ")}.` : "");
+export async function writeSpotlight(artist: { name: string; handle: string; lane: string }, material: string, told: string[] = []): Promise<WrittenPost | null> {
   if (!hasClaude) return null;
   return askClaude(PostSchema, VOICE, `Write an original ${BRAND.name} "Artist Spotlight" carousel about ${artist.name} (${artist.lane}, Instagram @${artist.handle}).
 Goal: a piece the artist and their fans will be proud to share, that also introduces them to new listeners. Warm, specific and scene-literate, never fan-girl hype.
@@ -268,7 +280,7 @@ Goal: a piece the artist and their fans will be proud to share, that also introd
 Recent coverage of ${artist.name} from music outlets (may be empty):
 ${material || "(none in our feeds right now)"}
 
-Rules for facts: use concrete facts (releases, labels, events, dates, numbers) only if they appear in the coverage above. Beyond that, you may describe only well-established, widely known things about the artist's sound, style and role in the scene that you are certain of. Never invent releases, gigs, collaborations, dates or quotes. If you do not know enough about this artist to write accurately, set skip=true.
+Rules for facts: use concrete facts (releases, labels, events, dates, numbers) only if they appear in the coverage above. Beyond that, you may describe only well-established, widely known things about the artist's sound, style and role in the scene that you are certain of. Never invent releases, gigs, collaborations, dates or quotes. If you do not know enough about this artist to write accurately, set skip=true.${toldLine(told)}
 
 Format: kicker ARTIST SPOTLIGHT. Headline: the artist's name plus the one thing that makes them worth knowing, as a statement with a verb (put the artist's name in highlight). Body (slide 2): body[0] says who they are and why they matter in one sentence, then one short paragraph on their sound. Points (2-3 slides): one concrete fact each from the coverage (a record, a label, a room, a year), titled with that fact, never generic titles like "The sound" or "Why now". "article" is the website version and carries the full career; the caption carries only the hook and the two facts a new listener needs. "people" must include ${artist.name}.`, "medium");
 }
@@ -285,13 +297,13 @@ const ReviewSchema = z.object({
 });
 export type Review = z.infer<typeof ReviewSchema>;
 
-const CRITIC = `You are the strict chief editor of ${BRAND.name}, an Instagram magazine for techno, house and club culture, focused on Portugal. You review drafts before they are published. You care about two things: it must be genuinely interesting to people in the scene, and every fact must be true to the source. Be demanding: most drafts should need at least one improvement, and boring stories should be rejected. We publish news, so truth comes first: a claim the source only reports as a rumour, a plan or somebody's opinion must be written as that ("says", "plans to", "according to"), never as a done fact; a headline may not promise more than the source confirms; a story that is only speculation is a reject. The headline, the body, the caption and every point must tell ONE consistent story: the same names, dates, places and numbers everywhere, and the headline's subject must be the subject of the caption too. Any contradiction between them is an accuracy fault. Penalise thin, vague or generic writing: a draft must use the concrete specifics available in the source (names, dates, places, numbers, titles) and explain why it matters; ask for the missing specifics in your fixes. Penalise engagement bait (asking people to comment, tag, save, share or vote, closing questions, 👇): remove it in your fixes. Judge interest by the story, not by length: when the source is only a headline and summary, a short brief is right, as long as every claim is in the source (penalise invented context, not brevity). An Artist Spotlight is evergreen by design: it needs specifics from the material (releases, labels, clubs, moments), not a news peg.
+const CRITIC = `You are the strict chief editor of ${BRAND.name}, an Instagram magazine for techno, house and club culture, focused on Portugal. You review drafts before they are published. You care about two things: it must be genuinely interesting to people in the scene, and every fact must be true to the source. Be demanding: most drafts should need at least one improvement, and boring stories should be rejected. We publish news, so truth comes first: a claim the source only reports as a rumour, a plan or somebody's opinion must be written as that ("says", "plans to", "according to"), never as a done fact; a headline may not promise more than the source confirms; a story that is only speculation is a reject. The headline, the body, the caption and every point must tell ONE consistent story: the same names, dates, places and numbers everywhere, and the headline's subject must be the subject of the caption too. Any contradiction between them is an accuracy fault. So is a name that is wrong or cut short: artists, labels, clubs and festivals appear in full and as they write them, never by surname alone, headline included. Penalise thin, vague or generic writing: a draft must use the concrete specifics available in the source (names, dates, places, numbers, titles) and explain why it matters; ask for the missing specifics in your fixes. Penalise engagement bait (asking people to comment, tag, save, share or vote, closing questions, 👇): remove it in your fixes. Judge interest by the story, not by length: when the source is only a headline and summary, a short brief is right, as long as every claim is in the source (penalise invented context, not brevity). An Artist Spotlight is evergreen by design: it needs specifics from the material (releases, labels, clubs, moments), not a news peg.
 House format, the same on every post. Send a draft back (verdict "rewrite") when it breaks it: headline max 8 words with an active verb; body[0] is the whole news in one sentence (max 24 words) and the body is 70 words at most; each point is one fact that is not in the headline or body (max 30 words); the caption is a hook line plus 1-2 sentences (60 words at most); the take is a separate single sentence of opinion (max 22 words) with no new facts. The caption is read alone, so it MUST name who and what happened: sharing that core fact with the slides is right, a vague or teasing caption that names nobody is a fault. What to cut: a detail told at length twice, the same number three times, a point that repeats the body, sentences that carry no fact, two sentences where one does. Your fixes make the draft shorter or sharper, never vaguer: never ask to remove the name or the main fact from the caption.
 Scoring: interest is about the story itself, hook about the headline and the caption's first line, accuracy about the facts. Format faults (length, repetition) go in problems and fixes and make the verdict "rewrite", but they never lower interest or accuracy. When a draft is accurate, on format and as sharp as the material allows, say "publish": don't invent a rewrite.`;
 
 export async function reviewPost(p: WrittenPost, material: string, origin: string): Promise<Review | null> {
   if (!hasClaude) return null;
-  const draft = JSON.stringify({ kicker: p.kicker, headline: p.headline, body: p.body, points: p.points, caption: p.caption, take: p.take }, null, 1);
+  const draft = JSON.stringify({ kicker: p.kicker, headline: p.headline, body: p.body, points: p.points, caption: p.caption, take: p.take, people: p.people.map((x) => x.name) }, null, 1);
   return askClaude(ReviewSchema, CRITIC, `Origin: ${origin}\n\nSource material:\n${material || "(no source text: the draft must stay within widely known facts)"}\n\nDraft:\n${draft}\n\nScore it and decide.`, "medium");
 }
 
@@ -463,7 +475,7 @@ export function askClaudeJson<T extends z.ZodType>(schema: T, prompt: string, we
 
 /* ---------- Original content: "Did you know?" ---------- */
 
-export async function writeCuriosity(artist: { name: string; handle: string; lane: string }, material: string): Promise<WrittenPost | null> {
+export async function writeCuriosity(artist: { name: string; handle: string; lane: string }, material: string, told: string[] = []): Promise<WrittenPost | null> {
   if (!hasClaude) return null;
   return askClaude(PostSchema, VOICE, `Write an original ${BRAND.name} "Did you know?" carousel about ${artist.name} (${artist.lane}, Instagram @${artist.handle}).
 Goal: 3 genuinely surprising, little-known facts about ${artist.name} that make fans say "no way" and share it, told with HARDMAG's personality (a raver friend telling you the story at the bar).
@@ -471,6 +483,6 @@ Goal: 3 genuinely surprising, little-known facts about ${artist.name} that make 
 Material (Wikipedia and recent coverage; the ONLY facts you may use):
 ${material || "(none)"}
 
-Rules: every fact must be stated in the material above: names, years, places, numbers exactly as written. No guesses, no well-known clichés ("they're a famous DJ"), no invented quotes. If the material doesn't have 3 surprising facts, set skip=true.
+Rules: every fact must be stated in the material above: names, years, places, numbers exactly as written. No guesses, no well-known clichés ("they're a famous DJ"), no invented quotes. If the material doesn't have 3 surprising facts, set skip=true.${toldLine(told)}
 Format: kicker DID YOU KNOW. Headline: the most surprising fact as a statement (put the artist's name in highlight); never "3 things you didn't know about...". Body (slide 2): body[0] is who they are in one sentence, then one short paragraph that sets up the facts without giving them away. Points: exactly 3, one fact each, the title is the fact in 2-4 words, the text tells it in 1-2 sentences. The caption opens with the best fact and does not list all three. "people" must include ${artist.name}.`, "medium");
 }

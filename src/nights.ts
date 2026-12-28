@@ -1,19 +1,26 @@
 // Shared by the guides (run.ts) and the daily "Today" stories (today.ts): fills each night with what its
 // own Shotgun page says (who plays, the promoter, genres, start and end, the kind of space, Instagram
 // accounts), and cuts a list of nights into story pages per day and city.
-import { resolveTags } from "./people.ts";
+import { identify, known, spelling } from "./identity.ts";
+import { nameKey } from "./names.ts";
+import { spellNames } from "./people.ts";
 import { storyDay, type Slide, type WeekItem } from "./templates.ts";
-import { pickTrack, type Track } from "./music.ts";
+import { soundFor, STORY_BEATS, type Sound } from "./music.ts";
 import type { EventDetails, WeekEvent } from "./formats.ts";
 
-const key = (x: string) => x.normalize("NFKD").replace(/[\u0300-\u036f]/g, "").replace(/[Øø]/g, "o").toLowerCase().replace(/[^a-z0-9]/g, "");
+const key = nameKey;
 const lisbonTime = (iso: string) => new Date(iso).toLocaleTimeString("en-GB", { timeZone: "Europe/Lisbon", hour: "2-digit", minute: "2-digit" });
 
-export function enrichNights(items: WeekItem[], listed: WeekEvent[], details: Map<string, EventDetails>) {
+/** One from each list in turn, up to n: every night gets its headliner tagged before any night gets its fifth name. */
+export function inTurn(lists: string[][], n: number): string[] {
+  const out = new Set<string>();
+  for (let i = 0; lists.some((l) => i < l.length); i++) for (const l of lists) if (l[i] && out.size < n) out.add(l[i]);
+  return [...out];
+}
+
+export async function enrichNights(items: WeekItem[], listed: WeekEvent[], details: Map<string, EventDetails>) {
   for (const e of items) {
     const d = details.get(e.link ?? "");
-    const known = resolveTags([{ name: e.venue }, ...(e.headliner ? [{ name: e.headliner }] : [])]).map((t) => t.username);
-    e.handles = [...new Set([...(d?.tags.map((t) => t.username) ?? []), ...known])];
     // Supporting artists (shown smaller than the headliner): the lineup on the event's Shotgun page,
     // else the names in the listing. They share the post, so they're our marketing.
     const fromPage = d?.artists.map((a) => a.name).filter(Boolean) ?? [];
@@ -43,24 +50,56 @@ export function enrichNights(items: WeekItem[], listed: WeekEvent[], details: Ma
     const h = Number(e.time.slice(0, 2));
     e.daytime = /\d/.test(e.time) && h >= 6 && h < 18;
   }
+  // Who they are: every name on the nights, in the open databases; the headliners we still can't confirm, on the web too.
+  const warn = (e: Error) => console.warn(`  [identity] ${e.message.slice(0, 160)}`); // the guide goes out all the same
+  const where = "club nights in Lisbon and Porto this week";
+  await identify(items.flatMap((e) => [e.headliner ?? "", ...(e.support ?? []), e.venue]), where, { web: false }).catch(warn);
+  await identify(items.flatMap((e) => [e.headliner ?? ""]), where).catch(warn);
+  const reg = known();
+  const of = (name?: string) => reg.get(key(name ?? ""))?.handle;
+  for (const e of items) {
+    const names = [e.headliner ?? "", ...(e.support ?? []), e.venue].filter(Boolean).map(spelling);
+    Object.assign(e, spellNames({ name: e.name, party: e.party, headliner: e.headliner, support: e.support, venue: e.venue }, names));
+    // Each account next to its own name: the headliner's, then the room's. The slide tags everybody.
+    // Shotgun writes "MAYAN (PT)" where the lineup says "Mayan": on this night it is the same artist.
+    const page = details.get(e.link ?? "")?.tags ?? [];
+    const here = (name?: string) => of(name) ?? page.find((t) => key(t.name.replace(/\s*\([^)]*\)\s*$/, "")) === key(name ?? ""))?.username;
+    e.artistHandle = here(e.headliner);
+    e.venueHandle = here(e.venue);
+    e.handles = [...new Set([e.artistHandle, ...(e.support ?? []).map(here), e.venueHandle, ...page.map((t) => t.username)].filter((h) => h !== undefined))];
+  }
+}
+
+/** " @dvs1hush at Gare Porto @gareporto": the caption's mentions, each beside the name it belongs to. Picks first,
+ *  then every headliner, then the rooms, each account once, up to `max` (Instagram allows 20 in a caption). */
+export function nightMentions(items: WeekItem[], max: number): (e: WeekItem) => { artist: string; venue: string } {
+  const used = new Set<string>(), who = new Set<WeekItem>(), room = new Set<WeekItem>();
+  const take = (e: WeekItem, h: string | undefined, to: Set<WeekItem>) => { if (h && !used.has(h) && used.size < max) { used.add(h); to.add(e); } };
+  const order = [...items].sort((a, b) => Number(!a.pick) - Number(!b.pick));
+  for (const e of order) take(e, e.artistHandle, who);
+  for (const e of order) take(e, e.venueHandle, room);
+  return (e) => ({ artist: who.has(e) ? ` @${e.artistHandle}` : "", venue: room.has(e) ? ` @${e.venueHandle}` : "" });
 }
 
 const cityOf = (e: WeekItem) => (e.city === "Porto" ? "Porto" : "Lisbon");
 export const PER_STORY = 4;
 
 // Story pages for each night: per city, PER_STORY nights a page ("LISBON 1/2", "LISBON 2/2", "PORTO 1/1").
-// Each page comes with the music for its clip (a permitted track only; else silent).
-export function nightStories(slug: string, title: string, nights: [string, WeekItem[]][], issue: number | undefined, cta: { line: string; sub: string }): { slide: Slide; track?: Track }[] {
-  const out: { slide: Slide; track?: Track }[] = [];
+// Each page comes with the music for its clip (a permitted track, or our loop in the genre of its picks).
+export function nightStories(slug: string, title: string, nights: [string, WeekItem[]][], issue: number | undefined, cta: { line: string; sub: string }): { slide: Slide; sound: Sound; handles: string[] }[] {
+  const out: { slide: Slide; sound: Sound; handles: string[] }[] = [];
   for (const [d, xs] of nights) {
     for (const c of ["Lisbon", "Porto"]) {
       const ys = xs.filter((e) => cityOf(e) === c);
       const pages = Math.ceil(ys.length / PER_STORY);
       for (let p = 0; p < pages; p++) {
         const shown = ys.slice(p * PER_STORY, (p + 1) * PER_STORY);
+        const best = [...shown.filter((e) => e.pick), ...shown];
+        const sound = soundFor({ names: best.map((e) => e.headliner ?? ""), genres: best.map((e) => e.genre), seed: `${slug}-${d}-${c}-${p}`, beats: STORY_BEATS });
         out.push({
-          slide: storyDay(slug, title, d, c, shown, { page: p + 1, pages, total: ys.length }, issue, cta),
-          track: pickTrack([...shown.filter((e) => e.pick).map((e) => e.headliner ?? ""), ...shown.map((e) => e.headliner ?? "")], shown.map((e) => e.genre), `${slug}-${d}-${c}-${p}`),
+          sound,
+          handles: inTurn(shown.map((e) => e.handles ?? []), 20),
+          slide: storyDay(slug, title, d, c, shown, { page: p + 1, pages, total: ys.length }, issue, cta, 60 / sound.bpm),
         });
       }
     }

@@ -118,10 +118,11 @@ function previewText(i: QueueItem, note = "") {
   const late = Date.parse(i.at) < Date.now();
   // A post about a record should go out with that record. The API can't add Instagram's music, so the editor is told which one to pick.
   const record = i.release && !baked && i.kind !== "reel" ? `🎵 É um lançamento: ${i.release.artist} – ${i.release.title}. Para sair com esta música, toca em 📲 Publico eu.\n` : "";
+  const loop = !baked && i.sound ? `🎵 Som próprio: ${i.sound}\n` : "";
   const voice = i.kind === "reel" ? `🎙️ Reel com narração (${i.spoken?.length ?? 0} falas) e batida própria\n` : "";
   const photo = i.photoOf ? `📸 Foto: ${i.photoOf}\n` : "";
   const film = i.film ? `🎬 Vídeo no reel: ${i.film}\n` : "";
-  const head = `${note ? note + "\n\n" : ""}📝 ${KIND[i.kind] ?? i.kind} · ${late ? "sai na próxima passagem" : `sai ${lisbon(i.at)}`}\n${baked ? `🎵 Música no vídeo: ${baked}\n` : ""}${record}${voice}${photo}${film}${tags.length ? `🏷️ ${tags.length} marcações: ${tags.slice(0, 12).map((h) => "@" + h).join(" ")}${tags.length > 12 ? " …" : ""}\n` : ""}\n`;
+  const head = `${note ? note + "\n\n" : ""}📝 ${KIND[i.kind] ?? i.kind} · ${late ? "sai na próxima passagem" : `sai ${lisbon(i.at)}`}\n${baked ? `🎵 Música no vídeo: ${baked}\n` : ""}${record}${loop}${voice}${photo}${film}${tags.length ? `🏷️ ${tags.length} marcações: ${tags.slice(0, 12).map((h) => "@" + h).join(" ")}${tags.length > 12 ? " …" : ""}\n` : ""}\n`;
   const foot = i.kind === "today"
     ? "\n\nSó stories, sem legenda: o texto acima é o resumo. Se não fizeres nada, saem à hora marcada."
     : `\n\nSe não fizeres nada, sai ${APPROVAL_HOLD_H > 0 ? `até ${APPROVAL_HOLD_H} h depois da hora marcada` : "à hora marcada"}. Para mudar a legenda, responde a esta mensagem.`;
@@ -137,8 +138,7 @@ async function sendPreview(i: QueueItem, q: QueueItem[], note = "") {
     const items = i.kind === "reel" ? [{ type: "video" as const, url: i.videoUrl! }] : [...(i.videoUrl ? [{ type: "video" as const, url: i.videoUrl }] : []), ...i.urls.slice(i.videoUrl ? 1 : 0).map((url) => ({ type: "photo" as const, url }))];
     try {
       if (items.length) await sendAlbum(items, label(i));
-      // Stories are shown only when they are content of their own (guides, "today"): the story of a
-      // normal post is its cover in a frame, which the album above already shows.
+      // Every story goes out with music, so the editor gets to hear it.
       const stories = (i.storyVideos ?? []).map((url) => ({ type: "video" as const, url }));
       if (stories.length) await sendAlbum(stories, items.length ? "Stories" : label(i));
     } catch (e) {

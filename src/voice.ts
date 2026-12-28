@@ -85,17 +85,26 @@ const PINS = ["chatterbox-tts==0.1.7", "faster-whisper==1.2.1", "setuptools<81"]
 // Faster than this and a listener who is not a native speaker loses words; the model speeds up when excited.
 const MAX_WPS = Number(process.env.HARDMAG_VOICE_MAX_WPS || 3.3);
 
+// Does this Python start? Not the same as "the file is there": it is a link to a Python uv keeps elsewhere, and
+// on GitHub that one was missing from the cache, so the link pointed at nothing.
+const runs = (py: string) => spawnSync(py, ["-c", "import sys"], { stdio: "ignore" }).status === 0;
+
 function storytellerPython(): string {
   const py = path.join(DIR2, ".venv", "bin", "python"), ready = path.join(DIR2, "ready");
-  if (fs.existsSync(py) && fs.existsSync(ready) && fs.readFileSync(ready, "utf8").trim() === PINS.join(" ")) return py;
+  if (fs.existsSync(ready) && fs.readFileSync(ready, "utf8").trim() === PINS.join(" ") && runs(py)) return py;
   if (spawnSync("uv", ["--version"], { stdio: "ignore" }).status !== 0) throw new Error("uv is not installed (it sets up the Python environment)");
   console.log(`  [voice] installing the storyteller voice once into ${DIR2} (about 1 GB, plus 3 GB of model on first use)`);
   fs.mkdirSync(DIR2, { recursive: true });
   const run = (args: string[]) => {
-    const r = spawnSync("uv", args, { stdio: ["ignore", "ignore", "inherit"], cwd: DIR2 });
+    // uv's own Python goes in DIR2 too: whoever keeps that folder (the GitHub cache) keeps a voice that works.
+    const r = spawnSync("uv", args, { stdio: ["ignore", "ignore", "inherit"], cwd: DIR2, env: { ...process.env, UV_PYTHON_INSTALL_DIR: path.join(DIR2, "python"), UV_PYTHON_PREFERENCE: "only-managed" } });
     if (r.status !== 0) throw new Error(`uv ${args.slice(0, 3).join(" ")} failed`);
   };
-  if (!fs.existsSync(py)) run(["venv", "--python", "3.11", ".venv"]);
+  fs.rmSync(ready, { force: true });
+  if (!runs(py)) {
+    fs.rmSync(path.join(DIR2, ".venv"), { recursive: true, force: true }); // half an environment stops uv
+    run(["venv", "--python", "3.11", ".venv"]);
+  }
   // On Linux the default torch build brings 5 GB of graphics-card libraries the runner has no use for.
   if (process.platform === "linux") run(["pip", "install", "--python", py, "torch==2.6.0", "torchaudio==2.6.0", "--index-url", "https://download.pytorch.org/whl/cpu"]);
   run(["pip", "install", "--python", py, ...PINS]);
@@ -106,7 +115,7 @@ function storytellerPython(): string {
 // The storyteller's Python, when it is already installed (depth.ts borrows it; it never installs it).
 export function readyPython(): string | undefined {
   const py = path.join(DIR2, ".venv", "bin", "python"), ready = path.join(DIR2, "ready");
-  return fs.existsSync(py) && fs.existsSync(ready) ? py : undefined;
+  return fs.existsSync(ready) && runs(py) ? py : undefined;
 }
 
 function seconds(file: string): number {

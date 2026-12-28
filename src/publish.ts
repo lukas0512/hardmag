@@ -3,6 +3,7 @@ import fs from "node:fs";
 import path from "node:path";
 import crypto from "node:crypto";
 import { CONFIG } from "./config.ts";
+import { markRefused } from "./identity.ts";
 
 const sleep = (ms: number) => new Promise((r) => setTimeout(r, ms));
 
@@ -41,8 +42,17 @@ export async function hostImage(file: string): Promise<string> {
   const day = new Date().toISOString().slice(0, 10);
   const bytes = fs.readFileSync(file);
   const put = (rel: string) => gh("PUT", `/repos/${CONFIG.mediaRepo}/contents/${rel}`, { message: `media: ${path.basename(rel)}`, content: bytes.toString("base64"), branch: CONFIG.mediaBranch });
+  // Every upload is a commit on the same branch: two at once and GitHub refuses one with 409. That, a 5xx or a
+  // dropped connection is tried again (a guide's reel was lost to a single 409 on 24 December 2026).
+  const upload = async (rel: string) => {
+    for (let n = 0; ; n++) {
+      const r = await put(rel).catch((e) => ({ status: 599, json: { message: (e as Error).message } as Record<string, any> }));
+      if ((r.status !== 409 && r.status !== 429 && r.status < 500) || n >= 5) return r;
+      await sleep(1500 * (n + 1) + Math.random() * 1500);
+    }
+  };
   let rel = `media/${day}/${path.basename(file)}`;
-  let r = await put(rel);
+  let r = await upload(rel);
   if (r.status === 422) {
     // The name is taken today. The same bytes: nothing to do. Other bytes (another render of the same
     // story, or a different file that happens to share the name): this file gets a name of its own, so
@@ -51,7 +61,7 @@ export async function hostImage(file: string): Promise<string> {
     const there = await gh("GET", `/repos/${CONFIG.mediaRepo}/contents/${rel}?ref=${CONFIG.mediaBranch}`);
     if (there.status === 200 && there.json.sha !== blob) {
       rel = rel.replace(/(\.\w+)$/, `-${blob.slice(0, 8)}$1`);
-      r = await put(rel);
+      r = await upload(rel);
     }
   }
   if (r.status >= 300 && r.status !== 422) throw new Error(`upload failed ${r.status}: ${JSON.stringify(r.json)}`);
@@ -59,10 +69,12 @@ export async function hostImage(file: string): Promise<string> {
   const url = file.endsWith(".mp4")
     ? `https://cdn.jsdelivr.net/gh/${CONFIG.mediaRepo}@${CONFIG.mediaBranch}/${rel}`
     : `https://raw.githubusercontent.com/${CONFIG.mediaRepo}/${CONFIG.mediaBranch}/${rel}`;
-  for (let i = 0; i < 15; i++) {
-    const head = await fetch(url, { method: "HEAD" });
-    if (head.ok) return url;
-    await sleep(2000);
+  // jsDelivr can take a couple of minutes to see a new file (30 s cost us all of Christmas Day's stories).
+  const until = Date.now() + (file.endsWith(".mp4") ? 240 : 60) * 1000;
+  for (let i = 0; Date.now() < until; i++) {
+    const head = await fetch(url, { method: "HEAD", signal: AbortSignal.timeout(20000) }).catch(() => undefined);
+    if (head?.ok) return url;
+    await sleep(Math.min(10000, 2000 + 1000 * i));
   }
   throw new Error(`hosted image never became reachable: ${url}`);
 }
@@ -91,12 +103,23 @@ async function waitReady(containerId: string) {
   throw new Error(`container ${containerId} not ready in time`);
 }
 
-// user_tags on the first image: tagged accounts get notified (and often reshare).
-const userTags = (handles: string[]) =>
-  JSON.stringify(handles.slice(0, 5).map((username, i) => ({ username, x: 0.18 + 0.16 * i, y: 0.9 })));
-// Many tags on one slide (a guide's day): spread over a grid so the tag bubbles don't stack.
+// Tagged accounts are notified, and a tag is what lets them reshare. Up to 20 on a photo (Instagram's limit).
+// A few sit in a row at the foot of the photo; many are spread over a grid so the bubbles don't stack.
+const userTags = (handles: string[]) => (handles.length > 5 ? slideTags(handles) : JSON.stringify(handles.map((username, i) => ({ username, x: +(0.18 + 0.16 * i).toFixed(2), y: 0.9 }))));
 const slideTags = (handles: string[]) =>
   JSON.stringify(handles.slice(0, 20).map((username, i) => ({ username, x: +(0.2 + 0.3 * (i % 3)).toFixed(2), y: +(0.3 + 0.1 * Math.floor(i / 3)).toFixed(2) })));
+// A reel is tagged as a whole: no position.
+const reelTags = (handles: string[]) => JSON.stringify(handles.slice(0, 20).map((username) => ({ username })));
+// A story mentions them where their names are printed, low on the frame (templates.ts storyMotion).
+const storyTags = (handles: string[]) => JSON.stringify(handles.slice(0, 20).map((username, i) => ({ username, x: +(0.2 + 0.3 * (i % 3)).toFixed(2), y: +(0.84 + 0.02 * Math.floor(i / 3)).toFixed(3) })));
+
+// Accounts Instagram refused in this run. A mention of an account that isn't there is a dead link in our
+// caption, so it comes out of the text too (unless we checked the account by hand: some just don't allow tags).
+const refused = new Set<string>();
+export function withoutDeadMentions(caption: string): string {
+  for (const h of refused) caption = caption.replace(new RegExp(` ?\\(@${h.replace(/\./g, "\\.")}\\)| ?@${h.replace(/\./g, "\\.")}(?![\\w.]*\\w)`, "gi"), "");
+  return caption.replace(/\n{3,}/g, "\n\n");
+}
 
 // Creates a media container; if Instagram refuses some tagged accounts (private, renamed, gone:
 // code 110 / subcode 2207018 "Os seguintes usuários não podem ser acessados: a, b"), drop just those
@@ -107,13 +130,14 @@ async function createMedia(params: Record<string, string>): Promise<string> {
       return (await ig(`${CONFIG.igUserId}/media`, params)).id;
     } catch (e) {
       const msg = (e as Error).message;
-      if (!params.user_tags || !/2207018|Invalid user id/.test(msg)) throw e;
+      if (!params.user_tags || params.collaborators || !/2207018|Invalid user id/.test(msg)) throw e; // with an invite in it, we can't tell which of the two was refused
       const named = /:\s*([^"]+?)"\s*,\s*"error_user_title/.exec(msg)?.[1] ?? "";
       const bad = new Set(named.split(/[,\s]+/).map((x) => x.replace(/^@/, "").toLowerCase()).filter(Boolean));
       const tags = JSON.parse(params.user_tags) as { username: string }[];
       const kept = bad.size ? tags.filter((t) => !bad.has(t.username.toLowerCase())) : [];
       console.log(`  tag refused (${[...bad].join(", ") || "unknown account"}), ${bad.size ? "dropping it" : "dropping this slide's tags"}`);
       if (kept.length === tags.length) throw e;
+      if (bad.size) for (const h of markRefused([...bad])) refused.add(h);
       params = { ...params };
       if (kept.length) params.user_tags = JSON.stringify(kept);
       else delete params.user_tags;
@@ -162,16 +186,24 @@ export async function buildContainer(imageUrls: string[], caption: string, tagHa
 // Parent container with a collab invite: the tagged artists get an invite in their notifications
 // and, if they accept, the post shows on their profile too. If Instagram refuses the invite
 // (private account, invites off), build it again without one so the post still goes out.
-async function parentContainer(params: Record<string, string>, tagHandles: string[]): Promise<string> {
+async function parentContainer(params: Record<string, string>, tagHandles: string[], collab = true): Promise<string> {
   const me = CONFIG.igUserId;
-  if (tagHandles.length) {
-    try {
-      return await createMedia({ ...params, collaborators: JSON.stringify(tagHandles.slice(0, 3)) });
-    } catch (e) {
-      console.log(`  collab invite refused, posting without it: ${(e as Error).message.slice(0, 160)}`);
-    }
+  if (params.caption) params = { ...params, caption: withoutDeadMentions(params.caption) };
+  tagHandles = tagHandles.filter((h) => !refused.has(h.toLowerCase()));
+  const invite = (hs: string[]) => createMedia({ ...params, collaborators: JSON.stringify(hs.slice(0, 3)) });
+  if (!collab || !tagHandles.length) return await createMedia(params);
+  try {
+    return await invite(tagHandles);
+  } catch (e) {
+    console.log(`  collab invite refused, posting without it: ${(e as Error).message.slice(0, 160)}`);
+    // Was it the invite, or an account that doesn't exist? Building it without the invite tells us which.
+    const n = refused.size, id = await createMedia(params);
+    const left = tagHandles.filter((h) => !refused.has(h.toLowerCase()));
+    if (refused.size > n && left.length) return await invite(left).catch(() => id);
+    // One of the three may not take invites (a festival, a pope): the main name still gets theirs. An accepted
+    // invite puts the post on their profile, in front of their followers: the best thing that can happen to it.
+    return left.length > 1 ? await invite(left.slice(0, 1)).catch(() => id) : id;
   }
-  return await createMedia(params);
 }
 
 export async function publishToInstagram(imageUrls: string[], caption: string, tagHandles: string[] = [], videoUrl?: string, slideHandles?: string[][]): Promise<string> {
@@ -180,17 +212,18 @@ export async function publishToInstagram(imageUrls: string[], caption: string, t
   return pub.id;
 }
 
+// collab: also invite the first accounts to share it as their own post (not for the weekly round-up, which is nobody's in particular).
 // Reel: one vertical video, shown in the Reels tab and on the profile grid, with our own frame as its cover.
 // The API takes no music from Instagram's library: the sound is whatever is in the file (our narration and loop).
-export async function buildReel(videoUrl: string, caption: string, tagHandles: string[] = [], coverUrl?: string): Promise<string> {
+export async function buildReel(videoUrl: string, caption: string, tagHandles: string[] = [], coverUrl?: string, collab = true): Promise<string> {
   if (!CONFIG.igUserId || !CONFIG.igToken) throw new Error("IG_USER_ID and IG_ACCESS_TOKEN are required");
-  const params: Record<string, string> = { media_type: "REELS", video_url: videoUrl, caption, share_to_feed: "true", ...(coverUrl ? { cover_url: coverUrl } : {}) };
-  const id = await parentContainer(params, tagHandles);
+  const params: Record<string, string> = { media_type: "REELS", video_url: videoUrl, caption, share_to_feed: "true", ...(tagHandles.length ? { user_tags: reelTags(tagHandles) } : {}), ...(coverUrl ? { cover_url: coverUrl } : {}) };
+  const id = await parentContainer(params, tagHandles, collab);
   await waitReady(id);
   return id;
 }
-export async function publishReel(videoUrl: string, caption: string, tagHandles: string[] = [], coverUrl?: string): Promise<string> {
-  const id = await buildReel(videoUrl, caption, tagHandles, coverUrl);
+export async function publishReel(videoUrl: string, caption: string, tagHandles: string[] = [], coverUrl?: string, collab = true): Promise<string> {
+  const id = await buildReel(videoUrl, caption, tagHandles, coverUrl, collab);
   return (await ig(`${CONFIG.igUserId}/media_publish`, { creation_id: id })).id;
 }
 
@@ -204,15 +237,24 @@ export async function refreshIgToken(): Promise<{ token: string; expiresInDays: 
   return { token: json.access_token, expiresInDays: Math.round(json.expires_in / 86400) };
 }
 
-// Story: a single 9:16 image. Stickers (polls, links) aren't available through the API, so the
-// image itself carries the call to action.
-export async function buildStory(imageUrl: string): Promise<string> {
-  const media: Record<string, string> = /\.mp4(\?|$)/i.test(imageUrl) ? { video_url: imageUrl } : { image_url: imageUrl };
-  const id = (await ig(`${CONFIG.igUserId}/media`, { media_type: "STORIES", ...media })).id;
+// Story: a single 9:16 image or clip. Stickers (polls, links) and Instagram's music aren't available through
+// the API: the sound is in the clip itself. Mentions are: everybody in the post is mentioned, so they get it in
+// their messages and can add it to their own story.
+export async function buildStory(mediaUrl: string, tagHandles: string[] = []): Promise<string> {
+  const media: Record<string, string> = /\.mp4(\?|$)/i.test(mediaUrl) ? { video_url: mediaUrl } : { image_url: mediaUrl };
+  const params = { media_type: "STORIES", ...media, ...(tagHandles.length ? { user_tags: storyTags(tagHandles) } : {}) };
+  let id: string;
+  try {
+    id = await createMedia(params);
+  } catch (e) {
+    if (!tagHandles.length) throw e;
+    console.log(`  story mentions refused, going without: ${(e as Error).message.slice(0, 160)}`);
+    id = await createMedia({ media_type: "STORIES", ...media });
+  }
   await waitReady(id);
   return id;
 }
-export async function publishStory(imageUrl: string): Promise<string> {
-  const id = await buildStory(imageUrl);
+export async function publishStory(mediaUrl: string, tagHandles: string[] = []): Promise<string> {
+  const id = await buildStory(mediaUrl, tagHandles);
   return (await ig(`${CONFIG.igUserId}/media_publish`, { creation_id: id })).id;
 }

@@ -4,6 +4,7 @@ Description=HARDMAG: prepare the week / weekend guide when one is missing
 [Service]
 Type=oneshot
 Environment=HARDMAG_DIR=%h/hardmag-work/hardmag
+Environment=HARDMAG_CLONE=1
 ExecStart=/usr/bin/bash -c 'bash %h/hardmag-work/bin/guides-local.sh >> %h/logs/hardmag-guides.log 2>&1'
 TimeoutStartSec=45min
 Nice=10

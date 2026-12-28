@@ -1,8 +1,11 @@
 [
   {
-    "name": "The Prodigy",
-    "guess": "theprodigy",
-    "at": "2026-11-30T14:41:16.995Z"
+    "name": "Søliid Community",
+    "at": "2026-11-29T20:04:13.691Z"
+  },
+  {
+    "name": "Balagan",
+    "at": "2026-11-29T20:04:13.691Z"
   },
   {
     "name": "Liam Howlett",
@@ -45,10 +48,6 @@
     "at": "2026-12-01T00:52:19.805Z"
   },
   {
-    "name": "Thom Yorke",
-    "at": "2026-12-01T04:40:08.929Z"
-  },
-  {
     "name": "CPH:DOX",
     "at": "2026-12-01T04:40:08.929Z"
   },
@@ -65,32 +64,12 @@
     "at": "2026-12-01T07:06:30.365Z"
   },
   {
-    "name": "Lou Drago",
-    "at": "2026-12-01T07:06:30.365Z"
-  },
-  {
     "name": "BLEID",
     "at": "2026-12-01T07:06:30.365Z"
   },
   {
-    "name": "Jeff Mills",
-    "at": "2026-12-01T16:12:36.367Z"
-  },
-  {
     "name": "Komplexo Tempo",
     "at": "2026-12-01T16:12:36.367Z"
-  },
-  {
-    "name": "Dino D'Santiago",
-    "at": "2026-12-02T09:50:45.026Z"
-  },
-  {
-    "name": "Sound Waves",
-    "at": "2026-12-02T10:09:27.432Z"
-  },
-  {
-    "name": "Azyr",
-    "at": "2026-12-02T10:09:27.432Z"
   },
   {
     "name": "Zapravka",
@@ -111,10 +90,6 @@
   {
     "name": "Sony Music",
     "at": "2026-12-02T12:27:43.970Z"
-  },
-  {
-    "name": "Adrián Mills",
-    "at": "2026-12-02T15:08:08.694Z"
   },
   {
     "name": "Suno",
@@ -201,11 +176,6 @@
     "at": "2026-12-04T11:58:15.504Z"
   },
   {
-    "name": "Hyperdub",
-    "guess": "hyperdub",
-    "at": "2026-12-04T11:58:15.504Z"
-  },
-  {
     "name": "Jordan Firstman",
     "guess": "jordanfirstman",
     "at": "2026-12-05T16:46:21.241Z"
@@ -221,18 +191,8 @@
     "at": "2026-12-05T20:13:14.670Z"
   },
   {
-    "name": "Gesaffelstein",
-    "guess": "gesaffelstein",
-    "at": "2026-12-05T20:23:45.330Z"
-  },
-  {
     "name": "Ed Banger",
     "guess": "edbangerrecords",
-    "at": "2026-12-05T20:23:45.330Z"
-  },
-  {
-    "name": "Because Music",
-    "guess": "becausemusic",
     "at": "2026-12-05T20:23:45.330Z"
   },
   {
@@ -260,11 +220,6 @@
     "at": "2026-12-06T01:09:08.438Z"
   },
   {
-    "name": "James Hype",
-    "guess": "jameshype",
-    "at": "2026-12-06T04:47:20.132Z"
-  },
-  {
     "name": "Symphonik Records",
     "at": "2026-12-07T11:47:36.207Z"
   },
@@ -273,21 +228,8 @@
     "at": "2026-12-08T03:13:55.362Z"
   },
   {
-    "name": "The Ransom Note",
-    "guess": "theransomnote",
-    "at": "2026-12-08T03:13:55.362Z"
-  },
-  {
-    "name": "Danny Rampling",
-    "at": "2026-12-08T10:42:17.968Z"
-  },
-  {
     "name": "Space Ibiza",
     "at": "2026-12-08T10:42:17.968Z"
-  },
-  {
-    "name": "Blawan",
-    "at": "2026-12-08T11:05:02.733Z"
   },
   {
     "name": "Jane Fitz",
@@ -295,10 +237,6 @@
   },
   {
     "name": "KMRU",
-    "at": "2026-12-08T11:05:02.734Z"
-  },
-  {
-    "name": "Joel Mull",
     "at": "2026-12-08T11:05:02.734Z"
   },
   {
@@ -318,14 +256,6 @@
     "at": "2026-12-08T14:42:33.599Z"
   },
   {
-    "name": "Carl Craig",
-    "at": "2026-12-09T01:26:43.194Z"
-  },
-  {
-    "name": "Jason Isbell",
-    "at": "2026-12-09T01:26:43.196Z"
-  },
-  {
     "name": "Plus 8",
     "at": "2026-12-09T04:46:33.738Z"
   },
@@ -340,23 +270,6 @@
   {
     "name": "Terminal V Croatia",
     "at": "2026-12-09T07:32:36.928Z"
-  },
-  {
-    "name": "Ben Klock",
-    "at": "2026-12-09T07:32:36.928Z"
-  },
-  {
-    "name": "Rødhåd",
-    "at": "2026-12-09T07:32:36.928Z"
-  },
-  {
-    "name": "NOS Alive",
-    "at": "2026-12-09T10:25:46.404Z"
-  },
-  {
-    "name": "Beatport",
-    "guess": "beatport",
-    "at": "2026-12-09T12:13:30.498Z"
   },
   {
     "name": "5 Mag",
@@ -375,11 +288,6 @@
     "at": "2026-12-09T14:31:22.313Z"
   },
   {
-    "name": "Daft Punk",
-    "guess": "daftpunk",
-    "at": "2026-12-09T14:31:22.313Z"
-  },
-  {
     "name": "RIOT",
     "at": "2026-12-09T17:28:44.436Z"
   },
@@ -392,27 +300,11 @@
     "at": "2026-12-09T17:28:44.437Z"
   },
   {
-    "name": "Del Groove",
-    "at": "2026-12-09T17:28:44.437Z"
-  },
-  {
-    "name": "Supa Squad",
-    "at": "2026-12-09T17:28:44.437Z"
-  },
-  {
     "name": "Pioneer Works",
     "at": "2026-12-10T01:13:50.489Z"
   },
   {
     "name": "KNTXT",
-    "at": "2026-12-10T04:27:29.458Z"
-  },
-  {
-    "name": "Oscar and the Wolf",
-    "at": "2026-12-10T04:27:29.458Z"
-  },
-  {
-    "name": "Len Faki",
     "at": "2026-12-10T04:27:29.458Z"
   },
   {
@@ -426,10 +318,6 @@
   {
     "name": "Open Channels",
     "at": "2026-12-10T07:21:47.653Z"
-  },
-  {
-    "name": "DVS1",
-    "at": "2026-12-10T07:21:47.654Z"
   },
   {
     "name": "Brandwerk",
@@ -469,10 +357,6 @@
     "at": "2026-12-11T10:47:53.705Z"
   },
   {
-    "name": "Horse Lords",
-    "at": "2026-12-11T10:47:53.705Z"
-  },
-  {
     "name": "Jonathan Uliel Saldanha",
     "at": "2026-12-11T10:47:53.706Z"
   },
@@ -483,10 +367,6 @@
   {
     "name": "North Fest 200",
     "at": "2026-12-11T14:51:44.400Z"
-  },
-  {
-    "name": "L'Impératrice",
-    "at": "2026-12-11T17:48:21.338Z"
   },
   {
     "name": "Cascais Atlantic Sunsets",
@@ -507,32 +387,12 @@
     "at": "2026-12-12T03:05:51.037Z"
   },
   {
-    "name": "Lee Foss",
-    "at": "2026-12-12T03:05:51.038Z"
-  },
-  {
     "name": "Bontan",
-    "at": "2026-12-12T03:05:51.038Z"
-  },
-  {
-    "name": "Camden Cox",
     "at": "2026-12-12T03:05:51.038Z"
   },
   {
     "name": "Emmanuel Jal",
     "at": "2026-12-12T03:05:51.038Z"
-  },
-  {
-    "name": "Moderat",
-    "at": "2026-12-13T07:44:13.763Z"
-  },
-  {
-    "name": "Apparat",
-    "at": "2026-12-13T07:44:13.763Z"
-  },
-  {
-    "name": "Modeselektor",
-    "at": "2026-12-13T07:44:13.764Z"
   },
   {
     "name": "Gudu Records",
@@ -551,15 +411,7 @@
     "at": "2026-12-13T09:58:30.339Z"
   },
   {
-    "name": "Surgeon",
-    "at": "2026-12-13T09:58:30.340Z"
-  },
-  {
     "name": "Regis",
-    "at": "2026-12-13T09:58:30.340Z"
-  },
-  {
-    "name": "Egyptian Lover",
     "at": "2026-12-13T09:58:30.340Z"
   },
   {
@@ -577,11 +429,6 @@
   {
     "name": "Drumsheds",
     "at": "2026-12-14T12:03:33.093Z"
-  },
-  {
-    "name": "Fatboy Slim",
-    "guess": "fatboyslim",
-    "at": "2026-12-14T17:58:34.854Z"
   },
   {
     "name": "Bloom",
@@ -629,10 +476,6 @@
     "at": "2026-12-16T02:12:54.047Z"
   },
   {
-    "name": "Tim Engelhardt",
-    "at": "2026-12-16T02:12:54.047Z"
-  },
-  {
     "name": "Die Antwoord",
     "at": "2026-12-16T04:25:19.720Z"
   },
@@ -643,10 +486,6 @@
   {
     "name": "Sagres Campo Pequeno",
     "at": "2026-12-16T04:25:19.720Z"
-  },
-  {
-    "name": "Hermanos Gutiérrez",
-    "at": "2026-12-16T04:25:19.721Z"
   },
   {
     "name": "Station",
@@ -667,10 +506,6 @@
   {
     "name": "Millhoff",
     "at": "2026-12-16T11:53:08.548Z"
-  },
-  {
-    "name": "King Kami",
-    "at": "2026-12-16T11:53:08.549Z"
   },
   {
     "name": "PAL",
@@ -733,11 +568,6 @@
     "at": "2026-12-18T04:54:19.207Z"
   },
   {
-    "name": "Marco Carola",
-    "guess": "marcocarola",
-    "at": "2026-12-18T07:17:57.786Z"
-  },
-  {
     "name": "ORA Curated",
     "at": "2026-12-18T07:17:57.786Z"
   },
@@ -748,16 +578,6 @@
   {
     "name": "Black Coffee",
     "guess": "realblackcoffee",
-    "at": "2026-12-18T07:17:57.787Z"
-  },
-  {
-    "name": "Solomun",
-    "guess": "solomun",
-    "at": "2026-12-18T07:17:57.787Z"
-  },
-  {
-    "name": "Paul Kalkbrenner",
-    "guess": "paulkalkbrenner",
     "at": "2026-12-18T07:17:57.787Z"
   },
   {
@@ -786,10 +606,6 @@
     "at": "2026-12-19T01:26:30.412Z"
   },
   {
-    "name": "2manydjs",
-    "at": "2026-12-19T01:26:30.412Z"
-  },
-  {
     "name": "Chloe Caillet",
     "at": "2026-12-19T01:26:30.413Z"
   },
@@ -804,10 +620,6 @@
   },
   {
     "name": "Mochakk",
-    "at": "2026-12-19T04:44:16.398Z"
-  },
-  {
-    "name": "Sven Väth",
     "at": "2026-12-19T04:44:16.398Z"
   },
   {
@@ -881,11 +693,6 @@
     "at": "2026-12-20T07:18:49.428Z"
   },
   {
-    "name": "Dom Dolla",
-    "guess": "domdolla",
-    "at": "2026-12-20T07:18:49.428Z"
-  },
-  {
     "name": "MöTAO",
     "at": "2026-12-20T20:03:37.758Z"
   },
@@ -900,14 +707,6 @@
   {
     "name": "Collect LX Factory",
     "at": "2026-12-20T20:03:37.767Z"
-  },
-  {
-    "name": "Maria Pistolas",
-    "at": "2026-12-20T20:03:37.769Z"
-  },
-  {
-    "name": "Sama' Abdulhadi",
-    "at": "2026-12-20T20:03:37.769Z"
   },
   {
     "name": "Johan",
@@ -926,35 +725,15 @@
     "at": "2026-12-20T20:03:37.772Z"
   },
   {
-    "name": "Sandro Martins",
-    "at": "2026-12-20T20:03:37.772Z"
-  },
-  {
     "name": "Sphazm",
     "at": "2026-12-20T20:03:37.774Z"
-  },
-  {
-    "name": "Cruz",
-    "at": "2026-12-20T20:03:37.774Z"
-  },
-  {
-    "name": "Lake Haze",
-    "at": "2026-12-20T20:03:39.441Z"
   },
   {
     "name": "Dexter",
     "at": "2026-12-20T20:03:39.441Z"
   },
   {
-    "name": "Horse Meat Disco",
-    "at": "2026-12-20T20:03:39.441Z"
-  },
-  {
     "name": "Skrillex",
-    "at": "2026-12-21T06:53:11.188Z"
-  },
-  {
-    "name": "Louie Vega",
     "at": "2026-12-21T06:53:11.188Z"
   },
   {
@@ -986,11 +765,6 @@
     "at": "2026-12-22T04:49:57.067Z"
   },
   {
-    "name": "Native Instruments",
-    "guess": "native_instruments",
-    "at": "2026-12-22T07:14:52.795Z"
-  },
-  {
     "name": "inMusic",
     "at": "2026-12-22T07:14:52.796Z"
   },
@@ -1007,24 +781,12 @@
     "at": "2026-12-22T10:10:09.907Z"
   },
   {
-    "name": "Drumming GP",
-    "at": "2026-12-22T10:10:09.908Z"
-  },
-  {
-    "name": "Sam Slater",
-    "at": "2026-12-22T10:10:09.908Z"
-  },
-  {
     "name": "Juan Atkins",
     "at": "2026-12-22T14:37:26.207Z"
   },
   {
     "name": "Metroplex",
     "at": "2026-12-22T14:37:26.207Z"
-  },
-  {
-    "name": "Kevin Saunderson",
-    "at": "2026-12-22T14:37:26.208Z"
   },
   {
     "name": "Derrick May",
@@ -1043,23 +805,6 @@
     "at": "2026-12-22T17:30:20.081Z"
   },
   {
-    "name": "Repopulate Mars",
-    "guess": "repopulatemars",
-    "at": "2026-12-22T17:30:20.082Z"
-  },
-  {
-    "name": "&ME",
-    "at": "2026-12-22T17:30:20.082Z"
-  },
-  {
-    "name": "Techno & Chill",
-    "at": "2026-12-22T17:30:20.082Z"
-  },
-  {
-    "name": "Buraka Som Sistema",
-    "at": "2026-12-23T01:09:39.356Z"
-  },
-  {
     "name": "Enchufada",
     "at": "2026-12-23T01:09:39.357Z"
   },
@@ -1068,33 +813,8 @@
     "at": "2026-12-23T01:09:39.357Z"
   },
   {
-    "name": "M.I.A.",
-    "at": "2026-12-23T01:09:39.357Z"
-  },
-  {
-    "name": "DJ Minx",
-    "at": "2026-12-23T04:32:54.018Z"
-  },
-  {
     "name": "UNIGHT",
     "at": "2026-12-23T07:34:40.222Z"
-  },
-  {
-    "name": "Marshall Jefferson",
-    "at": "2026-12-23T11:56:54.848Z"
-  },
-  {
-    "name": "Trax Records",
-    "at": "2026-12-23T11:56:54.849Z"
-  },
-  {
-    "name": "Kanye West",
-    "at": "2026-12-23T11:56:54.849Z"
-  },
-  {
-    "name": "Drumcode",
-    "guess": "drumcode",
-    "at": "2026-12-24T00:56:48.762Z"
   },
   {
     "name": "AlphaTheta",
@@ -1109,48 +829,12 @@
     "at": "2026-12-24T12:32:22.584Z"
   },
   {
-    "name": "Go$Pel",
-    "at": "2026-12-24T12:32:22.585Z"
-  },
-  {
-    "name": "Onlynumbers",
-    "at": "2026-12-24T12:32:22.586Z"
-  },
-  {
-    "name": "Harbour Music Shelter",
-    "at": "2026-12-24T12:32:22.588Z"
-  },
-  {
-    "name": "Rūmu",
-    "at": "2026-12-24T12:32:22.589Z"
-  },
-  {
-    "name": "Alejandro Mosso",
-    "at": "2026-12-24T12:32:22.589Z"
-  },
-  {
-    "name": "Gaddam",
-    "at": "2026-12-24T12:32:22.591Z"
-  },
-  {
     "name": "Núcleo",
     "at": "2026-12-24T12:32:22.592Z"
   },
   {
-    "name": "Carmo Rooftop",
-    "at": "2026-12-24T12:32:22.594Z"
-  },
-  {
     "name": "Strobert",
     "at": "2026-12-24T12:32:33.521Z"
-  },
-  {
-    "name": "Switch Porto",
-    "at": "2026-12-25T01:11:47.677Z"
-  },
-  {
-    "name": "DJ Vibe",
-    "at": "2026-12-25T07:50:26.969Z"
   },
   {
     "name": "Low Pressings",
@@ -1158,10 +842,6 @@
   },
   {
     "name": "Locomia",
-    "at": "2026-12-25T07:50:26.970Z"
-  },
-  {
-    "name": "Chus & Ceballos",
     "at": "2026-12-25T07:50:26.970Z"
   },
   {
@@ -1177,32 +857,12 @@
     "at": "2026-12-25T12:06:34.328Z"
   },
   {
-    "name": "Shcuro",
-    "at": "2026-12-25T12:06:34.328Z"
-  },
-  {
     "name": "Doof in the Park",
     "at": "2026-12-26T07:09:16.153Z"
   },
   {
-    "name": "RoRo",
-    "at": "2026-12-26T07:09:16.153Z"
-  },
-  {
-    "name": "Hï Ibiza",
-    "at": "2026-12-26T07:09:16.154Z"
-  },
-  {
     "name": "Creamfields",
     "at": "2026-12-26T07:09:16.154Z"
-  },
-  {
-    "name": "Tidy Trax",
-    "at": "2026-12-26T07:09:16.154Z"
-  },
-  {
-    "name": "Príncipe Discos",
-    "at": "2026-12-26T12:10:11.563Z"
   },
   {
     "name": "DJ Pausas",
@@ -1221,6 +881,30 @@
     "at": "2026-12-26T12:10:11.564Z"
   },
   {
+    "name": "GRISHAGREG",
+    "at": "2026-12-26T18:42:40.085Z"
+  },
+  {
+    "name": "Nadezda",
+    "at": "2026-12-26T18:42:40.085Z"
+  },
+  {
+    "name": "Boiler",
+    "at": "2026-12-26T18:42:40.086Z"
+  },
+  {
+    "name": "Brandi Herrera",
+    "at": "2026-12-26T18:42:40.086Z"
+  },
+  {
+    "name": "Lkg",
+    "at": "2026-12-26T18:42:40.086Z"
+  },
+  {
+    "name": "Epidemia",
+    "at": "2026-12-26T18:42:40.086Z"
+  },
+  {
     "name": "Movement Detroit",
     "guess": "movementdetroit",
     "at": "2026-12-28T00:53:58.017Z"
@@ -1228,5 +912,25 @@
   {
     "name": "Paxahau",
     "at": "2026-12-28T00:53:58.017Z"
+  },
+  {
+    "name": "Ebmath",
+    "at": "2026-12-28T10:54:54.022Z"
+  },
+  {
+    "name": "World Youth Day",
+    "at": "2026-12-28T10:54:54.022Z"
+  },
+  {
+    "name": "Disturb",
+    "at": "2026-12-28T10:57:19.525Z"
+  },
+  {
+    "name": "Yonti",
+    "at": "2026-12-28T10:57:19.525Z"
+  },
+  {
+    "name": "Varela",
+    "at": "2026-12-28T10:57:19.525Z"
   }
 ]
