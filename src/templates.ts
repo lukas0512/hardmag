@@ -6,7 +6,9 @@ import path from "node:path";
 import { pathToFileURL } from "node:url";
 import { ROOT, BRAND } from "./config.ts";
 
-export type Slide = { html: string; width: number; height: number; name: string; transparent?: boolean };
+// film: moving background of an animated slide (a clip of ours, played by render.ts into #film). `beat`: the clip is
+// one hit, played again on every beat, that many seconds apart.
+export type Slide = { html: string; width: number; height: number; name: string; transparent?: boolean; film?: { file: string; beat?: number } };
 
 export type PostContent = {
   slug: string;
@@ -60,12 +62,25 @@ const gridBg = "body{background-image:linear-gradient(rgba(244,244,242,.05) 1px,
 // how much black goes over it (a dense list needs more). Without the folder it is the plain grid, as before.
 const BACKDROPS = path.join(ROOT, "backdrops");
 const backdrops = fs.existsSync(BACKDROPS) ? fs.readdirSync(BACKDROPS).filter((f) => f.endsWith(".jpg")).sort() : [];
+const seedOf = (key: string) => [...key].reduce((h, c) => (h * 31 + c.charCodeAt(0)) >>> 0, 7);
+const veil = (dim: number) => `linear-gradient(180deg,rgba(11,11,12,${dim + 0.12}) 0,rgba(11,11,12,${dim}) 45%,rgba(11,11,12,${dim}) 78%,rgba(11,11,12,${dim + 0.2}) 100%)`;
 const paper = (key: string, n: number, dim = 0.5) => {
   if (!backdrops.length) return gridBg;
-  const seed = [...key].reduce((h, c) => (h * 31 + c.charCodeAt(0)) >>> 0, 7);
-  const file = pathToFileURL(path.join(BACKDROPS, backdrops[(seed + n) % backdrops.length])).href;
-  return `body{background:linear-gradient(180deg,rgba(11,11,12,${dim + 0.12}) 0,rgba(11,11,12,${dim}) 45%,rgba(11,11,12,${dim}) 78%,rgba(11,11,12,${dim + 0.2}) 100%),url("${file}") 50% 50%/cover no-repeat #0b0b0c}`;
+  const file = pathToFileURL(path.join(BACKDROPS, backdrops[(seedOf(key) + n) % backdrops.length])).href;
+  return `body{background:${veil(dim)},url("${file}") 50% 50%/cover no-repeat #0b0b0c}`;
 };
+// The same idea for animated slides: a dark clip of ours moving behind the list (backdrops/*.mp4, 9:16, at least as
+// long as a story). A name ending in "-beat" is a single hit (a loudspeaker), replayed on every beat of the music.
+// The still texture stays underneath: it is what shows if the clip can't be read.
+const films = fs.existsSync(BACKDROPS) ? fs.readdirSync(BACKDROPS).filter((f) => f.endsWith(".mp4")).sort() : [];
+const filmFor = (key: string, n: number, beat: number): Slide["film"] => {
+  if (!films.length) return;
+  const f = films[(seedOf(key) + n) % films.length];
+  return { file: path.join(BACKDROPS, f), ...(f.endsWith("-beat.mp4") ? { beat } : {}) };
+};
+const filmLayer = `<div id="film"><img alt=""><i></i></div>`;
+const filmCss = (dim: number) => `
+  body{isolation:isolate}#film{display:none;position:absolute;inset:0;z-index:-1;overflow:hidden;background:#0b0b0c}#film img{width:100%;height:100%;object-fit:cover;display:block}#film i{position:absolute;inset:0;background:${veil(dim)}}`;
 // Where the content of a text slide starts, the same on every slide.
 const TOP = 290;
 // Text scrims over a photo, as strong as the photo needs: a bright photo gets more, a dark one less.
@@ -604,7 +619,7 @@ export function citySlides(slug: string, c: CitySlides, issue: number | undefine
 const MOON = `<svg viewBox="0 0 24 24"><path d="M20.5 14.6A8.6 8.6 0 0 1 9.4 3.5a8.6 8.6 0 1 0 11.1 11.1z" fill="currentColor"/></svg>`;
 const SUN = `<svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="4.6" fill="currentColor"/><g stroke="currentColor" stroke-width="2.2" stroke-linecap="round">${[0, 45, 90, 135, 180, 225, 270, 315].map((a) => `<line x1="12" y1="2.2" x2="12" y2="4.6" transform="rotate(${a} 12 12)"/>`).join("")}</g></svg>`;
 const CORE_MOOD = /HARD|BOUNC|FAST GROOVE|SCHRANZ|INDUSTRIAL/;
-export function storyDay(slug: string, title: string, day: string, city: string, items: WeekItem[], pg: { page: number; pages: number; total?: number }, issue: number | undefined, cta: { line: string; sub: string }, beat = 60 / 130): Slide {
+export function storyDay(slug: string, title: string, day: string, city: string, items: WeekItem[], pg: { page: number; pages: number; total?: number; n?: number }, issue: number | undefined, cta: { line: string; sub: string }, beat = 60 / 130): Slide {
   const T = 5;
   const rows = items
     .map((e, i) => {
@@ -622,7 +637,7 @@ export function storyDay(slug: string, title: string, day: string, city: string,
     .join("");
   const [dow, dd] = day.split(" ");
   const other = city === "Porto" ? "Lisbon" : "Porto";
-  const body = `<div class="top">${stamp(issue, title)}<span class="tabs mono"><span class="tab on">${esc(city)}</span><span class="tab">${esc(other)}</span></span></div>
+  const body = `${filmLayer}<div class="top">${stamp(issue, title)}<span class="tabs mono"><span class="tab on">${esc(city)}</span><span class="tab">${esc(other)}</span></span></div>
   <header><div class="mono kick">${esc(title)} · departures</div><h1 class="head big">${esc(dow)} <span class="hl">${esc(dd ?? "")}</span></h1></header>
   <div class="cityb mono"><span>${esc(city)}</span><span>${pg.total ?? items.length} ${(pg.total ?? items.length) === 1 ? "party" : "parties"}${pg.pages > 1 ? ` · ${pg.page}/${pg.pages}` : ""}</span></div>
   <main data-fit data-max="975" data-min="18">${rows}</main>
@@ -651,7 +666,8 @@ export function storyDay(slug: string, title: string, day: string, city: string,
   };
   window.draw(0);
   </script>`;
-  const extra = `${paper(`${title}${day}${city}`, pg.page, items.length > 2 ? 0.7 : 0.62)}${chipCss}
+  const n = pg.n ?? pg.page, dim = items.length > 2 ? 0.7 : 0.62;
+  const extra = `${paper(slug, n, dim)}${filmCss(dim)}${chipCss}
   html,body{width:1080px}
   .top{position:absolute;top:220px;left:72px;right:72px;display:flex;justify-content:space-between;align-items:center}
   .top .stamp .w{font-size:44px}
@@ -680,7 +696,7 @@ export function storyDay(slug: string, title: string, day: string, city: string,
   .pr{margin-left:auto;font-size:.52em;color:#f4f4f2;flex:none;padding-left:.4em}
   .cta{position:absolute;left:72px;right:72px;top:1612px;border-top:2px solid rgba(244,244,242,.5);padding-top:20px}
   .c1{font-size:46px;letter-spacing:-.03em}.c2{display:flex;justify-content:space-between;font-size:21px;margin-top:10px;color:#cfd0d2}`;
-  return { html: page(body, extra, 1920), width: 1080, height: 1920, name: `${slug}-story-${day.replace(/\s+/g, "").toLowerCase()}-${city.toLowerCase()}-${pg.page}` };
+  return { html: page(body, extra, 1920), width: 1080, height: 1920, name: `${slug}-story-${day.replace(/\s+/g, "").toLowerCase()}-${city.toLowerCase()}-${pg.page}`, film: filmFor(slug, n, beat) };
 }
 
 /* ---------- Reel (1080x1920, animated): a post told as a vertical video ---------- */

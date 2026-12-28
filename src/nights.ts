@@ -99,7 +99,7 @@ export function nightStories(slug: string, title: string, nights: [string, WeekI
         out.push({
           sound,
           handles: inTurn(shown.map((e) => e.handles ?? []), 20),
-          slide: storyDay(slug, title, d, c, shown, { page: p + 1, pages, total: ys.length }, issue, cta, 60 / sound.bpm),
+          slide: storyDay(slug, title, d, c, shown, { page: p + 1, pages, total: ys.length, n: out.length }, issue, cta, 60 / sound.bpm),
         });
       }
     }
