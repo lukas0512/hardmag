@@ -1,8 +1,8 @@
 # HARDMAG: fila de posts
 
-Atualizado segunda, 28/12, 04:32 (hora de Lisboa). Cada post é escrito, revisado pelo editor-chefe, renderizado e testado na API do Instagram até 2 dias antes do horário. No horário, só é publicado.
+Atualizado segunda, 28/12, 07:54 (hora de Lisboa). Cada post é escrito, revisado pelo editor-chefe, renderizado e testado na API do Instagram até 2 dias antes do horário. No horário, só é publicado.
 
-**Prontos:** 2 · **Horários ainda sem post (próximas 24 h):** segunda, 28/12, 15:19 Artistas, segunda, 28/12, 17:59 undefined, segunda, 28/12, 19:49 Cena, segunda, 28/12, 22:50 Noite, terça, 29/12, 08:58 Notícias PT, terça, 29/12, 12:17 Almoço, terça, 29/12, 14:58 Artistas, terça, 29/12, 17:37 undefined, terça, 29/12, 19:43 Cena, terça, 29/12, 22:44 Noite
+**Prontos:** 2 · **Horários ainda sem post (próximas 24 h):** segunda, 28/12, 17:59 undefined, segunda, 28/12, 19:49 Cena, segunda, 28/12, 22:50 Noite, terça, 29/12, 08:58 Notícias PT, terça, 29/12, 12:17 Almoço, terça, 29/12, 14:58 Artistas, terça, 29/12, 17:37 undefined, terça, 29/12, 19:43 Cena, terça, 29/12, 22:44 Noite
 
 ## Próximos
 ### segunda, 28/12, 08:39 · Notícias PT · ✅ pronto
@@ -53,6 +53,22 @@ Verificado: caption ok (509 chars, 6 hashtags, 0 mentions) · 1 slide(s) online 
 
 
 ## Recentes
+### segunda, 28/12, 15:19 · Artistas · ⏭️ pulado
+**(no post: nothing cleared the bar, and today already has a poll)** (news)
+
+> Erro: nothing cleared the bar, and today already has a poll
+
+
+
+<details><summary>Legenda</summary>
+
+```
+
+```
+</details>
+
+Verificado: –
+
 ### domingo, 27/12, 22:46 · Noite · ⏭️ pulado
 **(no post: nothing cleared the bar, and today already has a poll)** (news)
 
@@ -215,20 +231,4 @@ Source and photo: @electronicgroove
 </details>
 
 Verificado: caption ok (440 chars, 5 hashtags, 1 mentions) · 2 slide(s) online · video online · story online · website article ok · Instagram accepted the post (with motion cover) · Instagram accepted the story · [ver no Instagram](https://www.instagram.com/hardmag.news/)
-
-### sábado, 26/12, 22:11 · Noite · ⏭️ pulado
-**(no post: nothing cleared the bar, and today already has a poll)** (news)
-
-> Erro: nothing cleared the bar, and today already has a poll
-
-
-
-<details><summary>Legenda</summary>
-
-```
-
-```
-</details>
-
-Verificado: –
 
