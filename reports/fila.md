@@ -1,8 +1,8 @@
 # HARDMAG: fila de posts
 
-Atualizado segunda, 28/12, 15:28 (hora de Lisboa). Cada post é escrito, revisado pelo editor-chefe, renderizado e testado na API do Instagram até 2 dias antes do horário. No horário, só é publicado.
+Atualizado segunda, 28/12, 18:06 (hora de Lisboa). Cada post é escrito, revisado pelo editor-chefe, renderizado e testado na API do Instagram até 2 dias antes do horário. No horário, só é publicado.
 
-**Prontos:** 1 · **Horários ainda sem post (próximas 24 h):** segunda, 28/12, 20:50 undefined, terça, 29/12, 08:58 Notícias PT, terça, 29/12, 12:17 Almoço, terça, 29/12, 14:58 Artistas, terça, 29/12, 17:37 undefined, terça, 29/12, 19:43 Cena, terça, 29/12, 20:54 undefined, terça, 29/12, 22:44 Noite
+**Prontos:** 1 · **Horários ainda sem post (próximas 24 h):** terça, 29/12, 08:58 Notícias PT, terça, 29/12, 12:17 Almoço, terça, 29/12, 14:58 Artistas, terça, 29/12, 17:37 undefined, terça, 29/12, 19:43 Cena, terça, 29/12, 20:54 undefined, terça, 29/12, 22:44 Noite
 
 ## Próximos
 ### segunda, 28/12, 19:49 · Cena · ✅ pronto
@@ -37,6 +37,22 @@ Verificado: caption ok (716 chars, 6 hashtags, 7 mentions) · 5 slide(s) online 
 **(no post: nothing cleared the bar, and there is a poll close by)** (news)
 
 > Erro: nothing cleared the bar, and there is a poll close by
+
+
+
+<details><summary>Legenda</summary>
+
+```
+
+```
+</details>
+
+Verificado: –
+
+### segunda, 28/12, 20:50 · pt-reel2 · ⏭️ pulado
+**(no reel: no story at heat 5+ with a photo in the last day)** (reel)
+
+> Erro: no story at heat 5+ with a photo in the last day
 
 
 
@@ -195,30 +211,4 @@ D: After sunrise
 </details>
 
 Verificado: caption ok (570 chars, 6 hashtags, 0 mentions) · 1 slide(s) online · story online · website article ok · Instagram accepted the post · Instagram accepted the story · [ver no Instagram](https://www.instagram.com/hardmag.news/)
-
-### domingo, 27/12, 17:40 · pt-reel · 📤 publicado
-**DJ Marfox took his name from Star Fox** (reel)
-
-<img src="https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-12-27/2026-12-27-dj-marfox-took-his-name-from-star-fox-reel.jpg" width="260">
-
-<details><summary>Legenda</summary>
-
-```
-The story in 25 seconds, sound on.
-
-The Lisbon DJ who pioneered batida named himself after a Nintendo character.
-
-@djmarfox, born Marlon Silva in Lisbon to parents from São Tomé e Príncipe, took "Marl" from his first name and joined it to Star Fox, the character he played as a teenager.
-
-Our take: Fitting that batida's pioneer named himself after a teenage video game: his early tracks were made in his bedroom too.
-
-Full story → hardmag.pt (link in bio)
-
-📸 DJ Marfox, CC BY-SA 4.0, via Wikimedia Commons
-
-#djmarfox #batida #principediscos #lisbon #kuduro #clubculture
-```
-</details>
-
-Verificado: reel online (11.5 MB), cover online, caption ok (571 chars) · narration: 6 lines · Instagram accepted the reel · [ver no Instagram](https://www.instagram.com/hardmag.news/)
 
