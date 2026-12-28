@@ -1,8 +1,8 @@
 # HARDMAG: fila de posts
 
-Atualizado segunda, 28/12, 15:05 (hora de Lisboa). Cada post é escrito, revisado pelo editor-chefe, renderizado e testado na API do Instagram até 2 dias antes do horário. No horário, só é publicado.
+Atualizado segunda, 28/12, 15:28 (hora de Lisboa). Cada post é escrito, revisado pelo editor-chefe, renderizado e testado na API do Instagram até 2 dias antes do horário. No horário, só é publicado.
 
-**Prontos:** 1 · **Horários ainda sem post (próximas 24 h):** segunda, 28/12, 20:50 undefined, segunda, 28/12, 22:50 Noite, terça, 29/12, 08:58 Notícias PT, terça, 29/12, 12:17 Almoço, terça, 29/12, 14:58 Artistas, terça, 29/12, 17:37 undefined, terça, 29/12, 19:43 Cena, terça, 29/12, 20:54 undefined, terça, 29/12, 22:44 Noite
+**Prontos:** 1 · **Horários ainda sem post (próximas 24 h):** segunda, 28/12, 20:50 undefined, terça, 29/12, 08:58 Notícias PT, terça, 29/12, 12:17 Almoço, terça, 29/12, 14:58 Artistas, terça, 29/12, 17:37 undefined, terça, 29/12, 19:43 Cena, terça, 29/12, 20:54 undefined, terça, 29/12, 22:44 Noite
 
 ## Próximos
 ### segunda, 28/12, 19:49 · Cena · ✅ pronto
@@ -33,6 +33,22 @@ Verificado: caption ok (716 chars, 6 hashtags, 7 mentions) · 5 slide(s) online 
 
 
 ## Recentes
+### segunda, 28/12, 22:50 · Noite · ⏭️ pulado
+**(no post: nothing cleared the bar, and there is a poll close by)** (news)
+
+> Erro: nothing cleared the bar, and there is a poll close by
+
+
+
+<details><summary>Legenda</summary>
+
+```
+
+```
+</details>
+
+Verificado: –
+
 ### segunda, 28/12, 17:59 · pt-reel · ⏭️ pulado
 **(no reel: no story at heat 6+ with a photo in the last day)** (reel)
 
@@ -205,27 +221,4 @@ Full story → hardmag.pt (link in bio)
 </details>
 
 Verificado: reel online (11.5 MB), cover online, caption ok (571 chars) · narration: 6 lines · Instagram accepted the reel · [ver no Instagram](https://www.instagram.com/hardmag.news/)
-
-### domingo, 27/12, 15:09 · Artistas · 📤 publicado
-**Vinyl or USB: does it matter on the pista?** (poll)
-
-<img src="https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-12-27/2026-12-27-poll-vinyl-vs-usb-1.jpg" width="260">
-
-<details><summary>Legenda</summary>
-
-```
-Most club booths are built around CDJs and USB sticks now. Promoters still bill "all-vinyl set" as a selling point, though, and record shops keep their crates full of fresh 12"s.
-
-The case for vinyl: Records force you to dig, commit and mix by ear, and that care shows on the floor in the warmth and the risks taken.
-The case for USB: USB lets a DJ carry thousands of tracks, play fresh promos and edits, and read the room without hauling heavy crates through airports.
-
-A: Vinyl, always
-B: USB, no shame
-C: Only the music matters
-
-#hardmag #vinyl #vinylonly #djlife #techno #house
-```
-</details>
-
-Verificado: caption ok (581 chars, 6 hashtags, 0 mentions) · 1 slide(s) online · story online · website article ok · Instagram accepted the post · Instagram accepted the story · [ver no Instagram](https://www.instagram.com/hardmag.news/)
 

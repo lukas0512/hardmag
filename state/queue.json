@@ -1,39 +1,5 @@
 [
   {
-    "key": "2026-12-14-pt-artists",
-    "day": "2026-12-14",
-    "slot": "pt-artists",
-    "at": "2026-12-14T15:14:00.000Z",
-    "status": "skipped",
-    "preparedAt": "2026-12-14T11:12:04.433Z",
-    "headline": "(no post: nothing cleared the bar, and today already has a poll)",
-    "kind": "news",
-    "urls": [],
-    "caption": "",
-    "handles": [],
-    "checks": [],
-    "error": "nothing cleared the bar, and today already has a poll",
-    "article": {
-      "slug": "2026-12-14-pt-artists",
-      "kicker": "",
-      "headline": "",
-      "highlight": [],
-      "standfirst": "",
-      "body": [],
-      "source": "HARDMAG",
-      "sourceUrl": "",
-      "hashtags": []
-    },
-    "posted": {
-      "id": "empty-2026-12-14-pt-artists",
-      "url": "",
-      "title": "",
-      "headline": "",
-      "source": "HARDMAG",
-      "slug": "2026-12-14-pt-artists"
-    }
-  },
-  {
     "key": "2026-12-14-pt-scene",
     "day": "2026-12-14",
     "slot": "pt-scene",
@@ -7173,6 +7139,40 @@
       "headline": "",
       "source": "HARDMAG",
       "slug": "2026-12-28-pt-reel"
+    }
+  },
+  {
+    "key": "2026-12-28-pt-night",
+    "day": "2026-12-28",
+    "slot": "pt-night",
+    "at": "2026-12-28T22:50:00.000Z",
+    "status": "skipped",
+    "preparedAt": "2026-12-28T15:28:28.060Z",
+    "headline": "(no post: nothing cleared the bar, and there is a poll close by)",
+    "kind": "news",
+    "urls": [],
+    "caption": "",
+    "handles": [],
+    "checks": [],
+    "error": "nothing cleared the bar, and there is a poll close by",
+    "article": {
+      "slug": "2026-12-28-pt-night",
+      "kicker": "",
+      "headline": "",
+      "highlight": [],
+      "standfirst": "",
+      "body": [],
+      "source": "HARDMAG",
+      "sourceUrl": "",
+      "hashtags": []
+    },
+    "posted": {
+      "id": "empty-2026-12-28-pt-night",
+      "url": "",
+      "title": "",
+      "headline": "",
+      "source": "HARDMAG",
+      "slug": "2026-12-28-pt-night"
     }
   }
 ]
