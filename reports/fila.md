@@ -1,8 +1,8 @@
 # HARDMAG: fila de posts
 
-Atualizado segunda, 28/12, 12:30 (hora de Lisboa). Cada post é escrito, revisado pelo editor-chefe, renderizado e testado na API do Instagram até 2 dias antes do horário. No horário, só é publicado.
+Atualizado segunda, 28/12, 15:05 (hora de Lisboa). Cada post é escrito, revisado pelo editor-chefe, renderizado e testado na API do Instagram até 2 dias antes do horário. No horário, só é publicado.
 
-**Prontos:** 1 · **Horários ainda sem post (próximas 24 h):** segunda, 28/12, 17:59 undefined, segunda, 28/12, 20:50 undefined, segunda, 28/12, 22:50 Noite, terça, 29/12, 08:58 Notícias PT, terça, 29/12, 12:17 Almoço, terça, 29/12, 14:58 Artistas, terça, 29/12, 17:37 undefined, terça, 29/12, 19:43 Cena, terça, 29/12, 20:54 undefined, terça, 29/12, 22:44 Noite
+**Prontos:** 1 · **Horários ainda sem post (próximas 24 h):** segunda, 28/12, 20:50 undefined, segunda, 28/12, 22:50 Noite, terça, 29/12, 08:58 Notícias PT, terça, 29/12, 12:17 Almoço, terça, 29/12, 14:58 Artistas, terça, 29/12, 17:37 undefined, terça, 29/12, 19:43 Cena, terça, 29/12, 20:54 undefined, terça, 29/12, 22:44 Noite
 
 ## Próximos
 ### segunda, 28/12, 19:49 · Cena · ✅ pronto
@@ -33,6 +33,22 @@ Verificado: caption ok (716 chars, 6 hashtags, 7 mentions) · 5 slide(s) online 
 
 
 ## Recentes
+### segunda, 28/12, 17:59 · pt-reel · ⏭️ pulado
+**(no reel: no story at heat 6+ with a photo in the last day)** (reel)
+
+> Erro: no story at heat 6+ with a photo in the last day
+
+
+
+<details><summary>Legenda</summary>
+
+```
+
+```
+</details>
+
+Verificado: –
+
 ### segunda, 28/12, 15:19 · Artistas · ⏭️ pulado
 **(no post: nothing cleared the bar, and today already has a poll)** (news)
 
@@ -212,28 +228,4 @@ C: Only the music matters
 </details>
 
 Verificado: caption ok (581 chars, 6 hashtags, 0 mentions) · 1 slide(s) online · story online · website article ok · Instagram accepted the post · Instagram accepted the story · [ver no Instagram](https://www.instagram.com/hardmag.news/)
-
-### domingo, 27/12, 12:34 · Almoço · 📤 publicado
-**DJ Marfox took his name from Star Fox** (spotlight)
-
-<img src="https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-12-27/2026-12-27-dj-marfox-took-his-name-from-star-fox-1.jpg" width="260"> <img src="https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-12-27/2026-12-27-dj-marfox-took-his-name-from-star-fox-2.jpg" width="130"> <img src="https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-12-27/2026-12-27-dj-marfox-took-his-name-from-star-fox-3.jpg" width="130"> <img src="https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-12-27/2026-12-27-dj-marfox-took-his-name-from-star-fox-4.jpg" width="130"> <img src="https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-12-27/2026-12-27-dj-marfox-took-his-name-from-star-fox-5.jpg" width="130">
-
-<details><summary>Legenda</summary>
-
-```
-The Lisbon DJ who pioneered batida named himself after a Nintendo character.
-
-@djmarfox, born Marlon Silva in Lisbon to parents from São Tomé e Príncipe, took "Marl" from his first name and joined it to Star Fox, the character he played as a teenager.
-
-Our take: Fitting that batida's pioneer named himself after a teenage video game: his early tracks were made in his bedroom too.
-
-Full story → hardmag.pt (link in bio)
-
-📸 DJ Marfox, CC BY-SA 4.0, via Wikimedia Commons
-
-#djmarfox #batida #principediscos #lisbon #kuduro #clubculture
-```
-</details>
-
-Verificado: caption ok (535 chars, 6 hashtags, 1 mentions) · 5 slide(s) online · video online · story online · website article ok · Instagram accepted the post (with motion cover) · Instagram accepted the story · [ver no Instagram](https://www.instagram.com/hardmag.news/)
 

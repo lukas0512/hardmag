@@ -1,74 +1,5 @@
 [
   {
-    "key": "2026-12-14-pt-midday",
-    "day": "2026-12-14",
-    "slot": "pt-midday",
-    "at": "2026-12-14T12:34:00.000Z",
-    "status": "posted",
-    "preparedAt": "2026-12-14T11:00:40.569Z",
-    "headline": "Raving alone or with your crew?",
-    "kind": "poll",
-    "urls": [
-      "https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-12-14/2026-12-14-poll-alone-or-with-your-crew-1.jpg"
-    ],
-    "storyUrl": "https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-12-14/2026-12-14-poll-alone-or-with-your-crew-story.jpg",
-    "caption": "Going out solo used to need explaining. Now plenty of ravers swear by it, while others say a night only counts with your people around you.\n\nThe case for solo: No waiting for anyone, no group chat logistics: you follow the music, stay for the set you came for, and meet strangers.\nThe case for with the crew: The best moments are shared ones: someone to watch your drink, find you at 6am, and remember that closing track with you.\n\nA: Solo\nB: With my crew\nC: Crew in, solo out\n\n#hardmag #clubculture #techno #house #lisboa #porto",
-    "handles": [],
-    "article": {
-      "slug": "2026-12-14-poll-alone-or-with-your-crew",
-      "kicker": "COMMUNITY POLL",
-      "headline": "Raving alone or with your crew?",
-      "highlight": [],
-      "standfirst": "Going out solo used to need explaining. Now plenty of ravers swear by it, while others say a night only counts with your people around you.\n\nThe case for solo: No waiting for anyone, no group chat logistics: you follow the music, stay for the set you came for, and meet strangers.\nThe case for with the crew: The best moments are shared ones: someone to watch your drink, find you at 6am, and remember that closing track with you.",
-      "body": [
-        "Going out solo used to need explaining. Now plenty of ravers swear by it, while others say a night only counts with your people around you.\n\nThe case for solo: No waiting for anyone, no group chat logistics: you follow the music, stay for the set you came for, and meet strangers.\nThe case for with the crew: The best moments are shared ones: someone to watch your drink, find you at 6am, and remember that closing track with you.",
-        "A: Solo",
-        "B: With my crew",
-        "C: Crew in, solo out"
-      ],
-      "source": "HARDMAG",
-      "sourceUrl": "https://www.instagram.com/hardmag.news/",
-      "hashtags": [
-        "#hardmag",
-        "#clubculture",
-        "#techno",
-        "#house",
-        "#lisboa",
-        "#porto",
-        "#rave",
-        "#dancefloor",
-        "#nightlife",
-        "#portugal"
-      ],
-      "issue": 110,
-      "beat": "pt",
-      "slot": "poll"
-    },
-    "posted": {
-      "id": "poll-2026-12-14",
-      "url": "https://hardmag.pt/news/2026-12-14-poll-alone-or-with-your-crew/",
-      "title": "Raving alone or with your crew?",
-      "headline": "Raving alone or with your crew?",
-      "source": "HARDMAG",
-      "slug": "2026-12-14-poll-alone-or-with-your-crew"
-    },
-    "checks": [
-      "caption ok (529 chars, 6 hashtags, 0 mentions)",
-      "1 slide(s) online",
-      "story online",
-      "website article ok",
-      "Instagram accepted the post",
-      "Instagram accepted the story"
-    ],
-    "previewMsgId": 587,
-    "previewFor": "2026-12-14T11:00:40.569Z",
-    "previewAt": "2026-12-14T11:01:30.976Z",
-    "board": "posted link",
-    "igMediaId": "18049534178834064",
-    "publishedAt": "2026-12-14T12:34:19.452Z",
-    "permalink": "https://www.instagram.com/p/Dg7dt6fjpzW/"
-  },
-  {
     "key": "2026-12-14-pt-artists",
     "day": "2026-12-14",
     "slot": "pt-artists",
@@ -7209,5 +7140,39 @@
     "previewFor": "2026-12-28T12:09:45.134Z",
     "previewAt": "2026-12-28T12:11:54.570Z",
     "board": "new"
+  },
+  {
+    "key": "2026-12-28-pt-reel",
+    "day": "2026-12-28",
+    "slot": "pt-reel",
+    "at": "2026-12-28T17:59:00.000Z",
+    "status": "skipped",
+    "preparedAt": "2026-12-28T15:05:53.331Z",
+    "headline": "(no reel: no story at heat 6+ with a photo in the last day)",
+    "kind": "reel",
+    "urls": [],
+    "caption": "",
+    "handles": [],
+    "checks": [],
+    "error": "no story at heat 6+ with a photo in the last day",
+    "article": {
+      "slug": "2026-12-28-pt-reel",
+      "kicker": "",
+      "headline": "",
+      "highlight": [],
+      "standfirst": "",
+      "body": [],
+      "source": "HARDMAG",
+      "sourceUrl": "",
+      "hashtags": []
+    },
+    "posted": {
+      "id": "empty-2026-12-28-pt-reel",
+      "url": "",
+      "title": "",
+      "headline": "",
+      "source": "HARDMAG",
+      "slug": "2026-12-28-pt-reel"
+    }
   }
 ]
