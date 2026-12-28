@@ -6826,5 +6826,64 @@
     "previewAt": "2026-12-28T00:55:12.023Z",
     "board": "new",
     "refreshTried": "2026-12-28T03:45:58.130Z"
+  },
+  {
+    "key": "2026-12-28-pt-midday",
+    "day": "2026-12-28",
+    "slot": "pt-midday",
+    "at": "2026-12-28T12:10:00.000Z",
+    "status": "ready",
+    "preparedAt": "2026-12-28T04:32:01.817Z",
+    "headline": "The after: house or techno?",
+    "kind": "poll",
+    "urls": [
+      "https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-12-28/2026-12-28-poll-house-or-techno-for-the-after-1.jpg"
+    ],
+    "storyUrl": "https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-12-28/2026-12-28-poll-house-or-techno-for-the-after-story.jpg",
+    "caption": "New Year's Eve falls on Thursday, so the afters run into Friday 1 January and well past sunrise. The night is long. Choose what plays once the main room shuts.\n\nThe case for house: After hours of pressure, warm chords and a loose groove keep you dancing when your legs and ears need a softer landing.\nThe case for techno: The after is for the people who stayed, and a steady hypnotic kick keeps that focus going long after the sun is up.\n\nA: House\nB: Techno\n\n#hardmag #house #techno #afterhours #lisbon #porto",
+    "handles": [],
+    "article": {
+      "slug": "2026-12-28-poll-house-or-techno-for-the-after",
+      "kicker": "COMMUNITY POLL",
+      "headline": "The after: house or techno?",
+      "highlight": [],
+      "standfirst": "New Year's Eve falls on Thursday, so the afters run into Friday 1 January and well past sunrise. The night is long. Choose what plays once the main room shuts.\n\nThe case for house: After hours of pressure, warm chords and a loose groove keep you dancing when your legs and ears need a softer landing.\nThe case for techno: The after is for the people who stayed, and a steady hypnotic kick keeps that focus going long after the sun is up.",
+      "body": [
+        "New Year's Eve falls on Thursday, so the afters run into Friday 1 January and well past sunrise. The night is long. Choose what plays once the main room shuts.\n\nThe case for house: After hours of pressure, warm chords and a loose groove keep you dancing when your legs and ears need a softer landing.\nThe case for techno: The after is for the people who stayed, and a steady hypnotic kick keeps that focus going long after the sun is up.",
+        "A: House",
+        "B: Techno"
+      ],
+      "source": "HARDMAG",
+      "sourceUrl": "https://www.instagram.com/hardmag.news/",
+      "hashtags": [
+        "#hardmag",
+        "#house",
+        "#techno",
+        "#afterhours",
+        "#lisbon",
+        "#porto",
+        "#clubculture",
+        "#newyearseve"
+      ],
+      "issue": 182,
+      "beat": "pt",
+      "slot": "poll"
+    },
+    "posted": {
+      "id": "poll-2026-12-28",
+      "url": "https://hardmag.pt/news/2026-12-28-poll-house-or-techno-for-the-after/",
+      "title": "The after: house or techno?",
+      "headline": "The after: house or techno?",
+      "source": "HARDMAG",
+      "slug": "2026-12-28-poll-house-or-techno-for-the-after"
+    },
+    "checks": [
+      "caption ok (509 chars, 6 hashtags, 0 mentions)",
+      "1 slide(s) online",
+      "story online",
+      "website article ok",
+      "Instagram accepted the post",
+      "Instagram accepted the story"
+    ]
   }
 ]

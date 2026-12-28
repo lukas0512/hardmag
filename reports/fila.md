@@ -1,8 +1,8 @@
 # HARDMAG: fila de posts
 
-Atualizado segunda, 28/12, 00:54 (hora de Lisboa). Cada post é escrito, revisado pelo editor-chefe, renderizado e testado na API do Instagram até 2 dias antes do horário. No horário, só é publicado.
+Atualizado segunda, 28/12, 04:32 (hora de Lisboa). Cada post é escrito, revisado pelo editor-chefe, renderizado e testado na API do Instagram até 2 dias antes do horário. No horário, só é publicado.
 
-**Prontos:** 1 · **Horários ainda sem post (próximas 24 h):** segunda, 28/12, 12:10 Almoço, segunda, 28/12, 15:19 Artistas, segunda, 28/12, 17:59 undefined, segunda, 28/12, 19:49 Cena, segunda, 28/12, 22:50 Noite, terça, 29/12, 08:58 Notícias PT, terça, 29/12, 12:17 Almoço, terça, 29/12, 14:58 Artistas, terça, 29/12, 17:37 undefined, terça, 29/12, 19:43 Cena, terça, 29/12, 22:44 Noite
+**Prontos:** 2 · **Horários ainda sem post (próximas 24 h):** segunda, 28/12, 15:19 Artistas, segunda, 28/12, 17:59 undefined, segunda, 28/12, 19:49 Cena, segunda, 28/12, 22:50 Noite, terça, 29/12, 08:58 Notícias PT, terça, 29/12, 12:17 Almoço, terça, 29/12, 14:58 Artistas, terça, 29/12, 17:37 undefined, terça, 29/12, 19:43 Cena, terça, 29/12, 22:44 Noite
 
 ## Próximos
 ### segunda, 28/12, 08:39 · Notícias PT · ✅ pronto
@@ -28,6 +28,28 @@ Source and photo: @mixmag
 </details>
 
 Verificado: caption ok (477 chars, 5 hashtags, 1 mentions) · 2 slide(s) online · story online · website article ok · Instagram accepted the post · Instagram accepted the story
+
+### segunda, 28/12, 12:10 · Almoço · ✅ pronto
+**The after: house or techno?** (poll)
+
+<img src="https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-12-28/2026-12-28-poll-house-or-techno-for-the-after-1.jpg" width="260">
+
+<details><summary>Legenda</summary>
+
+```
+New Year's Eve falls on Thursday, so the afters run into Friday 1 January and well past sunrise. The night is long. Choose what plays once the main room shuts.
+
+The case for house: After hours of pressure, warm chords and a loose groove keep you dancing when your legs and ears need a softer landing.
+The case for techno: The after is for the people who stayed, and a steady hypnotic kick keeps that focus going long after the sun is up.
+
+A: House
+B: Techno
+
+#hardmag #house #techno #afterhours #lisbon #porto
+```
+</details>
+
+Verificado: caption ok (509 chars, 6 hashtags, 0 mentions) · 1 slide(s) online · story online · website article ok · Instagram accepted the post · Instagram accepted the story
 
 
 ## Recentes
