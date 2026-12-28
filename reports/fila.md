@@ -1,36 +1,11 @@
 # HARDMAG: fila de posts
 
-Atualizado segunda, 28/12, 18:06 (hora de Lisboa). Cada post é escrito, revisado pelo editor-chefe, renderizado e testado na API do Instagram até 2 dias antes do horário. No horário, só é publicado.
+Atualizado segunda, 28/12, 20:06 (hora de Lisboa). Cada post é escrito, revisado pelo editor-chefe, renderizado e testado na API do Instagram até 2 dias antes do horário. No horário, só é publicado.
 
-**Prontos:** 1 · **Horários ainda sem post (próximas 24 h):** terça, 29/12, 08:58 Notícias PT, terça, 29/12, 12:17 Almoço, terça, 29/12, 14:58 Artistas, terça, 29/12, 17:37 undefined, terça, 29/12, 19:43 Cena, terça, 29/12, 20:54 undefined, terça, 29/12, 22:44 Noite
+**Prontos:** 0 · **Horários ainda sem post (próximas 24 h):** terça, 29/12, 08:58 Notícias PT, terça, 29/12, 12:17 Almoço, terça, 29/12, 14:58 Artistas, terça, 29/12, 17:37 undefined, terça, 29/12, 19:43 Cena, terça, 29/12, 20:54 undefined, terça, 29/12, 22:44 Noite
 
 ## Próximos
-### segunda, 28/12, 19:49 · Cena · ✅ pronto
-**Padre Guilherme mixes Ave Maria into club sets** (spotlight)
-
-<img src="https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-12-28/2026-12-28-padre-guilherme-mixes-ave-maria-into-club-sets-1.jpg" width="260"> <img src="https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-12-28/2026-12-28-padre-guilherme-mixes-ave-maria-into-club-sets-2.jpg" width="130"> <img src="https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-12-28/2026-12-28-padre-guilherme-mixes-ave-maria-into-club-sets-3.jpg" width="130"> <img src="https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-12-28/2026-12-28-padre-guilherme-mixes-ave-maria-into-club-sets-4.jpg" width="130"> <img src="https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-12-28/2026-12-28-padre-guilherme-mixes-ave-maria-into-club-sets-5.jpg" width="130">
-
-<details><summary>Legenda</summary>
-
-```
-Padre Guilherme (@padre.guilherme), a Catholic priest since 1999, is now number 79 in DJ Mag's (@djmagofficial) Top 100.
-
-The DJ priest from Guimarães has gone viral twice: with an early-morning World Youth Day set in Lisbon in 2023, and with a 2025 set in Košice, Slovakia, that featured Pope Leo XIV (@pontifex).
-
-Our take: Whatever you believe, a Braga parish priest in DJ Mag's Top 100 is the most unlikely Portuguese success story in club music.
-
-@karetus @luxaeternarecords @untoldfestival @medusa_festival
-
-Full story → hardmag.pt (link in bio)
-
-📸 Nuță Lucian from Cluj-Napoca, Romania, CC BY-SA 4.0, via Wikimedia Commons
-
-#padreguilherme #djpriest #electronicmusic #portugal #djmagtop100 #luxaeternarecords
-```
-</details>
-
-Verificado: caption ok (716 chars, 6 hashtags, 7 mentions) · 5 slide(s) online · video online · story online · 1 animated stories online · website article ok · Instagram accepted the post (with motion cover) · Instagram accepted the story · Instagram accepted the animated story
-
+_Nada na fila agora._
 
 ## Recentes
 ### segunda, 28/12, 22:50 · Noite · ⏭️ pulado
@@ -64,6 +39,32 @@ Verificado: –
 </details>
 
 Verificado: –
+
+### segunda, 28/12, 19:49 · Cena · 📤 publicado
+**Padre Guilherme mixes Ave Maria into club sets** (spotlight)
+
+<img src="https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-12-28/2026-12-28-padre-guilherme-mixes-ave-maria-into-club-sets-1.jpg" width="260"> <img src="https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-12-28/2026-12-28-padre-guilherme-mixes-ave-maria-into-club-sets-2.jpg" width="130"> <img src="https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-12-28/2026-12-28-padre-guilherme-mixes-ave-maria-into-club-sets-3.jpg" width="130"> <img src="https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-12-28/2026-12-28-padre-guilherme-mixes-ave-maria-into-club-sets-4.jpg" width="130"> <img src="https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-12-28/2026-12-28-padre-guilherme-mixes-ave-maria-into-club-sets-5.jpg" width="130">
+
+<details><summary>Legenda</summary>
+
+```
+Padre Guilherme (@padre.guilherme), a Catholic priest since 1999, is now number 79 in DJ Mag's (@djmagofficial) Top 100.
+
+The DJ priest from Guimarães has gone viral twice: with an early-morning World Youth Day set in Lisbon in 2023, and with a 2025 set in Košice, Slovakia, that featured Pope Leo XIV (@pontifex).
+
+Our take: Whatever you believe, a Braga parish priest in DJ Mag's Top 100 is the most unlikely Portuguese success story in club music.
+
+@karetus @luxaeternarecords @untoldfestival @medusa_festival
+
+Full story → hardmag.pt (link in bio)
+
+📸 Nuță Lucian from Cluj-Napoca, Romania, CC BY-SA 4.0, via Wikimedia Commons
+
+#padreguilherme #djpriest #electronicmusic #portugal #djmagtop100 #luxaeternarecords
+```
+</details>
+
+Verificado: caption ok (716 chars, 6 hashtags, 7 mentions) · 5 slide(s) online · video online · story online · 1 animated stories online · website article ok · Instagram accepted the post (with motion cover) · Instagram accepted the story · Instagram accepted the animated story · [ver no Instagram](https://www.instagram.com/hardmag.news/)
 
 ### segunda, 28/12, 17:59 · pt-reel · ⏭️ pulado
 **(no reel: no story at heat 6+ with a photo in the last day)** (reel)
@@ -187,28 +188,4 @@ Verificado: caption ok (477 chars, 5 hashtags, 1 mentions) · 2 slide(s) online 
 </details>
 
 Verificado: –
-
-### domingo, 27/12, 19:45 · Cena · 📤 publicado
-**When do you actually arrive at the club?** (poll)
-
-<img src="https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-12-27/2026-12-27-poll-best-time-to-arrive-1.jpg" width="260">
-
-<details><summary>Legenda</summary>
-
-```
-New Year's Eve in Lisbon and Porto means parties that run from midnight until well after sunrise. Most floors fill hours after doors open, so when you walk in shapes your whole night.
-
-The case for early: The warm-up DJ builds the story, there's room to move, and you hear the system before the crowd fills it.
-The case for late: The room is full, the sound is at its peak, and you save your energy for the hottest hours.
-
-A: Doors, before 1am
-B: Between 1 and 3am
-C: Peak, 3 to 5am
-D: After sunrise
-
-#hardmag #lisbonnightlife #portonightlife #clubculture #techno #house
-```
-</details>
-
-Verificado: caption ok (570 chars, 6 hashtags, 0 mentions) · 1 slide(s) online · story online · website article ok · Instagram accepted the post · Instagram accepted the story · [ver no Instagram](https://www.instagram.com/hardmag.news/)
 
