@@ -6734,70 +6734,6 @@
     "permalink": "https://www.instagram.com/p/DhfGrFHjTns/"
   },
   {
-    "key": "2026-12-28-pt-midday",
-    "day": "2026-12-28",
-    "slot": "pt-midday",
-    "at": "2026-12-28T12:10:00.000Z",
-    "status": "ready",
-    "preparedAt": "2026-12-28T04:32:01.817Z",
-    "headline": "The after: house or techno?",
-    "kind": "poll",
-    "urls": [
-      "https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-12-28/2026-12-28-poll-house-or-techno-for-the-after-1.jpg"
-    ],
-    "storyUrl": "https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-12-28/2026-12-28-poll-house-or-techno-for-the-after-story.jpg",
-    "caption": "New Year's Eve falls on Thursday, so the afters run into Friday 1 January and well past sunrise. The night is long. Choose what plays once the main room shuts.\n\nThe case for house: After hours of pressure, warm chords and a loose groove keep you dancing when your legs and ears need a softer landing.\nThe case for techno: The after is for the people who stayed, and a steady hypnotic kick keeps that focus going long after the sun is up.\n\nA: House\nB: Techno\n\n#hardmag #house #techno #afterhours #lisbon #porto",
-    "handles": [],
-    "article": {
-      "slug": "2026-12-28-poll-house-or-techno-for-the-after",
-      "kicker": "COMMUNITY POLL",
-      "headline": "The after: house or techno?",
-      "highlight": [],
-      "standfirst": "New Year's Eve falls on Thursday, so the afters run into Friday 1 January and well past sunrise. The night is long. Choose what plays once the main room shuts.\n\nThe case for house: After hours of pressure, warm chords and a loose groove keep you dancing when your legs and ears need a softer landing.\nThe case for techno: The after is for the people who stayed, and a steady hypnotic kick keeps that focus going long after the sun is up.",
-      "body": [
-        "New Year's Eve falls on Thursday, so the afters run into Friday 1 January and well past sunrise. The night is long. Choose what plays once the main room shuts.\n\nThe case for house: After hours of pressure, warm chords and a loose groove keep you dancing when your legs and ears need a softer landing.\nThe case for techno: The after is for the people who stayed, and a steady hypnotic kick keeps that focus going long after the sun is up.",
-        "A: House",
-        "B: Techno"
-      ],
-      "source": "HARDMAG",
-      "sourceUrl": "https://www.instagram.com/hardmag.news/",
-      "hashtags": [
-        "#hardmag",
-        "#house",
-        "#techno",
-        "#afterhours",
-        "#lisbon",
-        "#porto",
-        "#clubculture",
-        "#newyearseve"
-      ],
-      "issue": 182,
-      "beat": "pt",
-      "slot": "poll"
-    },
-    "posted": {
-      "id": "poll-2026-12-28",
-      "url": "https://hardmag.pt/news/2026-12-28-poll-house-or-techno-for-the-after/",
-      "title": "The after: house or techno?",
-      "headline": "The after: house or techno?",
-      "source": "HARDMAG",
-      "slug": "2026-12-28-poll-house-or-techno-for-the-after"
-    },
-    "checks": [
-      "caption ok (509 chars, 6 hashtags, 0 mentions)",
-      "1 slide(s) online",
-      "story online",
-      "website article ok",
-      "Instagram accepted the post",
-      "Instagram accepted the story"
-    ],
-    "previewMsgId": 928,
-    "previewFor": "2026-12-28T04:32:01.817Z",
-    "previewAt": "2026-12-28T04:32:45.644Z",
-    "board": "new",
-    "refreshTried": "2026-12-28T07:26:11.035Z"
-  },
-  {
     "key": "2026-12-28-pt-artists",
     "day": "2026-12-28",
     "slot": "pt-artists",
@@ -6830,5 +6766,334 @@
       "source": "HARDMAG",
       "slug": "2026-12-28-pt-artists"
     }
+  },
+  {
+    "key": "2026-12-28-pt-midday",
+    "day": "2026-12-28",
+    "slot": "pt-midday",
+    "at": "2026-12-28T12:10:00.000Z",
+    "status": "ready",
+    "preparedAt": "2026-12-28T11:18:02.460Z",
+    "headline": "This week in Lisbon & Porto, 28 Dec – 3 Jan",
+    "kind": "agenda",
+    "urls": [
+      "https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-12-28/2026-12-28-this-week-lisbon-porto-1.jpg",
+      "https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-12-28/2026-12-28-this-week-lisbon-porto-2.jpg",
+      "https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-12-28/2026-12-28-this-week-lisbon-porto-3.jpg",
+      "https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-12-28/2026-12-28-this-week-lisbon-porto-4.jpg",
+      "https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-12-28/2026-12-28-this-week-lisbon-porto-5.jpg",
+      "https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-12-28/2026-12-28-this-week-lisbon-porto-6.jpg",
+      "https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-12-28/2026-12-28-this-week-lisbon-porto-7.jpg"
+    ],
+    "videoUrl": "https://cdn.jsdelivr.net/gh/lukas0512/hardmag@media/media/2026-12-28/2026-12-28-this-week-lisbon-porto-1.mp4",
+    "storyUrl": "https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-12-28/2026-12-28-this-week-lisbon-porto-story.jpg",
+    "storyVideos": [
+      "https://cdn.jsdelivr.net/gh/lukas0512/hardmag@media/media/2026-12-28/2026-12-28-this-week-lisbon-porto-story-thu31-lisbon-1.mp4",
+      "https://cdn.jsdelivr.net/gh/lukas0512/hardmag@media/media/2026-12-28/2026-12-28-this-week-lisbon-porto-story-thu31-porto-1.mp4",
+      "https://cdn.jsdelivr.net/gh/lukas0512/hardmag@media/media/2026-12-28/2026-12-28-this-week-lisbon-porto-story-fri1-lisbon-1.mp4",
+      "https://cdn.jsdelivr.net/gh/lukas0512/hardmag@media/media/2026-12-28/2026-12-28-this-week-lisbon-porto-story-sat2-lisbon-1.mp4",
+      "https://cdn.jsdelivr.net/gh/lukas0512/hardmag@media/media/2026-12-28/2026-12-28-this-week-lisbon-porto-story-sun3-lisbon-1.mp4"
+    ],
+    "storyHandles": [
+      [
+        "szg_music",
+        "bensimsofficial",
+        "2manydjs",
+        "juulexler_techno",
+        "ketarinaaa",
+        "luxfragil",
+        "psychotikmusic",
+        "ministeriumclub",
+        "krenon_music",
+        "gth.tracks",
+        "dimension__9",
+        "komplexlisbon",
+        "disturbtechno"
+      ],
+      [
+        "reeko_mentaldisorder",
+        "marcoleckbert",
+        "joshwink1",
+        "annapetracca__",
+        "raekke.hardtool",
+        "djvibeofficial",
+        "gareporto",
+        "roy.bpm",
+        "switch.portoclub",
+        "morphera_",
+        "djvibept",
+        "guilhas.sousa",
+        "xavi_htechno",
+        "gate13.pt",
+        "_.morgaz_"
+      ],
+      [
+        "harbourlisboa",
+        "cruz_bloop",
+        "djcarlosmanaca",
+        "djiraphael",
+        "gearmusic",
+        "du_art",
+        "titanicsurmer",
+        "kaesar___",
+        "sandromartinsdj",
+        "weborntoslay",
+        "ketarinaaa",
+        "invdrs__techno",
+        "rkeatonly"
+      ],
+      [
+        "theatroclub",
+        "joshwink1",
+        "luxfragil"
+      ],
+      [
+        "carmo_rooftop",
+        "bungee.fm"
+      ]
+    ],
+    "caption": "Six main clubs, one night, both cities. Josh Wink and DJ Vibe ring in 2027 at Switch, KØMPLEX goes 12 hours nonstop across three rooms, and Harbour Music Shelter takes the 5am shift. Pace yourself: the week still runs to Sunday's €2.50 rooftop.\n\nOn the cover: Josh Wink, THU 31 at Switch (Josh Wink, DJ Vibe).\n\nTHU 31\nLISBON\n★ 23:45 · AISHA at KØMPLEX @komplexlisbon\n23:59 · Ben Sims @bensimsofficial at Ministerium @ministeriumclub\nlate · 2manydjs @2manydjs at Lux Frágil @luxfragil\nPORTO\n23:00 · Reeko @reeko_mentaldisorder at Gare Porto @gareporto\n23:00 · Marco Leckbert @marcoleckbert at GATE13 @gate13.pt\n★ 23:59 · Josh Wink @joshwink1 at Switch\n\nFRI 1\nLISBON\n23:59 · JOHN-E-DJ at Harbour Music Shelter\n★ 05:00 · Bernardo Vaz at Harbour Music Shelter @harbourlisboa\n05:00 · Carlos Manaça @djcarlosmanaca at TIGA Village\n06:00 · I'Raphael @djiraphael at Titanic Sur Mer @titanicsurmer\n\nSAT 2\nLISBON\n22:00 · A Ressaca - Pijama Edition at Theatro Club @theatroclub\nlate · Rui Vargas at Lux Frágil\n\nSUN 3\nLISBON\n16:00 · Duotone at CARMO Rooftop @carmo_rooftop\n\n★ = our picks.\n\nTickets on Shotgun.\n📸 José Carlos Cortizo Pérez at Flickr, CC BY-SA 2.0, via Wikimedia Commons\n\n@djvibeofficial\n\n#hardmag #lisbon #porto #techno #house #nye",
+    "handles": [
+      "komplexlisbon",
+      "harbourlisboa",
+      "joshwink1",
+      "djvibeofficial",
+      "bensimsofficial",
+      "ministeriumclub",
+      "luxfragil",
+      "2manydjs",
+      "reeko_mentaldisorder",
+      "gareporto",
+      "gate13.pt",
+      "djcarlosmanaca",
+      "titanicsurmer"
+    ],
+    "slideHandles": [
+      [],
+      [],
+      [
+        "reeko_mentaldisorder",
+        "marcoleckbert",
+        "szg_music",
+        "joshwink1",
+        "bensimsofficial",
+        "2manydjs",
+        "annapetracca__",
+        "raekke.hardtool",
+        "juulexler_techno",
+        "djvibeofficial",
+        "ketarinaaa",
+        "luxfragil",
+        "gareporto",
+        "roy.bpm",
+        "psychotikmusic",
+        "switch.portoclub",
+        "ministeriumclub",
+        "morphera_",
+        "krenon_music",
+        "djvibept"
+      ],
+      [
+        "harbourlisboa",
+        "cruz_bloop",
+        "djcarlosmanaca",
+        "djiraphael",
+        "gearmusic",
+        "du_art",
+        "titanicsurmer",
+        "kaesar___",
+        "sandromartinsdj",
+        "weborntoslay",
+        "ketarinaaa",
+        "invdrs__techno",
+        "rkeatonly"
+      ],
+      [
+        "theatroclub",
+        "joshwink1",
+        "luxfragil"
+      ],
+      [
+        "carmo_rooftop",
+        "bungee.fm"
+      ],
+      []
+    ],
+    "article": {
+      "slug": "2026-12-28-this-week-lisbon-porto",
+      "kicker": "THIS WEEK",
+      "headline": "This week in Lisbon & Porto, 28 Dec – 3 Jan",
+      "highlight": [],
+      "standfirst": "Six main clubs, one night, both cities. Josh Wink and DJ Vibe ring in 2027 at Switch, KØMPLEX goes 12 hours nonstop across three rooms, and Harbour Music Shelter takes the 5am shift. Pace yourself: the week still runs to Sunday's €2.50 rooftop.",
+      "body": [
+        "Six main clubs, one night, both cities. Josh Wink and DJ Vibe ring in 2027 at Switch, KØMPLEX goes 12 hours nonstop across three rooms, and Harbour Music Shelter takes the 5am shift. Pace yourself: the week still runs to Sunday's €2.50 rooftop.",
+        "THU 31 23:00 · Porto: Reeko at Gare Porto (techno), €15.",
+        "THU 31 23:00 · Porto: Marco Leckbert, RÆKKE, RØY, Dj NelTech at GATE13 (hard techno), €15.",
+        "THU 31 23:45 · Lisbon: AISHA, Szg, Juul Exler, Psychotik at KØMPLEX (fast groove), €20.",
+        "THU 31 23:59 · Porto: Josh Wink, DJ Vibe at Switch (techno), €30.",
+        "THU 31 23:59 · Lisbon: Ben Sims, Yonti, KETARINA at Ministerium (techno), €30.",
+        "THU 31 late · Lisbon: 2manydjs, Rui Vargas, Yen Sung, Dexter at Lux Frágil (house).",
+        "FRI 1 23:59 · Lisbon: JOHN-E-DJ at Harbour Music Shelter (techno), €10.",
+        "FRI 1 05:00 · Lisbon: Bernardo Vaz, Cruz, GEAR, Kaesar at Harbour Music Shelter (house), €20.",
+        "FRI 1 05:00 · Lisbon: Carlos Manaça, Du'art, Sandro Martins at TIGA Village (techno), €25.",
+        "FRI 1 06:00 · Lisbon: I'Raphael, Zazu, JERØNIMO, LEEANDRO at Titanic Sur Mer (house), €20.",
+        "SAT 2 22:00 · Lisbon: A Ressaca - Pijama Edition at Theatro Club (house), Pre-registration.",
+        "SAT 2 late · Lisbon: Rui Vargas, Josh Wink, Varela, Nicolle Velcro at Lux Frágil (house).",
+        "SUN 3 16:00 · Lisbon: Duotone & More at CARMO Rooftop (minimal), €2.50."
+      ],
+      "source": "HARDMAG",
+      "sourceUrl": "https://www.instagram.com/hardmag.news/",
+      "hashtags": [
+        "#hardmag",
+        "#lisbon",
+        "#porto",
+        "#techno",
+        "#house",
+        "#nye",
+        "#lisboa",
+        "#rave"
+      ],
+      "issue": 183,
+      "beat": "pt",
+      "slot": "week",
+      "guide": {
+        "kind": "week",
+        "label": "28 Dec – 3 Jan",
+        "total": 13,
+        "nights": [
+          {
+            "date": "2026-12-31",
+            "day": "THU 31",
+            "time": "23:00",
+            "city": "Porto",
+            "venue": "GATE13",
+            "headliner": "Marco Leckbert",
+            "name": "Marco Leckbert, RÆKKE, RØY, Dj NelTech",
+            "party": "New Years Eve - 10 Hours Of Music 10 Artists",
+            "genre": "HARD TECHNO",
+            "price": "€15",
+            "pick": false,
+            "handles": [
+              "marcoleckbert",
+              "raekke.hardtool",
+              "roy.bpm",
+              "morphera_",
+              "guilhas.sousa"
+            ],
+            "artistHandle": "marcoleckbert",
+            "venueHandle": "gate13.pt",
+            "photo": "https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-12-28/2026-12-28-this-week-lisbon-porto-reel8.jpg",
+            "credit": "Marco Leckbert via Shotgun"
+          },
+          {
+            "date": "2026-12-31",
+            "day": "THU 31",
+            "time": "23:45",
+            "city": "Lisbon",
+            "venue": "KØMPLEX",
+            "headliner": "AISHA",
+            "name": "AISHA, Szg, Juul Exler, Psychotik",
+            "party": "Disturb X KØMPLEX NYE Festival - 12h Nonstop [3 Rooms]",
+            "genre": "FAST GROOVE",
+            "price": "€20",
+            "pick": true,
+            "handles": [
+              "szg_music",
+              "juulexler_techno",
+              "psychotikmusic",
+              "krenon_music",
+              "gth.tracks"
+            ],
+            "venueHandle": "komplexlisbon",
+            "photo": "https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-12-28/2026-12-28-this-week-lisbon-porto-reel1.jpg",
+            "credit": "AISHA via Shotgun"
+          },
+          {
+            "date": "2026-12-31",
+            "day": "THU 31",
+            "time": "23:59",
+            "city": "Porto",
+            "venue": "Switch",
+            "headliner": "Josh Wink",
+            "name": "Josh Wink, DJ Vibe",
+            "party": "NYE",
+            "genre": "TECHNO",
+            "price": "€30",
+            "pick": true,
+            "handles": [
+              "joshwink1",
+              "djvibeofficial",
+              "switch.portoclub",
+              "djvibept"
+            ],
+            "artistHandle": "joshwink1",
+            "photo": "https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-12-28/2026-12-28-this-week-lisbon-porto-reel3-wiki.jpg",
+            "credit": "José Carlos Cortizo Pérez at Flickr, CC BY-SA 2.0, via Wikimedia Commons"
+          },
+          {
+            "date": "2026-12-31",
+            "day": "THU 31",
+            "time": "23:59",
+            "city": "Lisbon",
+            "venue": "Ministerium",
+            "headliner": "Ben Sims",
+            "name": "Ben Sims, Yonti, KETARINA",
+            "party": "NYE",
+            "genre": "TECHNO",
+            "price": "€30",
+            "pick": false,
+            "handles": [
+              "bensimsofficial",
+              "ketarinaaa",
+              "ministeriumclub"
+            ],
+            "artistHandle": "bensimsofficial",
+            "venueHandle": "ministeriumclub",
+            "photo": "https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-12-28/2026-12-28-this-week-lisbon-porto-reel10.jpg",
+            "credit": "Ben Sims via Shotgun"
+          },
+          {
+            "date": "2027-01-01",
+            "day": "FRI 1",
+            "time": "05:00",
+            "city": "Lisbon",
+            "venue": "Harbour Music Shelter",
+            "headliner": "Bernardo Vaz",
+            "name": "Bernardo Vaz, Cruz, GEAR, Kaesar",
+            "party": "Harbour The Day After NYE",
+            "genre": "HOUSE",
+            "price": "€20",
+            "pick": true,
+            "handles": [
+              "cruz_bloop",
+              "gearmusic",
+              "kaesar___",
+              "ketarinaaa",
+              "rkeatonly"
+            ],
+            "venueHandle": "harbourlisboa",
+            "photo": "https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-12-28/2026-12-28-this-week-lisbon-porto-reel5.jpg",
+            "credit": "Bernardo Vaz via Shotgun"
+          }
+        ]
+      }
+    },
+    "posted": {
+      "id": "week-2026-12-28",
+      "url": "https://hardmag.pt/news/2026-12-28-this-week-lisbon-porto/",
+      "title": "This week in Lisbon & Porto, 28 Dec – 3 Jan",
+      "headline": "This week in Lisbon & Porto, 28 Dec – 3 Jan",
+      "source": "HARDMAG",
+      "slug": "2026-12-28-this-week-lisbon-porto"
+    },
+    "checks": [
+      "caption ok (1235 chars, 6 hashtags, 17 mentions)",
+      "7 slide(s) online",
+      "video online",
+      "story online",
+      "5 animated stories online",
+      "website article ok"
+    ],
+    "replaces": 928
   }
 ]
