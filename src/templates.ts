@@ -1,6 +1,8 @@
 // HTML templates for every HARDMAG visual. Rendered to JPEG/PNG by render.ts.
 // Look v3: full-bleed photo, white HARDMAG stamp with catalog number, crop marks,
 // heavy caps headlines with the key name in thin italic, level meter.
+import fs from "node:fs";
+import path from "node:path";
 import { pathToFileURL } from "node:url";
 import { ROOT, BRAND } from "./config.ts";
 
@@ -52,6 +54,18 @@ const sectionOf = (kicker: string) => (/SPOTLIGHT|DID YOU KNOW/i.test(kicker) ? 
 
 // Text slides share one fine grid, so every page of a carousel sits on the same paper.
 const gridBg = "body{background-image:linear-gradient(rgba(244,244,242,.05) 1px,transparent 1px),linear-gradient(90deg,rgba(244,244,242,.05) 1px,transparent 1px);background-size:90px 90px}";
+// Guides, agenda stories and "by numbers" are lists, with no photo of their own: they sit on one of our own dark
+// textures (backdrops/, black and white, no people, made with AI in December 2026). News slides never use them: a
+// picture there has to show the story. `n` moves to the next texture, so no two slides in a row share one; `dim` is
+// how much black goes over it (a dense list needs more). Without the folder it is the plain grid, as before.
+const BACKDROPS = path.join(ROOT, "backdrops");
+const backdrops = fs.existsSync(BACKDROPS) ? fs.readdirSync(BACKDROPS).filter((f) => f.endsWith(".jpg")).sort() : [];
+const paper = (key: string, n: number, dim = 0.5) => {
+  if (!backdrops.length) return gridBg;
+  const seed = [...key].reduce((h, c) => (h * 31 + c.charCodeAt(0)) >>> 0, 7);
+  const file = pathToFileURL(path.join(BACKDROPS, backdrops[(seed + n) % backdrops.length])).href;
+  return `body{background:linear-gradient(180deg,rgba(11,11,12,${dim + 0.12}) 0,rgba(11,11,12,${dim}) 45%,rgba(11,11,12,${dim}) 78%,rgba(11,11,12,${dim + 0.2}) 100%),url("${file}") 50% 50%/cover no-repeat #0b0b0c}`;
+};
 // Where the content of a text slide starts, the same on every slide.
 const TOP = 290;
 // Text scrims over a photo, as strong as the photo needs: a bright photo gets more, a dark one less.
@@ -266,7 +280,7 @@ export function agendaList(slug: string, heading: string, items: AgendaItem[], i
   <div class="top-right mono">${dotDate(date)}<br>${index} / ${total}</div>
   <main><h2 class="head h2">${heading}</h2><div class="list" data-fit data-max="860" data-min="20">${rows}</div></main>
   ${footer(index, total, "Tickets on Shotgun")}`;
-  const extra = `${frameCss}${gridBg}
+  const extra = `${frameCss}${paper(slug, index, items.length > 4 ? 0.72 : 0.55)}
   main{position:absolute;top:270px;left:var(--frame);right:var(--frame)}
   .h2{font-size:84px;margin-bottom:26px}
   .list{font-size:30px;max-height:860px}
@@ -488,7 +502,7 @@ export function weekGenres(slug: string, groups: [string, WeekItem[]][], issue: 
   <div class="top-right mono">${dotDate(date)}<br>${index} / ${total}</div>
   <main><h2 class="head h2">Pick your <span class="hl">sound</span></h2><div class="list" data-fit data-max="800" data-min="20">${blocks}</div></main>
   <footer class="mono row"><span>${esc(BRAND.handle)}</span>${meter(index, total)}<span>Day by day →</span></footer>`;
-  const extra = `${frameCss}${chipCss}${gridBg}
+  const extra = `${frameCss}${chipCss}${paper(slug, index, 0.72)}
   main{position:absolute;top:270px;left:var(--frame);right:var(--frame)}
   .h2{font-size:96px;margin-bottom:30px}
   .list{font-size:31px;max-height:800px}
@@ -518,7 +532,7 @@ export function weekDay(slug: string, day: string, items: WeekItem[], issue: num
   <div class="top-right mono">${dotDate(date)}<br>${index} / ${total}</div>
   <main><h2 class="head h2">${esc(dow)} <span class="hl">${esc(dd ?? "")}</span></h2><div class="list" data-fit data-max="760" data-min="20">${city("Lisbon")}${city("Porto")}</div></main>
   ${footer(index, total, "Tickets on Shotgun")}`;
-  const extra = `${frameCss}${chipCss}${gridBg}
+  const extra = `${frameCss}${chipCss}${paper(slug, index, items.length > 4 ? 0.73 : 0.5)}
   main{position:absolute;top:250px;left:var(--frame);right:var(--frame)}
   .h2{font-size:150px;margin-bottom:18px}
   .list{font-size:34px;max-height:760px}
@@ -545,7 +559,7 @@ export function weekSave(slug: string, question: string, issue: number | undefin
   <h2 class="head h2">Doors,<br><span class="hl">lineups</span><br>&amp; tickets.</h2>
   <p class="q">${esc(question)}</p><p class="mono s">Every night in this guide is on Shotgun · ★ our picks</p></main>
   ${footer(index, total, esc(next))}`;
-  const extra = `${frameCss}${gridBg}
+  const extra = `${frameCss}${paper(slug, index, 0.4)}
   main{position:absolute;left:var(--frame);right:var(--frame);top:360px}
   .h2{font-size:150px;line-height:.9}
   .q{font-size:44px;font-weight:700;letter-spacing:-.02em;margin-top:60px;line-height:1.15}
@@ -566,7 +580,7 @@ export function citySlides(slug: string, c: CitySlides, issue: number | undefine
   const total = tables.length + 2;
   const wrap = (index: number, main: string, extra: string, right: string): Slide => ({
     html: page(`${crop}<div class="top-left">${stamp(issue, "By numbers")}</div><div class="top-right mono">${dotDate(date)}<br>${index} / ${total}</div><main>${main}</main><footer class="mono row"><span>${esc(BRAND.handle)}</span>${meter(index, total)}<span>${right}</span></footer>`,
-      `${frameCss}${gridBg} main{position:absolute;left:var(--frame);right:var(--frame);top:270px} footer.row{position:absolute;left:var(--frame);right:var(--frame);bottom:92px;margin:0}${extra}`, 1350),
+      `${frameCss}${paper(slug, index, 0.62)} main{position:absolute;left:var(--frame);right:var(--frame);top:270px} footer.row{position:absolute;left:var(--frame);right:var(--frame);bottom:92px;margin:0}${extra}`, 1350),
     width: 1080, height: 1350, name: `${slug}-${index}`,
   });
   const cover = wrap(1, `<div class="mono kick">${esc(c.label)}</div><h1 class="head h1">${esc(c.city)}<br><span class="hl">by numbers</span></h1>
@@ -637,7 +651,7 @@ export function storyDay(slug: string, title: string, day: string, city: string,
   };
   window.draw(0);
   </script>`;
-  const extra = `${gridBg}${chipCss}
+  const extra = `${paper(`${title}${day}${city}`, pg.page, items.length > 2 ? 0.7 : 0.62)}${chipCss}
   html,body{width:1080px}
   .top{position:absolute;top:220px;left:72px;right:72px;display:flex;justify-content:space-between;align-items:center}
   .top .stamp .w{font-size:44px}

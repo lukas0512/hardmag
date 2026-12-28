@@ -126,6 +126,53 @@ export function outletCount(cands: Story[]): Map<string, number> {
   return out;
 }
 
+/* ---------- never the same story twice ---------- */
+export type Told = { headline: string; title?: string; at?: string; id?: string };
+const shared = (a: string, b: string) => {
+  const x = tokens(a), y = tokens(b), n = [...x].filter((w) => y.has(w)).length;
+  return { n, part: n / Math.max(1, Math.min(x.size, y.size)) };
+};
+/** Two titles that share most of their telling words, in our words or in the outlet's. */
+export const looksTold = (s: { headline?: string; title?: string }, told: Told[]): Told | undefined =>
+  told.find((p) => [s.headline, s.title].some((a) => a && [p.headline, p.title].some((b) => { if (!b) return false; const o = shared(a, b); return o.n >= 3 && o.part >= 0.6; })));
+
+/** An artist's piece that tells what an earlier one already told. Their name does not count: every piece has it.
+ *  "Pete Tha Zouk climbed to DJ Mag's No. 37" went out four times between 23 November and 25 December 2026. */
+export function sameFact(headline: string, before: string[], artist: string): string | undefined {
+  const own = tokens(`${artist} dj mag lisbon lisboa portugal portuguese music techno house club scene`), left = (t: string) => new Set([...tokens(t.replace(/\bn(?:o\.?|umber) ?(\d+)|#(\d+)/gi, (_, a, b) => `number${a ?? b}`))].map((w) => w.replace(/s$/, "")).filter((w) => !own.has(w) && !own.has(`${w}s`)));
+  const now = left(headline);
+  return before.find((b) => { const old = left(b), n = [...now].filter((w) => old.has(w)).length; return n >= 2 || (n >= 1 && n / Math.max(1, Math.min(now.size, old.size)) >= 0.34); });
+}
+
+const RepeatSchema = z.object({
+  stories: z.array(z.object({
+    id: z.string(),
+    told: z.number().int().describe("the number of the post that already told this story, 0 if none did"),
+    verdict: z.enum(["new", "repeat", "development"]).describe("repeat = a reader of that post learns nothing that matters here: same event, same announcement, same strike, same record, whatever the outlet, the language or the angle. development = something happened AFTER that post and changes it (cancelled, sold out, a verdict, a death, a reopening): the new fact alone would make a headline. In doubt: repeat"),
+  })),
+});
+/** The picked stories without those the page already told. The editor used to get the last 40 headlines and a request
+ *  not to repeat them; the same CP strike still went out on 15 and on 17 December 2026, from two outlets. */
+export async function dropRepeats<P extends { id: string }>(picks: P[], byId: Map<string, Story>, told: Told[]): Promise<P[]> {
+  if (!picks.length || !told.length) return picks;
+  const cands = picks.map((p) => byId.get(p.id)).filter((s): s is Story => Boolean(s));
+  const r = hasClaude ? await askClaude(RepeatSchema, VOICE, `Our readers complain when we tell the same story twice. For each candidate, say whether one of our posts already told it.
+
+OUR POSTS
+${told.map((p, i) => `${i + 1}. ${p.at ? `${p.at.slice(0, 10)} ` : ""}${p.headline}${p.title && p.title !== p.headline ? ` (from: ${p.title})` : ""}`).join("\n")}
+
+CANDIDATES
+${cands.map((s) => `id=${s.id} | ${s.source} | ${s.published.toISOString().slice(0, 10)}\n  ${s.title}\n  ${s.summary.slice(0, 400)}`).join("\n")}`, "low").catch(() => null) : null;
+  return picks.filter((p) => {
+    const s = byId.get(p.id);
+    if (!s) return true;
+    const v = r?.stories.find((x) => x.id === p.id), like = looksTold({ title: s.title }, told);
+    const out = v ? v.verdict === "repeat" : Boolean(like); // no answer from the editor: the words decide
+    if (out) console.log(`  already told, dropped: ${s.title}  (our post: ${(v?.told ? told[v.told - 1] : like)?.headline ?? "?"})`);
+    return !out;
+  });
+}
+
 export async function pickStories(cands: Story[], recentHeadlines: string[], n: number, focus = "", learnings = ""): Promise<Pick[]> {
   if (!hasClaude) {
     // Heuristic: source weight first, then freshness.

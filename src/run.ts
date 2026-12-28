@@ -7,7 +7,7 @@ import { CONFIG, PATHS, BRAND, ROOT } from "./config.ts";
 import { fetchStories, fetchArticle, downloadImage, type Story, type Article as SourceArticle } from "./fetch.ts";
 import { pickCover, coverSubjects } from "./cover.ts";
 import { factProblems, nameProblems } from "./write.ts";
-import { pickStories, writePost, reviewPost, rewritePost, writeSpotlight, writeCuriosity, buildCaption, lengthProblems, hasClaude, type WrittenPost } from "./write.ts";
+import { dropRepeats, sameFact, pickStories, writePost, reviewPost, rewritePost, writeSpotlight, writeCuriosity, buildCaption, lengthProblems, hasClaude, type WrittenPost } from "./write.ts";
 import { postSlides, agendaCover, agendaList, pollCover, citySlides, storyFrame, storyMotion, weekBoard, weekGenres, weekDay, weekSave, type PostContent, type Slide, type WeekItem } from "./templates.ts";
 import { cityNumbers, cityCaption } from "./city.ts";
 import { guideNights, type GuideReelData } from "./guide-reel.ts";
@@ -594,6 +594,8 @@ if (curiosityDay) {
     if (!mat.wiki) { console.log("  no Wikipedia page to take facts from, next artist"); continue; }
     const w = await writeCuriosity(artist, mat.text, alreadyTold(artist));
     if (!w || w.skip) { console.log("  not enough surprising facts, next artist"); continue; }
+    const again = sameFact(w.headline, alreadyTold(artist), artist.name);
+    if (again) { console.log(`  "${w.headline}" was already told ("${again}"), next artist`); continue; }
     w.people = [{ name: artist.name }, ...(w.people ?? []).filter((p) => p.name !== artist.name)];
     spotStory = {
       id: `dyk-${artist.handle}-${new Date().toISOString().slice(0, 10)}`,
@@ -614,7 +616,9 @@ if (!spotStory && !refresh && !radar && (slot === "artists" || ["pt-news", "pt-a
     console.log(`spotlight: ${artist.name} (@${artist.handle})`);
     const mat = await gatherMaterial(artist, stories);
     const w = await writeSpotlight(artist, mat.text, alreadyTold(artist));
-    if (w && !w.skip) {
+    const again = w && !w.skip ? sameFact(w.headline, alreadyTold(artist), artist.name) : undefined;
+    if (again) { console.log(`  "${w!.headline}" was already told ("${again}"): no spotlight, news instead`); markTried(artist); }
+    if (w && !w.skip && !again) {
       w.people = [{ name: artist.name }, ...(w.people ?? []).filter((p) => p.name !== artist.name)];
       spotStory = {
         id: `spot-${artist.handle}-${new Date().toISOString().slice(0, 10)}`,
@@ -631,7 +635,10 @@ if (!spotStory && !refresh && !radar && (slot === "artists" || ["pt-news", "pt-a
 // Spotlights keep news queued behind them in case the chief editor drops the spotlight.
 const PT_RE = /portugal|portugu|lisbo|lisbon|\bporto\b|algarve|coimbra|braga|madeira|a[çc]ores|azores|neopop|boom festival|lux fr[aá]gil|musicbox|ministerium/i;
 const isLocal = (s?: Story) => !!s && (s.beat === "pt" || PT_RE.test(`${s.title} ${s.summary}`));
-async function newsPicks() {
+// What the page has told in the last two months, and what waits in the queue: never again as if it were new.
+const toldAlready = [...state.posted, ...queued.map((i) => i.posted)].filter((p) => !/^(reel|week|agenda|today|poll|empty)-/.test(p.id ?? "") && (!("at" in p) || Date.now() - Date.parse(String(p.at)) < 60 * 864e5));
+const newsPicks = async () => dropRepeats(await choosePicks(), new Map(fresh.map((s) => [s.id, s])), toldAlready);
+async function choosePicks() {
   const local = newsPool.filter((s) => isLocal(s));
   const abroad = newsPool.filter((s) => !isLocal(s));
   console.log(`portugal pool: ${local.length} stories, abroad: ${abroad.length}`);
@@ -764,6 +771,16 @@ for (const s of queue) {
     written = { ...spellNames(written, names), people: names.map((name) => ({ name })) };
     written.headline = completeNames(written.headline, names);
     written.caption = completeNames(written.caption, names);
+  }
+
+  // The review can rewrite a headline into one we already ran.
+  const ran = pre ? sameFact(written.headline, alreadyTold(pre.artist), pre.artist.name) : undefined;
+  if (ran) {
+    console.log(`  "${written.headline}" was already told ("${ran}"): dropped`);
+    if (!dry) markTried(pre!.artist);
+    fallback = fallback?.s === s ? null : fallback;
+    fallbackIfLast(s);
+    continue;
   }
 
   const slug = `${prepareDay || new Date().toISOString().slice(0, 10)}-${slugify(written.headline)}`;
