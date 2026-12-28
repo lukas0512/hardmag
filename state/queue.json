@@ -7098,5 +7098,109 @@
     "previewFor": "2026-12-28T11:18:02.460Z",
     "previewAt": "2026-12-28T11:25:27.248Z",
     "board": "new"
+  },
+  {
+    "key": "2026-12-28-pt-scene",
+    "day": "2026-12-28",
+    "slot": "pt-scene",
+    "at": "2026-12-28T19:49:00.000Z",
+    "status": "ready",
+    "preparedAt": "2026-12-28T12:09:45.134Z",
+    "headline": "Padre Guilherme mixes Ave Maria into club sets",
+    "kind": "spotlight",
+    "urls": [
+      "https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-12-28/2026-12-28-padre-guilherme-mixes-ave-maria-into-club-sets-1.jpg",
+      "https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-12-28/2026-12-28-padre-guilherme-mixes-ave-maria-into-club-sets-2.jpg",
+      "https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-12-28/2026-12-28-padre-guilherme-mixes-ave-maria-into-club-sets-3.jpg",
+      "https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-12-28/2026-12-28-padre-guilherme-mixes-ave-maria-into-club-sets-4.jpg",
+      "https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-12-28/2026-12-28-padre-guilherme-mixes-ave-maria-into-club-sets-5.jpg"
+    ],
+    "videoUrl": "https://cdn.jsdelivr.net/gh/lukas0512/hardmag@media/media/2026-12-28/2026-12-28-padre-guilherme-mixes-ave-maria-into-club-sets-1.mp4",
+    "storyUrl": "https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-12-28/2026-12-28-padre-guilherme-mixes-ave-maria-into-club-sets-story.jpg",
+    "storyVideos": [
+      "https://cdn.jsdelivr.net/gh/lukas0512/hardmag@media/media/2026-12-28/2026-12-28-padre-guilherme-mixes-ave-maria-into-club-sets-story-motion.mp4"
+    ],
+    "sound": "techno · 134 BPM",
+    "caption": "Padre Guilherme (@padre.guilherme), a Catholic priest since 1999, is now number 79 in DJ Mag's (@djmagofficial) Top 100.\n\nThe DJ priest from Guimarães has gone viral twice: with an early-morning World Youth Day set in Lisbon in 2023, and with a 2025 set in Košice, Slovakia, that featured Pope Leo XIV (@pontifex).\n\nOur take: Whatever you believe, a Braga parish priest in DJ Mag's Top 100 is the most unlikely Portuguese success story in club music.\n\n@karetus @luxaeternarecords @untoldfestival @medusa_festival\n\nFull story → hardmag.pt (link in bio)\n\n📸 Nuță Lucian from Cluj-Napoca, Romania, CC BY-SA 4.0, via Wikimedia Commons\n\n#padreguilherme #djpriest #electronicmusic #portugal #djmagtop100 #luxaeternarecords",
+    "handles": [
+      "padre.guilherme",
+      "karetus",
+      "luxaeternarecords",
+      "untoldfestival",
+      "medusa_festival",
+      "djmagofficial",
+      "pontifex"
+    ],
+    "article": {
+      "slug": "2026-12-28-padre-guilherme-mixes-ave-maria-into-club-sets",
+      "kicker": "ARTIST SPOTLIGHT",
+      "headline": "Padre Guilherme mixes Ave Maria into club sets",
+      "highlight": [
+        "Padre Guilherme"
+      ],
+      "standfirst": "Portugal's DJ priest Padre Guilherme, who began DJing on a 2010 army tour of Afghanistan, hit number 79 in DJ Mag's Top 100.",
+      "body": [
+        "Guilherme Peixoto, known behind the decks as Padre Guilherme, is the Catholic priest from Guimarães who entered DJ Mag's Top 100 DJs at number 79 in October 2026. He got there from parish fundraisers in northern Portugal, by way of two viral sets and festival stages abroad.",
+        "He has been a priest since 1999. He served as a Portuguese Army chaplain on tours to Kosovo and Afghanistan, and as parish priest in Laundos and Amorim, in the Archdiocese of Braga. He began DJing in Afghanistan in 2010, while organising social events for soldiers. Back home he took DJ classes and ran club nights to raise money for his church in Laundos.",
+        "During the pandemic he streamed weekly sets mixing electronic dance music with religious and folk music, and became known as the 'DJ Priest'. In 2023 his early-morning outdoor set at World Youth Day in Lisbon went viral. In November 2025 it happened again: Pope Leo XIV appeared at his set outside the Cathedral of St. Elizabeth in Košice, Slovakia, marking Archbishop Bernard Bober's 75th birthday.",
+        "Under his beats you'll hear church bells, Ave Maria and excerpts from papal encyclicals such as Pope Francis' Laudato si' and Fratelli Tutti. He has played beneath the Christ the Redeemer statue in Rio de Janeiro, at Medusa Festival in Spain and Zamna in Chile, and in August 2026 on the main stage of Romania's UNTOLD Festival.",
+        "He has released several tracks on his own label, Lux Aeterna Records. His catalogue includes 'Ave Maria' with Karetus (2022), the Povoa Bendita EP (2023), Selfish Love II (2024), a remix of a Pedro Cazanova song, and two 2025 EPs: Veneremur Et Adoremus with Ebmath, and Integral Ecology."
+      ],
+      "source": "HARDMAG",
+      "sourceUrl": "https://www.instagram.com/padre.guilherme/",
+      "image": "https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-12-28/2026-12-28-padre-guilherme-mixes-ave-maria-into-club-sets-wiki.jpg",
+      "hashtags": [
+        "padreguilherme",
+        "djpriest",
+        "electronicmusic",
+        "portugal",
+        "djmagtop100",
+        "luxaeternarecords"
+      ],
+      "issue": 183,
+      "points": [
+        {
+          "title": "Pope Leo XIV, Košice",
+          "text": "In November 2025 his set outside the Cathedral of St. Elizabeth in Košice, Slovakia, marking Archbishop Bernard Bober's 75th birthday, featured Pope Leo XIV and went viral."
+        },
+        {
+          "title": "Laundos fundraisers",
+          "text": "Back home he took DJ classes and ran club nights to raise funds for his parish church in Laundos, in the Archdiocese of Braga."
+        },
+        {
+          "title": "Untold main stage, 2026",
+          "text": "In August 2026 he played the main stage at Romania's UNTOLD Festival, after earlier sets at Medusa Festival in Spain and Zamna in Chile."
+        }
+      ],
+      "beat": "pt",
+      "heat": 7,
+      "quality": {
+        "interest": 8,
+        "accuracy": 9,
+        "hook": 7
+      },
+      "slot": "pt-scene"
+    },
+    "posted": {
+      "id": "spot-padre.guilherme-2026-12-28",
+      "url": "https://www.instagram.com/padre.guilherme/",
+      "title": "Padre Guilherme turns church bells into techno",
+      "headline": "Padre Guilherme mixes Ave Maria into club sets",
+      "source": "HARDMAG",
+      "slug": "2026-12-28-padre-guilherme-mixes-ave-maria-into-club-sets"
+    },
+    "featured": "Padre Guilherme",
+    "photoOf": "Padre Guilherme (their own photo: their Wikipedia page)",
+    "checks": [
+      "caption ok (716 chars, 6 hashtags, 7 mentions)",
+      "5 slide(s) online",
+      "video online",
+      "story online",
+      "1 animated stories online",
+      "website article ok",
+      "Instagram accepted the post (with motion cover)",
+      "Instagram accepted the story",
+      "Instagram accepted the animated story"
+    ]
   }
 ]

@@ -1,70 +1,76 @@
 # HARDMAG: desempenho dos posts
 
-Atualizado em 2026-12-28 11:08 UTC · 165 posts analisados (com mais de 12h no ar).
-Pontuação = curtidas + 3×comentários + 4×salvos + 5×compartilhamentos.
+Atualizado em 2026-12-28 12:05 UTC · últimos 30 dias · 135 posts e reels (com mais de 12h no ar).
+"Post típico" é a mediana: metade ficou acima, metade abaixo. Assim um post que estourou não disfarça os outros.
 
-> Alcance, salvos e compartilhamentos aparecem quando o token tiver a permissão `instagram_manage_insights`.
+> Visualizações, alcance, salvos e compartilhamentos aparecem quando o token do Instagram tiver a permissão de insights (`npm run ig-setup`).
+
+## Por formato
+- **Weekly reel**: 100% com alguma reação (1 posts)
+- **Guide**: 75% com alguma reação (4 posts)
+- **Artist**: 53% com alguma reação (17 posts)
+- **Did you know**: 50% com alguma reação (10 posts)
+- **News**: 42% com alguma reação (67 posts)
+- **Poll**: 39% com alguma reação (28 posts)
+- **Reel**: 38% com alguma reação (8 posts)
 
 ## Por tema
-- **Lisbon/Portugal**: média 6.7 (96 posts)
-- **club/hard techno**: média 0.8 (64 posts)
-- **AI/tech**: média 0.6 (5 posts)
+- **Lisbon/Portugal**: 55% com alguma reação (83 posts)
+- **club/hard techno**: 26% com alguma reação (47 posts)
+- **AI/tech**: 25% com alguma reação (4 posts)
 
 ## Por editoria
-- **DID YOU KNOW**: média 13.2 (11)
-- **COMMUNITY POLL**: média 11.2 (35)
-- **THIS WEEKEND**: média 3.5 (2)
-- **RELEASE**: média 2.7 (9)
-- **IN MEMORIAM**: média 2.5 (4)
-- **ARTIST SPOTLIGHT**: média 2.3 (24)
-- **FESTIVAL**: média 1.8 (6)
-- **GEAR**: média 1.0 (5)
-- **THIS WEEK**: média 1.0 (1)
-- **SCENE**: média 1.0 (4)
-- **LINEUP**: média 0.9 (12)
-- **CLUB CULTURE**: média 0.8 (17)
-- **NIGHTLIFE POLICY**: média 0.7 (3)
-- **NEWS**: média 0.6 (18)
-- **TONIGHT**: média 0.5 (2)
-- **INDUSTRY**: média 0.2 (9)
-- **MIX**: média 0.0 (3)
+- **THIS WEEKEND**: 100% com alguma reação (1 posts)
+- **RELEASE**: 83% com alguma reação (6 posts)
+- **THIS WEEK**: 100% com alguma reação (1 posts)
+- **NIGHTLIFE POLICY**: 67% com alguma reação (3 posts)
+- **DID YOU KNOW**: 55% com alguma reação (11 posts)
+- **CLUB CULTURE**: 54% com alguma reação (13 posts)
+- **GEAR**: 50% com alguma reação (4 posts)
+- **LINEUP**: 50% com alguma reação (10 posts)
+- **SCENE**: 50% com alguma reação (2 posts)
+- **TONIGHT**: 50% com alguma reação (2 posts)
+- **ARTIST SPOTLIGHT**: 48% com alguma reação (21 posts)
+- **FESTIVAL**: 40% com alguma reação (5 posts)
+- **COMMUNITY POLL**: 39% com alguma reação (28 posts)
+- **NEWS**: 29% com alguma reação (17 posts)
+- **IN MEMORIAM**: 0% com alguma reação (3 posts)
+- **INDUSTRY**: 0% com alguma reação (5 posts)
+- **MIX**: 0% com alguma reação (2 posts)
 
 ## Por horário (UTC)
-- **19h**: média 19.2 (20)
-- **12h**: média 6.6 (24)
-- **17h**: média 3.8 (6)
-- **08h**: média 2.5 (6)
-- **22h**: média 2.1 (14)
-- **21h**: média 1.8 (8)
-- **10h**: média 1.3 (3)
-- **13h**: média 1.1 (9)
-- **02h**: média 1.0 (2)
-- **09h**: média 0.9 (17)
-- **14h**: média 0.9 (12)
-- **15h**: média 0.8 (22)
-- **16h**: média 0.7 (3)
-- **11h**: média 0.6 (5)
-- **23h**: média 0.5 (2)
-- **00h**: média 0.5 (6)
-- **20h**: média 0.2 (6)
+- **18h**: 67% com alguma reação (3 posts)
+- **13h**: 67% com alguma reação (3 posts)
+- **17h**: 70% com alguma reação (10 posts)
+- **21h**: 67% com alguma reação (6 posts)
+- **10h**: 67% com alguma reação (3 posts)
+- **00h**: 60% com alguma reação (5 posts)
+- **11h**: 60% com alguma reação (5 posts)
+- **16h**: 50% com alguma reação (2 posts)
+- **02h**: 50% com alguma reação (2 posts)
+- **23h**: 50% com alguma reação (2 posts)
+- **12h**: 44% com alguma reação (18 posts)
+- **14h**: 44% com alguma reação (9 posts)
+- **22h**: 42% com alguma reação (12 posts)
+- **09h**: 42% com alguma reação (12 posts)
+- **15h**: 31% com alguma reação (16 posts)
+- **19h**: 31% com alguma reação (16 posts)
+- **08h**: 20% com alguma reação (5 posts)
+- **20h**: 17% com alguma reação (6 posts)
 
-## Melhores posts
-| Post | Tema | Curtidas | Coment. | Salvos | Compart. | Alcance |
-|---|---|---|---|---|---|---|
-| Fast groove, bouncy or hard techno? | Lisbon/Portugal | 48 | 47 | – | – | – |
-| DJ Marfox took his name from Star Fox | Lisbon/Portugal | 125 | 3 | – | – | – |
-| Best hard techno DJ in Portugal right now? | Lisbon/Portugal | 16 | 35 | – | – | – |
-| Who's the best fast groove DJ in Portugal? | Lisbon/Portugal | 14 | 13 | – | – | – |
-| Del Campo opens Lee Foss's Repopulate Mars year | Lisbon/Portugal | 15 | 2 | – | – | – |
-
-## Piores posts
-| Post | Tema | Curtidas | Coment. | Salvos | Compart. | Alcance |
-|---|---|---|---|---|---|---|
-| Berlin Atonal condemns Kraftwerk over AI military event | club/hard techno | 0 | 0 | – | – | – |
-| Spotify vows to protect artists from misattributed AI tracks | club/hard techno | 0 | 0 | – | – | – |
-| Deezer study: 72% of listeners want AI music transparency | club/hard techno | 0 | 0 | – | – | – |
-| Craig Richards plays his first all-night set at fabric | club/hard techno | 0 | 0 | – | – | – |
-| DJ Ride wins DMC World Open title at London's KOKO | club/hard techno | 0 | 0 | – | – | – |
+## Os que foram mais longe
+| Post | Formato | Visualizações | Curtidas | Coment. | Salvos | Compart. | Alcance |
+|---|---|---|---|---|---|---|---|
+| AlphaTheta pauses one-way CDJ-3000 update | Reel | – | 19 | 1 | – | – | – |
+| Del Campo opens Lee Foss's Repopulate Mars year | News | – | 15 | 2 | – | – | – |
+| Pete Tha Zouk: from Locomia to DJ Mag's #37 | Artist | – | 13 | 1 | – | – | – |
+| Paganotto goes full psy on Cute But Psycho | News | – | 6 | 3 | – | – | – |
+| Festival Cometa returns for second edition at ZABRA | News | – | 9 | 0 | – | – | – |
+| Peak time on the pista: which BPM feels right? | Poll | – | 1 | 1 | – | – | – |
+| 3 things you didn't know about Pete Tha Zouk | Did you know | – | 4 | 0 | – | – | – |
+| Lisbon promoter YYY Music launches label with DJ Dextro | News | – | 4 | 0 | – | – | – |
+| RIVO headlines please do not disturb debut | News | – | 4 | 0 | – | – | – |
+| Berlin drug tests find NEP sold as mephedrone | Reel | – | 4 | 0 | – | – | – |
 
 ## O que o editor está usando agora
-Average engagement score by theme: Lisbon/Portugal 6.7 (96), club/hard techno 0.8 (64), AI/tech 0.6 (5). Best kickers: DID YOU KNOW 13.2, COMMUNITY POLL 11.2, THIS WEEKEND 3.5, RELEASE 2.7. Best posts: "Fast groove, bouncy or hard techno?" (48 likes, 47 comments); "DJ Marfox took his name from Star Fox" (125 likes, 3 comments); "Best hard techno DJ in Portugal right now?" (16 likes, 35 comments). Weakest: "Spotify vows to protect artists from misattributed AI tracks"; "Berlin Atonal condemns Kraftwerk over AI military event". Lean towards what works, but keep every theme in the mix.
+Last 30 days, 135 posts. The stories that travelled: "AlphaTheta pauses one-way CDJ-3000 update" (reel: 19 likes, 1 comments); "Del Campo opens Lee Foss's Repopulate Mars year" (news: 15 likes, 2 comments); "Paganotto goes full psy on Cute But Psycho" (news: 6 likes, 3 comments); "Festival Cometa returns for second edition at ZABRA" (news: 9 likes, 0 comments); "Lisbon promoter YYY Music launches label with DJ Dextro" (news: 4 likes, 0 comments); "RIVO headlines please do not disturb debut" (news: 4 likes, 0 comments). Share of posts that got any reaction, by kind of story: RELEASE 83% of 6, CLUB CULTURE 54% of 13, GEAR 50% of 4, LINEUP 50% of 10, FESTIVAL 40% of 5, NEWS 29% of 17.

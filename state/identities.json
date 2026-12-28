@@ -256,6 +256,7 @@
 "maxstyler": {"name":"Max Styler","handle":"","note":"no account found","proof":[],"at":"2026-12-26T18:42:33.454Z"},
 "mayan": {"name":"Mayan","handle":"mayan.dj.pt","proof":[{"source":"page","handle":"mayan.dj.pt","url":"https://linktr.ee/Mayan_dj"},{"source":"page","handle":"mayan.dj.pt","url":"https://mayan1.bandcamp.com/"}],"at":"2026-12-26T18:49:17.418Z","web":true},
 "mayanpt": {"name":"MAYAN (PT)","handle":"mayan.dj.pt","proof":[{"source":"shotgun","handle":"mayan.dj.pt","url":"https://shotgun.live/en/artists/mayan_music"}],"at":"2026-12-26T18:45:56.489Z"},
+"medusafestival": {"name":"Medusa Festival","handle":"medusa_festival","proof":[{"source":"site","handle":"medusa_festival","url":"http://www.medusasunbeach.com"}],"at":"2026-12-28T12:07:27.208Z"},
 "meomuru": {"name":"MEOMURU","handle":"","note":"no account found","proof":[],"at":"2026-12-26T18:53:04.951Z"},
 "metroplex": {"name":"Metroplex","handle":"","note":"only page:metroplexrecords.bandcamp.com says @metroplexrecords, and \"Metroplex\" is a name many acts share","proof":[{"source":"page","handle":"metroplexrecords","url":"https://metroplexrecords.bandcamp.com"}],"at":"2026-12-26T19:09:55.591Z","web":true},
 "mia": {"name":"M.I.A.","handle":"miamatangi","proof":[{"source":"page","handle":"miamatangi","url":"https://www.thelineofbestfit.com/news/latest-news/m-i-a-shares-snippet-of-new-song-on-instagram"}],"at":"2026-12-26T19:11:06.474Z","web":true},
@@ -431,6 +432,7 @@
 "youtube": {"name":"YouTube","handle":"","note":"no account found","proof":[],"at":"2026-12-26T18:55:05.603Z"},
 "yyymusic": {"name":"YYY Music","handle":"","note":"no account found","proof":[],"at":"2026-12-26T18:53:24.920Z"},
 "zabra": {"name":"ZABRA","handle":"","note":"no account found","proof":[],"at":"2026-12-26T18:51:43.208Z"},
+"zamna": {"name":"Zamna","handle":"","note":"only page:zamnafestival.com says @zamna.music, and \"Zamna\" is a name many acts share","proof":[{"source":"page","handle":"zamna.music","url":"https://www.zamnafestival.com/"}],"at":"2026-12-28T12:08:08.427Z","web":true},
 "zapravka": {"name":"Zapravka","handle":"","note":"no account found","proof":[],"at":"2026-12-26T18:52:30.886Z"},
 "zazu": {"name":"Zazu","handle":"","note":"no account found","proof":[],"at":"2026-12-28T10:52:09.379Z"},
 "": null
