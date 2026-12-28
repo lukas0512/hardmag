@@ -1,6 +1,5 @@
 {
   "seen": {
-    "0c55c8b65bc0": "2026-12-07T08:02:53.566Z",
     "209700c831fb": "2026-12-07T09:03:34.658Z",
     "b948840d273c": "2026-12-07T09:03:34.658Z",
     "5bdfc832e1f5": "2026-12-07T10:03:07.943Z",
@@ -3291,6 +3290,16 @@
       "slug": "2026-12-27-poll-best-time-to-arrive",
       "at": "2026-12-27T19:45:34.606Z",
       "igMediaId": "17962777386292658"
+    },
+    {
+      "id": "fe666326bd63",
+      "url": "https://mixmag.net/feature/movement-detroit-oral-history-music-festival-techno-interview-paxahau",
+      "title": "An oral history of Movement Detroit",
+      "headline": "Detroit's \"Techno Christmas\" tells its story",
+      "source": "Mixmag",
+      "slug": "2026-12-28-detroits-techno-christmas-tells-its-story",
+      "at": "2026-12-28T08:45:38.005Z",
+      "igMediaId": "18023331530745760"
     }
   ]
 }

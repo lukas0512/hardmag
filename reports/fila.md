@@ -1,34 +1,10 @@
 # HARDMAG: fila de posts
 
-Atualizado segunda, 28/12, 07:54 (hora de Lisboa). Cada post é escrito, revisado pelo editor-chefe, renderizado e testado na API do Instagram até 2 dias antes do horário. No horário, só é publicado.
+Atualizado segunda, 28/12, 08:45 (hora de Lisboa). Cada post é escrito, revisado pelo editor-chefe, renderizado e testado na API do Instagram até 2 dias antes do horário. No horário, só é publicado.
 
-**Prontos:** 2 · **Horários ainda sem post (próximas 24 h):** segunda, 28/12, 17:59 undefined, segunda, 28/12, 19:49 Cena, segunda, 28/12, 22:50 Noite, terça, 29/12, 08:58 Notícias PT, terça, 29/12, 12:17 Almoço, terça, 29/12, 14:58 Artistas, terça, 29/12, 17:37 undefined, terça, 29/12, 19:43 Cena, terça, 29/12, 22:44 Noite
+**Prontos:** 1 · **Horários ainda sem post (próximas 24 h):** segunda, 28/12, 17:59 undefined, segunda, 28/12, 19:49 Cena, segunda, 28/12, 22:50 Noite, terça, 29/12, 08:58 Notícias PT, terça, 29/12, 12:17 Almoço, terça, 29/12, 14:58 Artistas, terça, 29/12, 17:37 undefined, terça, 29/12, 19:43 Cena, terça, 29/12, 22:44 Noite
 
 ## Próximos
-### segunda, 28/12, 08:39 · Notícias PT · ✅ pronto
-**Detroit's "Techno Christmas" tells its story** (news)
-
-<img src="https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-12-28/2026-12-28-detroits-techno-christmas-tells-its-story-1.jpg" width="260"> <img src="https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-12-28/2026-12-28-detroits-techno-christmas-tells-its-story-2.jpg" width="130">
-
-<details><summary>Legenda</summary>
-
-```
-Movement Detroit, aka "Techno Christmas", told by the people who saved it.
-
-A new oral history covers the two decades since independent promoter Paxahau took over Detroit's flagship techno festival.
-
-Our take: Twenty years of one independent promoter steering a flagship techno festival is the kind of continuity Portuguese festivals rarely get.
-
-Full story → hardmag.pt (link in bio)
-
-Source and photo: @mixmag
-
-#techno #movementdetroit #detroittechno #paxahau #technofestival
-```
-</details>
-
-Verificado: caption ok (477 chars, 5 hashtags, 1 mentions) · 2 slide(s) online · story online · website article ok · Instagram accepted the post · Instagram accepted the story
-
 ### segunda, 28/12, 12:10 · Almoço · ✅ pronto
 **The after: house or techno?** (poll)
 
@@ -68,6 +44,30 @@ Verificado: caption ok (509 chars, 6 hashtags, 0 mentions) · 1 slide(s) online 
 </details>
 
 Verificado: –
+
+### segunda, 28/12, 08:39 · Notícias PT · 📤 publicado
+**Detroit's "Techno Christmas" tells its story** (news)
+
+<img src="https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-12-28/2026-12-28-detroits-techno-christmas-tells-its-story-1.jpg" width="260"> <img src="https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-12-28/2026-12-28-detroits-techno-christmas-tells-its-story-2.jpg" width="130">
+
+<details><summary>Legenda</summary>
+
+```
+Movement Detroit, aka "Techno Christmas", told by the people who saved it.
+
+A new oral history covers the two decades since independent promoter Paxahau took over Detroit's flagship techno festival.
+
+Our take: Twenty years of one independent promoter steering a flagship techno festival is the kind of continuity Portuguese festivals rarely get.
+
+Full story → hardmag.pt (link in bio)
+
+Source and photo: @mixmag
+
+#techno #movementdetroit #detroittechno #paxahau #technofestival
+```
+</details>
+
+Verificado: caption ok (477 chars, 5 hashtags, 1 mentions) · 2 slide(s) online · story online · website article ok · Instagram accepted the post · Instagram accepted the story · [ver no Instagram](https://www.instagram.com/hardmag.news/)
 
 ### domingo, 27/12, 22:46 · Noite · ⏭️ pulado
 **(no post: nothing cleared the bar, and today already has a poll)** (news)
@@ -207,28 +207,4 @@ Every story in full → hardmag.pt (link in bio)
 </details>
 
 Verificado: reel online (17.7 MB), cover online, caption ok (416 chars) · narration: 7 lines · Instagram accepted the reel · [ver no Instagram](https://www.instagram.com/hardmag.news/)
-
-### domingo, 27/12, 08:51 · Notícias PT · 📤 publicado
-**Solomun pairs Christmas mix with message on AI** (news)
-
-<img src="https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-12-27/2026-12-27-solomun-pairs-christmas-mix-with-message-on-ai-1.jpg" width="260"> <img src="https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-12-27/2026-12-27-solomun-pairs-christmas-mix-with-message-on-ai-2.jpg" width="130">
-
-<details><summary>Legenda</summary>
-
-```
-Machines can make music now. Solomun says they'll never feel a room let go.
-
-He shared his annual 'Christmas in Bed 2026' mix with a year-end message on AI in music: "They will never be fragile. We are."
-
-Our take: The argument that the dancefloor stays human carries weight from someone who fills dancefloors.
-
-Full story → hardmag.pt (link in bio)
-
-Source and photo: @electronicgroove
-
-#solomun #housemusic #christmasinbed #aimusic #djmix
-```
-</details>
-
-Verificado: caption ok (440 chars, 5 hashtags, 1 mentions) · 2 slide(s) online · video online · story online · website article ok · Instagram accepted the post (with motion cover) · Instagram accepted the story · [ver no Instagram](https://www.instagram.com/hardmag.news/)
 
