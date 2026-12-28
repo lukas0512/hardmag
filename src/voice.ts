@@ -49,6 +49,8 @@ function load() {
 // Text as it should be said. The script is written for the ear already (write.ts); this only fixes what a
 // speech model trips on: symbols, scene shorthand and letters it would spell out or swallow.
 const SAY: [RegExp, string][] = [
+  // A word in capitals is spelled out letter by letter: names shout on a poster, not in a sentence.
+  [/\bK[ØO]MPLEX\b/gi, "Complex"], [/\bLux Fr[áa]gil\b/gi, "Looks Frah-zheel"], [/\bMoMA\b/g, "Moma"], [/\bRoRo\b/g, "Ro Ro"],
   [/\bb2b\b/gi, "back to back"], [/\bNYE\b/g, "New Year's Eve"], [/\bDJs\b/g, "D Jays"], [/\bDJ\b/g, "D J"], [/\bEP\b/g, "E P"], [/\bLP\b/g, "L P"],
   [/\bBPM\b/gi, "B P M"], [/\bhardmag\.pt\b/gi, "hard mag dot P T"], [/\bHARDMAG\b/g, "Hard Mag"], [/\bvs\.?\b/gi, "versus"], [/\bft\.?\b/gi, "featuring"],
   [/\s&\s/g, " and "], [/(\d)\s?[–—-]\s?(\d)/g, "$1 to $2"], [/[–—]/g, ", "], [/€\s?(\d[\d.,]*)/g, "$1 euros"], [/(\d[\d.,]*)\s?€/g, "$1 euros"], [/£\s?(\d[\d.,]*)/g, "$1 pounds"], [/\$\s?(\d[\d.,]*)/g, "$1 dollars"],
@@ -125,9 +127,11 @@ function seconds(file: string): number {
 
 function speakStoryteller(lines: { text: string; feel?: number }[], dir: string, name: string): Spoken[] {
   const py = storytellerPython();
+  // cfg is the model's pace dial: at 0.4 to 0.5 an excited line ran at 3.5 to 4.8 words a second, too fast to follow.
   const job = {
-    tries: 3,
-    lines: lines.map((l, i) => ({ text: sayable(l.text), out: path.join(dir, `${name}-raw${i}.wav`), feel: Math.min(1.1, Math.max(0.3, l.feel ?? 0.75)), cfg: (l.feel ?? 0.75) >= 0.7 ? 0.4 : 0.5 })),
+    budget: 20 * 60, // seconds; after that one good take a line, so a slow runner still finishes inside the timeout below
+    tries: 4, takes: Number(process.env.HARDMAG_VOICE_TAKES || 2), // two good takes of every line, the better told one is used
+    lines: lines.map((l, i) => ({ text: sayable(l.text), out: path.join(dir, `${name}-raw${i}.wav`), feel: Math.min(1.1, Math.max(0.3, l.feel ?? 0.75)), cfg: 0.3 })),
   };
   const r = spawnSync(py, [fileURLToPath(new URL("./voice-expressive.py", import.meta.url))], {
     input: JSON.stringify(job), encoding: "utf8", stdio: ["pipe", "pipe", "inherit"], maxBuffer: 1 << 26, timeout: 40 * 60 * 1000,
@@ -142,11 +146,13 @@ function speakStoryteller(lines: { text: string; feel?: number }[], dir: string,
     // Cut the silence at both ends, and rein the pace in when the excitement ran away with it.
     const file = path.join(dir, `${name}-say${i}.wav`);
     const trim = "silenceremove=start_periods=1:start_threshold=-42dB:start_silence=0.03";
+    // Inside a line the voice never stops for longer than a breath (a full stop used to cost 0.5 to 0.9 s).
+    const breath = "silenceremove=stop_periods=-1:stop_duration=0.32:stop_silence=0.28:stop_threshold=-40dB";
     const probe = path.join(dir, `${name}-trim${i}.wav`);
-    const t = spawnSync("ffmpeg", ["-y", "-loglevel", "error", "-i", m.file, "-af", `${trim},areverse,${trim},areverse`, "-ac", "1", "-ar", "24000", probe], { encoding: "utf8" });
+    const t = spawnSync("ffmpeg", ["-y", "-loglevel", "error", "-i", m.file, "-af", `${trim},areverse,${trim},areverse,${breath}`, "-ac", "1", "-ar", "24000", probe], { encoding: "utf8" });
     if (t.status !== 0) throw new Error(`could not trim the voice: ${(t.stderr || "").slice(0, 200)}`);
     const wps = job.lines[i].text.split(/\s+/).length / Math.max(0.5, seconds(probe));
-    const tempo = wps > MAX_WPS ? Math.max(0.86, MAX_WPS / wps) : 1;
+    const tempo = wps > MAX_WPS ? Math.max(0.82, MAX_WPS / wps) : 1;
     if (tempo < 1) {
       const s = spawnSync("ffmpeg", ["-y", "-loglevel", "error", "-i", probe, "-af", `atempo=${tempo.toFixed(4)}`, "-ac", "1", "-ar", "24000", file], { encoding: "utf8" });
       if (s.status !== 0) throw new Error(`could not pace the voice: ${(s.stderr || "").slice(0, 200)}`);
@@ -202,10 +208,10 @@ export function mixNarration(bed: string, lines: { file: string; at: number }[],
   const inputs = ["-i", bed, ...lines.flatMap((l) => ["-i", l.file])];
   const voices = lines.map((l, i) => `[${i + 1}:a]aresample=44100,highpass=f=85,equalizer=f=260:t=q:w=1.1:g=-2,equalizer=f=3200:t=q:w=1.2:g=3,highshelf=f=8500:g=2.5,adelay=${Math.round(l.at * 1000)}:all=1[v${i}]`).join(";");
   const graph =
-    `${voices};${lines.map((_, i) => `[v${i}]`).join("")}amix=inputs=${lines.length}:normalize=0,acompressor=threshold=0.1:ratio=4:attack=6:release=120:makeup=3.2,alimiter=limit=0.9,apad=whole_dur=${secs.toFixed(3)},asplit[say][key];` +
+    `${voices};${lines.map((_, i) => `[v${i}]`).join("")}amix=inputs=${lines.length}:normalize=0,acompressor=threshold=0.12:ratio=2.4:attack=12:release=180:makeup=2.6,alimiter=limit=0.85:level=0,apad=whole_dur=${secs.toFixed(3)},asplit[say][key];` +
     // The loop sits well under the voice while it speaks and comes back up in the gaps and on the end card.
-    `[0:a]volume=0.5[bed];[bed][key]sidechaincompress=threshold=0.015:ratio=12:attack=10:release=380[duck];` +
-    `[duck][say]amix=inputs=2:normalize=0:duration=first,alimiter=limit=0.93[a]`;
+    `[0:a]volume=0.42[bed];[bed][key]sidechaincompress=threshold=0.015:ratio=12:attack=10:release=380[duck];` +
+    `[duck][say]amix=inputs=2:normalize=0:duration=first,loudnorm=I=-14:TP=-1.5:LRA=9,aresample=44100[a]`; // Instagram's level, and room at the top so its encoder does not clip
   const r = spawnSync("ffmpeg", ["-y", "-loglevel", "error", ...inputs, "-filter_complex", graph, "-map", "[a]", "-t", secs.toFixed(3), "-ar", "44100", "-ac", "2", out], { encoding: "utf8" });
   if (r.status !== 0) throw new Error(`voice mix failed: ${(r.stderr || "").slice(0, 300)}`);
   return out;

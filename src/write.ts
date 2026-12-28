@@ -327,9 +327,9 @@ const ReelSchema = z.object({
   take: z.string().describe("our take in 10 words at most: a statement, no question. An empty string when the post has no take"),
   say: z.object({
     hook: z.string().describe("the opening, 16 words at most, one sentence or two short ones. It starts in the middle of the story, on the most striking true thing (the angle): something that happened, a contrast, a number. The name is in the first breath. Never the headline read aloud, never background first, never a question, never 'breaking' or 'big news'"),
-    facts: z.array(z.string()).describe("one spoken line per fact screen, in the same order, 16 words at most each (one sentence, or a short one and its punch). Told to a friend at the bar: the first sets it up, the second turns it (but, until, then, instead, meanwhile), the last pays it off or says what happens next. Each adds something new, with its name, number or date, and makes the next one wanted. None repeats the hook"),
+    facts: z.array(z.string()).describe("one spoken line per fact screen, in the same order, 16 words at most each (one sentence, or a short one and its punch). Told to a friend at the bar, in whole sentences with a verb, joined the way people talk (when, so, because, and then), never as notes ('November twenty-second, The Lincoln Factory, Detroit.' is a note; 'They said goodbye to him in Detroit, at the Lincoln Factory' is talking). The first sets it up, the second turns it (but, until, then, instead, meanwhile), the last pays it off or says what happens next. Each adds something new, with its name, number or date, and makes the next one wanted. None repeats the hook"),
     take: z.string().describe("our take as the closing punchline, 12 words at most: a point of view someone could disagree with, said plainly. An empty string when there is no take"),
-  }).describe("the narration: what the presenter says while each screen is up. Written for the ear: short everyday words, contractions, active verbs, numbers the way people say them (twenty hours, nineteen ninety-nine, a thousand pounds), no symbols, no brackets, no abbreviations a listener would not know. Rhythm: long and short lines mixed, with at least one line of six words or fewer. It has to sound like somebody telling a friend the best story they heard all week: talking to you, setting the scene in a breath, holding the surprise for a beat (a full stop, a dash) and then landing it, reacting where a person would react (in fresh words, never a stock phrase like 'you won't believe'). One exclamation mark at most, where a person really would raise their voice; one short question at most, in the middle, when the story itself raises it. The feeling comes from the facts, never from empty hype words (epic, insane, legendary, iconic). Only facts from the post"),
+  }).describe("the narration: what the presenter says while each screen is up. Written for the ear: short everyday words, contractions, active verbs, numbers the way people say them (twenty hours, nineteen ninety-nine, a thousand pounds), no symbols, no brackets, no abbreviations a listener would not know. Rhythm: most lines are ONE flowing sentence the voice can ride to the end; at most one line in the whole script is broken into two for effect. The voice stops at every full stop, so a script of fragments sounds like a robot reading a list. A date only when the story turns on it, and then the year or the month, not both; at most two names in a line. It has to sound like somebody telling a friend the best story they heard all week: talking to you, setting the scene in a breath, holding the surprise for the end of the sentence, reacting where a person would react (in fresh words, never a stock phrase like 'you won't believe'). One exclamation mark at most, where a person really would raise their voice; one short question at most, in the middle, when the story itself raises it. The feeling comes from the facts, never from empty hype words (epic, insane, legendary, iconic). Only facts from the post"),
 });
 type ReelWords = z.infer<typeof ReelSchema>;
 
@@ -346,7 +346,24 @@ function inventedFigure(key: string, postText: string): string | undefined {
   }
 }
 
-const reelProblems = (r: ReelWords, headline: string, postText = ""): string[] => {
+// Where a voice would stop. In December 2026 our narrations were written as notes ("November twenty-second, The
+// Lincoln Factory, Detroit.") and the voice stopped 8 to 13 times in half a minute.
+const stops = (t: string) => t.split(/[.!?]+(?=\s|$)|\s[–—]\s|[;:]\s/).filter((x) => /\p{L}/u.test(x)).length;
+function choppy(lines: string[]): string[] {
+  const out: string[] = [], said = lines.filter(Boolean);
+  said.forEach((l) => { if (stops(l) > 2) out.push(`"${l}" is ${stops(l)} separate pieces: tell it as one flowing sentence, two at most`); });
+  const broken = said.filter((l) => stops(l) === 2);
+  // The same figure in two lines is the same fact told twice (a thin story stretched over three screens).
+  // A year (nineteen ninety-nine, twenty nineteen) is not such a figure.
+  const figures = said.map((l) => new Set(l.toLowerCase().replace(/\b(nineteen|twenty)[ -]\p{L}+(ty|teen)\b([ -](one|two|three|four|five|six|seven|eight|nine)\b)?/gu, "").match(/\b(eleven|twelve|thirteen|fourteen|fifteen|sixteen|seventeen|eighteen|nineteen|thirty|forty|fifty|sixty|seventy|eighty|ninety)\b/g) ?? []));
+  figures.forEach((a, i) => figures.slice(i + 1).forEach((b) => { const twice = [...a].find((w) => b.has(w)); if (twice) out.push(`the figure with "${twice}" is said in two lines: say it once, and if there is nothing else to tell, use two fact screens instead of three`); }));
+  const big = (l: string) => new Set(l.toLowerCase().match(/\p{L}{5,}/gu) ?? []);
+  said.forEach((a, i) => said.slice(i + 1).forEach((b) => { const both = [...big(a)].filter((w) => big(b).has(w)); if (both.length >= 3) out.push(`"${a}" and "${b}" tell the same thing (${both.join(", ")}): the second must add something new, or the first must hold it back`); }));
+  if (broken.length > 2) out.push(`${broken.length} spoken lines are broken in two (${broken.map((l) => `"${l}"`).join(", ")}): keep the one or two that earn it and join the others`);
+  return out;
+}
+
+const reelProblems = (r: ReelWords, headline: string, postText = "", style = true): string[] => {
   const flat = (t: string) => t.toLowerCase().replace(/[^\p{L}\p{N}]+/gu, " ").trim();
   const out: string[] = [];
   if (flat(r.hook.join(" ")) !== flat(headline)) out.push("hook: must be the headline's own words in the same order, only cut into lines");
@@ -368,11 +385,43 @@ const reelProblems = (r: ReelWords, headline: string, postText = ""): string[] =
   if ((told.match(/!/g) ?? []).length > 1) out.push("the narration has more than one exclamation mark: keep the one that is earned");
   if ((told.match(/\?/g) ?? []).length > 1) out.push("the narration has more than one question: keep one at most, in the middle");
   if (words(r.say.take) > 14) out.push("say.take is longer than 12 words");
+  if (style) out.push(...choppy([r.say.hook, ...r.say.facts, r.say.take]));
+  for (const f of r.facts) if (/^(tbc|tba|n\/a|\?+|soon|new)$/i.test(f.key.trim())) out.push(`key "${f.key}" tells nobody anything: use a name, a place or a figure from the post`);
   if (/[#@€£$%&/()\[\]]|https?:/.test([r.say.hook, ...r.say.facts, r.say.take].join(" "))) out.push("the narration has symbols a voice can't say: write them as words");
   return out;
 };
-// The same words at the end of every reel.
-export const REEL_SIGN_OFF = "Full story on hardmag dot P T.";
+// Nothing is said over the end card: it shows the address, and the last thing heard is the punchline. Every reel used
+// to end on "Full story on hardmag dot P T", four seconds of the same words in half a minute.
+export const REEL_SIGN_OFF = "";
+
+// A second pair of ears: somebody who only hears it. The writer knows the post; the listener does not.
+const EarSchema = z.object({
+  lost: z.string().describe("the first point where a listener who knows nothing about this would lose the thread, or feel a list being read out; 'nowhere' when it holds"),
+  hook: z.string(), facts: z.array(z.string()), take: z.string(),
+});
+async function byEar(r: ReelWords, headline: string, postText: string): Promise<ReelWords> {
+  const e = await askClaude(EarSchema, VOICE, `You produce a radio show. This is the narration of a 25-second story, and the listener hears it once, on a phone, knowing nothing. Listen to it in your head from start to end, then give back the version you would put on air.
+
+What you fix: a line that does not follow from the one before; a name dropped without saying who or what it is; notes instead of sentences; a weak or vague close; a word nobody says out loud; the same word twice. What you keep: every fact, name and number exactly as true as it is, the order of the lines, one line per screen, and a line that already works. The opening must make sense alone, and it must hold the most striking thing in the story, which is this: ${r.angle} Never trade that for background (who died, who is from where, what year it was): the background goes in half a clause or in the next line. The close is an opinion a person could hold, not a summary: tighten the one you were given, never replace its claim with another.
+Limits: hook 16 words, each fact 16 words, take 12 words. Whole flowing sentences: at most one line in the script broken in two. No questions in the hook, no hype words, no calls to action, numbers written as words. Nothing that is not in the post, and what people did stays exactly what the post says they did: somebody who "performed" a song did not necessarily sing it, somebody who "played" did not headline.
+
+THE POST
+${postText}
+
+THE NARRATION
+hook: ${r.say.hook}
+${r.say.facts.map((f, i) => `fact ${i + 1} (on screen: ${r.facts[i]?.key} / ${r.facts[i]?.line}): ${f}`).join("\n")}
+take: ${r.say.take || "(none: leave it empty)"}`, "medium").catch(() => null);
+  if (!e || e.facts.length !== r.say.facts.length || !e.hook.trim() || Boolean(e.take.trim()) !== Boolean(r.say.take.trim())) return r;
+  const next = { ...r, say: { hook: e.hook, facts: e.facts, take: e.take } };
+  const wrong = reelProblems(next, headline, postText, false);
+  if (!wrong.length) { // never choppier than what it replaces
+    const before = choppy([r.say.hook, ...r.say.facts, r.say.take]), after = choppy([e.hook, ...e.facts, e.take]);
+    if (after.length > before.length) wrong.push(after[0]);
+  }
+  if (wrong.length) console.log(`  [reel] the ear's version is not used: ${wrong[0]}`);
+  return wrong.length ? r : next;
+}
 
 // Somebody's words go on screen only as the post has them: inside double quotation marks, word for word,
 // said by someone the post names. Anything else is dropped (the fact keeps its stamp and its sentence).
@@ -397,7 +446,7 @@ How a story holds people:
 Find the angle first (the field "angle"), then write everything to deliver it.
 
 - hook: the headline, cut into stacked lines.
-- facts: three screens, each a scene of its own. Each has a label that says what kind of fact it is (WHO, WHERE, HOW MUCH), a stamp (a year, a number, a sum, a place, a name) and one short sentence that explains it. Tell them in the order of the story, so the three screens read as one. When the post quotes somebody, one screen (one at most) may carry their exact words: then its spoken sentence says who said it and what it means, in our words.
+- facts: three screens, each a scene of its own (two when the post only has two real facts: a short reel beats a fact told twice). Each has a label that says what kind of fact it is (WHO, WHERE, HOW MUCH), a stamp (a year, a number, a sum, a place, a name) and one short sentence that explains it. Tell them in the order of the story, so the three screens read as one. When the post quotes somebody, one screen (one at most) may carry their exact words: then its spoken sentence says who said it and what it means, in our words.
 - take: our take from the post, tightened.
 - say: the narration. The storyteller is leaning in: someone who was at the party, heard the best story of the week and is telling you first. Keen and warm, talking to one person, never reading out, never shouting. The opening hooks with the angle. Then one line per fact screen, each adding something, flowing into the next (and, but, so, which means), with the surprise held back a beat before it lands. Then our take as the last word. Read it aloud in your head: if a line trips, sounds written rather than said, or could be cut without anyone noticing, rewrite it.
 
@@ -414,9 +463,11 @@ Our take: ${p.take || "(none)"}`;
   let problems = r ? reelProblems(r, p.headline, postText) : [];
   if (r && problems.length) {
     r = await askClaude(ReelSchema, VOICE, `${prompt}\n\nYour last script broke these limits, fix them and change nothing else:\n- ${problems.join("\n- ")}\n\nLAST SCRIPT\n${JSON.stringify(r)}`, "low");
-    problems = r ? reelProblems(r, p.headline, postText) : [];
+    // The facts and the limits are not negotiable; a line that is still a little choppy is better than no script.
+    problems = r ? reelProblems(r, p.headline, postText, false) : [];
   }
   if (!r || problems.length) return null;
+  r = await byEar(r, p.headline, postText);
   let quoted = false;
   const facts = r.facts.map((f) => {
     const quote = quoted ? undefined : quoteOf(f, postText);
@@ -446,7 +497,7 @@ export async function writeRoundup(stories: { headline: string; standfirst: stri
   const prompt = `Write this week's HARDMAG round-up Reel: "the week in club culture", 40 to 45 seconds, narrated, fast: a headline bulletin, not five little articles. Every line must stand on its own and sound told, not read: a keen, warm storyteller passing on the five things you have to know, the detail that made people talk up front. These are the stories we published in the week of ${week}. Choose the 5 that mattered most (fewer only if the week was thin): what people talked about and passed on, what changes something for the dancefloor in Portugal. Never two versions of the same story. Use only what each story says here: its names, numbers and dates, nothing added.
 
 ${list}`;
-  const check = (r: Roundup) => {
+  const check = (r: Roundup, style = true) => {
     const out: string[] = [];
     for (const s of r.stories) {
       if (s.n < 1 || s.n > stories.length) out.push(`story number ${s.n} is not in the list`);
@@ -456,13 +507,14 @@ ${list}`;
     }
     if (new Set(r.stories.map((s) => s.n)).size !== r.stories.length) out.push("a story is used twice");
     if (words(r.open) > 15) out.push("open is longer than 12 words");
+    if (style) out.push(...choppy([r.open, ...r.stories.map((s) => s.say)]));
     return out;
   };
   let r = await askClaude(RoundupSchema, VOICE, prompt, "medium");
   let problems = r ? check(r) : [];
   if (r && problems.length) {
     r = await askClaude(RoundupSchema, VOICE, `${prompt}\n\nYour last script broke these limits, fix them and change nothing else:\n- ${problems.join("\n- ")}\n\nLAST SCRIPT\n${JSON.stringify(r)}`, "low");
-    problems = r ? check(r) : [];
+    problems = r ? check(r, false) : [];
   }
   return r && !problems.length ? r : null;
 }

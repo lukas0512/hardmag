@@ -83,6 +83,7 @@ export type QueueItem = {
   release?: { artist: string; title: string }; // the record this post is about, when it is about one: the music it should go out with
   sound?: string; // what plays in the story and the motion cover, when it is our own loop: "house · 124 BPM"
   spoken?: string[]; // reels: what the voice says, line by line
+  plainVoice?: boolean; // reels: the storyteller failed and the flat voice stood in (it did so unnoticed from 21 to 27 December 2026)
   film?: string; // a reel: the footage that plays in it, and why we may use it
 };
 

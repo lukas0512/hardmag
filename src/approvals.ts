@@ -119,7 +119,7 @@ function previewText(i: QueueItem, note = "") {
   // A post about a record should go out with that record. The API can't add Instagram's music, so the editor is told which one to pick.
   const record = i.release && !baked && i.kind !== "reel" ? `🎵 É um lançamento: ${i.release.artist} – ${i.release.title}. Para sair com esta música, toca em 📲 Publico eu.\n` : "";
   const loop = !baked && i.sound ? `🎵 Som próprio: ${i.sound}\n` : "";
-  const voice = i.kind === "reel" ? `🎙️ Reel com narração (${i.spoken?.length ?? 0} falas) e batida própria\n` : "";
+  const voice = i.kind === "reel" ? `🎙️ Reel com narração (${i.spoken?.length ?? 0} falas) e batida própria\n${i.plainVoice ? "⚠️ Saiu com a voz simples: a voz de contador de histórias falhou no GitHub.\n" : ""}` : "";
   const photo = i.photoOf ? `📸 Foto: ${i.photoOf}\n` : "";
   const film = i.film ? `🎬 Vídeo no reel: ${i.film}\n` : "";
   const head = `${note ? note + "\n\n" : ""}📝 ${KIND[i.kind] ?? i.kind} · ${late ? "sai na próxima passagem" : `sai ${lisbon(i.at)}`}\n${baked ? `🎵 Música no vídeo: ${baked}\n` : ""}${record}${loop}${voice}${photo}${film}${tags.length ? `🏷️ ${tags.length} marcações: ${tags.slice(0, 12).map((h) => "@" + h).join(" ")}${tags.length > 12 ? " …" : ""}\n` : ""}\n`;

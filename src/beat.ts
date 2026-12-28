@@ -47,7 +47,8 @@ const add = (bus: Float32Array, v: Float32Array, at: number, gain: number) => {
   for (let i = 0; i < v.length && o + i < bus.length; i++) bus[o + i] += v[i] * gain;
 };
 
-export function makeBeat(file: string, bpm: number, scenes: Scene[], seedText = ""): string {
+export function makeBeat(file: string, bpm: number, scenes: Scene[], seedText = "", sound = "TECHNO"): string {
+  const calm = sound === "CALM", soft = sound === "HOUSE" || sound === "MINIMAL"; // calm: no drums, only the pad and the chords
   const seed = [...seedText].reduce((a, c) => (a * 31 + c.charCodeAt(0)) >>> 0, 7);
   const r = rng(seed);
   const beat = 60 / bpm, six = beat / 4;
@@ -83,13 +84,13 @@ export function makeBeat(file: string, bpm: number, scenes: Scene[], seedText = 
   });
   // The stab: a minor chord of detuned saws through a filter that snaps shut.
   const stab = (base: number) => {
-    const freqs = [1, 2 ** (3 / 12), 2 ** (7 / 12)].flatMap((m) => [base * m * 2 ** (-8 / 1200), base * m * 2 ** (8 / 1200)]);
+    const freqs = (soft ? [1, 2 ** (3 / 12), 2 ** (7 / 12), 2 ** (10 / 12)] : [1, 2 ** (3 / 12), 2 ** (7 / 12)]).flatMap((m) => [base * m * 2 ** (-8 / 1200), base * m * 2 ** (8 / 1200)]);
     const phs = freqs.map(() => r());
     let l1 = 0, l2 = 0;
     return voice(0.5, (t) => {
       let x = 0;
       for (let k = 0; k < freqs.length; k++) x += 2 * (phs[k] = (phs[k] + freqs[k] / SR) % 1) - 1;
-      const a = 1 - Math.exp((-2 * Math.PI * (420 + 5200 * Math.exp(-t / 0.08))) / SR);
+      const a = 1 - Math.exp((-2 * Math.PI * (420 + (soft || calm ? 1900 : 5200) * Math.exp(-t / (soft || calm ? 0.16 : 0.08)))) / SR);
       l1 += a * (x / freqs.length - l1);
       l2 += a * (l1 - l2);
       return l2 * Math.min(1, t / 0.002) * Math.exp(-t / 0.13) * 2;
@@ -109,24 +110,25 @@ export function makeBeat(file: string, bpm: number, scenes: Scene[], seedText = 
   for (const s of scenes) {
     const start = at * beat, len = s.beats * beat;
     const full = s.kind === "fact" || s.kind === "end";
-    if (s.kind === "end" || at === 0) {
+    if (!calm && (s.kind === "end" || at === 0)) {
       add(fx[0], boom, start, at === 0 ? 0.4 : 0.8); add(fx[1], boom, start, at === 0 ? 0.4 : 0.8);
       add(fx[0], crash[0], start, at === 0 ? 0.16 : 0.3); add(fx[1], crash[1], start, at === 0 ? 0.16 : 0.3);
     }
-    if (s.kind === "fact" && firstFact) { add(fx[0], crash[0], start, 0.2); add(fx[1], crash[1], start, 0.2); firstFact = false; }
+    if (!calm && s.kind === "fact" && firstFact) { add(fx[0], crash[0], start, 0.2); add(fx[1], crash[1], start, 0.2); firstFact = false; }
     for (let b = 0; b < s.beats; b++) {
       const g = at + b, t = g * beat, inBar = g % 4;
-      if (s.kind !== "take") { add(kickBus, kick, t, 0.95); kicks.push(t); }
+      if (!calm && s.kind !== "take") { add(kickBus, kick, t, 0.95); kicks.push(t); }
       for (let j = 0; j < 4; j++) {
-        const tj = t + j * six, step = inBar * 4 + j;
+        const tj = t + (j + (soft && j % 2 ? 0.16 : 0)) * six, step = inBar * 4 + j;
         const quiet = s.kind === "take" ? 0.55 : 1;
+        if (calm) { if (inBar === 0 && j === 0 && s.kind !== "take") for (const c of [0, 1]) add(stabs[c], stabLow[c], tj, 0.9); continue; }
         if (j === 2) for (const c of [0, 1]) add(hats[c], hatOpen[c], tj, 0.8 * quiet);
         else if (j !== 0 || full) for (const c of [0, 1]) add(hats[c], hatClosed[c], tj, (j === 0 ? 0.22 : full ? 0.5 : 0.32) * quiet);
-        if (full && j > 0) add(bassBus, bassNote, tj, [0, 0.7, 1, 0.85][j]);
+        if (full && j > 0) add(bassBus, bassNote, tj, (soft ? [0, 0, 1, 0.45] : [0, 0.7, 1, 0.85])[j]);
         const hits = s.kind === "hook" ? pattern.slice(0, 2) : pattern;
         if (s.kind !== "take" && hits.includes(step)) for (const c of [0, 1]) add(stabs[c], s.kind === "end" && step === pattern[3] ? stabHigh[c] : stabLow[c], tj, 1.25);
       }
-      if (full && (inBar === 1 || inBar === 3)) for (const c of [0, 1]) add(claps[c], clap[c], t, 0.95);
+      if (!calm && full && (inBar === 1 || inBar === 3)) for (const c of [0, 1]) add(claps[c], clap[c], t, 0.95);
     }
     if (s.kind === "take") {
       // The break: one last stab left to echo, a pad that opens, a riser, and a roll into the drop.
@@ -149,8 +151,8 @@ export function makeBeat(file: string, bpm: number, scenes: Scene[], seedText = 
         const rise = band * Math.pow(p, 1.6) * 0.3 * Math.min(1, (len - t) / 0.008);
         fx[0][o + i] += rise; fx[1][o + i] += rise;
       }
-      for (let k = 0; k < 4; k++) for (const c of [0, 1]) add(claps[c], clap[c], start + len - 2 * beat + k * six, 0.25 + 0.08 * k);
-      for (let k = 0; k < 8; k++) for (const c of [0, 1]) add(claps[c], clap[c], start + len - beat + k * (six / 2), 0.5 + 0.06 * k);
+      if (!calm) for (let k = 0; k < 4; k++) for (const c of [0, 1]) add(claps[c], clap[c], start + len - 2 * beat + k * six, 0.25 + 0.08 * k);
+      if (!calm) for (let k = 0; k < 8; k++) for (const c of [0, 1]) add(claps[c], clap[c], start + len - beat + k * (six / 2), 0.5 + 0.06 * k);
     }
     at += s.beats;
   }

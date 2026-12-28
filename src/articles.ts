@@ -20,6 +20,7 @@ export type Article = {
   issue?: number;        // catalog number HM.0001
   points?: { title: string; text: string }[];
   beat?: "club" | "pt" | "tech";
+  sound?: string;        // the music of the story (HOUSE, TECHNO, CALM...), for its reel
   heat?: number;
   slot?: string;
   quality?: { interest: number; accuracy: number; hook: number };

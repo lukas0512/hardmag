@@ -12,7 +12,10 @@ listened to before it is used: a speech recogniser writes down what was said and
 with the script. A clip that does not match is recorded again, up to `tries` times; if no take passes, the
 job fails and voice.ts falls back to the plain voice for the whole reel.
 
-stdin:  {"lines": [{"text", "out", "feel", "cfg"}], "tries": 3, "min_score": 0.9, "check": true}
+Passing is not enough: the model says the same line flat one time and alive the next. So each line is recorded at
+least `takes` times, and among the takes that match the script the best told one is kept (see `telling`).
+
+stdin:  {"lines": [{"text", "out", "feel", "cfg"}], "tries": 3, "takes": 2, "min_score": 0.9, "check": true}
 stdout: one line "RESULT [...]" with, per line: file, secs, score (0-1), heard, tries
 """
 import json
@@ -46,6 +49,31 @@ def score(script: str, heard: str) -> float:
     return difflib.SequenceMatcher(None, a, b, autojunk=False).ratio()
 
 
+def telling(wav, rate: int, words: int) -> tuple[float, dict]:
+    """How well a take is told, 0 to 1: the pitch moves like a person's (8 to 16 semitones; under 6 is reading, over 20
+    is a voice breaking), the pace is easy to follow (2.6 to 3.2 words a second), and it does not stop dead mid-line."""
+    import numpy as np
+    import librosa
+
+    y, _ = librosa.effects.trim(wav, top_db=35)
+    y = librosa.resample(y, orig_sr=rate, target_sr=16000)
+    secs = max(0.3, len(y) / 16000)
+    f0 = librosa.yin(y, fmin=70, fmax=400, sr=16000, frame_length=1024, hop_length=256)
+    rms = librosa.feature.rms(y=y, frame_length=1024, hop_length=256)[0][: len(f0)]
+    flat = librosa.feature.spectral_flatness(y=y, n_fft=1024, hop_length=256)[0][: len(f0)]
+    f0 = f0[: len(rms)]
+    voiced = f0[(rms > 0.25 * rms.max()) & (flat < 0.1) & (f0 > 75) & (f0 < 390)]
+    move = float(12 * np.log2(np.percentile(voiced, 90) / np.percentile(voiced, 10))) if len(voiced) > 10 else 0.0
+    pace = words / secs
+    quiet, longest, run = rms < 0.03 * rms.max(), 0, 0
+    for q in quiet:
+        run = run + 1 if q else 0
+        longest = max(longest, run)
+    pause = longest * 256 / 16000
+    off = lambda x, lo, hi, width: max(0.0, 1 - max(lo - x, x - hi, 0) / width)
+    return 0.5 * off(move, 8, 16, 6) + 0.35 * off(pace, 2.6, 3.2, 1.2) + 0.15 * off(pause, 0, 0.45, 0.6), {"move": round(move, 1), "pace": round(pace, 2), "pause": round(pause, 2)}
+
+
 def main() -> None:
     job = json.load(sys.stdin)
     import torch
@@ -70,6 +98,7 @@ def main() -> None:
         text = line["text"]
         n = max(1, len(text.split()))
         best = None
+        need, passed = float(job.get("min_score", 0.9)), 0
         for attempt in range(int(job.get("tries", 3))):
             torch.manual_seed(int(job.get("seed", 7)) + 101 * attempt + i)
             t1 = time.time()
@@ -85,11 +114,19 @@ def main() -> None:
             # A take that runs far too long or far too short has trailed off or swallowed words, whatever was heard.
             if not (n / 5.5 <= secs <= n / 1.5 + 1.0):
                 ok = min(ok, 0.5)
-            take = {"file": path, "secs": round(secs, 3), "score": round(ok, 3), "heard": heard, "tries": attempt + 1}
-            print(f"  [voice] line {i + 1} take {attempt + 1}: {secs:.1f} s of speech in {time.time() - t1:.0f} s, match {ok:.2f}", file=sys.stderr, flush=True)
-            if best is None or take["score"] > best["score"]:
+            told, why = telling(wav.squeeze(0).numpy(), model.sr, n)
+            take = {"told": round(told, 3), "file": path, "secs": round(secs, 3), "score": round(ok, 3), "heard": heard, "tries": attempt + 1}
+            print(f"  [voice] line {i + 1} take {attempt + 1}: {secs:.1f} s of speech in {time.time() - t1:.0f} s, match {ok:.2f}, told {told:.2f} {why}", file=sys.stderr, flush=True)
+            # A take that says the words beats one that does not; between two that do, the better told one.
+            rank = lambda t: (t["score"] >= need, t["told"] if t["score"] >= need else t["score"])
+            if best is None or rank(take) > rank(best):
                 best = take
-            if ok >= float(job.get("min_score", 0.9)):
+            passed += ok >= need
+            # Enough takes, unless the best one still gabbles or drones: then one more, as long as there are tries left.
+            # Past the time budget (a slow machine) the first good take of each line will do: the whole job has a deadline.
+            if passed and time.time() - t0 > float(job.get("budget", 1200)):
+                break
+            if passed >= int(job.get("takes", 1)) and (best["told"] >= 0.7 or passed > int(job.get("takes", 1))):
                 break
         for attempt in range(int(job.get("tries", 3))):
             path = f"{line['out']}.take{attempt}.wav"
@@ -98,7 +135,7 @@ def main() -> None:
             elif os.path.exists(path):
                 os.remove(path)
         best["file"] = line["out"]
-        best["tries"] = attempt + 1 if best["score"] < float(job.get("min_score", 0.9)) else best["tries"]
+        best["tries"] = attempt + 1 if best["score"] < need else best["tries"]
         out.append(best)
     print("RESULT " + json.dumps(out), flush=True)
 

@@ -157,9 +157,17 @@ export function story(p: PostContent, index: number, total: number): Slide {
 }
 
 /* ---------- Slides 3+: key points ---------- */
+// The story's photo stays with it to the last slide: whole (never a cut face), in black and white, far down under the
+// words, a little closer on each slide so the swipe moves. Until 28 December 2026 every slide after the cover was
+// text on plain black.
+const under = (p: PostContent, n: number) => (p.imagePath ? `<div class="under"><img src="${pathToFileURL(p.imagePath).href}" style="transform:scale(${1 + 0.09 * (n - 1)})"></div>` : "");
+const underCss = `
+  .under{position:absolute;inset:0;overflow:hidden}
+  .under img{width:1080px;height:1350px;object-fit:cover;object-position:50% 30%;transform-origin:50% 38%;filter:grayscale(1) contrast(1.15) brightness(.36)}
+  .under::after{content:"";position:absolute;inset:0;background:linear-gradient(to bottom,rgba(11,11,12,.45),rgba(11,11,12,.35) 40%,rgba(11,11,12,.72))}`;
 export function point(p: PostContent, pt: { title: string; text: string }, n: number, index: number, total: number): Slide {
   const body = `
-  ${crop}
+  ${under(p, n)}${crop}
   <div class="top-left">${stamp(p.issue, sectionOf(p.kicker))}</div>
   <div class="top-right mono">${dotDate(p.date)}<br>${index} / ${total}</div>
   <main>
@@ -172,8 +180,8 @@ export function point(p: PostContent, pt: { title: string; text: string }, n: nu
   main{position:absolute;left:var(--frame);right:var(--frame);top:${TOP}px}
   .num{font-size:30px;padding-bottom:18px;margin-bottom:34px;border-bottom:2px solid rgba(244,244,242,.5);width:120px}
   .ptitle{font-size:120px;margin-bottom:44px;max-height:330px}
-  .ptext{font-size:48px;line-height:1.3;font-weight:400;letter-spacing:-.015em;color:#dcdcda;max-height:460px}
-  ${footerCss}`;
+  .ptext{font-size:48px;line-height:1.3;font-weight:400;letter-spacing:-.015em;color:#ececea;max-height:460px}
+  ${footerCss}${p.imagePath ? underCss : ""}`;
   return { html: page(body, extra, 1350), width: 1080, height: 1350, name: `${p.slug}-${index}` };
 }
 

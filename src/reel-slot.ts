@@ -18,7 +18,7 @@ import { makeReel, type ReelPost } from "./reel.ts";
 import { guideReel } from "./guide-reel.ts";
 import { findFootage } from "./clips.ts";
 import { closeRenderer } from "./render.ts";
-import { writeRoundup, outletCount, REEL_SIGN_OFF } from "./write.ts";
+import { writeRoundup, outletCount } from "./write.ts";
 import { loadState } from "./state.ts";
 import type { ReelScript } from "./templates.ts";
 
@@ -63,7 +63,7 @@ async function enqueueReel(day: string, slot: string, made: Awaited<ReturnType<t
     key: `${day}-${slot}`, day, slot, at: slotTime(day, slot).toISOString(), status: "ready", preparedAt: new Date().toISOString(),
     headline: o.headline, kind: "reel", urls: [cover], videoUrl, caption: o.caption, handles: o.handles, article: o.article,
     posted: { id: o.id, url: o.article.sourceUrl, title: o.headline, headline: o.headline, source: BRAND.name, slug: o.article.slug },
-    checks: [], photoOf: o.photoOf, spoken: made.spoken, film: o.film,
+    checks: [], photoOf: o.photoOf, spoken: made.spoken, plainVoice: made.engine === "plain" || undefined, film: o.film,
   };
   try {
     item.checks = await validate(item, withInstagram);
@@ -129,7 +129,7 @@ export async function prepareReelSlot(day: string, slot: string, dry = false) {
     console.log(`reel of the day: ${a.headline} (heat ${a.heat ?? "?"}, ${pick.kind})`);
     const photo = await downloadImage(a.image!, `${a.slug}-reel-src`);
     if (!photo) return empty(q, day, slot, "the story's photo could not be fetched");
-    const post: ReelPost = { slug: a.slug, kicker: a.kicker, headline: a.headline, highlight: a.highlight ?? [], body: a.body, points: a.points, take: takeOf(pick), issue: a.issue, source: a.source };
+    const post: ReelPost = { slug: a.slug, kicker: a.kicker, headline: a.headline, highlight: a.highlight ?? [], body: a.body, points: a.points, take: takeOf(pick), issue: a.issue, source: a.source, sound: a.sound };
     const extras = await storyExtras({ slug: a.slug, sourceUrl: a.sourceUrl, subjects: a.highlight ?? [], main: photo });
     const footage = await findFootage(a.highlight ?? []);
     const made = await makeReel({ post, photo, extras, footage, outDir });
@@ -164,7 +164,7 @@ export async function prepareReelSlot(day: string, slot: string, dry = false) {
   const script: ReelScript = {
     hook: ["The week", "in club", "culture"],
     facts: rows.map((x) => ({ key: x.s.key, line: x.s.line })),
-    say: { hook: r.open, facts: rows.map((x) => x.s.say), end: `That was the week. ${REEL_SIGN_OFF}` },
+    say: { hook: r.open, facts: rows.map((x) => x.s.say), end: "And that was the week." },
   };
   const issue = loadState().posted.length + 1;
   const post: ReelPost = { slug, kicker: `The week · ${span}`, headline: "The week in club culture", highlight: ["club culture"], body: rows.map((x) => x.s.line), issue };

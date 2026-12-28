@@ -862,7 +862,7 @@ for (const s of queue) {
       article: {
         slug, kicker: written.kicker, headline: written.headline, highlight: written.highlight, standfirst: written.body[0] ?? web[0], body: web,
         source: s.source, sourceUrl: s.url, image: photoUrl, hashtags: written.hashtags.map((h) => h.replace(/^#/, "").toLowerCase()),
-        issue: issueNo(), points: written.points, beat: s.beat, heat: heatOf.get(s.id), quality, slot: slot || undefined,
+        issue: issueNo(), points: written.points, beat: s.beat, sound: written.sound, heat: heatOf.get(s.id), quality, slot: slot || undefined,
       },
       posted: { id: s.id, url: s.url, title: s.title, headline: written.headline, source: s.source, slug },
       featured: pre?.artist.name,
