@@ -1,6 +1,6 @@
 # HARDMAG: desempenho dos posts
 
-Atualizado em 2026-12-28 21:25 UTC · últimos 30 dias · 133 posts e reels (com mais de 12h no ar).
+Atualizado em 2026-12-28 22:27 UTC · últimos 30 dias · 132 posts e reels (com mais de 12h no ar).
 "Post típico" é a mediana: metade ficou acima, metade abaixo. Assim um post que estourou não disfarça os outros.
 
 > Visualizações, alcance, salvos e compartilhamentos aparecem quando o token do Instagram tiver a permissão de insights (`npm run ig-setup`).
@@ -11,11 +11,11 @@ Atualizado em 2026-12-28 21:25 UTC · últimos 30 dias · 133 posts e reels (com
 - **Did you know**: 50% com alguma reação (10 posts)
 - **Artist**: 50% com alguma reação (16 posts)
 - **News**: 44% com alguma reação (66 posts)
-- **Poll**: 39% com alguma reação (28 posts)
 - **Reel**: 38% com alguma reação (8 posts)
+- **Poll**: 37% com alguma reação (27 posts)
 
 ## Por tema
-- **Lisbon/Portugal**: 55% com alguma reação (82 posts)
+- **Lisbon/Portugal**: 54% com alguma reação (81 posts)
 - **club/hard techno**: 28% com alguma reação (46 posts)
 - **AI/tech**: 25% com alguma reação (4 posts)
 
@@ -32,7 +32,7 @@ Atualizado em 2026-12-28 21:25 UTC · últimos 30 dias · 133 posts e reels (com
 - **SCENE**: 50% com alguma reação (2 posts)
 - **TONIGHT**: 50% com alguma reação (2 posts)
 - **ARTIST SPOTLIGHT**: 45% com alguma reação (20 posts)
-- **COMMUNITY POLL**: 39% com alguma reação (28 posts)
+- **COMMUNITY POLL**: 37% com alguma reação (27 posts)
 - **NEWS**: 31% com alguma reação (16 posts)
 - **INDUSTRY**: 0% com alguma reação (5 posts)
 - **MIX**: 0% com alguma reação (2 posts)
@@ -41,10 +41,10 @@ Atualizado em 2026-12-28 21:25 UTC · últimos 30 dias · 133 posts e reels (com
 ## Por horário (UTC)
 - **18h**: 67% com alguma reação (3 posts)
 - **13h**: 67% com alguma reação (3 posts)
-- **21h**: 67% com alguma reação (6 posts)
 - **17h**: 67% com alguma reação (9 posts)
 - **10h**: 67% com alguma reação (3 posts)
 - **00h**: 60% com alguma reação (5 posts)
+- **21h**: 60% com alguma reação (5 posts)
 - **11h**: 60% com alguma reação (5 posts)
 - **16h**: 50% com alguma reação (2 posts)
 - **02h**: 50% com alguma reação (2 posts)
@@ -73,4 +73,4 @@ Atualizado em 2026-12-28 21:25 UTC · últimos 30 dias · 133 posts e reels (com
 | Berlin drug tests find NEP sold as mephedrone | Reel | – | 4 | 0 | – | – | – |
 
 ## O que o editor está usando agora
-Last 30 days, 133 posts. The stories that travelled: "AlphaTheta pauses one-way CDJ-3000 update" (reel: 19 likes, 1 comments); "Del Campo opens Lee Foss's Repopulate Mars year" (news: 15 likes, 2 comments); "Paganotto goes full psy on Cute But Psycho" (news: 6 likes, 3 comments); "Festival Cometa returns for second edition at ZABRA" (news: 9 likes, 0 comments); "Lisbon promoter YYY Music launches label with DJ Dextro" (news: 4 likes, 0 comments); "RIVO headlines please do not disturb debut" (news: 4 likes, 0 comments). Share of posts that got any reaction, by kind of story: RELEASE 83% of 6, CLUB CULTURE 54% of 13, GEAR 50% of 4, FESTIVAL 50% of 6, LINEUP 50% of 10, NEWS 31% of 16.
+Last 30 days, 132 posts. The stories that travelled: "AlphaTheta pauses one-way CDJ-3000 update" (reel: 19 likes, 1 comments); "Del Campo opens Lee Foss's Repopulate Mars year" (news: 15 likes, 2 comments); "Paganotto goes full psy on Cute But Psycho" (news: 6 likes, 3 comments); "Festival Cometa returns for second edition at ZABRA" (news: 9 likes, 0 comments); "Lisbon promoter YYY Music launches label with DJ Dextro" (news: 4 likes, 0 comments); "RIVO headlines please do not disturb debut" (news: 4 likes, 0 comments). Share of posts that got any reaction, by kind of story: RELEASE 83% of 6, CLUB CULTURE 54% of 13, GEAR 50% of 4, FESTIVAL 50% of 6, LINEUP 50% of 10, NEWS 31% of 16.
