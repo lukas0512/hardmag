@@ -1,11 +1,34 @@
 # HARDMAG: fila de posts
 
-Atualizado domingo, 27/12, 19:45 (hora de Lisboa). Cada post é escrito, revisado pelo editor-chefe, renderizado e testado na API do Instagram até 2 dias antes do horário. No horário, só é publicado.
+Atualizado segunda, 28/12, 00:54 (hora de Lisboa). Cada post é escrito, revisado pelo editor-chefe, renderizado e testado na API do Instagram até 2 dias antes do horário. No horário, só é publicado.
 
-**Prontos:** 0 · **Horários ainda sem post (próximas 24 h):** segunda, 28/12, 08:39 Notícias PT, segunda, 28/12, 12:10 Almoço, segunda, 28/12, 15:19 Artistas, segunda, 28/12, 17:59 undefined, segunda, 28/12, 19:49 Cena, segunda, 28/12, 22:50 Noite
+**Prontos:** 1 · **Horários ainda sem post (próximas 24 h):** segunda, 28/12, 12:10 Almoço, segunda, 28/12, 15:19 Artistas, segunda, 28/12, 17:59 undefined, segunda, 28/12, 19:49 Cena, segunda, 28/12, 22:50 Noite, terça, 29/12, 08:58 Notícias PT, terça, 29/12, 12:17 Almoço, terça, 29/12, 14:58 Artistas, terça, 29/12, 17:37 undefined, terça, 29/12, 19:43 Cena, terça, 29/12, 22:44 Noite
 
 ## Próximos
-_Nada na fila agora._
+### segunda, 28/12, 08:39 · Notícias PT · ✅ pronto
+**Detroit's "Techno Christmas" tells its story** (news)
+
+<img src="https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-12-28/2026-12-28-detroits-techno-christmas-tells-its-story-1.jpg" width="260"> <img src="https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-12-28/2026-12-28-detroits-techno-christmas-tells-its-story-2.jpg" width="130">
+
+<details><summary>Legenda</summary>
+
+```
+Movement Detroit, aka "Techno Christmas", told by the people who saved it.
+
+A new oral history covers the two decades since independent promoter Paxahau took over Detroit's flagship techno festival.
+
+Our take: Twenty years of one independent promoter steering a flagship techno festival is the kind of continuity Portuguese festivals rarely get.
+
+Full story → hardmag.pt (link in bio)
+
+Source and photo: @mixmag
+
+#techno #movementdetroit #detroittechno #paxahau #technofestival
+```
+</details>
+
+Verificado: caption ok (477 chars, 5 hashtags, 1 mentions) · 2 slide(s) online · story online · website article ok · Instagram accepted the post · Instagram accepted the story
+
 
 ## Recentes
 ### domingo, 27/12, 22:46 · Noite · ⏭️ pulado

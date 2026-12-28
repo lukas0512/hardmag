@@ -1,107 +1,5 @@
 [
   {
-    "key": "2026-12-13-pt-scene",
-    "day": "2026-12-13",
-    "slot": "pt-scene",
-    "at": "2026-12-13T19:52:00.000Z",
-    "status": "posted",
-    "preparedAt": "2026-12-13T18:02:30.565Z",
-    "headline": "Earplugs at the club: always or never?",
-    "kind": "poll",
-    "urls": [
-      "https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-12-13/2026-12-13-poll-earplugs-or-not-1.jpg"
-    ],
-    "storyUrl": "https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-12-13/2026-12-13-poll-earplugs-or-not-story.jpg",
-    "caption": "The WHO's 2022 safe-listening standard for venues caps sound at 100 dB, averaged over 15 minutes. Standing right next to a club stack can push you well past that.\n\nThe case for earplugs: Tinnitus doesn't go away, and filtered plugs lower the volume without killing the detail, so you still hear every hi-hat.\nThe case for no earplugs: Club sound is built to hit at full pressure, and plugs flatten the room and put a filter between you and the pista.\n\nA: Always, every night\nB: Only by the speakers\nC: Never, full pressure\n\n#hardmag #clubculture #techno #house #earplugs #hearingprotection",
-    "handles": [],
-    "article": {
-      "slug": "2026-12-13-poll-earplugs-or-not",
-      "kicker": "COMMUNITY POLL",
-      "headline": "Earplugs at the club: always or never?",
-      "highlight": [],
-      "standfirst": "The WHO's 2022 safe-listening standard for venues caps sound at 100 dB, averaged over 15 minutes. Standing right next to a club stack can push you well past that.\n\nThe case for earplugs: Tinnitus doesn't go away, and filtered plugs lower the volume without killing the detail, so you still hear every hi-hat.\nThe case for no earplugs: Club sound is built to hit at full pressure, and plugs flatten the room and put a filter between you and the pista.",
-      "body": [
-        "The WHO's 2022 safe-listening standard for venues caps sound at 100 dB, averaged over 15 minutes. Standing right next to a club stack can push you well past that.\n\nThe case for earplugs: Tinnitus doesn't go away, and filtered plugs lower the volume without killing the detail, so you still hear every hi-hat.\nThe case for no earplugs: Club sound is built to hit at full pressure, and plugs flatten the room and put a filter between you and the pista.",
-        "A: Always, every night",
-        "B: Only by the speakers",
-        "C: Never, full pressure"
-      ],
-      "source": "HARDMAG",
-      "sourceUrl": "https://www.instagram.com/hardmag.news/",
-      "hashtags": [
-        "#HARDMAG",
-        "#clubculture",
-        "#techno",
-        "#house",
-        "#earplugs",
-        "#hearingprotection",
-        "#Lisboa",
-        "#Porto",
-        "#ravers"
-      ],
-      "issue": 108,
-      "beat": "pt",
-      "slot": "poll"
-    },
-    "posted": {
-      "id": "poll-2026-12-13",
-      "url": "https://hardmag.pt/news/2026-12-13-poll-earplugs-or-not/",
-      "title": "Earplugs at the club: always or never?",
-      "headline": "Earplugs at the club: always or never?",
-      "source": "HARDMAG",
-      "slug": "2026-12-13-poll-earplugs-or-not"
-    },
-    "checks": [
-      "caption ok (589 chars, 6 hashtags, 0 mentions)",
-      "1 slide(s) online",
-      "story online",
-      "website article ok",
-      "Instagram accepted the post",
-      "Instagram accepted the story"
-    ],
-    "previewMsgId": 578,
-    "previewFor": "2026-12-13T18:02:30.565Z",
-    "previewAt": "2026-12-13T18:02:47.065Z",
-    "board": "posted link",
-    "igMediaId": "17981098314188399",
-    "publishedAt": "2026-12-13T19:55:08.090Z",
-    "permalink": "https://www.instagram.com/p/Dg5rXc2Dqaf/"
-  },
-  {
-    "key": "2026-12-13-pt-night",
-    "day": "2026-12-13",
-    "slot": "pt-night",
-    "at": "2026-12-13T22:12:00.000Z",
-    "status": "skipped",
-    "preparedAt": "2026-12-13T18:44:01.170Z",
-    "headline": "(no post: nothing cleared the bar, and today already has a poll)",
-    "kind": "news",
-    "urls": [],
-    "caption": "",
-    "handles": [],
-    "checks": [],
-    "error": "nothing cleared the bar, and today already has a poll",
-    "article": {
-      "slug": "2026-12-13-pt-night",
-      "kicker": "",
-      "headline": "",
-      "highlight": [],
-      "standfirst": "",
-      "body": [],
-      "source": "HARDMAG",
-      "sourceUrl": "",
-      "hashtags": []
-    },
-    "posted": {
-      "id": "empty-2026-12-13-pt-night",
-      "url": "",
-      "title": "",
-      "headline": "",
-      "source": "HARDMAG",
-      "slug": "2026-12-13-pt-night"
-    }
-  },
-  {
     "key": "2026-12-14-pt-news",
     "day": "2026-12-14",
     "slot": "pt-news",
@@ -6854,5 +6752,74 @@
       "source": "HARDMAG",
       "slug": "2026-12-27-pt-night"
     }
+  },
+  {
+    "key": "2026-12-28-pt-news",
+    "day": "2026-12-28",
+    "slot": "pt-news",
+    "at": "2026-12-28T08:39:00.000Z",
+    "status": "ready",
+    "preparedAt": "2026-12-28T00:54:03.758Z",
+    "headline": "Detroit's \"Techno Christmas\" tells its story",
+    "kind": "news",
+    "urls": [
+      "https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-12-28/2026-12-28-detroits-techno-christmas-tells-its-story-1.jpg",
+      "https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-12-28/2026-12-28-detroits-techno-christmas-tells-its-story-2.jpg"
+    ],
+    "storyUrl": "https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-12-28/2026-12-28-detroits-techno-christmas-tells-its-story-story.jpg",
+    "caption": "Movement Detroit, aka \"Techno Christmas\", told by the people who saved it.\n\nA new oral history covers the two decades since independent promoter Paxahau took over Detroit's flagship techno festival.\n\nOur take: Twenty years of one independent promoter steering a flagship techno festival is the kind of continuity Portuguese festivals rarely get.\n\nFull story → hardmag.pt (link in bio)\n\nSource and photo: @mixmag\n\n#techno #movementdetroit #detroittechno #paxahau #technofestival",
+    "handles": [],
+    "article": {
+      "slug": "2026-12-28-detroits-techno-christmas-tells-its-story",
+      "kicker": "FESTIVAL",
+      "headline": "Detroit's \"Techno Christmas\" tells its story",
+      "highlight": [
+        "Techno Christmas"
+      ],
+      "standfirst": "An oral history of Movement Detroit marks twenty years since independent promoter Paxahau took over the city's flagship techno festival.",
+      "body": [
+        "Movement Detroit, the city's flagship techno festival, now has an oral history. It marks two decades since Paxahau, an independent promoter, took over the event.",
+        "The story isn't told by outside observers. It comes from the people who started the festival, the people who saved it and the people who shaped it.",
+        "That middle group is worth noticing. The word \"saved\" is in the account itself, so the festival's twenty years under Paxahau weren't only a victory lap. The people who were there tell that part in their own words.",
+        "Then there's the nickname. Movement is known as \"Techno Christmas\", which tells you how the festival sits in the techno calendar: one fixed date that a whole scene plans its year around.",
+        "For anyone who follows how festivals survive, the main fact is simple. One independent promoter has run Detroit's best-known techno event for twenty years. In a festival market where events change hands, rebrand or disappear, that kind of continuity is rare. Now the people closest to it have put those two decades on the record."
+      ],
+      "source": "Mixmag",
+      "sourceUrl": "https://mixmag.net/feature/movement-detroit-oral-history-music-festival-techno-interview-paxahau",
+      "hashtags": [
+        "techno",
+        "movementdetroit",
+        "detroittechno",
+        "paxahau",
+        "technofestival"
+      ],
+      "issue": 181,
+      "beat": "club",
+      "heat": 4,
+      "quality": {
+        "interest": 6,
+        "accuracy": 9,
+        "hook": 5
+      },
+      "slot": "pt-news"
+    },
+    "posted": {
+      "id": "fe666326bd63",
+      "url": "https://mixmag.net/feature/movement-detroit-oral-history-music-festival-techno-interview-paxahau",
+      "title": "An oral history of Movement Detroit",
+      "headline": "Detroit's \"Techno Christmas\" tells its story",
+      "source": "Mixmag",
+      "slug": "2026-12-28-detroits-techno-christmas-tells-its-story"
+    },
+    "storyAt": "2026-12-27T12:40:00.000Z",
+    "photoOf": "no photo: type-only cover",
+    "checks": [
+      "caption ok (477 chars, 5 hashtags, 1 mentions)",
+      "2 slide(s) online",
+      "story online",
+      "website article ok",
+      "Instagram accepted the post",
+      "Instagram accepted the story"
+    ]
   }
 ]
