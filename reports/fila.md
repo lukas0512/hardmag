@@ -1,11 +1,36 @@
 # HARDMAG: fila de posts
 
-Atualizado segunda, 28/12, 20:06 (hora de Lisboa). Cada post é escrito, revisado pelo editor-chefe, renderizado e testado na API do Instagram até 2 dias antes do horário. No horário, só é publicado.
+Atualizado terça, 29/12, 01:16 (hora de Lisboa). Cada post é escrito, revisado pelo editor-chefe, renderizado e testado na API do Instagram até 2 dias antes do horário. No horário, só é publicado.
 
-**Prontos:** 0 · **Horários ainda sem post (próximas 24 h):** terça, 29/12, 08:58 Notícias PT, terça, 29/12, 12:17 Almoço, terça, 29/12, 14:58 Artistas, terça, 29/12, 17:37 undefined, terça, 29/12, 19:43 Cena, terça, 29/12, 20:54 undefined, terça, 29/12, 22:44 Noite
+**Prontos:** 1 · **Horários ainda sem post (próximas 24 h):** terça, 29/12, 12:17 Almoço, terça, 29/12, 14:58 Artistas, terça, 29/12, 17:37 undefined, terça, 29/12, 19:43 Cena, terça, 29/12, 20:54 undefined, terça, 29/12, 22:44 Noite, quarta, 30/12, 08:35 Notícias PT, quarta, 30/12, 12:26 Almoço, quarta, 30/12, 15:19 Artistas, quarta, 30/12, 17:55 undefined, quarta, 30/12, 19:43 Cena, quarta, 30/12, 20:54 undefined, quarta, 30/12, 22:44 Noite
 
 ## Próximos
-_Nada na fila agora._
+### terça, 29/12, 08:58 · Notícias PT · ✅ pronto
+**Buraka Som Sistema built progressive kuduro** (spotlight)
+
+<img src="https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-12-29/2026-12-29-buraka-som-sistema-built-progressive-kuduro-1.jpg" width="260"> <img src="https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-12-29/2026-12-29-buraka-som-sistema-built-progressive-kuduro-2.jpg" width="130"> <img src="https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-12-29/2026-12-29-buraka-som-sistema-built-progressive-kuduro-3.jpg" width="130"> <img src="https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-12-29/2026-12-29-buraka-som-sistema-built-progressive-kuduro-4.jpg" width="130"> <img src="https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-12-29/2026-12-29-buraka-som-sistema-built-progressive-kuduro-5.jpg" width="130">
+
+<details><summary>Legenda</summary>
+
+```
+From Buraca, Amadora, to Glastonbury: the crew credited with progressive kuduro.
+
+Buraka Som Sistema (@burakaofficial), founded in 2002 by Branko (@brankoofficial), DJ Riot, Conductor and Kalaf Ângelo Epalanga, won MTV's Best Portuguese Act in 2008. They went on hiatus after a 1 July 2016 farewell in Lisbon, then reunited at NOS Alive (@nos_alive) on 11 July 2026.
+
+Our take: Every batida and kuduro-house night in Lisbon owes Buraka Som Sistema a debt, and a NOS Alive reunion was overdue.
+
+@miamatangi
+
+Full story → hardmag.pt (link in bio)
+
+📸 Libertinus, CC BY-SA 2.0, via Wikimedia Commons
+
+#kuduro #burakasomsistema #lisbon #enchufada #clubmusic #portugal
+```
+</details>
+
+Verificado: caption ok (663 chars, 6 hashtags, 4 mentions) · 5 slide(s) online · video online · story online · 1 animated stories online · website article ok · Instagram accepted the post (with motion cover) · Instagram accepted the story · Instagram accepted the animated story
+
 
 ## Recentes
 ### segunda, 28/12, 22:50 · Noite · ⏭️ pulado

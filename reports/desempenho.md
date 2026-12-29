@@ -1,18 +1,18 @@
 # HARDMAG: desempenho dos posts
 
-Atualizado em 2026-12-28 23:25 UTC · últimos 30 dias · 132 posts e reels (com mais de 12h no ar).
+Atualizado em 2026-12-29 01:06 UTC · últimos 30 dias · 132 posts e reels (com mais de 12h no ar).
 "Post típico" é a mediana: metade ficou acima, metade abaixo. Assim um post que estourou não disfarça os outros.
 
 > Visualizações, alcance, salvos e compartilhamentos aparecem quando o token do Instagram tiver a permissão de insights (`npm run ig-setup`).
 
 ## Por formato
 - **Weekly reel**: 100% com alguma reação (1 posts)
-- **Guide**: 75% com alguma reação (4 posts)
+- **Guide**: 60% com alguma reação (5 posts)
 - **Did you know**: 50% com alguma reação (10 posts)
 - **Artist**: 50% com alguma reação (16 posts)
 - **News**: 44% com alguma reação (66 posts)
+- **Poll**: 38% com alguma reação (26 posts)
 - **Reel**: 38% com alguma reação (8 posts)
-- **Poll**: 37% com alguma reação (27 posts)
 
 ## Por tema
 - **Lisbon/Portugal**: 54% com alguma reação (81 posts)
@@ -22,7 +22,6 @@ Atualizado em 2026-12-28 23:25 UTC · últimos 30 dias · 132 posts e reels (com
 ## Por editoria
 - **THIS WEEKEND**: 100% com alguma reação (1 posts)
 - **RELEASE**: 83% com alguma reação (6 posts)
-- **THIS WEEK**: 100% com alguma reação (1 posts)
 - **NIGHTLIFE POLICY**: 67% com alguma reação (3 posts)
 - **DID YOU KNOW**: 55% com alguma reação (11 posts)
 - **CLUB CULTURE**: 54% com alguma reação (13 posts)
@@ -31,8 +30,9 @@ Atualizado em 2026-12-28 23:25 UTC · últimos 30 dias · 132 posts e reels (com
 - **LINEUP**: 50% com alguma reação (10 posts)
 - **SCENE**: 50% com alguma reação (2 posts)
 - **TONIGHT**: 50% com alguma reação (2 posts)
+- **THIS WEEK**: 50% com alguma reação (2 posts)
 - **ARTIST SPOTLIGHT**: 45% com alguma reação (20 posts)
-- **COMMUNITY POLL**: 37% com alguma reação (27 posts)
+- **COMMUNITY POLL**: 38% com alguma reação (26 posts)
 - **NEWS**: 31% com alguma reação (16 posts)
 - **INDUSTRY**: 0% com alguma reação (5 posts)
 - **MIX**: 0% com alguma reação (2 posts)
@@ -41,16 +41,16 @@ Atualizado em 2026-12-28 23:25 UTC · últimos 30 dias · 132 posts e reels (com
 ## Por horário (UTC)
 - **18h**: 67% com alguma reação (3 posts)
 - **13h**: 67% com alguma reação (3 posts)
+- **00h**: 75% com alguma reação (4 posts)
 - **17h**: 67% com alguma reação (9 posts)
 - **10h**: 67% com alguma reação (3 posts)
-- **00h**: 60% com alguma reação (5 posts)
 - **21h**: 60% com alguma reação (5 posts)
 - **11h**: 60% com alguma reação (5 posts)
 - **16h**: 50% com alguma reação (2 posts)
 - **02h**: 50% com alguma reação (2 posts)
 - **14h**: 50% com alguma reação (8 posts)
 - **23h**: 50% com alguma reação (2 posts)
-- **12h**: 47% com alguma reação (17 posts)
+- **12h**: 44% com alguma reação (18 posts)
 - **22h**: 42% com alguma reação (12 posts)
 - **09h**: 42% com alguma reação (12 posts)
 - **08h**: 33% com alguma reação (6 posts)

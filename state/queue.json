@@ -1,97 +1,5 @@
 [
   {
-    "key": "2026-12-14-pt-night",
-    "day": "2026-12-14",
-    "slot": "pt-night",
-    "at": "2026-12-14T22:47:00.000Z",
-    "status": "expired",
-    "preparedAt": "2026-12-14T17:58:55.109Z",
-    "headline": "Fatboy Slim plays a secret Porto beach",
-    "kind": "news",
-    "urls": [
-      "https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-12-14/2026-12-14-fatboy-slim-plays-a-secret-porto-beach-1.jpg",
-      "https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-12-14/2026-12-14-fatboy-slim-plays-a-secret-porto-beach-2.jpg",
-      "https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-12-14/2026-12-14-fatboy-slim-plays-a-secret-porto-beach-3.jpg",
-      "https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-12-14/2026-12-14-fatboy-slim-plays-a-secret-porto-beach-4.jpg",
-      "https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-12-14/2026-12-14-fatboy-slim-plays-a-secret-porto-beach-5.jpg"
-    ],
-    "videoUrl": "https://cdn.jsdelivr.net/gh/lukas0512/hardmag@media/media/2026-12-14/2026-12-14-fatboy-slim-plays-a-secret-porto-beach-1.mp4",
-    "storyUrl": "https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-12-14/2026-12-14-fatboy-slim-plays-a-secret-porto-beach-story.jpg",
-    "caption": "Fatboy Slim once drew around 250,000 to Brighton's seafront. Next summer it's a Porto beach.\n\nHe plays Saturday 17 July 2027, his only Portugal date, at a beach Bloom is keeping secret, with an unnamed special guest. The private sale opens 19 December, with limited tickets at up to 50% off.\n\nOur take: Not exactly underground, but a Fatboy Slim beach party in July is hard for even techno purists to resist.\n\nFull story → hardmag.pt (link in bio)\n\nSource and photo: NiT\n\n#fatboyslim #porto #bigbeat #beachparty #portugalnightlife",
-    "handles": [],
-    "article": {
-      "slug": "2026-12-14-fatboy-slim-plays-a-secret-porto-beach",
-      "kicker": "NEWS",
-      "headline": "Fatboy Slim plays a secret Porto beach",
-      "highlight": [
-        "Fatboy Slim"
-      ],
-      "standfirst": "Norman Cook's only Portugal date is Saturday 17 July 2027, on a Porto beach that promoter Bloom is keeping secret.",
-      "body": [
-        "Fatboy Slim will play a beach in Porto on Saturday 17 July 2027. Promoter Bloom announced the show on Monday 14 December and presents it as his only date in Portugal. Both the beach and a special guest are still being kept secret.",
-        "Tickets go on private sale this Saturday, 19 December, via Bloom's priority list. Numbers are limited and discounts go up to 50%.",
-        "Norman Cook spent a lot of 2026 in Portugal. In March he sold out two nights at 8Marvila, the Lisbon warehouse space, on the 12th and 13th. He opened one of them with Queen's \"Don't Stop Me Now\" and played his own classics \"Praise You\" and \"Right Here, Right Now\". Between the two nights he summed up the first one for NiT as \"dirty and beautiful\". On 1 May, Bloom took him to the open-air amphitheatre at Parque do Avioso in Maia, just outside Porto.",
-        "The beach setting has history. In July 2002, the second edition of his Big Beach Boutique party brought around 250,000 people to the seafront in Brighton, on England's south coast.",
-        "His ties to Portugal go back decades. He told NiT he first came here as a child around the time of the 25 de Abril, when his parents took the family on holiday because flights and hotels had become cheaper. \"I fell in love with Portugal then,\" he said. He has come back on holiday many times since, and during Euro 2004 he stayed for three weeks, going between football matches and his own gigs."
-      ],
-      "source": "NiT",
-      "sourceUrl": "https://www.nit.pt/cultura/musica/fatboy-slim-vai-tocar-numa-praia-do-porto-no-proximo-verao",
-      "image": "https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-12-14/2026-12-14-fatboy-slim-plays-a-secret-porto-beach-photo2.jpg",
-      "hashtags": [
-        "fatboyslim",
-        "porto",
-        "bigbeat",
-        "beachparty",
-        "portugalnightlife"
-      ],
-      "issue": 113,
-      "points": [
-        {
-          "title": "250,000 in Brighton",
-          "text": "In July 2002, the second Big Beach Boutique drew around 250,000 people to the seafront in Brighton, on England's south coast."
-        },
-        {
-          "title": "His 2026 in Portugal",
-          "text": "He sold out two nights at 8Marvila in Lisbon on 12 and 13 March, then played the open-air amphitheatre at Parque do Avioso, Maia, on 1 May."
-        },
-        {
-          "title": "Since the 25 de Abril",
-          "text": "He first came to Portugal as a child around the 1974 revolution. \"I fell in love with Portugal then,\" he told NiT. He spent three weeks here during Euro 2004."
-        }
-      ],
-      "beat": "pt",
-      "heat": 6,
-      "quality": {
-        "interest": 7,
-        "accuracy": 10,
-        "hook": 8
-      },
-      "slot": "pt-night"
-    },
-    "posted": {
-      "id": "5810ddf136c5",
-      "url": "https://www.nit.pt/cultura/musica/fatboy-slim-vai-tocar-numa-praia-do-porto-no-proximo-verao",
-      "title": "Fatboy Slim vai tocar numa praia do Porto no próximo verão",
-      "headline": "Fatboy Slim plays a secret Porto beach",
-      "source": "NiT",
-      "slug": "2026-12-14-fatboy-slim-plays-a-secret-porto-beach"
-    },
-    "storyAt": "2026-12-14T15:41:53.000Z",
-    "checks": [
-      "caption ok (530 chars, 5 hashtags, 0 mentions)",
-      "5 slide(s) online",
-      "video online",
-      "story online",
-      "website article ok",
-      "Instagram accepted the post (with motion cover)",
-      "Instagram accepted the story"
-    ],
-    "previewMsgId": 599,
-    "previewFor": "2026-12-14T17:58:55.109Z",
-    "previewAt": "2026-12-14T18:02:03.078Z",
-    "board": "expired"
-  },
-  {
     "key": "2026-12-15-pt-news",
     "day": "2026-12-15",
     "slot": "pt-news",
@@ -7133,5 +7041,108 @@
       "source": "HARDMAG",
       "slug": "2026-12-28-pt-reel2"
     }
+  },
+  {
+    "key": "2026-12-29-pt-news",
+    "day": "2026-12-29",
+    "slot": "pt-news",
+    "at": "2026-12-29T08:58:00.000Z",
+    "status": "ready",
+    "preparedAt": "2026-12-29T01:15:28.533Z",
+    "headline": "Buraka Som Sistema built progressive kuduro",
+    "kind": "spotlight",
+    "urls": [
+      "https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-12-29/2026-12-29-buraka-som-sistema-built-progressive-kuduro-1.jpg",
+      "https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-12-29/2026-12-29-buraka-som-sistema-built-progressive-kuduro-2.jpg",
+      "https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-12-29/2026-12-29-buraka-som-sistema-built-progressive-kuduro-3.jpg",
+      "https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-12-29/2026-12-29-buraka-som-sistema-built-progressive-kuduro-4.jpg",
+      "https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-12-29/2026-12-29-buraka-som-sistema-built-progressive-kuduro-5.jpg"
+    ],
+    "videoUrl": "https://cdn.jsdelivr.net/gh/lukas0512/hardmag@media/media/2026-12-29/2026-12-29-buraka-som-sistema-built-progressive-kuduro-1.mp4",
+    "storyUrl": "https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-12-29/2026-12-29-buraka-som-sistema-built-progressive-kuduro-story.jpg",
+    "storyVideos": [
+      "https://cdn.jsdelivr.net/gh/lukas0512/hardmag@media/media/2026-12-29/2026-12-29-buraka-som-sistema-built-progressive-kuduro-story-motion.mp4"
+    ],
+    "sound": "house · 124 BPM",
+    "caption": "From Buraca, Amadora, to Glastonbury: the crew credited with progressive kuduro.\n\nBuraka Som Sistema (@burakaofficial), founded in 2002 by Branko (@brankoofficial), DJ Riot, Conductor and Kalaf Ângelo Epalanga, won MTV's Best Portuguese Act in 2008. They went on hiatus after a 1 July 2016 farewell in Lisbon, then reunited at NOS Alive (@nos_alive) on 11 July 2026.\n\nOur take: Every batida and kuduro-house night in Lisbon owes Buraka Som Sistema a debt, and a NOS Alive reunion was overdue.\n\n@miamatangi\n\nFull story → hardmag.pt (link in bio)\n\n📸 Libertinus, CC BY-SA 2.0, via Wikimedia Commons\n\n#kuduro #burakasomsistema #lisbon #enchufada #clubmusic #portugal",
+    "handles": [
+      "burakaofficial",
+      "brankoofficial",
+      "miamatangi",
+      "nos_alive"
+    ],
+    "article": {
+      "slug": "2026-12-29-buraka-som-sistema-built-progressive-kuduro",
+      "kicker": "ARTIST SPOTLIGHT",
+      "headline": "Buraka Som Sistema built progressive kuduro",
+      "highlight": [
+        "Buraka Som Sistema"
+      ],
+      "standfirst": "Formed in 2002, the Portuguese project Buraka Som Sistema fused techno beats with African zouk and kuduro.",
+      "body": [
+        "Formed in 2002, Buraka Som Sistema fused techno beats with African zouk and kuduro, and the project is generally credited with creating the \"zouk bass\" and \"progressive kuduro\" variants.",
+        "The line-up: Branko (João Barbosa) and DJ Riot (Rui Pité), producers from the Cool Train Crew collective who had worked together as 1-UIK Project; Kalaf Ângelo Epalanga, a regular vocal collaborator of that crew; and Conductor (Andro Carvalho), an Angolan hip-hop producer from Conjunto Ngonguenha. The name is a word-for-word translation of \"Buraka Sound System\", after Buraca, a district of Amadora on the edge of Lisbon.",
+        "Their first release, the From Buraka to the World EP, came out on Portuguese label Enchufada, led by \"Yah!\" featuring Angolan MC Petty. Another Petty track, \"Wawaba\", followed, and the EP was later expanded into a full album. Tours across Europe took them to Glastonbury and Roskilde.",
+        "In 2007 came \"Sound of Kuduro\", with M.I.A.., DJ Znobia, Saborosa and Puto Prata, the run-up to second album Black Diamond, released by Sony BMG in 2008 alongside \"Kalemba (Wegue Wegue)\" with Pongolove. After a 2007 nomination, they won Best Portuguese Act at the 2008 MTV Europe Music Awards.",
+        "Their records travelled well beyond clubs: \"Kalemba (Wegue Wegue)\" in FIFA 10, \"Restless\" in the 2010 FIFA World Cup South Africa game, \"Hangover (Ba Ba Ba)\" in Just Dance 2016, and \"Bota\" in a 2014 adidas ad with Dani Alves. In 2014 they also won a BEFFTA International Entertainment Icons award.",
+        "In 2015 they announced a hiatus. On 1 July 2016 they curated Globaile at the Torre de Belém grounds, part of the Festas de Lisboa, and played what was meant to be their last show. It wasn't: on 11 July 2026 Buraka Som Sistema reunited at NOS Alive."
+      ],
+      "source": "HARDMAG",
+      "sourceUrl": "https://www.instagram.com/burakaofficial/",
+      "image": "https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-12-29/2026-12-29-buraka-som-sistema-built-progressive-kuduro-wiki.jpg",
+      "hashtags": [
+        "kuduro",
+        "burakasomsistema",
+        "lisbon",
+        "enchufada",
+        "clubmusic",
+        "portugal"
+      ],
+      "issue": 184,
+      "points": [
+        {
+          "title": "Buraca to Enchufada",
+          "text": "Named after Buraca, a district of Amadora, they debuted with the From Buraka to the World EP on Portuguese label Enchufada, led by \"Yah!\" with Angolan MC Petty."
+        },
+        {
+          "title": "2007: Sound of Kuduro",
+          "text": "M.I.A.., DJ Znobia, Saborosa and Puto Prata rap on one track. It paved the way for second album Black Diamond in 2008."
+        },
+        {
+          "title": "11 July 2026: NOS Alive",
+          "text": "They said goodbye on 1 July 2016 at Globaile, by the Torre de Belém. Ten years later, they reunited at NOS Alive."
+        }
+      ],
+      "beat": "pt",
+      "sound": "HOUSE",
+      "heat": 7,
+      "quality": {
+        "interest": 7,
+        "accuracy": 8,
+        "hook": 6
+      },
+      "slot": "pt-news"
+    },
+    "posted": {
+      "id": "spot-burakaofficial-2026-12-29",
+      "url": "https://www.instagram.com/burakaofficial/",
+      "title": "Buraka Som Sistema put kuduro on the world map",
+      "headline": "Buraka Som Sistema built progressive kuduro",
+      "source": "HARDMAG",
+      "slug": "2026-12-29-buraka-som-sistema-built-progressive-kuduro"
+    },
+    "featured": "Buraka Som Sistema",
+    "photoOf": "Buraka Som Sistema (their own photo: their Wikipedia page)",
+    "checks": [
+      "caption ok (663 chars, 6 hashtags, 4 mentions)",
+      "5 slide(s) online",
+      "video online",
+      "story online",
+      "1 animated stories online",
+      "website article ok",
+      "Instagram accepted the post (with motion cover)",
+      "Instagram accepted the story",
+      "Instagram accepted the animated story"
+    ]
   }
 ]
