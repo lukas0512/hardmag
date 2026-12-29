@@ -1,39 +1,5 @@
 [
   {
-    "key": "2026-12-15-pt-night",
-    "day": "2026-12-15",
-    "slot": "pt-night",
-    "at": "2026-12-15T22:10:00.000Z",
-    "status": "skipped",
-    "preparedAt": "2026-12-15T14:27:03.834Z",
-    "headline": "(no post: nothing cleared the bar, and today already has a poll)",
-    "kind": "news",
-    "urls": [],
-    "caption": "",
-    "handles": [],
-    "checks": [],
-    "error": "nothing cleared the bar, and today already has a poll",
-    "article": {
-      "slug": "2026-12-15-pt-night",
-      "kicker": "",
-      "headline": "",
-      "highlight": [],
-      "standfirst": "",
-      "body": [],
-      "source": "HARDMAG",
-      "sourceUrl": "",
-      "hashtags": []
-    },
-    "posted": {
-      "id": "empty-2026-12-15-pt-night",
-      "url": "",
-      "title": "",
-      "headline": "",
-      "source": "HARDMAG",
-      "slug": "2026-12-15-pt-night"
-    }
-  },
-  {
     "key": "2026-12-16-pt-news",
     "day": "2026-12-16",
     "slot": "pt-news",
@@ -7199,7 +7165,7 @@
     "day": "2026-12-29",
     "slot": "pt-night",
     "at": "2026-12-29T22:44:00.000Z",
-    "status": "ready",
+    "status": "posted",
     "preparedAt": "2026-12-29T17:58:08.573Z",
     "headline": "Lux Frágil and Gare dance into 2027",
     "kind": "news",
@@ -7296,7 +7262,9 @@
     "previewMsgId": 982,
     "previewFor": "2026-12-29T17:58:08.573Z",
     "previewAt": "2026-12-29T17:59:47.479Z",
-    "board": "new"
+    "board": "new",
+    "igMediaId": "18003719484120020",
+    "publishedAt": "2026-12-29T22:46:53.756Z"
   },
   {
     "key": "2026-12-29-pt-reel2",

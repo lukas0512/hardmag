@@ -1,5 +1,55 @@
 [
   {
+    "slug": "2026-12-29-lux-fragil-and-gare-dance-into-2027",
+    "kicker": "LINEUP",
+    "headline": "Lux Frágil and Gare dance into 2027",
+    "highlight": [
+      "Lux Frágil",
+      "Gare"
+    ],
+    "standfirst": "Lisbon and Porto see in 2027 on the dancefloor: 2manyDJs at Lux Frágil, and a seven-hour Reeko marathon at Gare.",
+    "body": [
+      "Still deciding where 2026 ends? Lisbon and Porto both have club nights that run until morning, plus free parties in their main squares.",
+      "In Lisbon, Lux Frágil hosts a special NYE edition. 2manyDJs top a bill with Rui Vargas, Yen Sung, Dexter, HNRQ, Inês Duarte, Tiago, Varela and others. If you want the hits instead, Carmo Rooftop in Chiado runs Throwback New Year's Eve 2026, with DJ Mr. Majestyk playing the 80s, 90s and 2000s until 06:00. Tickets cost €26 to €107.",
+      "In Porto, three venues dance until morning. Gare goes into 2027 with a New Year's Eve Marathon led by Reeko, from 23:00 to 06:00, with tickets from €15. Maus Hábitos splits its Réveillon Dançante across two floors with Filipe Batista, Miguel, TUGALIFE, Pimbaú, Princeso da Tuga, Preto Fantasma and Patisol, also from €15.",
+      "At Alfândega do Porto, Porto Réveillon and The Grand Finale spread over three floors, each with its own mood. Ultra Naté is among the highlights, and one floor is given over to hits from the 80s, 90s and 2000s. It runs from 23:00 to 06:00, with tickets from €22.50.",
+      "Not paying is also an option. Terreiro do Paço in Lisbon opens at 21:30 with a Festa M80. Then 300 drones run the countdown and ten minutes of fireworks light up the Tejo before Mizzy Miles plays hip-hop. Porto's Avenida dos Aliados runs from 20:00 to 04:00, with Insert Coin closing from 02:30. In Albufeira, Carpe Nox fills Praia dos Pescadores with Calema and more than a thousand drones."
+    ],
+    "source": "SAPO",
+    "sourceUrl": "https://sapo.pt/artigo/onde-passar-a-passagem-de-ano-festas-hoteis-e-programas-para-entrar-em-2027-6b33893a425707e5ab1906a3",
+    "image": "https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-12-29/2026-12-29-lux-fragil-and-gare-dance-into-2027-photo1.jpg",
+    "hashtags": [
+      "nye",
+      "luxfragil",
+      "gareporto",
+      "porto",
+      "lisbon",
+      "techno"
+    ],
+    "issue": 190,
+    "points": [
+      {
+        "title": "Maus Hábitos",
+        "text": "Réveillon Dançante splits seven DJs over two floors, with TUGALIFE, Princeso da Tuga and Preto Fantasma among them. Tickets from €15."
+      },
+      {
+        "title": "Throwback floor",
+        "text": "At Alfândega do Porto, one of the three floors is given over to hits from the 80s, 90s and 2000s."
+      }
+    ],
+    "beat": "pt",
+    "sound": "TECHNO",
+    "heat": 7,
+    "quality": {
+      "interest": 7,
+      "accuracy": 9,
+      "hook": 7
+    },
+    "slot": "pt-night",
+    "date": "2026-12-29T22:46:53.756Z",
+    "igMediaId": "18003719484120020"
+  },
+  {
     "slug": "2026-12-29-poll-ai-tracks-in-dj-sets",
     "kicker": "COMMUNITY POLL",
     "headline": "AI-made tracks in a DJ set: fair game?",

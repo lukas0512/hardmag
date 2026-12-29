@@ -1,11 +1,14 @@
 # HARDMAG: fila de posts
 
-Atualizado terça, 29/12, 19:46 (hora de Lisboa). Cada post é escrito, revisado pelo editor-chefe, renderizado e testado na API do Instagram até 2 dias antes do horário. No horário, só é publicado.
+Atualizado terça, 29/12, 22:47 (hora de Lisboa). Cada post é escrito, revisado pelo editor-chefe, renderizado e testado na API do Instagram até 2 dias antes do horário. No horário, só é publicado.
 
-**Prontos:** 1 · **Horários ainda sem post (próximas 24 h):** quarta, 30/12, 08:35 Notícias PT, quarta, 30/12, 12:26 Almoço, quarta, 30/12, 15:19 Artistas, quarta, 30/12, 17:55 undefined, quarta, 30/12, 19:43 Cena, quarta, 30/12, 20:54 undefined, quarta, 30/12, 22:44 Noite
+**Prontos:** 0 · **Horários ainda sem post (próximas 24 h):** quarta, 30/12, 08:35 Notícias PT, quarta, 30/12, 12:26 Almoço, quarta, 30/12, 15:19 Artistas, quarta, 30/12, 17:55 undefined, quarta, 30/12, 19:43 Cena, quarta, 30/12, 20:54 undefined, quarta, 30/12, 22:44 Noite
 
 ## Próximos
-### terça, 29/12, 22:44 · Noite · ✅ pronto
+_Nada na fila agora._
+
+## Recentes
+### terça, 29/12, 22:44 · Noite · 📤 publicado
 **Lux Frágil and Gare dance into 2027** (news)
 
 <img src="https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-12-29/2026-12-29-lux-fragil-and-gare-dance-into-2027-1.jpg" width="260"> <img src="https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-12-29/2026-12-29-lux-fragil-and-gare-dance-into-2027-2.jpg" width="130"> <img src="https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-12-29/2026-12-29-lux-fragil-and-gare-dance-into-2027-3.jpg" width="130"> <img src="https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-12-29/2026-12-29-lux-fragil-and-gare-dance-into-2027-4.jpg" width="130">
@@ -29,10 +32,8 @@ Source and photo: SAPO
 ```
 </details>
 
-Verificado: caption ok (543 chars, 6 hashtags, 6 mentions) · 4 slide(s) online · video online · story online · 1 animated stories online · website article ok · Instagram accepted the post (with motion cover) · Instagram accepted the story · Instagram accepted the animated story
+Verificado: caption ok (543 chars, 6 hashtags, 6 mentions) · 4 slide(s) online · video online · story online · 1 animated stories online · website article ok · Instagram accepted the post (with motion cover) · Instagram accepted the story · Instagram accepted the animated story · [ver no Instagram](https://www.instagram.com/hardmag.news/)
 
-
-## Recentes
 ### terça, 29/12, 20:54 · pt-reel2 · ⏭️ pulado
 **(no reel: no story at heat 5+ with a photo in the last day)** (reel)
 
@@ -182,22 +183,6 @@ Verificado: caption ok (663 chars, 6 hashtags, 4 mentions) · 5 slide(s) online 
 **(no post: nothing cleared the bar, and there is a poll close by)** (news)
 
 > Erro: nothing cleared the bar, and there is a poll close by
-
-
-
-<details><summary>Legenda</summary>
-
-```
-
-```
-</details>
-
-Verificado: –
-
-### segunda, 28/12, 20:50 · pt-reel2 · ⏭️ pulado
-**(no reel: no story at heat 5+ with a photo in the last day)** (reel)
-
-> Erro: no story at heat 5+ with a photo in the last day
 
 
 
