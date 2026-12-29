@@ -1,6 +1,6 @@
 # HARDMAG: fila de posts
 
-Atualizado terça, 29/12, 17:47 (hora de Lisboa). Cada post é escrito, revisado pelo editor-chefe, renderizado e testado na API do Instagram até 2 dias antes do horário. No horário, só é publicado.
+Atualizado terça, 29/12, 17:59 (hora de Lisboa). Cada post é escrito, revisado pelo editor-chefe, renderizado e testado na API do Instagram até 2 dias antes do horário. No horário, só é publicado.
 
 **Prontos:** 2 · **Horários ainda sem post (próximas 24 h):** terça, 29/12, 20:54 undefined, quarta, 30/12, 08:35 Notícias PT, quarta, 30/12, 12:26 Almoço, quarta, 30/12, 15:19 Artistas, quarta, 30/12, 17:55 undefined, quarta, 30/12, 19:43 Cena, quarta, 30/12, 20:54 undefined, quarta, 30/12, 22:44 Noite
 
@@ -29,28 +29,30 @@ C: Keep it off the floor
 Verificado: caption ok (632 chars, 6 hashtags, 0 mentions) · 1 slide(s) online · story online · 1 animated stories online · website article ok · Instagram accepted the post · Instagram accepted the story · Instagram accepted the animated story
 
 ### terça, 29/12, 22:44 · Noite · ✅ pronto
-**Transtejo Soflusa adds 43 extra NYE crossings** (news)
+**Lux Frágil and Gare dance into 2027** (news)
 
-<img src="https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-12-29/2026-12-29-transtejo-soflusa-adds-43-extra-nye-crossings-1.jpg" width="260"> <img src="https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-12-29/2026-12-29-transtejo-soflusa-adds-43-extra-nye-crossings-2.jpg" width="130"> <img src="https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-12-29/2026-12-29-transtejo-soflusa-adds-43-extra-nye-crossings-3.jpg" width="130"> <img src="https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-12-29/2026-12-29-transtejo-soflusa-adds-43-extra-nye-crossings-4.jpg" width="130">
+<img src="https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-12-29/2026-12-29-lux-fragil-and-gare-dance-into-2027-1.jpg" width="260"> <img src="https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-12-29/2026-12-29-lux-fragil-and-gare-dance-into-2027-2.jpg" width="130"> <img src="https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-12-29/2026-12-29-lux-fragil-and-gare-dance-into-2027-3.jpg" width="130"> <img src="https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-12-29/2026-12-29-lux-fragil-and-gare-dance-into-2027-4.jpg" width="130">
 
 <details><summary>Legenda</summary>
 
 ```
-The metro is on strike for New Year's Eve. The ferries aren't.
+Seven hours of Reeko (@reeko_mentaldisorder), from €15: that's NYE at Gare in Porto.
 
-Transtejo Soflusa adds 43 extra crossings between the south bank and Lisbon on Thursday 31 December. Barreiro–Terreiro do Paço gets the most: 26 extra departures, 13 each way.
+Also in Porto, Ultra Naté (@ultranatemusic) is among the highlights at Alfândega do Porto, from €22.50. In Lisbon, 2manyDJs (@2manydjs) and Rui Vargas lead the NYE night at Lux Frágil (@luxfragil).
 
-Our take: With the metro on minimum services, the river is your way home: if you sleep across the Tejo, plan the boat before the first drink.
+Our take: For a proper dancefloor at midnight, Porto is the best value this year; Lux Frágil remains Lisbon's safe bet.
+
+@gareporto @maushabitos
 
 Full story → hardmag.pt (link in bio)
 
-Source and photo: NiT
+Source and photo: SAPO
 
-#lisbon #newyearseve #lisboa #nightlife #margemsul
+#nye #luxfragil #gareporto #porto #lisbon #techno
 ```
 </details>
 
-Verificado: caption ok (496 chars, 5 hashtags, 0 mentions) · 4 slide(s) online · video online · story online · 1 animated stories online · website article ok · Instagram accepted the post (with motion cover) · Instagram accepted the story · Instagram accepted the animated story
+Verificado: caption ok (543 chars, 6 hashtags, 6 mentions) · 4 slide(s) online · video online · story online · 1 animated stories online · website article ok · Instagram accepted the post (with motion cover) · Instagram accepted the story · Instagram accepted the animated story
 
 
 ## Recentes
