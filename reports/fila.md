@@ -1,8 +1,8 @@
 # HARDMAG: fila de posts
 
-Atualizado terça, 29/12, 09:05 (hora de Lisboa). Cada post é escrito, revisado pelo editor-chefe, renderizado e testado na API do Instagram até 2 dias antes do horário. No horário, só é publicado.
+Atualizado terça, 29/12, 11:48 (hora de Lisboa). Cada post é escrito, revisado pelo editor-chefe, renderizado e testado na API do Instagram até 2 dias antes do horário. No horário, só é publicado.
 
-**Prontos:** 2 · **Horários ainda sem post (próximas 24 h):** terça, 29/12, 17:37 undefined, terça, 29/12, 19:43 Cena, terça, 29/12, 20:54 undefined, terça, 29/12, 22:44 Noite, quarta, 30/12, 08:35 Notícias PT, quarta, 30/12, 12:26 Almoço, quarta, 30/12, 15:19 Artistas, quarta, 30/12, 17:55 undefined, quarta, 30/12, 19:43 Cena, quarta, 30/12, 20:54 undefined, quarta, 30/12, 22:44 Noite
+**Prontos:** 3 · **Horários ainda sem post (próximas 24 h):** terça, 29/12, 17:37 undefined, terça, 29/12, 20:54 undefined, terça, 29/12, 22:44 Noite, quarta, 30/12, 08:35 Notícias PT, quarta, 30/12, 12:26 Almoço, quarta, 30/12, 15:19 Artistas, quarta, 30/12, 17:55 undefined, quarta, 30/12, 19:43 Cena, quarta, 30/12, 20:54 undefined, quarta, 30/12, 22:44 Noite
 
 ## Próximos
 ### terça, 29/12, 12:17 · Almoço · ✅ pronto
@@ -56,6 +56,29 @@ Full story → hardmag.pt (link in bio)
 </details>
 
 Verificado: caption ok (654 chars, 6 hashtags, 4 mentions) · 5 slide(s) online · video online · story online · 1 animated stories online · website article ok · Instagram accepted the post (with motion cover) · Instagram accepted the story · Instagram accepted the animated story
+
+### terça, 29/12, 19:43 · Cena · ✅ pronto
+**AI-made tracks in a DJ set: fair game?** (poll)
+
+<img src="https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-12-29/2026-12-29-poll-ai-tracks-in-dj-sets-1.jpg" width="260">
+
+<details><summary>Legenda</summary>
+
+```
+Dom Dolla calls the rise of AI-made music on Beatport "incredibly depressing", per DJ Mag. Solomun's 'Christmas in Bed 2026' note says machines make music but can't stand beside you on a dancefloor.
+
+The case for fair game: The floor judges the groove, not the process; DJs have played machines, samples and edits for decades, never asking who made them.
+The case for keep it out: Every AI track on Beatport competes for chart space, plays and income with producers who actually stand behind their music.
+
+A: Fair game if it works
+B: Only if it's labelled
+C: Keep it off the floor
+
+#hardmag #aimusic #techno #house #djlife #beatport
+```
+</details>
+
+Verificado: caption ok (632 chars, 6 hashtags, 0 mentions) · 1 slide(s) online · story online · 1 animated stories online · website article ok · Instagram accepted the post · Instagram accepted the story · Instagram accepted the animated story
 
 
 ## Recentes
