@@ -7149,5 +7149,107 @@
     "previewAt": "2026-12-29T01:17:19.149Z",
     "board": "new",
     "refreshTried": "2026-12-29T04:06:18.470Z"
+  },
+  {
+    "key": "2026-12-29-pt-midday",
+    "day": "2026-12-29",
+    "slot": "pt-midday",
+    "at": "2026-12-29T12:17:00.000Z",
+    "status": "ready",
+    "preparedAt": "2026-12-29T04:34:56.676Z",
+    "headline": "DJ Vibe once topped Billboard's club chart",
+    "kind": "spotlight",
+    "urls": [
+      "https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-12-29/2026-12-29-dj-vibe-once-topped-billboards-club-chart-1.jpg",
+      "https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-12-29/2026-12-29-dj-vibe-once-topped-billboards-club-chart-2.jpg",
+      "https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-12-29/2026-12-29-dj-vibe-once-topped-billboards-club-chart-3.jpg",
+      "https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-12-29/2026-12-29-dj-vibe-once-topped-billboards-club-chart-4.jpg",
+      "https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-12-29/2026-12-29-dj-vibe-once-topped-billboards-club-chart-5.jpg"
+    ],
+    "videoUrl": "https://cdn.jsdelivr.net/gh/lukas0512/hardmag@media/media/2026-12-29/2026-12-29-dj-vibe-once-topped-billboards-club-chart-1.mp4",
+    "storyUrl": "https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-12-29/2026-12-29-dj-vibe-once-topped-billboards-club-chart-story.jpg",
+    "storyVideos": [
+      "https://cdn.jsdelivr.net/gh/lukas0512/hardmag@media/media/2026-12-29/2026-12-29-dj-vibe-once-topped-billboards-club-chart-story-motion.mp4"
+    ],
+    "sound": "house · 124 BPM",
+    "caption": "In 1994, DJ Vibe (@djvibeofficial) and Rui Da Silva (@ruidasilva) took a Lisbon record to No. 1 on Billboard's Club Chart.\n\nAs Underground Sound of Lisbon, their \"So Get Up\", with vocals by Ithaka Darin Pappas (@_ithaka_), came out on Tribal USA and got DJ Vibe into clubs around the world.\n\nOur take: A Portuguese record topping Billboard's club chart in 1994 still sounds unlikely, and that's exactly why it matters.\n\n@ministryofsoundclub\n\nFull story → hardmag.pt (link in bio)\n\n📸 IthakaDarinPappas, CC BY-SA 4.0, via Wikimedia Commons\n\n#djvibe #housemusic #lisbon #undergroundsoundoflisbon #portugalclubculture",
+    "handles": [
+      "djvibeofficial",
+      "ruidasilva",
+      "_ithaka_",
+      "ministryofsoundclub"
+    ],
+    "article": {
+      "slug": "2026-12-29-dj-vibe-once-topped-billboards-club-chart",
+      "kicker": "DID YOU KNOW",
+      "headline": "DJ Vibe once topped Billboard's club chart",
+      "highlight": [
+        "DJ Vibe"
+      ],
+      "standfirst": "In 1994, \"So Get Up\" by DJ Vibe and Rui Da Silva, as Underground Sound of Lisbon, hit No. 1 on Billboard's Club Chart.",
+      "body": [
+        "In 1994, \"So Get Up\" by DJ Vibe and Rui Da Silva, as Underground Sound of Lisbon, hit No. 1 on Billboard's Club Chart.",
+        "It came out on Rob Di Stefano's Tribal USA, sung by Ithaka Darin Pappas; then came Ministry of Sound (London), Pacha (Ibiza) and Vinyl (New York)."
+      ],
+      "source": "HARDMAG",
+      "sourceUrl": "https://www.instagram.com/djvibeofficial/",
+      "image": "https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-12-29/2026-12-29-dj-vibe-once-topped-billboards-club-chart-wiki.jpg",
+      "hashtags": [
+        "djvibe",
+        "housemusic",
+        "lisbon",
+        "undergroundsoundoflisbon",
+        "portugalclubculture"
+      ],
+      "issue": 185,
+      "points": [
+        {
+          "title": "Lisbon roots",
+          "text": "His father's shop was the first in Portugal to import US dance maxi-singles. Since the 80s, PlatEAU, Alcântara-Mar, Kremlin and L.U.X have been home."
+        },
+        {
+          "title": "Kaos, 1992",
+          "text": "With António Cunha and Rui Da Silva he started Kaos in 1992, the first dance music label in Portugal."
+        },
+        {
+          "title": "Gold, 11,000 copies",
+          "text": "His compilation \"Global Grooves\" Vol. 1, released in summer 2000, went gold on more than 11,000 copies sold."
+        }
+      ],
+      "beat": "pt",
+      "sound": "HOUSE",
+      "heat": 7,
+      "quality": {
+        "interest": 7,
+        "accuracy": 9,
+        "hook": 7
+      },
+      "slot": "pt-midday"
+    },
+    "posted": {
+      "id": "dyk-djvibeofficial-2026-12-29",
+      "url": "https://www.instagram.com/djvibeofficial/",
+      "title": "DJ Vibe once topped Billboard's club chart",
+      "headline": "DJ Vibe once topped Billboard's club chart",
+      "source": "HARDMAG",
+      "slug": "2026-12-29-dj-vibe-once-topped-billboards-club-chart"
+    },
+    "featured": "DJ Vibe",
+    "photoOf": "DJ Vibe (their own photo: their Wikipedia page)",
+    "release": {
+      "artist": "Underground Sound of Lisbon",
+      "title": "So Get Up"
+    },
+    "checks": [
+      "caption ok (614 chars, 5 hashtags, 4 mentions)",
+      "5 slide(s) online",
+      "video online",
+      "story online",
+      "1 animated stories online",
+      "website article ok",
+      "Instagram accepted the post (with motion cover)",
+      "Instagram accepted the story",
+      "Instagram accepted the animated story"
+    ]
   }
 ]
