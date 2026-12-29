@@ -7255,9 +7255,10 @@
     "previewMsgId": 970,
     "previewFor": "2026-12-29T15:04:35.519Z",
     "previewAt": "2026-12-29T15:05:12.222Z",
-    "board": "new",
+    "board": "posted link",
     "igMediaId": "17919682695578728",
-    "publishedAt": "2026-12-29T17:47:08.928Z"
+    "publishedAt": "2026-12-29T17:47:08.928Z",
+    "permalink": "https://www.instagram.com/reel/DhipYVvuudp/"
   },
   {
     "key": "2026-12-29-pt-night",
@@ -7358,6 +7359,9 @@
       "Instagram accepted the story",
       "Instagram accepted the animated story"
     ],
-    "replaces": 976
+    "previewMsgId": 982,
+    "previewFor": "2026-12-29T17:58:08.573Z",
+    "previewAt": "2026-12-29T17:59:47.479Z",
+    "board": "new"
   }
 ]
