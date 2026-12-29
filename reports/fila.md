@@ -1,8 +1,8 @@
 # HARDMAG: fila de posts
 
-Atualizado terça, 29/12, 04:36 (hora de Lisboa). Cada post é escrito, revisado pelo editor-chefe, renderizado e testado na API do Instagram até 2 dias antes do horário. No horário, só é publicado.
+Atualizado terça, 29/12, 07:15 (hora de Lisboa). Cada post é escrito, revisado pelo editor-chefe, renderizado e testado na API do Instagram até 2 dias antes do horário. No horário, só é publicado.
 
-**Prontos:** 2 · **Horários ainda sem post (próximas 24 h):** terça, 29/12, 14:58 Artistas, terça, 29/12, 17:37 undefined, terça, 29/12, 19:43 Cena, terça, 29/12, 20:54 undefined, terça, 29/12, 22:44 Noite, quarta, 30/12, 08:35 Notícias PT, quarta, 30/12, 12:26 Almoço, quarta, 30/12, 15:19 Artistas, quarta, 30/12, 17:55 undefined, quarta, 30/12, 19:43 Cena, quarta, 30/12, 20:54 undefined, quarta, 30/12, 22:44 Noite
+**Prontos:** 3 · **Horários ainda sem post (próximas 24 h):** terça, 29/12, 17:37 undefined, terça, 29/12, 19:43 Cena, terça, 29/12, 20:54 undefined, terça, 29/12, 22:44 Noite, quarta, 30/12, 08:35 Notícias PT, quarta, 30/12, 12:26 Almoço, quarta, 30/12, 15:19 Artistas, quarta, 30/12, 17:55 undefined, quarta, 30/12, 19:43 Cena, quarta, 30/12, 20:54 undefined, quarta, 30/12, 22:44 Noite
 
 ## Próximos
 ### terça, 29/12, 08:58 · Notícias PT · ✅ pronto
@@ -56,6 +56,32 @@ Full story → hardmag.pt (link in bio)
 </details>
 
 Verificado: caption ok (614 chars, 5 hashtags, 4 mentions) · 5 slide(s) online · video online · story online · 1 animated stories online · website article ok · Instagram accepted the post (with motion cover) · Instagram accepted the story · Instagram accepted the animated story
+
+### terça, 29/12, 14:58 · Artistas · ✅ pronto
+**Rui Da Silva owns Portugal's first UK number one** (spotlight)
+
+<img src="https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-12-29/2026-12-29-rui-da-silva-owns-portugals-first-uk-number-one-1.jpg" width="260"> <img src="https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-12-29/2026-12-29-rui-da-silva-owns-portugals-first-uk-number-one-2.jpg" width="130"> <img src="https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-12-29/2026-12-29-rui-da-silva-owns-portugals-first-uk-number-one-3.jpg" width="130"> <img src="https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-12-29/2026-12-29-rui-da-silva-owns-portugals-first-uk-number-one-4.jpg" width="130"> <img src="https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-12-29/2026-12-29-rui-da-silva-owns-portugals-first-uk-number-one-5.jpg" width="130">
+
+<details><summary>Legenda</summary>
+
+```
+The first Portuguese act ever to top the UK Singles Chart is a Lisbon house producer.
+
+Rui Da Silva (@ruidasilva) topped the UK Singles Chart with "Touch Me" (2000), made with Cassandra Fox, the first progressive house song to get there. Years before, he and DJ Vibe (@djvibeofficial) started Kaos Records, Portugal's first house and electronic label.
+
+Our take: Kaos Records gave Lisbon house its own label before the rest of the world was listening.
+
+@dannytenagliaofficial @xutos
+
+Full story → hardmag.pt (link in bio)
+
+📸 IthakaDarinPappas, CC BY-SA 4.0, via Wikimedia Commons
+
+#housemusic #progressivehouse #lisbon #portugal #ruidasilva #kaosrecords
+```
+</details>
+
+Verificado: caption ok (654 chars, 6 hashtags, 4 mentions) · 5 slide(s) online · video online · story online · 1 animated stories online · website article ok · Instagram accepted the post (with motion cover) · Instagram accepted the story · Instagram accepted the animated story
 
 
 ## Recentes
