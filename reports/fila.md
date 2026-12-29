@@ -1,36 +1,10 @@
 # HARDMAG: fila de posts
 
-Atualizado terça, 29/12, 11:48 (hora de Lisboa). Cada post é escrito, revisado pelo editor-chefe, renderizado e testado na API do Instagram até 2 dias antes do horário. No horário, só é publicado.
+Atualizado terça, 29/12, 12:28 (hora de Lisboa). Cada post é escrito, revisado pelo editor-chefe, renderizado e testado na API do Instagram até 2 dias antes do horário. No horário, só é publicado.
 
-**Prontos:** 3 · **Horários ainda sem post (próximas 24 h):** terça, 29/12, 17:37 undefined, terça, 29/12, 20:54 undefined, terça, 29/12, 22:44 Noite, quarta, 30/12, 08:35 Notícias PT, quarta, 30/12, 12:26 Almoço, quarta, 30/12, 15:19 Artistas, quarta, 30/12, 17:55 undefined, quarta, 30/12, 19:43 Cena, quarta, 30/12, 20:54 undefined, quarta, 30/12, 22:44 Noite
+**Prontos:** 2 · **Horários ainda sem post (próximas 24 h):** terça, 29/12, 17:37 undefined, terça, 29/12, 20:54 undefined, terça, 29/12, 22:44 Noite, quarta, 30/12, 08:35 Notícias PT, quarta, 30/12, 12:26 Almoço, quarta, 30/12, 15:19 Artistas, quarta, 30/12, 17:55 undefined, quarta, 30/12, 19:43 Cena, quarta, 30/12, 20:54 undefined, quarta, 30/12, 22:44 Noite
 
 ## Próximos
-### terça, 29/12, 12:17 · Almoço · ✅ pronto
-**DJ Vibe once topped Billboard's club chart** (spotlight)
-
-<img src="https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-12-29/2026-12-29-dj-vibe-once-topped-billboards-club-chart-1.jpg" width="260"> <img src="https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-12-29/2026-12-29-dj-vibe-once-topped-billboards-club-chart-2.jpg" width="130"> <img src="https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-12-29/2026-12-29-dj-vibe-once-topped-billboards-club-chart-3.jpg" width="130"> <img src="https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-12-29/2026-12-29-dj-vibe-once-topped-billboards-club-chart-4.jpg" width="130"> <img src="https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-12-29/2026-12-29-dj-vibe-once-topped-billboards-club-chart-5.jpg" width="130">
-
-<details><summary>Legenda</summary>
-
-```
-In 1994, DJ Vibe (@djvibeofficial) and Rui Da Silva (@ruidasilva) took a Lisbon record to No. 1 on Billboard's Club Chart.
-
-As Underground Sound of Lisbon, their "So Get Up", with vocals by Ithaka Darin Pappas (@_ithaka_), came out on Tribal USA and got DJ Vibe into clubs around the world.
-
-Our take: A Portuguese record topping Billboard's club chart in 1994 still sounds unlikely, and that's exactly why it matters.
-
-@ministryofsoundclub
-
-Full story → hardmag.pt (link in bio)
-
-📸 IthakaDarinPappas, CC BY-SA 4.0, via Wikimedia Commons
-
-#djvibe #housemusic #lisbon #undergroundsoundoflisbon #portugalclubculture
-```
-</details>
-
-Verificado: caption ok (614 chars, 5 hashtags, 4 mentions) · 5 slide(s) online · video online · story online · 1 animated stories online · website article ok · Instagram accepted the post (with motion cover) · Instagram accepted the story · Instagram accepted the animated story
-
 ### terça, 29/12, 14:58 · Artistas · ✅ pronto
 **Rui Da Silva owns Portugal's first UK number one** (spotlight)
 
@@ -82,6 +56,32 @@ Verificado: caption ok (632 chars, 6 hashtags, 0 mentions) · 1 slide(s) online 
 
 
 ## Recentes
+### terça, 29/12, 12:17 · Almoço · 📤 publicado
+**DJ Vibe once topped Billboard's club chart** (spotlight)
+
+<img src="https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-12-29/2026-12-29-dj-vibe-once-topped-billboards-club-chart-1.jpg" width="260"> <img src="https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-12-29/2026-12-29-dj-vibe-once-topped-billboards-club-chart-2.jpg" width="130"> <img src="https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-12-29/2026-12-29-dj-vibe-once-topped-billboards-club-chart-3.jpg" width="130"> <img src="https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-12-29/2026-12-29-dj-vibe-once-topped-billboards-club-chart-4.jpg" width="130"> <img src="https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-12-29/2026-12-29-dj-vibe-once-topped-billboards-club-chart-5.jpg" width="130">
+
+<details><summary>Legenda</summary>
+
+```
+In 1994, DJ Vibe (@djvibeofficial) and Rui Da Silva (@ruidasilva) took a Lisbon record to No. 1 on Billboard's Club Chart.
+
+As Underground Sound of Lisbon, their "So Get Up", with vocals by Ithaka Darin Pappas (@_ithaka_), came out on Tribal USA and got DJ Vibe into clubs around the world.
+
+Our take: A Portuguese record topping Billboard's club chart in 1994 still sounds unlikely, and that's exactly why it matters.
+
+@ministryofsoundclub
+
+Full story → hardmag.pt (link in bio)
+
+📸 IthakaDarinPappas, CC BY-SA 4.0, via Wikimedia Commons
+
+#djvibe #housemusic #lisbon #undergroundsoundoflisbon #portugalclubculture
+```
+</details>
+
+Verificado: caption ok (614 chars, 5 hashtags, 4 mentions) · 5 slide(s) online · video online · story online · 1 animated stories online · website article ok · Instagram accepted the post (with motion cover) · Instagram accepted the story · Instagram accepted the animated story · [ver no Instagram](https://www.instagram.com/hardmag.news/)
+
 ### terça, 29/12, 08:58 · Notícias PT · 📤 publicado
 **Buraka Som Sistema built progressive kuduro** (spotlight)
 
@@ -248,28 +248,4 @@ Tickets on Shotgun.
 </details>
 
 Verificado: caption ok (1235 chars, 6 hashtags, 17 mentions) · 7 slide(s) online · video online · story online · 5 animated stories online · website article ok · [ver no Instagram](https://www.instagram.com/hardmag.news/)
-
-### segunda, 28/12, 08:39 · Notícias PT · 📤 publicado
-**Detroit's "Techno Christmas" tells its story** (news)
-
-<img src="https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-12-28/2026-12-28-detroits-techno-christmas-tells-its-story-1.jpg" width="260"> <img src="https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-12-28/2026-12-28-detroits-techno-christmas-tells-its-story-2.jpg" width="130">
-
-<details><summary>Legenda</summary>
-
-```
-Movement Detroit, aka "Techno Christmas", told by the people who saved it.
-
-A new oral history covers the two decades since independent promoter Paxahau took over Detroit's flagship techno festival.
-
-Our take: Twenty years of one independent promoter steering a flagship techno festival is the kind of continuity Portuguese festivals rarely get.
-
-Full story → hardmag.pt (link in bio)
-
-Source and photo: @mixmag
-
-#techno #movementdetroit #detroittechno #paxahau #technofestival
-```
-</details>
-
-Verificado: caption ok (477 chars, 5 hashtags, 1 mentions) · 2 slide(s) online · story online · website article ok · Instagram accepted the post · Instagram accepted the story · [ver no Instagram](https://www.instagram.com/hardmag.news/)
 
