@@ -1,8 +1,8 @@
 # HARDMAG: fila de posts
 
-Atualizado terça, 29/12, 17:59 (hora de Lisboa). Cada post é escrito, revisado pelo editor-chefe, renderizado e testado na API do Instagram até 2 dias antes do horário. No horário, só é publicado.
+Atualizado terça, 29/12, 18:02 (hora de Lisboa). Cada post é escrito, revisado pelo editor-chefe, renderizado e testado na API do Instagram até 2 dias antes do horário. No horário, só é publicado.
 
-**Prontos:** 2 · **Horários ainda sem post (próximas 24 h):** terça, 29/12, 20:54 undefined, quarta, 30/12, 08:35 Notícias PT, quarta, 30/12, 12:26 Almoço, quarta, 30/12, 15:19 Artistas, quarta, 30/12, 17:55 undefined, quarta, 30/12, 19:43 Cena, quarta, 30/12, 20:54 undefined, quarta, 30/12, 22:44 Noite
+**Prontos:** 2 · **Horários ainda sem post (próximas 24 h):** quarta, 30/12, 08:35 Notícias PT, quarta, 30/12, 12:26 Almoço, quarta, 30/12, 15:19 Artistas, quarta, 30/12, 17:55 undefined, quarta, 30/12, 19:43 Cena, quarta, 30/12, 20:54 undefined, quarta, 30/12, 22:44 Noite
 
 ## Próximos
 ### terça, 29/12, 19:43 · Cena · ✅ pronto
@@ -56,6 +56,22 @@ Verificado: caption ok (543 chars, 6 hashtags, 6 mentions) · 4 slide(s) online 
 
 
 ## Recentes
+### terça, 29/12, 20:54 · pt-reel2 · ⏭️ pulado
+**(no reel: no story at heat 5+ with a photo in the last day)** (reel)
+
+> Erro: no story at heat 5+ with a photo in the last day
+
+
+
+<details><summary>Legenda</summary>
+
+```
+
+```
+</details>
+
+Verificado: –
+
 ### terça, 29/12, 17:37 · pt-reel · 📤 publicado
 **Padre Guilherme mixes Ave Maria into club sets** (reel)
 
@@ -219,20 +235,4 @@ Full story → hardmag.pt (link in bio)
 </details>
 
 Verificado: caption ok (716 chars, 6 hashtags, 7 mentions) · 5 slide(s) online · video online · story online · 1 animated stories online · website article ok · Instagram accepted the post (with motion cover) · Instagram accepted the story · Instagram accepted the animated story · [ver no Instagram](https://www.instagram.com/hardmag.news/)
-
-### segunda, 28/12, 17:59 · pt-reel · ⏭️ pulado
-**(no reel: no story at heat 6+ with a photo in the last day)** (reel)
-
-> Erro: no story at heat 6+ with a photo in the last day
-
-
-
-<details><summary>Legenda</summary>
-
-```
-
-```
-</details>
-
-Verificado: –
 
