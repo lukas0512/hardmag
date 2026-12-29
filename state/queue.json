@@ -7255,5 +7255,97 @@
     "previewFor": "2026-12-29T15:04:35.519Z",
     "previewAt": "2026-12-29T15:05:12.222Z",
     "board": "new"
+  },
+  {
+    "key": "2026-12-29-pt-night",
+    "day": "2026-12-29",
+    "slot": "pt-night",
+    "at": "2026-12-29T22:44:00.000Z",
+    "status": "ready",
+    "preparedAt": "2026-12-29T15:15:24.287Z",
+    "headline": "Transtejo Soflusa adds 43 extra NYE crossings",
+    "kind": "news",
+    "urls": [
+      "https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-12-29/2026-12-29-transtejo-soflusa-adds-43-extra-nye-crossings-1.jpg",
+      "https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-12-29/2026-12-29-transtejo-soflusa-adds-43-extra-nye-crossings-2.jpg",
+      "https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-12-29/2026-12-29-transtejo-soflusa-adds-43-extra-nye-crossings-3.jpg",
+      "https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-12-29/2026-12-29-transtejo-soflusa-adds-43-extra-nye-crossings-4.jpg"
+    ],
+    "videoUrl": "https://cdn.jsdelivr.net/gh/lukas0512/hardmag@media/media/2026-12-29/2026-12-29-transtejo-soflusa-adds-43-extra-nye-crossings-1.mp4",
+    "storyUrl": "https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-12-29/2026-12-29-transtejo-soflusa-adds-43-extra-nye-crossings-story.jpg",
+    "storyVideos": [
+      "https://cdn.jsdelivr.net/gh/lukas0512/hardmag@media/media/2026-12-29/2026-12-29-transtejo-soflusa-adds-43-extra-nye-crossings-story-motion.mp4"
+    ],
+    "sound": "house · 124 BPM",
+    "caption": "The metro is on strike for New Year's Eve. The ferries aren't.\n\nTranstejo Soflusa adds 43 extra crossings between the south bank and Lisbon on Thursday 31 December. Barreiro–Terreiro do Paço gets the most: 26 extra departures, 13 each way.\n\nOur take: With the metro on minimum services, the river is your way home: if you sleep across the Tejo, plan the boat before the first drink.\n\nFull story → hardmag.pt (link in bio)\n\nSource and photo: NiT\n\n#lisbon #newyearseve #lisboa #nightlife #margemsul",
+    "handles": [],
+    "article": {
+      "slug": "2026-12-29-transtejo-soflusa-adds-43-extra-nye-crossings",
+      "kicker": "NEWS",
+      "headline": "Transtejo Soflusa adds 43 extra NYE crossings",
+      "highlight": [
+        "Transtejo Soflusa"
+      ],
+      "standfirst": "Transtejo Soflusa adds 43 extra crossings on 31 December as a metro workers' strike cuts Lisbon's metro to minimum services.",
+      "body": [
+        "Getting around Lisbon on New Year's Eve is always messy. This year it looks worse: metro workers are on strike, so the metro will only run minimum services on 31 December. If you're coming from the south bank of the Tejo, you have more options. Transtejo Soflusa (TTSL) is adding 43 extra crossings.",
+        "On Thursday 31 December the boats run Saturday timetables, which differ from route to route. The extra departures go on the Barreiro, Cacilhas, Montijo and Seixal links. Barreiro to Terreiro do Paço gets the biggest boost: 26 extra departures, 13 in each direction.",
+        "Cacilhas to Cais do Sodré gets 11 extra departures: six heading into Lisbon and five back to Cacilhas. The Montijo and Seixal links to Cais do Sodré also get more departures, two and four respectively.",
+        "Two routes aren't on the reinforced list. Trafaria–Porto Brandão–Belém runs its Saturday timetable, while Porto Brandão–Trafaria–Algés keeps its weekday timetable.",
+        "Rui Rei, president of the TTSL board, said the company is reinforcing its service again after its Christmas operation. \"We want people to be able to celebrate with peace of mind, knowing they can count on TTSL to get around,\" he said, adding that moments like this show why public service matters in people's lives.",
+        "Full timetables for every route are on the TTSL website. If you're crossing into Lisbon for a party, check them before you go out, not at the pier after midnight."
+      ],
+      "source": "NiT",
+      "sourceUrl": "https://www.nit.pt/fora-de-casa/na-cidade/ligacoes-entre-margem-sul-e-lisboa-vao-ser-reforcadas",
+      "image": "https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-12-29/2026-12-29-transtejo-soflusa-adds-43-extra-nye-crossings-photo1.jpg",
+      "hashtags": [
+        "lisbon",
+        "newyearseve",
+        "lisboa",
+        "nightlife",
+        "margemsul"
+      ],
+      "issue": 189,
+      "points": [
+        {
+          "title": "Belém and Algés",
+          "text": "Trafaria–Porto Brandão–Belém runs the Saturday timetable. Porto Brandão–Trafaria–Algés keeps its weekday timetable and is not on the list of reinforced routes."
+        },
+        {
+          "title": "Rui Rei",
+          "text": "TTSL board president Rui Rei says the company is reinforcing service again after its Christmas operation, so people can celebrate with peace of mind."
+        }
+      ],
+      "beat": "pt",
+      "sound": "HOUSE",
+      "heat": 7,
+      "quality": {
+        "interest": 6,
+        "accuracy": 9,
+        "hook": 8
+      },
+      "slot": "pt-night"
+    },
+    "posted": {
+      "id": "0898b6b94b97",
+      "url": "https://www.nit.pt/fora-de-casa/na-cidade/ligacoes-entre-margem-sul-e-lisboa-vao-ser-reforcadas",
+      "title": "Ligações entre Margem Sul e Lisboa vão ser reforçadas na Passagem do Ano",
+      "headline": "Transtejo Soflusa adds 43 extra NYE crossings",
+      "source": "NiT",
+      "slug": "2026-12-29-transtejo-soflusa-adds-43-extra-nye-crossings"
+    },
+    "storyAt": "2026-12-29T12:12:48.000Z",
+    "photoOf": "the source's own photo for this story",
+    "checks": [
+      "caption ok (496 chars, 5 hashtags, 0 mentions)",
+      "4 slide(s) online",
+      "video online",
+      "story online",
+      "1 animated stories online",
+      "website article ok",
+      "Instagram accepted the post (with motion cover)",
+      "Instagram accepted the story",
+      "Instagram accepted the animated story"
+    ]
   }
 ]

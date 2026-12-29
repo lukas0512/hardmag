@@ -1,8 +1,8 @@
 # HARDMAG: fila de posts
 
-Atualizado terça, 29/12, 15:09 (hora de Lisboa). Cada post é escrito, revisado pelo editor-chefe, renderizado e testado na API do Instagram até 2 dias antes do horário. No horário, só é publicado.
+Atualizado terça, 29/12, 15:16 (hora de Lisboa). Cada post é escrito, revisado pelo editor-chefe, renderizado e testado na API do Instagram até 2 dias antes do horário. No horário, só é publicado.
 
-**Prontos:** 2 · **Horários ainda sem post (próximas 24 h):** terça, 29/12, 20:54 undefined, terça, 29/12, 22:44 Noite, quarta, 30/12, 08:35 Notícias PT, quarta, 30/12, 12:26 Almoço, quarta, 30/12, 15:19 Artistas, quarta, 30/12, 17:55 undefined, quarta, 30/12, 19:43 Cena, quarta, 30/12, 20:54 undefined, quarta, 30/12, 22:44 Noite
+**Prontos:** 3 · **Horários ainda sem post (próximas 24 h):** terça, 29/12, 20:54 undefined, quarta, 30/12, 08:35 Notícias PT, quarta, 30/12, 12:26 Almoço, quarta, 30/12, 15:19 Artistas, quarta, 30/12, 17:55 undefined, quarta, 30/12, 19:43 Cena, quarta, 30/12, 20:54 undefined, quarta, 30/12, 22:44 Noite
 
 ## Próximos
 ### terça, 29/12, 17:37 · pt-reel · ✅ pronto
@@ -55,6 +55,30 @@ C: Keep it off the floor
 </details>
 
 Verificado: caption ok (632 chars, 6 hashtags, 0 mentions) · 1 slide(s) online · story online · 1 animated stories online · website article ok · Instagram accepted the post · Instagram accepted the story · Instagram accepted the animated story
+
+### terça, 29/12, 22:44 · Noite · ✅ pronto
+**Transtejo Soflusa adds 43 extra NYE crossings** (news)
+
+<img src="https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-12-29/2026-12-29-transtejo-soflusa-adds-43-extra-nye-crossings-1.jpg" width="260"> <img src="https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-12-29/2026-12-29-transtejo-soflusa-adds-43-extra-nye-crossings-2.jpg" width="130"> <img src="https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-12-29/2026-12-29-transtejo-soflusa-adds-43-extra-nye-crossings-3.jpg" width="130"> <img src="https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-12-29/2026-12-29-transtejo-soflusa-adds-43-extra-nye-crossings-4.jpg" width="130">
+
+<details><summary>Legenda</summary>
+
+```
+The metro is on strike for New Year's Eve. The ferries aren't.
+
+Transtejo Soflusa adds 43 extra crossings between the south bank and Lisbon on Thursday 31 December. Barreiro–Terreiro do Paço gets the most: 26 extra departures, 13 each way.
+
+Our take: With the metro on minimum services, the river is your way home: if you sleep across the Tejo, plan the boat before the first drink.
+
+Full story → hardmag.pt (link in bio)
+
+Source and photo: NiT
+
+#lisbon #newyearseve #lisboa #nightlife #margemsul
+```
+</details>
+
+Verificado: caption ok (496 chars, 5 hashtags, 0 mentions) · 4 slide(s) online · video online · story online · 1 animated stories online · website article ok · Instagram accepted the post (with motion cover) · Instagram accepted the story · Instagram accepted the animated story
 
 
 ## Recentes
