@@ -1,33 +1,10 @@
 # HARDMAG: fila de posts
 
-Atualizado terça, 29/12, 18:02 (hora de Lisboa). Cada post é escrito, revisado pelo editor-chefe, renderizado e testado na API do Instagram até 2 dias antes do horário. No horário, só é publicado.
+Atualizado terça, 29/12, 19:46 (hora de Lisboa). Cada post é escrito, revisado pelo editor-chefe, renderizado e testado na API do Instagram até 2 dias antes do horário. No horário, só é publicado.
 
-**Prontos:** 2 · **Horários ainda sem post (próximas 24 h):** quarta, 30/12, 08:35 Notícias PT, quarta, 30/12, 12:26 Almoço, quarta, 30/12, 15:19 Artistas, quarta, 30/12, 17:55 undefined, quarta, 30/12, 19:43 Cena, quarta, 30/12, 20:54 undefined, quarta, 30/12, 22:44 Noite
+**Prontos:** 1 · **Horários ainda sem post (próximas 24 h):** quarta, 30/12, 08:35 Notícias PT, quarta, 30/12, 12:26 Almoço, quarta, 30/12, 15:19 Artistas, quarta, 30/12, 17:55 undefined, quarta, 30/12, 19:43 Cena, quarta, 30/12, 20:54 undefined, quarta, 30/12, 22:44 Noite
 
 ## Próximos
-### terça, 29/12, 19:43 · Cena · ✅ pronto
-**AI-made tracks in a DJ set: fair game?** (poll)
-
-<img src="https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-12-29/2026-12-29-poll-ai-tracks-in-dj-sets-1.jpg" width="260">
-
-<details><summary>Legenda</summary>
-
-```
-Dom Dolla calls the rise of AI-made music on Beatport "incredibly depressing", per DJ Mag. Solomun's 'Christmas in Bed 2026' note says machines make music but can't stand beside you on a dancefloor.
-
-The case for fair game: The floor judges the groove, not the process; DJs have played machines, samples and edits for decades, never asking who made them.
-The case for keep it out: Every AI track on Beatport competes for chart space, plays and income with producers who actually stand behind their music.
-
-A: Fair game if it works
-B: Only if it's labelled
-C: Keep it off the floor
-
-#hardmag #aimusic #techno #house #djlife #beatport
-```
-</details>
-
-Verificado: caption ok (632 chars, 6 hashtags, 0 mentions) · 1 slide(s) online · story online · 1 animated stories online · website article ok · Instagram accepted the post · Instagram accepted the story · Instagram accepted the animated story
-
 ### terça, 29/12, 22:44 · Noite · ✅ pronto
 **Lux Frágil and Gare dance into 2027** (news)
 
@@ -71,6 +48,29 @@ Verificado: caption ok (543 chars, 6 hashtags, 6 mentions) · 4 slide(s) online 
 </details>
 
 Verificado: –
+
+### terça, 29/12, 19:43 · Cena · 📤 publicado
+**AI-made tracks in a DJ set: fair game?** (poll)
+
+<img src="https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-12-29/2026-12-29-poll-ai-tracks-in-dj-sets-1.jpg" width="260">
+
+<details><summary>Legenda</summary>
+
+```
+Dom Dolla calls the rise of AI-made music on Beatport "incredibly depressing", per DJ Mag. Solomun's 'Christmas in Bed 2026' note says machines make music but can't stand beside you on a dancefloor.
+
+The case for fair game: The floor judges the groove, not the process; DJs have played machines, samples and edits for decades, never asking who made them.
+The case for keep it out: Every AI track on Beatport competes for chart space, plays and income with producers who actually stand behind their music.
+
+A: Fair game if it works
+B: Only if it's labelled
+C: Keep it off the floor
+
+#hardmag #aimusic #techno #house #djlife #beatport
+```
+</details>
+
+Verificado: caption ok (632 chars, 6 hashtags, 0 mentions) · 1 slide(s) online · story online · 1 animated stories online · website article ok · Instagram accepted the post · Instagram accepted the story · Instagram accepted the animated story · [ver no Instagram](https://www.instagram.com/hardmag.news/)
 
 ### terça, 29/12, 17:37 · pt-reel · 📤 publicado
 **Padre Guilherme mixes Ave Maria into club sets** (reel)
@@ -209,30 +209,4 @@ Verificado: –
 </details>
 
 Verificado: –
-
-### segunda, 28/12, 19:49 · Cena · 📤 publicado
-**Padre Guilherme mixes Ave Maria into club sets** (spotlight)
-
-<img src="https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-12-28/2026-12-28-padre-guilherme-mixes-ave-maria-into-club-sets-1.jpg" width="260"> <img src="https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-12-28/2026-12-28-padre-guilherme-mixes-ave-maria-into-club-sets-2.jpg" width="130"> <img src="https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-12-28/2026-12-28-padre-guilherme-mixes-ave-maria-into-club-sets-3.jpg" width="130"> <img src="https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-12-28/2026-12-28-padre-guilherme-mixes-ave-maria-into-club-sets-4.jpg" width="130"> <img src="https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-12-28/2026-12-28-padre-guilherme-mixes-ave-maria-into-club-sets-5.jpg" width="130">
-
-<details><summary>Legenda</summary>
-
-```
-Padre Guilherme (@padre.guilherme), a Catholic priest since 1999, is now number 79 in DJ Mag's (@djmagofficial) Top 100.
-
-The DJ priest from Guimarães has gone viral twice: with an early-morning World Youth Day set in Lisbon in 2023, and with a 2025 set in Košice, Slovakia, that featured Pope Leo XIV (@pontifex).
-
-Our take: Whatever you believe, a Braga parish priest in DJ Mag's Top 100 is the most unlikely Portuguese success story in club music.
-
-@karetus @luxaeternarecords @untoldfestival @medusa_festival
-
-Full story → hardmag.pt (link in bio)
-
-📸 Nuță Lucian from Cluj-Napoca, Romania, CC BY-SA 4.0, via Wikimedia Commons
-
-#padreguilherme #djpriest #electronicmusic #portugal #djmagtop100 #luxaeternarecords
-```
-</details>
-
-Verificado: caption ok (716 chars, 6 hashtags, 7 mentions) · 5 slide(s) online · video online · story online · 1 animated stories online · website article ok · Instagram accepted the post (with motion cover) · Instagram accepted the story · Instagram accepted the animated story · [ver no Instagram](https://www.instagram.com/hardmag.news/)
 

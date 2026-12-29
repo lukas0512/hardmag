@@ -7091,7 +7091,7 @@
     "day": "2026-12-29",
     "slot": "pt-scene",
     "at": "2026-12-29T19:43:00.000Z",
-    "status": "ready",
+    "status": "posted",
     "preparedAt": "2026-12-29T11:47:35.231Z",
     "headline": "AI-made tracks in a DJ set: fair game?",
     "kind": "poll",
@@ -7155,7 +7155,9 @@
     "previewMsgId": 968,
     "previewFor": "2026-12-29T11:47:35.231Z",
     "previewAt": "2026-12-29T11:49:00.817Z",
-    "board": "new"
+    "board": "new",
+    "igMediaId": "18115115012247721",
+    "publishedAt": "2026-12-29T19:45:37.161Z"
   },
   {
     "key": "2026-12-29-pt-reel",
