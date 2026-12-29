@@ -6982,7 +6982,7 @@
     "day": "2026-12-29",
     "slot": "pt-artists",
     "at": "2026-12-29T14:58:00.000Z",
-    "status": "ready",
+    "status": "posted",
     "preparedAt": "2026-12-29T07:13:26.603Z",
     "headline": "Rui Da Silva owns Portugal's first UK number one",
     "kind": "spotlight",
@@ -7081,7 +7081,9 @@
     "previewMsgId": 965,
     "previewFor": "2026-12-29T07:13:26.603Z",
     "previewAt": "2026-12-29T07:16:29.788Z",
-    "board": "new"
+    "board": "new",
+    "igMediaId": "18136025203828077",
+    "publishedAt": "2026-12-29T15:08:26.740Z"
   },
   {
     "key": "2026-12-29-pt-scene",
