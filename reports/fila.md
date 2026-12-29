@@ -1,38 +1,10 @@
 # HARDMAG: fila de posts
 
-Atualizado terça, 29/12, 15:16 (hora de Lisboa). Cada post é escrito, revisado pelo editor-chefe, renderizado e testado na API do Instagram até 2 dias antes do horário. No horário, só é publicado.
+Atualizado terça, 29/12, 17:47 (hora de Lisboa). Cada post é escrito, revisado pelo editor-chefe, renderizado e testado na API do Instagram até 2 dias antes do horário. No horário, só é publicado.
 
-**Prontos:** 3 · **Horários ainda sem post (próximas 24 h):** terça, 29/12, 20:54 undefined, quarta, 30/12, 08:35 Notícias PT, quarta, 30/12, 12:26 Almoço, quarta, 30/12, 15:19 Artistas, quarta, 30/12, 17:55 undefined, quarta, 30/12, 19:43 Cena, quarta, 30/12, 20:54 undefined, quarta, 30/12, 22:44 Noite
+**Prontos:** 2 · **Horários ainda sem post (próximas 24 h):** terça, 29/12, 20:54 undefined, quarta, 30/12, 08:35 Notícias PT, quarta, 30/12, 12:26 Almoço, quarta, 30/12, 15:19 Artistas, quarta, 30/12, 17:55 undefined, quarta, 30/12, 19:43 Cena, quarta, 30/12, 20:54 undefined, quarta, 30/12, 22:44 Noite
 
 ## Próximos
-### terça, 29/12, 17:37 · pt-reel · ✅ pronto
-**Padre Guilherme mixes Ave Maria into club sets** (reel)
-
-<img src="https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-12-29/2026-12-28-padre-guilherme-mixes-ave-maria-into-club-sets-reel.jpg" width="260">
-
-<details><summary>Legenda</summary>
-
-```
-The story in 30 seconds, sound on.
-
-Padre Guilherme (@padre.guilherme), a Catholic priest since 1999, is now number 79 in DJ Mag's (@djmagofficial) Top 100.
-
-The DJ priest from Guimarães has gone viral twice: with an early-morning World Youth Day set in Lisbon in 2023, and with a 2025 set in Košice, Slovakia, that featured Pope Leo XIV (@pontifex).
-
-Our take: Whatever you believe, a Braga parish priest in DJ Mag's Top 100 is the most unlikely Portuguese success story in club music.
-
-@karetus @luxaeternarecords @untoldfestival @medusa_festival
-
-Full story → hardmag.pt (link in bio)
-
-📸 Nuță Lucian from Cluj-Napoca, Romania, CC BY-SA 4.0, via Wikimedia Commons
-
-#padreguilherme #djpriest #electronicmusic #portugal #djmagtop100 #luxaeternarecords
-```
-</details>
-
-Verificado: reel online (11.0 MB), cover online, caption ok (752 chars) · narration: 5 lines · Instagram accepted the reel
-
 ### terça, 29/12, 19:43 · Cena · ✅ pronto
 **AI-made tracks in a DJ set: fair game?** (poll)
 
@@ -82,6 +54,34 @@ Verificado: caption ok (496 chars, 5 hashtags, 0 mentions) · 4 slide(s) online 
 
 
 ## Recentes
+### terça, 29/12, 17:37 · pt-reel · 📤 publicado
+**Padre Guilherme mixes Ave Maria into club sets** (reel)
+
+<img src="https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-12-29/2026-12-28-padre-guilherme-mixes-ave-maria-into-club-sets-reel.jpg" width="260">
+
+<details><summary>Legenda</summary>
+
+```
+The story in 30 seconds, sound on.
+
+Padre Guilherme (@padre.guilherme), a Catholic priest since 1999, is now number 79 in DJ Mag's (@djmagofficial) Top 100.
+
+The DJ priest from Guimarães has gone viral twice: with an early-morning World Youth Day set in Lisbon in 2023, and with a 2025 set in Košice, Slovakia, that featured Pope Leo XIV (@pontifex).
+
+Our take: Whatever you believe, a Braga parish priest in DJ Mag's Top 100 is the most unlikely Portuguese success story in club music.
+
+@karetus @luxaeternarecords @untoldfestival @medusa_festival
+
+Full story → hardmag.pt (link in bio)
+
+📸 Nuță Lucian from Cluj-Napoca, Romania, CC BY-SA 4.0, via Wikimedia Commons
+
+#padreguilherme #djpriest #electronicmusic #portugal #djmagtop100 #luxaeternarecords
+```
+</details>
+
+Verificado: reel online (11.0 MB), cover online, caption ok (752 chars) · narration: 5 lines · Instagram accepted the reel · [ver no Instagram](https://www.instagram.com/hardmag.news/)
+
 ### terça, 29/12, 14:58 · Artistas · 📤 publicado
 **Rui Da Silva owns Portugal's first UK number one** (spotlight)
 
@@ -222,22 +222,6 @@ Verificado: caption ok (716 chars, 6 hashtags, 7 mentions) · 5 slide(s) online 
 **(no reel: no story at heat 6+ with a photo in the last day)** (reel)
 
 > Erro: no story at heat 6+ with a photo in the last day
-
-
-
-<details><summary>Legenda</summary>
-
-```
-
-```
-</details>
-
-Verificado: –
-
-### segunda, 28/12, 15:19 · Artistas · ⏭️ pulado
-**(no post: nothing cleared the bar, and today already has a poll)** (news)
-
-> Erro: nothing cleared the bar, and today already has a poll
 
 
 
