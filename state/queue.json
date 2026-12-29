@@ -1,99 +1,5 @@
 [
   {
-    "key": "2026-12-15-pt-artists",
-    "day": "2026-12-15",
-    "slot": "pt-artists",
-    "at": "2026-12-15T14:53:00.000Z",
-    "status": "posted",
-    "preparedAt": "2026-12-15T08:42:03.678Z",
-    "headline": "Pepper spray cuts Peggy Gou's Zurich set short",
-    "kind": "news",
-    "urls": [
-      "https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-12-15/2026-12-15-pepper-spray-cuts-peggy-gous-zurich-set-short-1.jpg",
-      "https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-12-15/2026-12-15-pepper-spray-cuts-peggy-gous-zurich-set-short-2.jpg",
-      "https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-12-15/2026-12-15-pepper-spray-cuts-peggy-gous-zurich-set-short-3.jpg",
-      "https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-12-15/2026-12-15-pepper-spray-cuts-peggy-gous-zurich-set-short-4.jpg"
-    ],
-    "videoUrl": "https://cdn.jsdelivr.net/gh/lukas0512/hardmag@media/media/2026-12-15/2026-12-15-pepper-spray-cuts-peggy-gous-zurich-set-short-1.mp4",
-    "storyUrl": "https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-12-15/2026-12-15-pepper-spray-cuts-peggy-gous-zurich-set-short-story.jpg",
-    "caption": "Gold chains are now banned at a 5,000-capacity club night in Zurich.\n\n@peggygou_'s set at Warehouse in Zurich-Altstetten ended after about 80 minutes on 12 December when pepper spray was released on the dancefloor, and guests say chains were torn from their necks. It's the venue's fourth reported pepper-spray attack since mid-November.\n\nOur take: Big rooms need security that stops this kind of thing, because banning what people wear just pushes the risk onto the crowd.\n\n@charlottedewittemusic\n\nFull story → hardmag.pt (link in bio)\n\nSource: Techno Airlines\n📸 DAVIDE GUIDONE, Public domain, via Wikimedia Commons\n\n#peggygou #zurich #clubsafety #nightlife #ravers",
-    "handles": [
-      "peggygou_",
-      "charlottedewittemusic"
-    ],
-    "article": {
-      "slug": "2026-12-15-pepper-spray-cuts-peggy-gous-zurich-set-short",
-      "kicker": "NEWS",
-      "headline": "Pepper spray cuts Peggy Gou's Zurich set short",
-      "highlight": [
-        "Peggy Gou's"
-      ],
-      "standfirst": "Peggy Gou's 12 December headline set at Zurich's Warehouse ended after about 80 minutes when pepper spray was released on the dancefloor.",
-      "body": [
-        "Peggy Gou's headline set at Warehouse in Zurich ended early on 12 December. About 80 minutes in, pepper spray was released on the dancefloor, and guests said gold chains were torn from their necks.",
-        "Warehouse is a pop-up venue in Zurich-Altstetten that holds about 5,000 people. The Peggy Gou night was the fourth publicly reported pepper-spray attack there since mid-November. Earlier incidents happened at nights with HUGEL and Charlotte de Witte.",
-        "The organisers have filed a criminal complaint. They have also banned gold chains for the venue's closing party on 19 December, so anyone heading to the last night should leave the jewellery at home.",
-        "Zurich police said nobody reported the incident to them that night. That stands out: a headline set was stopped in front of a room that size, guests described chains being torn from their necks, and still nobody went to the police on the night.",
-        "Four reported attacks at one venue in about a month is the number to remember. So far the response has two parts: a criminal complaint from the organisers, and a rule telling the crowd what not to wear. The second part moves some of the burden from the door to the dancefloor."
-      ],
-      "source": "Techno Airlines",
-      "sourceUrl": "https://www.technoairlines.com/blog/peggy-gou-warehouse-zurich-pepper-spray-set-cut-short",
-      "image": "https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-12-15/2026-12-15-pepper-spray-cuts-peggy-gous-zurich-set-short-wiki.jpg",
-      "hashtags": [
-        "peggygou",
-        "zurich",
-        "clubsafety",
-        "nightlife",
-        "ravers"
-      ],
-      "issue": 114,
-      "points": [
-        {
-          "title": "Earlier targets",
-          "text": "Earlier attacks hit nights with HUGEL and Charlotte de Witte at the Zurich-Altstetten venue."
-        },
-        {
-          "title": "Police account",
-          "text": "Zurich police say nobody reported the incident to them that night."
-        }
-      ],
-      "beat": "club",
-      "heat": 7,
-      "quality": {
-        "interest": 7,
-        "accuracy": 9,
-        "hook": 7
-      },
-      "slot": "pt-artists"
-    },
-    "posted": {
-      "id": "856f631b0253",
-      "url": "https://www.technoairlines.com/blog/peggy-gou-warehouse-zurich-pepper-spray-set-cut-short",
-      "title": "Peggy Gou's Zurich Set Cut Short by Pepper Spray as Warehouse Bans Gold Chains",
-      "headline": "Pepper spray cuts Peggy Gou's Zurich set short",
-      "source": "Techno Airlines",
-      "slug": "2026-12-15-pepper-spray-cuts-peggy-gous-zurich-set-short"
-    },
-    "storyAt": "2026-12-14T15:53:09.000Z",
-    "checks": [
-      "caption ok (667 chars, 5 hashtags, 2 mentions)",
-      "4 slide(s) online",
-      "video online",
-      "story online",
-      "website article ok",
-      "Instagram accepted the post (with motion cover)",
-      "Instagram accepted the story"
-    ],
-    "previewMsgId": 621,
-    "previewFor": "2026-12-15T08:42:03.678Z",
-    "previewAt": "2026-12-15T08:43:18.186Z",
-    "board": "posted link",
-    "refreshTried": "2026-12-15T09:57:58.085Z",
-    "igMediaId": "18589364266072231",
-    "publishedAt": "2026-12-15T14:58:48.858Z",
-    "permalink": "https://www.instagram.com/p/Dg-TC03jr4e/"
-  },
-  {
     "key": "2026-12-15-pt-scene",
     "day": "2026-12-15",
     "slot": "pt-scene",
@@ -7246,6 +7152,106 @@
     "previewMsgId": 968,
     "previewFor": "2026-12-29T11:47:35.231Z",
     "previewAt": "2026-12-29T11:49:00.817Z",
+    "board": "new"
+  },
+  {
+    "key": "2026-12-29-pt-reel",
+    "day": "2026-12-29",
+    "slot": "pt-reel",
+    "at": "2026-12-29T17:37:00.000Z",
+    "status": "ready",
+    "preparedAt": "2026-12-29T15:04:35.519Z",
+    "headline": "Padre Guilherme mixes Ave Maria into club sets",
+    "kind": "reel",
+    "urls": [
+      "https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-12-29/2026-12-28-padre-guilherme-mixes-ave-maria-into-club-sets-reel.jpg"
+    ],
+    "videoUrl": "https://cdn.jsdelivr.net/gh/lukas0512/hardmag@media/media/2026-12-29/2026-12-28-padre-guilherme-mixes-ave-maria-into-club-sets-reel.mp4",
+    "caption": "The story in 30 seconds, sound on.\n\nPadre Guilherme (@padre.guilherme), a Catholic priest since 1999, is now number 79 in DJ Mag's (@djmagofficial) Top 100.\n\nThe DJ priest from Guimarães has gone viral twice: with an early-morning World Youth Day set in Lisbon in 2023, and with a 2025 set in Košice, Slovakia, that featured Pope Leo XIV (@pontifex).\n\nOur take: Whatever you believe, a Braga parish priest in DJ Mag's Top 100 is the most unlikely Portuguese success story in club music.\n\n@karetus @luxaeternarecords @untoldfestival @medusa_festival\n\nFull story → hardmag.pt (link in bio)\n\n📸 Nuță Lucian from Cluj-Napoca, Romania, CC BY-SA 4.0, via Wikimedia Commons\n\n#padreguilherme #djpriest #electronicmusic #portugal #djmagtop100 #luxaeternarecords",
+    "handles": [
+      "padre.guilherme",
+      "karetus",
+      "luxaeternarecords",
+      "untoldfestival",
+      "medusa_festival",
+      "djmagofficial",
+      "pontifex"
+    ],
+    "article": {
+      "slug": "2026-12-28-padre-guilherme-mixes-ave-maria-into-club-sets",
+      "kicker": "ARTIST SPOTLIGHT",
+      "headline": "Padre Guilherme mixes Ave Maria into club sets",
+      "highlight": [
+        "Padre Guilherme"
+      ],
+      "standfirst": "Portugal's DJ priest Padre Guilherme, who began DJing on a 2010 army tour of Afghanistan, hit number 79 in DJ Mag's Top 100.",
+      "body": [
+        "Guilherme Peixoto, known behind the decks as Padre Guilherme, is the Catholic priest from Guimarães who entered DJ Mag's Top 100 DJs at number 79 in October 2026. He got there from parish fundraisers in northern Portugal, by way of two viral sets and festival stages abroad.",
+        "He has been a priest since 1999. He served as a Portuguese Army chaplain on tours to Kosovo and Afghanistan, and as parish priest in Laundos and Amorim, in the Archdiocese of Braga. He began DJing in Afghanistan in 2010, while organising social events for soldiers. Back home he took DJ classes and ran club nights to raise money for his church in Laundos.",
+        "During the pandemic he streamed weekly sets mixing electronic dance music with religious and folk music, and became known as the 'DJ Priest'. In 2023 his early-morning outdoor set at World Youth Day in Lisbon went viral. In November 2025 it happened again: Pope Leo XIV appeared at his set outside the Cathedral of St. Elizabeth in Košice, Slovakia, marking Archbishop Bernard Bober's 75th birthday.",
+        "Under his beats you'll hear church bells, Ave Maria and excerpts from papal encyclicals such as Pope Francis' Laudato si' and Fratelli Tutti. He has played beneath the Christ the Redeemer statue in Rio de Janeiro, at Medusa Festival in Spain and Zamna in Chile, and in August 2026 on the main stage of Romania's UNTOLD Festival.",
+        "He has released several tracks on his own label, Lux Aeterna Records. His catalogue includes 'Ave Maria' with Karetus (2022), the Povoa Bendita EP (2023), Selfish Love II (2024), a remix of a Pedro Cazanova song, and two 2025 EPs: Veneremur Et Adoremus with Ebmath, and Integral Ecology."
+      ],
+      "source": "HARDMAG",
+      "sourceUrl": "https://www.instagram.com/padre.guilherme/",
+      "image": "https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-12-28/2026-12-28-padre-guilherme-mixes-ave-maria-into-club-sets-wiki.jpg",
+      "hashtags": [
+        "padreguilherme",
+        "djpriest",
+        "electronicmusic",
+        "portugal",
+        "djmagtop100",
+        "luxaeternarecords"
+      ],
+      "issue": 183,
+      "points": [
+        {
+          "title": "Pope Leo XIV, Košice",
+          "text": "In November 2025 his set outside the Cathedral of St. Elizabeth in Košice, Slovakia, marking Archbishop Bernard Bober's 75th birthday, featured Pope Leo XIV and went viral."
+        },
+        {
+          "title": "Laundos fundraisers",
+          "text": "Back home he took DJ classes and ran club nights to raise funds for his parish church in Laundos, in the Archdiocese of Braga."
+        },
+        {
+          "title": "Untold main stage, 2026",
+          "text": "In August 2026 he played the main stage at Romania's UNTOLD Festival, after earlier sets at Medusa Festival in Spain and Zamna in Chile."
+        }
+      ],
+      "beat": "pt",
+      "heat": 7,
+      "quality": {
+        "interest": 8,
+        "accuracy": 9,
+        "hook": 7
+      },
+      "slot": "pt-reel"
+    },
+    "posted": {
+      "id": "reel-2026-12-28-padre-guilherme-mixes-ave-maria-into-club-sets",
+      "url": "https://www.instagram.com/padre.guilherme/",
+      "title": "Padre Guilherme mixes Ave Maria into club sets",
+      "headline": "Padre Guilherme mixes Ave Maria into club sets",
+      "source": "HARDMAG",
+      "slug": "2026-12-28-padre-guilherme-mixes-ave-maria-into-club-sets"
+    },
+    "checks": [
+      "reel online (11.0 MB), cover online, caption ok (752 chars)",
+      "narration: 5 lines",
+      "Instagram accepted the reel"
+    ],
+    "photoOf": "Padre Guilherme (their own photo: their Wikipedia page)",
+    "spoken": [
+      "A parish priest from Braga's archdiocese is now number seventy-nine in D J Mag's Top Hundred D Jays.",
+      "Padre Guilherme first DJed for soldiers in Afghanistan, then ran club nights funding his Laundos church.",
+      "Pope Leo the Fourteenth turned up at his set in Košice, Slovakia, and it went viral.",
+      "After playing Romania's UNTOLD main stage in August, he entered the Top Hundred that October.",
+      "Whatever you believe, no Portuguese club story is more unlikely than this."
+    ],
+    "plainVoice": true,
+    "previewMsgId": 970,
+    "previewFor": "2026-12-29T15:04:35.519Z",
+    "previewAt": "2026-12-29T15:05:12.222Z",
     "board": "new"
   }
 ]
