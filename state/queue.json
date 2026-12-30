@@ -7404,5 +7404,106 @@
     "previewAt": "2026-12-30T01:02:07.642Z",
     "board": "new",
     "refreshTried": "2026-12-30T03:45:58.083Z"
+  },
+  {
+    "key": "2026-12-30-pt-midday",
+    "day": "2026-12-30",
+    "slot": "pt-midday",
+    "at": "2026-12-30T12:26:00.000Z",
+    "status": "ready",
+    "preparedAt": "2026-12-30T04:54:06.283Z",
+    "headline": "Louie Vega's uncle is salsa singer Héctor Lavoe",
+    "kind": "spotlight",
+    "urls": [
+      "https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-12-30/2026-12-30-louie-vegas-uncle-is-salsa-singer-hector-lavoe-1.jpg",
+      "https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-12-30/2026-12-30-louie-vegas-uncle-is-salsa-singer-hector-lavoe-2.jpg",
+      "https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-12-30/2026-12-30-louie-vegas-uncle-is-salsa-singer-hector-lavoe-3.jpg",
+      "https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-12-30/2026-12-30-louie-vegas-uncle-is-salsa-singer-hector-lavoe-4.jpg",
+      "https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-12-30/2026-12-30-louie-vegas-uncle-is-salsa-singer-hector-lavoe-5.jpg"
+    ],
+    "videoUrl": "https://cdn.jsdelivr.net/gh/lukas0512/hardmag@media/media/2026-12-30/2026-12-30-louie-vegas-uncle-is-salsa-singer-hector-lavoe-1.mp4",
+    "storyUrl": "https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-12-30/2026-12-30-louie-vegas-uncle-is-salsa-singer-hector-lavoe-story.jpg",
+    "storyVideos": [
+      "https://cdn.jsdelivr.net/gh/lukas0512/hardmag@media/media/2026-12-30/2026-12-30-louie-vegas-uncle-is-salsa-singer-hector-lavoe-story-motion.mp4"
+    ],
+    "sound": "house · 124 BPM",
+    "caption": "Louie Vega (@louievega) of Masters At Work has salsa royalty in the family.\n\nHis uncle was Héctor Lavoe, singer of the Fania All-Stars. Traxsource named Louie its number 1 artist of 2021.\n\nOur take: The Latin pulse in Louie Vega's house music is inheritance, not a trend.\n\n@djkennydope @djtoddterry @erickmorillo @marcanthony @erasureinfo\n\nFull story → hardmag.pt (link in bio)\n\n📸 Marc Antomattei, CC BY-SA 3.0, via Wikimedia Commons\n\n#louievega #mastersatwork #housemusic #hectorlavoe #salsa",
+    "handles": [
+      "louievega",
+      "djkennydope",
+      "djtoddterry",
+      "erickmorillo",
+      "marcanthony",
+      "erasureinfo"
+    ],
+    "article": {
+      "slug": "2026-12-30-louie-vegas-uncle-is-salsa-singer-hector-lavoe",
+      "kicker": "DID YOU KNOW",
+      "headline": "Louie Vega's uncle is salsa singer Héctor Lavoe",
+      "highlight": [
+        "Héctor Lavoe"
+      ],
+      "standfirst": "Louie Vega, one half of Masters At Work, comes from a musical family: Héctor Lavoe sang with the Fania All-Stars.",
+      "body": [
+        "Louie Vega, one half of Masters At Work, comes from a musical family: Héctor Lavoe sang with the Fania All-Stars.",
+        "His father, Luis F. Vega Sr.., was a jazz saxophonist. Partner Kenny \"Dope\" Gonzalez's father, Hector Torres, also performs salsa.",
+        "Spinning at 13, he took his first residency at the Bronx's Devil's Nest before moving on to Manhattan clubs like the Palladium."
+      ],
+      "source": "HARDMAG",
+      "sourceUrl": "https://www.instagram.com/louievega/",
+      "image": "https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-12-30/2026-12-30-louie-vegas-uncle-is-salsa-singer-hector-lavoe-wiki.jpg",
+      "hashtags": [
+        "louievega",
+        "mastersatwork",
+        "housemusic",
+        "hectorlavoe",
+        "salsa"
+      ],
+      "issue": 191,
+      "points": [
+        {
+          "title": "Erasure, 1987",
+          "text": "In 1987 he remixed Erasure. His mixes of \"Victim of Love\" and \"Hideaway\" are on their remix album The Two Ring Circus."
+        },
+        {
+          "title": "Aliases",
+          "text": "In 1989 he and Todd Terry released \"There's a Bat in my House\" as Caped Crusaders. In 1995 he made \"Reach\" as Lil Mo Yin Yang with Erick Morillo."
+        },
+        {
+          "title": "Marc Anthony, 1991",
+          "text": "His 1991 single \"Ride on the Rhythm\" featured Marc Anthony."
+        }
+      ],
+      "beat": "club",
+      "sound": "HOUSE",
+      "heat": 7,
+      "quality": {
+        "interest": 6,
+        "accuracy": 9,
+        "hook": 6
+      },
+      "slot": "pt-midday"
+    },
+    "posted": {
+      "id": "dyk-louievega-2026-12-30",
+      "url": "https://www.instagram.com/louievega/",
+      "title": "Louie Vega's uncle is salsa singer Héctor Lavoe",
+      "headline": "Louie Vega's uncle is salsa singer Héctor Lavoe",
+      "source": "HARDMAG",
+      "slug": "2026-12-30-louie-vegas-uncle-is-salsa-singer-hector-lavoe"
+    },
+    "featured": "Louie Vega",
+    "photoOf": "Louie Vega (their own photo: their Wikipedia page)",
+    "checks": [
+      "caption ok (493 chars, 5 hashtags, 6 mentions)",
+      "5 slide(s) online",
+      "video online",
+      "story online",
+      "1 animated stories online",
+      "website article ok",
+      "Instagram accepted the post (with motion cover)",
+      "Instagram accepted the story",
+      "Instagram accepted the animated story"
+    ]
   }
 ]

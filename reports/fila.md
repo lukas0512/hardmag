@@ -1,8 +1,8 @@
 # HARDMAG: fila de posts
 
-Atualizado quarta, 30/12, 01:01 (hora de Lisboa). Cada post é escrito, revisado pelo editor-chefe, renderizado e testado na API do Instagram até 2 dias antes do horário. No horário, só é publicado.
+Atualizado quarta, 30/12, 04:56 (hora de Lisboa). Cada post é escrito, revisado pelo editor-chefe, renderizado e testado na API do Instagram até 2 dias antes do horário. No horário, só é publicado.
 
-**Prontos:** 1 · **Horários ainda sem post (próximas 24 h):** quarta, 30/12, 12:26 Almoço, quarta, 30/12, 15:19 Artistas, quarta, 30/12, 17:55 undefined, quarta, 30/12, 19:43 Cena, quarta, 30/12, 20:54 undefined, quarta, 30/12, 22:44 Noite, quinta, 31/12, 08:54 Notícias PT, quinta, 31/12, 12:33 Almoço, quinta, 31/12, 14:58 Artistas, quinta, 31/12, 17:33 undefined, quinta, 31/12, 19:37 Cena, quinta, 31/12, 20:48 undefined, quinta, 31/12, 22:38 Noite
+**Prontos:** 2 · **Horários ainda sem post (próximas 24 h):** quarta, 30/12, 15:19 Artistas, quarta, 30/12, 17:55 undefined, quarta, 30/12, 19:43 Cena, quarta, 30/12, 20:54 undefined, quarta, 30/12, 22:44 Noite, quinta, 31/12, 08:54 Notícias PT, quinta, 31/12, 12:33 Almoço, quinta, 31/12, 14:58 Artistas, quinta, 31/12, 17:33 undefined, quinta, 31/12, 19:37 Cena, quinta, 31/12, 20:48 undefined, quinta, 31/12, 22:38 Noite
 
 ## Próximos
 ### quarta, 30/12, 08:35 · Notícias PT · ✅ pronto
@@ -30,6 +30,32 @@ Source and photo: Diário de Notícias
 </details>
 
 Verificado: caption ok (604 chars, 6 hashtags, 6 mentions) · 4 slide(s) online · video online · story online · 1 animated stories online · website article ok · Instagram accepted the post (with motion cover) · Instagram accepted the story · Instagram accepted the animated story
+
+### quarta, 30/12, 12:26 · Almoço · ✅ pronto
+**Louie Vega's uncle is salsa singer Héctor Lavoe** (spotlight)
+
+<img src="https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-12-30/2026-12-30-louie-vegas-uncle-is-salsa-singer-hector-lavoe-1.jpg" width="260"> <img src="https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-12-30/2026-12-30-louie-vegas-uncle-is-salsa-singer-hector-lavoe-2.jpg" width="130"> <img src="https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-12-30/2026-12-30-louie-vegas-uncle-is-salsa-singer-hector-lavoe-3.jpg" width="130"> <img src="https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-12-30/2026-12-30-louie-vegas-uncle-is-salsa-singer-hector-lavoe-4.jpg" width="130"> <img src="https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-12-30/2026-12-30-louie-vegas-uncle-is-salsa-singer-hector-lavoe-5.jpg" width="130">
+
+<details><summary>Legenda</summary>
+
+```
+Louie Vega (@louievega) of Masters At Work has salsa royalty in the family.
+
+His uncle was Héctor Lavoe, singer of the Fania All-Stars. Traxsource named Louie its number 1 artist of 2021.
+
+Our take: The Latin pulse in Louie Vega's house music is inheritance, not a trend.
+
+@djkennydope @djtoddterry @erickmorillo @marcanthony @erasureinfo
+
+Full story → hardmag.pt (link in bio)
+
+📸 Marc Antomattei, CC BY-SA 3.0, via Wikimedia Commons
+
+#louievega #mastersatwork #housemusic #hectorlavoe #salsa
+```
+</details>
+
+Verificado: caption ok (493 chars, 5 hashtags, 6 mentions) · 5 slide(s) online · video online · story online · 1 animated stories online · website article ok · Instagram accepted the post (with motion cover) · Instagram accepted the story · Instagram accepted the animated story
 
 
 ## Recentes
