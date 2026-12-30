@@ -1,102 +1,5 @@
 [
   {
-    "key": "2026-12-16-pt-artists",
-    "day": "2026-12-16",
-    "slot": "pt-artists",
-    "at": "2026-12-16T15:13:00.000Z",
-    "status": "posted",
-    "preparedAt": "2026-12-16T09:51:38.919Z",
-    "headline": "DJ Marfox built Lisbon's ghetto sound",
-    "kind": "spotlight",
-    "urls": [
-      "https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-12-16/2026-12-16-dj-marfox-built-lisbons-ghetto-sound-1.jpg",
-      "https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-12-16/2026-12-16-dj-marfox-built-lisbons-ghetto-sound-2.jpg",
-      "https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-12-16/2026-12-16-dj-marfox-built-lisbons-ghetto-sound-3.jpg",
-      "https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-12-16/2026-12-16-dj-marfox-built-lisbons-ghetto-sound-4.jpg",
-      "https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-12-16/2026-12-16-dj-marfox-built-lisbons-ghetto-sound-5.jpg"
-    ],
-    "videoUrl": "https://cdn.jsdelivr.net/gh/lukas0512/hardmag@media/media/2026-12-16/2026-12-16-dj-marfox-built-lisbons-ghetto-sound-1.mp4",
-    "storyUrl": "https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-12-16/2026-12-16-dj-marfox-built-lisbons-ghetto-sound-story.jpg",
-    "caption": "Lisbon's ghetto sound has a founding document: 37 tracks shared on eMule in 2006.\n\nThat was DJs do Guetto Vol. I, from the crew @djmarfox co-founded. By 2014 he had the Lucky Punch EP on Lit City Trax, a MoMA PS1 Warm Up slot and a place on Rolling Stone's \"10 New Artists You Need to Know\".\n\nOur take: Every Lisbon night where kuduro meets techno owes something to Marfox's bedroom; the pista should know that history.\n\nFull story → hardmag.pt (link in bio)\n\n📸 DJ Marfox, CC BY-SA 4.0, via Wikimedia Commons\n\n#djmarfox #batida #principediscos #kuduro #lisbon",
-    "handles": [
-      "djmarfox"
-    ],
-    "article": {
-      "slug": "2026-12-16-dj-marfox-built-lisbons-ghetto-sound",
-      "kicker": "ARTIST SPOTLIGHT",
-      "headline": "DJ Marfox built Lisbon's ghetto sound",
-      "highlight": [
-        "DJ Marfox"
-      ],
-      "standfirst": "DJ Marfox, born Marlon Silva to São Toméan parents, pioneered batida: kuduro, kizomba, funaná and tarraxinha welded to house and techno.",
-      "body": [
-        "DJ Marfox, born Marlon Silva in Lisbon in June 1988 to parents from São Tomé e Príncipe, pioneered batida, the \"ghetto sound of Lisbon\" that came out of the city's housing estates. It runs African-rooted dance music such as kuduro, kizomba, funaná and tarraxinha through house and techno.",
-        "He started DJing as DJ Marfox in 2002. The name blends \"Marl\" from Marlon with Star Fox, the Nintendo character he played as a teenager. In 2005 he founded DJs do Guetto with DJ Pausas and DJ Fofuxo. A year later the crew shared DJs do Guetto Vol. I, a 37-track digital compilation, on eMule. Príncipe Discos later reissued it as a free download, and it is viewed as the foundational release of the scene.",
-        "His first solo album, Eu Sei Quem Eu Sou (I Know Who I Am), came out on Príncipe in early 2011. Philip Sherburne described it as \"an atomic field of taut drums, hiccupping yelps, zapping synths and pinprick details.\" Artist Unknown followed on Pollinaire in 2012, then Subliminar on Enchufada in 2013.",
-        "2014 is when the rest of the world caught up. His Lucky Punch EP on Lit City Trax made Dazed's top ten albums for August. He played Red Bull Music Academy in New York and, on 30 August, MoMA PS1's Warm Up series, which Cedar Pasori said \"reinforced the accelerating spread of Afro-Portuguese dance music around the world.\" Rolling Stone named him one of its \"10 New Artists You Need to Know\".",
-        "In March 2015, Revolução 2005–2008 gathered songs he made in his bedroom in those years, as a CD and a free download. On 7 April, Warp released Cargaa 1, an EP with Marfox as the central figure among the \"cream-of-the-crop purveyors\" of Lisbon's scene. The Chapa Quente EP, with \"Tarraxo Everyday\", followed in April 2016."
-      ],
-      "source": "HARDMAG",
-      "sourceUrl": "https://www.instagram.com/djmarfox/",
-      "image": "https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-12-16/2026-12-16-dj-marfox-built-lisbons-ghetto-sound-wiki.jpg",
-      "hashtags": [
-        "djmarfox",
-        "batida",
-        "principediscos",
-        "kuduro",
-        "lisbon"
-      ],
-      "issue": 118,
-      "points": [
-        {
-          "title": "Rolling Stone, 2014",
-          "text": "Rolling Stone named him one of its \"10 New Artists You Need to Know\"."
-        },
-        {
-          "title": "MoMA PS1, 30 August 2014",
-          "text": "He played MoMA PS1's Warm Up series in New York, a show said to have reinforced the spread of Afro-Portuguese dance music."
-        },
-        {
-          "title": "Warp, 7 April 2015",
-          "text": "Warp's Cargaa 1 EP made him the central figure among Lisbon's \"cream-of-the-crop\" producers."
-        }
-      ],
-      "beat": "pt",
-      "heat": 7,
-      "quality": {
-        "interest": 8,
-        "accuracy": 9,
-        "hook": 8
-      },
-      "slot": "pt-artists"
-    },
-    "posted": {
-      "id": "spot-djmarfox-2026-12-16",
-      "url": "https://www.instagram.com/djmarfox/",
-      "title": "DJ Marfox built Lisbon's ghetto sound",
-      "headline": "DJ Marfox built Lisbon's ghetto sound",
-      "source": "HARDMAG",
-      "slug": "2026-12-16-dj-marfox-built-lisbons-ghetto-sound"
-    },
-    "featured": "DJ Marfox",
-    "checks": [
-      "caption ok (560 chars, 5 hashtags, 1 mentions)",
-      "5 slide(s) online",
-      "video online",
-      "story online",
-      "website article ok",
-      "Instagram accepted the post (with motion cover)",
-      "Instagram accepted the story"
-    ],
-    "previewMsgId": 639,
-    "previewFor": "2026-12-16T09:51:38.919Z",
-    "previewAt": "2026-12-16T09:52:59.168Z",
-    "board": "posted link",
-    "igMediaId": "18039577388900125",
-    "publishedAt": "2026-12-16T15:20:48.266Z",
-    "permalink": "https://www.instagram.com/p/DhA6Wy1lQm_/"
-  },
-  {
     "key": "2026-12-16-pt-scene",
     "day": "2026-12-16",
     "slot": "pt-scene",
@@ -7551,5 +7454,102 @@
     "previewAt": "2026-12-30T11:56:35.367Z",
     "board": "new",
     "refreshTried": "2026-12-30T14:45:50.091Z"
+  },
+  {
+    "key": "2026-12-30-pt-reel",
+    "day": "2026-12-30",
+    "slot": "pt-reel",
+    "at": "2026-12-30T17:55:00.000Z",
+    "status": "ready",
+    "preparedAt": "2026-12-30T15:24:06.565Z",
+    "headline": "Lux Frágil and Gare dance into 2027",
+    "kind": "reel",
+    "urls": [
+      "https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-12-30/2026-12-29-lux-fragil-and-gare-dance-into-2027-reel.jpg"
+    ],
+    "videoUrl": "https://cdn.jsdelivr.net/gh/lukas0512/hardmag@media/media/2026-12-30/2026-12-29-lux-fragil-and-gare-dance-into-2027-reel.mp4",
+    "caption": "The story in 30 seconds, sound on.\n\nSeven hours of Reeko (@reeko_mentaldisorder), from €15: that's NYE at Gare in Porto.\n\nAlso in Porto, Ultra Naté (@ultranatemusic) is among the highlights at Alfândega do Porto, from €22.50. In Lisbon, 2manyDJs (@2manydjs) and Rui Vargas lead the NYE night at Lux Frágil (@luxfragil).\n\nOur take: For a proper dancefloor at midnight, Porto is the best value this year; Lux Frágil remains Lisbon's safe bet.\n\n@gareporto @maushabitos\n\nFull story → hardmag.pt (link in bio)\n\nSource and photo: SAPO\n\n#nye #luxfragil #gareporto #porto #lisbon #techno",
+    "handles": [
+      "2manydjs",
+      "reeko_mentaldisorder",
+      "ultranatemusic",
+      "luxfragil",
+      "gareporto",
+      "maushabitos"
+    ],
+    "article": {
+      "slug": "2026-12-29-lux-fragil-and-gare-dance-into-2027",
+      "kicker": "LINEUP",
+      "headline": "Lux Frágil and Gare dance into 2027",
+      "highlight": [
+        "Lux Frágil",
+        "Gare"
+      ],
+      "standfirst": "Lisbon and Porto see in 2027 on the dancefloor: 2manyDJs at Lux Frágil, and a seven-hour Reeko marathon at Gare.",
+      "body": [
+        "Still deciding where 2026 ends? Lisbon and Porto both have club nights that run until morning, plus free parties in their main squares.",
+        "In Lisbon, Lux Frágil hosts a special NYE edition. 2manyDJs top a bill with Rui Vargas, Yen Sung, Dexter, HNRQ, Inês Duarte, Tiago, Varela and others. If you want the hits instead, Carmo Rooftop in Chiado runs Throwback New Year's Eve 2026, with DJ Mr. Majestyk playing the 80s, 90s and 2000s until 06:00. Tickets cost €26 to €107.",
+        "In Porto, three venues dance until morning. Gare goes into 2027 with a New Year's Eve Marathon led by Reeko, from 23:00 to 06:00, with tickets from €15. Maus Hábitos splits its Réveillon Dançante across two floors with Filipe Batista, Miguel, TUGALIFE, Pimbaú, Princeso da Tuga, Preto Fantasma and Patisol, also from €15.",
+        "At Alfândega do Porto, Porto Réveillon and The Grand Finale spread over three floors, each with its own mood. Ultra Naté is among the highlights, and one floor is given over to hits from the 80s, 90s and 2000s. It runs from 23:00 to 06:00, with tickets from €22.50.",
+        "Not paying is also an option. Terreiro do Paço in Lisbon opens at 21:30 with a Festa M80. Then 300 drones run the countdown and ten minutes of fireworks light up the Tejo before Mizzy Miles plays hip-hop. Porto's Avenida dos Aliados runs from 20:00 to 04:00, with Insert Coin closing from 02:30. In Albufeira, Carpe Nox fills Praia dos Pescadores with Calema and more than a thousand drones."
+      ],
+      "source": "SAPO",
+      "sourceUrl": "https://sapo.pt/artigo/onde-passar-a-passagem-de-ano-festas-hoteis-e-programas-para-entrar-em-2027-6b33893a425707e5ab1906a3",
+      "image": "https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-12-29/2026-12-29-lux-fragil-and-gare-dance-into-2027-photo1.jpg",
+      "hashtags": [
+        "nye",
+        "luxfragil",
+        "gareporto",
+        "porto",
+        "lisbon",
+        "techno"
+      ],
+      "issue": 190,
+      "points": [
+        {
+          "title": "Maus Hábitos",
+          "text": "Réveillon Dançante splits seven DJs over two floors, with TUGALIFE, Princeso da Tuga and Preto Fantasma among them. Tickets from €15."
+        },
+        {
+          "title": "Throwback floor",
+          "text": "At Alfândega do Porto, one of the three floors is given over to hits from the 80s, 90s and 2000s."
+        }
+      ],
+      "beat": "pt",
+      "sound": "TECHNO",
+      "heat": 7,
+      "quality": {
+        "interest": 7,
+        "accuracy": 9,
+        "hook": 7
+      },
+      "slot": "pt-reel"
+    },
+    "posted": {
+      "id": "reel-2026-12-29-lux-fragil-and-gare-dance-into-2027",
+      "url": "https://sapo.pt/artigo/onde-passar-a-passagem-de-ano-festas-hoteis-e-programas-para-entrar-em-2027-6b33893a425707e5ab1906a3",
+      "title": "Lux Frágil and Gare dance into 2027",
+      "headline": "Lux Frágil and Gare dance into 2027",
+      "source": "HARDMAG",
+      "slug": "2026-12-29-lux-fragil-and-gare-dance-into-2027"
+    },
+    "checks": [
+      "reel online (10.7 MB), cover online, caption ok (579 chars)",
+      "narration: 5 lines",
+      "Instagram accepted the reel"
+    ],
+    "photoOf": "the source's own photo for this story",
+    "spoken": [
+      "Looks Frah-zheel and Gare are both dancing you into twenty twenty-seven, and Porto's the bargain.",
+      "In Lisbon, 2manyDJs top Looks Frah-zheel's bill, with Rui Vargas and Yen Sung alongside.",
+      "But in Porto, Reeko runs Gare from eleven till six, with tickets from fifteen euros.",
+      "And if you'd rather not pay, three hundred drones run the countdown over Terreiro do Paço.",
+      "Porto's the best value this year; Looks Frah-zheel stays Lisbon's safe bet."
+    ],
+    "plainVoice": true,
+    "previewMsgId": 1011,
+    "previewFor": "2026-12-30T15:24:06.565Z",
+    "previewAt": "2026-12-30T15:25:36.405Z",
+    "board": "new"
   }
 ]
