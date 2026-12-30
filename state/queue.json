@@ -7348,9 +7348,10 @@
     "previewMsgId": 1002,
     "previewFor": "2026-12-30T07:41:31.136Z",
     "previewAt": "2026-12-30T07:44:16.677Z",
-    "board": "new",
+    "board": "posted link",
     "igMediaId": "18187119988437291",
-    "publishedAt": "2026-12-30T15:27:35.307Z"
+    "publishedAt": "2026-12-30T15:27:35.307Z",
+    "permalink": "https://www.instagram.com/p/Dhk-Qf2EUG6/"
   },
   {
     "key": "2026-12-30-pt-scene",
@@ -7654,6 +7655,10 @@
       "Instagram accepted the post (with motion cover)",
       "Instagram accepted the story",
       "Instagram accepted the animated story"
-    ]
+    ],
+    "previewMsgId": 1018,
+    "previewFor": "2026-12-30T15:42:13.065Z",
+    "previewAt": "2026-12-30T15:43:38.375Z",
+    "board": "new"
   }
 ]
