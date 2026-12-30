@@ -1,38 +1,10 @@
 # HARDMAG: fila de posts
 
-Atualizado quarta, 30/12, 15:43 (hora de Lisboa). Cada post é escrito, revisado pelo editor-chefe, renderizado e testado na API do Instagram até 2 dias antes do horário. No horário, só é publicado.
+Atualizado quarta, 30/12, 18:06 (hora de Lisboa). Cada post é escrito, revisado pelo editor-chefe, renderizado e testado na API do Instagram até 2 dias antes do horário. No horário, só é publicado.
 
-**Prontos:** 3 · **Horários ainda sem post (próximas 24 h):** quarta, 30/12, 20:54 undefined, quinta, 31/12, 08:54 Notícias PT, quinta, 31/12, 12:33 Almoço, quinta, 31/12, 14:58 Artistas, quinta, 31/12, 17:33 undefined, quinta, 31/12, 19:37 Cena, quinta, 31/12, 20:48 undefined, quinta, 31/12, 22:38 Noite
+**Prontos:** 2 · **Horários ainda sem post (próximas 24 h):** quarta, 30/12, 20:54 undefined, quinta, 31/12, 08:54 Notícias PT, quinta, 31/12, 12:33 Almoço, quinta, 31/12, 14:58 Artistas, quinta, 31/12, 17:33 undefined, quinta, 31/12, 19:37 Cena, quinta, 31/12, 20:48 undefined, quinta, 31/12, 22:38 Noite
 
 ## Próximos
-### quarta, 30/12, 17:55 · pt-reel · ✅ pronto
-**Lux Frágil and Gare dance into 2027** (reel)
-
-<img src="https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-12-30/2026-12-29-lux-fragil-and-gare-dance-into-2027-reel.jpg" width="260">
-
-<details><summary>Legenda</summary>
-
-```
-The story in 30 seconds, sound on.
-
-Seven hours of Reeko (@reeko_mentaldisorder), from €15: that's NYE at Gare in Porto.
-
-Also in Porto, Ultra Naté (@ultranatemusic) is among the highlights at Alfândega do Porto, from €22.50. In Lisbon, 2manyDJs (@2manydjs) and Rui Vargas lead the NYE night at Lux Frágil (@luxfragil).
-
-Our take: For a proper dancefloor at midnight, Porto is the best value this year; Lux Frágil remains Lisbon's safe bet.
-
-@gareporto @maushabitos
-
-Full story → hardmag.pt (link in bio)
-
-Source and photo: SAPO
-
-#nye #luxfragil #gareporto #porto #lisbon #techno
-```
-</details>
-
-Verificado: reel online (10.7 MB), cover online, caption ok (579 chars) · narration: 5 lines · Instagram accepted the reel
-
 ### quarta, 30/12, 19:43 · Cena · ✅ pronto
 **Mike Williams headlines Serra da Estrela rave** (news)
 
@@ -87,6 +59,34 @@ Verificado: caption ok (617 chars, 5 hashtags, 5 mentions) · 5 slide(s) online 
 
 
 ## Recentes
+### quarta, 30/12, 17:55 · pt-reel · 📤 publicado
+**Lux Frágil and Gare dance into 2027** (reel)
+
+<img src="https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-12-30/2026-12-29-lux-fragil-and-gare-dance-into-2027-reel.jpg" width="260">
+
+<details><summary>Legenda</summary>
+
+```
+The story in 30 seconds, sound on.
+
+Seven hours of Reeko (@reeko_mentaldisorder), from €15: that's NYE at Gare in Porto.
+
+Also in Porto, Ultra Naté (@ultranatemusic) is among the highlights at Alfândega do Porto, from €22.50. In Lisbon, 2manyDJs (@2manydjs) and Rui Vargas lead the NYE night at Lux Frágil (@luxfragil).
+
+Our take: For a proper dancefloor at midnight, Porto is the best value this year; Lux Frágil remains Lisbon's safe bet.
+
+@gareporto @maushabitos
+
+Full story → hardmag.pt (link in bio)
+
+Source and photo: SAPO
+
+#nye #luxfragil #gareporto #porto #lisbon #techno
+```
+</details>
+
+Verificado: reel online (10.7 MB), cover online, caption ok (579 chars) · narration: 5 lines · Instagram accepted the reel · [ver no Instagram](https://www.instagram.com/hardmag.news/)
+
 ### quarta, 30/12, 15:19 · Artistas · 📤 publicado
 **Todd Terry crossed house with hip-hop breaks** (spotlight)
 
@@ -257,30 +257,4 @@ Full story → hardmag.pt (link in bio)
 </details>
 
 Verificado: reel online (11.0 MB), cover online, caption ok (752 chars) · narration: 5 lines · Instagram accepted the reel · [ver no Instagram](https://www.instagram.com/hardmag.news/)
-
-### terça, 29/12, 14:58 · Artistas · 📤 publicado
-**Rui Da Silva owns Portugal's first UK number one** (spotlight)
-
-<img src="https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-12-29/2026-12-29-rui-da-silva-owns-portugals-first-uk-number-one-1.jpg" width="260"> <img src="https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-12-29/2026-12-29-rui-da-silva-owns-portugals-first-uk-number-one-2.jpg" width="130"> <img src="https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-12-29/2026-12-29-rui-da-silva-owns-portugals-first-uk-number-one-3.jpg" width="130"> <img src="https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-12-29/2026-12-29-rui-da-silva-owns-portugals-first-uk-number-one-4.jpg" width="130"> <img src="https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-12-29/2026-12-29-rui-da-silva-owns-portugals-first-uk-number-one-5.jpg" width="130">
-
-<details><summary>Legenda</summary>
-
-```
-The first Portuguese act ever to top the UK Singles Chart is a Lisbon house producer.
-
-Rui Da Silva (@ruidasilva) topped the UK Singles Chart with "Touch Me" (2000), made with Cassandra Fox, the first progressive house song to get there. Years before, he and DJ Vibe (@djvibeofficial) started Kaos Records, Portugal's first house and electronic label.
-
-Our take: Kaos Records gave Lisbon house its own label before the rest of the world was listening.
-
-@dannytenagliaofficial @xutos
-
-Full story → hardmag.pt (link in bio)
-
-📸 IthakaDarinPappas, CC BY-SA 4.0, via Wikimedia Commons
-
-#housemusic #progressivehouse #lisbon #portugal #ruidasilva #kaosrecords
-```
-</details>
-
-Verificado: caption ok (654 chars, 6 hashtags, 4 mentions) · 5 slide(s) online · video online · story online · 1 animated stories online · website article ok · Instagram accepted the post (with motion cover) · Instagram accepted the story · Instagram accepted the animated story · [ver no Instagram](https://www.instagram.com/hardmag.news/)
 

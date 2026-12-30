@@ -7463,7 +7463,7 @@
     "day": "2026-12-30",
     "slot": "pt-reel",
     "at": "2026-12-30T17:55:00.000Z",
-    "status": "ready",
+    "status": "posted",
     "preparedAt": "2026-12-30T15:24:06.565Z",
     "headline": "Lux Frágil and Gare dance into 2027",
     "kind": "reel",
@@ -7553,7 +7553,9 @@
     "previewMsgId": 1011,
     "previewFor": "2026-12-30T15:24:06.565Z",
     "previewAt": "2026-12-30T15:25:36.405Z",
-    "board": "new"
+    "board": "new",
+    "igMediaId": "18112990877203890",
+    "publishedAt": "2026-12-30T18:06:11.006Z"
   },
   {
     "key": "2026-12-30-pt-night",
