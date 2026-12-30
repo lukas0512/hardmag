@@ -7247,7 +7247,7 @@
     "day": "2026-12-30",
     "slot": "pt-artists",
     "at": "2026-12-30T15:19:00.000Z",
-    "status": "ready",
+    "status": "posted",
     "preparedAt": "2026-12-30T07:41:31.136Z",
     "headline": "Todd Terry crossed house with hip-hop breaks",
     "kind": "spotlight",
@@ -7348,7 +7348,9 @@
     "previewMsgId": 1002,
     "previewFor": "2026-12-30T07:41:31.136Z",
     "previewAt": "2026-12-30T07:44:16.677Z",
-    "board": "new"
+    "board": "new",
+    "igMediaId": "18187119988437291",
+    "publishedAt": "2026-12-30T15:27:35.307Z"
   },
   {
     "key": "2026-12-30-pt-scene",

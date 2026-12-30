@@ -1,36 +1,10 @@
 # HARDMAG: fila de posts
 
-Atualizado quarta, 30/12, 15:25 (hora de Lisboa). Cada post é escrito, revisado pelo editor-chefe, renderizado e testado na API do Instagram até 2 dias antes do horário. No horário, só é publicado.
+Atualizado quarta, 30/12, 15:29 (hora de Lisboa). Cada post é escrito, revisado pelo editor-chefe, renderizado e testado na API do Instagram até 2 dias antes do horário. No horário, só é publicado.
 
-**Prontos:** 3 · **Horários ainda sem post (próximas 24 h):** quarta, 30/12, 20:54 undefined, quarta, 30/12, 22:44 Noite, quinta, 31/12, 08:54 Notícias PT, quinta, 31/12, 12:33 Almoço, quinta, 31/12, 14:58 Artistas, quinta, 31/12, 17:33 undefined, quinta, 31/12, 19:37 Cena, quinta, 31/12, 20:48 undefined, quinta, 31/12, 22:38 Noite
+**Prontos:** 2 · **Horários ainda sem post (próximas 24 h):** quarta, 30/12, 20:54 undefined, quarta, 30/12, 22:44 Noite, quinta, 31/12, 08:54 Notícias PT, quinta, 31/12, 12:33 Almoço, quinta, 31/12, 14:58 Artistas, quinta, 31/12, 17:33 undefined, quinta, 31/12, 19:37 Cena, quinta, 31/12, 20:48 undefined, quinta, 31/12, 22:38 Noite
 
 ## Próximos
-### quarta, 30/12, 15:19 · Artistas · ✅ pronto
-**Todd Terry crossed house with hip-hop breaks** (spotlight)
-
-<img src="https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-12-30/2026-12-30-todd-terry-crossed-house-with-hip-hop-breaks-1.jpg" width="260"> <img src="https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-12-30/2026-12-30-todd-terry-crossed-house-with-hip-hop-breaks-2.jpg" width="130"> <img src="https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-12-30/2026-12-30-todd-terry-crossed-house-with-hip-hop-breaks-3.jpg" width="130"> <img src="https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-12-30/2026-12-30-todd-terry-crossed-house-with-hip-hop-breaks-4.jpg" width="130"> <img src="https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-12-30/2026-12-30-todd-terry-crossed-house-with-hip-hop-breaks-5.jpg" width="130">
-
-<details><summary>Legenda</summary>
-
-```
-P.M. Dawn ended "Shake", co-produced by Todd Terry (@djtoddterry), repeating "Everyone thank Todd Terry".
-
-Todd Terry is the New York producer who crossed house with hip-hop breaks in the late '80s. His 1988 Royal House single "Can You Party" reached No. 14 in the UK, and his remix of Everything But The Girl's (@ebtgofficial) "Missing" became a crossover classic.
-
-Our take: Any Lisbon DJ playing jacking, sample-heavy house owes Todd Terry a drink, so dig past the hits into the aliases.
-
-@junglebrothers4life @djkennydope @jocelynbrownofficial @martha_wash14 @louievega
-
-Full story → hardmag.pt (link in bio)
-
-📸 TheRSSShow, CC BY 3.0, via Wikimedia Commons
-
-#toddterry #housemusic #newyorkhouse #acidhouse #classichouse
-```
-</details>
-
-Verificado: caption ok (724 chars, 5 hashtags, 7 mentions) · 5 slide(s) online · video online · story online · 1 animated stories online · website article ok · Instagram accepted the post (with motion cover) · Instagram accepted the story · Instagram accepted the animated story
-
 ### quarta, 30/12, 17:55 · pt-reel · ✅ pronto
 **Lux Frágil and Gare dance into 2027** (reel)
 
@@ -87,6 +61,32 @@ Verificado: caption ok (641 chars, 6 hashtags, 4 mentions) · 5 slide(s) online 
 
 
 ## Recentes
+### quarta, 30/12, 15:19 · Artistas · 📤 publicado
+**Todd Terry crossed house with hip-hop breaks** (spotlight)
+
+<img src="https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-12-30/2026-12-30-todd-terry-crossed-house-with-hip-hop-breaks-1.jpg" width="260"> <img src="https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-12-30/2026-12-30-todd-terry-crossed-house-with-hip-hop-breaks-2.jpg" width="130"> <img src="https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-12-30/2026-12-30-todd-terry-crossed-house-with-hip-hop-breaks-3.jpg" width="130"> <img src="https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-12-30/2026-12-30-todd-terry-crossed-house-with-hip-hop-breaks-4.jpg" width="130"> <img src="https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-12-30/2026-12-30-todd-terry-crossed-house-with-hip-hop-breaks-5.jpg" width="130">
+
+<details><summary>Legenda</summary>
+
+```
+P.M. Dawn ended "Shake", co-produced by Todd Terry (@djtoddterry), repeating "Everyone thank Todd Terry".
+
+Todd Terry is the New York producer who crossed house with hip-hop breaks in the late '80s. His 1988 Royal House single "Can You Party" reached No. 14 in the UK, and his remix of Everything But The Girl's (@ebtgofficial) "Missing" became a crossover classic.
+
+Our take: Any Lisbon DJ playing jacking, sample-heavy house owes Todd Terry a drink, so dig past the hits into the aliases.
+
+@junglebrothers4life @djkennydope @jocelynbrownofficial @martha_wash14 @louievega
+
+Full story → hardmag.pt (link in bio)
+
+📸 TheRSSShow, CC BY 3.0, via Wikimedia Commons
+
+#toddterry #housemusic #newyorkhouse #acidhouse #classichouse
+```
+</details>
+
+Verificado: caption ok (724 chars, 5 hashtags, 7 mentions) · 5 slide(s) online · video online · story online · 1 animated stories online · website article ok · Instagram accepted the post (with motion cover) · Instagram accepted the story · Instagram accepted the animated story · [ver no Instagram](https://www.instagram.com/hardmag.news/)
+
 ### quarta, 30/12, 12:26 · Almoço · 📤 publicado
 **Louie Vega's uncle is salsa singer Héctor Lavoe** (spotlight)
 
@@ -257,30 +257,4 @@ Full story → hardmag.pt (link in bio)
 </details>
 
 Verificado: caption ok (654 chars, 6 hashtags, 4 mentions) · 5 slide(s) online · video online · story online · 1 animated stories online · website article ok · Instagram accepted the post (with motion cover) · Instagram accepted the story · Instagram accepted the animated story · [ver no Instagram](https://www.instagram.com/hardmag.news/)
-
-### terça, 29/12, 12:17 · Almoço · 📤 publicado
-**DJ Vibe once topped Billboard's club chart** (spotlight)
-
-<img src="https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-12-29/2026-12-29-dj-vibe-once-topped-billboards-club-chart-1.jpg" width="260"> <img src="https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-12-29/2026-12-29-dj-vibe-once-topped-billboards-club-chart-2.jpg" width="130"> <img src="https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-12-29/2026-12-29-dj-vibe-once-topped-billboards-club-chart-3.jpg" width="130"> <img src="https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-12-29/2026-12-29-dj-vibe-once-topped-billboards-club-chart-4.jpg" width="130"> <img src="https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-12-29/2026-12-29-dj-vibe-once-topped-billboards-club-chart-5.jpg" width="130">
-
-<details><summary>Legenda</summary>
-
-```
-In 1994, DJ Vibe (@djvibeofficial) and Rui Da Silva (@ruidasilva) took a Lisbon record to No. 1 on Billboard's Club Chart.
-
-As Underground Sound of Lisbon, their "So Get Up", with vocals by Ithaka Darin Pappas (@_ithaka_), came out on Tribal USA and got DJ Vibe into clubs around the world.
-
-Our take: A Portuguese record topping Billboard's club chart in 1994 still sounds unlikely, and that's exactly why it matters.
-
-@ministryofsoundclub
-
-Full story → hardmag.pt (link in bio)
-
-📸 IthakaDarinPappas, CC BY-SA 4.0, via Wikimedia Commons
-
-#djvibe #housemusic #lisbon #undergroundsoundoflisbon #portugalclubculture
-```
-</details>
-
-Verificado: caption ok (614 chars, 5 hashtags, 4 mentions) · 5 slide(s) online · video online · story online · 1 animated stories online · website article ok · Instagram accepted the post (with motion cover) · Instagram accepted the story · Instagram accepted the animated story · [ver no Instagram](https://www.instagram.com/hardmag.news/)
 
