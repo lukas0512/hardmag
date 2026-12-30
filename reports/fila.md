@@ -1,11 +1,14 @@
 # HARDMAG: fila de posts
 
-Atualizado quarta, 30/12, 21:06 (hora de Lisboa). Cada post é escrito, revisado pelo editor-chefe, renderizado e testado na API do Instagram até 2 dias antes do horário. No horário, só é publicado.
+Atualizado quarta, 30/12, 22:46 (hora de Lisboa). Cada post é escrito, revisado pelo editor-chefe, renderizado e testado na API do Instagram até 2 dias antes do horário. No horário, só é publicado.
 
-**Prontos:** 1 · **Horários ainda sem post (próximas 24 h):** quinta, 31/12, 08:54 Notícias PT, quinta, 31/12, 12:33 Almoço, quinta, 31/12, 14:58 Artistas, quinta, 31/12, 17:33 undefined, quinta, 31/12, 19:37 Cena, quinta, 31/12, 20:48 undefined, quinta, 31/12, 22:38 Noite
+**Prontos:** 0 · **Horários ainda sem post (próximas 24 h):** quinta, 31/12, 08:54 Notícias PT, quinta, 31/12, 12:33 Almoço, quinta, 31/12, 14:58 Artistas, quinta, 31/12, 17:33 undefined, quinta, 31/12, 19:37 Cena, quinta, 31/12, 20:48 undefined, quinta, 31/12, 22:38 Noite
 
 ## Próximos
-### quarta, 30/12, 22:44 · Noite · ✅ pronto
+_Nada na fila agora._
+
+## Recentes
+### quarta, 30/12, 22:44 · Noite · 📤 publicado
 **Massive Attack tour DJ Ben Wilcox dies** (news)
 
 <img src="https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-12-30/2026-12-30-massive-attack-tour-dj-ben-wilcox-dies-1.jpg" width="260"> <img src="https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-12-30/2026-12-30-massive-attack-tour-dj-ben-wilcox-dies-2.jpg" width="130"> <img src="https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-12-30/2026-12-30-massive-attack-tour-dj-ben-wilcox-dies-3.jpg" width="130"> <img src="https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-12-30/2026-12-30-massive-attack-tour-dj-ben-wilcox-dies-4.jpg" width="130"> <img src="https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-12-30/2026-12-30-massive-attack-tour-dj-ben-wilcox-dies-5.jpg" width="130">
@@ -29,10 +32,8 @@ Source and photo: @electronicgroove
 ```
 </details>
 
-Verificado: caption ok (617 chars, 5 hashtags, 5 mentions) · 5 slide(s) online · video online · story online · 1 animated stories online · website article ok · Instagram accepted the post (with motion cover) · Instagram accepted the story · Instagram accepted the animated story
+Verificado: caption ok (617 chars, 5 hashtags, 5 mentions) · 5 slide(s) online · video online · story online · 1 animated stories online · website article ok · Instagram accepted the post (with motion cover) · Instagram accepted the story · Instagram accepted the animated story · [ver no Instagram](https://www.instagram.com/hardmag.news/)
 
-
-## Recentes
 ### quarta, 30/12, 20:54 · pt-reel2 · 📤 publicado
 **Metro strikes hit Lisbon and Porto on NYE** (reel)
 
@@ -218,20 +219,4 @@ Source and photo: SAPO
 </details>
 
 Verificado: caption ok (543 chars, 6 hashtags, 6 mentions) · 4 slide(s) online · video online · story online · 1 animated stories online · website article ok · Instagram accepted the post (with motion cover) · Instagram accepted the story · Instagram accepted the animated story · [ver no Instagram](https://www.instagram.com/hardmag.news/)
-
-### terça, 29/12, 20:54 · pt-reel2 · ⏭️ pulado
-**(no reel: no story at heat 5+ with a photo in the last day)** (reel)
-
-> Erro: no story at heat 5+ with a photo in the last day
-
-
-
-<details><summary>Legenda</summary>
-
-```
-
-```
-</details>
-
-Verificado: –
 

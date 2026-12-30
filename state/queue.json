@@ -1,85 +1,5 @@
 [
   {
-    "key": "2026-12-16-pt-night",
-    "day": "2026-12-16",
-    "slot": "pt-night",
-    "at": "2026-12-16T22:45:00.000Z",
-    "status": "posted",
-    "preparedAt": "2026-12-16T15:16:37.857Z",
-    "headline": "Hamburg's PAL reopens after three dark years",
-    "kind": "news",
-    "urls": [
-      "https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-12-16/2026-12-16-hamburgs-pal-reopens-after-three-dark-years-1.jpg",
-      "https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-12-16/2026-12-16-hamburgs-pal-reopens-after-three-dark-years-2.jpg"
-    ],
-    "videoUrl": "https://cdn.jsdelivr.net/gh/lukas0512/hardmag@media/media/2026-12-16/2026-12-16-hamburgs-pal-reopens-after-three-dark-years-1.mp4",
-    "storyUrl": "https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-12-16/2026-12-16-hamburgs-pal-reopens-after-three-dark-years-story.jpg",
-    "caption": "Nine years in Sternschanze, a move that collapsed, then nearly three years dark.\n\nHamburg club PAL reopens in a new space on Hammerbrookstraße with [PAL] First Encounters on 26 and 27 December.\n\nOur take: PAL left its room, saw a planned move collapse, and still came back: rooms are worth fighting for, in Hamburg or Lisbon.\n\nFull story → hardmag.pt (link in bio)\n\nSource and photo: Resident Advisor\n\n#pal #hamburg #clubculture #techno #clubreopening",
-    "handles": [],
-    "article": {
-      "slug": "2026-12-16-hamburgs-pal-reopens-after-three-dark-years",
-      "kicker": "CLUB CULTURE",
-      "headline": "Hamburg's PAL reopens after three dark years",
-      "highlight": [
-        "PAL"
-      ],
-      "standfirst": "Hamburg club PAL reopens in a new space on Hammerbrookstraße with [PAL] First Encounters, running 26–27 December.",
-      "body": [
-        "Hamburg club PAL is coming back. On 26 December it opens the doors of a new space on Hammerbrookstraße, almost three years after it left its old home and went dark.",
-        "The first event in the new room is '[PAL] First Encounters', listed for 26 and 27 December. Two nights, back to back, to start the club's next chapter. If you're in Hamburg over the holidays, those are the dates to circle.",
-        "Some history for newcomers: PAL opened in 2014 and spent nine years in Sternschanze, a long run for any club. It left that space in January 2024, and it has been without a room of its own ever since.",
-        "Getting back took longer than planned. The club meant to move to Congressplatz, but that move fell through and PAL was left looking again. Hammerbrookstraße is where it has finally landed.",
-        "Don't expect a victory lap. Announcing the return, the club said 'times are tough for club culture'. So the reopening comes with a warning about the state of the scene it is walking back into, not just a party."
-      ],
-      "source": "Resident Advisor",
-      "sourceUrl": "https://ra.co/news/86593",
-      "image": "https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-12-16/2026-12-16-hamburgs-pal-reopens-after-three-dark-years-photo1.png",
-      "hashtags": [
-        "pal",
-        "hamburg",
-        "clubculture",
-        "techno",
-        "clubreopening"
-      ],
-      "issue": 120,
-      "points": [],
-      "beat": "club",
-      "heat": 5,
-      "quality": {
-        "interest": 6,
-        "accuracy": 10,
-        "hook": 7
-      },
-      "slot": "pt-night"
-    },
-    "posted": {
-      "id": "aa2a81302b9e",
-      "url": "https://ra.co/news/86593",
-      "title": "Legendary Hamburg club PAL to reopen after three-year hiatus",
-      "headline": "Hamburg's PAL reopens after three dark years",
-      "source": "Resident Advisor",
-      "slug": "2026-12-16-hamburgs-pal-reopens-after-three-dark-years"
-    },
-    "storyAt": "2026-12-16T09:00:00.000Z",
-    "checks": [
-      "caption ok (451 chars, 5 hashtags, 0 mentions)",
-      "2 slide(s) online",
-      "video online",
-      "story online",
-      "website article ok",
-      "Instagram accepted the post (with motion cover)",
-      "Instagram accepted the story"
-    ],
-    "previewMsgId": 648,
-    "previewFor": "2026-12-16T15:16:37.857Z",
-    "previewAt": "2026-12-16T15:17:50.287Z",
-    "board": "posted link",
-    "refreshTried": "2026-12-16T17:47:42.886Z",
-    "igMediaId": "18419447371088660",
-    "publishedAt": "2026-12-16T22:49:06.635Z",
-    "permalink": "https://www.instagram.com/p/DhBtqa5nepo/"
-  },
-  {
     "key": "2026-12-17-pt-news",
     "day": "2026-12-17",
     "slot": "pt-news",
@@ -7469,7 +7389,7 @@
     "day": "2026-12-30",
     "slot": "pt-night",
     "at": "2026-12-30T22:44:00.000Z",
-    "status": "ready",
+    "status": "posted",
     "preparedAt": "2026-12-30T15:42:13.065Z",
     "headline": "Massive Attack tour DJ Ben Wilcox dies",
     "kind": "news",
@@ -7569,7 +7489,9 @@
     "previewFor": "2026-12-30T15:42:13.065Z",
     "previewAt": "2026-12-30T15:43:38.375Z",
     "board": "new",
-    "refreshTried": "2026-12-30T17:45:48.391Z"
+    "refreshTried": "2026-12-30T17:45:48.391Z",
+    "igMediaId": "18077233727782744",
+    "publishedAt": "2026-12-30T22:46:14.823Z"
   },
   {
     "key": "2026-12-30-pt-reel2",
