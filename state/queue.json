@@ -7540,5 +7540,105 @@
     "previewFor": "2026-12-30T07:41:31.136Z",
     "previewAt": "2026-12-30T07:44:16.677Z",
     "board": "new"
+  },
+  {
+    "key": "2026-12-30-pt-scene",
+    "day": "2026-12-30",
+    "slot": "pt-scene",
+    "at": "2026-12-30T19:43:00.000Z",
+    "status": "ready",
+    "preparedAt": "2026-12-30T11:54:43.306Z",
+    "headline": "Mike Williams headlines Serra da Estrela rave",
+    "kind": "news",
+    "urls": [
+      "https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-12-30/2026-12-30-mike-williams-headlines-serra-da-estrela-rave-1.jpg",
+      "https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-12-30/2026-12-30-mike-williams-headlines-serra-da-estrela-rave-2.jpg",
+      "https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-12-30/2026-12-30-mike-williams-headlines-serra-da-estrela-rave-3.jpg",
+      "https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-12-30/2026-12-30-mike-williams-headlines-serra-da-estrela-rave-4.jpg",
+      "https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-12-30/2026-12-30-mike-williams-headlines-serra-da-estrela-rave-5.jpg"
+    ],
+    "storyUrl": "https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-12-30/2026-12-30-mike-williams-headlines-serra-da-estrela-rave-story.jpg",
+    "storyVideos": [
+      "https://cdn.jsdelivr.net/gh/lukas0512/hardmag@media/media/2026-12-30/2026-12-30-mike-williams-headlines-serra-da-estrela-rave-story-motion.mp4"
+    ],
+    "sound": "house · 124 BPM",
+    "caption": "Serra da Estrela's winter rave sold out its presale in just over 24 hours.\n\nMountain Experience by SOMNII returns to Penhas da Saúde on 27 February with Mike Williams (@mikewilliams), the Dutch DJ who has played Tomorrowland and Ultra, as its first international headliner, plus Pete Tha Zouk (@petethazouk), Carlos Manaça (@djcarlosmanaca) and KEVU.\n\nOur take: A February rave in the Serra beats another warehouse weekend; Carlos Manaça and KEVU are the real draws.\n\n@djpedrocarrilho\n\nFull story → hardmag.pt (link in bio)\n\nSource and photo: Observador\n\n#serradaestrela #somnii #portugalnightlife #afrohouse #electronicmusic #winterfestival",
+    "handles": [
+      "mikewilliams",
+      "petethazouk",
+      "djcarlosmanaca",
+      "djpedrocarrilho"
+    ],
+    "article": {
+      "slug": "2026-12-30-mike-williams-headlines-serra-da-estrela-rave",
+      "kicker": "FESTIVAL",
+      "headline": "Mike Williams headlines Serra da Estrela rave",
+      "highlight": [
+        "Mike Williams"
+      ],
+      "standfirst": "Dutch DJ Mike Williams, 30, who has played Tomorrowland and Ultra, becomes Mountain Experience by SOMNII's first international headliner on 27 February.",
+      "body": [
+        "Serra da Estrela gets its winter rave again, and this time with a name from the big stages. Mountain Experience by SOMNII returns to Penhas da Saúde on 27 February for its second edition, grows to three spaces and has an international headliner for the first time: Dutch DJ and producer Mike Williams.",
+        "Mike Williams is 30 and has played Tomorrowland, Ultra and SOMNII itself. Promoter MOT – Memories of Tomorrow pitches the bill as global reach mixed with the best of Portuguese electronic music. The rest of the lineup is homegrown and spans generations and styles.",
+        "Algarve's Pete Tha Zouk returns after one of the most acclaimed sets of the first edition. Carlos Manaça, billed by MOT as historic and essential, marks 40 years of career in 2027. BREYTH, an Angolan artist who grew up in Portugal and lives here, brings afro house. KEVU, real name João Rosário, is 33, comes from Caldas da Rainha and is one of the most in-demand Portuguese DJs abroad. Nox, Pedro Carrilho and CIGMA complete the bill.",
+        "Music runs for more than 12 hours, from the afternoon of 27 February into the early hours of the 28th. The exclusive presale sold out in just over 24 hours, and general sale opened on 30 December.",
+        "MOT also runs SOMNII at Praia do Relógio in Figueira da Foz, and frames the mountain event as that beach energy moved to a panoramic winter setting. The first edition took place in 2026, and the festival has institutional support from Covilhã council and Turismo de Portugal.",
+        "MOT executive director Tiago Castelo Branco said the presale sellout shows the format works. He hopes for snow again, with luck, and says the event brings real business to local accommodation, restaurants and operators in the region."
+      ],
+      "source": "Observador",
+      "sourceUrl": "https://observador.pt/2026/12/30/festival-de-inverno-de-musica-eletronica-regressa-a-serra-da-estrela-em-fevereiro/",
+      "hashtags": [
+        "serradaestrela",
+        "somnii",
+        "portugalnightlife",
+        "afrohouse",
+        "electronicmusic",
+        "winterfestival"
+      ],
+      "issue": 193,
+      "points": [
+        {
+          "title": "24 hours",
+          "text": "After a first edition in 2026, the exclusive presale for edition two sold out in just over 24 hours. General sale opened on 30 December."
+        },
+        {
+          "title": "BREYTH",
+          "text": "BREYTH is Angolan, grew up in Portugal and is based here. He brings the afro house to the mountain."
+        },
+        {
+          "title": "40 years of Carlos Manaça",
+          "text": "Veteran Carlos Manaça, billed by the promoter as historic and essential, marks 40 years of career in 2027."
+        }
+      ],
+      "beat": "pt",
+      "sound": "HOUSE",
+      "heat": 5,
+      "quality": {
+        "interest": 6,
+        "accuracy": 10,
+        "hook": 7
+      },
+      "slot": "pt-scene"
+    },
+    "posted": {
+      "id": "cf7993a8a792",
+      "url": "https://observador.pt/2026/12/30/festival-de-inverno-de-musica-eletronica-regressa-a-serra-da-estrela-em-fevereiro/",
+      "title": "Festival de música eletrónica regressa à Serra da Estrela",
+      "headline": "Mike Williams headlines Serra da Estrela rave",
+      "source": "Observador",
+      "slug": "2026-12-30-mike-williams-headlines-serra-da-estrela-rave"
+    },
+    "storyAt": "2026-12-30T11:43:25.000Z",
+    "photoOf": "no photo: type-only cover",
+    "checks": [
+      "caption ok (641 chars, 6 hashtags, 4 mentions)",
+      "5 slide(s) online",
+      "story online",
+      "1 animated stories online",
+      "website article ok",
+      "Instagram accepted the post",
+      "Instagram accepted the story",
+      "Instagram accepted the animated story"
+    ]
   }
 ]

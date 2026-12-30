@@ -1,8 +1,8 @@
 # HARDMAG: fila de posts
 
-Atualizado quarta, 30/12, 08:48 (hora de Lisboa). Cada post é escrito, revisado pelo editor-chefe, renderizado e testado na API do Instagram até 2 dias antes do horário. No horário, só é publicado.
+Atualizado quarta, 30/12, 11:55 (hora de Lisboa). Cada post é escrito, revisado pelo editor-chefe, renderizado e testado na API do Instagram até 2 dias antes do horário. No horário, só é publicado.
 
-**Prontos:** 2 · **Horários ainda sem post (próximas 24 h):** quarta, 30/12, 17:55 undefined, quarta, 30/12, 19:43 Cena, quarta, 30/12, 20:54 undefined, quarta, 30/12, 22:44 Noite, quinta, 31/12, 08:54 Notícias PT, quinta, 31/12, 12:33 Almoço, quinta, 31/12, 14:58 Artistas, quinta, 31/12, 17:33 undefined, quinta, 31/12, 19:37 Cena, quinta, 31/12, 20:48 undefined, quinta, 31/12, 22:38 Noite
+**Prontos:** 3 · **Horários ainda sem post (próximas 24 h):** quarta, 30/12, 17:55 undefined, quarta, 30/12, 20:54 undefined, quarta, 30/12, 22:44 Noite, quinta, 31/12, 08:54 Notícias PT, quinta, 31/12, 12:33 Almoço, quinta, 31/12, 14:58 Artistas, quinta, 31/12, 17:33 undefined, quinta, 31/12, 19:37 Cena, quinta, 31/12, 20:48 undefined, quinta, 31/12, 22:38 Noite
 
 ## Próximos
 ### quarta, 30/12, 12:26 · Almoço · ✅ pronto
@@ -56,6 +56,32 @@ Full story → hardmag.pt (link in bio)
 </details>
 
 Verificado: caption ok (724 chars, 5 hashtags, 7 mentions) · 5 slide(s) online · video online · story online · 1 animated stories online · website article ok · Instagram accepted the post (with motion cover) · Instagram accepted the story · Instagram accepted the animated story
+
+### quarta, 30/12, 19:43 · Cena · ✅ pronto
+**Mike Williams headlines Serra da Estrela rave** (news)
+
+<img src="https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-12-30/2026-12-30-mike-williams-headlines-serra-da-estrela-rave-1.jpg" width="260"> <img src="https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-12-30/2026-12-30-mike-williams-headlines-serra-da-estrela-rave-2.jpg" width="130"> <img src="https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-12-30/2026-12-30-mike-williams-headlines-serra-da-estrela-rave-3.jpg" width="130"> <img src="https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-12-30/2026-12-30-mike-williams-headlines-serra-da-estrela-rave-4.jpg" width="130"> <img src="https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-12-30/2026-12-30-mike-williams-headlines-serra-da-estrela-rave-5.jpg" width="130">
+
+<details><summary>Legenda</summary>
+
+```
+Serra da Estrela's winter rave sold out its presale in just over 24 hours.
+
+Mountain Experience by SOMNII returns to Penhas da Saúde on 27 February with Mike Williams (@mikewilliams), the Dutch DJ who has played Tomorrowland and Ultra, as its first international headliner, plus Pete Tha Zouk (@petethazouk), Carlos Manaça (@djcarlosmanaca) and KEVU.
+
+Our take: A February rave in the Serra beats another warehouse weekend; Carlos Manaça and KEVU are the real draws.
+
+@djpedrocarrilho
+
+Full story → hardmag.pt (link in bio)
+
+Source and photo: Observador
+
+#serradaestrela #somnii #portugalnightlife #afrohouse #electronicmusic #winterfestival
+```
+</details>
+
+Verificado: caption ok (641 chars, 6 hashtags, 4 mentions) · 5 slide(s) online · story online · 1 animated stories online · website article ok · Instagram accepted the post · Instagram accepted the story · Instagram accepted the animated story
 
 
 ## Recentes
