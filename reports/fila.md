@@ -1,38 +1,10 @@
 # HARDMAG: fila de posts
 
-Atualizado quarta, 30/12, 19:46 (hora de Lisboa). Cada post é escrito, revisado pelo editor-chefe, renderizado e testado na API do Instagram até 2 dias antes do horário. No horário, só é publicado.
+Atualizado quarta, 30/12, 21:06 (hora de Lisboa). Cada post é escrito, revisado pelo editor-chefe, renderizado e testado na API do Instagram até 2 dias antes do horário. No horário, só é publicado.
 
-**Prontos:** 2 · **Horários ainda sem post (próximas 24 h):** quinta, 31/12, 08:54 Notícias PT, quinta, 31/12, 12:33 Almoço, quinta, 31/12, 14:58 Artistas, quinta, 31/12, 17:33 undefined, quinta, 31/12, 19:37 Cena, quinta, 31/12, 20:48 undefined, quinta, 31/12, 22:38 Noite
+**Prontos:** 1 · **Horários ainda sem post (próximas 24 h):** quinta, 31/12, 08:54 Notícias PT, quinta, 31/12, 12:33 Almoço, quinta, 31/12, 14:58 Artistas, quinta, 31/12, 17:33 undefined, quinta, 31/12, 19:37 Cena, quinta, 31/12, 20:48 undefined, quinta, 31/12, 22:38 Noite
 
 ## Próximos
-### quarta, 30/12, 20:54 · pt-reel2 · ✅ pronto
-**Metro strikes hit Lisbon and Porto on NYE** (reel)
-
-<img src="https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-12-30/2026-12-30-metro-strikes-hit-lisbon-and-porto-on-nye-reel.jpg" width="260">
-
-<details><summary>Legenda</summary>
-
-```
-The story in 25 seconds, sound on.
-
-Metro de Lisboa runs minimum services only on New Year's Eve, from 19:00 to 02:00.
-
-Strikes hit both cities on 31 December, with Metro do Porto drivers walking out too. Extra Transtejo Soflusa ferries on the Tejo and STCP's all-night buses in Porto are the way home.
-
-Our take: Free fireworks are nice, but this NYE the real headliner is knowing how you get home after 02:00.
-
-@mizzymilesx @davidfonseca @osquatroemeia @insertcoinbaile @whamofficial @britneyspears
-
-Full story → hardmag.pt (link in bio)
-
-Source and photo: Diário de Notícias
-
-#lisbon #porto #newyearseve #nightlife #metrodelisboa #lisboa
-```
-</details>
-
-Verificado: reel online (10.7 MB), cover online, caption ok (640 chars) · narration: 5 lines · Instagram accepted the reel
-
 ### quarta, 30/12, 22:44 · Noite · ✅ pronto
 **Massive Attack tour DJ Ben Wilcox dies** (news)
 
@@ -61,6 +33,34 @@ Verificado: caption ok (617 chars, 5 hashtags, 5 mentions) · 5 slide(s) online 
 
 
 ## Recentes
+### quarta, 30/12, 20:54 · pt-reel2 · 📤 publicado
+**Metro strikes hit Lisbon and Porto on NYE** (reel)
+
+<img src="https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-12-30/2026-12-30-metro-strikes-hit-lisbon-and-porto-on-nye-reel.jpg" width="260">
+
+<details><summary>Legenda</summary>
+
+```
+The story in 25 seconds, sound on.
+
+Metro de Lisboa runs minimum services only on New Year's Eve, from 19:00 to 02:00.
+
+Strikes hit both cities on 31 December, with Metro do Porto drivers walking out too. Extra Transtejo Soflusa ferries on the Tejo and STCP's all-night buses in Porto are the way home.
+
+Our take: Free fireworks are nice, but this NYE the real headliner is knowing how you get home after 02:00.
+
+@mizzymilesx @davidfonseca @osquatroemeia @insertcoinbaile @whamofficial @britneyspears
+
+Full story → hardmag.pt (link in bio)
+
+Source and photo: Diário de Notícias
+
+#lisbon #porto #newyearseve #nightlife #metrodelisboa #lisboa
+```
+</details>
+
+Verificado: reel online (10.7 MB), cover online, caption ok (640 chars) · narration: 5 lines · Instagram accepted the reel · [ver no Instagram](https://www.instagram.com/hardmag.news/)
+
 ### quarta, 30/12, 19:43 · Cena · 📤 publicado
 **Mike Williams headlines Serra da Estrela rave** (news)
 
@@ -234,27 +234,4 @@ Verificado: caption ok (543 chars, 6 hashtags, 6 mentions) · 4 slide(s) online 
 </details>
 
 Verificado: –
-
-### terça, 29/12, 19:43 · Cena · 📤 publicado
-**AI-made tracks in a DJ set: fair game?** (poll)
-
-<img src="https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-12-29/2026-12-29-poll-ai-tracks-in-dj-sets-1.jpg" width="260">
-
-<details><summary>Legenda</summary>
-
-```
-Dom Dolla calls the rise of AI-made music on Beatport "incredibly depressing", per DJ Mag. Solomun's 'Christmas in Bed 2026' note says machines make music but can't stand beside you on a dancefloor.
-
-The case for fair game: The floor judges the groove, not the process; DJs have played machines, samples and edits for decades, never asking who made them.
-The case for keep it out: Every AI track on Beatport competes for chart space, plays and income with producers who actually stand behind their music.
-
-A: Fair game if it works
-B: Only if it's labelled
-C: Keep it off the floor
-
-#hardmag #aimusic #techno #house #djlife #beatport
-```
-</details>
-
-Verificado: caption ok (632 chars, 6 hashtags, 0 mentions) · 1 slide(s) online · story online · 1 animated stories online · website article ok · Instagram accepted the post · Instagram accepted the story · Instagram accepted the animated story · [ver no Instagram](https://www.instagram.com/hardmag.news/)
 
