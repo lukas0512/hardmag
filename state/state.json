@@ -1,14 +1,5 @@
 {
   "seen": {
-    "81724c221c1b": "2026-12-09T12:02:32.362Z",
-    "56b4862b66ef": "2026-12-09T12:02:32.362Z",
-    "36c929e34571": "2026-12-09T12:02:32.362Z",
-    "8ad401b310e0": "2026-12-09T12:02:32.362Z",
-    "2c3815139084": "2026-12-09T12:02:32.362Z",
-    "aff961c9f094": "2026-12-09T12:02:32.362Z",
-    "237a3c8b3048": "2026-12-09T12:02:32.362Z",
-    "a66982127a8b": "2026-12-09T12:02:32.362Z",
-    "86cc6311c0a2": "2026-12-09T12:02:32.362Z",
     "4091e214b707": "2026-12-09T13:44:39.141Z",
     "4613fc852c1f": "2026-12-09T13:44:39.141Z",
     "1b858d94da4d": "2026-12-09T13:44:39.141Z",
@@ -3325,6 +3316,16 @@
       "slug": "2026-12-30-metro-strikes-hit-lisbon-and-porto-on-nye",
       "at": "2026-12-30T08:47:20.399Z",
       "igMediaId": "18142305763725765"
+    },
+    {
+      "id": "dyk-louievega-2026-12-30",
+      "url": "https://www.instagram.com/louievega/",
+      "title": "Louie Vega's uncle is salsa singer Héctor Lavoe",
+      "headline": "Louie Vega's uncle is salsa singer Héctor Lavoe",
+      "source": "HARDMAG",
+      "slug": "2026-12-30-louie-vegas-uncle-is-salsa-singer-hector-lavoe",
+      "at": "2026-12-30T12:46:18.785Z",
+      "igMediaId": "18083012273439217"
     }
   ]
 }

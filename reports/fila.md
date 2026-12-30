@@ -1,36 +1,10 @@
 # HARDMAG: fila de posts
 
-Atualizado quarta, 30/12, 11:55 (hora de Lisboa). Cada post é escrito, revisado pelo editor-chefe, renderizado e testado na API do Instagram até 2 dias antes do horário. No horário, só é publicado.
+Atualizado quarta, 30/12, 12:47 (hora de Lisboa). Cada post é escrito, revisado pelo editor-chefe, renderizado e testado na API do Instagram até 2 dias antes do horário. No horário, só é publicado.
 
-**Prontos:** 3 · **Horários ainda sem post (próximas 24 h):** quarta, 30/12, 17:55 undefined, quarta, 30/12, 20:54 undefined, quarta, 30/12, 22:44 Noite, quinta, 31/12, 08:54 Notícias PT, quinta, 31/12, 12:33 Almoço, quinta, 31/12, 14:58 Artistas, quinta, 31/12, 17:33 undefined, quinta, 31/12, 19:37 Cena, quinta, 31/12, 20:48 undefined, quinta, 31/12, 22:38 Noite
+**Prontos:** 2 · **Horários ainda sem post (próximas 24 h):** quarta, 30/12, 17:55 undefined, quarta, 30/12, 20:54 undefined, quarta, 30/12, 22:44 Noite, quinta, 31/12, 08:54 Notícias PT, quinta, 31/12, 12:33 Almoço, quinta, 31/12, 14:58 Artistas, quinta, 31/12, 17:33 undefined, quinta, 31/12, 19:37 Cena, quinta, 31/12, 20:48 undefined, quinta, 31/12, 22:38 Noite
 
 ## Próximos
-### quarta, 30/12, 12:26 · Almoço · ✅ pronto
-**Louie Vega's uncle is salsa singer Héctor Lavoe** (spotlight)
-
-<img src="https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-12-30/2026-12-30-louie-vegas-uncle-is-salsa-singer-hector-lavoe-1.jpg" width="260"> <img src="https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-12-30/2026-12-30-louie-vegas-uncle-is-salsa-singer-hector-lavoe-2.jpg" width="130"> <img src="https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-12-30/2026-12-30-louie-vegas-uncle-is-salsa-singer-hector-lavoe-3.jpg" width="130"> <img src="https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-12-30/2026-12-30-louie-vegas-uncle-is-salsa-singer-hector-lavoe-4.jpg" width="130"> <img src="https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-12-30/2026-12-30-louie-vegas-uncle-is-salsa-singer-hector-lavoe-5.jpg" width="130">
-
-<details><summary>Legenda</summary>
-
-```
-Louie Vega (@louievega) of Masters At Work has salsa royalty in the family.
-
-His uncle was Héctor Lavoe, singer of the Fania All-Stars. Traxsource named Louie its number 1 artist of 2021.
-
-Our take: The Latin pulse in Louie Vega's house music is inheritance, not a trend.
-
-@djkennydope @djtoddterry @erickmorillo @marcanthony @erasureinfo
-
-Full story → hardmag.pt (link in bio)
-
-📸 Marc Antomattei, CC BY-SA 3.0, via Wikimedia Commons
-
-#louievega #mastersatwork #housemusic #hectorlavoe #salsa
-```
-</details>
-
-Verificado: caption ok (493 chars, 5 hashtags, 6 mentions) · 5 slide(s) online · video online · story online · 1 animated stories online · website article ok · Instagram accepted the post (with motion cover) · Instagram accepted the story · Instagram accepted the animated story
-
 ### quarta, 30/12, 15:19 · Artistas · ✅ pronto
 **Todd Terry crossed house with hip-hop breaks** (spotlight)
 
@@ -85,6 +59,32 @@ Verificado: caption ok (641 chars, 6 hashtags, 4 mentions) · 5 slide(s) online 
 
 
 ## Recentes
+### quarta, 30/12, 12:26 · Almoço · 📤 publicado
+**Louie Vega's uncle is salsa singer Héctor Lavoe** (spotlight)
+
+<img src="https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-12-30/2026-12-30-louie-vegas-uncle-is-salsa-singer-hector-lavoe-1.jpg" width="260"> <img src="https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-12-30/2026-12-30-louie-vegas-uncle-is-salsa-singer-hector-lavoe-2.jpg" width="130"> <img src="https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-12-30/2026-12-30-louie-vegas-uncle-is-salsa-singer-hector-lavoe-3.jpg" width="130"> <img src="https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-12-30/2026-12-30-louie-vegas-uncle-is-salsa-singer-hector-lavoe-4.jpg" width="130"> <img src="https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-12-30/2026-12-30-louie-vegas-uncle-is-salsa-singer-hector-lavoe-5.jpg" width="130">
+
+<details><summary>Legenda</summary>
+
+```
+Louie Vega (@louievega) of Masters At Work has salsa royalty in the family.
+
+His uncle was Héctor Lavoe, singer of the Fania All-Stars. Traxsource named Louie its number 1 artist of 2021.
+
+Our take: The Latin pulse in Louie Vega's house music is inheritance, not a trend.
+
+@djkennydope @djtoddterry @erickmorillo @marcanthony @erasureinfo
+
+Full story → hardmag.pt (link in bio)
+
+📸 Marc Antomattei, CC BY-SA 3.0, via Wikimedia Commons
+
+#louievega #mastersatwork #housemusic #hectorlavoe #salsa
+```
+</details>
+
+Verificado: caption ok (493 chars, 5 hashtags, 6 mentions) · 5 slide(s) online · video online · story online · 1 animated stories online · website article ok · Instagram accepted the post (with motion cover) · Instagram accepted the story · Instagram accepted the animated story · [ver no Instagram](https://www.instagram.com/hardmag.news/)
+
 ### quarta, 30/12, 08:35 · Notícias PT · 📤 publicado
 **Metro strikes hit Lisbon and Porto on NYE** (news)
 
@@ -255,30 +255,4 @@ Full story → hardmag.pt (link in bio)
 </details>
 
 Verificado: caption ok (614 chars, 5 hashtags, 4 mentions) · 5 slide(s) online · video online · story online · 1 animated stories online · website article ok · Instagram accepted the post (with motion cover) · Instagram accepted the story · Instagram accepted the animated story · [ver no Instagram](https://www.instagram.com/hardmag.news/)
-
-### terça, 29/12, 08:58 · Notícias PT · 📤 publicado
-**Buraka Som Sistema built progressive kuduro** (spotlight)
-
-<img src="https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-12-29/2026-12-29-buraka-som-sistema-built-progressive-kuduro-1.jpg" width="260"> <img src="https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-12-29/2026-12-29-buraka-som-sistema-built-progressive-kuduro-2.jpg" width="130"> <img src="https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-12-29/2026-12-29-buraka-som-sistema-built-progressive-kuduro-3.jpg" width="130"> <img src="https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-12-29/2026-12-29-buraka-som-sistema-built-progressive-kuduro-4.jpg" width="130"> <img src="https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-12-29/2026-12-29-buraka-som-sistema-built-progressive-kuduro-5.jpg" width="130">
-
-<details><summary>Legenda</summary>
-
-```
-From Buraca, Amadora, to Glastonbury: the crew credited with progressive kuduro.
-
-Buraka Som Sistema (@burakaofficial), founded in 2002 by Branko (@brankoofficial), DJ Riot, Conductor and Kalaf Ângelo Epalanga, won MTV's Best Portuguese Act in 2008. They went on hiatus after a 1 July 2016 farewell in Lisbon, then reunited at NOS Alive (@nos_alive) on 11 July 2026.
-
-Our take: Every batida and kuduro-house night in Lisbon owes Buraka Som Sistema a debt, and a NOS Alive reunion was overdue.
-
-@miamatangi
-
-Full story → hardmag.pt (link in bio)
-
-📸 Libertinus, CC BY-SA 2.0, via Wikimedia Commons
-
-#kuduro #burakasomsistema #lisbon #enchufada #clubmusic #portugal
-```
-</details>
-
-Verificado: caption ok (663 chars, 6 hashtags, 4 mentions) · 5 slide(s) online · video online · story online · 1 animated stories online · website article ok · Instagram accepted the post (with motion cover) · Instagram accepted the story · Instagram accepted the animated story · [ver no Instagram](https://www.instagram.com/hardmag.news/)
 
