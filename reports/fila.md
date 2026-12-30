@@ -1,36 +1,10 @@
 # HARDMAG: fila de posts
 
-Atualizado quarta, 30/12, 18:21 (hora de Lisboa). Cada post é escrito, revisado pelo editor-chefe, renderizado e testado na API do Instagram até 2 dias antes do horário. No horário, só é publicado.
+Atualizado quarta, 30/12, 19:46 (hora de Lisboa). Cada post é escrito, revisado pelo editor-chefe, renderizado e testado na API do Instagram até 2 dias antes do horário. No horário, só é publicado.
 
-**Prontos:** 3 · **Horários ainda sem post (próximas 24 h):** quinta, 31/12, 08:54 Notícias PT, quinta, 31/12, 12:33 Almoço, quinta, 31/12, 14:58 Artistas, quinta, 31/12, 17:33 undefined, quinta, 31/12, 19:37 Cena, quinta, 31/12, 20:48 undefined, quinta, 31/12, 22:38 Noite
+**Prontos:** 2 · **Horários ainda sem post (próximas 24 h):** quinta, 31/12, 08:54 Notícias PT, quinta, 31/12, 12:33 Almoço, quinta, 31/12, 14:58 Artistas, quinta, 31/12, 17:33 undefined, quinta, 31/12, 19:37 Cena, quinta, 31/12, 20:48 undefined, quinta, 31/12, 22:38 Noite
 
 ## Próximos
-### quarta, 30/12, 19:43 · Cena · ✅ pronto
-**Mike Williams headlines Serra da Estrela rave** (news)
-
-<img src="https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-12-30/2026-12-30-mike-williams-headlines-serra-da-estrela-rave-1.jpg" width="260"> <img src="https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-12-30/2026-12-30-mike-williams-headlines-serra-da-estrela-rave-2.jpg" width="130"> <img src="https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-12-30/2026-12-30-mike-williams-headlines-serra-da-estrela-rave-3.jpg" width="130"> <img src="https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-12-30/2026-12-30-mike-williams-headlines-serra-da-estrela-rave-4.jpg" width="130"> <img src="https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-12-30/2026-12-30-mike-williams-headlines-serra-da-estrela-rave-5.jpg" width="130">
-
-<details><summary>Legenda</summary>
-
-```
-Serra da Estrela's winter rave sold out its presale in just over 24 hours.
-
-Mountain Experience by SOMNII returns to Penhas da Saúde on 27 February with Mike Williams (@mikewilliams), the Dutch DJ who has played Tomorrowland and Ultra, as its first international headliner, plus Pete Tha Zouk (@petethazouk), Carlos Manaça (@djcarlosmanaca) and KEVU.
-
-Our take: A February rave in the Serra beats another warehouse weekend; Carlos Manaça and KEVU are the real draws.
-
-@djpedrocarrilho
-
-Full story → hardmag.pt (link in bio)
-
-Source and photo: Observador
-
-#serradaestrela #somnii #portugalnightlife #afrohouse #electronicmusic #winterfestival
-```
-</details>
-
-Verificado: caption ok (641 chars, 6 hashtags, 4 mentions) · 5 slide(s) online · story online · 1 animated stories online · website article ok · Instagram accepted the post · Instagram accepted the story · Instagram accepted the animated story
-
 ### quarta, 30/12, 20:54 · pt-reel2 · ✅ pronto
 **Metro strikes hit Lisbon and Porto on NYE** (reel)
 
@@ -87,6 +61,32 @@ Verificado: caption ok (617 chars, 5 hashtags, 5 mentions) · 5 slide(s) online 
 
 
 ## Recentes
+### quarta, 30/12, 19:43 · Cena · 📤 publicado
+**Mike Williams headlines Serra da Estrela rave** (news)
+
+<img src="https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-12-30/2026-12-30-mike-williams-headlines-serra-da-estrela-rave-1.jpg" width="260"> <img src="https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-12-30/2026-12-30-mike-williams-headlines-serra-da-estrela-rave-2.jpg" width="130"> <img src="https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-12-30/2026-12-30-mike-williams-headlines-serra-da-estrela-rave-3.jpg" width="130"> <img src="https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-12-30/2026-12-30-mike-williams-headlines-serra-da-estrela-rave-4.jpg" width="130"> <img src="https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-12-30/2026-12-30-mike-williams-headlines-serra-da-estrela-rave-5.jpg" width="130">
+
+<details><summary>Legenda</summary>
+
+```
+Serra da Estrela's winter rave sold out its presale in just over 24 hours.
+
+Mountain Experience by SOMNII returns to Penhas da Saúde on 27 February with Mike Williams (@mikewilliams), the Dutch DJ who has played Tomorrowland and Ultra, as its first international headliner, plus Pete Tha Zouk (@petethazouk), Carlos Manaça (@djcarlosmanaca) and KEVU.
+
+Our take: A February rave in the Serra beats another warehouse weekend; Carlos Manaça and KEVU are the real draws.
+
+@djpedrocarrilho
+
+Full story → hardmag.pt (link in bio)
+
+Source and photo: Observador
+
+#serradaestrela #somnii #portugalnightlife #afrohouse #electronicmusic #winterfestival
+```
+</details>
+
+Verificado: caption ok (641 chars, 6 hashtags, 4 mentions) · 5 slide(s) online · story online · 1 animated stories online · website article ok · Instagram accepted the post · Instagram accepted the story · Instagram accepted the animated story · [ver no Instagram](https://www.instagram.com/hardmag.news/)
+
 ### quarta, 30/12, 17:55 · pt-reel · 📤 publicado
 **Lux Frágil and Gare dance into 2027** (reel)
 
@@ -257,32 +257,4 @@ C: Keep it off the floor
 </details>
 
 Verificado: caption ok (632 chars, 6 hashtags, 0 mentions) · 1 slide(s) online · story online · 1 animated stories online · website article ok · Instagram accepted the post · Instagram accepted the story · Instagram accepted the animated story · [ver no Instagram](https://www.instagram.com/hardmag.news/)
-
-### terça, 29/12, 17:37 · pt-reel · 📤 publicado
-**Padre Guilherme mixes Ave Maria into club sets** (reel)
-
-<img src="https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-12-29/2026-12-28-padre-guilherme-mixes-ave-maria-into-club-sets-reel.jpg" width="260">
-
-<details><summary>Legenda</summary>
-
-```
-The story in 30 seconds, sound on.
-
-Padre Guilherme (@padre.guilherme), a Catholic priest since 1999, is now number 79 in DJ Mag's (@djmagofficial) Top 100.
-
-The DJ priest from Guimarães has gone viral twice: with an early-morning World Youth Day set in Lisbon in 2023, and with a 2025 set in Košice, Slovakia, that featured Pope Leo XIV (@pontifex).
-
-Our take: Whatever you believe, a Braga parish priest in DJ Mag's Top 100 is the most unlikely Portuguese success story in club music.
-
-@karetus @luxaeternarecords @untoldfestival @medusa_festival
-
-Full story → hardmag.pt (link in bio)
-
-📸 Nuță Lucian from Cluj-Napoca, Romania, CC BY-SA 4.0, via Wikimedia Commons
-
-#padreguilherme #djpriest #electronicmusic #portugal #djmagtop100 #luxaeternarecords
-```
-</details>
-
-Verificado: reel online (11.0 MB), cover online, caption ok (752 chars) · narration: 5 lines · Instagram accepted the reel · [ver no Instagram](https://www.instagram.com/hardmag.news/)
 
