@@ -1,85 +1,5 @@
 [
   {
-    "key": "2026-12-16-pt-news",
-    "day": "2026-12-16",
-    "slot": "pt-news",
-    "at": "2026-12-16T08:38:00.000Z",
-    "status": "posted",
-    "preparedAt": "2026-12-16T02:13:04.457Z",
-    "headline": "Emanuel Satie lands on Max Styler's Nu Moda",
-    "kind": "news",
-    "urls": [
-      "https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-12-16/2026-12-16-emanuel-satie-lands-on-max-stylers-nu-moda-1.jpg",
-      "https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-12-16/2026-12-16-emanuel-satie-lands-on-max-stylers-nu-moda-2.jpg"
-    ],
-    "videoUrl": "https://cdn.jsdelivr.net/gh/lukas0512/hardmag@media/media/2026-12-16/2026-12-16-emanuel-satie-lands-on-max-stylers-nu-moda-1.mp4",
-    "storyUrl": "https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-12-16/2026-12-16-emanuel-satie-lands-on-max-stylers-nu-moda-story.jpg",
-    "caption": "One side for the club, one side for the soul.\n\nLisbon-based producer Emanuel Satie debuts on Max Styler's label Nu Moda with 'The Bassline / Lost n Found'. The flip, 'Lost n Found', features vocals from Irish singer-songwriter Stee Downes.\n\nOur take: A Lisbon-based producer on an international house label should be on local booths' playlists before anyone else's.\n\nFull story → hardmag.pt (link in bio)\n\nSource and photo: @electronicgroove\n\n#housemusic #lisbon #numoda #emanuelsatie #newmusic",
-    "handles": [],
-    "article": {
-      "slug": "2026-12-16-emanuel-satie-lands-on-max-stylers-nu-moda",
-      "kicker": "RELEASE",
-      "headline": "Emanuel Satie lands on Max Styler's Nu Moda",
-      "highlight": [
-        "Emanuel Satie"
-      ],
-      "standfirst": "The Lisbon-based German producer makes his Nu Moda debut with 'The Bassline / Lost n Found', a two-track house single.",
-      "body": [
-        "Emanuel Satie, a German-born producer based in Lisbon, has made his debut on Nu Moda, the label run by Max Styler. The release is a double-sided single, 'The Bassline / Lost n Found'.",
-        "The two tracks show two different sides of how Satie approaches house music. 'The Bassline' leads the release and is the one built for the floor: driving rhythms and raw grooves made for club play.",
-        "The flip side, 'Lost n Found', goes softer. Irish singer-songwriter and multi-instrumentalist Stee Downes sings on it, with soulful vocals over piano stabs, melodic synth lines and FM bass textures. This one is for the moment the room breathes out, not the peak.",
-        "Satie and Downes have worked together before. Earlier this year they released 'Lifted' with Maga and Tim Engelhardt on Factory 93 Records, so this is a partnership that keeps coming back.",
-        "For Lisbon, it's one more name from the city's own producer community landing on an international house imprint. 'The Bassline / Lost n Found' is out now on Nu Moda."
-      ],
-      "source": "Electronic Groove",
-      "sourceUrl": "https://electronicgroove.com/emanuel-satie-makes-nu-moda-debut-with-double-sided-single/",
-      "image": "https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-12-16/2026-12-16-emanuel-satie-lands-on-max-stylers-nu-moda-photo1.jpg",
-      "hashtags": [
-        "housemusic",
-        "lisbon",
-        "numoda",
-        "emanuelsatie",
-        "newmusic"
-      ],
-      "issue": 116,
-      "points": [],
-      "beat": "club",
-      "heat": 4,
-      "quality": {
-        "interest": 6,
-        "accuracy": 10,
-        "hook": 7
-      },
-      "slot": "pt-news"
-    },
-    "posted": {
-      "id": "c47860410020",
-      "url": "https://electronicgroove.com/emanuel-satie-makes-nu-moda-debut-with-double-sided-single/",
-      "title": "Emanuel Satie makes Nu Moda debut with double-sided single",
-      "headline": "Emanuel Satie lands on Max Styler's Nu Moda",
-      "source": "Electronic Groove",
-      "slug": "2026-12-16-emanuel-satie-lands-on-max-stylers-nu-moda"
-    },
-    "storyAt": "2026-12-15T20:00:42.000Z",
-    "checks": [
-      "caption ok (494 chars, 5 hashtags, 1 mentions)",
-      "2 slide(s) online",
-      "video online",
-      "story online",
-      "website article ok",
-      "Instagram accepted the post (with motion cover)",
-      "Instagram accepted the story"
-    ],
-    "previewMsgId": 626,
-    "previewFor": "2026-12-16T02:13:04.457Z",
-    "previewAt": "2026-12-16T02:14:10.727Z",
-    "board": "posted link",
-    "refreshTried": "2026-12-16T03:58:33.631Z",
-    "igMediaId": "18137399575745889",
-    "publishedAt": "2026-12-16T09:27:54.658Z",
-    "permalink": "https://www.instagram.com/p/DhAR-Fbk2I_/"
-  },
-  {
     "key": "2026-12-16-pt-midday",
     "day": "2026-12-16",
     "slot": "pt-midday",
@@ -7306,7 +7226,7 @@
     "day": "2026-12-30",
     "slot": "pt-news",
     "at": "2026-12-30T08:35:00.000Z",
-    "status": "ready",
+    "status": "posted",
     "preparedAt": "2026-12-30T00:59:39.145Z",
     "headline": "Metro strikes hit Lisbon and Porto on NYE",
     "kind": "news",
@@ -7403,7 +7323,9 @@
     "previewFor": "2026-12-30T00:59:39.145Z",
     "previewAt": "2026-12-30T01:02:07.642Z",
     "board": "new",
-    "refreshTried": "2026-12-30T03:45:58.083Z"
+    "refreshTried": "2026-12-30T03:45:58.083Z",
+    "igMediaId": "18142305763725765",
+    "publishedAt": "2026-12-30T08:47:20.399Z"
   },
   {
     "key": "2026-12-30-pt-midday",

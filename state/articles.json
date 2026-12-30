@@ -1,5 +1,54 @@
 [
   {
+    "slug": "2026-12-30-metro-strikes-hit-lisbon-and-porto-on-nye",
+    "kicker": "NEWS",
+    "headline": "Metro strikes hit Lisbon and Porto on NYE",
+    "highlight": [
+      "Lisbon and Porto"
+    ],
+    "standfirst": "Metro de Lisboa runs minimum services only, 19:00 to 02:00, during a New Year's Eve strike, and Metro do Porto drivers strike too.",
+    "body": [
+      "If you're heading out tomorrow night, plan the trip home first. Metro de Lisboa is on strike on 31 December, with minimum services set from 19:00 on New Year's Eve until 02:00 on 1 January. In Porto, Metro do Porto drivers are striking too.",
+      "There are alternatives. Transtejo Soflusa adds 43 departures on the Tejo on 31 December to meet demand. In Porto, bus operator STCP has announced a special operation to keep service running all night, with more frequent buses across the Porto district.",
+      "Lisbon's free party is at Terreiro do Paço: a Festa m80 with hits from Queen, Britney Spears, Doce and Wham!!, played by DJs Francisco Gil and Driss Gabriel with host Paulo Fernandes, plus a VJ, dancers, karaoke and games. 300 drones light up the countdown, ten minutes of fireworks over the Tejo mark midnight, and hip-hop and urban music DJ and producer Mizzy Miles opens the new year.",
+      "Porto's party fills Avenida dos Aliados, with concerts from 20:00 to 02:30. David Fonseca plays, Quatro e Meia follow the fireworks, and at 02:30 Insert Coin take over: the duo of TV and radio host João Paulo Sousa and comedian Joel Rodrigues. Entry is through four streets: rua Clube dos Fenianos, rua Dr. António Luís Gomes, rua Elísio de Melo and rua Dr. Magalhães Lemos. All four have security checks, and glass bottles and pyrotechnics are banned.",
+      "In Cascais, Paulo Gonzo plays the Jardins do Casino Estoril from 21:30 and Bárbara Bandeira takes the stage at midnight, with DJs and fireworks at the Baía de Cascais and seven launch points along the coast."
+    ],
+    "source": "Diário de Notícias",
+    "sourceUrl": "https://www.dn.pt/viver/as-festas-gratuitas-que-vo-animar-a-passagem-de-ano-em-todo-o-pas",
+    "image": "https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-12-30/2026-12-30-metro-strikes-hit-lisbon-and-porto-on-nye-photo1.webp",
+    "hashtags": [
+      "lisbon",
+      "porto",
+      "newyearseve",
+      "nightlife",
+      "metrodelisboa",
+      "lisboa"
+    ],
+    "issue": 190,
+    "points": [
+      {
+        "title": "Terreiro do Paço",
+        "text": "Free Festa m80 with hits from Queen, Wham!!, Doce and Britney Spears, DJs Francisco Gil and Driss Gabriel. 300 drones, ten minutes of fireworks over the Tejo, then Mizzy Miles."
+      },
+      {
+        "title": "Avenida dos Aliados",
+        "text": "Free concerts 20:00 to 02:30: David Fonseca, Quatro e Meia after the fireworks, Insert Coin at 02:30. Four entrances, security checks, no glass bottles or pyrotechnics."
+      }
+    ],
+    "beat": "pt",
+    "sound": "HOUSE",
+    "heat": 6,
+    "quality": {
+      "interest": 6,
+      "accuracy": 9,
+      "hook": 7
+    },
+    "slot": "pt-news",
+    "date": "2026-12-30T08:47:20.399Z",
+    "igMediaId": "18142305763725765"
+  },
+  {
     "slug": "2026-12-29-lux-fragil-and-gare-dance-into-2027",
     "kicker": "LINEUP",
     "headline": "Lux Frágil and Gare dance into 2027",

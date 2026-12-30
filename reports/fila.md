@@ -1,36 +1,10 @@
 # HARDMAG: fila de posts
 
-Atualizado quarta, 30/12, 07:43 (hora de Lisboa). Cada post é escrito, revisado pelo editor-chefe, renderizado e testado na API do Instagram até 2 dias antes do horário. No horário, só é publicado.
+Atualizado quarta, 30/12, 08:48 (hora de Lisboa). Cada post é escrito, revisado pelo editor-chefe, renderizado e testado na API do Instagram até 2 dias antes do horário. No horário, só é publicado.
 
-**Prontos:** 3 · **Horários ainda sem post (próximas 24 h):** quarta, 30/12, 17:55 undefined, quarta, 30/12, 19:43 Cena, quarta, 30/12, 20:54 undefined, quarta, 30/12, 22:44 Noite, quinta, 31/12, 08:54 Notícias PT, quinta, 31/12, 12:33 Almoço, quinta, 31/12, 14:58 Artistas, quinta, 31/12, 17:33 undefined, quinta, 31/12, 19:37 Cena, quinta, 31/12, 20:48 undefined, quinta, 31/12, 22:38 Noite
+**Prontos:** 2 · **Horários ainda sem post (próximas 24 h):** quarta, 30/12, 17:55 undefined, quarta, 30/12, 19:43 Cena, quarta, 30/12, 20:54 undefined, quarta, 30/12, 22:44 Noite, quinta, 31/12, 08:54 Notícias PT, quinta, 31/12, 12:33 Almoço, quinta, 31/12, 14:58 Artistas, quinta, 31/12, 17:33 undefined, quinta, 31/12, 19:37 Cena, quinta, 31/12, 20:48 undefined, quinta, 31/12, 22:38 Noite
 
 ## Próximos
-### quarta, 30/12, 08:35 · Notícias PT · ✅ pronto
-**Metro strikes hit Lisbon and Porto on NYE** (news)
-
-<img src="https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-12-30/2026-12-30-metro-strikes-hit-lisbon-and-porto-on-nye-1.jpg" width="260"> <img src="https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-12-30/2026-12-30-metro-strikes-hit-lisbon-and-porto-on-nye-2.jpg" width="130"> <img src="https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-12-30/2026-12-30-metro-strikes-hit-lisbon-and-porto-on-nye-3.jpg" width="130"> <img src="https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-12-30/2026-12-30-metro-strikes-hit-lisbon-and-porto-on-nye-4.jpg" width="130">
-
-<details><summary>Legenda</summary>
-
-```
-Metro de Lisboa runs minimum services only on New Year's Eve, from 19:00 to 02:00.
-
-Strikes hit both cities on 31 December, with Metro do Porto drivers walking out too. Extra Transtejo Soflusa ferries on the Tejo and STCP's all-night buses in Porto are the way home.
-
-Our take: Free fireworks are nice, but this NYE the real headliner is knowing how you get home after 02:00.
-
-@mizzymilesx @davidfonseca @osquatroemeia @insertcoinbaile @whamofficial @britneyspears
-
-Full story → hardmag.pt (link in bio)
-
-Source and photo: Diário de Notícias
-
-#lisbon #porto #newyearseve #nightlife #metrodelisboa #lisboa
-```
-</details>
-
-Verificado: caption ok (604 chars, 6 hashtags, 6 mentions) · 4 slide(s) online · video online · story online · 1 animated stories online · website article ok · Instagram accepted the post (with motion cover) · Instagram accepted the story · Instagram accepted the animated story
-
 ### quarta, 30/12, 12:26 · Almoço · ✅ pronto
 **Louie Vega's uncle is salsa singer Héctor Lavoe** (spotlight)
 
@@ -85,6 +59,32 @@ Verificado: caption ok (724 chars, 5 hashtags, 7 mentions) · 5 slide(s) online 
 
 
 ## Recentes
+### quarta, 30/12, 08:35 · Notícias PT · 📤 publicado
+**Metro strikes hit Lisbon and Porto on NYE** (news)
+
+<img src="https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-12-30/2026-12-30-metro-strikes-hit-lisbon-and-porto-on-nye-1.jpg" width="260"> <img src="https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-12-30/2026-12-30-metro-strikes-hit-lisbon-and-porto-on-nye-2.jpg" width="130"> <img src="https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-12-30/2026-12-30-metro-strikes-hit-lisbon-and-porto-on-nye-3.jpg" width="130"> <img src="https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-12-30/2026-12-30-metro-strikes-hit-lisbon-and-porto-on-nye-4.jpg" width="130">
+
+<details><summary>Legenda</summary>
+
+```
+Metro de Lisboa runs minimum services only on New Year's Eve, from 19:00 to 02:00.
+
+Strikes hit both cities on 31 December, with Metro do Porto drivers walking out too. Extra Transtejo Soflusa ferries on the Tejo and STCP's all-night buses in Porto are the way home.
+
+Our take: Free fireworks are nice, but this NYE the real headliner is knowing how you get home after 02:00.
+
+@mizzymilesx @davidfonseca @osquatroemeia @insertcoinbaile @whamofficial @britneyspears
+
+Full story → hardmag.pt (link in bio)
+
+Source and photo: Diário de Notícias
+
+#lisbon #porto #newyearseve #nightlife #metrodelisboa #lisboa
+```
+</details>
+
+Verificado: caption ok (604 chars, 6 hashtags, 6 mentions) · 4 slide(s) online · video online · story online · 1 animated stories online · website article ok · Instagram accepted the post (with motion cover) · Instagram accepted the story · Instagram accepted the animated story · [ver no Instagram](https://www.instagram.com/hardmag.news/)
+
 ### terça, 29/12, 22:44 · Noite · 📤 publicado
 **Lux Frágil and Gare dance into 2027** (news)
 
@@ -255,20 +255,4 @@ Full story → hardmag.pt (link in bio)
 </details>
 
 Verificado: caption ok (663 chars, 6 hashtags, 4 mentions) · 5 slide(s) online · video online · story online · 1 animated stories online · website article ok · Instagram accepted the post (with motion cover) · Instagram accepted the story · Instagram accepted the animated story · [ver no Instagram](https://www.instagram.com/hardmag.news/)
-
-### segunda, 28/12, 22:50 · Noite · ⏭️ pulado
-**(no post: nothing cleared the bar, and there is a poll close by)** (news)
-
-> Erro: nothing cleared the bar, and there is a poll close by
-
-
-
-<details><summary>Legenda</summary>
-
-```
-
-```
-</details>
-
-Verificado: –
 
