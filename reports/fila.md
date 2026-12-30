@@ -1,8 +1,8 @@
 # HARDMAG: fila de posts
 
-Atualizado quarta, 30/12, 18:06 (hora de Lisboa). Cada post é escrito, revisado pelo editor-chefe, renderizado e testado na API do Instagram até 2 dias antes do horário. No horário, só é publicado.
+Atualizado quarta, 30/12, 18:21 (hora de Lisboa). Cada post é escrito, revisado pelo editor-chefe, renderizado e testado na API do Instagram até 2 dias antes do horário. No horário, só é publicado.
 
-**Prontos:** 2 · **Horários ainda sem post (próximas 24 h):** quarta, 30/12, 20:54 undefined, quinta, 31/12, 08:54 Notícias PT, quinta, 31/12, 12:33 Almoço, quinta, 31/12, 14:58 Artistas, quinta, 31/12, 17:33 undefined, quinta, 31/12, 19:37 Cena, quinta, 31/12, 20:48 undefined, quinta, 31/12, 22:38 Noite
+**Prontos:** 3 · **Horários ainda sem post (próximas 24 h):** quinta, 31/12, 08:54 Notícias PT, quinta, 31/12, 12:33 Almoço, quinta, 31/12, 14:58 Artistas, quinta, 31/12, 17:33 undefined, quinta, 31/12, 19:37 Cena, quinta, 31/12, 20:48 undefined, quinta, 31/12, 22:38 Noite
 
 ## Próximos
 ### quarta, 30/12, 19:43 · Cena · ✅ pronto
@@ -30,6 +30,34 @@ Source and photo: Observador
 </details>
 
 Verificado: caption ok (641 chars, 6 hashtags, 4 mentions) · 5 slide(s) online · story online · 1 animated stories online · website article ok · Instagram accepted the post · Instagram accepted the story · Instagram accepted the animated story
+
+### quarta, 30/12, 20:54 · pt-reel2 · ✅ pronto
+**Metro strikes hit Lisbon and Porto on NYE** (reel)
+
+<img src="https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-12-30/2026-12-30-metro-strikes-hit-lisbon-and-porto-on-nye-reel.jpg" width="260">
+
+<details><summary>Legenda</summary>
+
+```
+The story in 25 seconds, sound on.
+
+Metro de Lisboa runs minimum services only on New Year's Eve, from 19:00 to 02:00.
+
+Strikes hit both cities on 31 December, with Metro do Porto drivers walking out too. Extra Transtejo Soflusa ferries on the Tejo and STCP's all-night buses in Porto are the way home.
+
+Our take: Free fireworks are nice, but this NYE the real headliner is knowing how you get home after 02:00.
+
+@mizzymilesx @davidfonseca @osquatroemeia @insertcoinbaile @whamofficial @britneyspears
+
+Full story → hardmag.pt (link in bio)
+
+Source and photo: Diário de Notícias
+
+#lisbon #porto #newyearseve #nightlife #metrodelisboa #lisboa
+```
+</details>
+
+Verificado: reel online (10.7 MB), cover online, caption ok (640 chars) · narration: 5 lines · Instagram accepted the reel
 
 ### quarta, 30/12, 22:44 · Noite · ✅ pronto
 **Massive Attack tour DJ Ben Wilcox dies** (news)
