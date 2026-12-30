@@ -1,8 +1,8 @@
 # HARDMAG: fila de posts
 
-Atualizado quarta, 30/12, 15:29 (hora de Lisboa). Cada post é escrito, revisado pelo editor-chefe, renderizado e testado na API do Instagram até 2 dias antes do horário. No horário, só é publicado.
+Atualizado quarta, 30/12, 15:43 (hora de Lisboa). Cada post é escrito, revisado pelo editor-chefe, renderizado e testado na API do Instagram até 2 dias antes do horário. No horário, só é publicado.
 
-**Prontos:** 2 · **Horários ainda sem post (próximas 24 h):** quarta, 30/12, 20:54 undefined, quarta, 30/12, 22:44 Noite, quinta, 31/12, 08:54 Notícias PT, quinta, 31/12, 12:33 Almoço, quinta, 31/12, 14:58 Artistas, quinta, 31/12, 17:33 undefined, quinta, 31/12, 19:37 Cena, quinta, 31/12, 20:48 undefined, quinta, 31/12, 22:38 Noite
+**Prontos:** 3 · **Horários ainda sem post (próximas 24 h):** quarta, 30/12, 20:54 undefined, quinta, 31/12, 08:54 Notícias PT, quinta, 31/12, 12:33 Almoço, quinta, 31/12, 14:58 Artistas, quinta, 31/12, 17:33 undefined, quinta, 31/12, 19:37 Cena, quinta, 31/12, 20:48 undefined, quinta, 31/12, 22:38 Noite
 
 ## Próximos
 ### quarta, 30/12, 17:55 · pt-reel · ✅ pronto
@@ -58,6 +58,32 @@ Source and photo: Observador
 </details>
 
 Verificado: caption ok (641 chars, 6 hashtags, 4 mentions) · 5 slide(s) online · story online · 1 animated stories online · website article ok · Instagram accepted the post · Instagram accepted the story · Instagram accepted the animated story
+
+### quarta, 30/12, 22:44 · Noite · ✅ pronto
+**Massive Attack tour DJ Ben Wilcox dies** (news)
+
+<img src="https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-12-30/2026-12-30-massive-attack-tour-dj-ben-wilcox-dies-1.jpg" width="260"> <img src="https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-12-30/2026-12-30-massive-attack-tour-dj-ben-wilcox-dies-2.jpg" width="130"> <img src="https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-12-30/2026-12-30-massive-attack-tour-dj-ben-wilcox-dies-3.jpg" width="130"> <img src="https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-12-30/2026-12-30-massive-attack-tour-dj-ben-wilcox-dies-4.jpg" width="130"> <img src="https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-12-30/2026-12-30-massive-attack-tour-dj-ben-wilcox-dies-5.jpg" width="130">
+
+<details><summary>Legenda</summary>
+
+```
+Ben Wilcox, Sirkus Records founder and Massive Attack's (@massiveattackofficial) 'Protection' tour DJ, died on 27 December.
+
+The London DJ and producer was a '90s resident at That's How It Is in the West End, and Gilles Peterson (@gillespeterson), who played there with him, paid tribute on Instagram.
+
+Our take: Residents like Ben Wilcox build the nights the rest of us inherit, in London or Lisbon, and that work deserves remembering.
+
+@unkleofficial @weouthereevents
+
+Full story → hardmag.pt (link in bio)
+
+Source and photo: @electronicgroove
+
+#benwilcox #sirkusrecords #gillespeterson #thatshowitis #massiveattack
+```
+</details>
+
+Verificado: caption ok (617 chars, 5 hashtags, 5 mentions) · 5 slide(s) online · video online · story online · 1 animated stories online · website article ok · Instagram accepted the post (with motion cover) · Instagram accepted the story · Instagram accepted the animated story
 
 
 ## Recentes
