@@ -1,38 +1,10 @@
 # HARDMAG: fila de posts
 
-Atualizado quinta, 31/12, 18:16 (hora de Lisboa). Cada post é escrito, revisado pelo editor-chefe, renderizado e testado na API do Instagram até 2 dias antes do horário. No horário, só é publicado.
+Atualizado quinta, 31/12, 21:06 (hora de Lisboa). Cada post é escrito, revisado pelo editor-chefe, renderizado e testado na API do Instagram até 2 dias antes do horário. No horário, só é publicado.
 
-**Prontos:** 2 · **Horários ainda sem post (próximas 24 h):** sexta, 01/01, 09:01 Notícias PT, sexta, 01/01, 12:24 Almoço, sexta, 01/01, 15:18 Artistas, sexta, 01/01, 17:40 undefined, sexta, 01/01, 19:30 Cena, sexta, 01/01, 21:22 undefined, sexta, 01/01, 22:31 Noite
+**Prontos:** 1 · **Horários ainda sem post (próximas 24 h):** sexta, 01/01, 09:01 Notícias PT, sexta, 01/01, 12:24 Almoço, sexta, 01/01, 15:18 Artistas, sexta, 01/01, 17:40 undefined, sexta, 01/01, 19:30 Cena, sexta, 01/01, 21:22 undefined, sexta, 01/01, 22:31 Noite
 
 ## Próximos
-### quinta, 31/12, 20:48 · pt-reel2 · ✅ pronto
-**Massive Attack tour DJ Ben Wilcox dies** (reel)
-
-<img src="https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-12-31/2026-12-30-massive-attack-tour-dj-ben-wilcox-dies-reel.jpg" width="260">
-
-<details><summary>Legenda</summary>
-
-```
-The story in 30 seconds, sound on.
-
-Ben Wilcox, Sirkus Records founder and Massive Attack's (@massiveattackofficial) 'Protection' tour DJ, died on 27 December.
-
-The London DJ and producer was a '90s resident at That's How It Is in the West End, and Gilles Peterson (@gillespeterson), who played there with him, paid tribute on Instagram.
-
-Our take: Residents like Ben Wilcox build the nights the rest of us inherit, in London or Lisbon, and that work deserves remembering.
-
-@unkleofficial @weouthereevents
-
-Full story → hardmag.pt (link in bio)
-
-Source and photo: @electronicgroove
-
-#benwilcox #sirkusrecords #gillespeterson #thatshowitis #massiveattack
-```
-</details>
-
-Verificado: reel online (11.2 MB), cover online, caption ok (653 chars) · narration: 5 lines · Instagram accepted the reel
-
 ### quinta, 31/12, 22:38 · Noite · ✅ pronto
 **This weekend in Lisbon & Porto, 1–3 Jan** (agenda)
 
@@ -79,6 +51,34 @@ Verificado: caption ok (1697 chars, 7 hashtags, 13 mentions) · 6 slide(s) onlin
 
 
 ## Recentes
+### quinta, 31/12, 20:48 · pt-reel2 · 📤 publicado
+**Massive Attack tour DJ Ben Wilcox dies** (reel)
+
+<img src="https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-12-31/2026-12-30-massive-attack-tour-dj-ben-wilcox-dies-reel.jpg" width="260">
+
+<details><summary>Legenda</summary>
+
+```
+The story in 30 seconds, sound on.
+
+Ben Wilcox, Sirkus Records founder and Massive Attack's (@massiveattackofficial) 'Protection' tour DJ, died on 27 December.
+
+The London DJ and producer was a '90s resident at That's How It Is in the West End, and Gilles Peterson (@gillespeterson), who played there with him, paid tribute on Instagram.
+
+Our take: Residents like Ben Wilcox build the nights the rest of us inherit, in London or Lisbon, and that work deserves remembering.
+
+@unkleofficial @weouthereevents
+
+Full story → hardmag.pt (link in bio)
+
+Source and photo: @electronicgroove
+
+#benwilcox #sirkusrecords #gillespeterson #thatshowitis #massiveattack
+```
+</details>
+
+Verificado: reel online (11.2 MB), cover online, caption ok (653 chars) · narration: 5 lines · Instagram accepted the reel · [ver no Instagram](https://www.instagram.com/hardmag.news/)
+
 ### quinta, 31/12, 19:37 · Cena · ⏭️ pulado
 **(no post: nothing cleared the bar, and there is a poll close by)** (news)
 
@@ -255,32 +255,4 @@ Source and photo: @electronicgroove
 </details>
 
 Verificado: caption ok (617 chars, 5 hashtags, 5 mentions) · 5 slide(s) online · video online · story online · 1 animated stories online · website article ok · Instagram accepted the post (with motion cover) · Instagram accepted the story · Instagram accepted the animated story · [ver no Instagram](https://www.instagram.com/hardmag.news/)
-
-### quarta, 30/12, 20:54 · pt-reel2 · 📤 publicado
-**Metro strikes hit Lisbon and Porto on NYE** (reel)
-
-<img src="https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-12-30/2026-12-30-metro-strikes-hit-lisbon-and-porto-on-nye-reel.jpg" width="260">
-
-<details><summary>Legenda</summary>
-
-```
-The story in 25 seconds, sound on.
-
-Metro de Lisboa runs minimum services only on New Year's Eve, from 19:00 to 02:00.
-
-Strikes hit both cities on 31 December, with Metro do Porto drivers walking out too. Extra Transtejo Soflusa ferries on the Tejo and STCP's all-night buses in Porto are the way home.
-
-Our take: Free fireworks are nice, but this NYE the real headliner is knowing how you get home after 02:00.
-
-@mizzymilesx @davidfonseca @osquatroemeia @insertcoinbaile @whamofficial @britneyspears
-
-Full story → hardmag.pt (link in bio)
-
-Source and photo: Diário de Notícias
-
-#lisbon #porto #newyearseve #nightlife #metrodelisboa #lisboa
-```
-</details>
-
-Verificado: reel online (10.7 MB), cover online, caption ok (640 chars) · narration: 5 lines · Instagram accepted the reel · [ver no Instagram](https://www.instagram.com/hardmag.news/)
 
