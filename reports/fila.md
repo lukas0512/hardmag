@@ -1,36 +1,10 @@
 # HARDMAG: fila de posts
 
-Atualizado quinta, 31/12, 07:14 (hora de Lisboa). Cada post é escrito, revisado pelo editor-chefe, renderizado e testado na API do Instagram até 2 dias antes do horário. No horário, só é publicado.
+Atualizado quinta, 31/12, 09:06 (hora de Lisboa). Cada post é escrito, revisado pelo editor-chefe, renderizado e testado na API do Instagram até 2 dias antes do horário. No horário, só é publicado.
 
-**Prontos:** 3 · **Horários ainda sem post (próximas 24 h):** quinta, 31/12, 19:37 Cena, quinta, 31/12, 20:48 undefined, quinta, 31/12, 22:38 Noite, sexta, 01/01, 09:01 Notícias PT, sexta, 01/01, 12:24 Almoço, sexta, 01/01, 15:18 Artistas, sexta, 01/01, 17:40 undefined, sexta, 01/01, 19:30 Cena, sexta, 01/01, 21:22 undefined, sexta, 01/01, 22:31 Noite
+**Prontos:** 2 · **Horários ainda sem post (próximas 24 h):** quinta, 31/12, 19:37 Cena, quinta, 31/12, 20:48 undefined, quinta, 31/12, 22:38 Noite, sexta, 01/01, 09:01 Notícias PT, sexta, 01/01, 12:24 Almoço, sexta, 01/01, 15:18 Artistas, sexta, 01/01, 17:40 undefined, sexta, 01/01, 19:30 Cena, sexta, 01/01, 21:22 undefined, sexta, 01/01, 22:31 Noite
 
 ## Próximos
-### quinta, 31/12, 08:54 · Notícias PT · ✅ pronto
-**Horst Festival books Overmono and 2manydjs** (news)
-
-<img src="https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-12-31/2026-12-31-horst-festival-books-overmono-and-2manydjs-1.jpg" width="260"> <img src="https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-12-31/2026-12-31-horst-festival-books-overmono-and-2manydjs-2.jpg" width="130"> <img src="https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-12-31/2026-12-31-horst-festival-books-overmono-and-2manydjs-3.jpg" width="130"> <img src="https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-12-31/2026-12-31-horst-festival-books-overmono-and-2manydjs-4.jpg" width="130">
-
-<details><summary>Legenda</summary>
-
-```
-DVS1 (@dvs1hush) plays a house set and Overmono (@overmono) make their Horst Festival debut.
-
-The Belgian festival runs May 6–8, 2027 at Asiat Park in Vilvoorde, with Alchemical Sisters (@alchemical_sisters) live and 2manydjs going back-to-back with Tiga.
-
-Our take: Letting local acts pick their own b2b guest is a format Lisbon and Porto promoters could steal tomorrow.
-
-@2manydjs @jobjobse @erisdrew @octoocta @ogazon.dj @faislebeau @shanticeleste @sky_h1 @cocornel
-
-Full story → hardmag.pt (link in bio)
-
-Source and photo: @electronicgroove
-
-#horstfestival #overmono #alchemicalsisters #dvs1 #belgium #housemusic
-```
-</details>
-
-Verificado: caption ok (616 chars, 6 hashtags, 13 mentions) · 4 slide(s) online · video online · story online · 1 animated stories online · website article ok · Instagram accepted the post (with motion cover) · Instagram accepted the story · Instagram accepted the animated story
-
 ### quinta, 31/12, 12:33 · Almoço · ✅ pronto
 **Dia:Beacon keeps Carl Craig's after-party piece** (spotlight)
 
@@ -85,6 +59,32 @@ Verificado: caption ok (615 chars, 5 hashtags, 4 mentions) · 5 slide(s) online 
 
 
 ## Recentes
+### quinta, 31/12, 08:54 · Notícias PT · 📤 publicado
+**Horst Festival books Overmono and 2manydjs** (news)
+
+<img src="https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-12-31/2026-12-31-horst-festival-books-overmono-and-2manydjs-1.jpg" width="260"> <img src="https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-12-31/2026-12-31-horst-festival-books-overmono-and-2manydjs-2.jpg" width="130"> <img src="https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-12-31/2026-12-31-horst-festival-books-overmono-and-2manydjs-3.jpg" width="130"> <img src="https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-12-31/2026-12-31-horst-festival-books-overmono-and-2manydjs-4.jpg" width="130">
+
+<details><summary>Legenda</summary>
+
+```
+DVS1 (@dvs1hush) plays a house set and Overmono (@overmono) make their Horst Festival debut.
+
+The Belgian festival runs May 6–8, 2027 at Asiat Park in Vilvoorde, with Alchemical Sisters (@alchemical_sisters) live and 2manydjs going back-to-back with Tiga.
+
+Our take: Letting local acts pick their own b2b guest is a format Lisbon and Porto promoters could steal tomorrow.
+
+@2manydjs @jobjobse @erisdrew @octoocta @ogazon.dj @faislebeau @shanticeleste @sky_h1 @cocornel
+
+Full story → hardmag.pt (link in bio)
+
+Source and photo: @electronicgroove
+
+#horstfestival #overmono #alchemicalsisters #dvs1 #belgium #housemusic
+```
+</details>
+
+Verificado: caption ok (616 chars, 6 hashtags, 13 mentions) · 4 slide(s) online · video online · story online · 1 animated stories online · website article ok · Instagram accepted the post (with motion cover) · Instagram accepted the story · Instagram accepted the animated story · [ver no Instagram](https://www.instagram.com/hardmag.news/)
+
 ### quinta, 31/12, 00:32 · pt-reel · 📤 publicado
 **New Year's Eve in Lisbon & Porto, 31 Dec – 1 Jan** (reel)
 
@@ -270,30 +270,4 @@ Full story → hardmag.pt (link in bio)
 </details>
 
 Verificado: caption ok (493 chars, 5 hashtags, 6 mentions) · 5 slide(s) online · video online · story online · 1 animated stories online · website article ok · Instagram accepted the post (with motion cover) · Instagram accepted the story · Instagram accepted the animated story · [ver no Instagram](https://www.instagram.com/hardmag.news/)
-
-### quarta, 30/12, 08:35 · Notícias PT · 📤 publicado
-**Metro strikes hit Lisbon and Porto on NYE** (news)
-
-<img src="https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-12-30/2026-12-30-metro-strikes-hit-lisbon-and-porto-on-nye-1.jpg" width="260"> <img src="https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-12-30/2026-12-30-metro-strikes-hit-lisbon-and-porto-on-nye-2.jpg" width="130"> <img src="https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-12-30/2026-12-30-metro-strikes-hit-lisbon-and-porto-on-nye-3.jpg" width="130"> <img src="https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-12-30/2026-12-30-metro-strikes-hit-lisbon-and-porto-on-nye-4.jpg" width="130">
-
-<details><summary>Legenda</summary>
-
-```
-Metro de Lisboa runs minimum services only on New Year's Eve, from 19:00 to 02:00.
-
-Strikes hit both cities on 31 December, with Metro do Porto drivers walking out too. Extra Transtejo Soflusa ferries on the Tejo and STCP's all-night buses in Porto are the way home.
-
-Our take: Free fireworks are nice, but this NYE the real headliner is knowing how you get home after 02:00.
-
-@mizzymilesx @davidfonseca @osquatroemeia @insertcoinbaile @whamofficial @britneyspears
-
-Full story → hardmag.pt (link in bio)
-
-Source and photo: Diário de Notícias
-
-#lisbon #porto #newyearseve #nightlife #metrodelisboa #lisboa
-```
-</details>
-
-Verificado: caption ok (604 chars, 6 hashtags, 6 mentions) · 4 slide(s) online · video online · story online · 1 animated stories online · website article ok · Instagram accepted the post (with motion cover) · Instagram accepted the story · Instagram accepted the animated story · [ver no Instagram](https://www.instagram.com/hardmag.news/)
 
