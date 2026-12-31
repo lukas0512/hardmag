@@ -7597,7 +7597,7 @@
     "day": "2026-12-31",
     "slot": "pt-reel",
     "at": "2026-12-31T00:32:55.783Z",
-    "status": "ready",
+    "status": "posted",
     "preparedAt": "2026-12-31T00:32:55.783Z",
     "headline": "New Year's Eve in Lisbon & Porto, 31 Dec – 1 Jan",
     "kind": "reel",
@@ -7686,6 +7686,8 @@
       "Same Thursday, Ben Sims plays techno at Ministerium in Lisbon.",
       "Then Friday from early morning, Bernardo Vaz plays house at Harbour Music Shelter in Lisbon, our pick.",
       "Every night, day by day, is on our page. Tickets on Shotgun."
-    ]
+    ],
+    "igMediaId": "18464168923131189",
+    "publishedAt": "2026-12-31T00:35:02.610Z"
   }
 ]

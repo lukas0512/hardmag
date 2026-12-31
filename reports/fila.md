@@ -1,11 +1,14 @@
 # HARDMAG: fila de posts
 
-Atualizado quinta, 31/12, 00:33 (hora de Lisboa). Cada post é escrito, revisado pelo editor-chefe, renderizado e testado na API do Instagram até 2 dias antes do horário. No horário, só é publicado.
+Atualizado quinta, 31/12, 00:35 (hora de Lisboa). Cada post é escrito, revisado pelo editor-chefe, renderizado e testado na API do Instagram até 2 dias antes do horário. No horário, só é publicado.
 
-**Prontos:** 1 · **Horários ainda sem post (próximas 24 h):** quinta, 31/12, 08:54 Notícias PT, quinta, 31/12, 12:33 Almoço, quinta, 31/12, 14:58 Artistas, quinta, 31/12, 19:37 Cena, quinta, 31/12, 20:48 undefined, quinta, 31/12, 22:38 Noite, sexta, 01/01, 09:01 Notícias PT, sexta, 01/01, 12:24 Almoço, sexta, 01/01, 15:18 Artistas, sexta, 01/01, 17:40 undefined, sexta, 01/01, 19:30 Cena, sexta, 01/01, 21:22 undefined, sexta, 01/01, 22:31 Noite
+**Prontos:** 0 · **Horários ainda sem post (próximas 24 h):** quinta, 31/12, 08:54 Notícias PT, quinta, 31/12, 12:33 Almoço, quinta, 31/12, 14:58 Artistas, quinta, 31/12, 19:37 Cena, quinta, 31/12, 20:48 undefined, quinta, 31/12, 22:38 Noite, sexta, 01/01, 09:01 Notícias PT, sexta, 01/01, 12:24 Almoço, sexta, 01/01, 15:18 Artistas, sexta, 01/01, 17:40 undefined, sexta, 01/01, 19:30 Cena, sexta, 01/01, 21:22 undefined, sexta, 01/01, 22:31 Noite
 
 ## Próximos
-### quinta, 31/12, 00:32 · pt-reel · ✅ pronto
+_Nada na fila agora._
+
+## Recentes
+### quinta, 31/12, 00:32 · pt-reel · 📤 publicado
 **New Year's Eve in Lisbon & Porto, 31 Dec – 1 Jan** (reel)
 
 <img src="https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-12-31/2026-12-28-this-week-reel-reel.jpg" width="260">
@@ -29,10 +32,8 @@ THU 31 · Ben Sims @bensimsofficial at Ministerium @ministeriumclub, Lisbon · t
 ```
 </details>
 
-Verificado: reel online (14.0 MB), cover online, caption ok (770 chars) · narration: 7 lines · Instagram accepted the reel
+Verificado: reel online (14.0 MB), cover online, caption ok (770 chars) · narration: 7 lines · Instagram accepted the reel · [ver no Instagram](https://www.instagram.com/hardmag.news/)
 
-
-## Recentes
 ### quarta, 30/12, 22:44 · Noite · 📤 publicado
 **Massive Attack tour DJ Ben Wilcox dies** (news)
 
@@ -218,30 +219,4 @@ Source and photo: Diário de Notícias
 </details>
 
 Verificado: caption ok (604 chars, 6 hashtags, 6 mentions) · 4 slide(s) online · video online · story online · 1 animated stories online · website article ok · Instagram accepted the post (with motion cover) · Instagram accepted the story · Instagram accepted the animated story · [ver no Instagram](https://www.instagram.com/hardmag.news/)
-
-### terça, 29/12, 22:44 · Noite · 📤 publicado
-**Lux Frágil and Gare dance into 2027** (news)
-
-<img src="https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-12-29/2026-12-29-lux-fragil-and-gare-dance-into-2027-1.jpg" width="260"> <img src="https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-12-29/2026-12-29-lux-fragil-and-gare-dance-into-2027-2.jpg" width="130"> <img src="https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-12-29/2026-12-29-lux-fragil-and-gare-dance-into-2027-3.jpg" width="130"> <img src="https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-12-29/2026-12-29-lux-fragil-and-gare-dance-into-2027-4.jpg" width="130">
-
-<details><summary>Legenda</summary>
-
-```
-Seven hours of Reeko (@reeko_mentaldisorder), from €15: that's NYE at Gare in Porto.
-
-Also in Porto, Ultra Naté (@ultranatemusic) is among the highlights at Alfândega do Porto, from €22.50. In Lisbon, 2manyDJs (@2manydjs) and Rui Vargas lead the NYE night at Lux Frágil (@luxfragil).
-
-Our take: For a proper dancefloor at midnight, Porto is the best value this year; Lux Frágil remains Lisbon's safe bet.
-
-@gareporto @maushabitos
-
-Full story → hardmag.pt (link in bio)
-
-Source and photo: SAPO
-
-#nye #luxfragil #gareporto #porto #lisbon #techno
-```
-</details>
-
-Verificado: caption ok (543 chars, 6 hashtags, 6 mentions) · 4 slide(s) online · video online · story online · 1 animated stories online · website article ok · Instagram accepted the post (with motion cover) · Instagram accepted the story · Instagram accepted the animated story · [ver no Instagram](https://www.instagram.com/hardmag.news/)
 
