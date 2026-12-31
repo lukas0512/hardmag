@@ -1,75 +1,5 @@
 [
   {
-    "key": "2026-12-17-pt-night",
-    "day": "2026-12-17",
-    "slot": "pt-night",
-    "at": "2026-12-17T22:39:00.000Z",
-    "status": "posted",
-    "preparedAt": "2026-12-17T15:11:36.873Z",
-    "headline": "Tonight in Lisbon & Porto, Thu 17",
-    "kind": "agenda",
-    "urls": [
-      "https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-12-17/2026-12-17-tonight-lisbon-porto-1.jpg",
-      "https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-12-17/2026-12-17-tonight-lisbon-porto-2.jpg"
-    ],
-    "storyUrl": "https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-12-17/2026-12-17-tonight-lisbon-porto-story.jpg",
-    "caption": "Thursday, one address, two rooms. At Lux Frágil, Afonso Peixoto b2b Man of Many open the Bar at midnight, and BIIA takes the Disco at 01:00. Start with the b2b, then go downstairs once the main room opens. Friday can wait.\n\nLISBON\nTHU 17 00:00 · Afonso Peixoto b2b Man of Many @ Lux Frágil (Bar)\nTHU 17 01:00 · BIIA @ Lux Frágil (Disco)\n\nTickets on Shotgun.\n\n@luxfragil\n\n#hardmag #lisboa #lisbon #luxfragil #lisbonnightlife #clubculture",
-    "handles": [
-      "luxfragil"
-    ],
-    "article": {
-      "slug": "2026-12-17-tonight-lisbon-porto",
-      "kicker": "TONIGHT",
-      "headline": "Tonight in Lisbon & Porto, Thu 17",
-      "highlight": [],
-      "standfirst": "Thursday, one address, two rooms. At Lux Frágil, Afonso Peixoto b2b Man of Many open the Bar at midnight, and BIIA takes the Disco at 01:00. Start with the b2b, then go downstairs once the main room opens. Friday can wait.",
-      "body": [
-        "Thursday, one address, two rooms. At Lux Frágil, Afonso Peixoto b2b Man of Many open the Bar at midnight, and BIIA takes the Disco at 01:00. Start with the b2b, then go downstairs once the main room opens. Friday can wait.",
-        "Lisbon · THU 17 00:00: Afonso Peixoto b2b Man of Many at Lux Frágil (Bar).",
-        "Lisbon · THU 17 01:00: BIIA at Lux Frágil (Disco)."
-      ],
-      "source": "HARDMAG",
-      "sourceUrl": "https://www.instagram.com/hardmag.news/",
-      "hashtags": [
-        "#hardmag",
-        "#lisboa",
-        "#lisbon",
-        "#luxfragil",
-        "#lisbonnightlife",
-        "#clubculture",
-        "#housemusic",
-        "#techno",
-        "#tonight"
-      ],
-      "issue": 125,
-      "beat": "pt",
-      "slot": "tonight"
-    },
-    "posted": {
-      "id": "tonight-2026-12-17",
-      "url": "https://hardmag.pt/news/2026-12-17-tonight-lisbon-porto/",
-      "title": "Tonight in Lisbon & Porto, Thu 17",
-      "headline": "Tonight in Lisbon & Porto, Thu 17",
-      "source": "HARDMAG",
-      "slug": "2026-12-17-tonight-lisbon-porto"
-    },
-    "checks": [
-      "caption ok (436 chars, 6 hashtags, 1 mentions)",
-      "2 slide(s) online",
-      "story online",
-      "website article ok",
-      "Instagram accepted the post",
-      "Instagram accepted the story"
-    ],
-    "previewMsgId": 674,
-    "previewFor": "2026-12-17T15:11:36.873Z",
-    "previewAt": "2026-12-17T15:12:11.472Z",
-    "board": "posted link",
-    "igMediaId": "18090178751523344",
-    "publishedAt": "2026-12-17T22:46:30.372Z",
-    "permalink": "https://www.instagram.com/p/DhESKA3GAEh/"
-  },
-  {
     "key": "2026-12-18-pt-news",
     "day": "2026-12-18",
     "slot": "pt-news",
@@ -7692,7 +7622,7 @@
     "day": "2026-12-31",
     "slot": "pt-night",
     "at": "2026-12-31T22:38:00.000Z",
-    "status": "ready",
+    "status": "posted",
     "preparedAt": "2026-12-31T12:41:21.438Z",
     "headline": "This weekend in Lisbon & Porto, 1–3 Jan",
     "kind": "agenda",
@@ -7966,7 +7896,9 @@
     "previewMsgId": 1051,
     "previewFor": "2026-12-31T12:41:21.438Z",
     "previewAt": "2026-12-31T12:49:08.158Z",
-    "board": "new"
+    "board": "new",
+    "igMediaId": "17923821366471720",
+    "publishedAt": "2026-12-31T22:46:24.018Z"
   },
   {
     "key": "2026-12-31-pt-today",

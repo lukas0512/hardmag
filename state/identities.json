@@ -1,6 +1,6 @@
 {
 "_note": "Instagram accounts found and proven by src/identity.ts (the proof is next to each). handle \"\" = not confirmed, so never tagged. To correct one, put the right account in handles.json: it always wins.",
-"refused": {"soundwavesofficial":"2026-12-26T19:19:12.323Z","annapetracca__":"2026-12-31T17:07:44.401Z","juulexler_techno":"2026-12-31T17:06:22.748Z","djvibept":"2026-12-31T17:07:44.401Z","weborntoslay":"2026-12-31T17:05:44.034Z","rkeatonly":"2026-12-31T17:07:03.881Z","radical.tones":"2026-12-31T17:05:44.034Z"},
+"refused": {"soundwavesofficial":"2026-12-26T19:19:12.323Z","annapetracca__":"2026-12-31T17:07:44.401Z","juulexler_techno":"2026-12-31T17:06:22.748Z","djvibept":"2026-12-31T17:07:44.401Z","weborntoslay":"2026-12-31T22:47:04.120Z","rkeatonly":"2026-12-31T22:46:24.564Z","radical.tones":"2026-12-31T17:05:44.034Z"},
 "people": {
 "2manydjs": {"name":"2manyDJs","handle":"2manydjs","proof":[{"source":"site","handle":"2manydjs","url":"http://www.2manydjs.com/"}],"at":"2026-12-28T10:53:01.413Z"},
 "3dsam": {"name":"3dSam","handle":"","note":"no account found","proof":[],"at":"2026-12-26T18:51:18.974Z"},

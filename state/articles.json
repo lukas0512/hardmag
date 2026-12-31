@@ -1,5 +1,151 @@
 [
   {
+    "slug": "2026-12-31-this-weekend-lisbon-porto",
+    "kicker": "THIS WEEKEND",
+    "headline": "This weekend in Lisbon & Porto, 1–3 Jan",
+    "highlight": [],
+    "standfirst": "Porto goes quiet after NYE, Lisbon doesn't. Josh Wink and Rui Vargas take Lux Frágil on Saturday, Harbour Music Shelter runs acid techno into the first night of 2027 for €10, and Sunday ends on minimal at CARMO Rooftop for €2.50.",
+    "body": [
+      "Porto goes quiet after NYE, Lisbon doesn't. Josh Wink and Rui Vargas take Lux Frágil on Saturday, Harbour Music Shelter runs acid techno into the first night of 2027 for €10, and Sunday ends on minimal at CARMO Rooftop for €2.50.",
+      "FRI 1 22:30 · Lisbon: Leote at Palácio Chiado (house), €12.",
+      "FRI 1 23:59 · Lisbon: JOHN-E-DJ at Harbour Music Shelter (techno), €10.",
+      "FRI 1 04:00 · Lisbon: Carlos Manaça, Du'art, Sandro Martins at TIGA Village (techno), €30.",
+      "FRI 1 05:00 · Lisbon: Bernardo Vaz, Cruz, GEAR, Kaesar at Harbour Music Shelter (house), €20.",
+      "FRI 1 06:00 · Lisbon: I'Raphael, Zazu, JERØNIMO, LEEANDRO at Titanic Sur Mer (house), €20.",
+      "FRI 1 07:00 · Lisbon: Viken Arman, Fresko, Violet, John Wick at Those Who Dance (house), €15.",
+      "SAT 2 16:00 · Lisbon: Bruno Curtis, Stan Yaroslavski at CARMO Rooftop (house), Free.",
+      "SAT 2 22:30 · Lisbon: Señor Pelota at Palácio Chiado (house), €12.",
+      "SAT 2 23:59 · Lisbon: Dub Tiger at Santuario (house), Free.",
+      "SAT 2 late · Lisbon: Josh Wink, Rui Vargas at Lux Frágil (techno).",
+      "SUN 3 16:00 · Lisbon: Duotone & More at CARMO Rooftop (minimal), €2.50.",
+      "SUN 3 06:00 · Lisbon: REVRAFFA, MASSABS at TIGA Village (house), €10."
+    ],
+    "source": "HARDMAG",
+    "sourceUrl": "https://www.instagram.com/hardmag.news/",
+    "hashtags": [
+      "#hardmag",
+      "#lisbon",
+      "#lisboa",
+      "#porto",
+      "#techno",
+      "#house",
+      "#minimal",
+      "#luxfragil",
+      "#joshwink",
+      "#clubbing",
+      "#whatson"
+    ],
+    "issue": 201,
+    "beat": "pt",
+    "slot": "agenda",
+    "guide": {
+      "kind": "weekend",
+      "label": "1–3 Jan",
+      "total": 12,
+      "nights": [
+        {
+          "date": "2027-01-01",
+          "day": "FRI 1",
+          "time": "22:30",
+          "city": "Lisbon",
+          "venue": "Palácio Chiado",
+          "headliner": "Leote",
+          "name": "Leote",
+          "genre": "HOUSE",
+          "price": "€12",
+          "pick": false,
+          "handles": [
+            "palaciochiado"
+          ],
+          "venueHandle": "palaciochiado",
+          "photo": "https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-12-31/2026-12-31-this-weekend-lisbon-porto-reel7.jpg",
+          "credit": "Leote via Shotgun"
+        },
+        {
+          "date": "2027-01-01",
+          "day": "FRI 1",
+          "time": "23:59",
+          "city": "Lisbon",
+          "venue": "Harbour Music Shelter",
+          "headliner": "JOHN-E-DJ",
+          "name": "JOHN-E-DJ",
+          "party": "Harbour The Day After NYE Part II",
+          "genre": "TECHNO",
+          "price": "€10",
+          "pick": true,
+          "handles": [
+            "harbourlisboa"
+          ],
+          "venueHandle": "harbourlisboa",
+          "photo": "https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-12-31/2026-12-31-this-weekend-lisbon-porto-reel1.jpg",
+          "credit": "JOHN-E-DJ via Shotgun"
+        },
+        {
+          "date": "2027-01-01",
+          "day": "FRI 1",
+          "time": "04:00",
+          "city": "Lisbon",
+          "venue": "TIGA Village",
+          "headliner": "Carlos Manaça",
+          "name": "Carlos Manaça, Du'art, Sandro Martins",
+          "party": "Day One",
+          "genre": "TECHNO",
+          "price": "€30",
+          "pick": false,
+          "handles": [
+            "djcarlosmanaca",
+            "du_art",
+            "sandromartinsdj",
+            "invdrs__techno"
+          ],
+          "artistHandle": "djcarlosmanaca",
+          "photo": "https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-12-31/2026-12-31-this-weekend-lisbon-porto-reel9.jpg",
+          "credit": "Carlos Manaça via Shotgun"
+        },
+        {
+          "date": "2027-01-02",
+          "day": "SAT 2",
+          "time": "late",
+          "city": "Lisbon",
+          "venue": "Lux Frágil",
+          "headliner": "Josh Wink",
+          "name": "Josh Wink, Rui Vargas",
+          "genre": "TECHNO",
+          "pick": true,
+          "handles": [
+            "joshwink1",
+            "luxfragil"
+          ],
+          "artistHandle": "joshwink1",
+          "venueHandle": "luxfragil",
+          "photo": "https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-12-31/2026-12-31-this-weekend-lisbon-porto-reel3-wiki.jpg",
+          "credit": "José Carlos Cortizo Pérez at Flickr, CC BY-SA 2.0, via Wikimedia Commons"
+        },
+        {
+          "date": "2027-01-03",
+          "day": "SUN 3",
+          "time": "16:00",
+          "city": "Lisbon",
+          "venue": "CARMO Rooftop",
+          "headliner": "Duotone",
+          "name": "Duotone & More",
+          "genre": "MINIMAL",
+          "price": "€2.50",
+          "pick": true,
+          "handles": [
+            "carmo_rooftop",
+            "bungee.fm"
+          ],
+          "venueHandle": "carmo_rooftop",
+          "photo": "https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-12-31/2026-12-31-this-weekend-lisbon-porto-reel5.jpg",
+          "credit": "Duotone via Shotgun"
+        }
+      ]
+    },
+    "date": "2026-12-31T22:46:24.018Z",
+    "igMediaId": "17923821366471720"
+  },
+  {
     "slug": "2026-12-31-honey-dijon-takes-chicago-house-to-the-grammys",
     "kicker": "ARTIST SPOTLIGHT",
     "headline": "Honey Dijon takes Chicago house to the Grammys",
