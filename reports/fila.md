@@ -1,41 +1,10 @@
 # HARDMAG: fila de posts
 
-Atualizado quinta, 31/12, 15:07 (hora de Lisboa). Cada post é escrito, revisado pelo editor-chefe, renderizado e testado na API do Instagram até 2 dias antes do horário. No horário, só é publicado.
+Atualizado quinta, 31/12, 17:09 (hora de Lisboa). Cada post é escrito, revisado pelo editor-chefe, renderizado e testado na API do Instagram até 2 dias antes do horário. No horário, só é publicado.
 
-**Prontos:** 2 · **Horários ainda sem post (próximas 24 h):** quinta, 31/12, 20:48 undefined, sexta, 01/01, 09:01 Notícias PT, sexta, 01/01, 12:24 Almoço, sexta, 01/01, 15:18 Artistas, sexta, 01/01, 17:40 undefined, sexta, 01/01, 19:30 Cena, sexta, 01/01, 21:22 undefined, sexta, 01/01, 22:31 Noite
+**Prontos:** 1 · **Horários ainda sem post (próximas 24 h):** quinta, 31/12, 20:48 undefined, sexta, 01/01, 09:01 Notícias PT, sexta, 01/01, 12:24 Almoço, sexta, 01/01, 15:18 Artistas, sexta, 01/01, 17:40 undefined, sexta, 01/01, 19:30 Cena, sexta, 01/01, 21:22 undefined, sexta, 01/01, 22:31 Noite
 
 ## Próximos
-### quinta, 31/12, 17:00 · Hoje (stories) · ✅ pronto
-**Today in Lisbon & Porto, THU 31** (today)
-
-
-
-<details><summary>Legenda</summary>
-
-```
-LISBON
-06:00–12:00 · I'Raphael / Zazu / JERØNIMO / LEEANDRO @ Titanic Sur Mer (by SLAY.LX) · tech house, house, techno · club · €20
-17:00–05:00 · Bloop / Collect: The Last Day Of The Year @ Collect LX Factory (by Bloop Recordings) · house, acid techno, techno · club · Waiting list
-19:00–03:00 · Radical Tones / Guy From 1990 / Diadiadia @ Miradouro De Baixo · house, garage, disco · rooftop · €20
-23:00–10:00 · Van Der / DJ DARIIOFOX / DJ Yok / Maria Amor / Party Smith @ Arroz Estúdios (by Subciety) · techno, club, kuduro · club · €30
-23:00–04:00 · KELSON @ Algodio Beach Club (by carduma selecta) · afro house, disco, nu-disco · open air · €15
-23:45–12:00 · AISHA / Szg / Juul Exler / Psychotik / KRENON @ KØMPLEX · techno, hard groove, bounce · club · €20
-23:59–09:00 · Ben Sims / Yonti / KETARINA / Alfonsvs / Adriana Ruas @ Ministerium · techno, house · club · €35
-★ late · 2manyDJs / Rui Vargas / Yen Sung / Dexter @ Lux Frágil · house · club
-04:00–16:00 · Carlos Manaça / Du'art / Sandro Martins @ TIGA Village (by DigitalInvdrs) · techno, tech house · club · €30
-05:00–15:00 · Bernardo Vaz / Cruz / GEAR / Kaesar / Kokeshi @ Harbour Music Shelter · house, acid house, melodic house & techno · club · €20
-
-PORTO
-23:00–09:00 · Marco Leckbert / RÆKKE / RØY / Dj NelTech / MØRPHERA(PT)) @ GATE13 · techno, hard groove, hard techno · club · €15
-★ 23:59–09:00 · Josh Wink / DJ Vibe @ Switch · house · club · Waiting list
-23:59–09:00 · Reeko / Tauer / Anna Petracca / TM @ Gare Porto · techno, deep techno, detroit techno · club · €20
-01:00–11:00 · Joanna Coelho 1 / Frik / KAFOX / MakeCatBleed🧛🏻‍♀️🧛🏻‍♀️ / GIØ @ Hard Club · hard techno, industrial techno, hardcore · club · €40
-01:00–08:00 · ORIANA / xico / Phephz / 𝒟𝒿 𝒫𝓇𝒾𝓃𝒸𝑒𝓈𝒶 / Mingote @ Pérola Negra · house, techno, disco · club · €15
-```
-</details>
-
-Verificado: 5 stories online
-
 ### quinta, 31/12, 22:38 · Noite · ✅ pronto
 **This weekend in Lisbon & Porto, 1–3 Jan** (agenda)
 
@@ -97,6 +66,37 @@ Verificado: caption ok (1697 chars, 7 hashtags, 13 mentions) · 6 slide(s) onlin
 </details>
 
 Verificado: –
+
+### quinta, 31/12, 17:00 · Hoje (stories) · 📤 publicado
+**Today in Lisbon & Porto, THU 31** (today)
+
+
+
+<details><summary>Legenda</summary>
+
+```
+LISBON
+06:00–12:00 · I'Raphael / Zazu / JERØNIMO / LEEANDRO @ Titanic Sur Mer (by SLAY.LX) · tech house, house, techno · club · €20
+17:00–05:00 · Bloop / Collect: The Last Day Of The Year @ Collect LX Factory (by Bloop Recordings) · house, acid techno, techno · club · Waiting list
+19:00–03:00 · Radical Tones / Guy From 1990 / Diadiadia @ Miradouro De Baixo · house, garage, disco · rooftop · €20
+23:00–10:00 · Van Der / DJ DARIIOFOX / DJ Yok / Maria Amor / Party Smith @ Arroz Estúdios (by Subciety) · techno, club, kuduro · club · €30
+23:00–04:00 · KELSON @ Algodio Beach Club (by carduma selecta) · afro house, disco, nu-disco · open air · €15
+23:45–12:00 · AISHA / Szg / Juul Exler / Psychotik / KRENON @ KØMPLEX · techno, hard groove, bounce · club · €20
+23:59–09:00 · Ben Sims / Yonti / KETARINA / Alfonsvs / Adriana Ruas @ Ministerium · techno, house · club · €35
+★ late · 2manyDJs / Rui Vargas / Yen Sung / Dexter @ Lux Frágil · house · club
+04:00–16:00 · Carlos Manaça / Du'art / Sandro Martins @ TIGA Village (by DigitalInvdrs) · techno, tech house · club · €30
+05:00–15:00 · Bernardo Vaz / Cruz / GEAR / Kaesar / Kokeshi @ Harbour Music Shelter · house, acid house, melodic house & techno · club · €20
+
+PORTO
+23:00–09:00 · Marco Leckbert / RÆKKE / RØY / Dj NelTech / MØRPHERA(PT)) @ GATE13 · techno, hard groove, hard techno · club · €15
+★ 23:59–09:00 · Josh Wink / DJ Vibe @ Switch · house · club · Waiting list
+23:59–09:00 · Reeko / Tauer / Anna Petracca / TM @ Gare Porto · techno, deep techno, detroit techno · club · €20
+01:00–11:00 · Joanna Coelho 1 / Frik / KAFOX / MakeCatBleed🧛🏻‍♀️🧛🏻‍♀️ / GIØ @ Hard Club · hard techno, industrial techno, hardcore · club · €40
+01:00–08:00 · ORIANA / xico / Phephz / 𝒟𝒿 𝒫𝓇𝒾𝓃𝒸𝑒𝓈𝒶 / Mingote @ Pérola Negra · house, techno, disco · club · €15
+```
+</details>
+
+Verificado: 5 stories online · [ver no Instagram](https://www.instagram.com/hardmag.news/)
 
 ### quinta, 31/12, 14:58 · Artistas · 📤 publicado
 **Honey Dijon takes Chicago house to the Grammys** (spotlight)
@@ -255,30 +255,4 @@ Source and photo: Diário de Notícias
 </details>
 
 Verificado: reel online (10.7 MB), cover online, caption ok (640 chars) · narration: 5 lines · Instagram accepted the reel · [ver no Instagram](https://www.instagram.com/hardmag.news/)
-
-### quarta, 30/12, 19:43 · Cena · 📤 publicado
-**Mike Williams headlines Serra da Estrela rave** (news)
-
-<img src="https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-12-30/2026-12-30-mike-williams-headlines-serra-da-estrela-rave-1.jpg" width="260"> <img src="https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-12-30/2026-12-30-mike-williams-headlines-serra-da-estrela-rave-2.jpg" width="130"> <img src="https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-12-30/2026-12-30-mike-williams-headlines-serra-da-estrela-rave-3.jpg" width="130"> <img src="https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-12-30/2026-12-30-mike-williams-headlines-serra-da-estrela-rave-4.jpg" width="130"> <img src="https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-12-30/2026-12-30-mike-williams-headlines-serra-da-estrela-rave-5.jpg" width="130">
-
-<details><summary>Legenda</summary>
-
-```
-Serra da Estrela's winter rave sold out its presale in just over 24 hours.
-
-Mountain Experience by SOMNII returns to Penhas da Saúde on 27 February with Mike Williams (@mikewilliams), the Dutch DJ who has played Tomorrowland and Ultra, as its first international headliner, plus Pete Tha Zouk (@petethazouk), Carlos Manaça (@djcarlosmanaca) and KEVU.
-
-Our take: A February rave in the Serra beats another warehouse weekend; Carlos Manaça and KEVU are the real draws.
-
-@djpedrocarrilho
-
-Full story → hardmag.pt (link in bio)
-
-Source and photo: Observador
-
-#serradaestrela #somnii #portugalnightlife #afrohouse #electronicmusic #winterfestival
-```
-</details>
-
-Verificado: caption ok (641 chars, 6 hashtags, 4 mentions) · 5 slide(s) online · story online · 1 animated stories online · website article ok · Instagram accepted the post · Instagram accepted the story · Instagram accepted the animated story · [ver no Instagram](https://www.instagram.com/hardmag.news/)
 
