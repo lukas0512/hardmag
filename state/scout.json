@@ -1,7 +1,25 @@
 {
-  "lastRun": "2026-12-31T04:48:31.310Z",
-  "trends": "nba (100+), bulls - celtics (500+), new year&apos;s eve (1000+), véspera de ano novo (5000+), 31 de dezembro (100+), lorenzo lucca (100+), ipswich town x chelsea (100+), atropelamento (500+), futsal feminino (100+), aston villa x liverpool (500+)",
+  "lastRun": "2026-12-31T11:48:36.864Z",
+  "trends": "uber (200+), nova zelandia (100+), a41 (500+), desemprego (1000+), maxi araújo (1000+), mensagens de ano novo 2027 (200+), caixa geral aposentações (200+), marco silva (500+), paulo fonseca (500+), vila do conde (100+)",
   "stories": [
+    {
+      "title": "Greves na CP, Metro de Lisboa e Metro do Porto vão condicionar transportes na passagem de ano",
+      "url": "https://observador.pt/2026/12/30/greves-na-cp-metro-de-lisboa-e-metro-do-porto-vao-condicionar-transportes-na-passagem-de-ano/",
+      "source": "Observador",
+      "published": "2026-12-30T18:05:00Z",
+      "summary": "Drivers at CP, Metro de Lisboa, Metro do Porto and Metro Sul do Tejo strike on 31 December. Metro de Lisboa is shut all day and runs minimum services from 19:00 on 31 December to 03:00 on 1 January, stopping only at selected stations. Metro do Porto is on total strike from 04:00 on 31 December to 04:00 on 2 January, with only Line D and the common trunk running limited daytime hours. CP drivers stop from 20:00 on 31 December to 06:00 on 1 January with no minimum services, and Carris and STCP are adding night buses.",
+      "portugal": true,
+      "image": "https://wm.observador.pt/wm/l/https%3A%2F%2Fbordalo.observador.pt%2Fv2%2Frs%3Afill%3A770%3A403%2Fc%3A2000%3A1122%3Anowe%3A0%3A207%2Fq%3A70%2Ff%3Awebp%2Fplain%2Fhttps%3A%2F%2Fs3.observador.pt%2Fwp-content%2Fuploads%2F2020%2F08%2F01103309%2F28469035.jpg?layer=obstop:T"
+    },
+    {
+      "title": "Porto com restrições e greves na passagem de ano",
+      "url": "https://sapo.pt/artigo/porto-com-restricoes-e-greves-na-passagem-de-ano-6b3512da4ecad1b7e5fa59e7",
+      "source": "SAPO",
+      "published": "2026-12-30T14:15:00",
+      "summary": "Central Porto has traffic and parking restrictions around Aliados, Praça da Liberdade, Clérigos, Batalha and Bolhão for New Year's Eve. Metro do Porto strikes from 04:00 on 31 December to 04:00 on 2 January, and CP train drivers strike from 20:00 on 31 December to 06:00 on 1 January. STCP's 'Rede da Madrugada' runs ten night bus lines from 00:30 to 06:00, and PSP runs bag checks at four entry points, with glass bottles, cans and face coverings banned.",
+      "portugal": true,
+      "image": "https://diariodistrito.sapo.pt/wp-content/uploads/2026/11/Porto.jpg"
+    },
     {
       "title": "Metro de Lisboa encerra esta quarta-feira às 23:00. Serviços mínimos na passagem de ano das 19:00 às 03:00",
       "url": "https://www.dn.pt/local-geral/metro-de-lisboa-encerra-esta-quarta-feira-s-2300-servios-mnimos-na-passagem-de-ano-das-1900-s-0300",
@@ -28,24 +46,6 @@
       "summary": "Coimbra's free New Year's Eve programme runs over two nights. On 31 December, Praça do Comércio has DJ Ruizito (23:00), Kiko is Hot (00:45) and Pedro Miranda (02:00), while Praça 8 de Maio hosts World Dance Music with Rui Tomé and Luís Pinheiro from 23:00. Municipal Civil Protection deployed about 70 operatives on 30 December and will double that on 31 December.",
       "portugal": true,
       "image": "https://www.diariocoimbra.pt/wp-content/uploads/2026/12/Passagem-de-ano-dia-30-1.webp"
-    },
-    {
-      "title": "Festival de inverno de música eletrónica regressa à Serra da Estrela em fevereiro",
-      "url": "https://observador.pt/2026/12/30/festival-de-inverno-de-musica-eletronica-regressa-a-serra-da-estrela-em-fevereiro/",
-      "source": "Observador",
-      "published": "2026-12-30T11:43:00Z",
-      "summary": "The second edition of Mountain Experience by SOMNII, a winter festival from the promoter MOT (Memories of Tomorrow), takes place at Penhas da Saúde in the Serra da Estrela on 27 February. It runs for more than 12 hours across three spaces. Dutch DJ Mike Williams headlines, with Pete Tha Zouk, Carlos Manaça (marking 40 years of career), Breyth, Kevu, Nox, Pedro Carrilho and Cigma. The exclusive pre-sale sold out in just over 24 hours, and general sale opened on 30 December. The article gives no ticket prices.",
-      "portugal": true,
-      "image": "https://wm.observador.pt/wm/l/https%3A%2F%2Fbordalo.observador.pt%2Fv2%2Frs%3Afill%3A770%3A403%2Fc%3A2250%3A1262%3Anowe%3A0%3A150%2Fq%3A70%2Ff%3Awebp%2Fplain%2Fhttps%3A%2F%2Fs3.observador.pt%2Fwp-content%2Fuploads%2F2026%2F12%2F30111059%2Fmountainexperience-somnii-056.jpg?layer=obstop:T"
-    },
-    {
-      "title": "Setúbal entra em 2027 com fogo de artifício, música e uma semana repleta de cultura",
-      "url": "https://sapo.pt/artigo/setubal-entra-em-2027-com-fogo-de-artificio-musica-e-uma-semana-repleta-de-cultura-6b34beb8a27590ca0e442cb9",
-      "source": "Diário do Distrito / SAPO",
-      "published": "2026-12-30T08:15",
-      "summary": "Setúbal celebrates New Year's Eve for free at the Doca dos Pescadores by the Sado river. The band Átoa plays from 22:45, a 15-minute fireworks show runs at midnight, and DJ Sheila takes over at 00:40 until about 03:00. The town also runs a week of cultural events in early January.",
-      "portugal": true,
-      "image": "https://diariodistrito.sapo.pt/wp-content/uploads/2026/12/Passagem_Ano-Setubal.jpg"
     }
   ]
 }

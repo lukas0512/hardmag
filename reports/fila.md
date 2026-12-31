@@ -1,8 +1,8 @@
 # HARDMAG: fila de posts
 
-Atualizado quinta, 31/12, 09:06 (hora de Lisboa). Cada post é escrito, revisado pelo editor-chefe, renderizado e testado na API do Instagram até 2 dias antes do horário. No horário, só é publicado.
+Atualizado quinta, 31/12, 11:52 (hora de Lisboa). Cada post é escrito, revisado pelo editor-chefe, renderizado e testado na API do Instagram até 2 dias antes do horário. No horário, só é publicado.
 
-**Prontos:** 2 · **Horários ainda sem post (próximas 24 h):** quinta, 31/12, 19:37 Cena, quinta, 31/12, 20:48 undefined, quinta, 31/12, 22:38 Noite, sexta, 01/01, 09:01 Notícias PT, sexta, 01/01, 12:24 Almoço, sexta, 01/01, 15:18 Artistas, sexta, 01/01, 17:40 undefined, sexta, 01/01, 19:30 Cena, sexta, 01/01, 21:22 undefined, sexta, 01/01, 22:31 Noite
+**Prontos:** 2 · **Horários ainda sem post (próximas 24 h):** quinta, 31/12, 20:48 undefined, quinta, 31/12, 22:38 Noite, sexta, 01/01, 09:01 Notícias PT, sexta, 01/01, 12:24 Almoço, sexta, 01/01, 15:18 Artistas, sexta, 01/01, 17:40 undefined, sexta, 01/01, 19:30 Cena, sexta, 01/01, 21:22 undefined, sexta, 01/01, 22:31 Noite
 
 ## Próximos
 ### quinta, 31/12, 12:33 · Almoço · ✅ pronto
@@ -59,6 +59,22 @@ Verificado: caption ok (615 chars, 5 hashtags, 4 mentions) · 5 slide(s) online 
 
 
 ## Recentes
+### quinta, 31/12, 19:37 · Cena · ⏭️ pulado
+**(no post: nothing cleared the bar, and there is a poll close by)** (news)
+
+> Erro: nothing cleared the bar, and there is a poll close by
+
+
+
+<details><summary>Legenda</summary>
+
+```
+
+```
+</details>
+
+Verificado: –
+
 ### quinta, 31/12, 08:54 · Notícias PT · 📤 publicado
 **Horst Festival books Overmono and 2manydjs** (news)
 
@@ -244,30 +260,4 @@ Full story → hardmag.pt (link in bio)
 </details>
 
 Verificado: caption ok (724 chars, 5 hashtags, 7 mentions) · 5 slide(s) online · video online · story online · 1 animated stories online · website article ok · Instagram accepted the post (with motion cover) · Instagram accepted the story · Instagram accepted the animated story · [ver no Instagram](https://www.instagram.com/hardmag.news/)
-
-### quarta, 30/12, 12:26 · Almoço · 📤 publicado
-**Louie Vega's uncle is salsa singer Héctor Lavoe** (spotlight)
-
-<img src="https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-12-30/2026-12-30-louie-vegas-uncle-is-salsa-singer-hector-lavoe-1.jpg" width="260"> <img src="https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-12-30/2026-12-30-louie-vegas-uncle-is-salsa-singer-hector-lavoe-2.jpg" width="130"> <img src="https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-12-30/2026-12-30-louie-vegas-uncle-is-salsa-singer-hector-lavoe-3.jpg" width="130"> <img src="https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-12-30/2026-12-30-louie-vegas-uncle-is-salsa-singer-hector-lavoe-4.jpg" width="130"> <img src="https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-12-30/2026-12-30-louie-vegas-uncle-is-salsa-singer-hector-lavoe-5.jpg" width="130">
-
-<details><summary>Legenda</summary>
-
-```
-Louie Vega (@louievega) of Masters At Work has salsa royalty in the family.
-
-His uncle was Héctor Lavoe, singer of the Fania All-Stars. Traxsource named Louie its number 1 artist of 2021.
-
-Our take: The Latin pulse in Louie Vega's house music is inheritance, not a trend.
-
-@djkennydope @djtoddterry @erickmorillo @marcanthony @erasureinfo
-
-Full story → hardmag.pt (link in bio)
-
-📸 Marc Antomattei, CC BY-SA 3.0, via Wikimedia Commons
-
-#louievega #mastersatwork #housemusic #hectorlavoe #salsa
-```
-</details>
-
-Verificado: caption ok (493 chars, 5 hashtags, 6 mentions) · 5 slide(s) online · video online · story online · 1 animated stories online · website article ok · Instagram accepted the post (with motion cover) · Instagram accepted the story · Instagram accepted the animated story · [ver no Instagram](https://www.instagram.com/hardmag.news/)
 

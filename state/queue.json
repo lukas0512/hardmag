@@ -7919,5 +7919,39 @@
     "previewFor": "2026-12-31T07:12:57.080Z",
     "previewAt": "2026-12-31T07:14:53.346Z",
     "board": "new"
+  },
+  {
+    "key": "2026-12-31-pt-scene",
+    "day": "2026-12-31",
+    "slot": "pt-scene",
+    "at": "2026-12-31T19:37:00.000Z",
+    "status": "skipped",
+    "preparedAt": "2026-12-31T11:52:14.783Z",
+    "headline": "(no post: nothing cleared the bar, and there is a poll close by)",
+    "kind": "news",
+    "urls": [],
+    "caption": "",
+    "handles": [],
+    "checks": [],
+    "error": "nothing cleared the bar, and there is a poll close by",
+    "article": {
+      "slug": "2026-12-31-pt-scene",
+      "kicker": "",
+      "headline": "",
+      "highlight": [],
+      "standfirst": "",
+      "body": [],
+      "source": "HARDMAG",
+      "sourceUrl": "",
+      "hashtags": []
+    },
+    "posted": {
+      "id": "empty-2026-12-31-pt-scene",
+      "url": "",
+      "title": "",
+      "headline": "",
+      "source": "HARDMAG",
+      "slug": "2026-12-31-pt-scene"
+    }
   }
 ]
