@@ -1,8 +1,8 @@
 # HARDMAG: fila de posts
 
-Atualizado quinta, 31/12, 12:47 (hora de Lisboa). Cada post é escrito, revisado pelo editor-chefe, renderizado e testado na API do Instagram até 2 dias antes do horário. No horário, só é publicado.
+Atualizado quinta, 31/12, 14:24 (hora de Lisboa). Cada post é escrito, revisado pelo editor-chefe, renderizado e testado na API do Instagram até 2 dias antes do horário. No horário, só é publicado.
 
-**Prontos:** 2 · **Horários ainda sem post (próximas 24 h):** quinta, 31/12, 20:48 undefined, sexta, 01/01, 09:01 Notícias PT, sexta, 01/01, 12:24 Almoço, sexta, 01/01, 15:18 Artistas, sexta, 01/01, 17:40 undefined, sexta, 01/01, 19:30 Cena, sexta, 01/01, 21:22 undefined, sexta, 01/01, 22:31 Noite
+**Prontos:** 3 · **Horários ainda sem post (próximas 24 h):** quinta, 31/12, 20:48 undefined, sexta, 01/01, 09:01 Notícias PT, sexta, 01/01, 12:24 Almoço, sexta, 01/01, 15:18 Artistas, sexta, 01/01, 17:40 undefined, sexta, 01/01, 19:30 Cena, sexta, 01/01, 21:22 undefined, sexta, 01/01, 22:31 Noite
 
 ## Próximos
 ### quinta, 31/12, 14:58 · Artistas · ✅ pronto
@@ -30,6 +30,37 @@ Full story → hardmag.pt (link in bio)
 </details>
 
 Verificado: caption ok (615 chars, 5 hashtags, 4 mentions) · 5 slide(s) online · video online · story online · 1 animated stories online · website article ok · Instagram accepted the post (with motion cover) · Instagram accepted the story · Instagram accepted the animated story
+
+### quinta, 31/12, 17:00 · Hoje (stories) · ✅ pronto
+**Today in Lisbon & Porto, THU 31** (today)
+
+
+
+<details><summary>Legenda</summary>
+
+```
+LISBON
+06:00–12:00 · I'Raphael / Zazu / JERØNIMO / LEEANDRO @ Titanic Sur Mer (by SLAY.LX) · tech house, house, techno · club · €20
+17:00–05:00 · Bloop / Collect: The Last Day Of The Year @ Collect LX Factory (by Bloop Recordings) · house, acid techno, techno · club · Waiting list
+19:00–03:00 · Radical Tones / Guy From 1990 / Diadiadia @ Miradouro De Baixo · house, garage, disco · rooftop · €20
+23:00–10:00 · Van Der / DJ DARIIOFOX / DJ Yok / Maria Amor / Party Smith @ Arroz Estúdios (by Subciety) · techno, club, kuduro · club · €30
+23:00–04:00 · KELSON @ Algodio Beach Club (by carduma selecta) · afro house, disco, nu-disco · open air · €15
+23:45–12:00 · AISHA / Szg / Juul Exler / Psychotik / KRENON @ KØMPLEX · techno, hard groove, bounce · club · €20
+23:59–09:00 · Ben Sims / Yonti / KETARINA / Alfonsvs / Adriana Ruas @ Ministerium · techno, house · club · €35
+★ late · 2manyDJs / Rui Vargas / Yen Sung / Dexter @ Lux Frágil · house · club
+04:00–16:00 · Carlos Manaça / Du'art / Sandro Martins @ TIGA Village (by DigitalInvdrs) · techno, tech house · club · €30
+05:00–15:00 · Bernardo Vaz / Cruz / GEAR / Kaesar / Kokeshi @ Harbour Music Shelter · house, acid house, melodic house & techno · club · €20
+
+PORTO
+23:00–09:00 · Marco Leckbert / RÆKKE / RØY / Dj NelTech / MØRPHERA(PT)) @ GATE13 · techno, hard groove, hard techno · club · €15
+★ 23:59–09:00 · Josh Wink / DJ Vibe @ Switch · house · club · Waiting list
+23:59–09:00 · Reeko / Tauer / Anna Petracca / TM @ Gare Porto · techno, deep techno, detroit techno · club · €20
+01:00–11:00 · Joanna Coelho 1 / Frik / KAFOX / MakeCatBleed🧛🏻‍♀️🧛🏻‍♀️ / GIØ @ Hard Club · hard techno, industrial techno, hardcore · club · €40
+01:00–08:00 · ORIANA / xico / Phephz / 𝒟𝒿 𝒫𝓇𝒾𝓃𝒸𝑒𝓈𝒶 / Mingote @ Pérola Negra · house, techno, disco · club · €15
+```
+</details>
+
+Verificado: 5 stories online
 
 ### quinta, 31/12, 22:38 · Noite · ✅ pronto
 **This weekend in Lisbon & Porto, 1–3 Jan** (agenda)
