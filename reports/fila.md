@@ -1,11 +1,36 @@
 # HARDMAG: fila de posts
 
-Atualizado quarta, 30/12, 22:46 (hora de Lisboa). Cada post é escrito, revisado pelo editor-chefe, renderizado e testado na API do Instagram até 2 dias antes do horário. No horário, só é publicado.
+Atualizado quinta, 31/12, 00:33 (hora de Lisboa). Cada post é escrito, revisado pelo editor-chefe, renderizado e testado na API do Instagram até 2 dias antes do horário. No horário, só é publicado.
 
-**Prontos:** 0 · **Horários ainda sem post (próximas 24 h):** quinta, 31/12, 08:54 Notícias PT, quinta, 31/12, 12:33 Almoço, quinta, 31/12, 14:58 Artistas, quinta, 31/12, 17:33 undefined, quinta, 31/12, 19:37 Cena, quinta, 31/12, 20:48 undefined, quinta, 31/12, 22:38 Noite
+**Prontos:** 1 · **Horários ainda sem post (próximas 24 h):** quinta, 31/12, 08:54 Notícias PT, quinta, 31/12, 12:33 Almoço, quinta, 31/12, 14:58 Artistas, quinta, 31/12, 19:37 Cena, quinta, 31/12, 20:48 undefined, quinta, 31/12, 22:38 Noite, sexta, 01/01, 09:01 Notícias PT, sexta, 01/01, 12:24 Almoço, sexta, 01/01, 15:18 Artistas, sexta, 01/01, 17:40 undefined, sexta, 01/01, 19:30 Cena, sexta, 01/01, 21:22 undefined, sexta, 01/01, 22:31 Noite
 
 ## Próximos
-_Nada na fila agora._
+### quinta, 31/12, 00:32 · pt-reel · ✅ pronto
+**New Year's Eve in Lisbon & Porto, 31 Dec – 1 Jan** (reel)
+
+<img src="https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-12-31/2026-12-28-this-week-reel-reel.jpg" width="260">
+
+<details><summary>Legenda</summary>
+
+```
+New Year's Eve in Lisbon & Porto, 31 Dec – 1 Jan: 5 nights to know, sound on.
+
+THU 31 · Marco Leckbert @marcoleckbert at GATE13 @gate13.pt, Porto · hard techno
+★ THU 31 · AISHA at KØMPLEX @komplexlisbon, Lisbon · fast groove
+★ THU 31 · Josh Wink @joshwink1 at Switch, Porto · techno · waiting list
+THU 31 · Ben Sims @bensimsofficial at Ministerium @ministeriumclub, Lisbon · techno
+★ FRI 1 · Bernardo Vaz at Harbour Music Shelter @harbourlisboa, Lisbon · house
+
+★ = our picks. All 13 nights, day by day, in the guide on our page. Tickets on Shotgun.
+
+📸 Marco Leckbert via Shotgun · AISHA via Shotgun · José Carlos Cortizo Pérez at Flickr, CC BY-SA 2.0, via Wikimedia Commons · Ben Sims via Shotgun · Bernardo Vaz via Shotgun
+
+#hardmag #lisbon #porto #techno #house #nye
+```
+</details>
+
+Verificado: reel online (14.0 MB), cover online, caption ok (770 chars) · narration: 7 lines · Instagram accepted the reel
+
 
 ## Recentes
 ### quarta, 30/12, 22:44 · Noite · 📤 publicado
