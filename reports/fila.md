@@ -1,36 +1,10 @@
 # HARDMAG: fila de posts
 
-Atualizado quinta, 31/12, 14:24 (hora de Lisboa). Cada post é escrito, revisado pelo editor-chefe, renderizado e testado na API do Instagram até 2 dias antes do horário. No horário, só é publicado.
+Atualizado quinta, 31/12, 15:07 (hora de Lisboa). Cada post é escrito, revisado pelo editor-chefe, renderizado e testado na API do Instagram até 2 dias antes do horário. No horário, só é publicado.
 
-**Prontos:** 3 · **Horários ainda sem post (próximas 24 h):** quinta, 31/12, 20:48 undefined, sexta, 01/01, 09:01 Notícias PT, sexta, 01/01, 12:24 Almoço, sexta, 01/01, 15:18 Artistas, sexta, 01/01, 17:40 undefined, sexta, 01/01, 19:30 Cena, sexta, 01/01, 21:22 undefined, sexta, 01/01, 22:31 Noite
+**Prontos:** 2 · **Horários ainda sem post (próximas 24 h):** quinta, 31/12, 20:48 undefined, sexta, 01/01, 09:01 Notícias PT, sexta, 01/01, 12:24 Almoço, sexta, 01/01, 15:18 Artistas, sexta, 01/01, 17:40 undefined, sexta, 01/01, 19:30 Cena, sexta, 01/01, 21:22 undefined, sexta, 01/01, 22:31 Noite
 
 ## Próximos
-### quinta, 31/12, 14:58 · Artistas · ✅ pronto
-**Honey Dijon takes Chicago house to the Grammys** (spotlight)
-
-<img src="https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-12-31/2026-12-31-honey-dijon-takes-chicago-house-to-the-grammys-1.jpg" width="260"> <img src="https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-12-31/2026-12-31-honey-dijon-takes-chicago-house-to-the-grammys-2.jpg" width="130"> <img src="https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-12-31/2026-12-31-honey-dijon-takes-chicago-house-to-the-grammys-3.jpg" width="130"> <img src="https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-12-31/2026-12-31-honey-dijon-takes-chicago-house-to-the-grammys-4.jpg" width="130"> <img src="https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-12-31/2026-12-31-honey-dijon-takes-chicago-house-to-the-grammys-5.jpg" width="130">
-
-<details><summary>Legenda</summary>
-
-```
-She started clubbing in Chicago as a teenager. Decades later she has a Grammy.
-
-Honey Dijon (@honeydijon) learned her craft from Derrick Carter and Mark Farina (@djmarkfarina) and now plays disco, house and techno all over the world. Her work on Beyoncé's Renaissance won the 2023 Grammy for best dance album.
-
-Our take: House with soul, range and a real story behind it. Any Portuguese pista would be lucky to get a night of Honey Dijon.
-
-@madonna @classicmusicco
-
-Full story → hardmag.pt (link in bio)
-
-📸 LOVE Magazine, CC BY 3.0, via Wikimedia Commons
-
-#honeydijon #housemusic #chicagohouse #disco #classicmusic
-```
-</details>
-
-Verificado: caption ok (615 chars, 5 hashtags, 4 mentions) · 5 slide(s) online · video online · story online · 1 animated stories online · website article ok · Instagram accepted the post (with motion cover) · Instagram accepted the story · Instagram accepted the animated story
-
 ### quinta, 31/12, 17:00 · Hoje (stories) · ✅ pronto
 **Today in Lisbon & Porto, THU 31** (today)
 
@@ -123,6 +97,32 @@ Verificado: caption ok (1697 chars, 7 hashtags, 13 mentions) · 6 slide(s) onlin
 </details>
 
 Verificado: –
+
+### quinta, 31/12, 14:58 · Artistas · 📤 publicado
+**Honey Dijon takes Chicago house to the Grammys** (spotlight)
+
+<img src="https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-12-31/2026-12-31-honey-dijon-takes-chicago-house-to-the-grammys-1.jpg" width="260"> <img src="https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-12-31/2026-12-31-honey-dijon-takes-chicago-house-to-the-grammys-2.jpg" width="130"> <img src="https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-12-31/2026-12-31-honey-dijon-takes-chicago-house-to-the-grammys-3.jpg" width="130"> <img src="https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-12-31/2026-12-31-honey-dijon-takes-chicago-house-to-the-grammys-4.jpg" width="130"> <img src="https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-12-31/2026-12-31-honey-dijon-takes-chicago-house-to-the-grammys-5.jpg" width="130">
+
+<details><summary>Legenda</summary>
+
+```
+She started clubbing in Chicago as a teenager. Decades later she has a Grammy.
+
+Honey Dijon (@honeydijon) learned her craft from Derrick Carter and Mark Farina (@djmarkfarina) and now plays disco, house and techno all over the world. Her work on Beyoncé's Renaissance won the 2023 Grammy for best dance album.
+
+Our take: House with soul, range and a real story behind it. Any Portuguese pista would be lucky to get a night of Honey Dijon.
+
+@madonna @classicmusicco
+
+Full story → hardmag.pt (link in bio)
+
+📸 LOVE Magazine, CC BY 3.0, via Wikimedia Commons
+
+#honeydijon #housemusic #chicagohouse #disco #classicmusic
+```
+</details>
+
+Verificado: caption ok (615 chars, 5 hashtags, 4 mentions) · 5 slide(s) online · video online · story online · 1 animated stories online · website article ok · Instagram accepted the post (with motion cover) · Instagram accepted the story · Instagram accepted the animated story · [ver no Instagram](https://www.instagram.com/hardmag.news/)
 
 ### quinta, 31/12, 12:33 · Almoço · 📤 publicado
 **Dia:Beacon keeps Carl Craig's after-party piece** (spotlight)
@@ -281,32 +281,4 @@ Source and photo: Observador
 </details>
 
 Verificado: caption ok (641 chars, 6 hashtags, 4 mentions) · 5 slide(s) online · story online · 1 animated stories online · website article ok · Instagram accepted the post · Instagram accepted the story · Instagram accepted the animated story · [ver no Instagram](https://www.instagram.com/hardmag.news/)
-
-### quarta, 30/12, 17:55 · pt-reel · 📤 publicado
-**Lux Frágil and Gare dance into 2027** (reel)
-
-<img src="https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-12-30/2026-12-29-lux-fragil-and-gare-dance-into-2027-reel.jpg" width="260">
-
-<details><summary>Legenda</summary>
-
-```
-The story in 30 seconds, sound on.
-
-Seven hours of Reeko (@reeko_mentaldisorder), from €15: that's NYE at Gare in Porto.
-
-Also in Porto, Ultra Naté (@ultranatemusic) is among the highlights at Alfândega do Porto, from €22.50. In Lisbon, 2manyDJs (@2manydjs) and Rui Vargas lead the NYE night at Lux Frágil (@luxfragil).
-
-Our take: For a proper dancefloor at midnight, Porto is the best value this year; Lux Frágil remains Lisbon's safe bet.
-
-@gareporto @maushabitos
-
-Full story → hardmag.pt (link in bio)
-
-Source and photo: SAPO
-
-#nye #luxfragil #gareporto #porto #lisbon #techno
-```
-</details>
-
-Verificado: reel online (10.7 MB), cover online, caption ok (579 chars) · narration: 5 lines · Instagram accepted the reel · [ver no Instagram](https://www.instagram.com/hardmag.news/)
 
