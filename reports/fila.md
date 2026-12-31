@@ -1,36 +1,10 @@
 # HARDMAG: fila de posts
 
-Atualizado quinta, 31/12, 12:41 (hora de Lisboa). Cada post é escrito, revisado pelo editor-chefe, renderizado e testado na API do Instagram até 2 dias antes do horário. No horário, só é publicado.
+Atualizado quinta, 31/12, 12:47 (hora de Lisboa). Cada post é escrito, revisado pelo editor-chefe, renderizado e testado na API do Instagram até 2 dias antes do horário. No horário, só é publicado.
 
-**Prontos:** 3 · **Horários ainda sem post (próximas 24 h):** quinta, 31/12, 20:48 undefined, sexta, 01/01, 09:01 Notícias PT, sexta, 01/01, 12:24 Almoço, sexta, 01/01, 15:18 Artistas, sexta, 01/01, 17:40 undefined, sexta, 01/01, 19:30 Cena, sexta, 01/01, 21:22 undefined, sexta, 01/01, 22:31 Noite
+**Prontos:** 2 · **Horários ainda sem post (próximas 24 h):** quinta, 31/12, 20:48 undefined, sexta, 01/01, 09:01 Notícias PT, sexta, 01/01, 12:24 Almoço, sexta, 01/01, 15:18 Artistas, sexta, 01/01, 17:40 undefined, sexta, 01/01, 19:30 Cena, sexta, 01/01, 21:22 undefined, sexta, 01/01, 22:31 Noite
 
 ## Próximos
-### quinta, 31/12, 12:33 · Almoço · ✅ pronto
-**Dia:Beacon keeps Carl Craig's after-party piece** (spotlight)
-
-<img src="https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-12-31/2026-12-31-diabeacon-keeps-carl-craigs-after-party-piece-1.jpg" width="260"> <img src="https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-12-31/2026-12-31-diabeacon-keeps-carl-craigs-after-party-piece-2.jpg" width="130"> <img src="https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-12-31/2026-12-31-diabeacon-keeps-carl-craigs-after-party-piece-3.jpg" width="130"> <img src="https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-12-31/2026-12-31-diabeacon-keeps-carl-craigs-after-party-piece-4.jpg" width="130"> <img src="https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-12-31/2026-12-31-diabeacon-keeps-carl-craigs-after-party-piece-5.jpg" width="130">
-
-<details><summary>Legenda</summary>
-
-```
-Carl Craig (@carlcraignet) made a techno piece that never goes above 100 BPM, and a museum kept it.
-
-Party/After-Party premiered at Dia:Beacon in 2020, travelled to MOCA in Los Angeles and is now part of Dia:Beacon's permanent collection.
-
-Our take: Carl Craig turned the after-party into museum art, and every Lisbon dawn set already knows why it deserves that.
-
-@kennylarkinofficial @felixdahousecat @kingbritt @djholographic @officialbrooklynpacha @secretprojectfestival @bottegaveneta
-
-Full story → hardmag.pt (link in bio)
-
-📸 basic_sounds, CC BY-SA 2.0, via Wikimedia Commons
-
-#carlcraig #detroittechno #diabeacon #soundart #techno
-```
-</details>
-
-Verificado: caption ok (637 chars, 5 hashtags, 8 mentions) · 5 slide(s) online · video online · story online · 1 animated stories online · website article ok · Instagram accepted the post (with motion cover) · Instagram accepted the story · Instagram accepted the animated story
-
 ### quinta, 31/12, 14:58 · Artistas · ✅ pronto
 **Honey Dijon takes Chicago house to the Grammys** (spotlight)
 
@@ -118,6 +92,32 @@ Verificado: caption ok (1697 chars, 7 hashtags, 13 mentions) · 6 slide(s) onlin
 </details>
 
 Verificado: –
+
+### quinta, 31/12, 12:33 · Almoço · 📤 publicado
+**Dia:Beacon keeps Carl Craig's after-party piece** (spotlight)
+
+<img src="https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-12-31/2026-12-31-diabeacon-keeps-carl-craigs-after-party-piece-1.jpg" width="260"> <img src="https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-12-31/2026-12-31-diabeacon-keeps-carl-craigs-after-party-piece-2.jpg" width="130"> <img src="https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-12-31/2026-12-31-diabeacon-keeps-carl-craigs-after-party-piece-3.jpg" width="130"> <img src="https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-12-31/2026-12-31-diabeacon-keeps-carl-craigs-after-party-piece-4.jpg" width="130"> <img src="https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-12-31/2026-12-31-diabeacon-keeps-carl-craigs-after-party-piece-5.jpg" width="130">
+
+<details><summary>Legenda</summary>
+
+```
+Carl Craig (@carlcraignet) made a techno piece that never goes above 100 BPM, and a museum kept it.
+
+Party/After-Party premiered at Dia:Beacon in 2020, travelled to MOCA in Los Angeles and is now part of Dia:Beacon's permanent collection.
+
+Our take: Carl Craig turned the after-party into museum art, and every Lisbon dawn set already knows why it deserves that.
+
+@kennylarkinofficial @felixdahousecat @kingbritt @djholographic @officialbrooklynpacha @secretprojectfestival @bottegaveneta
+
+Full story → hardmag.pt (link in bio)
+
+📸 basic_sounds, CC BY-SA 2.0, via Wikimedia Commons
+
+#carlcraig #detroittechno #diabeacon #soundart #techno
+```
+</details>
+
+Verificado: caption ok (637 chars, 5 hashtags, 8 mentions) · 5 slide(s) online · video online · story online · 1 animated stories online · website article ok · Instagram accepted the post (with motion cover) · Instagram accepted the story · Instagram accepted the animated story · [ver no Instagram](https://www.instagram.com/hardmag.news/)
 
 ### quinta, 31/12, 08:54 · Notícias PT · 📤 publicado
 **Horst Festival books Overmono and 2manydjs** (news)
@@ -278,30 +278,4 @@ Source and photo: SAPO
 </details>
 
 Verificado: reel online (10.7 MB), cover online, caption ok (579 chars) · narration: 5 lines · Instagram accepted the reel · [ver no Instagram](https://www.instagram.com/hardmag.news/)
-
-### quarta, 30/12, 15:19 · Artistas · 📤 publicado
-**Todd Terry crossed house with hip-hop breaks** (spotlight)
-
-<img src="https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-12-30/2026-12-30-todd-terry-crossed-house-with-hip-hop-breaks-1.jpg" width="260"> <img src="https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-12-30/2026-12-30-todd-terry-crossed-house-with-hip-hop-breaks-2.jpg" width="130"> <img src="https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-12-30/2026-12-30-todd-terry-crossed-house-with-hip-hop-breaks-3.jpg" width="130"> <img src="https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-12-30/2026-12-30-todd-terry-crossed-house-with-hip-hop-breaks-4.jpg" width="130"> <img src="https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-12-30/2026-12-30-todd-terry-crossed-house-with-hip-hop-breaks-5.jpg" width="130">
-
-<details><summary>Legenda</summary>
-
-```
-P.M. Dawn ended "Shake", co-produced by Todd Terry (@djtoddterry), repeating "Everyone thank Todd Terry".
-
-Todd Terry is the New York producer who crossed house with hip-hop breaks in the late '80s. His 1988 Royal House single "Can You Party" reached No. 14 in the UK, and his remix of Everything But The Girl's (@ebtgofficial) "Missing" became a crossover classic.
-
-Our take: Any Lisbon DJ playing jacking, sample-heavy house owes Todd Terry a drink, so dig past the hits into the aliases.
-
-@junglebrothers4life @djkennydope @jocelynbrownofficial @martha_wash14 @louievega
-
-Full story → hardmag.pt (link in bio)
-
-📸 TheRSSShow, CC BY 3.0, via Wikimedia Commons
-
-#toddterry #housemusic #newyorkhouse #acidhouse #classichouse
-```
-</details>
-
-Verificado: caption ok (724 chars, 5 hashtags, 7 mentions) · 5 slide(s) online · video online · story online · 1 animated stories online · website article ok · Instagram accepted the post (with motion cover) · Instagram accepted the story · Instagram accepted the animated story · [ver no Instagram](https://www.instagram.com/hardmag.news/)
 
