@@ -1,8 +1,8 @@
 # HARDMAG: fila de posts
 
-Atualizado quinta, 31/12, 01:21 (hora de Lisboa). Cada post é escrito, revisado pelo editor-chefe, renderizado e testado na API do Instagram até 2 dias antes do horário. No horário, só é publicado.
+Atualizado quinta, 31/12, 04:59 (hora de Lisboa). Cada post é escrito, revisado pelo editor-chefe, renderizado e testado na API do Instagram até 2 dias antes do horário. No horário, só é publicado.
 
-**Prontos:** 1 · **Horários ainda sem post (próximas 24 h):** quinta, 31/12, 12:33 Almoço, quinta, 31/12, 14:58 Artistas, quinta, 31/12, 19:37 Cena, quinta, 31/12, 20:48 undefined, quinta, 31/12, 22:38 Noite, sexta, 01/01, 09:01 Notícias PT, sexta, 01/01, 12:24 Almoço, sexta, 01/01, 15:18 Artistas, sexta, 01/01, 17:40 undefined, sexta, 01/01, 19:30 Cena, sexta, 01/01, 21:22 undefined, sexta, 01/01, 22:31 Noite
+**Prontos:** 2 · **Horários ainda sem post (próximas 24 h):** quinta, 31/12, 14:58 Artistas, quinta, 31/12, 19:37 Cena, quinta, 31/12, 20:48 undefined, quinta, 31/12, 22:38 Noite, sexta, 01/01, 09:01 Notícias PT, sexta, 01/01, 12:24 Almoço, sexta, 01/01, 15:18 Artistas, sexta, 01/01, 17:40 undefined, sexta, 01/01, 19:30 Cena, sexta, 01/01, 21:22 undefined, sexta, 01/01, 22:31 Noite
 
 ## Próximos
 ### quinta, 31/12, 08:54 · Notícias PT · ✅ pronto
@@ -30,6 +30,32 @@ Source and photo: @electronicgroove
 </details>
 
 Verificado: caption ok (616 chars, 6 hashtags, 13 mentions) · 4 slide(s) online · video online · story online · 1 animated stories online · website article ok · Instagram accepted the post (with motion cover) · Instagram accepted the story · Instagram accepted the animated story
+
+### quinta, 31/12, 12:33 · Almoço · ✅ pronto
+**Dia:Beacon keeps Carl Craig's after-party piece** (spotlight)
+
+<img src="https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-12-31/2026-12-31-diabeacon-keeps-carl-craigs-after-party-piece-1.jpg" width="260"> <img src="https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-12-31/2026-12-31-diabeacon-keeps-carl-craigs-after-party-piece-2.jpg" width="130"> <img src="https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-12-31/2026-12-31-diabeacon-keeps-carl-craigs-after-party-piece-3.jpg" width="130"> <img src="https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-12-31/2026-12-31-diabeacon-keeps-carl-craigs-after-party-piece-4.jpg" width="130"> <img src="https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-12-31/2026-12-31-diabeacon-keeps-carl-craigs-after-party-piece-5.jpg" width="130">
+
+<details><summary>Legenda</summary>
+
+```
+Carl Craig (@carlcraignet) made a techno piece that never goes above 100 BPM, and a museum kept it.
+
+Party/After-Party premiered at Dia:Beacon in 2020, travelled to MOCA in Los Angeles and is now part of Dia:Beacon's permanent collection.
+
+Our take: Carl Craig turned the after-party into museum art, and every Lisbon dawn set already knows why it deserves that.
+
+@kennylarkinofficial @felixdahousecat @kingbritt @djholographic @officialbrooklynpacha @secretprojectfestival @bottegaveneta
+
+Full story → hardmag.pt (link in bio)
+
+📸 basic_sounds, CC BY-SA 2.0, via Wikimedia Commons
+
+#carlcraig #detroittechno #diabeacon #soundart #techno
+```
+</details>
+
+Verificado: caption ok (637 chars, 5 hashtags, 8 mentions) · 5 slide(s) online · video online · story online · 1 animated stories online · website article ok · Instagram accepted the post (with motion cover) · Instagram accepted the story · Instagram accepted the animated story
 
 
 ## Recentes

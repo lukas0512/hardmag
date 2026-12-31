@@ -1,15 +1,33 @@
 {
-  "lastRun": "2026-12-31T01:07:47.488Z",
-  "trends": "new year&apos;s eve (500+), véspera de ano novo (2000+), 31 de dezembro (100+), lorenzo lucca (100+), atropelamento (500+), futsal feminino (100+), aston villa x liverpool (500+), clube (200+), classificações de lusitânia de lourosa futebol clube x união desportiva de leiria (2000+), crystal palace x bournemouth (200+)",
+  "lastRun": "2026-12-31T04:48:31.310Z",
+  "trends": "nba (100+), bulls - celtics (500+), new year&apos;s eve (1000+), véspera de ano novo (5000+), 31 de dezembro (100+), lorenzo lucca (100+), ipswich town x chelsea (100+), atropelamento (500+), futsal feminino (100+), aston villa x liverpool (500+)",
   "stories": [
+    {
+      "title": "Metro de Lisboa encerra esta quarta-feira às 23:00. Serviços mínimos na passagem de ano das 19:00 às 03:00",
+      "url": "https://www.dn.pt/local-geral/metro-de-lisboa-encerra-esta-quarta-feira-s-2300-servios-mnimos-na-passagem-de-ano-das-1900-s-0300",
+      "source": "Diário de Notícias (DN)",
+      "published": "2026-12-30T19:31:00+00:00",
+      "summary": "Because of a strike, Lisbon Metro closed at 23:00 on 30 December and reopens at 19:00 on 31 December with minimum services. These now run until 03:00 on 1 January, an hour later than first announced, but trains stop only at selected stations, e.g. Baixa-Chiado, Cais do Sodré, Rossio, Marquês de Pombal, Oriente and Aeroporto. Normal service resumes at 06:30 on 1 January. The Fectrans union cites staff shortages, excessive overtime and long shifts.",
+      "portugal": true,
+      "image": "https://media.assettype.com/dn%2Fimport%2Fdncxpgxxypnfpero%2Fppovja2rhbt7.jpg?w=1200&amp;ar=40%3A21&amp;auto=format%2Ccompress&amp;ogImage=true&amp;mode=crop&amp;enlarge=true&amp;overlay=false&amp;overlay_position=bottom&amp;overlay_width=100"
+    },
     {
       "title": "Greves, ruas cortadas e transportes reforçados. O que precisa de saber para a passagem de ano no Porto e em Lisboa",
       "url": "https://eco.sapo.pt/2026/12/30/greves-ruas-cortadas-e-transportes-reforcados-o-que-precisa-de-saber-para-a-passagem-de-ano-no-porto-e-em-lisboa/",
       "source": "ECO",
       "published": "2026-12-30T14:58:26.000Z",
-      "summary": "Because of a strike by metro drivers, Lisbon's metro runs no trains from 06h30 to 19h00 on 31 December. From 19h00 until 02h00 on 1 January it runs minimum services on all four lines, stopping only at some stations, and Terreiro do Paço station stays shut. Extending service to around 03h30–04h00 is under consideration but not confirmed. Carris is adding six buses to its night network and running line 15E until 03h00, and Transtejo adds 43 ferry crossings. In Porto, an SMAQ strike means no metro on New Year's Eve night. STCP is reinforcing 11 bus lines from 21h00 to 00h30, and traffic around Aliados is banned from 18h00 on 31 December to 08h00 on 1 January.",
+      "summary": "A strike called by the SMAQ union means Metro do Porto runs only the Yellow Line (D) and the common trunk on 31 December, from 06:00 to 18:00, with no metro at all during New Year's Eve night. On 1 January it runs 09:00–20:00. STCP is reinforcing 11 bus lines between 21:00 and 00:30, and CP trains are also hit by the strike. Pedestrian access to Aliados runs from 20:00 to 02:30 through four entrances, and the upper deck of Ponte Luís I is closed from 20:00 to 02:00.",
       "portugal": true,
       "image": "https://eco.imgix.net/uploads/2016/12/cropped-firework-new-year-s-eve-december-31-fireworkscrp-1.jpg?mark64=aHR0cHM6Ly9lY28uaW1naXgubmV0L0VDT193YXRlcm1hcmsucG5nP2ZtPXBuZw%3D%3D&#038;markscale=33&#038;markalign=center,left&#038;w=1200"
+    },
+    {
+      "title": "Passagem de ano arranca hoje com segurança e muita diversão",
+      "url": "https://www.diariocoimbra.pt/2026/12/30/passagem-de-ano-arranca-hoje-com-seguranca-e-muita-diversao/",
+      "source": "Diário de Coimbra",
+      "published": "2026-12-30T18:14:30.000Z",
+      "summary": "Coimbra's free New Year's Eve programme runs over two nights. On 31 December, Praça do Comércio has DJ Ruizito (23:00), Kiko is Hot (00:45) and Pedro Miranda (02:00), while Praça 8 de Maio hosts World Dance Music with Rui Tomé and Luís Pinheiro from 23:00. Municipal Civil Protection deployed about 70 operatives on 30 December and will double that on 31 December.",
+      "portugal": true,
+      "image": "https://www.diariocoimbra.pt/wp-content/uploads/2026/12/Passagem-de-ano-dia-30-1.webp"
     },
     {
       "title": "Festival de inverno de música eletrónica regressa à Serra da Estrela em fevereiro",

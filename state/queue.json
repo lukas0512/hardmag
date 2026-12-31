@@ -7799,5 +7799,108 @@
     "previewAt": "2026-12-31T01:22:48.280Z",
     "board": "new",
     "refreshTried": "2026-12-31T04:06:08.566Z"
+  },
+  {
+    "key": "2026-12-31-pt-midday",
+    "day": "2026-12-31",
+    "slot": "pt-midday",
+    "at": "2026-12-31T12:33:00.000Z",
+    "status": "ready",
+    "preparedAt": "2026-12-31T04:58:01.715Z",
+    "headline": "Dia:Beacon keeps Carl Craig's after-party piece",
+    "kind": "spotlight",
+    "urls": [
+      "https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-12-31/2026-12-31-diabeacon-keeps-carl-craigs-after-party-piece-1.jpg",
+      "https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-12-31/2026-12-31-diabeacon-keeps-carl-craigs-after-party-piece-2.jpg",
+      "https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-12-31/2026-12-31-diabeacon-keeps-carl-craigs-after-party-piece-3.jpg",
+      "https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-12-31/2026-12-31-diabeacon-keeps-carl-craigs-after-party-piece-4.jpg",
+      "https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-12-31/2026-12-31-diabeacon-keeps-carl-craigs-after-party-piece-5.jpg"
+    ],
+    "videoUrl": "https://cdn.jsdelivr.net/gh/lukas0512/hardmag@media/media/2026-12-31/2026-12-31-diabeacon-keeps-carl-craigs-after-party-piece-1.mp4",
+    "storyUrl": "https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-12-31/2026-12-31-diabeacon-keeps-carl-craigs-after-party-piece-story.jpg",
+    "storyVideos": [
+      "https://cdn.jsdelivr.net/gh/lukas0512/hardmag@media/media/2026-12-31/2026-12-31-diabeacon-keeps-carl-craigs-after-party-piece-story-motion.mp4"
+    ],
+    "sound": "minimal · 126 BPM",
+    "caption": "Carl Craig (@carlcraignet) made a techno piece that never goes above 100 BPM, and a museum kept it.\n\nParty/After-Party premiered at Dia:Beacon in 2020, travelled to MOCA in Los Angeles and is now part of Dia:Beacon's permanent collection.\n\nOur take: Carl Craig turned the after-party into museum art, and every Lisbon dawn set already knows why it deserves that.\n\n@kennylarkinofficial @felixdahousecat @kingbritt @djholographic @officialbrooklynpacha @secretprojectfestival @bottegaveneta\n\nFull story → hardmag.pt (link in bio)\n\n📸 basic_sounds, CC BY-SA 2.0, via Wikimedia Commons\n\n#carlcraig #detroittechno #diabeacon #soundart #techno",
+    "handles": [
+      "carlcraignet",
+      "kennylarkinofficial",
+      "felixdahousecat",
+      "kingbritt",
+      "djholographic",
+      "officialbrooklynpacha",
+      "secretprojectfestival",
+      "bottegaveneta"
+    ],
+    "article": {
+      "slug": "2026-12-31-diabeacon-keeps-carl-craigs-after-party-piece",
+      "kicker": "DID YOU KNOW",
+      "headline": "Dia:Beacon keeps Carl Craig's after-party piece",
+      "highlight": [
+        "Carl Craig"
+      ],
+      "standfirst": "Carl Craig's sound and light installation Party/After-Party sits in Dia:Beacon's permanent collection, after premiering there in 2020 and moving to MOCA, Los Angeles.",
+      "body": [
+        "Carl Craig's sound and light installation Party/After-Party sits in Dia:Beacon's permanent collection, after premiering there in 2020 and moving to MOCA, Los Angeles.",
+        "Thirty-minute techno soundscapes, never above 100 BPM, take you from party to after-party to dawn, seen from the DJ's side.",
+        "It was his first work in the art world, the end of a five-year engagement with Dia:Beacon."
+      ],
+      "source": "HARDMAG",
+      "sourceUrl": "https://www.instagram.com/carlcraignet/",
+      "image": "https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-12-31/2026-12-31-diabeacon-keeps-carl-craigs-after-party-piece-wiki.jpg",
+      "hashtags": [
+        "carlcraig",
+        "detroittechno",
+        "diabeacon",
+        "soundart",
+        "techno"
+      ],
+      "issue": 199,
+      "points": [
+        {
+          "title": "Party/After-Party Sessions",
+          "text": "In 2023 Insomniac and Secret Project produced three live concerts with him at The Geffen Contemporary at MOCA, featuring Moodymann, Kenny Larkin, Felix Da Housecat, King Britt and DJ Holographic."
+        },
+        {
+          "title": "Bottega Veneta runway",
+          "text": "In 2021 he built Runway for Bottega Veneta's Salon O3 show: sonic sculptures and light installations over several floors of Detroit's Michigan Building Theater."
+        },
+        {
+          "title": "January 1, 2027",
+          "text": "On January 1, 2027 he shares Brooklyn Pacha's New Year's Day bill with fellow Detroit artist Moodymann, 10 PM to 4 AM."
+        }
+      ],
+      "beat": "club",
+      "sound": "MINIMAL",
+      "heat": 7,
+      "quality": {
+        "interest": 6,
+        "accuracy": 8,
+        "hook": 7
+      },
+      "slot": "pt-midday"
+    },
+    "posted": {
+      "id": "dyk-carlcraignet-2026-12-31",
+      "url": "https://www.instagram.com/carlcraignet/",
+      "title": "Carl Craig's techno lives in a museum forever",
+      "headline": "Dia:Beacon keeps Carl Craig's after-party piece",
+      "source": "HARDMAG",
+      "slug": "2026-12-31-diabeacon-keeps-carl-craigs-after-party-piece"
+    },
+    "featured": "Carl Craig",
+    "photoOf": "Carl Craig (their own photo: their Wikipedia page)",
+    "checks": [
+      "caption ok (637 chars, 5 hashtags, 8 mentions)",
+      "5 slide(s) online",
+      "video online",
+      "story online",
+      "1 animated stories online",
+      "website article ok",
+      "Instagram accepted the post (with motion cover)",
+      "Instagram accepted the story",
+      "Instagram accepted the animated story"
+    ]
   }
 ]
