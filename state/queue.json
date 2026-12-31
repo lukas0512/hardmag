@@ -8249,5 +8249,102 @@
     "board": "posted ",
     "igMediaId": "18049094378637188",
     "publishedAt": "2026-12-31T17:09:39.718Z"
+  },
+  {
+    "key": "2026-12-31-pt-reel2",
+    "day": "2026-12-31",
+    "slot": "pt-reel2",
+    "at": "2026-12-31T20:48:00.000Z",
+    "status": "ready",
+    "preparedAt": "2026-12-31T18:15:54.604Z",
+    "headline": "Massive Attack tour DJ Ben Wilcox dies",
+    "kind": "reel",
+    "urls": [
+      "https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-12-31/2026-12-30-massive-attack-tour-dj-ben-wilcox-dies-reel.jpg"
+    ],
+    "videoUrl": "https://cdn.jsdelivr.net/gh/lukas0512/hardmag@media/media/2026-12-31/2026-12-30-massive-attack-tour-dj-ben-wilcox-dies-reel.mp4",
+    "caption": "The story in 30 seconds, sound on.\n\nBen Wilcox, Sirkus Records founder and Massive Attack's (@massiveattackofficial) 'Protection' tour DJ, died on 27 December.\n\nThe London DJ and producer was a '90s resident at That's How It Is in the West End, and Gilles Peterson (@gillespeterson), who played there with him, paid tribute on Instagram.\n\nOur take: Residents like Ben Wilcox build the nights the rest of us inherit, in London or Lisbon, and that work deserves remembering.\n\n@unkleofficial @weouthereevents\n\nFull story → hardmag.pt (link in bio)\n\nSource and photo: @electronicgroove\n\n#benwilcox #sirkusrecords #gillespeterson #thatshowitis #massiveattack",
+    "handles": [
+      "gillespeterson",
+      "massiveattackofficial",
+      "unkleofficial",
+      "weouthereevents"
+    ],
+    "article": {
+      "slug": "2026-12-30-massive-attack-tour-dj-ben-wilcox-dies",
+      "kicker": "IN MEMORIAM",
+      "headline": "Massive Attack tour DJ Ben Wilcox dies",
+      "highlight": [
+        "Ben Wilcox"
+      ],
+      "standfirst": "The London DJ and producer, founder of Sirkus Records and remixer of Japanese group United Future Organization, died on 27 December.",
+      "body": [
+        "Ben Wilcox, the London DJ and producer who founded Sirkus Records, died on 27 December 2026. Gilles Peterson shared the news in an Instagram tribute, recalling how Ben Wilcox helped shape their Monday nights at That's How It Is.",
+        "In the '90s he held a residency at that West End party alongside Gilles Peterson, James Lavelle, Ross Allen and DJ Debra. In his tribute, Gilles Peterson remembered the 1:30am sets that anchored the night, often with MC Moose on the mic.",
+        "He was busy elsewhere in the city too. He played alongside Paul Bradshaw at Far East, a night at the Blue Note in Hoxton, and wrote a review column for the magazine Straight No Chaser.",
+        "His reach went past the residencies. He DJed for Massive Attack on their 'Protection' tour and remixed the Japanese group United Future Organization. Through Sirkus Records he released music by 2 Banks of 4, Trevor Jackson, Zed Bias and Wax Doctor.",
+        "Years later he came back for That's How It Is reunions at We Out Here and Printworks.",
+        "\"Ben was a vital and beautiful energy and will be missed by us all,\" Gilles Peterson wrote."
+      ],
+      "source": "Electronic Groove",
+      "sourceUrl": "https://electronicgroove.com/sirkus-records-founder-ben-wilcox-has-passed-away/",
+      "image": "https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-12-30/2026-12-30-massive-attack-tour-dj-ben-wilcox-dies-photo1.webp",
+      "hashtags": [
+        "benwilcox",
+        "sirkusrecords",
+        "gillespeterson",
+        "thatshowitis",
+        "massiveattack"
+      ],
+      "issue": 195,
+      "points": [
+        {
+          "title": "Far East",
+          "text": "He played Far East with Paul Bradshaw at Hoxton's Blue Note."
+        },
+        {
+          "title": "Straight No Chaser",
+          "text": "He also wrote a review column for the magazine Straight No Chaser."
+        },
+        {
+          "title": "The reunions",
+          "text": "He came back for That's How It Is reunions at We Out Here and Printworks."
+        }
+      ],
+      "beat": "club",
+      "sound": "CALM",
+      "heat": 5,
+      "quality": {
+        "interest": 6,
+        "accuracy": 9,
+        "hook": 7
+      },
+      "slot": "pt-reel2"
+    },
+    "posted": {
+      "id": "reel-2026-12-30-massive-attack-tour-dj-ben-wilcox-dies",
+      "url": "https://electronicgroove.com/sirkus-records-founder-ben-wilcox-has-passed-away/",
+      "title": "Massive Attack tour DJ Ben Wilcox dies",
+      "headline": "Massive Attack tour DJ Ben Wilcox dies",
+      "source": "HARDMAG",
+      "slug": "2026-12-30-massive-attack-tour-dj-ben-wilcox-dies"
+    },
+    "checks": [
+      "reel online (11.2 MB), cover online, caption ok (653 chars)",
+      "narration: 5 lines",
+      "Instagram accepted the reel"
+    ],
+    "photoOf": "Ben Wilcox (the source's own photo for this story, file names Ben Wilcox)",
+    "spoken": [
+      "Ben Wilcox, who DJed Massive Attack's Protection tour and Gilles Peterson's one-thirty slot, died December twenty-seventh.",
+      "In the nineties, those sets anchored That's How It Is, a West End Monday party.",
+      "He also founded Sirkus Records, releasing music by Trevor Jackson and Zed Bias.",
+      "He returned for reunions at Printworks, and Gilles Peterson says he'll be missed by us all.",
+      "Residents like Ben Wilcox build the nights the rest of us inherit."
+    ],
+    "previewMsgId": 1059,
+    "previewFor": "2026-12-31T18:15:54.604Z",
+    "previewAt": "2026-12-31T18:16:58.015Z",
+    "board": "new"
   }
 ]

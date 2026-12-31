@@ -1,10 +1,38 @@
 # HARDMAG: fila de posts
 
-Atualizado quinta, 31/12, 17:09 (hora de Lisboa). Cada post é escrito, revisado pelo editor-chefe, renderizado e testado na API do Instagram até 2 dias antes do horário. No horário, só é publicado.
+Atualizado quinta, 31/12, 18:16 (hora de Lisboa). Cada post é escrito, revisado pelo editor-chefe, renderizado e testado na API do Instagram até 2 dias antes do horário. No horário, só é publicado.
 
-**Prontos:** 1 · **Horários ainda sem post (próximas 24 h):** quinta, 31/12, 20:48 undefined, sexta, 01/01, 09:01 Notícias PT, sexta, 01/01, 12:24 Almoço, sexta, 01/01, 15:18 Artistas, sexta, 01/01, 17:40 undefined, sexta, 01/01, 19:30 Cena, sexta, 01/01, 21:22 undefined, sexta, 01/01, 22:31 Noite
+**Prontos:** 2 · **Horários ainda sem post (próximas 24 h):** sexta, 01/01, 09:01 Notícias PT, sexta, 01/01, 12:24 Almoço, sexta, 01/01, 15:18 Artistas, sexta, 01/01, 17:40 undefined, sexta, 01/01, 19:30 Cena, sexta, 01/01, 21:22 undefined, sexta, 01/01, 22:31 Noite
 
 ## Próximos
+### quinta, 31/12, 20:48 · pt-reel2 · ✅ pronto
+**Massive Attack tour DJ Ben Wilcox dies** (reel)
+
+<img src="https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-12-31/2026-12-30-massive-attack-tour-dj-ben-wilcox-dies-reel.jpg" width="260">
+
+<details><summary>Legenda</summary>
+
+```
+The story in 30 seconds, sound on.
+
+Ben Wilcox, Sirkus Records founder and Massive Attack's (@massiveattackofficial) 'Protection' tour DJ, died on 27 December.
+
+The London DJ and producer was a '90s resident at That's How It Is in the West End, and Gilles Peterson (@gillespeterson), who played there with him, paid tribute on Instagram.
+
+Our take: Residents like Ben Wilcox build the nights the rest of us inherit, in London or Lisbon, and that work deserves remembering.
+
+@unkleofficial @weouthereevents
+
+Full story → hardmag.pt (link in bio)
+
+Source and photo: @electronicgroove
+
+#benwilcox #sirkusrecords #gillespeterson #thatshowitis #massiveattack
+```
+</details>
+
+Verificado: reel online (11.2 MB), cover online, caption ok (653 chars) · narration: 5 lines · Instagram accepted the reel
+
 ### quinta, 31/12, 22:38 · Noite · ✅ pronto
 **This weekend in Lisbon & Porto, 1–3 Jan** (agenda)
 
