@@ -70,10 +70,10 @@ function reverb(input: Stereo, size: number, damp: number): Stereo {
   }) as Stereo;
 }
 
-export function makeGroove(file: string, style: Style, beats: number, seedText = "", loop = false): string {
+export function makeGroove(file: string, style: Style, beats: number, seedText = "", loop = false, bpm = STYLE_BPM[style]): string {
   const seed = [...seedText].reduce((a, c) => (Math.imul(a, 31) + c.charCodeAt(0)) >>> 0, 7);
   const r = rng(seed), pick = <T>(xs: T[]): T => xs[Math.floor(r() * xs.length) % xs.length];
-  const bpm = STYLE_BPM[style], beat = 60 / bpm, six = beat / 4, bars = Math.ceil(beats / 4);
+  const beat = 60 / bpm, six = beat / 4, bars = Math.ceil(beats / 4);
   const n = Math.round(beats * beat * SR);
   const stereo = (): Stereo => [new Float32Array(n), new Float32Array(n)];
   const put = (bus: Buf, v: Buf, at: number, g: number) => {

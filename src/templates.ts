@@ -724,7 +724,8 @@ export function storyDay(slug: string, title: string, day: string, city: string,
 // once the narration is recorded so every scene lasts as long as its sentence. voice: when the voice
 // starts in each scene and for how long it speaks (the words on screen follow it).
 // stage: asks for one staging (a guide's portraits go in collages: the two bands of "split" cut a face in half).
-export type ReelFact = { key: string; line: string; tag?: string; quote?: { text: string; by: string }; stage?: "collage" | "split" };
+// chips: a guide's practical facts (door time, sound, price): each lands on the beat, the price counts up.
+export type ReelFact = { key: string; line: string; tag?: string; chips?: string[]; quote?: { text: string; by: string }; stage?: "collage" | "split" };
 export type ReelScript = { hook: string[]; facts: ReelFact[]; take?: string; say?: { hook: string; facts: string[]; take?: string; end: string }; timing?: number[]; voice?: { at: number; secs: number }[] };
 export type ReelScene = { kind: "hook" | "fact" | "take" | "end"; beats: number };
 // photo.ts prepareReelPhoto. depth: how far each part of the photo is (depth.ts): a grey map, near is white,
@@ -878,7 +879,7 @@ export function reel(p: ReelContent): Slide {
       const head = `<div class="mono cnt">${f.tag ? `<span class="chip">${esc(f.tag)}</span>` : ""}<span>${String(timed[i].n + 1).padStart(2, "0")}</span><i></i><span>${String(facts.length).padStart(2, "0")}</span></div>`;
       if (timed[i].l === "quote" && f.quote)
         return `<section class="sc fact">${head}<p class="said" data-fit data-max="430" data-min="44">${wordsOf(`\u201C${f.quote.text.replace(/^["\u201C]|["\u201D]$/g, "")}\u201D`)}</p><div class="head by"><span class="slab">${esc(f.quote.by)}</span></div></section>`;
-      return `<section class="sc fact">${head}<div class="head key"><span class="slab">${esc(f.key)}</span></div><p class="line" data-fit data-max="236" data-min="40">${wordsOf(f.line, true)}</p></section>`;
+      return `<section class="sc fact">${head}<div class="head key"><span class="slab">${esc(f.key)}</span></div><p class="line" data-fit data-max="236" data-min="40">${wordsOf(f.line, true)}</p>${f.chips?.length ? `<div class="chips">${f.chips.map((c, j) => `<span class="cp">${j === 1 ? `<u class="eq"><b></b><b></b><b></b><b></b></u>` : ""}<em>${esc(c)}</em></span>`).join("")}</div>` : ""}</section>`;
     }
     if (s.kind === "take")
       return `<section class="sc take"><div class="mono kick">Our take</div><p class="quote" data-fit data-max="660" data-min="64">${wordsOf(p.script.take ?? "")}</p></section>`;
@@ -983,7 +984,7 @@ export function reel(p: ReelContent): Slide {
       hookIn.forEach(function (el) { fitW(el, col, cap, 60); });
       if (stack.getBoundingClientRect().height <= 700) break;
     }
-    $('.key .slab').forEach(function (el) { fitW(el, col, 230, 110); });
+    $('.key .slab').forEach(function (el) { fitW(el, col, 230, 110); if (el.getBoundingClientRect().width > col) fitW(el, col, 230, 60); }); // a long name still fits the frame
     $('.by .slab').forEach(function (el) { fitW(el, col * 0.62, 110, 54); });
     fitW(endIn[1], col, 240, 80); fitW(endIn[0], col * 0.8, 200, 70);
     fitW(document.querySelector('.end .stamp .w'), col - 84, 260, 90);
@@ -1130,11 +1131,21 @@ export function reel(p: ReelContent): Slide {
         var k = o3((u - w0 - j * stepW) / 0.2); w.style.opacity = k.toFixed(3); w.style.transform = 'translateY(' + (22 * (1 - k)).toFixed(2) + 'px)';
         if (w.className.indexOf('hi') > 0) w.style.setProperty('--k', o3((u - w0 - j * stepW - 0.1) / 0.3).toFixed(3));
       });
+      // The practical facts: one every two beats once the name is up, each with a knock, then alive with the kick.
+      $('.cp', el).forEach(function (c, j) {
+        var q0 = (2 + 2 * j) * B, kc = cl((u - q0) / 0.28), e = bo(kc), knock = u > q0 ? Math.exp(-(u - q0) / 0.1) : 0;
+        c.style.opacity = u >= q0 ? 1 : 0;
+        c.style.transform = 'translateY(' + (46 * (1 - e)).toFixed(1) + 'px) scale(' + (0.7 + 0.3 * e + 0.018 * kick).toFixed(4) + ')';
+        c.style.background = knock > 0.25 ? '#f4f4f2' : 'rgba(11,11,12,.72)'; c.style.color = knock > 0.25 ? '#0b0b0c' : '#f4f4f2';
+        var em = c.lastElementChild, m = em._m || (em._m = em.textContent.match(/^(€)(\\d+)(.*)$/) || []);
+        if (m.length) em.textContent = m[1] + Math.round(+m[2] * o3((u - q0) / 0.7)) + m[3];
+        $('.eq b', c).forEach(function (b, y) { b.style.transform = 'scaleY(' + (0.22 + 0.78 * Math.abs(Math.sin(Math.floor(beatAt * 4) * (1.7 + y * 0.9) + y)) * (0.55 + 0.45 * kick)).toFixed(3) + ')'; });
+      });
       el.querySelector('.cnt i').style.transform = 'scaleX(' + cl(r).toFixed(4) + ')';
       if (v && s.l === 'collage') $('.card', v).forEach(function (c, j) {
         var k = cl((u - 0.02 - j * 0.1) / 0.5), e = bo(k), dir = c._d || 1;
         var x = dir * (1 - e) * 1250, y = (1 - e) * 140 - (5 + 4 * j) * u - out * 1700;
-        var rot = (c._r || 0) + dir * (1 - e) * 16 + 0.3 * u * (j % 2 ? -1 : 1), sc = 1 + 0.1 * (1 - o3(k)) + 0.006 * kick;
+        var rot = (c._r || 0) + dir * (1 - e) * 16 + 0.3 * u * (j % 2 ? -1 : 1), sc = 1 + 0.1 * (1 - o3(k)) + 0.012 * kick;
         c.style.opacity = k > 0 ? 1 : 0;
         c.style.transform = 'translate(' + x.toFixed(1) + 'px,' + y.toFixed(1) + 'px) rotate(' + rot.toFixed(3) + 'deg) scale(' + sc.toFixed(4) + ')';
         c.style.filter = out > 0.02 ? 'blur(' + (10 * out).toFixed(1) + 'px)' : 'none';
@@ -1241,6 +1252,10 @@ export function reel(p: ReelContent): Slide {
   .key{line-height:.86}
   .slab{display:inline-block;white-space:nowrap;background:#f4f4f2;color:#0b0b0c;padding:.1em .1em .04em;font-variant-numeric:tabular-nums}
   .line{font-size:62px;font-weight:600;line-height:1.12;letter-spacing:-.025em;margin-top:34px;text-shadow:0 2px 20px rgba(0,0,0,.55)}
+  .chips{display:flex;flex-wrap:nowrap;gap:14px;margin-top:34px}
+  .cp{display:inline-flex;align-items:center;gap:14px;border:3px solid #f4f4f2;padding:15px 20px 11px;font-size:46px;font-weight:700;line-height:1;letter-spacing:-.02em;white-space:nowrap;opacity:0;transform-origin:0 100%;font-variant-numeric:tabular-nums}
+  .cp em{font-style:normal}
+  .eq{display:inline-flex;align-items:flex-end;gap:5px;height:34px;text-decoration:none}.eq b{display:block;width:7px;height:34px;background:currentColor;transform-origin:50% 100%}
   .w{display:inline-block;will-change:transform,opacity}
   .w.hi{position:relative}
   .w.hi::after{content:"";position:absolute;left:0;right:0;bottom:.01em;height:.085em;background:#f4f4f2;transform-origin:0 50%;transform:scaleX(var(--k,0))}

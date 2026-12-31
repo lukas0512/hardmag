@@ -17,6 +17,7 @@ import { prepareReelPhoto } from "./photo.ts";
 import { loadQueue } from "./queue.ts";
 import { writeReel, REEL_SIGN_OFF, type WrittenPost } from "./write.ts";
 import { makeBeat } from "./beat.ts";
+import { makeSet, setTempo, type SetPart } from "./djset.ts";
 import { speak, mixNarration, VOICE, VOICE_2, VOICE_SPEED } from "./voice.ts";
 import { downloadImage } from "./fetch.ts";
 import { storyExtras } from "./cover.ts";
@@ -74,10 +75,11 @@ export async function makeReel(o: {
   voice?: boolean; // default true
   silent?: boolean;
   label?: string;
+  set?: SetPart[]; // a guide: the sound of each night, one per fact, mixed like a DJ set (djset.ts)
   lead?: number; // a round-up: whose photo stands behind the title (templates.ts)
 }): Promise<MadeReel> {
   const { post } = o;
-  const BPM = reelTempo(post.sound), BEAT = 60 / BPM;
+  const BPM = o.set?.length ? setTempo(o.set) : reelTempo(post.sound), BEAT = 60 / BPM;
   fs.mkdirSync(o.outDir, { recursive: true });
   const script: ReelScript = { ...(o.script ?? (await writeReel(post).catch((e) => (console.warn(`  [reel] ${(e as Error).message}`), null))) ?? plainScript(post)) };
   script.timing = undefined;
@@ -108,7 +110,8 @@ export async function makeReel(o: {
       // Lead-in before the voice and air after it, per kind of scene, then rounded up to whole beats.
       // Short on purpose: the round-up to a whole beat adds up to 0.4 s more, and the story must not stop at every cut
       // (it used to, 0.5 to 0.9 s each time). Only our take gets a breath before it.
-      const lead = { hook: 0.15, fact: 0.14, take: 0.3, end: 0.4 }, tail = { hook: 0.08, fact: 0.08, take: 0.35, end: 1.2 }, floor = { hook: 6, fact: 6, take: 6, end: 5 };
+      // A guide lets each night's own sound be heard before and after its line.
+      const lead = { hook: 0.15, fact: o.set ? 0.42 : 0.14, take: 0.3, end: 0.4 }, tail = { hook: o.set ? 0.3 : 0.08, fact: o.set ? 0.6 : 0.08, take: 0.35, end: o.set ? 1.8 : 1.2 }, floor = { hook: 6, fact: 6, take: 6, end: 5 };
       script.timing = base.map((sc, i) => Math.max(floor[sc.kind], said[i] ? Math.ceil((lead[sc.kind] + said[i]!.secs + tail[sc.kind]) / BEAT) : 0));
       let at = 0;
       lines = base.flatMap((sc, i) => {
@@ -153,8 +156,9 @@ export async function makeReel(o: {
   const slide = reel({ lead: o.lead, films, slug: post.slug, kicker: post.kicker, highlight: post.highlight, issue: post.issue, date: new Date(), script, photo: o.photos?.length ? undefined : shots[0], extras, clips: o.clips ?? [post.headline, ...lede(post.body[0])], source: post.source, photos: o.photos?.length ? shots : undefined, grain: `data:image/png;base64,${noise.toString("base64")}`, bpm: BPM, label: o.label });
   const scenes = reelScenes(script);
   const secs = scenes.reduce((n, s) => n + s.beats, 0) * BEAT;
-  let wav = o.silent ? undefined : makeBeat(path.join(PATHS.tmp, `${post.slug}-reel.wav`), BPM, scenes, post.slug, post.sound);
-  if (wav && lines.length) wav = mixNarration(wav, lines, path.join(PATHS.tmp, `${post.slug}-reel-mix.wav`), secs);
+  const setScenes = o.set?.length ? scenes.map((s, i) => ({ beats: s.beats, ...(s.kind === "fact" ? o.set![scenes.slice(0, i).filter((x) => x.kind === "fact").length] : o.set![o.lead ?? 0]) })) : undefined;
+  let wav = o.silent ? undefined : setScenes ? makeSet(path.join(PATHS.tmp, `${post.slug}-reel.wav`), BPM, setScenes, post.slug) : makeBeat(path.join(PATHS.tmp, `${post.slug}-reel.wav`), BPM, scenes, post.slug, post.sound);
+  if (wav && lines.length) wav = mixNarration(wav, lines, path.join(PATHS.tmp, `${post.slug}-reel-mix.wav`), secs, post.sound === "CALM");
   // The cover is the hook just before the first cut: the whole headline over the photo.
   const r = await renderReel(slide, o.outDir, secs, scenes[0].beats * BEAT - 0.1, wav);
   fs.writeFileSync(path.join(o.outDir, `${post.slug}-reel.json`), JSON.stringify(script, null, 2) + "\n");

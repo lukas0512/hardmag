@@ -197,6 +197,9 @@ async function focalPoint(img: Buffer, w: number, h: number): Promise<{ x: numbe
 // A photo for a reel (1080x1920). The photo plays in a window across the top of the frame, `height` px
 // tall, and runs into `back`, a small blurred copy that fills the frame behind the text. fx, fy: where the
 // subject sits in the window. maxZoom: how far the camera may cut in before the photo goes soft.
+// FACE_BAND: in a 4:5 or square photo of a person the face is hardly ever lower than this, as a fraction of the
+// height (compared by eye on 36 photos). Taller photos are left alone: there the artist can stand low in the frame.
+const FACE_BAND = 0.36;
 export type ReelPhoto = { file: string; back: string; height: number; fx: number; fy: number; maxZoom: number };
 const RW = 1080, RH = 1920;
 
@@ -210,6 +213,7 @@ export async function prepareReelPhoto(src: string, window?: number): Promise<Re
     const w = meta.width ?? 0, h = meta.height ?? 0;
     if (!w || !h) return;
     const f = await focalPoint(toned, w, h);
+    if (w / h >= 0.7 && w / h <= 1.15) f.y = Math.min(f.y, FACE_BAND); // see LOWEST_START: the attention crop likes T-shirts and arms
     const px = (0.75 * f.x + 0.125) * w, py = f.y * h; // pulled a little to the centre: the estimate is rough
     const tall = !window && w / h <= 0.65;
     // Window height: the photo's own shape, between a floor (less for a small photo, which must not be blown up) and a ceiling.

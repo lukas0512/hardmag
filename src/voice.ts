@@ -202,15 +202,18 @@ export async function speak(lines: Line[], dir: string, name: string, voice = VO
   return keep(dir, name, key, out);
 }
 
+const BED = Number(process.env.HARDMAG_BED || 0.8);
 /** The narration over the reel's own loop: each line starts at its second; the loop ducks under the voice.
  *  The voice gets a presenter's microphone first (less boom, more presence and air), so it cuts through on a phone. */
-export function mixNarration(bed: string, lines: { file: string; at: number }[], out: string, secs: number): string {
+export function mixNarration(bed: string, lines: { file: string; at: number }[], out: string, secs: number, calm = false): string {
   const inputs = ["-i", bed, ...lines.flatMap((l) => ["-i", l.file])];
   const voices = lines.map((l, i) => `[${i + 1}:a]aresample=44100,highpass=f=85,equalizer=f=260:t=q:w=1.1:g=-2,equalizer=f=3200:t=q:w=1.2:g=3,highshelf=f=8500:g=2.5,adelay=${Math.round(l.at * 1000)}:all=1[v${i}]`).join(";");
   const graph =
     `${voices};${lines.map((_, i) => `[v${i}]`).join("")}amix=inputs=${lines.length}:normalize=0,acompressor=threshold=0.12:ratio=2.4:attack=12:release=180:makeup=2.6,alimiter=limit=0.85:level=0,apad=whole_dur=${secs.toFixed(3)},asplit[say][key];` +
-    // The loop sits well under the voice while it speaks and comes back up in the gaps and on the end card.
-    `[0:a]volume=0.42[bed];[bed][key]sidechaincompress=threshold=0.015:ratio=12:attack=10:release=380[duck];` +
+    // The music is part of the reel, not wallpaper (the user asked for more of it, 31 December 2026): it dips under the
+    // voice, makes room for it in the band where words live, and is back within a beat. A sad story keeps the quiet bed.
+    (calm ? `[0:a]volume=0.42[bed];[bed][key]sidechaincompress=threshold=0.015:ratio=12:attack=10:release=380[duck];`
+      : `[0:a]volume=${BED},equalizer=f=2200:t=q:w=0.9:g=-3[bed];[bed][key]sidechaincompress=threshold=0.03:ratio=3.2:attack=8:release=200[duck];`) +
     `[duck][say]amix=inputs=2:normalize=0:duration=first,loudnorm=I=-14:TP=-1.5:LRA=9,aresample=44100[a]`; // Instagram's level, and room at the top so its encoder does not clip
   const r = spawnSync("ffmpeg", ["-y", "-loglevel", "error", ...inputs, "-filter_complex", graph, "-map", "[a]", "-t", secs.toFixed(3), "-ar", "44100", "-ac", "2", out], { encoding: "utf8" });
   if (r.status !== 0) throw new Error(`voice mix failed: ${(r.stderr || "").slice(0, 300)}`);

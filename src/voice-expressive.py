@@ -49,6 +49,43 @@ def score(script: str, heard: str) -> float:
     return difflib.SequenceMatcher(None, a, b, autojunk=False).ratio()
 
 
+def names_of(script: str) -> set[str]:
+    """The proper names of a line: capitalised words, except a plain word that opens a sentence."""
+    words = re.findall(r"[^\s]+", script)
+    out = set()
+    for i, w in enumerate(words):
+        opens = i == 0 or words[i - 1][-1] in ".!?:"
+        nxt = words[i + 1] if i + 1 < len(words) else ""
+        if w[:1].isupper() and (not opens or nxt[:1].isupper()):
+            out.update(tokens(w))
+    return out
+
+
+def fair(script: str, heard: str) -> bool:
+    """True when all that does not match is how the recogniser spelled a name. It writes "Kojicice" for Kosice and "too
+    many DJs top looks Brazil's Bill" for 2manydjs and Lux Fragil: good takes were thrown away and two reels of 29 and 30
+    December 2026 went out in the plain voice. Every ordinary word must be there, no name may be skipped, and nothing
+    may be repeated or added (a name with a figure in it, like 2manydjs, is allowed its few extra words)."""
+    names, a, b = names_of(script), tokens(script), tokens(re.sub(r"\b[IVXLC]{2,}\b", " ", heard))
+    alike = lambda x, y: difflib.SequenceMatcher(None, x, y).ratio() >= 0.6
+    extra = 0
+    for op, i1, i2, j1, j2 in difflib.SequenceMatcher(None, a, b, autojunk=False).get_opcodes():
+        if op == "equal":
+            continue
+        got, mine = b[j1:j2], [w for w in a[i1:i2] if w in names]
+        for w in a[i1:i2]:
+            if w in names:
+                continue
+            hit = next((g for g in got if alike(w, g)), None)
+            if hit is None:
+                return False
+            got.remove(hit)
+        if mine and len("".join(got)) < 0.4 * len("".join(mine)):
+            return False
+        extra += max(0, len(got) - 2 * len(mine))
+    return extra <= (3 if re.search(r"\b\d+[A-Za-z]", script) else 0)
+
+
 def telling(wav, rate: int, words: int) -> tuple[float, dict]:
     """How well a take is told, 0 to 1: the pitch moves like a person's (8 to 16 semitones; under 6 is reading, over 20
     is a voice breaking), the pace is easy to follow (2.6 to 3.2 words a second), and it does not stop dead mid-line."""
@@ -111,6 +148,8 @@ def main() -> None:
                 segments, _ = ears.transcribe(path, language="en", beam_size=3, vad_filter=False)
                 heard = " ".join(s.text.strip() for s in segments)
                 ok = score(text, heard)
+                if 0.7 <= ok < 0.9 and fair(text, heard):
+                    ok = 0.9
             # A take that runs far too long or far too short has trailed off or swallowed words, whatever was heard.
             if not (n / 5.5 <= secs <= n / 1.5 + 1.0):
                 ok = min(ok, 0.5)
