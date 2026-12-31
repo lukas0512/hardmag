@@ -1,8 +1,8 @@
 # HARDMAG: fila de posts
 
-Atualizado quinta, 31/12, 04:59 (hora de Lisboa). Cada post é escrito, revisado pelo editor-chefe, renderizado e testado na API do Instagram até 2 dias antes do horário. No horário, só é publicado.
+Atualizado quinta, 31/12, 07:14 (hora de Lisboa). Cada post é escrito, revisado pelo editor-chefe, renderizado e testado na API do Instagram até 2 dias antes do horário. No horário, só é publicado.
 
-**Prontos:** 2 · **Horários ainda sem post (próximas 24 h):** quinta, 31/12, 14:58 Artistas, quinta, 31/12, 19:37 Cena, quinta, 31/12, 20:48 undefined, quinta, 31/12, 22:38 Noite, sexta, 01/01, 09:01 Notícias PT, sexta, 01/01, 12:24 Almoço, sexta, 01/01, 15:18 Artistas, sexta, 01/01, 17:40 undefined, sexta, 01/01, 19:30 Cena, sexta, 01/01, 21:22 undefined, sexta, 01/01, 22:31 Noite
+**Prontos:** 3 · **Horários ainda sem post (próximas 24 h):** quinta, 31/12, 19:37 Cena, quinta, 31/12, 20:48 undefined, quinta, 31/12, 22:38 Noite, sexta, 01/01, 09:01 Notícias PT, sexta, 01/01, 12:24 Almoço, sexta, 01/01, 15:18 Artistas, sexta, 01/01, 17:40 undefined, sexta, 01/01, 19:30 Cena, sexta, 01/01, 21:22 undefined, sexta, 01/01, 22:31 Noite
 
 ## Próximos
 ### quinta, 31/12, 08:54 · Notícias PT · ✅ pronto
@@ -56,6 +56,32 @@ Full story → hardmag.pt (link in bio)
 </details>
 
 Verificado: caption ok (637 chars, 5 hashtags, 8 mentions) · 5 slide(s) online · video online · story online · 1 animated stories online · website article ok · Instagram accepted the post (with motion cover) · Instagram accepted the story · Instagram accepted the animated story
+
+### quinta, 31/12, 14:58 · Artistas · ✅ pronto
+**Honey Dijon takes Chicago house to the Grammys** (spotlight)
+
+<img src="https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-12-31/2026-12-31-honey-dijon-takes-chicago-house-to-the-grammys-1.jpg" width="260"> <img src="https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-12-31/2026-12-31-honey-dijon-takes-chicago-house-to-the-grammys-2.jpg" width="130"> <img src="https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-12-31/2026-12-31-honey-dijon-takes-chicago-house-to-the-grammys-3.jpg" width="130"> <img src="https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-12-31/2026-12-31-honey-dijon-takes-chicago-house-to-the-grammys-4.jpg" width="130"> <img src="https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-12-31/2026-12-31-honey-dijon-takes-chicago-house-to-the-grammys-5.jpg" width="130">
+
+<details><summary>Legenda</summary>
+
+```
+She started clubbing in Chicago as a teenager. Decades later she has a Grammy.
+
+Honey Dijon (@honeydijon) learned her craft from Derrick Carter and Mark Farina (@djmarkfarina) and now plays disco, house and techno all over the world. Her work on Beyoncé's Renaissance won the 2023 Grammy for best dance album.
+
+Our take: House with soul, range and a real story behind it. Any Portuguese pista would be lucky to get a night of Honey Dijon.
+
+@madonna @classicmusicco
+
+Full story → hardmag.pt (link in bio)
+
+📸 LOVE Magazine, CC BY 3.0, via Wikimedia Commons
+
+#honeydijon #housemusic #chicagohouse #disco #classicmusic
+```
+</details>
+
+Verificado: caption ok (615 chars, 5 hashtags, 4 mentions) · 5 slide(s) online · video online · story online · 1 animated stories online · website article ok · Instagram accepted the post (with motion cover) · Instagram accepted the story · Instagram accepted the animated story
 
 
 ## Recentes

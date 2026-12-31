@@ -7906,5 +7906,107 @@
     "previewFor": "2026-12-31T04:58:01.715Z",
     "previewAt": "2026-12-31T05:00:35.056Z",
     "board": "new"
+  },
+  {
+    "key": "2026-12-31-pt-artists",
+    "day": "2026-12-31",
+    "slot": "pt-artists",
+    "at": "2026-12-31T14:58:00.000Z",
+    "status": "ready",
+    "preparedAt": "2026-12-31T07:12:57.080Z",
+    "headline": "Honey Dijon takes Chicago house to the Grammys",
+    "kind": "spotlight",
+    "urls": [
+      "https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-12-31/2026-12-31-honey-dijon-takes-chicago-house-to-the-grammys-1.jpg",
+      "https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-12-31/2026-12-31-honey-dijon-takes-chicago-house-to-the-grammys-2.jpg",
+      "https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-12-31/2026-12-31-honey-dijon-takes-chicago-house-to-the-grammys-3.jpg",
+      "https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-12-31/2026-12-31-honey-dijon-takes-chicago-house-to-the-grammys-4.jpg",
+      "https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-12-31/2026-12-31-honey-dijon-takes-chicago-house-to-the-grammys-5.jpg"
+    ],
+    "videoUrl": "https://cdn.jsdelivr.net/gh/lukas0512/hardmag@media/media/2026-12-31/2026-12-31-honey-dijon-takes-chicago-house-to-the-grammys-1.mp4",
+    "storyUrl": "https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-12-31/2026-12-31-honey-dijon-takes-chicago-house-to-the-grammys-story.jpg",
+    "storyVideos": [
+      "https://cdn.jsdelivr.net/gh/lukas0512/hardmag@media/media/2026-12-31/2026-12-31-honey-dijon-takes-chicago-house-to-the-grammys-story-motion.mp4"
+    ],
+    "sound": "house · 124 BPM",
+    "caption": "She started clubbing in Chicago as a teenager. Decades later she has a Grammy.\n\nHoney Dijon (@honeydijon) learned her craft from Derrick Carter and Mark Farina (@djmarkfarina) and now plays disco, house and techno all over the world. Her work on Beyoncé's Renaissance won the 2023 Grammy for best dance album.\n\nOur take: House with soul, range and a real story behind it. Any Portuguese pista would be lucky to get a night of Honey Dijon.\n\n@madonna @classicmusicco\n\nFull story → hardmag.pt (link in bio)\n\n📸 LOVE Magazine, CC BY 3.0, via Wikimedia Commons\n\n#honeydijon #housemusic #chicagohouse #disco #classicmusic",
+    "handles": [
+      "honeydijon",
+      "djmarkfarina",
+      "madonna",
+      "classicmusicco"
+    ],
+    "article": {
+      "slug": "2026-12-31-honey-dijon-takes-chicago-house-to-the-grammys",
+      "kicker": "ARTIST SPOTLIGHT",
+      "headline": "Honey Dijon takes Chicago house to the Grammys",
+      "highlight": [
+        "Honey Dijon"
+      ],
+      "standfirst": "Honey Dijon is a South Side Chicago DJ, mentored by Derrick Carter, who has soundtracked runways for Louis Vuitton and Dior.",
+      "body": [
+        "Honey Dijon is a DJ and producer from Chicago's South Side who lives between New York and Berlin. She has carried the city's house sound from teenage club nights to the Grammys, and she plays it in clubs, at festivals, at art fairs and on fashion runways.",
+        "She grew up in the 1970s in what she has called a \"very middle-class, loving African-American family\" full of music. Her parents let her go clubbing in her mid-teens as long as her grades held up. She started DJing in the 1990s and producing around 2000. In Chicago she was mentored by Derrick Carter, Mark Farina and Greenskeepers.",
+        "In the late 1990s she moved to New York. There she met Maxi Records and Danny Tenaglia, worked the city's underground club circuit and played sets at fashion shows. She came out publicly as trans soon after the move. Since then she has spoken up for trans rights, drawing on her experience as a Black trans woman in dance music, including a 2017 roundtable at MoMA PS1.",
+        "Resident Advisor has credited her with popularising \"a rambunctious DJ style that leans heavily on golden-era disco, techno and house.\" She puts it more simply: \"a lot of people still associate me with swingy Chicago and classic house and disco, but I can rock dirty rhythmic techno as well.\"",
+        "Most of her records have come out on Classic Music. That includes the albums The Best of Both Worlds (2017) and Black Girl Magic (2022) and the EPs Xtra and Slap!. She mixed a DJ-Kicks for !K7 Records in 2024, and her third album, The Nightlife, came out on S.O.S. in 2026.",
+        "She has remixed Madonna, Jessie Ware, Lady Gaga, Dua Lipa and DJ Minx, and has made runway soundtracks for Louis Vuitton and Dior. In 2023 her work on Beyoncé's Renaissance won the Grammy for best dance album. Two years later, Charli XCX named her in her Brit Awards speech."
+      ],
+      "source": "HARDMAG",
+      "sourceUrl": "https://www.instagram.com/honeydijon/",
+      "image": "https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-12-31/2026-12-31-honey-dijon-takes-chicago-house-to-the-grammys-wiki.jpg",
+      "hashtags": [
+        "honeydijon",
+        "housemusic",
+        "chicagohouse",
+        "disco",
+        "classicmusic"
+      ],
+      "issue": 200,
+      "points": [
+        {
+          "title": "Renaissance, 2023",
+          "text": "Her work on Beyoncé's Renaissance won the Grammy for best dance album in 2023. She also remixed its lead single, Break My Soul."
+        },
+        {
+          "title": "Classic Music",
+          "text": "Her first two albums came out on Classic Music: The Best of Both Worlds in 2017 and Black Girl Magic in 2022."
+        },
+        {
+          "title": "The Nightlife, 2026",
+          "text": "Her third album, The Nightlife, came out on S.O.S. in 2026. The same year she remixed Madonna's Bring Your Love twice."
+        }
+      ],
+      "beat": "club",
+      "sound": "HOUSE",
+      "heat": 7,
+      "quality": {
+        "interest": 7,
+        "accuracy": 8,
+        "hook": 6
+      },
+      "slot": "pt-artists"
+    },
+    "posted": {
+      "id": "spot-honeydijon-2026-12-31",
+      "url": "https://www.instagram.com/honeydijon/",
+      "title": "Honey Dijon takes Chicago house to the Grammys",
+      "headline": "Honey Dijon takes Chicago house to the Grammys",
+      "source": "HARDMAG",
+      "slug": "2026-12-31-honey-dijon-takes-chicago-house-to-the-grammys"
+    },
+    "featured": "Honey Dijon",
+    "photoOf": "Honey Dijon (their own photo: their Wikipedia page)",
+    "checks": [
+      "caption ok (615 chars, 5 hashtags, 4 mentions)",
+      "5 slide(s) online",
+      "video online",
+      "story online",
+      "1 animated stories online",
+      "website article ok",
+      "Instagram accepted the post (with motion cover)",
+      "Instagram accepted the story",
+      "Instagram accepted the animated story"
+    ]
   }
 ]
