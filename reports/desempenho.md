@@ -1,26 +1,25 @@
 # HARDMAG: desempenho dos posts
 
-Atualizado em 2027-01-01 10:26 UTC · últimos 30 dias · 137 posts e reels (com mais de 12h no ar).
+Atualizado em 2027-01-01 11:52 UTC · últimos 30 dias · 137 posts e reels (com mais de 12h no ar).
 "Post típico" é a mediana: metade ficou acima, metade abaixo. Assim um post que estourou não disfarça os outros.
 
 > Visualizações, alcance, salvos e compartilhamentos aparecem quando o token do Instagram tiver a permissão de insights (`npm run ig-setup`).
 
 ## Por formato
 - **Weekly reel**: 100% com alguma reação (1 posts)
-- **Guide**: 80% com alguma reação (5 posts)
+- **Guide**: 67% com alguma reação (6 posts)
 - **Did you know**: 50% com alguma reação (12 posts)
-- **Artist**: 48% com alguma reação (21 posts)
 - **News**: 47% com alguma reação (66 posts)
 - **Reel**: 46% com alguma reação (13 posts)
+- **Artist**: 45% com alguma reação (20 posts)
 - **Poll**: 37% com alguma reação (19 posts)
 
 ## Por tema
-- **Lisbon/Portugal**: 54% com alguma reação (80 posts)
+- **Lisbon/Portugal**: 53% com alguma reação (80 posts)
 - **club/hard techno**: 37% com alguma reação (52 posts)
 - **AI/tech**: 33% com alguma reação (3 posts)
 
 ## Por editoria
-- **THIS WEEKEND**: 100% com alguma reação (1 posts)
 - **RELEASE**: 83% com alguma reação (6 posts)
 - **THIS WEEK**: 100% com alguma reação (2 posts)
 - **NIGHTLIFE POLICY**: 67% com alguma reação (3 posts)
@@ -28,9 +27,10 @@ Atualizado em 2027-01-01 10:26 UTC · últimos 30 dias · 137 posts e reels (com
 - **CLUB CULTURE**: 58% com alguma reação (12 posts)
 - **FESTIVAL**: 57% com alguma reação (7 posts)
 - **DID YOU KNOW**: 54% com alguma reação (13 posts)
+- **THIS WEEKEND**: 50% com alguma reação (2 posts)
 - **SCENE**: 50% com alguma reação (2 posts)
 - **TONIGHT**: 50% com alguma reação (2 posts)
-- **ARTIST SPOTLIGHT**: 46% com alguma reação (26 posts)
+- **ARTIST SPOTLIGHT**: 44% com alguma reação (25 posts)
 - **LINEUP**: 42% com alguma reação (12 posts)
 - **NEWS**: 38% com alguma reação (16 posts)
 - **COMMUNITY POLL**: 37% com alguma reação (19 posts)
@@ -44,16 +44,16 @@ Atualizado em 2027-01-01 10:26 UTC · últimos 30 dias · 137 posts e reels (com
 - **13h**: 50% com alguma reação (2 posts)
 - **18h**: 50% com alguma reação (4 posts)
 - **21h**: 80% com alguma reação (5 posts)
-- **11h**: 75% com alguma reação (4 posts)
 - **00h**: 75% com alguma reação (4 posts)
 - **17h**: 70% com alguma reação (10 posts)
 - **10h**: 67% com alguma reação (3 posts)
+- **11h**: 67% com alguma reação (3 posts)
 - **12h**: 57% com alguma reação (21 posts)
 - **14h**: 50% com alguma reação (6 posts)
 - **23h**: 50% com alguma reação (2 posts)
 - **09h**: 43% com alguma reação (14 posts)
 - **08h**: 43% com alguma reação (7 posts)
-- **22h**: 38% com alguma reação (13 posts)
+- **22h**: 36% com alguma reação (14 posts)
 - **15h**: 31% com alguma reação (16 posts)
 - **19h**: 29% com alguma reação (17 posts)
 - **20h**: 14% com alguma reação (7 posts)
@@ -61,7 +61,7 @@ Atualizado em 2027-01-01 10:26 UTC · últimos 30 dias · 137 posts e reels (com
 ## Os que foram mais longe
 | Post | Formato | Visualizações | Curtidas | Coment. | Salvos | Compart. | Alcance |
 |---|---|---|---|---|---|---|---|
-| Todd Terry crossed house with hip-hop breaks | Artist | – | 404 | 13 | – | – | – |
+| Todd Terry crossed house with hip-hop breaks | Artist | – | 405 | 13 | – | – | – |
 | AlphaTheta pauses one-way CDJ-3000 update | Reel | – | 19 | 1 | – | – | – |
 | Del Campo opens Lee Foss's Repopulate Mars year | News | – | 15 | 2 | – | – | – |
 | Pete Tha Zouk: from Locomia to DJ Mag's #37 | Artist | – | 13 | 1 | – | – | – |

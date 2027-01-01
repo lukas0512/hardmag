@@ -1,8 +1,8 @@
 # HARDMAG: fila de posts
 
-Atualizado sexta, 01/01, 09:06 (hora de Lisboa). Cada post é escrito, revisado pelo editor-chefe, renderizado e testado na API do Instagram até 2 dias antes do horário. No horário, só é publicado.
+Atualizado sexta, 01/01, 11:52 (hora de Lisboa). Cada post é escrito, revisado pelo editor-chefe, renderizado e testado na API do Instagram até 2 dias antes do horário. No horário, só é publicado.
 
-**Prontos:** 2 · **Horários ainda sem post (próximas 24 h):** sexta, 01/01, 17:40 undefined, sexta, 01/01, 19:30 Cena, sexta, 01/01, 21:22 undefined, sexta, 01/01, 22:31 Noite, sábado, 02/01, 08:39 Notícias PT, sábado, 02/01, 12:31 Almoço, sábado, 02/01, 14:57 Artistas, sábado, 02/01, 17:59 undefined, sábado, 02/01, 20:05 Cena, sábado, 02/01, 21:16 undefined, sábado, 02/01, 22:25 Noite
+**Prontos:** 2 · **Horários ainda sem post (próximas 24 h):** sexta, 01/01, 17:40 undefined, sexta, 01/01, 21:22 undefined, sexta, 01/01, 22:31 Noite, sábado, 02/01, 08:39 Notícias PT, sábado, 02/01, 12:31 Almoço, sábado, 02/01, 14:57 Artistas, sábado, 02/01, 17:59 undefined, sábado, 02/01, 20:05 Cena, sábado, 02/01, 21:16 undefined, sábado, 02/01, 22:25 Noite
 
 ## Próximos
 ### sexta, 01/01, 12:24 · Almoço · ✅ pronto
@@ -57,6 +57,22 @@ Verificado: caption ok (595 chars, 5 hashtags, 4 mentions) · 5 slide(s) online 
 
 
 ## Recentes
+### sexta, 01/01, 19:30 · Cena · ⏭️ pulado
+**(no post: nothing cleared the bar, and there is a poll close by)** (news)
+
+> Erro: nothing cleared the bar, and there is a poll close by
+
+
+
+<details><summary>Legenda</summary>
+
+```
+
+```
+</details>
+
+Verificado: –
+
 ### sexta, 01/01, 09:01 · Notícias PT · 📤 publicado
 **Mirage Brooklyn clubs add guards after creek deaths** (news)
 
@@ -253,30 +269,4 @@ Full story → hardmag.pt (link in bio)
 </details>
 
 Verificado: caption ok (637 chars, 5 hashtags, 8 mentions) · 5 slide(s) online · video online · story online · 1 animated stories online · website article ok · Instagram accepted the post (with motion cover) · Instagram accepted the story · Instagram accepted the animated story · [ver no Instagram](https://www.instagram.com/hardmag.news/)
-
-### quinta, 31/12, 08:54 · Notícias PT · 📤 publicado
-**Horst Festival books Overmono and 2manydjs** (news)
-
-<img src="https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-12-31/2026-12-31-horst-festival-books-overmono-and-2manydjs-1.jpg" width="260"> <img src="https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-12-31/2026-12-31-horst-festival-books-overmono-and-2manydjs-2.jpg" width="130"> <img src="https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-12-31/2026-12-31-horst-festival-books-overmono-and-2manydjs-3.jpg" width="130"> <img src="https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-12-31/2026-12-31-horst-festival-books-overmono-and-2manydjs-4.jpg" width="130">
-
-<details><summary>Legenda</summary>
-
-```
-DVS1 (@dvs1hush) plays a house set and Overmono (@overmono) make their Horst Festival debut.
-
-The Belgian festival runs May 6–8, 2027 at Asiat Park in Vilvoorde, with Alchemical Sisters (@alchemical_sisters) live and 2manydjs going back-to-back with Tiga.
-
-Our take: Letting local acts pick their own b2b guest is a format Lisbon and Porto promoters could steal tomorrow.
-
-@2manydjs @jobjobse @erisdrew @octoocta @ogazon.dj @faislebeau @shanticeleste @sky_h1 @cocornel
-
-Full story → hardmag.pt (link in bio)
-
-Source and photo: @electronicgroove
-
-#horstfestival #overmono #alchemicalsisters #dvs1 #belgium #housemusic
-```
-</details>
-
-Verificado: caption ok (616 chars, 6 hashtags, 13 mentions) · 4 slide(s) online · video online · story online · 1 animated stories online · website article ok · Instagram accepted the post (with motion cover) · Instagram accepted the story · Instagram accepted the animated story · [ver no Instagram](https://www.instagram.com/hardmag.news/)
 
