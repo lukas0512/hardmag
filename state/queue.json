@@ -8235,7 +8235,7 @@
     "day": "2027-01-01",
     "slot": "pt-midday",
     "at": "2027-01-01T12:24:00.000Z",
-    "status": "ready",
+    "status": "posted",
     "preparedAt": "2027-01-01T04:32:03.952Z",
     "headline": "6am, club's closing: how do you get home?",
     "kind": "poll",
@@ -8300,7 +8300,9 @@
     "previewFor": "2027-01-01T04:32:03.952Z",
     "previewAt": "2027-01-01T04:34:08.580Z",
     "board": "new",
-    "refreshTried": "2027-01-01T07:25:56.077Z"
+    "refreshTried": "2027-01-01T07:25:56.077Z",
+    "igMediaId": "18063931427563735",
+    "publishedAt": "2027-01-01T12:25:39.819Z"
   },
   {
     "key": "2027-01-01-pt-artists",

@@ -1,34 +1,10 @@
 # HARDMAG: fila de posts
 
-Atualizado sexta, 01/01, 11:52 (hora de Lisboa). Cada post é escrito, revisado pelo editor-chefe, renderizado e testado na API do Instagram até 2 dias antes do horário. No horário, só é publicado.
+Atualizado sexta, 01/01, 12:26 (hora de Lisboa). Cada post é escrito, revisado pelo editor-chefe, renderizado e testado na API do Instagram até 2 dias antes do horário. No horário, só é publicado.
 
-**Prontos:** 2 · **Horários ainda sem post (próximas 24 h):** sexta, 01/01, 17:40 undefined, sexta, 01/01, 21:22 undefined, sexta, 01/01, 22:31 Noite, sábado, 02/01, 08:39 Notícias PT, sábado, 02/01, 12:31 Almoço, sábado, 02/01, 14:57 Artistas, sábado, 02/01, 17:59 undefined, sábado, 02/01, 20:05 Cena, sábado, 02/01, 21:16 undefined, sábado, 02/01, 22:25 Noite
+**Prontos:** 1 · **Horários ainda sem post (próximas 24 h):** sexta, 01/01, 17:40 undefined, sexta, 01/01, 21:22 undefined, sexta, 01/01, 22:31 Noite, sábado, 02/01, 08:39 Notícias PT, sábado, 02/01, 12:31 Almoço, sábado, 02/01, 14:57 Artistas, sábado, 02/01, 17:59 undefined, sábado, 02/01, 20:05 Cena, sábado, 02/01, 21:16 undefined, sábado, 02/01, 22:25 Noite
 
 ## Próximos
-### sexta, 01/01, 12:24 · Almoço · ✅ pronto
-**6am, club's closing: how do you get home?** (poll)
-
-<img src="https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2027-01-01/2027-01-01-poll-how-you-get-home-after-the-club-1.jpg" width="260">
-
-<details><summary>Legenda</summary>
-
-```
-Metro de Lisboa ran minimum services only, 19:00 to 02:00, on New Year's Eve, and Metro do Porto drivers struck too, while Reeko played seven hours at Gare.
-
-The case for a ride: Door to door at 6am, no timetable to chase, and the fare splits four ways when the metro isn't running.
-The case for public transport: A metro ticket costs a fraction of a 6am ride, and waiting for the first train is half the after.
-
-A: Ride-hailing app
-B: First metro or bus
-C: Walk it off
-D: Crash at a friend's
-
-#hardmag #lisboa #porto #clubculture #nightlife #techno
-```
-</details>
-
-Verificado: caption ok (549 chars, 6 hashtags, 0 mentions) · 1 slide(s) online · story online · 1 animated stories online · website article ok · Instagram accepted the post · Instagram accepted the story · Instagram accepted the animated story
-
 ### sexta, 01/01, 15:18 · Artistas · ✅ pronto
 **The Blessed Madonna keeps faith, drops a name** (spotlight)
 
@@ -72,6 +48,30 @@ Verificado: caption ok (595 chars, 5 hashtags, 4 mentions) · 5 slide(s) online 
 </details>
 
 Verificado: –
+
+### sexta, 01/01, 12:24 · Almoço · 📤 publicado
+**6am, club's closing: how do you get home?** (poll)
+
+<img src="https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2027-01-01/2027-01-01-poll-how-you-get-home-after-the-club-1.jpg" width="260">
+
+<details><summary>Legenda</summary>
+
+```
+Metro de Lisboa ran minimum services only, 19:00 to 02:00, on New Year's Eve, and Metro do Porto drivers struck too, while Reeko played seven hours at Gare.
+
+The case for a ride: Door to door at 6am, no timetable to chase, and the fare splits four ways when the metro isn't running.
+The case for public transport: A metro ticket costs a fraction of a 6am ride, and waiting for the first train is half the after.
+
+A: Ride-hailing app
+B: First metro or bus
+C: Walk it off
+D: Crash at a friend's
+
+#hardmag #lisboa #porto #clubculture #nightlife #techno
+```
+</details>
+
+Verificado: caption ok (549 chars, 6 hashtags, 0 mentions) · 1 slide(s) online · story online · 1 animated stories online · website article ok · Instagram accepted the post · Instagram accepted the story · Instagram accepted the animated story · [ver no Instagram](https://www.instagram.com/hardmag.news/)
 
 ### sexta, 01/01, 09:01 · Notícias PT · 📤 publicado
 **Mirage Brooklyn clubs add guards after creek deaths** (news)
@@ -243,30 +243,4 @@ Full story → hardmag.pt (link in bio)
 </details>
 
 Verificado: caption ok (615 chars, 5 hashtags, 4 mentions) · 5 slide(s) online · video online · story online · 1 animated stories online · website article ok · Instagram accepted the post (with motion cover) · Instagram accepted the story · Instagram accepted the animated story · [ver no Instagram](https://www.instagram.com/hardmag.news/)
-
-### quinta, 31/12, 12:33 · Almoço · 📤 publicado
-**Dia:Beacon keeps Carl Craig's after-party piece** (spotlight)
-
-<img src="https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-12-31/2026-12-31-diabeacon-keeps-carl-craigs-after-party-piece-1.jpg" width="260"> <img src="https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-12-31/2026-12-31-diabeacon-keeps-carl-craigs-after-party-piece-2.jpg" width="130"> <img src="https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-12-31/2026-12-31-diabeacon-keeps-carl-craigs-after-party-piece-3.jpg" width="130"> <img src="https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-12-31/2026-12-31-diabeacon-keeps-carl-craigs-after-party-piece-4.jpg" width="130"> <img src="https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-12-31/2026-12-31-diabeacon-keeps-carl-craigs-after-party-piece-5.jpg" width="130">
-
-<details><summary>Legenda</summary>
-
-```
-Carl Craig (@carlcraignet) made a techno piece that never goes above 100 BPM, and a museum kept it.
-
-Party/After-Party premiered at Dia:Beacon in 2020, travelled to MOCA in Los Angeles and is now part of Dia:Beacon's permanent collection.
-
-Our take: Carl Craig turned the after-party into museum art, and every Lisbon dawn set already knows why it deserves that.
-
-@kennylarkinofficial @felixdahousecat @kingbritt @djholographic @officialbrooklynpacha @secretprojectfestival @bottegaveneta
-
-Full story → hardmag.pt (link in bio)
-
-📸 basic_sounds, CC BY-SA 2.0, via Wikimedia Commons
-
-#carlcraig #detroittechno #diabeacon #soundart #techno
-```
-</details>
-
-Verificado: caption ok (637 chars, 5 hashtags, 8 mentions) · 5 slide(s) online · video online · story online · 1 animated stories online · website article ok · Instagram accepted the post (with motion cover) · Instagram accepted the story · Instagram accepted the animated story · [ver no Instagram](https://www.instagram.com/hardmag.news/)
 

@@ -1,11 +1,5 @@
 {
   "seen": {
-    "9df2323f119f": "2026-12-11T12:24:31.710Z",
-    "362c9fb526b6": "2026-12-11T12:24:31.710Z",
-    "72faeda091af": "2026-12-11T12:24:31.710Z",
-    "b94fba76a683": "2026-12-11T12:24:31.710Z",
-    "95943fd060b2": "2026-12-11T12:24:31.710Z",
-    "a34229b669f3": "2026-12-11T12:24:31.710Z",
     "6b80ebf2bfe8": "2026-12-11T13:49:19.714Z",
     "95f237299ac9": "2026-12-11T13:49:19.714Z",
     "e4a3321f71cf": "2026-12-11T13:49:19.714Z",
@@ -3338,6 +3332,16 @@
       "slug": "2027-01-01-mirage-brooklyn-clubs-add-guards-after-creek-death",
       "at": "2027-01-01T09:06:13.174Z",
       "igMediaId": "17897325336457978"
+    },
+    {
+      "id": "poll-2027-01-01",
+      "url": "https://hardmag.pt/news/2027-01-01-poll-how-you-get-home-after-the-club/",
+      "title": "6am, club's closing: how do you get home?",
+      "headline": "6am, club's closing: how do you get home?",
+      "source": "HARDMAG",
+      "slug": "2027-01-01-poll-how-you-get-home-after-the-club",
+      "at": "2027-01-01T12:25:39.819Z",
+      "igMediaId": "18063931427563735"
     }
   ]
 }
