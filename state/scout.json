@@ -1,7 +1,16 @@
 {
-  "lastRun": "2027-01-01T01:07:56.255Z",
-  "trends": "maria dolores dos santos aveiro (500+), alex ferguson (100+), new year&apos;s day (500+), maria botelho moniz cpcj (200+), tvi online (100+), dia de ano novo (2000+), fernando mendes preço certo (100+), countdown (200+), countdown new year 2027 (200+), time (200+)",
+  "lastRun": "2027-01-01T04:27:22.599Z",
+  "trends": "mcdonald&apos;s (100+), trump (100+), pelicans - lakers (500+), pagamentos segurança social janeiro 2027 (500+), maria botelho moniz (1000+), maria dolores dos santos aveiro (500+), alex ferguson (100+), new year&apos;s day (1000+), tvi online (100+), dia de ano novo (10000+)",
   "stories": [
+    {
+      "title": "3,2,1... Portugal dá as boas-vindas a 2027",
+      "url": "https://www.cmjornal.pt/sociedade/detalhe/fogo-de-artificio-musica-e-espetaculos-com-drones-portugal-esta-pronto-para-receber-2027",
+      "source": "Correio da Manhã",
+      "published": "2026-12-31T20:07:00.000Z",
+      "summary": "Correio da Manhã reports how Portugal welcomed 2027. At Lisbon's Terreiro do Paço, 75,000 people were expected, and Portuguese DJ and producer Mizzy Miles played after a show with 300 drones and fireworks. In Porto, Avenida dos Aliados had David Fonseca with Cláudia Pascoal before midnight, a fireworks, multimedia and drone show at midnight, and Quatro e Meia after it.",
+      "portugal": true,
+      "image": "https://cdn.cmjornal.pt/images/2027-01/img_1280x721uu2027-01-01-00-16-05-2332162.jpg"
+    },
     {
       "title": "Brooklyn Club to Host 69-Hour NYE Marathon; Nightlife Veterans Say It Could Set Modern NYC Record",
       "url": "https://news-usa.today/brooklyn-club-host-69-hour-nye-marathon-nightlife-veterans-modern/",

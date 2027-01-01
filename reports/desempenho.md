@@ -1,6 +1,6 @@
 # HARDMAG: desempenho dos posts
 
-Atualizado em 2027-01-01 04:06 UTC · últimos 30 dias · 136 posts e reels (com mais de 12h no ar).
+Atualizado em 2027-01-01 04:28 UTC · últimos 30 dias · 136 posts e reels (com mais de 12h no ar).
 "Post típico" é a mediana: metade ficou acima, metade abaixo. Assim um post que estourou não disfarça os outros.
 
 > Visualizações, alcance, salvos e compartilhamentos aparecem quando o token do Instagram tiver a permissão de insights (`npm run ig-setup`).
@@ -10,13 +10,13 @@ Atualizado em 2027-01-01 04:06 UTC · últimos 30 dias · 136 posts e reels (com
 - **Guide**: 80% com alguma reação (5 posts)
 - **Did you know**: 50% com alguma reação (12 posts)
 - **Reel**: 50% com alguma reação (12 posts)
+- **Artist**: 48% com alguma reação (21 posts)
 - **News**: 47% com alguma reação (66 posts)
-- **Artist**: 43% com alguma reação (21 posts)
 - **Poll**: 37% com alguma reação (19 posts)
 
 ## Por tema
 - **Lisbon/Portugal**: 54% com alguma reação (80 posts)
-- **club/hard techno**: 35% com alguma reação (51 posts)
+- **club/hard techno**: 37% com alguma reação (51 posts)
 - **AI/tech**: 33% com alguma reação (3 posts)
 
 ## Por editoria
@@ -30,7 +30,7 @@ Atualizado em 2027-01-01 04:06 UTC · últimos 30 dias · 136 posts e reels (com
 - **DID YOU KNOW**: 54% com alguma reação (13 posts)
 - **SCENE**: 50% com alguma reação (2 posts)
 - **TONIGHT**: 50% com alguma reação (2 posts)
-- **ARTIST SPOTLIGHT**: 42% com alguma reação (26 posts)
+- **ARTIST SPOTLIGHT**: 46% com alguma reação (26 posts)
 - **LINEUP**: 42% com alguma reação (12 posts)
 - **NEWS**: 38% com alguma reação (16 posts)
 - **COMMUNITY POLL**: 37% com alguma reação (19 posts)
@@ -54,14 +54,14 @@ Atualizado em 2027-01-01 04:06 UTC · últimos 30 dias · 136 posts e reels (com
 - **09h**: 43% com alguma reação (14 posts)
 - **08h**: 43% com alguma reação (7 posts)
 - **22h**: 38% com alguma reação (13 posts)
+- **15h**: 31% com alguma reação (16 posts)
 - **19h**: 29% com alguma reação (17 posts)
-- **15h**: 25% com alguma reação (16 posts)
 - **20h**: 14% com alguma reação (7 posts)
 
 ## Os que foram mais longe
 | Post | Formato | Visualizações | Curtidas | Coment. | Salvos | Compart. | Alcance |
 |---|---|---|---|---|---|---|---|
-| Todd Terry crossed house with hip-hop breaks | Artist | – | 397 | 13 | – | – | – |
+| Todd Terry crossed house with hip-hop breaks | Artist | – | 398 | 13 | – | – | – |
 | AlphaTheta pauses one-way CDJ-3000 update | Reel | – | 19 | 1 | – | – | – |
 | Del Campo opens Lee Foss's Repopulate Mars year | News | – | 15 | 2 | – | – | – |
 | Pete Tha Zouk: from Locomia to DJ Mag's #37 | Artist | – | 13 | 1 | – | – | – |
