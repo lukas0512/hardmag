@@ -1,36 +1,11 @@
 # HARDMAG: fila de posts
 
-Atualizado sexta, 01/01, 17:06 (hora de Lisboa). Cada post é escrito, revisado pelo editor-chefe, renderizado e testado na API do Instagram até 2 dias antes do horário. No horário, só é publicado.
+Atualizado sexta, 01/01, 17:45 (hora de Lisboa). Cada post é escrito, revisado pelo editor-chefe, renderizado e testado na API do Instagram até 2 dias antes do horário. No horário, só é publicado.
 
-**Prontos:** 1 · **Horários ainda sem post (próximas 24 h):** sexta, 01/01, 21:22 undefined, sábado, 02/01, 08:39 Notícias PT, sábado, 02/01, 12:31 Almoço, sábado, 02/01, 14:57 Artistas, sábado, 02/01, 17:59 undefined, sábado, 02/01, 20:05 Cena, sábado, 02/01, 21:16 undefined, sábado, 02/01, 22:25 Noite
+**Prontos:** 0 · **Horários ainda sem post (próximas 24 h):** sexta, 01/01, 21:22 undefined, sábado, 02/01, 08:39 Notícias PT, sábado, 02/01, 12:31 Almoço, sábado, 02/01, 14:57 Artistas, sábado, 02/01, 17:59 undefined, sábado, 02/01, 20:05 Cena, sábado, 02/01, 21:16 undefined, sábado, 02/01, 22:25 Noite
 
 ## Próximos
-### sexta, 01/01, 17:40 · pt-reel · ✅ pronto
-**This weekend in Lisbon & Porto, 1–3 Jan** (reel)
-
-<img src="https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2027-01-01/2027-01-01-this-weekend-reel-reel.jpg" width="260">
-
-<details><summary>Legenda</summary>
-
-```
-This weekend in Lisbon & Porto, 1–3 Jan: 5 nights to know, sound on.
-
-FRI 1 · Leote at Palácio Chiado @palaciochiado, Lisbon · house
-★ FRI 1 · JOHN-E-DJ at Harbour Music Shelter @harbourlisboa, Lisbon · techno
-FRI 1 · Carlos Manaça @djcarlosmanaca at TIGA Village, Lisbon · techno
-★ SAT 2 · Josh Wink @joshwink1 at Lux Frágil @luxfragil, Lisbon · techno
-★ SUN 3 · Duotone at CARMO Rooftop @carmo_rooftop, Lisbon · minimal
-
-★ = our picks. All 12 nights, day by day, in the guide on our page. Tickets on Shotgun.
-
-📸 Leote via Shotgun · JOHN-E-DJ via Shotgun · Carlos Manaça via Shotgun · José Carlos Cortizo Pérez at Flickr, CC BY-SA 2.0, via Wikimedia Commons · Duotone via Shotgun
-
-#hardmag #lisbon #lisboa #porto #techno #house
-```
-</details>
-
-Verificado: reel online (17.4 MB), cover online, caption ok (729 chars) · narration: 7 lines · Instagram accepted the reel
-
+_Nada na fila agora._
 
 ## Recentes
 ### sexta, 01/01, 22:31 · Noite · ⏭️ pulado
@@ -64,6 +39,32 @@ Verificado: –
 </details>
 
 Verificado: –
+
+### sexta, 01/01, 17:40 · pt-reel · 📤 publicado
+**This weekend in Lisbon & Porto, 1–3 Jan** (reel)
+
+<img src="https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2027-01-01/2027-01-01-this-weekend-reel-reel.jpg" width="260">
+
+<details><summary>Legenda</summary>
+
+```
+This weekend in Lisbon & Porto, 1–3 Jan: 5 nights to know, sound on.
+
+FRI 1 · Leote at Palácio Chiado @palaciochiado, Lisbon · house
+★ FRI 1 · JOHN-E-DJ at Harbour Music Shelter @harbourlisboa, Lisbon · techno
+FRI 1 · Carlos Manaça @djcarlosmanaca at TIGA Village, Lisbon · techno
+★ SAT 2 · Josh Wink @joshwink1 at Lux Frágil @luxfragil, Lisbon · techno
+★ SUN 3 · Duotone at CARMO Rooftop @carmo_rooftop, Lisbon · minimal
+
+★ = our picks. All 12 nights, day by day, in the guide on our page. Tickets on Shotgun.
+
+📸 Leote via Shotgun · JOHN-E-DJ via Shotgun · Carlos Manaça via Shotgun · José Carlos Cortizo Pérez at Flickr, CC BY-SA 2.0, via Wikimedia Commons · Duotone via Shotgun
+
+#hardmag #lisbon #lisboa #porto #techno #house
+```
+</details>
+
+Verificado: reel online (17.4 MB), cover online, caption ok (729 chars) · narration: 7 lines · Instagram accepted the reel · [ver no Instagram](https://www.instagram.com/hardmag.news/)
 
 ### sexta, 01/01, 17:00 · Hoje (stories) · 📤 publicado
 **Today in Lisbon & Porto, FRI 1** (today)
@@ -203,32 +204,4 @@ Tickets on Shotgun.
 </details>
 
 Verificado: caption ok (1697 chars, 7 hashtags, 13 mentions) · 6 slide(s) online · video online · story online · 4 animated stories online · website article ok · [ver no Instagram](https://www.instagram.com/hardmag.news/)
-
-### quinta, 31/12, 20:48 · pt-reel2 · 📤 publicado
-**Massive Attack tour DJ Ben Wilcox dies** (reel)
-
-<img src="https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-12-31/2026-12-30-massive-attack-tour-dj-ben-wilcox-dies-reel.jpg" width="260">
-
-<details><summary>Legenda</summary>
-
-```
-The story in 30 seconds, sound on.
-
-Ben Wilcox, Sirkus Records founder and Massive Attack's (@massiveattackofficial) 'Protection' tour DJ, died on 27 December.
-
-The London DJ and producer was a '90s resident at That's How It Is in the West End, and Gilles Peterson (@gillespeterson), who played there with him, paid tribute on Instagram.
-
-Our take: Residents like Ben Wilcox build the nights the rest of us inherit, in London or Lisbon, and that work deserves remembering.
-
-@unkleofficial @weouthereevents
-
-Full story → hardmag.pt (link in bio)
-
-Source and photo: @electronicgroove
-
-#benwilcox #sirkusrecords #gillespeterson #thatshowitis #massiveattack
-```
-</details>
-
-Verificado: reel online (11.2 MB), cover online, caption ok (653 chars) · narration: 5 lines · Instagram accepted the reel · [ver no Instagram](https://www.instagram.com/hardmag.news/)
 
