@@ -1,8 +1,8 @@
 # HARDMAG: fila de posts
 
-Atualizado sexta, 01/01, 17:45 (hora de Lisboa). Cada post é escrito, revisado pelo editor-chefe, renderizado e testado na API do Instagram até 2 dias antes do horário. No horário, só é publicado.
+Atualizado sexta, 01/01, 18:26 (hora de Lisboa). Cada post é escrito, revisado pelo editor-chefe, renderizado e testado na API do Instagram até 2 dias antes do horário. No horário, só é publicado.
 
-**Prontos:** 0 · **Horários ainda sem post (próximas 24 h):** sexta, 01/01, 21:22 undefined, sábado, 02/01, 08:39 Notícias PT, sábado, 02/01, 12:31 Almoço, sábado, 02/01, 14:57 Artistas, sábado, 02/01, 17:59 undefined, sábado, 02/01, 20:05 Cena, sábado, 02/01, 21:16 undefined, sábado, 02/01, 22:25 Noite
+**Prontos:** 0 · **Horários ainda sem post (próximas 24 h):** sábado, 02/01, 08:39 Notícias PT, sábado, 02/01, 12:31 Almoço, sábado, 02/01, 14:57 Artistas, sábado, 02/01, 17:59 undefined, sábado, 02/01, 20:05 Cena, sábado, 02/01, 21:16 undefined, sábado, 02/01, 22:25 Noite
 
 ## Próximos
 _Nada na fila agora._
@@ -12,6 +12,22 @@ _Nada na fila agora._
 **(no post: nothing cleared the bar, and there is a poll close by)** (news)
 
 > Erro: nothing cleared the bar, and there is a poll close by
+
+
+
+<details><summary>Legenda</summary>
+
+```
+
+```
+</details>
+
+Verificado: –
+
+### sexta, 01/01, 21:22 · pt-reel2 · ⏭️ pulado
+**(no reel: no story at heat 5+ with a photo in the last day)** (reel)
+
+> Erro: no story at heat 5+ with a photo in the last day
 
 
 
@@ -160,48 +176,4 @@ Source and photo: The Columbian (The New York Times News Service)
 </details>
 
 Verificado: caption ok (618 chars, 5 hashtags, 2 mentions) · 5 slide(s) online · video online · story online · 1 animated stories online · website article ok · Instagram accepted the post (with motion cover) · Instagram accepted the story · Instagram accepted the animated story · [ver no Instagram](https://www.instagram.com/hardmag.news/)
-
-### quinta, 31/12, 22:38 · Noite · 📤 publicado
-**This weekend in Lisbon & Porto, 1–3 Jan** (agenda)
-
-<img src="https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-12-31/2026-12-31-this-weekend-lisbon-porto-1.jpg" width="260"> <img src="https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-12-31/2026-12-31-this-weekend-lisbon-porto-2.jpg" width="130"> <img src="https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-12-31/2026-12-31-this-weekend-lisbon-porto-3.jpg" width="130"> <img src="https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-12-31/2026-12-31-this-weekend-lisbon-porto-4.jpg" width="130"> <img src="https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-12-31/2026-12-31-this-weekend-lisbon-porto-5.jpg" width="130"> <img src="https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-12-31/2026-12-31-this-weekend-lisbon-porto-6.jpg" width="130">
-
-<details><summary>Legenda</summary>
-
-```
-Porto goes quiet after NYE, Lisbon doesn't. Josh Wink and Rui Vargas take Lux Frágil on Saturday, Harbour Music Shelter runs acid techno into the first night of 2027 for €10, and Sunday ends on minimal at CARMO Rooftop for €2.50.
-
-On the cover: Josh Wink, SAT 2 at Lux Frágil (Josh Wink, Rui Vargas).
-
-FRI 1
-LISBON
-22:30 · Leote at Palácio Chiado @palaciochiado · house (€12)
-★ 23:59 · JOHN-E-DJ (Harbour The Day After NYE Part II) at Harbour Music Shelter @harbourlisboa · techno (€10)
-04:00 · Carlos Manaça @djcarlosmanaca w/ Du'art, Sandro Martins (Day One) at TIGA Village · techno (€30)
-05:00 · Bernardo Vaz w/ Cruz, GEAR, Kaesar (Harbour The Day After NYE) at Harbour Music Shelter · house (€20)
-06:00 · I'Raphael @djiraphael w/ Zazu, JERØNIMO, LEEANDRO (New Years Eve | After Hours) at Titanic Sur Mer @titanicsurmer · house (€20)
-07:00 · Viken Arman @vikenarman w/ Fresko, Violet, John Wick (The First Dance) at Those Who Dance @thosewhodance__ · house (€15)
-
-SAT 2
-LISBON
-16:00 · Bruno Curtis w/ Stan Yaroslavsky, Stan Yaroslavski (Residents) at CARMO Rooftop · house (Free)
-22:30 · Señor Pelota at Palácio Chiado · house (€12)
-23:59 · Dub Tiger @dub.tiger w/ Daveed (We Want To Bring The Culture Back) at Santuario @santuariolx · house (Free)
-★ late · Josh Wink @joshwink1 w/ Rui Vargas at Lux Frágil @luxfragil · techno
-
-SUN 3
-LISBON
-★ 16:00 · Duotone w/ 𝗥𝗨𝗜 𝗔𝗟𝗩𝗘𝗦, Anoro, More at CARMO Rooftop @carmo_rooftop · minimal (€2.50)
-06:00 · REVRAFFA @rev.raffa w/ MASSABS (Onde É O After? #4) at TIGA Village · house (€10)
-
-★ = our picks.
-
-Tickets on Shotgun.
-📸 José Carlos Cortizo Pérez at Flickr, CC BY-SA 2.0, via Wikimedia Commons
-
-#hardmag #lisbon #lisboa #porto #techno #house
-```
-</details>
-
-Verificado: caption ok (1697 chars, 7 hashtags, 13 mentions) · 6 slide(s) online · video online · story online · 4 animated stories online · website article ok · [ver no Instagram](https://www.instagram.com/hardmag.news/)
 

@@ -8505,5 +8505,39 @@
       "source": "HARDMAG",
       "slug": "2027-01-01-pt-night"
     }
+  },
+  {
+    "key": "2027-01-01-pt-reel2",
+    "day": "2027-01-01",
+    "slot": "pt-reel2",
+    "at": "2027-01-01T21:22:00.000Z",
+    "status": "skipped",
+    "preparedAt": "2027-01-01T18:26:52.969Z",
+    "headline": "(no reel: no story at heat 5+ with a photo in the last day)",
+    "kind": "reel",
+    "urls": [],
+    "caption": "",
+    "handles": [],
+    "checks": [],
+    "error": "no story at heat 5+ with a photo in the last day",
+    "article": {
+      "slug": "2027-01-01-pt-reel2",
+      "kicker": "",
+      "headline": "",
+      "highlight": [],
+      "standfirst": "",
+      "body": [],
+      "source": "HARDMAG",
+      "sourceUrl": "",
+      "hashtags": []
+    },
+    "posted": {
+      "id": "empty-2027-01-01-pt-reel2",
+      "url": "",
+      "title": "",
+      "headline": "",
+      "source": "HARDMAG",
+      "slug": "2027-01-01-pt-reel2"
+    }
   }
 ]
