@@ -1,8 +1,8 @@
 # HARDMAG: fila de posts
 
-Atualizado sexta, 01/01, 14:17 (hora de Lisboa). Cada post é escrito, revisado pelo editor-chefe, renderizado e testado na API do Instagram até 2 dias antes do horário. No horário, só é publicado.
+Atualizado sexta, 01/01, 15:07 (hora de Lisboa). Cada post é escrito, revisado pelo editor-chefe, renderizado e testado na API do Instagram até 2 dias antes do horário. No horário, só é publicado.
 
-**Prontos:** 2 · **Horários ainda sem post (próximas 24 h):** sexta, 01/01, 17:40 undefined, sexta, 01/01, 21:22 undefined, sexta, 01/01, 22:31 Noite, sábado, 02/01, 08:39 Notícias PT, sábado, 02/01, 12:31 Almoço, sábado, 02/01, 14:57 Artistas, sábado, 02/01, 17:59 undefined, sábado, 02/01, 20:05 Cena, sábado, 02/01, 21:16 undefined, sábado, 02/01, 22:25 Noite
+**Prontos:** 3 · **Horários ainda sem post (próximas 24 h):** sexta, 01/01, 21:22 undefined, sexta, 01/01, 22:31 Noite, sábado, 02/01, 08:39 Notícias PT, sábado, 02/01, 12:31 Almoço, sábado, 02/01, 14:57 Artistas, sábado, 02/01, 17:59 undefined, sábado, 02/01, 20:05 Cena, sábado, 02/01, 21:16 undefined, sábado, 02/01, 22:25 Noite
 
 ## Próximos
 ### sexta, 01/01, 15:18 · Artistas · ✅ pronto
@@ -49,6 +49,32 @@ LISBON
 </details>
 
 Verificado: 2 stories online
+
+### sexta, 01/01, 17:40 · pt-reel · ✅ pronto
+**This weekend in Lisbon & Porto, 1–3 Jan** (reel)
+
+<img src="https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2027-01-01/2027-01-01-this-weekend-reel-reel.jpg" width="260">
+
+<details><summary>Legenda</summary>
+
+```
+This weekend in Lisbon & Porto, 1–3 Jan: 5 nights to know, sound on.
+
+FRI 1 · Leote at Palácio Chiado @palaciochiado, Lisbon · house
+★ FRI 1 · JOHN-E-DJ at Harbour Music Shelter @harbourlisboa, Lisbon · techno
+FRI 1 · Carlos Manaça @djcarlosmanaca at TIGA Village, Lisbon · techno
+★ SAT 2 · Josh Wink @joshwink1 at Lux Frágil @luxfragil, Lisbon · techno
+★ SUN 3 · Duotone at CARMO Rooftop @carmo_rooftop, Lisbon · minimal
+
+★ = our picks. All 12 nights, day by day, in the guide on our page. Tickets on Shotgun.
+
+📸 Leote via Shotgun · JOHN-E-DJ via Shotgun · Carlos Manaça via Shotgun · José Carlos Cortizo Pérez at Flickr, CC BY-SA 2.0, via Wikimedia Commons · Duotone via Shotgun
+
+#hardmag #lisbon #lisboa #porto #techno #house
+```
+</details>
+
+Verificado: reel online (17.4 MB), cover online, caption ok (729 chars) · narration: 7 lines · Instagram accepted the reel
 
 
 ## Recentes
