@@ -1,86 +1,5 @@
 [
   {
-    "key": "2026-12-18-pt-midday",
-    "day": "2026-12-18",
-    "slot": "pt-midday",
-    "at": "2026-12-18T12:31:00.000Z",
-    "status": "posted",
-    "preparedAt": "2026-12-18T04:54:32.167Z",
-    "headline": "Klubnacht ID logs 4,885 Berghain tracks",
-    "kind": "news",
-    "urls": [
-      "https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-12-18/2026-12-18-klubnacht-id-logs-4885-berghain-tracks-1.jpg",
-      "https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-12-18/2026-12-18-klubnacht-id-logs-4885-berghain-tracks-2.jpg"
-    ],
-    "videoUrl": "https://cdn.jsdelivr.net/gh/lukas0512/hardmag@media/media/2026-12-18/2026-12-18-klubnacht-id-logs-4885-berghain-tracks-1.mp4",
-    "storyUrl": "https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-12-18/2026-12-18-klubnacht-id-logs-4885-berghain-tracks-story.jpg",
-    "caption": "The typical logged track on Berghain's main floor is two years old. At Panorama Bar, sixteen.\n\nKlubnacht ID, an independent fan site, has logged 4,885 tracks from 220 Klubnacht nights since August 2022. 89% surfaced only once.\n\nOur take: A fan-built ID archive is a gift to every digger, and Lisbon's and Porto's clubs deserve one of their own.\n\nFull story → hardmag.pt (link in bio)\n\nSource: Resident Advisor\n📸 Arne Müseler, CC BY-SA 3.0 de, via Wikimedia Commons\n\n#berghain #panoramabar #klubnachtid #trackid #techno #lenfaki",
-    "handles": [],
-    "article": {
-      "slug": "2026-12-18-klubnacht-id-logs-4885-berghain-tracks",
-      "kicker": "CLUB CULTURE",
-      "headline": "Klubnacht ID logs 4,885 Berghain tracks",
-      "highlight": [
-        "Klubnacht ID"
-      ],
-      "standfirst": "Klubnacht ID, an independent site unlinked to Berghain, has logged 4,885 tracks from 220 Klubnacht nights since August 2022.",
-      "body": [
-        "Klubnacht ID, an independent website with no link to Berghain, has logged 4,885 tracks played across 220 Klubnacht nights at the club since August 2022, Resident Advisor reports.",
-        "The archive is built from track-ID threads on the r/Berghain_Community subreddit, where clubbers post what they heard and others help name it. Klubnacht ID gathers those threads into one log.",
-        "The clearest split is between the floors. The typical logged track on the main floor is two years old. At Panorama Bar, it is 16 years old.",
-        "Repeats are rare. 89% of the tracks in the archive were identified on just one night, so nearly every ID in the log is a record that surfaced once. The most frequent entry, Len Faki's 'BX 3', turns up on only eight nights.",
-        "Because the archive depends on what Reddit users chose to post and identify, it shows what the crowd caught, not a full record of every set. For diggers, the 89% figure is the real story: across hundreds of nights, these floors rarely play the same record twice."
-      ],
-      "source": "Resident Advisor",
-      "sourceUrl": "https://ra.co/news/86610",
-      "image": "https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-12-18/2026-12-18-klubnacht-id-logs-4885-berghain-tracks-wiki.jpg",
-      "hashtags": [
-        "berghain",
-        "panoramabar",
-        "klubnachtid",
-        "trackid",
-        "techno",
-        "lenfaki"
-      ],
-      "issue": 127,
-      "points": [],
-      "beat": "club",
-      "heat": 7,
-      "quality": {
-        "interest": 7,
-        "accuracy": 9,
-        "hook": 7
-      },
-      "slot": "pt-midday"
-    },
-    "posted": {
-      "id": "339590822d4f",
-      "url": "https://ra.co/news/86610",
-      "title": "New website archives thousands of Berghain track IDs",
-      "headline": "Klubnacht ID logs 4,885 Berghain tracks",
-      "source": "Resident Advisor",
-      "slug": "2026-12-18-klubnacht-id-logs-4885-berghain-tracks"
-    },
-    "storyAt": "2026-12-17T14:30:00.000Z",
-    "checks": [
-      "caption ok (528 chars, 6 hashtags, 0 mentions)",
-      "2 slide(s) online",
-      "video online",
-      "story online",
-      "website article ok",
-      "Instagram accepted the post (with motion cover)",
-      "Instagram accepted the story"
-    ],
-    "previewMsgId": 680,
-    "previewFor": "2026-12-18T04:54:32.167Z",
-    "previewAt": "2026-12-18T04:55:49.584Z",
-    "board": "posted link",
-    "refreshTried": "2026-12-18T07:47:13.984Z",
-    "igMediaId": "18001974155835155",
-    "publishedAt": "2026-12-18T12:48:08.875Z",
-    "permalink": "https://www.instagram.com/p/DhFyeWUjbG-/"
-  },
-  {
     "key": "2026-12-18-pt-artists",
     "day": "2026-12-18",
     "slot": "pt-artists",
@@ -8442,6 +8361,95 @@
       "headline": "",
       "source": "HARDMAG",
       "slug": "2027-01-01-pt-scene"
+    }
+  },
+  {
+    "key": "2027-01-01-pt-today",
+    "day": "2027-01-01",
+    "slot": "pt-today",
+    "at": "2027-01-01T17:00:00.000Z",
+    "status": "ready",
+    "preparedAt": "2027-01-01T14:17:51.144Z",
+    "headline": "Today in Lisbon & Porto, FRI 1",
+    "kind": "today",
+    "urls": [],
+    "storyVideos": [
+      "https://cdn.jsdelivr.net/gh/lukas0512/hardmag@media/media/2027-01-01/2027-01-01-today-lisbon-porto-story-fri1-lisbon-1.mp4",
+      "https://cdn.jsdelivr.net/gh/lukas0512/hardmag@media/media/2027-01-01/2027-01-01-today-lisbon-porto-story-fri1-lisbon-2.mp4"
+    ],
+    "storyHandles": [
+      [
+        "vikenarman",
+        "palaciochiado",
+        "harbourlisboa",
+        "djcarlosmanaca",
+        "violetakaviolet",
+        "du_art",
+        "john_wick_jp",
+        "sandromartinsdj",
+        "dvde_akasamy",
+        "invdrs__techno",
+        "thosewhodance__"
+      ],
+      [
+        "cruz_bloop",
+        "gearmusic",
+        "kaesar___",
+        "ketarinaaa",
+        "rkeatonly",
+        "harbourlisboa"
+      ]
+    ],
+    "caption": "LISBON\n07:00–23:00 · Viken Arman / Fresko / Violet / John Wick / DVDE @ Those Who Dance · progressive house, tech house, house · club · Waiting list\n22:30–02:00 · Leote @ Palácio Chiado · deep house, house · club · €12\n★ 23:59–06:00 · JOHN-E-DJ @ Harbour Music Shelter · acid techno, acid house, techno · club · €10\n★ 04:00–16:00 · Carlos Manaça / Du'art / Sandro Martins @ TIGA Village (by DigitalInvdrs) · techno, tech house · club · €50\n05:00–15:00 · Bernardo Vaz / Cruz / GEAR / Kaesar / Kokeshi @ Harbour Music Shelter · house, acid house, melodic house & techno · club · €20",
+    "handles": [
+      "vikenarman",
+      "palaciochiado",
+      "harbourlisboa",
+      "djcarlosmanaca",
+      "violetakaviolet",
+      "du_art",
+      "john_wick_jp",
+      "sandromartinsdj",
+      "dvde_akasamy",
+      "invdrs__techno",
+      "thosewhodance__",
+      "cruz_bloop",
+      "gearmusic",
+      "kaesar___",
+      "ketarinaaa",
+      "rkeatonly"
+    ],
+    "checks": [
+      "2 stories online"
+    ],
+    "article": {
+      "slug": "2027-01-01-today-lisbon-porto",
+      "kicker": "TODAY",
+      "headline": "Today in Lisbon & Porto, FRI 1",
+      "highlight": [],
+      "standfirst": "Today in Lisbon & Porto, FRI 1",
+      "body": [
+        "LISBON",
+        "07:00–23:00 · Viken Arman / Fresko / Violet / John Wick / DVDE @ Those Who Dance · progressive house, tech house, house · club · Waiting list",
+        "22:30–02:00 · Leote @ Palácio Chiado · deep house, house · club · €12",
+        "★ 23:59–06:00 · JOHN-E-DJ @ Harbour Music Shelter · acid techno, acid house, techno · club · €10",
+        "★ 04:00–16:00 · Carlos Manaça / Du'art / Sandro Martins @ TIGA Village (by DigitalInvdrs) · techno, tech house · club · €50",
+        "05:00–15:00 · Bernardo Vaz / Cruz / GEAR / Kaesar / Kokeshi @ Harbour Music Shelter · house, acid house, melodic house & techno · club · €20"
+      ],
+      "source": "HARDMAG",
+      "sourceUrl": "https://hardmag.pt",
+      "hashtags": [],
+      "issue": 205,
+      "beat": "pt",
+      "slot": "today"
+    },
+    "posted": {
+      "id": "today-2027-01-01",
+      "url": "https://hardmag.pt",
+      "title": "Today in Lisbon & Porto, FRI 1",
+      "headline": "Today in Lisbon & Porto, FRI 1",
+      "source": "HARDMAG",
+      "slug": "2027-01-01-today-lisbon-porto"
     }
   }
 ]

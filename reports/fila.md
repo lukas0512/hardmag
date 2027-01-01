@@ -1,8 +1,8 @@
 # HARDMAG: fila de posts
 
-Atualizado sexta, 01/01, 12:26 (hora de Lisboa). Cada post é escrito, revisado pelo editor-chefe, renderizado e testado na API do Instagram até 2 dias antes do horário. No horário, só é publicado.
+Atualizado sexta, 01/01, 14:17 (hora de Lisboa). Cada post é escrito, revisado pelo editor-chefe, renderizado e testado na API do Instagram até 2 dias antes do horário. No horário, só é publicado.
 
-**Prontos:** 1 · **Horários ainda sem post (próximas 24 h):** sexta, 01/01, 17:40 undefined, sexta, 01/01, 21:22 undefined, sexta, 01/01, 22:31 Noite, sábado, 02/01, 08:39 Notícias PT, sábado, 02/01, 12:31 Almoço, sábado, 02/01, 14:57 Artistas, sábado, 02/01, 17:59 undefined, sábado, 02/01, 20:05 Cena, sábado, 02/01, 21:16 undefined, sábado, 02/01, 22:25 Noite
+**Prontos:** 2 · **Horários ainda sem post (próximas 24 h):** sexta, 01/01, 17:40 undefined, sexta, 01/01, 21:22 undefined, sexta, 01/01, 22:31 Noite, sábado, 02/01, 08:39 Notícias PT, sábado, 02/01, 12:31 Almoço, sábado, 02/01, 14:57 Artistas, sábado, 02/01, 17:59 undefined, sábado, 02/01, 20:05 Cena, sábado, 02/01, 21:16 undefined, sábado, 02/01, 22:25 Noite
 
 ## Próximos
 ### sexta, 01/01, 15:18 · Artistas · ✅ pronto
@@ -30,6 +30,25 @@ Full story → hardmag.pt (link in bio)
 </details>
 
 Verificado: caption ok (595 chars, 5 hashtags, 4 mentions) · 5 slide(s) online · video online · story online · 1 animated stories online · website article ok · Instagram accepted the post (with motion cover) · Instagram accepted the story · Instagram accepted the animated story
+
+### sexta, 01/01, 17:00 · Hoje (stories) · ✅ pronto
+**Today in Lisbon & Porto, FRI 1** (today)
+
+
+
+<details><summary>Legenda</summary>
+
+```
+LISBON
+07:00–23:00 · Viken Arman / Fresko / Violet / John Wick / DVDE @ Those Who Dance · progressive house, tech house, house · club · Waiting list
+22:30–02:00 · Leote @ Palácio Chiado · deep house, house · club · €12
+★ 23:59–06:00 · JOHN-E-DJ @ Harbour Music Shelter · acid techno, acid house, techno · club · €10
+★ 04:00–16:00 · Carlos Manaça / Du'art / Sandro Martins @ TIGA Village (by DigitalInvdrs) · techno, tech house · club · €50
+05:00–15:00 · Bernardo Vaz / Cruz / GEAR / Kaesar / Kokeshi @ Harbour Music Shelter · house, acid house, melodic house & techno · club · €20
+```
+</details>
+
+Verificado: 2 stories online
 
 
 ## Recentes
