@@ -1,6 +1,6 @@
 # HARDMAG: desempenho dos posts
 
-Atualizado em 2027-01-01 07:47 UTC · últimos 30 dias · 136 posts e reels (com mais de 12h no ar).
+Atualizado em 2027-01-01 10:26 UTC · últimos 30 dias · 137 posts e reels (com mais de 12h no ar).
 "Post típico" é a mediana: metade ficou acima, metade abaixo. Assim um post que estourou não disfarça os outros.
 
 > Visualizações, alcance, salvos e compartilhamentos aparecem quando o token do Instagram tiver a permissão de insights (`npm run ig-setup`).
@@ -9,14 +9,14 @@ Atualizado em 2027-01-01 07:47 UTC · últimos 30 dias · 136 posts e reels (com
 - **Weekly reel**: 100% com alguma reação (1 posts)
 - **Guide**: 80% com alguma reação (5 posts)
 - **Did you know**: 50% com alguma reação (12 posts)
-- **Reel**: 50% com alguma reação (12 posts)
 - **Artist**: 48% com alguma reação (21 posts)
 - **News**: 47% com alguma reação (66 posts)
+- **Reel**: 46% com alguma reação (13 posts)
 - **Poll**: 37% com alguma reação (19 posts)
 
 ## Por tema
 - **Lisbon/Portugal**: 54% com alguma reação (80 posts)
-- **club/hard techno**: 37% com alguma reação (51 posts)
+- **club/hard techno**: 37% com alguma reação (52 posts)
 - **AI/tech**: 33% com alguma reação (3 posts)
 
 ## Por editoria
@@ -34,7 +34,7 @@ Atualizado em 2027-01-01 07:47 UTC · últimos 30 dias · 136 posts e reels (com
 - **LINEUP**: 42% com alguma reação (12 posts)
 - **NEWS**: 38% com alguma reação (16 posts)
 - **COMMUNITY POLL**: 37% com alguma reação (19 posts)
-- **IN MEMORIAM**: 33% com alguma reação (3 posts)
+- **IN MEMORIAM**: 25% com alguma reação (4 posts)
 - **INDUSTRY**: 0% com alguma reação (5 posts)
 - **MIX**: 0% com alguma reação (2 posts)
 
@@ -43,7 +43,7 @@ Atualizado em 2027-01-01 07:47 UTC · últimos 30 dias · 136 posts e reels (com
 - **02h**: 100% com alguma reação (1 posts)
 - **13h**: 50% com alguma reação (2 posts)
 - **18h**: 50% com alguma reação (4 posts)
-- **21h**: 100% com alguma reação (4 posts)
+- **21h**: 80% com alguma reação (5 posts)
 - **11h**: 75% com alguma reação (4 posts)
 - **00h**: 75% com alguma reação (4 posts)
 - **17h**: 70% com alguma reação (10 posts)
@@ -61,7 +61,7 @@ Atualizado em 2027-01-01 07:47 UTC · últimos 30 dias · 136 posts e reels (com
 ## Os que foram mais longe
 | Post | Formato | Visualizações | Curtidas | Coment. | Salvos | Compart. | Alcance |
 |---|---|---|---|---|---|---|---|
-| Todd Terry crossed house with hip-hop breaks | Artist | – | 403 | 13 | – | – | – |
+| Todd Terry crossed house with hip-hop breaks | Artist | – | 404 | 13 | – | – | – |
 | AlphaTheta pauses one-way CDJ-3000 update | Reel | – | 19 | 1 | – | – | – |
 | Del Campo opens Lee Foss's Repopulate Mars year | News | – | 15 | 2 | – | – | – |
 | Pete Tha Zouk: from Locomia to DJ Mag's #37 | Artist | – | 13 | 1 | – | – | – |
@@ -73,4 +73,4 @@ Atualizado em 2027-01-01 07:47 UTC · últimos 30 dias · 136 posts e reels (com
 | New Year's Eve in Lisbon & Porto, 31 Dec – 1 Jan | Reel | – | 4 | 0 | – | – | – |
 
 ## O que o editor está usando agora
-Last 30 days, 136 posts. The stories that travelled: "AlphaTheta pauses one-way CDJ-3000 update" (reel: 19 likes, 1 comments); "Del Campo opens Lee Foss's Repopulate Mars year" (news: 15 likes, 2 comments); "Paganotto goes full psy on Cute But Psycho" (news: 6 likes, 3 comments); "Lisbon promoter YYY Music launches label with DJ Dextro" (news: 4 likes, 0 comments); "RIVO headlines please do not disturb debut" (news: 4 likes, 0 comments); "Berlin drug tests find NEP sold as mephedrone" (reel: 4 likes, 0 comments). Share of posts that got any reaction, by kind of story: RELEASE 83% of 6, CLUB CULTURE 58% of 12, FESTIVAL 57% of 7, LINEUP 42% of 12, ARTIST SPOTLIGHT 40% of 5, NEWS 38% of 16.
+Last 30 days, 137 posts. The stories that travelled: "AlphaTheta pauses one-way CDJ-3000 update" (reel: 19 likes, 1 comments); "Del Campo opens Lee Foss's Repopulate Mars year" (news: 15 likes, 2 comments); "Paganotto goes full psy on Cute But Psycho" (news: 6 likes, 3 comments); "Lisbon promoter YYY Music launches label with DJ Dextro" (news: 4 likes, 0 comments); "RIVO headlines please do not disturb debut" (news: 4 likes, 0 comments); "Berlin drug tests find NEP sold as mephedrone" (reel: 4 likes, 0 comments). Share of posts that got any reaction, by kind of story: RELEASE 83% of 6, CLUB CULTURE 58% of 12, FESTIVAL 57% of 7, LINEUP 42% of 12, ARTIST SPOTLIGHT 40% of 5, NEWS 38% of 16.
