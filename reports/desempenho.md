@@ -1,6 +1,6 @@
 # HARDMAG: desempenho dos posts
 
-Atualizado em 2027-01-01 19:08 UTC · últimos 30 dias · 135 posts e reels (com mais de 12h no ar).
+Atualizado em 2027-01-01 23:07 UTC · últimos 30 dias · 136 posts e reels (com mais de 12h no ar).
 "Post típico" é a mediana: metade ficou acima, metade abaixo. Assim um post que estourou não disfarça os outros.
 
 > Visualizações, alcance, salvos e compartilhamentos aparecem quando o token do Instagram tiver a permissão de insights (`npm run ig-setup`).
@@ -9,14 +9,14 @@ Atualizado em 2027-01-01 19:08 UTC · últimos 30 dias · 135 posts e reels (com
 - **Weekly reel**: 100% com alguma reação (1 posts)
 - **Guide**: 67% com alguma reação (6 posts)
 - **Did you know**: 50% com alguma reação (12 posts)
-- **News**: 46% com alguma reação (65 posts)
 - **Reel**: 46% com alguma reação (13 posts)
+- **News**: 45% com alguma reação (66 posts)
 - **Artist**: 42% com alguma reação (19 posts)
 - **Poll**: 37% com alguma reação (19 posts)
 
 ## Por tema
 - **Lisbon/Portugal**: 51% com alguma reação (78 posts)
-- **club/hard techno**: 37% com alguma reação (52 posts)
+- **club/hard techno**: 36% com alguma reação (53 posts)
 - **AI/tech**: 33% com alguma reação (3 posts)
 
 ## Por editoria
@@ -24,9 +24,9 @@ Atualizado em 2027-01-01 19:08 UTC · últimos 30 dias · 135 posts e reels (com
 - **THIS WEEK**: 100% com alguma reação (2 posts)
 - **NIGHTLIFE POLICY**: 67% com alguma reação (3 posts)
 - **GEAR**: 67% com alguma reação (3 posts)
-- **CLUB CULTURE**: 58% com alguma reação (12 posts)
 - **FESTIVAL**: 57% com alguma reação (7 posts)
 - **DID YOU KNOW**: 54% com alguma reação (13 posts)
+- **CLUB CULTURE**: 54% com alguma reação (13 posts)
 - **THIS WEEKEND**: 50% com alguma reação (2 posts)
 - **SCENE**: 50% com alguma reação (2 posts)
 - **TONIGHT**: 50% com alguma reação (2 posts)
@@ -51,8 +51,8 @@ Atualizado em 2027-01-01 19:08 UTC · últimos 30 dias · 135 posts e reels (com
 - **12h**: 57% com alguma reação (21 posts)
 - **14h**: 50% com alguma reação (6 posts)
 - **23h**: 50% com alguma reação (2 posts)
-- **09h**: 43% com alguma reação (14 posts)
 - **08h**: 43% com alguma reação (7 posts)
+- **09h**: 40% com alguma reação (15 posts)
 - **22h**: 36% com alguma reação (14 posts)
 - **15h**: 31% com alguma reação (16 posts)
 - **19h**: 29% com alguma reação (17 posts)
@@ -61,7 +61,7 @@ Atualizado em 2027-01-01 19:08 UTC · últimos 30 dias · 135 posts e reels (com
 ## Os que foram mais longe
 | Post | Formato | Visualizações | Curtidas | Coment. | Salvos | Compart. | Alcance |
 |---|---|---|---|---|---|---|---|
-| Todd Terry crossed house with hip-hop breaks | Artist | – | 411 | 14 | – | – | – |
+| Todd Terry crossed house with hip-hop breaks | Artist | – | 417 | 14 | – | – | – |
 | AlphaTheta pauses one-way CDJ-3000 update | Reel | – | 19 | 1 | – | – | – |
 | Del Campo opens Lee Foss's Repopulate Mars year | News | – | 15 | 2 | – | – | – |
 | Paganotto goes full psy on Cute But Psycho | News | – | 6 | 3 | – | – | – |
@@ -73,4 +73,4 @@ Atualizado em 2027-01-01 19:08 UTC · últimos 30 dias · 135 posts e reels (com
 | Boa Viagem goes "Diving Into 2027" in Almada pool | News | – | 3 | 0 | – | – | – |
 
 ## O que o editor está usando agora
-Last 30 days, 135 posts. The stories that travelled: "AlphaTheta pauses one-way CDJ-3000 update" (reel: 19 likes, 1 comments); "Del Campo opens Lee Foss's Repopulate Mars year" (news: 15 likes, 2 comments); "Paganotto goes full psy on Cute But Psycho" (news: 6 likes, 3 comments); "Lisbon promoter YYY Music launches label with DJ Dextro" (news: 4 likes, 0 comments); "RIVO headlines please do not disturb debut" (news: 4 likes, 0 comments); "Berlin drug tests find NEP sold as mephedrone" (reel: 4 likes, 0 comments). Share of posts that got any reaction, by kind of story: RELEASE 83% of 6, CLUB CULTURE 58% of 12, FESTIVAL 57% of 7, ARTIST SPOTLIGHT 40% of 5, NEWS 38% of 16, LINEUP 36% of 11.
+Last 30 days, 136 posts. The stories that travelled: "AlphaTheta pauses one-way CDJ-3000 update" (reel: 19 likes, 1 comments); "Del Campo opens Lee Foss's Repopulate Mars year" (news: 15 likes, 2 comments); "Paganotto goes full psy on Cute But Psycho" (news: 6 likes, 3 comments); "Lisbon promoter YYY Music launches label with DJ Dextro" (news: 4 likes, 0 comments); "RIVO headlines please do not disturb debut" (news: 4 likes, 0 comments); "Berlin drug tests find NEP sold as mephedrone" (reel: 4 likes, 0 comments). Share of posts that got any reaction, by kind of story: RELEASE 83% of 6, FESTIVAL 57% of 7, CLUB CULTURE 54% of 13, ARTIST SPOTLIGHT 40% of 5, NEWS 38% of 16, LINEUP 36% of 11.
