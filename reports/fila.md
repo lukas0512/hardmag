@@ -1,36 +1,10 @@
 # HARDMAG: fila de posts
 
-Atualizado sexta, 01/01, 07:56 (hora de Lisboa). Cada post é escrito, revisado pelo editor-chefe, renderizado e testado na API do Instagram até 2 dias antes do horário. No horário, só é publicado.
+Atualizado sexta, 01/01, 09:06 (hora de Lisboa). Cada post é escrito, revisado pelo editor-chefe, renderizado e testado na API do Instagram até 2 dias antes do horário. No horário, só é publicado.
 
-**Prontos:** 3 · **Horários ainda sem post (próximas 24 h):** sexta, 01/01, 17:40 undefined, sexta, 01/01, 19:30 Cena, sexta, 01/01, 21:22 undefined, sexta, 01/01, 22:31 Noite, sábado, 02/01, 08:39 Notícias PT, sábado, 02/01, 12:31 Almoço, sábado, 02/01, 14:57 Artistas, sábado, 02/01, 17:59 undefined, sábado, 02/01, 20:05 Cena, sábado, 02/01, 21:16 undefined, sábado, 02/01, 22:25 Noite
+**Prontos:** 2 · **Horários ainda sem post (próximas 24 h):** sexta, 01/01, 17:40 undefined, sexta, 01/01, 19:30 Cena, sexta, 01/01, 21:22 undefined, sexta, 01/01, 22:31 Noite, sábado, 02/01, 08:39 Notícias PT, sábado, 02/01, 12:31 Almoço, sábado, 02/01, 14:57 Artistas, sábado, 02/01, 17:59 undefined, sábado, 02/01, 20:05 Cena, sábado, 02/01, 21:16 undefined, sábado, 02/01, 22:25 Noite
 
 ## Próximos
-### sexta, 01/01, 09:01 · Notícias PT · ✅ pronto
-**Mirage Brooklyn clubs add guards after creek deaths** (news)
-
-<img src="https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2027-01-01/2027-01-01-mirage-brooklyn-clubs-add-guards-after-creek-death-1.jpg" width="260"> <img src="https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2027-01-01/2027-01-01-mirage-brooklyn-clubs-add-guards-after-creek-death-2.jpg" width="130"> <img src="https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2027-01-01/2027-01-01-mirage-brooklyn-clubs-add-guards-after-creek-death-3.jpg" width="130"> <img src="https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2027-01-01/2027-01-01-mirage-brooklyn-clubs-add-guards-after-creek-death-4.jpg" width="130"> <img src="https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2027-01-01/2027-01-01-mirage-brooklyn-clubs-add-guards-after-creek-death-5.jpg" width="130">
-
-<details><summary>Legenda</summary>
-
-```
-Four men found dead in Newtown Creek in three years, all last seen at nearby clubs.
-
-The latest, Keith Nakanishi, left Pacha New York on Dec. 22 and was found in the creek four days later. SILO (@silobrooklyn) and feedbk, two East Williamsburg clubs, said they would add guards for New Year's Eve.
-
-Our take: Guards help, but getting a crowd home from streets without subway or sidewalks is a job no club does alone.
-
-@knockdowncenter
-
-Full story → hardmag.pt (link in bio)
-
-Source and photo: The Columbian (The New York Times News Service)
-
-#nightlifesafety #newtowncreek #clubculture #newyorknightlife #harmreduction
-```
-</details>
-
-Verificado: caption ok (618 chars, 5 hashtags, 2 mentions) · 5 slide(s) online · video online · story online · 1 animated stories online · website article ok · Instagram accepted the post (with motion cover) · Instagram accepted the story · Instagram accepted the animated story
-
 ### sexta, 01/01, 12:24 · Almoço · ✅ pronto
 **6am, club's closing: how do you get home?** (poll)
 
@@ -83,6 +57,32 @@ Verificado: caption ok (595 chars, 5 hashtags, 4 mentions) · 5 slide(s) online 
 
 
 ## Recentes
+### sexta, 01/01, 09:01 · Notícias PT · 📤 publicado
+**Mirage Brooklyn clubs add guards after creek deaths** (news)
+
+<img src="https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2027-01-01/2027-01-01-mirage-brooklyn-clubs-add-guards-after-creek-death-1.jpg" width="260"> <img src="https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2027-01-01/2027-01-01-mirage-brooklyn-clubs-add-guards-after-creek-death-2.jpg" width="130"> <img src="https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2027-01-01/2027-01-01-mirage-brooklyn-clubs-add-guards-after-creek-death-3.jpg" width="130"> <img src="https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2027-01-01/2027-01-01-mirage-brooklyn-clubs-add-guards-after-creek-death-4.jpg" width="130"> <img src="https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2027-01-01/2027-01-01-mirage-brooklyn-clubs-add-guards-after-creek-death-5.jpg" width="130">
+
+<details><summary>Legenda</summary>
+
+```
+Four men found dead in Newtown Creek in three years, all last seen at nearby clubs.
+
+The latest, Keith Nakanishi, left Pacha New York on Dec. 22 and was found in the creek four days later. SILO (@silobrooklyn) and feedbk, two East Williamsburg clubs, said they would add guards for New Year's Eve.
+
+Our take: Guards help, but getting a crowd home from streets without subway or sidewalks is a job no club does alone.
+
+@knockdowncenter
+
+Full story → hardmag.pt (link in bio)
+
+Source and photo: The Columbian (The New York Times News Service)
+
+#nightlifesafety #newtowncreek #clubculture #newyorknightlife #harmreduction
+```
+</details>
+
+Verificado: caption ok (618 chars, 5 hashtags, 2 mentions) · 5 slide(s) online · video online · story online · 1 animated stories online · website article ok · Instagram accepted the post (with motion cover) · Instagram accepted the story · Instagram accepted the animated story · [ver no Instagram](https://www.instagram.com/hardmag.news/)
+
 ### quinta, 31/12, 22:38 · Noite · 📤 publicado
 **This weekend in Lisbon & Porto, 1–3 Jan** (agenda)
 
@@ -279,30 +279,4 @@ Source and photo: @electronicgroove
 </details>
 
 Verificado: caption ok (616 chars, 6 hashtags, 13 mentions) · 4 slide(s) online · video online · story online · 1 animated stories online · website article ok · Instagram accepted the post (with motion cover) · Instagram accepted the story · Instagram accepted the animated story · [ver no Instagram](https://www.instagram.com/hardmag.news/)
-
-### quinta, 31/12, 00:32 · pt-reel · 📤 publicado
-**New Year's Eve in Lisbon & Porto, 31 Dec – 1 Jan** (reel)
-
-<img src="https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2026-12-31/2026-12-28-this-week-reel-reel.jpg" width="260">
-
-<details><summary>Legenda</summary>
-
-```
-New Year's Eve in Lisbon & Porto, 31 Dec – 1 Jan: 5 nights to know, sound on.
-
-THU 31 · Marco Leckbert @marcoleckbert at GATE13 @gate13.pt, Porto · hard techno
-★ THU 31 · AISHA at KØMPLEX @komplexlisbon, Lisbon · fast groove
-★ THU 31 · Josh Wink @joshwink1 at Switch, Porto · techno · waiting list
-THU 31 · Ben Sims @bensimsofficial at Ministerium @ministeriumclub, Lisbon · techno
-★ FRI 1 · Bernardo Vaz at Harbour Music Shelter @harbourlisboa, Lisbon · house
-
-★ = our picks. All 13 nights, day by day, in the guide on our page. Tickets on Shotgun.
-
-📸 Marco Leckbert via Shotgun · AISHA via Shotgun · José Carlos Cortizo Pérez at Flickr, CC BY-SA 2.0, via Wikimedia Commons · Ben Sims via Shotgun · Bernardo Vaz via Shotgun
-
-#hardmag #lisbon #porto #techno #house #nye
-```
-</details>
-
-Verificado: reel online (14.0 MB), cover online, caption ok (770 chars) · narration: 7 lines · Instagram accepted the reel · [ver no Instagram](https://www.instagram.com/hardmag.news/)
 

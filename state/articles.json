@@ -1,5 +1,57 @@
 [
   {
+    "slug": "2027-01-01-mirage-brooklyn-clubs-add-guards-after-creek-death",
+    "kicker": "CLUB CULTURE",
+    "headline": "Mirage Brooklyn clubs add guards after creek deaths",
+    "highlight": [
+      "Brooklyn"
+    ],
+    "standfirst": "Keith Nakanishi, last seen leaving Pacha New York on Dec. 22, became the fourth clubgoer found dead in Newtown Creek since June 2023.",
+    "body": [
+      "Bars and clubs in East Williamsburg, Brooklyn, said they would step up security for New Year's Eve after a fourth man in three years was found dead in Newtown Creek, the polluted waterway between Brooklyn and Queens that runs past the area's venues.",
+      "The latest, Keith Nakanishi, disappeared after leaving Pacha New York on December 22. His body was found four days later a few blocks away. The three men before him, starting in June 2023, had also been partying nearby: one at Knockdown Center in Queens, two at Mirage Brooklyn, the building Pacha now occupies. Police have ruled out foul play, and camera footage showed the men alone close to the time of their deaths. City Council member Phil Wong, whose district includes Knockdown Center, still wrote to the police asking detectives to take a closer look. \"It's too many coincidences,\" he said.",
+      "Wong also pointed to the streets. Many clubs near the creek sit in industrial areas with no subway stations or sidewalks and few streetlights, while trash transfers run all night. At closing, thousands of people head into dark streets looking for a ride. The neighbourhood \"was never meant for pedestrians,\" he said.",
+      "SILO, an electronic music venue, said it would hire extra guards; owner Alex Neuhausen calls New Year's and Halloween \"amateur nights\". SILO is one of 20 venues in the 90th Precinct with permits to stay open until 8 a.m. on New Year's Day. feedbk, a small two-floor club a block from the creek, said it would go from one door guard to three, add a manager to watch the crowd and keep naloxone, first aid kits and a wheelchair ready. Co-owner Samer Azab said they keep the rooms just below capacity.",
+      "Pacha New York, the area's biggest venue, told community members this spring it planned better street lighting, more than 200 cameras and weekly meetings with police leaders. It is not clear whether the changes were made. Pacha Group did not respond to requests for comment."
+    ],
+    "source": "The Columbian (The New York Times News Service)",
+    "sourceUrl": "https://www.columbian.com/news/2026/dec/31/nightspots-bolster-new-years-security-after-fourth-clubgoer-is-found-dead/",
+    "image": "https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2027-01-01/2027-01-01-mirage-brooklyn-clubs-add-guards-after-creek-death-photo1.jpg",
+    "hashtags": [
+      "nightlifesafety",
+      "newtowncreek",
+      "clubculture",
+      "newyorknightlife",
+      "harmreduction"
+    ],
+    "issue": 204,
+    "points": [
+      {
+        "title": "Two sites, four deaths",
+        "text": "One man was last seen at Knockdown Center in Queens. The other three left one Brooklyn building: two from Mirage Brooklyn, one from Pacha New York, which now runs there."
+      },
+      {
+        "title": "No subway, no sidewalks",
+        "text": "Phil Wong says the clubs sit in industrial streets with no subway stations or sidewalks and few streetlights. At closing, thousands spill out looking for rides."
+      },
+      {
+        "title": "200+ cameras planned",
+        "text": "Pacha New York told community members this spring it planned better street lighting, 200+ cameras and weekly police meetings. It is unclear whether the changes were made."
+      }
+    ],
+    "beat": "club",
+    "sound": "CALM",
+    "heat": 4,
+    "quality": {
+      "interest": 6,
+      "accuracy": 8,
+      "hook": 7
+    },
+    "slot": "pt-news",
+    "date": "2027-01-01T09:06:13.174Z",
+    "igMediaId": "17897325336457978"
+  },
+  {
     "slug": "2026-12-31-this-weekend-lisbon-porto",
     "kicker": "THIS WEEKEND",
     "headline": "This weekend in Lisbon & Porto, 1–3 Jan",
