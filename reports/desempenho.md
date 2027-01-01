@@ -1,6 +1,6 @@
 # HARDMAG: desempenho dos posts
 
-Atualizado em 2027-01-01 11:52 UTC · últimos 30 dias · 137 posts e reels (com mais de 12h no ar).
+Atualizado em 2027-01-01 13:46 UTC · últimos 30 dias · 137 posts e reels (com mais de 12h no ar).
 "Post típico" é a mediana: metade ficou acima, metade abaixo. Assim um post que estourou não disfarça os outros.
 
 > Visualizações, alcance, salvos e compartilhamentos aparecem quando o token do Instagram tiver a permissão de insights (`npm run ig-setup`).
@@ -61,7 +61,7 @@ Atualizado em 2027-01-01 11:52 UTC · últimos 30 dias · 137 posts e reels (com
 ## Os que foram mais longe
 | Post | Formato | Visualizações | Curtidas | Coment. | Salvos | Compart. | Alcance |
 |---|---|---|---|---|---|---|---|
-| Todd Terry crossed house with hip-hop breaks | Artist | – | 405 | 13 | – | – | – |
+| Todd Terry crossed house with hip-hop breaks | Artist | – | 406 | 13 | – | – | – |
 | AlphaTheta pauses one-way CDJ-3000 update | Reel | – | 19 | 1 | – | – | – |
 | Del Campo opens Lee Foss's Repopulate Mars year | News | – | 15 | 2 | – | – | – |
 | Pete Tha Zouk: from Locomia to DJ Mag's #37 | Artist | – | 13 | 1 | – | – | – |
