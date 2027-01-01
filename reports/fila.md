@@ -1,11 +1,36 @@
 # HARDMAG: fila de posts
 
-Atualizado quinta, 31/12, 22:48 (hora de Lisboa). Cada post é escrito, revisado pelo editor-chefe, renderizado e testado na API do Instagram até 2 dias antes do horário. No horário, só é publicado.
+Atualizado sexta, 01/01, 01:18 (hora de Lisboa). Cada post é escrito, revisado pelo editor-chefe, renderizado e testado na API do Instagram até 2 dias antes do horário. No horário, só é publicado.
 
-**Prontos:** 0 · **Horários ainda sem post (próximas 24 h):** sexta, 01/01, 09:01 Notícias PT, sexta, 01/01, 12:24 Almoço, sexta, 01/01, 15:18 Artistas, sexta, 01/01, 17:40 undefined, sexta, 01/01, 19:30 Cena, sexta, 01/01, 21:22 undefined, sexta, 01/01, 22:31 Noite
+**Prontos:** 1 · **Horários ainda sem post (próximas 24 h):** sexta, 01/01, 12:24 Almoço, sexta, 01/01, 15:18 Artistas, sexta, 01/01, 17:40 undefined, sexta, 01/01, 19:30 Cena, sexta, 01/01, 21:22 undefined, sexta, 01/01, 22:31 Noite, sábado, 02/01, 08:39 Notícias PT, sábado, 02/01, 12:31 Almoço, sábado, 02/01, 14:57 Artistas, sábado, 02/01, 17:59 undefined, sábado, 02/01, 20:05 Cena, sábado, 02/01, 21:16 undefined, sábado, 02/01, 22:25 Noite
 
 ## Próximos
-_Nada na fila agora._
+### sexta, 01/01, 09:01 · Notícias PT · ✅ pronto
+**Mirage Brooklyn clubs add guards after creek deaths** (news)
+
+<img src="https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2027-01-01/2027-01-01-mirage-brooklyn-clubs-add-guards-after-creek-death-1.jpg" width="260"> <img src="https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2027-01-01/2027-01-01-mirage-brooklyn-clubs-add-guards-after-creek-death-2.jpg" width="130"> <img src="https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2027-01-01/2027-01-01-mirage-brooklyn-clubs-add-guards-after-creek-death-3.jpg" width="130"> <img src="https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2027-01-01/2027-01-01-mirage-brooklyn-clubs-add-guards-after-creek-death-4.jpg" width="130"> <img src="https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2027-01-01/2027-01-01-mirage-brooklyn-clubs-add-guards-after-creek-death-5.jpg" width="130">
+
+<details><summary>Legenda</summary>
+
+```
+Four men found dead in Newtown Creek in three years, all last seen at nearby clubs.
+
+The latest, Keith Nakanishi, left Pacha New York on Dec. 22 and was found in the creek four days later. SILO (@silobrooklyn) and feedbk, two East Williamsburg clubs, said they would add guards for New Year's Eve.
+
+Our take: Guards help, but getting a crowd home from streets without subway or sidewalks is a job no club does alone.
+
+@knockdowncenter
+
+Full story → hardmag.pt (link in bio)
+
+Source and photo: The Columbian (The New York Times News Service)
+
+#nightlifesafety #newtowncreek #clubculture #newyorknightlife #harmreduction
+```
+</details>
+
+Verificado: caption ok (618 chars, 5 hashtags, 2 mentions) · 5 slide(s) online · video online · story online · 1 animated stories online · website article ok · Instagram accepted the post (with motion cover) · Instagram accepted the story · Instagram accepted the animated story
+
 
 ## Recentes
 ### quinta, 31/12, 22:38 · Noite · 📤 publicado
