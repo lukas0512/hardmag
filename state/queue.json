@@ -8463,5 +8463,39 @@
     "previewFor": "2027-01-01T15:06:59.113Z",
     "previewAt": "2027-01-01T15:07:49.810Z",
     "board": "new"
+  },
+  {
+    "key": "2027-01-01-pt-night",
+    "day": "2027-01-01",
+    "slot": "pt-night",
+    "at": "2027-01-01T22:31:00.000Z",
+    "status": "skipped",
+    "preparedAt": "2027-01-01T15:15:24.367Z",
+    "headline": "(no post: nothing cleared the bar, and there is a poll close by)",
+    "kind": "news",
+    "urls": [],
+    "caption": "",
+    "handles": [],
+    "checks": [],
+    "error": "nothing cleared the bar, and there is a poll close by",
+    "article": {
+      "slug": "2027-01-01-pt-night",
+      "kicker": "",
+      "headline": "",
+      "highlight": [],
+      "standfirst": "",
+      "body": [],
+      "source": "HARDMAG",
+      "sourceUrl": "",
+      "hashtags": []
+    },
+    "posted": {
+      "id": "empty-2027-01-01-pt-night",
+      "url": "",
+      "title": "",
+      "headline": "",
+      "source": "HARDMAG",
+      "slug": "2027-01-01-pt-night"
+    }
   }
 ]
