@@ -8378,5 +8378,106 @@
     "previewAt": "2027-01-01T04:34:08.580Z",
     "board": "new",
     "refreshTried": "2027-01-01T07:25:56.077Z"
+  },
+  {
+    "key": "2027-01-01-pt-artists",
+    "day": "2027-01-01",
+    "slot": "pt-artists",
+    "at": "2027-01-01T15:18:00.000Z",
+    "status": "ready",
+    "preparedAt": "2027-01-01T07:54:47.394Z",
+    "headline": "The Blessed Madonna keeps faith, drops a name",
+    "kind": "spotlight",
+    "urls": [
+      "https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2027-01-01/2027-01-01-the-blessed-madonna-keeps-faith-drops-a-name-1.jpg",
+      "https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2027-01-01/2027-01-01-the-blessed-madonna-keeps-faith-drops-a-name-2.jpg",
+      "https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2027-01-01/2027-01-01-the-blessed-madonna-keeps-faith-drops-a-name-3.jpg",
+      "https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2027-01-01/2027-01-01-the-blessed-madonna-keeps-faith-drops-a-name-4.jpg",
+      "https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2027-01-01/2027-01-01-the-blessed-madonna-keeps-faith-drops-a-name-5.jpg"
+    ],
+    "videoUrl": "https://cdn.jsdelivr.net/gh/lukas0512/hardmag@media/media/2027-01-01/2027-01-01-the-blessed-madonna-keeps-faith-drops-a-name-1.mp4",
+    "storyUrl": "https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2027-01-01/2027-01-01-the-blessed-madonna-keeps-faith-drops-a-name-story.jpg",
+    "storyVideos": [
+      "https://cdn.jsdelivr.net/gh/lukas0512/hardmag@media/media/2027-01-01/2027-01-01-the-blessed-madonna-keeps-faith-drops-a-name-story-motion.mp4"
+    ],
+    "sound": "house · 124 BPM",
+    "caption": "Mixmag's 2016 DJ of the year gave up the name that made her famous.\n\nThe Blessed Madonna (@theblessedmadonna) dropped The Black Madonna, a name rooted in her Catholic faith, in July 2020 after a Change.org petition. Her debut album Godspeed came out on 18 October 2024.\n\nOur take: Changing a name built on faith took more conviction than keeping it, and the records have done the talking since.\n\n@dualipa @kylieminogue @gramaphonerecords\n\nFull story → hardmag.pt (link in bio)\n\n📸 ChaTo, CC BY-SA 4.0, via Wikimedia Commons\n\n#theblessedmadonna #housemusic #chicagohouse #westillbelieve #godspeed",
+    "handles": [
+      "theblessedmadonna",
+      "dualipa",
+      "kylieminogue",
+      "gramaphonerecords"
+    ],
+    "article": {
+      "slug": "2027-01-01-the-blessed-madonna-keeps-faith-drops-a-name",
+      "kicker": "ARTIST SPOTLIGHT",
+      "headline": "The Blessed Madonna keeps faith, drops a name",
+      "highlight": [
+        "The Blessed Madonna"
+      ],
+      "standfirst": "Mixmag's 2016 DJ of the year, The Blessed Madonna went from selling underground DJs' mixtapes at raves to remixing Dua Lipa's \"Levitating\".",
+      "body": [
+        "The Blessed Madonna, born Marea Renee Stamper in 1977, started at the bottom: in the late 1990s she sold mixtapes by underground DJs at raves. In 2016 Mixmag named her DJ of the year. She runs her own label, We Still Believe.",
+        "She dropped out of high school and was bullied for her gender-nonconforming look. Later she studied English at the University of Louisville and managed the college radio station. The Lady of Sorrows EP came out in 2013. In November 2016 she launched \"He Is the Voice I Hear\" at Gramaphone Records in Chicago. It reached streaming in early 2017 on We Still Believe.",
+        "For years she played as The Black Madonna, named after the paintings of the Virgin Mary, her family's favourite Catholic figure, and she defended the name on grounds of faith. Then a Change.org petition raised concerns about racial insensitivity, and on 20 July 2020 she became The Blessed Madonna, citing \"controversy, confusion, pain and frustration\". \"People who shared that devotion loved the name, but in retrospect I should have listened harder to other perspectives,\" she said.",
+        "The same summer she remixed Dua Lipa's \"Levitating\" with Madonna and Missy Elliott, then mixed Club Future Nostalgia, with Mark Ronson and Gwen Stefani among the guests. The club credentials run deeper: a 2018 mix from DGTL Madrid, plus remixes for Nick Höppner, Robyn and Tiga.",
+        "In 2021 came \"Marea (We've Lost Dancing)\" with Fred again.., and from late 2021 a Saturday night show on BBC Radio 6 Music. Then came more singles: \"Serotonin Moonbeams\" with Uffie, \"We Still Believe\" with Jamie Principle and \"Edge of Saturday Night\" with Kylie Minogue. Her debut studio album, Godspeed, came out on 18 October 2024."
+      ],
+      "source": "HARDMAG",
+      "sourceUrl": "https://www.instagram.com/theblessedmadonna/",
+      "image": "https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2027-01-01/2027-01-01-the-blessed-madonna-keeps-faith-drops-a-name-wiki.jpg",
+      "hashtags": [
+        "theblessedmadonna",
+        "housemusic",
+        "chicagohouse",
+        "westillbelieve",
+        "godspeed"
+      ],
+      "issue": 206,
+      "points": [
+        {
+          "title": "Gramaphone, November 2016",
+          "text": "She launched \"He Is the Voice I Hear\" at Gramaphone Records in Chicago. It reached streaming in early 2017 on her own label, We Still Believe."
+        },
+        {
+          "title": "Saturdays on 6 Music",
+          "text": "Since late 2021 she has hosted regular Saturday night shows on BBC Radio 6 Music."
+        },
+        {
+          "title": "Godspeed, 18 October 2024",
+          "text": "Her debut studio album came after singles with Kylie Minogue (\"Edge of Saturday Night\") and Jamie Principle (\"We Still Believe\")."
+        }
+      ],
+      "beat": "club",
+      "sound": "HOUSE",
+      "heat": 7,
+      "quality": {
+        "interest": 7,
+        "accuracy": 8,
+        "hook": 7
+      },
+      "slot": "pt-artists"
+    },
+    "posted": {
+      "id": "spot-theblessedmadonna-2027-01-01",
+      "url": "https://www.instagram.com/theblessedmadonna/",
+      "title": "The Blessed Madonna takes house to church",
+      "headline": "The Blessed Madonna keeps faith, drops a name",
+      "source": "HARDMAG",
+      "slug": "2027-01-01-the-blessed-madonna-keeps-faith-drops-a-name"
+    },
+    "featured": "The Blessed Madonna",
+    "photoOf": "The Blessed Madonna (their own photo: their Wikipedia page)",
+    "checks": [
+      "caption ok (595 chars, 5 hashtags, 4 mentions)",
+      "5 slide(s) online",
+      "video online",
+      "story online",
+      "1 animated stories online",
+      "website article ok",
+      "Instagram accepted the post (with motion cover)",
+      "Instagram accepted the story",
+      "Instagram accepted the animated story"
+    ]
   }
 ]

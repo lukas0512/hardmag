@@ -1,8 +1,8 @@
 # HARDMAG: fila de posts
 
-Atualizado sexta, 01/01, 04:33 (hora de Lisboa). Cada post é escrito, revisado pelo editor-chefe, renderizado e testado na API do Instagram até 2 dias antes do horário. No horário, só é publicado.
+Atualizado sexta, 01/01, 07:56 (hora de Lisboa). Cada post é escrito, revisado pelo editor-chefe, renderizado e testado na API do Instagram até 2 dias antes do horário. No horário, só é publicado.
 
-**Prontos:** 2 · **Horários ainda sem post (próximas 24 h):** sexta, 01/01, 15:18 Artistas, sexta, 01/01, 17:40 undefined, sexta, 01/01, 19:30 Cena, sexta, 01/01, 21:22 undefined, sexta, 01/01, 22:31 Noite, sábado, 02/01, 08:39 Notícias PT, sábado, 02/01, 12:31 Almoço, sábado, 02/01, 14:57 Artistas, sábado, 02/01, 17:59 undefined, sábado, 02/01, 20:05 Cena, sábado, 02/01, 21:16 undefined, sábado, 02/01, 22:25 Noite
+**Prontos:** 3 · **Horários ainda sem post (próximas 24 h):** sexta, 01/01, 17:40 undefined, sexta, 01/01, 19:30 Cena, sexta, 01/01, 21:22 undefined, sexta, 01/01, 22:31 Noite, sábado, 02/01, 08:39 Notícias PT, sábado, 02/01, 12:31 Almoço, sábado, 02/01, 14:57 Artistas, sábado, 02/01, 17:59 undefined, sábado, 02/01, 20:05 Cena, sábado, 02/01, 21:16 undefined, sábado, 02/01, 22:25 Noite
 
 ## Próximos
 ### sexta, 01/01, 09:01 · Notícias PT · ✅ pronto
@@ -54,6 +54,32 @@ D: Crash at a friend's
 </details>
 
 Verificado: caption ok (549 chars, 6 hashtags, 0 mentions) · 1 slide(s) online · story online · 1 animated stories online · website article ok · Instagram accepted the post · Instagram accepted the story · Instagram accepted the animated story
+
+### sexta, 01/01, 15:18 · Artistas · ✅ pronto
+**The Blessed Madonna keeps faith, drops a name** (spotlight)
+
+<img src="https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2027-01-01/2027-01-01-the-blessed-madonna-keeps-faith-drops-a-name-1.jpg" width="260"> <img src="https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2027-01-01/2027-01-01-the-blessed-madonna-keeps-faith-drops-a-name-2.jpg" width="130"> <img src="https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2027-01-01/2027-01-01-the-blessed-madonna-keeps-faith-drops-a-name-3.jpg" width="130"> <img src="https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2027-01-01/2027-01-01-the-blessed-madonna-keeps-faith-drops-a-name-4.jpg" width="130"> <img src="https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2027-01-01/2027-01-01-the-blessed-madonna-keeps-faith-drops-a-name-5.jpg" width="130">
+
+<details><summary>Legenda</summary>
+
+```
+Mixmag's 2016 DJ of the year gave up the name that made her famous.
+
+The Blessed Madonna (@theblessedmadonna) dropped The Black Madonna, a name rooted in her Catholic faith, in July 2020 after a Change.org petition. Her debut album Godspeed came out on 18 October 2024.
+
+Our take: Changing a name built on faith took more conviction than keeping it, and the records have done the talking since.
+
+@dualipa @kylieminogue @gramaphonerecords
+
+Full story → hardmag.pt (link in bio)
+
+📸 ChaTo, CC BY-SA 4.0, via Wikimedia Commons
+
+#theblessedmadonna #housemusic #chicagohouse #westillbelieve #godspeed
+```
+</details>
+
+Verificado: caption ok (595 chars, 5 hashtags, 4 mentions) · 5 slide(s) online · video online · story online · 1 animated stories online · website article ok · Instagram accepted the post (with motion cover) · Instagram accepted the story · Instagram accepted the animated story
 
 
 ## Recentes
