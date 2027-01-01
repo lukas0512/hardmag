@@ -8143,7 +8143,7 @@
     "day": "2027-01-01",
     "slot": "pt-artists",
     "at": "2027-01-01T15:18:00.000Z",
-    "status": "ready",
+    "status": "posted",
     "preparedAt": "2027-01-01T07:54:47.394Z",
     "headline": "The Blessed Madonna keeps faith, drops a name",
     "kind": "spotlight",
@@ -8241,7 +8241,9 @@
     "previewMsgId": 1076,
     "previewFor": "2027-01-01T07:54:47.394Z",
     "previewAt": "2027-01-01T07:57:37.174Z",
-    "board": "new"
+    "board": "new",
+    "igMediaId": "18145500682700955",
+    "publishedAt": "2027-01-01T15:26:17.454Z"
   },
   {
     "key": "2027-01-01-pt-scene",
