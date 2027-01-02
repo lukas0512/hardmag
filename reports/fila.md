@@ -1,6 +1,6 @@
 # HARDMAG: fila de posts
 
-Atualizado sábado, 02/01, 04:48 (hora de Lisboa). Cada post é escrito, revisado pelo editor-chefe, renderizado e testado na API do Instagram até 2 dias antes do horário. No horário, só é publicado.
+Atualizado sábado, 02/01, 07:13 (hora de Lisboa). Cada post é escrito, revisado pelo editor-chefe, renderizado e testado na API do Instagram até 2 dias antes do horário. No horário, só é publicado.
 
 **Prontos:** 0 · **Horários ainda sem post (próximas 24 h):** sábado, 02/01, 14:57 Artistas, sábado, 02/01, 17:59 undefined, sábado, 02/01, 20:05 Cena, sábado, 02/01, 21:16 undefined, sábado, 02/01, 22:25 Noite, domingo, 03/01, 08:58 Notícias PT, domingo, 03/01, 10:52 undefined, domingo, 03/01, 12:07 Almoço, domingo, 03/01, 15:17 Artistas, domingo, 03/01, 17:37 undefined, domingo, 03/01, 19:59 Cena, domingo, 03/01, 21:10 undefined, domingo, 03/01, 22:19 Noite
 
@@ -8,6 +8,34 @@ Atualizado sábado, 02/01, 04:48 (hora de Lisboa). Cada post é escrito, revisad
 _Nada na fila agora._
 
 ## Recentes
+### sábado, 02/01, 14:57 · Artistas · ❌ falhou
+**Green Velvet straddles Chicago house and techno** (spotlight)
+
+> Erro: container 18029344598750784: Error: Media upload has failed with error code 2207032
+
+<img src="https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2027-01-02/2027-01-02-green-velvet-straddles-chicago-house-and-techno-1.jpg" width="260"> <img src="https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2027-01-02/2027-01-02-green-velvet-straddles-chicago-house-and-techno-2.jpg" width="130"> <img src="https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2027-01-02/2027-01-02-green-velvet-straddles-chicago-house-and-techno-3.jpg" width="130"> <img src="https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2027-01-02/2027-01-02-green-velvet-straddles-chicago-house-and-techno-4.jpg" width="130"> <img src="https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2027-01-02/2027-01-02-green-velvet-straddles-chicago-house-and-techno-5.jpg" width="130">
+
+<details><summary>Legenda</summary>
+
+```
+'Percolator' and 'Flash' came from the same Chicago producer, under two different names.
+
+Green Velvet (@officialgreenvelvet), aka Cajmere, is Curtis Alan Jones. 'Flash' went to number 1 on Billboard's dance club chart in 1995. His labels, Cajual Records and Relief Records (@reliefrecords), date back to 1992 and 1993.
+
+Our take: Any Lisbon pista that loves jacking house with a techno bite is still dancing on floors Green Velvet built.
+
+@djmagofficial
+
+Full story → hardmag.pt (link in bio)
+
+📸 swimfinfan from Chicago, CC BY-SA 2.0, via Wikimedia Commons
+
+#greenvelvet #cajmere #chicagohouse #housemusic #techno
+```
+</details>
+
+Verificado: –
+
 ### sábado, 02/01, 12:31 · Almoço · ⏭️ pulado
 **(no post: nothing cleared the bar, and there is a poll close by)** (news)
 
@@ -132,30 +160,4 @@ LISBON
 </details>
 
 Verificado: 2 stories online · [ver no Instagram](https://www.instagram.com/hardmag.news/)
-
-### sexta, 01/01, 15:18 · Artistas · 📤 publicado
-**The Blessed Madonna keeps faith, drops a name** (spotlight)
-
-<img src="https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2027-01-01/2027-01-01-the-blessed-madonna-keeps-faith-drops-a-name-1.jpg" width="260"> <img src="https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2027-01-01/2027-01-01-the-blessed-madonna-keeps-faith-drops-a-name-2.jpg" width="130"> <img src="https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2027-01-01/2027-01-01-the-blessed-madonna-keeps-faith-drops-a-name-3.jpg" width="130"> <img src="https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2027-01-01/2027-01-01-the-blessed-madonna-keeps-faith-drops-a-name-4.jpg" width="130"> <img src="https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2027-01-01/2027-01-01-the-blessed-madonna-keeps-faith-drops-a-name-5.jpg" width="130">
-
-<details><summary>Legenda</summary>
-
-```
-Mixmag's 2016 DJ of the year gave up the name that made her famous.
-
-The Blessed Madonna (@theblessedmadonna) dropped The Black Madonna, a name rooted in her Catholic faith, in July 2020 after a Change.org petition. Her debut album Godspeed came out on 18 October 2024.
-
-Our take: Changing a name built on faith took more conviction than keeping it, and the records have done the talking since.
-
-@dualipa @kylieminogue @gramaphonerecords
-
-Full story → hardmag.pt (link in bio)
-
-📸 ChaTo, CC BY-SA 4.0, via Wikimedia Commons
-
-#theblessedmadonna #housemusic #chicagohouse #westillbelieve #godspeed
-```
-</details>
-
-Verificado: caption ok (595 chars, 5 hashtags, 4 mentions) · 5 slide(s) online · video online · story online · 1 animated stories online · website article ok · Instagram accepted the post (with motion cover) · Instagram accepted the story · Instagram accepted the animated story · [ver no Instagram](https://www.instagram.com/hardmag.news/)
 

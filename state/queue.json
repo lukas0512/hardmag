@@ -8462,5 +8462,95 @@
       "source": "HARDMAG",
       "slug": "2027-01-02-pt-midday"
     }
+  },
+  {
+    "key": "2027-01-02-pt-artists",
+    "day": "2027-01-02",
+    "slot": "pt-artists",
+    "at": "2027-01-02T14:57:00.000Z",
+    "status": "failed",
+    "preparedAt": "2027-01-02T07:12:12.771Z",
+    "headline": "Green Velvet straddles Chicago house and techno",
+    "kind": "spotlight",
+    "urls": [
+      "https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2027-01-02/2027-01-02-green-velvet-straddles-chicago-house-and-techno-1.jpg",
+      "https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2027-01-02/2027-01-02-green-velvet-straddles-chicago-house-and-techno-2.jpg",
+      "https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2027-01-02/2027-01-02-green-velvet-straddles-chicago-house-and-techno-3.jpg",
+      "https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2027-01-02/2027-01-02-green-velvet-straddles-chicago-house-and-techno-4.jpg",
+      "https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2027-01-02/2027-01-02-green-velvet-straddles-chicago-house-and-techno-5.jpg"
+    ],
+    "storyUrl": "https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2027-01-02/2027-01-02-green-velvet-straddles-chicago-house-and-techno-story.jpg",
+    "storyVideos": [
+      "https://cdn.jsdelivr.net/gh/lukas0512/hardmag@media/media/2027-01-02/2027-01-02-green-velvet-straddles-chicago-house-and-techno-story-motion.mp4"
+    ],
+    "sound": "house · 124 BPM",
+    "caption": "'Percolator' and 'Flash' came from the same Chicago producer, under two different names.\n\nGreen Velvet (@officialgreenvelvet), aka Cajmere, is Curtis Alan Jones. 'Flash' went to number 1 on Billboard's dance club chart in 1995. His labels, Cajual Records and Relief Records (@reliefrecords), date back to 1992 and 1993.\n\nOur take: Any Lisbon pista that loves jacking house with a techno bite is still dancing on floors Green Velvet built.\n\n@djmagofficial\n\nFull story → hardmag.pt (link in bio)\n\n📸 swimfinfan from Chicago, CC BY-SA 2.0, via Wikimedia Commons\n\n#greenvelvet #cajmere #chicagohouse #housemusic #techno",
+    "handles": [
+      "officialgreenvelvet",
+      "reliefrecords",
+      "djmagofficial"
+    ],
+    "article": {
+      "slug": "2027-01-02-green-velvet-straddles-chicago-house-and-techno",
+      "kicker": "ARTIST SPOTLIGHT",
+      "headline": "Green Velvet straddles Chicago house and techno",
+      "highlight": [
+        "Green Velvet"
+      ],
+      "standfirst": "Curtis Alan Jones, also Cajmere, has released music since 1991, founding Cajual Records in 1992 and Relief Records in 1993.",
+      "body": [
+        "Very few producers get claimed by house heads and techno heads alike. Green Velvet is one of them. DJ Mag calls him \"a stalwart figure in both house and techno\", and he has been putting out records for more than three decades.",
+        "Green Velvet is Curtis Alan Jones, born in Chicago on April 26, 1968. He also records as Cajmere, Geo Vogt, Half Pint, Curan Stone and Gino Vittori. He grew up on blues, jazz, funk and rock, found house on the radio in the mid-1980s and started out on a \"sixty-buck keyboard, a cheap four-track and a cheap drum machine\". He has a chemical engineering degree from the University of Illinois at Urbana–Champaign, and moved back to Chicago in 1991 after time at UC Berkeley.",
+        "That year he started releasing music as Cajmere. He founded Cajual Records in 1992, and 'Brighter Days' with Dajae reached number 2 on Billboard's Hot Dance Music/Club Play chart. Also in 1992 came 'Coffee Pot (It's Time for the Percolator)', later listed by Rolling Stone among the 20 best Chicago house records (2014) and by Mixmag among the 20 best US rave anthems of the '90s (2019). Relief Records followed in 1993.",
+        "In 1995 the Green Velvet name took off with 'Flash', a number 1 on Billboard's Dance Club Songs chart. Billboard and Mixmag both put it on their 2019 lists of '90s rave essentials. His debut album, Constant Chaos, arrived in 1999, followed by Whatever (2001), Walk in Love (2005) and Unshakable (2013).",
+        "He kept collaborating. In 2014 he formed Get Real with Claude VonStroke, and in 2015 he released Unity, a full album with Carl Craig. As Cajmere he has also made a long run of EPs with Gene Farris."
+      ],
+      "source": "HARDMAG",
+      "sourceUrl": "https://www.instagram.com/officialgreenvelvet/",
+      "image": "https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2027-01-02/2027-01-02-green-velvet-straddles-chicago-house-and-techno-wiki.jpg",
+      "hashtags": [
+        "greenvelvet",
+        "cajmere",
+        "chicagohouse",
+        "housemusic",
+        "techno"
+      ],
+      "issue": 209,
+      "points": [
+        {
+          "title": "Brighter Days, 1992",
+          "text": "His Cajmere single with Dajae peaked at number 2 on Billboard's Hot Dance Music/Club Play chart."
+        },
+        {
+          "title": "Percolator, 1992",
+          "text": "'Coffee Pot (It's Time for the Percolator)' made Rolling Stone's 20 best Chicago house records in 2014 and Mixmag's 20 best US rave anthems of the '90s in 2019."
+        },
+        {
+          "title": "Flash, 1995",
+          "text": "As Green Velvet, the single hit number 1 on Billboard's Dance Club Songs chart. His debut album, Constant Chaos, followed in 1999."
+        }
+      ],
+      "beat": "club",
+      "sound": "HOUSE",
+      "heat": 7,
+      "quality": {
+        "interest": 6,
+        "accuracy": 10,
+        "hook": 7
+      },
+      "slot": "pt-artists"
+    },
+    "posted": {
+      "id": "spot-officialgreenvelvet-2027-01-02",
+      "url": "https://www.instagram.com/officialgreenvelvet/",
+      "title": "Green Velvet bridges Chicago house and techno",
+      "headline": "Green Velvet straddles Chicago house and techno",
+      "source": "HARDMAG",
+      "slug": "2027-01-02-green-velvet-straddles-chicago-house-and-techno"
+    },
+    "featured": "Green Velvet",
+    "photoOf": "Green Velvet (their own photo: their Wikipedia page)",
+    "checks": [],
+    "error": "container 18029344598750784: Error: Media upload has failed with error code 2207032"
   }
 ]
