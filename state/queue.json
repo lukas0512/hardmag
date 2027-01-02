@@ -8428,5 +8428,39 @@
       "source": "HARDMAG",
       "slug": "2027-01-02-pt-news"
     }
+  },
+  {
+    "key": "2027-01-02-pt-midday",
+    "day": "2027-01-02",
+    "slot": "pt-midday",
+    "at": "2027-01-02T12:31:00.000Z",
+    "status": "skipped",
+    "preparedAt": "2027-01-02T04:48:14.882Z",
+    "headline": "(no post: nothing cleared the bar, and there is a poll close by)",
+    "kind": "news",
+    "urls": [],
+    "caption": "",
+    "handles": [],
+    "checks": [],
+    "error": "nothing cleared the bar, and there is a poll close by",
+    "article": {
+      "slug": "2027-01-02-pt-midday",
+      "kicker": "",
+      "headline": "",
+      "highlight": [],
+      "standfirst": "",
+      "body": [],
+      "source": "HARDMAG",
+      "sourceUrl": "",
+      "hashtags": []
+    },
+    "posted": {
+      "id": "empty-2027-01-02-pt-midday",
+      "url": "",
+      "title": "",
+      "headline": "",
+      "source": "HARDMAG",
+      "slug": "2027-01-02-pt-midday"
+    }
   }
 ]

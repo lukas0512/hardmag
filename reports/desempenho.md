@@ -1,6 +1,6 @@
 # HARDMAG: desempenho dos posts
 
-Atualizado em 2027-01-02 00:46 UTC · últimos 30 dias · 137 posts e reels (com mais de 12h no ar).
+Atualizado em 2027-01-02 04:48 UTC · últimos 30 dias · 138 posts e reels (com mais de 12h no ar).
 "Post típico" é a mediana: metade ficou acima, metade abaixo. Assim um post que estourou não disfarça os outros.
 
 > Visualizações, alcance, salvos e compartilhamentos aparecem quando o token do Instagram tiver a permissão de insights (`npm run ig-setup`).
@@ -11,12 +11,12 @@ Atualizado em 2027-01-02 00:46 UTC · últimos 30 dias · 137 posts e reels (com
 - **Did you know**: 50% com alguma reação (12 posts)
 - **Reel**: 46% com alguma reação (13 posts)
 - **News**: 45% com alguma reação (66 posts)
-- **Artist**: 42% com alguma reação (19 posts)
+- **Artist**: 45% com alguma reação (20 posts)
 - **Poll**: 35% com alguma reação (20 posts)
 
 ## Por tema
 - **Lisbon/Portugal**: 51% com alguma reação (79 posts)
-- **club/hard techno**: 36% com alguma reação (53 posts)
+- **club/hard techno**: 37% com alguma reação (54 posts)
 - **AI/tech**: 33% com alguma reação (3 posts)
 
 ## Por editoria
@@ -30,7 +30,7 @@ Atualizado em 2027-01-02 00:46 UTC · últimos 30 dias · 137 posts e reels (com
 - **THIS WEEKEND**: 50% com alguma reação (2 posts)
 - **SCENE**: 50% com alguma reação (2 posts)
 - **TONIGHT**: 50% com alguma reação (2 posts)
-- **ARTIST SPOTLIGHT**: 42% com alguma reação (24 posts)
+- **ARTIST SPOTLIGHT**: 44% com alguma reação (25 posts)
 - **NEWS**: 38% com alguma reação (16 posts)
 - **LINEUP**: 36% com alguma reação (11 posts)
 - **COMMUNITY POLL**: 35% com alguma reação (20 posts)
@@ -54,14 +54,14 @@ Atualizado em 2027-01-02 00:46 UTC · últimos 30 dias · 137 posts e reels (com
 - **08h**: 43% com alguma reação (7 posts)
 - **09h**: 40% com alguma reação (15 posts)
 - **22h**: 36% com alguma reação (14 posts)
-- **15h**: 31% com alguma reação (16 posts)
+- **15h**: 35% com alguma reação (17 posts)
 - **19h**: 29% com alguma reação (17 posts)
 - **20h**: 14% com alguma reação (7 posts)
 
 ## Os que foram mais longe
 | Post | Formato | Visualizações | Curtidas | Coment. | Salvos | Compart. | Alcance |
 |---|---|---|---|---|---|---|---|
-| Todd Terry crossed house with hip-hop breaks | Artist | – | 418 | 14 | – | – | – |
+| Todd Terry crossed house with hip-hop breaks | Artist | – | 419 | 14 | – | – | – |
 | AlphaTheta pauses one-way CDJ-3000 update | Reel | – | 19 | 1 | – | – | – |
 | Del Campo opens Lee Foss's Repopulate Mars year | News | – | 15 | 2 | – | – | – |
 | Paganotto goes full psy on Cute But Psycho | News | – | 6 | 3 | – | – | – |
@@ -73,4 +73,4 @@ Atualizado em 2027-01-02 00:46 UTC · últimos 30 dias · 137 posts e reels (com
 | Boa Viagem goes "Diving Into 2027" in Almada pool | News | – | 3 | 0 | – | – | – |
 
 ## O que o editor está usando agora
-Last 30 days, 137 posts. The stories that travelled: "AlphaTheta pauses one-way CDJ-3000 update" (reel: 19 likes, 1 comments); "Del Campo opens Lee Foss's Repopulate Mars year" (news: 15 likes, 2 comments); "Paganotto goes full psy on Cute But Psycho" (news: 6 likes, 3 comments); "Lisbon promoter YYY Music launches label with DJ Dextro" (news: 4 likes, 0 comments); "RIVO headlines please do not disturb debut" (news: 4 likes, 0 comments); "Berlin drug tests find NEP sold as mephedrone" (reel: 4 likes, 0 comments). Share of posts that got any reaction, by kind of story: RELEASE 83% of 6, FESTIVAL 57% of 7, CLUB CULTURE 54% of 13, ARTIST SPOTLIGHT 40% of 5, NEWS 38% of 16, LINEUP 36% of 11.
+Last 30 days, 138 posts. The stories that travelled: "AlphaTheta pauses one-way CDJ-3000 update" (reel: 19 likes, 1 comments); "Del Campo opens Lee Foss's Repopulate Mars year" (news: 15 likes, 2 comments); "Paganotto goes full psy on Cute But Psycho" (news: 6 likes, 3 comments); "Lisbon promoter YYY Music launches label with DJ Dextro" (news: 4 likes, 0 comments); "RIVO headlines please do not disturb debut" (news: 4 likes, 0 comments); "Berlin drug tests find NEP sold as mephedrone" (reel: 4 likes, 0 comments). Share of posts that got any reaction, by kind of story: RELEASE 83% of 6, FESTIVAL 57% of 7, CLUB CULTURE 54% of 13, ARTIST SPOTLIGHT 40% of 5, NEWS 38% of 16, LINEUP 36% of 11.

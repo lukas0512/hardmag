@@ -1,7 +1,16 @@
 {
-  "lastRun": "2027-01-01T23:07:11.768Z",
-  "trends": "marco fortes (500+), idoso (500+), frança (100+), wizards - spurs (200+), mico da câmara pereira (2000+), claudio ramos (200+), tvi direto (500+), primeira companhia (200+), madalena aragão (200+), tempestade (1000+)",
+  "lastRun": "2027-01-02T04:47:11.517Z",
+  "trends": "jazz - celtics (200+), sic (100+), dubai (500+), tempestade eric (200+), sylvester stallone (100+), cher (200+), acidente (200+), cnn (1000+), catarina miranda (1000+), euromilhões de sexta-feira (500+)",
   "stories": [
+    {
+      "title": "Dois detidos por agressão a polícia em espaço de diversão noturno",
+      "url": "https://diarioviseu.pt/2027/01/01/dois-detidos-por-agressao-a-policia-em-espaco-de-diversao-noturno",
+      "source": "Diário de Viseu (Lusa)",
+      "published": "2027-01-01T18:00:06.000Z",
+      "summary": "At about 03:15 on New Year's night, a PSP officer was assaulted inside a nightlife venue at Praça da República, in Coimbra's Alta area, and needed hospital treatment for bruising to an arm. Police detained a 51-year-old man for assaulting the officer and a 40-year-old woman for simple assault. Both will go before a judge, who will decide on coercive measures.",
+      "portugal": true,
+      "image": "https://www.diarioviseu.pt/wp-content/uploads/sites/8/2026/12/Psp-detencao-e1797527972193.webp"
+    },
     {
       "title": "Ano Novo começou da pior maneira num bar em Coimbra: houve agressões à PSP",
       "url": "https://noticiasdecoimbra.pt/ano-novo-comecou-da-pior-maneira-num-bar-em-coimbra-houve-agressoes-a-psp",
@@ -10,15 +19,6 @@
       "summary": "Violence broke out in the early hours of 1 January at Murphy's bar near Praça da República, in Coimbra. According to the paper, a door security guard was assaulted, and so was a PSP officer called to the scene. Two people were detained, and the paper was still waiting for more details from the PSP.",
       "portugal": true,
       "image": "https://www.noticiasdecoimbra.pt/wp-content/uploads/2022/01/disco-ball-g42f4ac0e7_1920-1000x600.jpg"
-    },
-    {
-      "title": "Brooklyn Club to Host 69-Hour NYE Marathon; Nightlife Veterans Say It Could Set Modern NYC Record",
-      "url": "https://news-usa.today/brooklyn-club-host-69-hour-nye-marathon-nightlife-veterans-modern/",
-      "source": "News USA Today",
-      "published": "2026-12-31T23:32:00.000Z",
-      "summary": "Refuge, a 500-capacity club in East Williamsburg, Brooklyn, is hosting ETERNIA, a party that opens at 9pm on New Year's Eve and runs until 6pm on 3 January with no re-entry. The club got a special 24-hour state liquor licence. Thirteen DJs rotate through it, many playing house and techno sets of 10 to 12 hours. Victor Calderone and Danny Tenaglia headline New Year's Day and Deep Dish closes on Sunday.",
-      "portugal": false,
-      "image": "https://gsmglobalnews.com/images/news/d20261230-mail-bkweekend1.jpg"
     }
   ]
 }

@@ -1,13 +1,29 @@
 # HARDMAG: fila de posts
 
-Atualizado sábado, 02/01, 00:46 (hora de Lisboa). Cada post é escrito, revisado pelo editor-chefe, renderizado e testado na API do Instagram até 2 dias antes do horário. No horário, só é publicado.
+Atualizado sábado, 02/01, 04:48 (hora de Lisboa). Cada post é escrito, revisado pelo editor-chefe, renderizado e testado na API do Instagram até 2 dias antes do horário. No horário, só é publicado.
 
-**Prontos:** 0 · **Horários ainda sem post (próximas 24 h):** sábado, 02/01, 12:31 Almoço, sábado, 02/01, 14:57 Artistas, sábado, 02/01, 17:59 undefined, sábado, 02/01, 20:05 Cena, sábado, 02/01, 21:16 undefined, sábado, 02/01, 22:25 Noite, domingo, 03/01, 08:58 Notícias PT, domingo, 03/01, 10:52 undefined, domingo, 03/01, 12:07 Almoço, domingo, 03/01, 15:17 Artistas, domingo, 03/01, 17:37 undefined, domingo, 03/01, 19:59 Cena, domingo, 03/01, 21:10 undefined, domingo, 03/01, 22:19 Noite
+**Prontos:** 0 · **Horários ainda sem post (próximas 24 h):** sábado, 02/01, 14:57 Artistas, sábado, 02/01, 17:59 undefined, sábado, 02/01, 20:05 Cena, sábado, 02/01, 21:16 undefined, sábado, 02/01, 22:25 Noite, domingo, 03/01, 08:58 Notícias PT, domingo, 03/01, 10:52 undefined, domingo, 03/01, 12:07 Almoço, domingo, 03/01, 15:17 Artistas, domingo, 03/01, 17:37 undefined, domingo, 03/01, 19:59 Cena, domingo, 03/01, 21:10 undefined, domingo, 03/01, 22:19 Noite
 
 ## Próximos
 _Nada na fila agora._
 
 ## Recentes
+### sábado, 02/01, 12:31 · Almoço · ⏭️ pulado
+**(no post: nothing cleared the bar, and there is a poll close by)** (news)
+
+> Erro: nothing cleared the bar, and there is a poll close by
+
+
+
+<details><summary>Legenda</summary>
+
+```
+
+```
+</details>
+
+Verificado: –
+
 ### sábado, 02/01, 08:39 · Notícias PT · ⏭️ pulado
 **(no post: nothing cleared the bar, and there is a poll close by)** (news)
 
@@ -142,28 +158,4 @@ Full story → hardmag.pt (link in bio)
 </details>
 
 Verificado: caption ok (595 chars, 5 hashtags, 4 mentions) · 5 slide(s) online · video online · story online · 1 animated stories online · website article ok · Instagram accepted the post (with motion cover) · Instagram accepted the story · Instagram accepted the animated story · [ver no Instagram](https://www.instagram.com/hardmag.news/)
-
-### sexta, 01/01, 12:24 · Almoço · 📤 publicado
-**6am, club's closing: how do you get home?** (poll)
-
-<img src="https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2027-01-01/2027-01-01-poll-how-you-get-home-after-the-club-1.jpg" width="260">
-
-<details><summary>Legenda</summary>
-
-```
-Metro de Lisboa ran minimum services only, 19:00 to 02:00, on New Year's Eve, and Metro do Porto drivers struck too, while Reeko played seven hours at Gare.
-
-The case for a ride: Door to door at 6am, no timetable to chase, and the fare splits four ways when the metro isn't running.
-The case for public transport: A metro ticket costs a fraction of a 6am ride, and waiting for the first train is half the after.
-
-A: Ride-hailing app
-B: First metro or bus
-C: Walk it off
-D: Crash at a friend's
-
-#hardmag #lisboa #porto #clubculture #nightlife #techno
-```
-</details>
-
-Verificado: caption ok (549 chars, 6 hashtags, 0 mentions) · 1 slide(s) online · story online · 1 animated stories online · website article ok · Instagram accepted the post · Instagram accepted the story · Instagram accepted the animated story · [ver no Instagram](https://www.instagram.com/hardmag.news/)
 
