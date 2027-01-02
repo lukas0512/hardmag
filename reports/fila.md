@@ -1,13 +1,29 @@
 # HARDMAG: fila de posts
 
-Atualizado sexta, 01/01, 18:26 (hora de Lisboa). Cada post é escrito, revisado pelo editor-chefe, renderizado e testado na API do Instagram até 2 dias antes do horário. No horário, só é publicado.
+Atualizado sábado, 02/01, 00:46 (hora de Lisboa). Cada post é escrito, revisado pelo editor-chefe, renderizado e testado na API do Instagram até 2 dias antes do horário. No horário, só é publicado.
 
-**Prontos:** 0 · **Horários ainda sem post (próximas 24 h):** sábado, 02/01, 08:39 Notícias PT, sábado, 02/01, 12:31 Almoço, sábado, 02/01, 14:57 Artistas, sábado, 02/01, 17:59 undefined, sábado, 02/01, 20:05 Cena, sábado, 02/01, 21:16 undefined, sábado, 02/01, 22:25 Noite
+**Prontos:** 0 · **Horários ainda sem post (próximas 24 h):** sábado, 02/01, 12:31 Almoço, sábado, 02/01, 14:57 Artistas, sábado, 02/01, 17:59 undefined, sábado, 02/01, 20:05 Cena, sábado, 02/01, 21:16 undefined, sábado, 02/01, 22:25 Noite, domingo, 03/01, 08:58 Notícias PT, domingo, 03/01, 10:52 undefined, domingo, 03/01, 12:07 Almoço, domingo, 03/01, 15:17 Artistas, domingo, 03/01, 17:37 undefined, domingo, 03/01, 19:59 Cena, domingo, 03/01, 21:10 undefined, domingo, 03/01, 22:19 Noite
 
 ## Próximos
 _Nada na fila agora._
 
 ## Recentes
+### sábado, 02/01, 08:39 · Notícias PT · ⏭️ pulado
+**(no post: nothing cleared the bar, and there is a poll close by)** (news)
+
+> Erro: nothing cleared the bar, and there is a poll close by
+
+
+
+<details><summary>Legenda</summary>
+
+```
+
+```
+</details>
+
+Verificado: –
+
 ### sexta, 01/01, 22:31 · Noite · ⏭️ pulado
 **(no post: nothing cleared the bar, and there is a poll close by)** (news)
 
@@ -150,30 +166,4 @@ D: Crash at a friend's
 </details>
 
 Verificado: caption ok (549 chars, 6 hashtags, 0 mentions) · 1 slide(s) online · story online · 1 animated stories online · website article ok · Instagram accepted the post · Instagram accepted the story · Instagram accepted the animated story · [ver no Instagram](https://www.instagram.com/hardmag.news/)
-
-### sexta, 01/01, 09:01 · Notícias PT · 📤 publicado
-**Mirage Brooklyn clubs add guards after creek deaths** (news)
-
-<img src="https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2027-01-01/2027-01-01-mirage-brooklyn-clubs-add-guards-after-creek-death-1.jpg" width="260"> <img src="https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2027-01-01/2027-01-01-mirage-brooklyn-clubs-add-guards-after-creek-death-2.jpg" width="130"> <img src="https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2027-01-01/2027-01-01-mirage-brooklyn-clubs-add-guards-after-creek-death-3.jpg" width="130"> <img src="https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2027-01-01/2027-01-01-mirage-brooklyn-clubs-add-guards-after-creek-death-4.jpg" width="130"> <img src="https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2027-01-01/2027-01-01-mirage-brooklyn-clubs-add-guards-after-creek-death-5.jpg" width="130">
-
-<details><summary>Legenda</summary>
-
-```
-Four men found dead in Newtown Creek in three years, all last seen at nearby clubs.
-
-The latest, Keith Nakanishi, left Pacha New York on Dec. 22 and was found in the creek four days later. SILO (@silobrooklyn) and feedbk, two East Williamsburg clubs, said they would add guards for New Year's Eve.
-
-Our take: Guards help, but getting a crowd home from streets without subway or sidewalks is a job no club does alone.
-
-@knockdowncenter
-
-Full story → hardmag.pt (link in bio)
-
-Source and photo: The Columbian (The New York Times News Service)
-
-#nightlifesafety #newtowncreek #clubculture #newyorknightlife #harmreduction
-```
-</details>
-
-Verificado: caption ok (618 chars, 5 hashtags, 2 mentions) · 5 slide(s) online · video online · story online · 1 animated stories online · website article ok · Instagram accepted the post (with motion cover) · Instagram accepted the story · Instagram accepted the animated story · [ver no Instagram](https://www.instagram.com/hardmag.news/)
 
