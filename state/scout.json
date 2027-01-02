@@ -1,7 +1,16 @@
 {
-  "lastRun": "2027-01-02T04:47:11.517Z",
-  "trends": "jazz - celtics (200+), sic (100+), dubai (500+), tempestade eric (200+), sylvester stallone (100+), cher (200+), acidente (200+), cnn (1000+), catarina miranda (1000+), euromilhões de sexta-feira (500+)",
+  "lastRun": "2027-01-02T08:08:19.387Z",
+  "trends": "ucrânia (100+), meteo (100+), meteorologia (10000+), clima (500+), wetter (100+), indexante dos apoios sociais (200+), météo (200+), weather (1000+), porta-aviões (100+), frederik x (100+)",
   "stories": [
+    {
+      "title": "Dois detidos por agressões em discoteca de Coimbra na passagem de ano",
+      "url": "https://crimesite.com/pt/dois-detidos-por-agressoes-em-discoteca-de-coimbra-na-passagem-de-ano-68188482",
+      "source": "Crimesite (republishing Notícias de Coimbra)",
+      "published": "2027-01-01T17:40:14.739Z",
+      "summary": "In the early hours of 1 January, a New Year's Eve party at a bar on Rua Almeida Garrett in Coimbra's Alta ended with PSP police arresting two men after a report of disorder and assaults. One was held for simple bodily harm after a fight between two people, the other for assaulting an officer. Three people were hurt, including a PSP officer who needed hospital treatment for bruising, and the case has gone to the Public Prosecutor. The venue is not named.",
+      "portugal": true,
+      "image": "https://crimesite.com/og-img/68188482.jpg"
+    },
     {
       "title": "Dois detidos por agressão a polícia em espaço de diversão noturno",
       "url": "https://diarioviseu.pt/2027/01/01/dois-detidos-por-agressao-a-policia-em-espaco-de-diversao-noturno",
@@ -10,15 +19,6 @@
       "summary": "At about 03:15 on New Year's night, a PSP officer was assaulted inside a nightlife venue at Praça da República, in Coimbra's Alta area, and needed hospital treatment for bruising to an arm. Police detained a 51-year-old man for assaulting the officer and a 40-year-old woman for simple assault. Both will go before a judge, who will decide on coercive measures.",
       "portugal": true,
       "image": "https://www.diarioviseu.pt/wp-content/uploads/sites/8/2026/12/Psp-detencao-e1797527972193.webp"
-    },
-    {
-      "title": "Ano Novo começou da pior maneira num bar em Coimbra: houve agressões à PSP",
-      "url": "https://noticiasdecoimbra.pt/ano-novo-comecou-da-pior-maneira-num-bar-em-coimbra-houve-agressoes-a-psp",
-      "source": "Notícias de Coimbra",
-      "published": "2027-01-01T04:55:55.000Z",
-      "summary": "Violence broke out in the early hours of 1 January at Murphy's bar near Praça da República, in Coimbra. According to the paper, a door security guard was assaulted, and so was a PSP officer called to the scene. Two people were detained, and the paper was still waiting for more details from the PSP.",
-      "portugal": true,
-      "image": "https://www.noticiasdecoimbra.pt/wp-content/uploads/2022/01/disco-ball-g42f4ac0e7_1920-1000x600.jpg"
     }
   ]
 }
