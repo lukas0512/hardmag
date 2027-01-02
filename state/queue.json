@@ -8552,5 +8552,111 @@
     "photoOf": "Green Velvet (their own photo: their Wikipedia page)",
     "checks": [],
     "error": "container 18029344598750784: Error: Media upload has failed with error code 2207032"
+  },
+  {
+    "key": "2027-01-02-pt-artists",
+    "day": "2027-01-02",
+    "slot": "pt-artists",
+    "at": "2027-01-02T14:57:00.000Z",
+    "status": "ready",
+    "preparedAt": "2027-01-02T07:22:28.498Z",
+    "headline": "Ellen Allien has shaped Berlin techno since 1992",
+    "kind": "spotlight",
+    "urls": [
+      "https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2027-01-02/2027-01-02-ellen-allien-has-shaped-berlin-techno-since-1992-1.jpg",
+      "https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2027-01-02/2027-01-02-ellen-allien-has-shaped-berlin-techno-since-1992-2.jpg",
+      "https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2027-01-02/2027-01-02-ellen-allien-has-shaped-berlin-techno-since-1992-3.jpg",
+      "https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2027-01-02/2027-01-02-ellen-allien-has-shaped-berlin-techno-since-1992-4.jpg",
+      "https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2027-01-02/2027-01-02-ellen-allien-has-shaped-berlin-techno-since-1992-5.jpg"
+    ],
+    "videoUrl": "https://cdn.jsdelivr.net/gh/lukas0512/hardmag@media/media/2027-01-02/2027-01-02-ellen-allien-has-shaped-berlin-techno-since-1992-1.mp4",
+    "storyUrl": "https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2027-01-02/2027-01-02-ellen-allien-has-shaped-berlin-techno-since-1992-story.jpg",
+    "storyVideos": [
+      "https://cdn.jsdelivr.net/gh/lukas0512/hardmag@media/media/2027-01-02/2027-01-02-ellen-allien-has-shaped-berlin-techno-since-1992-story-motion.mp4"
+    ],
+    "sound": "techno · 134 BPM",
+    "caption": "She was a Tresor resident in 1992, and she still throws her own rave in Berlin.\n\nEllen Allien (@ellen.allien) founded BPitch Control in 1999, the label that launched Modeselektor (@modeselektor_berlin), Paul Kalkbrenner (@iampaulkalkbrenner) and Apparat (@apparat3000). In 2019 she started UFO Inc.. with her acid techno EP \"Ufo\".\n\nOur take: Over thirty years in and still chasing acid and warehouse energy, Ellen Allien is exactly the long-set kind of booking Lisbon deserves.\n\n@bpitch.berlin @ufo_inc.rec @tresorberlin @rso.berlin\n\nFull story → hardmag.pt (link in bio)\n\n📸 Ventura Mendoza, CC BY 2.0, via Wikimedia Commons\n\n#ellenallien #techno #berlintechno #bpitchcontrol #acidtechno #tresor",
+    "handles": [
+      "ellen.allien",
+      "modeselektor_berlin",
+      "iampaulkalkbrenner",
+      "apparat3000",
+      "bpitch.berlin",
+      "ufo_inc.rec",
+      "tresorberlin",
+      "rso.berlin"
+    ],
+    "article": {
+      "slug": "2027-01-02-ellen-allien-has-shaped-berlin-techno-since-1992",
+      "kicker": "ARTIST SPOTLIGHT",
+      "headline": "Ellen Allien has shaped Berlin techno since 1992",
+      "highlight": [
+        "Ellen Allien"
+      ],
+      "standfirst": "The Berlin DJ and producer founded BPitch Control in 1999, the label that launched Modeselektor, Paul Kalkbrenner and Apparat.",
+      "body": [
+        "Some DJs play Berlin techno. Ellen Allien helped write it. Born Ellen Fraatz in 1968 and raised in West Berlin, she has been behind the decks in the city since the early nineties, and she still runs her own rave there.",
+        "Her way in came in 1989, when a year in London put her in contact with electronic music. By the time she got home, the sound was exploding across Germany. In 1992 she became resident DJ at Bunker, Tresor and E-Werk, and started a show on Berlin's Kiss FM called Braincandy, with a label of the same name. Distribution trouble ended the label in 1997, so she switched to throwing parties as Pitch Control.",
+        "Those parties became BPitch Control in 1999. The label launched the careers of Modeselektor, Paul Kalkbrenner and Apparat, and in 2005 added Memo Musik, a sublabel for minimal tech and minimal house. In 2019 she launched a second imprint, UFO Inc.., with her acid techno EP \"Ufo\".",
+        "As a producer she mixes techno with IDM and experimental touches, always aimed at the dancefloor, singing in German and English. Her 2001 debut album Stadtkind was dedicated to Berlin, and Berlinette, Thrills, Sool, Dust, LISm, Nost, Alientronic and AurAA followed. Orchestra of Bubbles, her 2006 album with Apparat, remains a BPitch landmark. Her latest album, New Life, came out in 2026. Along the way she mixed Fabric 34 and Watergate 05.",
+        "She holds residencies at Nitsa in Barcelona and with Circoloco at DC10 in Ibiza. In 2019 she launched her bi-monthly rave We Are Not Alone at Griessmühle, and when that venue closed in 2020 the party moved to RSO.Berlin. More than thirty years after Tresor, the reunified city is still what she's soundtracking."
+      ],
+      "source": "HARDMAG",
+      "sourceUrl": "https://www.instagram.com/ellen.allien/",
+      "image": "https://raw.githubusercontent.com/lukas0512/hardmag/media/media/2027-01-02/2027-01-02-ellen-allien-has-shaped-berlin-techno-since-1992-wiki.jpg",
+      "hashtags": [
+        "ellenallien",
+        "techno",
+        "berlintechno",
+        "bpitchcontrol",
+        "acidtechno",
+        "tresor"
+      ],
+      "issue": 209,
+      "points": [
+        {
+          "title": "Tresor, 1992",
+          "text": "A year in London in 1989 got her into electronic music. Back in Berlin, she became resident DJ at Bunker, Tresor and E-Werk in 1992."
+        },
+        {
+          "title": "Stadtkind, 2001",
+          "text": "Her debut album was dedicated to Berlin. She calls the culture of the reunified city one of her main inspirations."
+        },
+        {
+          "title": "We Are Not Alone",
+          "text": "She launched her bi-monthly rave at Griessmühle in 2019. When the venue shut in 2020, the party moved to RSO.Berlin."
+        }
+      ],
+      "beat": "club",
+      "sound": "TECHNO",
+      "heat": 7,
+      "quality": {
+        "interest": 6,
+        "accuracy": 8,
+        "hook": 6
+      },
+      "slot": "pt-artists"
+    },
+    "posted": {
+      "id": "spot-ellen.allien-2027-01-02",
+      "url": "https://www.instagram.com/ellen.allien/",
+      "title": "Ellen Allien has shaped Berlin techno since 1992",
+      "headline": "Ellen Allien has shaped Berlin techno since 1992",
+      "source": "HARDMAG",
+      "slug": "2027-01-02-ellen-allien-has-shaped-berlin-techno-since-1992"
+    },
+    "featured": "Ellen Allien",
+    "photoOf": "Ellen Allien (their own photo: their Wikipedia page)",
+    "checks": [
+      "caption ok (696 chars, 6 hashtags, 8 mentions)",
+      "5 slide(s) online",
+      "video online",
+      "story online",
+      "1 animated stories online",
+      "website article ok",
+      "Instagram accepted the post (with motion cover)",
+      "Instagram accepted the story",
+      "Instagram accepted the animated story"
+    ]
   }
 ]

@@ -1,6 +1,6 @@
 # HARDMAG: desempenho dos posts
 
-Atualizado em 2027-01-02 07:06 UTC · últimos 30 dias · 139 posts e reels (com mais de 12h no ar).
+Atualizado em 2027-01-02 07:16 UTC · últimos 30 dias · 139 posts e reels (com mais de 12h no ar).
 "Post típico" é a mediana: metade ficou acima, metade abaixo. Assim um post que estourou não disfarça os outros.
 
 > Visualizações, alcance, salvos e compartilhamentos aparecem quando o token do Instagram tiver a permissão de insights (`npm run ig-setup`).
